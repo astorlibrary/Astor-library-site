@@ -408,7 +408,7 @@ const books = [
     image: 'A Victorian Bonfire Night Main Cover.png',
     purchaseUrl: 'https://astorlibrary.com/go/a-victorian-bonfire-night',
     label: 'Annotated cultural history',
-    deck: 'Until 1859 the Fifth of November was a holiday fixed by Act of Parliament, with its own service in the Prayer Book. This collection gathers Victorian stories, essays, folklore and newspaper reports from the years when it became something else: children with guys, bonfire societies, fireworks and bonfire toffee.',
+    deck: 'Until 1859 the Fifth of November was a day of thanksgiving fixed by Act of Parliament, with its own service in the Prayer Book. This collection gathers Victorian stories, essays, folklore and newspaper reports from the years when it became something else: children with guys, bonfire societies, fireworks and bonfire toffee.',
     editionIncludes: [
       'Original historical notes and context throughout',
       'A Bonfire Night chronology and glossary',
@@ -543,7 +543,7 @@ const hardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/sleepy-hollow-and-other-stories-hardback',
     paperbackImage: 'Sleepy Hollow Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/sleepy-hollow-and-other-stories',
-    deck: 'Twelve American stories, from Irving’s headless horseman to Lovecraft’s ‘The Outsider’, that Halloween later adopted.',
+    deck: 'Twelve American stories that Halloween later adopted, from Irving’s headless horseman to Lovecraft’s ‘The Outsider’.',
     editorial: 'The paperback’s stories, notes and history.'
   },
   {
@@ -923,7 +923,7 @@ const octoberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/edgar-allan-poe-selected-tales-hardback',
     paperbackImage: 'Selected Tales- Edgar Allan Poe Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/edgar-allan-poe-selected-tales',
-    deck: 'Ten complete tales, including The Fall of the House of Usher, The Tell-Tale Heart, The Black Cat and two Dupin detective stories.',
+    deck: 'Ten complete tales, including ‘The Fall of the House of Usher’, ‘The Tell-Tale Heart’, ‘The Black Cat’ and two Dupin detective stories.',
     editorial: '195 pages · Published 24 October 2026 · ISBN 9798164783761.'
   },
   {
@@ -937,7 +937,7 @@ const octoberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/american-christmas-stories-hardback',
     paperbackImage: 'American Christmas Stories Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/american-christmas-stories',
-    deck: 'Eight complete American Christmas stories, from Bret Harte to O. Henry, with A Visit from St. Nicholas and six chapters of history.',
+    deck: 'Eight complete American Christmas stories, from Bret Harte to O. Henry, with ‘A Visit from St. Nicholas’ and six chapters of history.',
     editorial: '190 pages · Published 16 October 2026 · ISBN 9798162714644.'
   },
   {
