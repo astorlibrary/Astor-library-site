@@ -74,7 +74,7 @@ ${header()}
 <p class="resource-empty" id="resource-empty" hidden>No guide matches that search. Try a book title or an author.</p>
 ${sections}
 <section class="resource-editorial"><h2>What a slide guide holds.</h2><p>Plot, passages and context, with the quotations you are likely to need. Written to sit beside the book.</p><p><a href="/site-index/#free-guides">Every slide guide in the site index.</a></p></section>
-<p class="resource-support">The slide guides are free to read with a free account. <a href="https://ko-fi.com/astorlibrary">Support Astor Library</a> if they help.</p>
+<p class="resource-support">A free account opens every slide guide in full. <a href="https://ko-fi.com/astorlibrary">Support Astor Library</a> if they help.</p>
 </main>
 <footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and free literature resources.</p></div><div class="footer-links"><a href="/library/">Library</a><a href="/study/">Study editions</a><a href="/resources/">Resources</a><a href="https://ko-fi.com/astorlibrary">Support</a></div></footer>
 </body>

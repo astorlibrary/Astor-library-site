@@ -831,7 +831,7 @@ function addResourceReadingNavigation(html, source) {
   }
   if (!html.includes('resource-end-nav')) {
     const bookLink = relatedBook ? '<a href="' + escapeHtml(relatedBook.href) + '">' + escapeHtml(relatedBook.title) + ' book page</a>' : '';
-    const endNav = '<nav class="book-end-nav resource-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a>' + bookLink + '<a href="/resources/">All free resources</a><a href="/site-index/">Site index</a></nav>';
+    const endNav = '<nav class="book-end-nav resource-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a>' + bookLink + '<a href="/resources/">All slide guides</a><a href="/site-index/">Site index</a></nav>';
     html = html.replace('</main>', endNav + '</main>');
   }
   return html;
@@ -1158,7 +1158,7 @@ function addGlobalNavigation(html, source) {
   const reviseCurrent = inRoute('/play/');
   const todayCurrent = href === '/today/';
   const booksMenuCurrent = booksSection || studyCurrent;
-  const exploreMenuCurrent = exploreSection || resourcesCurrent || todayCurrent;
+  const exploreMenuCurrent = exploreSection || resourcesCurrent;
 
   const header = `<header class="site-header astor-global-header">
   <div class="astor-header-identity">

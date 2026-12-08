@@ -307,7 +307,12 @@ function resourcePage(html) {
       .map(match => match[3]);
     const about = [...heroParagraphs, ...notes].filter((text, index, all) => all.indexOf(text) === index);
     const related = [...shelf.matchAll(/<a class="context-image-card" href="([^"]+)">[\s\S]*?<small>([\s\S]*?)<\/small><strong>([\s\S]*?)<\/strong>[\s\S]*?<\/a>/g)]
-      .map(match => '<li><a href="' + match[1] + '">' + match[3] + '</a> <span>' + plain(match[2]).toLowerCase() + '</span></li>');
+      .map(match => {
+        const kind = plain(match[2]).toLowerCase();
+        // Book and study-edition links are book titles, so they take italics.
+        const label = /^(book|study edition)$/.test(kind) && !/<em>/.test(match[3]) ? '<em>' + match[3] + '</em>' : match[3];
+        return '<li><a href="' + match[1] + '">' + label + '</a> <span>' + kind + '</span></li>';
+      });
 
     const top = '<section class="page-intro hub-intro resource-intro"><div><h1>' + title + '</h1>' +
       (deck ? '<p class="deck">' + deck + '</p>' : '') +
