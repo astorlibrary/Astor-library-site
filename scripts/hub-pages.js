@@ -292,12 +292,15 @@ function resourcePage(html) {
     if (!intro) return whole;
 
     const title = inner(intro, 'h1');
-    const deck = inner(intro, 'p', 'deck');
+    // The slide count is given once, in the line under the description, and
+    // the credit once, at the foot of the page.
+    const withoutCount = text => text.replace(/\s*\b[A-Z][a-z]+(?:-[a-z]+)? slides\.\s*$/, '');
+    const deck = withoutCount(inner(intro, 'p', 'deck'));
     const preview = (intro.match(/<a class="button primary" href="([^"]+)"/) || [])[1] || '';
     const access = inner((intro.match(/<aside class="source-note">[\s\S]*?<\/aside>/) || [''])[0].replace(/<p><strong>[\s\S]*?<\/strong><\/p>/, ''), 'p');
     const length = plain(inner(intro, 'strong')).replace(/\s*·\s*written and published by Astor Library/i, '');
     const cover = (hero.match(/<img\b[^>]*>/) || [''])[0];
-    const heroParagraphs = [...hero.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(match => match[1]).filter(text => plain(text) !== plain(deck));
+    const heroParagraphs = [...hero.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(match => withoutCount(match[1])).filter(text => text && plain(text) !== plain(deck));
     // The notes, without the coursework question at the end.
     const notes = [...reading.matchAll(/<article><p class="year">([\s\S]*?)<\/p>\s*<h3>([\s\S]*?)<\/h3>\s*<p>([\s\S]*?)<\/p>\s*<\/article>/g)]
       .filter(match => !/question/i.test(plain(match[1])))
@@ -308,7 +311,7 @@ function resourcePage(html) {
 
     const top = '<section class="page-intro hub-intro resource-intro"><div><h1>' + title + '</h1>' +
       (deck ? '<p class="deck">' + deck + '</p>' : '') +
-      '<p class="hub-lead">' + [length ? length + ', written and published by Astor Library.' : '', access].filter(Boolean).join(' ') + '</p>' +
+      '<p class="hub-lead">' + [length ? length + '.' : '', access].filter(Boolean).join(' ') + '</p>' +
       (preview ? '<p class="resource-open"><a class="button primary" href="' + preview + '">Open the guide</a></p>' : '') +
       '</div>' + (cover ? '<figure class="resource-cover">' + cover + '</figure>' : '') + '</section>';
 

@@ -1035,7 +1035,7 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   '<div class="search-also"><h2>Also on the site</h2><ul>' +
   '<li><a href="/passage-room/">Close readings</a><span>' + passages.length + ' famous passages with notes on the exact words. Free on the web.</span></li>' +
   '<li><a href="/explore/quotations/">Quotations</a><span>Every key line in the guides, by book, theme and technique.</span></li>' +
-  '<li><a href="/resources/">Slide guides</a><span>' + resources.length + ' illustrated guides. The first three slides of each are open; a free account opens the rest.</span></li>' +
+  '<li><a href="/resources/">Slide guides</a><span>' + resources.length + ' guides. The first three slides of each are open; a free account opens the rest.</span></li>' +
   '<li><a href="/study/">Study Editions</a><span>Printed books with the text and its study material in one volume.</span></li>' +
   '<li><a href="/authors/">Writers</a><span>' + authors.length + ' lives, with every Astor edition by each.</span></li>' +
   '<li><a href="/subjects/">Subjects</a><span>Gothic, tragedy, detective fiction, satire and eight more.</span></li>' +
