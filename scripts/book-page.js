@@ -426,7 +426,7 @@ function restructureBookPage(html, ctx) {
   // book, each with a line saying what it is.
   const linkLine = guideSlug
     ? '<ul class="book-study">' +
-      '<li><a href="/guides/' + escapeHtml(guideSlug) + '/">Study guide</a><span>What happens, the characters, the themes and the key quotations. Free on the web, no account.</span></li>' +
+      '<li><a href="/guides/' + escapeHtml(guideSlug) + '/">Study guide</a><span>What happens, the characters, the themes and the key quotations.</span></li>' +
       '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a><span>Ten questions on the book, then quizzes and flashcards on its key lines.</span></li>' +
       '</ul>'
     : '';

@@ -112,7 +112,7 @@ function passageRoutes(html, context) {
       if (scene && scene.id) {
         items.push(item(guideHref(book.slug, 'what-happens') + '#' + scene.id, 'What happens in ' + escapeHtml(scene.label), escapeHtml(scene.scene.summary || '')));
       }
-      items.push(item(guideHref(book.slug), 'Study guide', 'What happens, the characters, the themes and the key quotations. Free on the web, no account.'));
+      items.push(item(guideHref(book.slug), 'Study guide', 'What happens, the characters, the themes and the key quotations.'));
       items.push(item('/play/?book=' + book.slug, 'Revise', 'Ten questions on the book, then quizzes and flashcards on its key lines.'));
     }
 
