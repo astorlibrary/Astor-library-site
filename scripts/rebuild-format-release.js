@@ -140,7 +140,7 @@ function formatPanel(book) {
   const headingId = `edition-formats-${book.slug}`;
   return `${formatStart}
 <section class="edition-format-panel" aria-labelledby="${headingId}">
-  <div class="edition-format-intro"><p class="kicker">Available formats</p><h2 id="${headingId}">Paperback and hardback.</h2><p>Both formats are listed below, each with its own cover and shop link.</p></div>
+  <div class="edition-format-intro"><p class="kicker">Available formats</p><h2 id="${headingId}">Paperback and hardback.</h2></div>
   <div class="edition-format-grid">
     <article class="edition-format-card is-paperback" id="paperback-edition"><a class="edition-format-cover" href="${escapeHtml(book.paperbackPurchaseUrl)}" aria-label="View the paperback edition of ${title}"><img src="${assetPath(book.paperbackImage)}" alt="Astor Library ${title} paperback cover" loading="lazy"></a><div class="edition-format-copy"><p class="edition-format-label">Paperback edition</p><h3><em>${title}</em></h3><p>The Astor paperback, with everything described on this page.</p><a class="button primary" href="${escapeHtml(book.paperbackPurchaseUrl)}">Buy / view the paperback edition</a></div></article>
     <article class="edition-format-card is-hardback" id="hardback-edition"><a class="edition-format-cover" href="${escapeHtml(book.purchaseUrl)}" aria-label="View the hardback edition of ${title}"><img src="${assetPath(book.image)}" alt="Astor Library ${title} hardback cover" loading="lazy"></a><div class="edition-format-copy"><p class="edition-format-label">Hardback edition</p><h3><em>${title}</em></h3><p>${escapeHtml(book.editorial)}</p><a class="button secondary" href="${escapeHtml(book.purchaseUrl)}">Buy / view the hardback edition</a></div></article>
@@ -237,7 +237,6 @@ function hardbackPage(hardbacks) {
 <body>${header()}
 <main id="main-content" class="page-wrap hardback-page">
   <section class="hardback-hero"><div class="hardback-hero-copy"><p class="kicker">Books to keep and give</p><h1>Hardback editions.</h1><p class="deck">${hardbacks.length} Astor books are also published in hardback. The covers on this page are the hardback covers.</p><div class="button-row"><a class="button primary" href="#hardback-shelf">Browse the hardback shelf</a><a class="button secondary" href="/library/">All Astor books</a></div></div><nav class="hardback-hero-covers" aria-label="Highlighted hardback editions">${heroCovers}</nav></section>
-  <section class="hardback-editorial-note" aria-label="About Astor hardback editions"><p>Each cover opens the book&rsquo;s own page, where the hardback and the paperback sit side by side with a buying link for each. The shelves follow the Astor collections.</p></section>
   ${sections}
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="/library/">Browse all books</a><a href="/explore/">Search Astor Library <span aria-hidden="true">&rarr;</span></a></nav>
 </main>

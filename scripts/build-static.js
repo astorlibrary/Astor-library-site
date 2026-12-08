@@ -844,10 +844,7 @@ function addEditorialCredit(html, source) {
   // A short catalogue page that has not yet been written up lists no sources
   // to check its claims against, so it says only where its copy came from.
   const conciseEdition = book && conciseCatalogue.find(edition => edition.href === book.href);
-  const octoberEdition = book && octoberCatalogue.find(edition => edition.href === book.href);
-  const copy = octoberEdition
-    ? 'Edition description and paperback details checked against the Amazon listing.'
-    : conciseEdition && !(conciseEdition.sources || []).length
+  const copy = conciseEdition && !(conciseEdition.sources || []).length
     ? 'Edition contents and description supplied by Astor Library.'
     : book
     ? 'Dates, publication details and historical claims are checked against the sources listed on this page.'
@@ -1287,9 +1284,7 @@ function buildBookPage(html, source) {
     guideSlug: record ? record.slug : null,
     passages,
     seasons: seasonLinks,
-    creditNote: octoberCatalogue.some(edition => edition.href === book.href)
-      ? 'The edition description and paperback details are checked against the Amazon listing, and the publication history against the sources listed on this page.'
-      : ''
+    creditNote: ''
   });
   if (!html.includes('href="/assets/seasons.css"')) html = html.replace('</head>', '<link rel="stylesheet" href="/assets/seasons.css"></head>');
   return html;

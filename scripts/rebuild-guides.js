@@ -673,7 +673,6 @@ function guidesHome(books, discovery) {
   <header class="guides-intro">
     <h1>Study guides</h1>
     <p>Guides to <span data-astor-count="guides">${books.length}</span> books in the Astor catalogue, free to read here with no account. Each one covers what happens, the characters, the themes, key quotations, form and language, and the book’s historical context. Every quotation has been checked against a named text of the book.</p>
-    <p class="guides-kinds">Two other things on the site have “guide” or “study” in their names. The <a href="/study/">Study Editions</a> are printed books. The <a href="/resources/">slide guides</a> are illustrated slides, which ask for a free account after their first three.</p>
     <form class="guides-find" action="/explore/" role="search" data-guides-find>
       <label for="guides-find-input">Find a guide</label>
       <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer: Jekyll, Austen, Lear">

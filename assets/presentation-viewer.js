@@ -333,6 +333,11 @@ export class AstorPresentationViewer extends HTMLElement {
       this.#objectUrl = objectUrl;
       image.src = objectUrl;
       image.hidden = false;
+      // Some slides are taller than 16:9; shape the frame to the slide so
+      // the whole image is shown rather than cropped at the bottom.
+      if (probe.naturalWidth && probe.naturalHeight) {
+        this.querySelector('[data-stage]')?.style.setProperty('--slide-ratio', String(probe.naturalWidth / probe.naturalHeight));
+      }
       image.alt = `${this._presentation.title}, slide ${number} of ${this._presentation.slideCount}`;
       this.#slide = number;
       this.#hasLoadedSlide = true;
