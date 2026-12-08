@@ -675,7 +675,7 @@ function guidesHome(books, discovery) {
     <p>Guides to <span data-astor-count="guides">${books.length}</span> books in the Astor catalogue, free to read here with no account. Each one covers what happens, the characters, the themes, key quotations, form and language, and the book’s historical context. Every quotation has been checked against a named text of the book.</p>
     <form class="guides-find" action="/explore/" role="search" data-guides-find>
       <label for="guides-find-input">Find a guide</label>
-      <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer: Jekyll, Austen, Lear">
+      <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
       <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
     </form>
   </header>

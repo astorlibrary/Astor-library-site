@@ -1022,7 +1022,7 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   '<header class="search-head"><h1>Search</h1>' +
   '<form class="search-form" role="search" action="/explore/" method="get">' +
   '<label for="explore-search">A title, a writer, a character, or a few words of a line</label>' +
-  '<div class="search-form-row"><input id="explore-search" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Macbeth quotes, Scrooge, Out, damned spot">' +
+  '<div class="search-form-row"><input id="explore-search" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Macbeth, Scrooge">' +
   '<button type="submit">Search</button></div></form>' +
   '<p class="search-count" id="explore-count" role="status"></p></header>' +
   '<div class="search-results" id="explore-results" hidden></div>' +
