@@ -652,7 +652,7 @@ module.exports.push(
     ],
     introduction: { heading: 'The institutions around a child.', paragraphs: [
       'Most of these children live under someone else’s rules. Tom Sawyer is brought up by his Aunt Polly and dodges school, Sunday school and chores; the railway children lose their comfortable London home when their father is taken away, and make a new life in the country on very little money; Anne Shirley arrives at Green Gables by mistake, because the Cuthberts had asked for a boy; Alice spends Wonderland trying to remember her lessons.',
-      'Two of the books are told by the child. Huck tells his story in his own voice soon after the events; Pip looks back on his childhood as a grown man. The others are told about children by narrators who know more than the children do. Not all were written for children: Great Expectations and Huckleberry Finn were written for adults, The Railway Children and Anne of Green Gables for younger readers, though adults have always read them too.'
+      'Two of the books are told in the first person. Huck tells his story in his own voice soon after the events; Pip looks back on his childhood as a grown man. The others are told about children by narrators who know more than the children do. Not all were written for children: Great Expectations and Huckleberry Finn were written for adults, The Railway Children and Anne of Green Gables for younger readers, though adults have always read them too.'
     ] },
     methods: [
       { label: 'Household', title: 'Who is in charge', copy: 'Note who pays for the child’s food and clothes, who punishes and who protects. The answer is rarely a parent: Aunt Polly, the Cuthberts, Mrs Joe and the Widow Douglas all bring up someone else’s child.' },
