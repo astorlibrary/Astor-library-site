@@ -366,7 +366,7 @@ for (const tool of [
   ['Tool', 'Close readings', '/passage-room/', 'Famous passages with notes on the exact words', 'close readings passages passage room annotated'],
   ['Tool', 'Quotations across the library', '/explore/quotations/', 'Every key line, by book, theme and technique', 'quotations quotes explorer filter'],
   ['Tool', 'Today’s five questions', '/today/', 'Five questions a day on books, plays and poems', 'daily puzzle today quiz five questions'],
-  ['Tool', 'Slide guides', '/resources/', 'Illustrated guides; a free account opens each one after its first three slides', 'slides illustrated guides free resources presentations'],
+  ['Tool', 'Slide guides', '/resources/', 'Illustrated slides; a free account opens each guide after its first three', 'slides illustrated guides free resources presentations'],
   ['Tool', 'Study Editions', '/study/', 'Printed books with the text and study material together', 'study editions printed print'],
   ['Tool', 'My library', '/my-library/', 'Saved books, reading progress, scores and kept quotations', 'my library saved progress commonplace'],
   ['Tool', 'Literary terms', '/explore/techniques/', 'What each term means, with a line from a book using it', 'technique glossary terms devices'],

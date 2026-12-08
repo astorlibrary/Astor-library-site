@@ -309,7 +309,7 @@
       viewerUrl: localHref(item.viewerUrl || item.externalUrl, viewerFallback),
       image: localHref(item.image, '/assets/astor-header-mark.png'),
       imageIsFallback: !item.image,
-      type: String(item.typeLabel || item.type || 'Illustrated guide')
+      type: String(item.typeLabel || item.type || 'Slide guide')
     };
   }
 
@@ -392,7 +392,7 @@
       viewerUrl: viewerHref(id),
       image: '/assets/astor-header-mark.png',
       imageIsFallback: true,
-      type: 'Illustrated guide'
+      type: 'Slide guide'
     };
   }
 
@@ -714,7 +714,7 @@
       const introTitle = document.querySelector('[data-account-intro-title]');
       const introCopy = document.querySelector('[data-account-intro-copy]');
       if (introKicker) introKicker.textContent = 'Account';
-      if (introTitle) introTitle.textContent = 'Your illustrated guides';
+      if (introTitle) introTitle.textContent = 'Your slide guides';
       if (introCopy) introCopy.textContent = 'Carry on with a guide from where you stopped, or open one you saved. Your settings are at the end of the page.';
       setupResourceLibrary(shell);
       setupDeleteAccount(shell);
