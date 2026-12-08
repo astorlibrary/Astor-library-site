@@ -44,7 +44,7 @@ function subjectPage(subject) {
     return '<div><b>' + escapeHtml(fact.value) + '</b><span>' + escapeHtml(fact.label) + '</span></div>';
   }).join('');
   const methods = subject.methods.map(function (method, index) {
-    return '<article><span>0' + (index + 1) + ' · ' + escapeHtml(method.label) + '</span><h3>' + escapeHtml(method.title) + '</h3><p>' + escapeHtml(method.copy) + '</p></article>';
+    return '<article><span>' + String(index + 1).padStart(2, '0') + ' · ' + escapeHtml(method.label) + '</span><h3>' + escapeHtml(method.title) + '</h3><p>' + escapeHtml(method.copy) + '</p></article>';
   }).join('');
   const books = subject.books.map(function (book) {
     return '<article class="subject-book"><a href="' + escapeHtml(book.href) + '"><img src="' + escapeHtml(book.image) + '" alt="' + escapeHtml(book.title + ' Astor Library cover') + '" loading="lazy"><div><p>' + escapeHtml(book.year) + '</p><h3>' + escapeHtml(book.title) + '</h3><small>' + escapeHtml(book.author) + '</small><span>' + escapeHtml(book.copy) + '</span><b>Open the reading page <span aria-hidden="true">&rarr;</span></b></div></a></article>';
@@ -79,7 +79,7 @@ function subjectPage(subject) {
 
 function subjectIndex() {
   const cards = subjects.map(function (subject, index) {
-    return '<article class="subject-directory-card"><a href="/subjects/' + escapeHtml(subject.slug) + '/">' + coverFan(subject.books, 'Books in ' + subject.title, 'subject-index-covers') + '<div><p class="kicker">0' + (index + 1) + ' · ' + subject.books.length + ' books</p><h2>' + escapeHtml(subject.title) + '</h2><p>' + escapeHtml(subject.description) + '</p><span class="home-text-link">Open the subject guide <span aria-hidden="true">&rarr;</span></span></div></a></article>';
+    return '<article class="subject-directory-card"><a href="/subjects/' + escapeHtml(subject.slug) + '/">' + coverFan(subject.books, 'Books in ' + subject.title, 'subject-index-covers') + '<div><p class="kicker">' + String(index + 1).padStart(2, '0') + ' · ' + subject.books.length + ' books</p><h2>' + escapeHtml(subject.title) + '</h2><p>' + escapeHtml(subject.description) + '</p><span class="home-text-link">Open the subject guide <span aria-hidden="true">&rarr;</span></span></div></a></article>';
   }).join('');
 
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
