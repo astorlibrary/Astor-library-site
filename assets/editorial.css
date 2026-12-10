@@ -3201,31 +3201,31 @@ main.explore-page .explore-card > a:hover h2 {
   color: var(--text, var(--ed-ink));
 }
 
-.editorial-intro {
+.study-index .editorial-intro {
   max-width: var(--ed-measure);
   padding-bottom: 36px;
   border-bottom: 1px solid var(--line, var(--ed-rule));
 }
 
-.editorial-intro h1 {
+.study-index .editorial-intro h1 {
   margin: 0;
   font: 400 clamp(44px, 6vw, 72px)/1.02 var(--serif);
   letter-spacing: -0.01em;
 }
 
-.editorial-intro p {
+.study-index .editorial-intro p {
   margin: 18px 0 0;
   color: var(--text-soft, var(--ed-soft));
   font: 400 18px/1.6 var(--serif);
 }
 
-.editorial-intro .editorial-lede {
+.study-index .editorial-intro .editorial-lede {
   margin-top: 24px;
   font-size: 21px;
   line-height: 1.55;
 }
 
-.editorial-intro a,
+.study-index .editorial-intro a,
 .study-shelf-note a {
   color: var(--wine-text, var(--ed-wine));
   text-underline-offset: 3px;

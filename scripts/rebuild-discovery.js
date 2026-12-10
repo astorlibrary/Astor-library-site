@@ -238,7 +238,7 @@ for (const author of authorProfileData) {
   const profileHtml = fs.readFileSync(profileFile, 'utf8');
   const updatedProfileHtml = profileHtml.replace(
     /(<div class="author-profile-heading">[\s\S]*?<p class="deck">)[\s\S]*?(<\/p>)/,
-    '$1' + escapeHtml(author.description) + '$2'
+    '$1' + authorProfileData.descriptionHtml(author.description, escapeHtml) + '$2'
   );
   fs.writeFileSync(profileFile, updatedProfileHtml);
 }
@@ -1073,7 +1073,7 @@ function authorCoverStack(author) {
 }
 
 const featuredAuthorCards = featuredAuthors.map(function (author) {
-  return '<article class="featured-author-card"><a href="' + escapeHtml(author.href) + '">' + authorCoverStack(author) + '<div><p class="kicker">' + author.bookCount + (author.bookCount === 1 ? ' book' : ' books') + ' in the library</p><h2>' + escapeHtml(author.title) + '</h2><p>' + escapeHtml(author.description) + '</p><span class="home-text-link">Read the writer page <span aria-hidden="true">&rarr;</span></span></div></a></article>';
+  return '<article class="featured-author-card"><a href="' + escapeHtml(author.href) + '">' + authorCoverStack(author) + '<div><p class="kicker">' + author.bookCount + (author.bookCount === 1 ? ' book' : ' books') + ' in the library</p><h2>' + escapeHtml(author.title) + '</h2><p>' + authorProfileData.descriptionHtml(author.description, escapeHtml) + '</p><span class="home-text-link">Read the writer page <span aria-hidden="true">&rarr;</span></span></div></a></article>';
 }).join('');
 
 const authorDirectoryCards = authors.map(function (author) {

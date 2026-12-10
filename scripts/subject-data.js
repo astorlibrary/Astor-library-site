@@ -4,7 +4,7 @@ module.exports = [
     title: 'Gothic literature',
     navTitle: 'Gothic',
     kicker: 'Fear, knowledge and the hidden life',
-    description: 'Eighteen books, from Frankenstein and Dracula to M. R. James and Algernon Blackwood, with a short history of the Gothic since The Castle of Otranto and the terms used to discuss it.',
+    description: 'Eighteen books, from Shelley’s Frankenstein and Stoker’s Dracula to M. R. James and Algernon Blackwood, with a short history of the Gothic since The Castle of Otranto and the terms used to discuss it.',
     search: 'Gothic literature Gothic novel horror supernatural uncanny double monstrosity science modernity secrecy transgression vampire ghost castle Victorian ghost stories Sleepy Hollow Yellow Wallpaper',
     facts: [
       { value: '1764', label: 'The Castle of Otranto gives the Gothic novel an early name and model' },
@@ -389,7 +389,7 @@ module.exports = [
       heading: 'A made-up world can make ordinary language look newly strange.',
       paragraphs: [
         'Satire rarely announces a safe position outside the foolish world it describes. It imitates a travel report, proposal, scientific debate or public slogan until the borrowed form begins to expose itself. The reader has to judge what is said, and also the voice, scale and assumptions that make it sound reasonable.',
-        'The books here are of different kinds. Utopia is a dialogue and imagined commonwealth; The Prince is political analysis, not fiction or a simple handbook of wickedness; Gulliver’s Travels is a satirical voyage; The Man Who Was Thursday is a philosophical nightmare wearing the clothes of a chase; Animal Farm is a political fable and allegory. They share methods without being the same kind of book.'
+        'The books here are of different kinds. More’s Utopia is a dialogue and imagined commonwealth; Machiavelli’s The Prince is political analysis, not fiction or a simple handbook of wickedness; Swift’s Gulliver’s Travels is a satirical voyage; Chesterton’s The Man Who Was Thursday is a philosophical nightmare wearing the clothes of a chase; Orwell’s Animal Farm is a political fable and allegory. They share methods without being the same kind of book.'
       ]
     },
     methods: [

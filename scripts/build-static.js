@@ -1475,6 +1475,113 @@ function curlApostrophes(html) {
     text ? text.replace(/(\p{L})(?:'|&#39;|&#x27;)(?=\p{L})/gu, '$1’') : match);
 }
 
+// Titles that can only mean the book: none is also the name of a character,
+// a place or an object in its own story, so wherever one appears in running
+// prose it is set in italics. Quotations, headings, links, labels and anything
+// already styled keep the styling they were written with.
+const PROSE_TITLES = [
+  'A Christmas Carol', 'A Connecticut Yankee in King Arthur’s Court', 'A Doll’s House',
+  'A Midsummer Night’s Dream', 'A Room of One’s Own', 'A Study in Scarlet', 'A Yorkshire Tragedy',
+  'Adventures of Huckleberry Finn', 'Alice’s Adventures in Wonderland', 'All’s Well That Ends Well',
+  'American Christmas Stories', 'American Ghost Stories', 'An Essay on Criticism', 'As You Like It',
+  'Common Sense', 'Frankenstein; or, The Modern Prometheus', 'Great Expectations', 'Gulliver’s Travels',
+  'Heart of Darkness', 'Home to Harlem', 'Love’s Labour’s Lost', 'Lyrical Ballads', 'Measure for Measure',
+  'Moby-Dick', 'Much Ado About Nothing', 'Narrative of the Life of Frederick Douglass',
+  'Notes from Underground', 'Pamela; or, Virtue Rewarded', 'Paradise Lost', 'Pride and Prejudice',
+  'Sense and Sensibility', 'Seven Pillars of Wisdom', 'Sleepy Hollow and Other American Halloween Stories',
+  'Songs of Innocence and of Experience', 'Strange Case of Dr Jekyll and Mr Hyde',
+  'The Adventures of Sherlock Holmes', 'The Adventures of Tom Sawyer', 'The Aeneid', 'The American Crisis',
+  'The Call of the Wild', 'The Castle of Otranto', 'The Comedy of Errors', 'The Death of Ivan Ilyich',
+  'The Diary of a Nobody', 'The Giant Wistaria', 'The Great Gatsby', 'The Haunted Man and the Ghost’s Bargain',
+  'The Iliad', 'The Importance of Being Earnest', 'The Man Who Was Thursday', 'The Merry Wives of Windsor',
+  'The Metamorphosis', 'The Odyssey', 'The Picture of Dorian Gray', 'The Railway Children',
+  'The Rape of Lucrece', 'The Rape of the Lock', 'The Red Badge of Courage', 'The Rime of the Ancient Mariner',
+  'The Scarlet Letter', 'The Sign of Four', 'The Sorrows of Young Werther', 'The Taming of the Shrew',
+  'The Tragedy of Pudd’nhead Wilson', 'The Turn of the Screw', 'The Two Gentlemen of Verona',
+  'The War of the Worlds', 'The Wind in the Willows', 'The Winter’s Tale', 'The Woman in White',
+  'The Yellow Wall-Paper', 'Three Men in a Boat', 'To the Lighthouse', 'Uncle Tom’s Cabin',
+  'Victorian Ghost Stories', 'Iliad', 'Odyssey', 'Aeneid', 'Lady Audley’s Secret', 'The Tempest',
+  'The Chimes', 'The Cricket on the Hearth', 'The Haunted Man', 'The Battle of Life', 'The Awakening',
+  'White Nights', 'White Nights and Other Stories', 'The Heart of Darkness', 'A Victorian Christmas',
+  'A Victorian Bonfire Night', 'Problems of Dostoevsky’s Poetics'
+];
+// After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
+// these can only be the work, though elsewhere they also name a place or thing.
+const POSSESSIVE_TITLES = [
+  'Animal Farm', 'Dubliners', 'Pygmalion', 'The Moonstone', 'The Prince', 'Utopia', 'Wuthering Heights',
+  'The Willows', 'The Wendigo', 'Tess of the d’Urbervilles', 'Anne of Green Gables', 'Robinson Crusoe',
+  'Mrs Dalloway', 'Doctor Faustus', 'The Duchess of Malfi', 'Duchess of Malfi', 'The Merchant of Venice',
+  'The Blue Castle', 'The Hound of the Baskervilles', 'Middlemarch', 'Oroonoko', 'Pamela', 'Frankenstein',
+  'Jane Eyre', 'Jekyll and Hyde', 'Dracula', 'The Tower', 'White Nights', 'The Brothers Karamazov',
+  'The Overcoat', 'Ethan Frome', 'Chronicles', 'Poetics'
+];
+// In a run of titles ("The Woman in White and The Moonstone") a name that
+// sits next to an italic title is a title too.
+const LISTED_TITLES = POSSESSIVE_TITLES.concat([
+  'Alice', 'Tom Sawyer', 'Huckleberry Finn', 'Hamlet', 'Macbeth', 'Othello', 'King Lear', 'Julius Caesar',
+  'Coriolanus', 'Cymbeline', 'Richard II', 'Richard III', 'Henry V', 'White Fang', 'Carmilla', 'Twelfth Night',
+  'Romeo and Juliet', 'Antony and Cleopatra', 'Titus Andronicus', 'Wuthering Heights', 'The Moonstone'
+]);
+const titleAlternation = titles => titles.slice().sort((a, b) => b.length - a.length)
+  .map(title => title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)'))
+  .join('|');
+const titleEnd = '(?![\\p{L}\\p{N}”"])(?!&rdquo;)(?!(?:’|&rsquo;|&#8217;)(?!s\\b))';
+const proseTitlePattern = new RegExp(
+  '(?<![\\p{L}\\p{N}‘“"\'])(?<!&lsquo;)(?<!&ldquo;)(?<!\\bsigned )(?<!\\bsigned his papers )(' + titleAlternation(PROSE_TITLES) + ')' + titleEnd +
+  '|(?<=\\b\\p{Lu}[\\p{L}.-]+(?:’|&rsquo;)s? )(' + titleAlternation(POSSESSIVE_TITLES) + ')' + titleEnd, 'gu');
+// Two titles that are also names for something else: Twelfth Night the
+// feast ("Twelfth Night celebrations", "· Twelfth Night" in a list of customs)
+// and Dickens at Christmas the subject ("an essay on Dickens at Christmas").
+const occasionTitlePattern = /(?<!· )(?<![\p{L}\p{N}‘“"'])(?<!\b(?:on|at|of|for|until|before|after) )(Twelfth Night|Dickens at Christmas)(?! (?:celebrations|cake|cakes|customs|party|parties|revels|games|feast|festivities|Eve))(?![\p{L}\p{N}”"])(?!(?:’|&rsquo;)(?!s\b))/gu;
+const listJoin = '(?:,| and| or| to|, and|, or)';
+const listedTitlePattern = new RegExp(
+  '(?<=</em>' + listJoin + ' )(' + titleAlternation(LISTED_TITLES) + ')' + titleEnd +
+  '|(?<![\\p{L}\\p{N}‘“"\'>])(' + titleAlternation(LISTED_TITLES) + ')(?=' + listJoin + ' <em>)', 'gu');
+const PROSE_BLOCKS = new Set(['p', 'li', 'dd', 'td', 'figcaption']);
+const PROSE_SKIP_ANYWHERE = new Set(['nav', 'header', 'footer', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'select', 'button', 'label', 'summary', 'title']);
+const PROSE_SKIP_INSIDE = new Set(['a', 'em', 'i', 'cite', 'strong', 'b', 'q', 'code', 'small', 'time', 'abbr', 'mark', 'sup', 'option']);
+const VOID_ELEMENTS = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
+const titleReport = process.env.ASTOR_TITLE_REPORT ? [] : null;
+
+function italiciseProseTitles(html, source) {
+  if (pageHref(source) === '/seasons/halloween/') return html;
+  const start = html.search(/<main\b/i);
+  const end = html.lastIndexOf('</main>');
+  if (start < 0 || end < start) return html;
+  const stack = [];
+  const body = html.slice(start, end).replace(/<!--[\s\S]*?-->|<(script|style|svg|textarea|pre)\b[\s\S]*?<\/\1>|<(\/?)([a-zA-Z][\w-]*)\b[^>]*>|[^<]+/g, (token, rawElement, closing, name) => {
+    if (rawElement || token.startsWith('<!--')) return token;
+    if (name) {
+      const tag = name.toLowerCase();
+      if (closing) {
+        const at = stack.lastIndexOf(tag);
+        if (at >= 0) stack.length = at;
+      } else if (!VOID_ELEMENTS.has(tag) && !token.endsWith('/>')) {
+        stack.push(tag);
+      }
+      return token;
+    }
+    let block = -1;
+    for (let index = stack.length - 1; index >= 0; index -= 1) {
+      if (PROSE_BLOCKS.has(stack[index])) { block = index; break; }
+    }
+    if (block < 0 || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || stack.slice(block + 1).some(tag => PROSE_SKIP_INSIDE.has(tag))) return token;
+    const mark = (title, offset, text) => {
+      if (titleReport) titleReport.push(pageHref(source) + '\t' + text.slice(Math.max(0, offset - 50), offset).replace(/\s+/g, ' ') + '[' + title + ']' + text.slice(offset + title.length, offset + title.length + 30).replace(/\s+/g, ' '));
+      return '<em>' + title + '</em>';
+    };
+    let result = token.replace(proseTitlePattern, (title, _plain, _possessive, offset, text) => mark(title, offset, text));
+    result = result.replace(occasionTitlePattern, (title, _name, offset, text) => mark(title, offset, text));
+    for (let round = 0; round < 4 && result.includes('<em>'); round += 1) {
+      const next = result.replace(listedTitlePattern, (title, _after, _before, offset, text) => mark(title, offset, text));
+      if (next === result) break;
+      result = next;
+    }
+    return result;
+  });
+  return html.slice(0, start) + body + html.slice(end);
+}
+
 function prepareHtml(html, source) {
   html = currentSeasonHero(html, source);
   html = currentHomeFeature(html, source);
@@ -1538,6 +1645,7 @@ function prepareHtml(html, source) {
     return useBookThumbnail(tag, source, wrapper);
   });
   html = curlApostrophes(html);
+  html = italiciseProseTitles(html, source);
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
   return versionAssets(html);
@@ -1681,6 +1789,7 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
   }).join('\n') +
   '\n</urlset>\n';
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
+if (titleReport) fs.writeFileSync(process.env.ASTOR_TITLE_REPORT, titleReport.join('\n') + '\n');
 
 fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting headers.
 /*
