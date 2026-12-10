@@ -63,7 +63,7 @@ const books = [
     ],
     overview: [
       'Victorian Ghost Stories follows the supernatural across the second half of the nineteenth century. Haunted rooms, uncanny journeys and disturbed domestic spaces are placed beside the historical conditions in which Victorian readers encountered them.',
-      'The eight complete stories are The Old Nurse’s Story, The Haunted and the Haunters, The Cold Embrace, The Phantom Coach, The Signal-Man, The Open Door, Man-Size in Marble and The Judge’s House.',
+      'The eight complete stories are ‘The Old Nurse’s Story’, ‘The Haunted and the Haunters’, ‘The Cold Embrace’, ‘The Phantom Coach’, ‘The Signal-Man’, ‘The Open Door’, ‘Man-Size in Marble’ and ‘The Judge’s House’.',
       'Four complete poems extend the collection beyond short fiction. Together, the poetry and prose show how apparitions, warnings, haunted houses, railway danger and the return of the dead moved between literary forms.',
       'A chronology and documentary material on spiritualism and psychical research place the stories beside changing efforts to investigate, report and explain supernatural experience.'
     ],
@@ -821,8 +821,8 @@ const remainingBooks = [
     ],
     overview: [
       'The Doves’ Nest and Other Stories appeared shortly after Katherine Mansfield’s death in 1923, bringing completed stories together with work she left unfinished.',
-      'This edition contains all six completed stories from the original collection: The Doll’s House, Honeymoon, A Cup of Tea, Taking the Veil, The Fly and The Canary.',
-      'It also includes four significant unfinished pieces: A Married Man’s Story, The Doves’ Nest, Six Years After and Weak Heart. The edition says which pieces are unfinished.',
+      'This edition contains all six completed stories from the original collection: ‘The Doll’s House’, ‘Honeymoon’, ‘A Cup of Tea’, ‘Taking the Veil’, ‘The Fly’ and ‘The Canary’.',
+      'It also includes four significant unfinished pieces: ‘A Married Man’s Story’, ‘The Doves’ Nest’, ‘Six Years After’ and ‘Weak Heart’. The edition says which pieces are unfinished.',
       'The selection moves between New Zealand childhood, European domestic life, marriage, class, bereavement and illness, with context on Mansfield’s final years and John Middleton Murry’s assembly of the posthumous book.'
     ],
     editorial: [
