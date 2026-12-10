@@ -202,3 +202,27 @@ module.exports.contributorNotes = {
 module.exports.authorNamesForBook = function authorNamesForBook(book) {
   return module.exports.bookContributors[book.href] || [book.author || book.authorText];
 };
+
+// Book titles named in the descriptions above. Where a description is shown
+// as page text they are set in italics; meta descriptions stay plain text.
+const descriptionTitles = [
+  'A Study in Scarlet', 'Dracula', 'Tamburlaine', 'Doctor Faustus', 'Narrative', 'Animal Farm',
+  'The War of the Worlds', 'Uncle Tom’s Cabin', 'Moby-Dick', 'Sense and Sensibility',
+  'Pride and Prejudice', 'Paradise Lost', 'The Duchess of Malfi', 'Frankenstein',
+  'The Scarlet Letter', 'The Picture of Dorian Gray', 'The Importance of Being Earnest',
+  'Strange Case of Dr Jekyll and Mr Hyde', 'Tess of the d’Urbervilles', 'The Turn of the Screw',
+  'A Doll’s House', 'Anne of Green Gables', 'The Blue Castle', 'The Rime of the Ancient Mariner',
+  'Lyrical Ballads', 'Seven Pillars of Wisdom', 'The Awakening', 'The Diary of a Nobody',
+  'The Call of the Wild', 'White Fang', 'The Woman in White', 'The Moonstone',
+  'The Red Badge of Courage', 'The Railway Children', 'The Willows', 'The Wendigo',
+  'Three Men in a Boat', 'Carmilla', 'Common Sense', 'The Death of Ivan Ilyich', 'War and Peace',
+  'Anna Karenina', 'Mapp and Lucia', 'Heart of Darkness', 'An Essay on Criticism',
+  'The Rape of the Lock', 'Songs of Innocence and of Experience'
+];
+const descriptionTitlePattern = new RegExp('(?<![\\w’])(' + descriptionTitles
+  .sort((a, b) => b.length - a.length)
+  .map(title => title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+  .join('|') + ')(?![\\w’])', 'g');
+module.exports.descriptionHtml = function descriptionHtml(description, escapeHtml) {
+  return escapeHtml(description).replace(descriptionTitlePattern, '<em>$1</em>');
+};

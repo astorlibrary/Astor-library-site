@@ -39,9 +39,27 @@ function coverFan(books, label, className) {
   return '<div class="' + (className || 'subject-cover-fan') + '" aria-label="' + escapeHtml(label) + '">' + images + '</div>';
 }
 
+// A date in the timeline marks a book, so the title of any of this guide's own
+// books is set in italic there ("1516 · Utopia gives an imagined island …"),
+// under its usual short name too ("Pamela", "Huckleberry Finn"). A play that
+// opens a range of plays ("Henry VI–Richard III") is set to match.
+function factLabelHtml(label, books) {
+  let html = escapeHtml(label);
+  const titles = new Set();
+  books.forEach(function (book) {
+    titles.add(book.title);
+    titles.add(book.title.split(';')[0].trim());
+    titles.add(book.title.replace(/^Adventures of /, ''));
+  });
+  const alternatives = [...titles].map(escapeHtml).sort((a, b) => b.length - a.length)
+    .map(title => title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  html = html.replace(new RegExp('(?<![\\p{L}>])(?:' + alternatives.join('|') + ')(?![\\p{L}<])', 'gu'), '<em>$&</em>');
+  return html.replace(/(?<![\p{L}>])((?:Henry|Richard|Edward) [IVX]+)(?=–<em>)/gu, '<em>$1</em>');
+}
+
 function subjectPage(subject) {
   const facts = subject.facts.map(function (fact) {
-    return '<div><b>' + escapeHtml(fact.value) + '</b><span>' + escapeHtml(fact.label) + '</span></div>';
+    return '<div><b>' + escapeHtml(fact.value) + '</b><span>' + factLabelHtml(fact.label, subject.books) + '</span></div>';
   }).join('');
   const methods = subject.methods.map(function (method, index) {
     return '<article><span>' + String(index + 1).padStart(2, '0') + ' · ' + escapeHtml(method.label) + '</span><h3>' + escapeHtml(method.title) + '</h3><p>' + escapeHtml(method.copy) + '</p></article>';

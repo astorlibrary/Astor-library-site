@@ -493,11 +493,25 @@ const DESCRIBE = {
   context: book => 'Dates, places and historical context for ' + shortTitle(book) + ' by ' + book.author + '.'
 };
 
+// The title of the text quoted from is set in italic: the work after "text of"
+// ("the Standard Ebooks text of Jane Eyre"), or the work a label opens with
+// ("The Brothers Karamazov, translated by …"), up to the edition details.
+const SOURCE_TITLE = /^((?:the )?(?:Project Gutenberg|Standard Ebooks|Globe\/Moby) text of )?([A-Z].*?)(?= \(|, (?:ed\.|(?:in|edited|translated|volume|Project Gutenberg|from)\b)|$)/;
+
+function sourceLabelHtml(label) {
+  return label.split('; ').map(function (part) {
+    const match = part.match(SOURCE_TITLE);
+    if (!match || /\btranslation\b/.test(match[2])) return escapeHtml(part);
+    const rest = part.slice(match[0].length).replace(/^(, from )([A-Z][^,]*)(?=, vol\.)/, '$1\u0000$2\u0001');
+    return escapeHtml(match[1] || '') + '<em>' + escapeHtml(match[2]) + '</em>' + escapeHtml(rest).replace('\u0000', '<em>').replace('\u0001', '</em>');
+  }).join('; ');
+}
+
 function sourceNote(book) {
   const label = book.sourceText?.label || '';
   if (!label) return '';
   const named = /^(Project Gutenberg|Standard Ebooks|Globe\/Moby) /.test(label) ? 'the ' + label : label;
-  return '<p class="guide-small guide-source">Quotations are from ' + escapeHtml(named) + (book.referenceStyle ? '. References give the ' + escapeHtml(book.referenceStyle) : '') + '.</p>';
+  return '<p class="guide-small guide-source">Quotations are from ' + sourceLabelHtml(named) + (book.referenceStyle ? '. References give the ' + escapeHtml(book.referenceStyle) : '') + '.</p>';
 }
 
 // "Written 1843", but not "Written Drafted 1796–97": a record's note on when
