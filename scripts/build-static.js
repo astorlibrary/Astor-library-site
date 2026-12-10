@@ -1313,7 +1313,9 @@ function addStudyEditionPage(html, source) {
   const description = (copy.contents || []).length
     ? copy.description.map(text => text.replace(/\s*It contains [^.]*\./, '')).filter(text => text.trim())
     : copy.description;
-  const paragraphs = description.map(text => '<p class="deck">' + text + '</p>').join('');
+  const paragraphs = description
+    .map(text => text.replace('Study Edition of ' + copy.title + ' ', 'Study Edition of <em>' + copy.title + '</em> '))
+    .map(text => '<p class="deck">' + text + '</p>').join('');
   const contents = (copy.contents || []).length ? '<ul class="book-edition-list">' + copy.contents.map(item => '<li>' + escapeHtml(item) + '</li>').join('') + '</ul>' : '';
   const links = [
     '<a class="book-format-buy" href="' + escapeHtml(copy.buy) + '" rel="noopener">Buy on Amazon</a>',
@@ -1503,25 +1505,127 @@ const PROSE_TITLES = [
   'Victorian Ghost Stories', 'Iliad', 'Odyssey', 'Aeneid', 'Lady Audley’s Secret', 'The Tempest',
   'The Chimes', 'The Cricket on the Hearth', 'The Haunted Man', 'The Battle of Life', 'The Awakening',
   'White Nights', 'White Nights and Other Stories', 'The Heart of Darkness', 'A Victorian Christmas',
-  'A Victorian Bonfire Night', 'Problems of Dostoevsky’s Poetics'
+  'A Victorian Bonfire Night', 'Problems of Dostoevsky’s Poetics',
+  'Tess of the d’Urbervilles', 'Anne of Green Gables', 'The Duchess of Malfi', 'The Brothers Karamazov',
+  'The Blue Castle', 'The Willows', 'The Overcoat', 'The Mantle', 'The Mantle and Other Stories', 'Poor Folk',
+  'The Doves’ Nest and Other Stories', 'The Open Boat and Other Stories', 'The Lost Valley and Other Stories',
+  'The Listener and Other Stories', 'The House on the Borderland', 'The House on the Borderland and Other Novels',
+  'The Boats of the Glen Carrig', 'The Boats of the ‘Glen Carrig’', 'The Ghost Pirates', 'In a Glass Darkly',
+  'Visible and Invisible', 'The Room in the Tower and Other Stories', 'Ghost Stories of an Antiquary',
+  'More Ghost Stories', 'A Thin Ghost and Others', 'A Warning to the Curious and Other Ghost Stories', 'Famous Modern Ghost Stories', 'Supernatural Horror in Literature',
+  'Youth: A Narrative, and Two Other Stories', 'Maggie: A Girl of the Streets', 'The Yellow Wallpaper',
+  'The Pickwick Papers', 'The Age of Innocence', 'To Kill a Mockingbird', 'Life on the Mississippi',
+  'Anna Karenina', 'Nineteen Eighty-Four', 'The Invisible Man', 'Biographia Literaria', 'Shamela',
+  'Charles I: Selected Writings', 'The London Prodigal', 'The Puritan', 'The Puritan; or, the Widow of Watling Street',
+  'The Spanish Tragedy', 'The Two Noble Kinsmen', 'Love’s Labour’s Won', 'Tamburlaine', 'The Palace of Pleasure',
+  'Histoires tragiques', 'Supposes', 'Menaechmi', 'Metamorphoses', 'Decameron', 'Troublesome Reign of King John',
+  'The First Part of the Contention', 'The True Tragedy of Richard Duke of York', 'The Tragedie of King Lear',
+  'The Tragedie of Romeo and Juliet', 'The Tragedy of Hamlet', 'Henry IV, Part 1', 'Henry IV, Part 2',
+  'Henry IV, Parts 1 and 2', 'Henry VI, Part 3', 'The Sign of the Four', 'The Sign of the Four; or, The Problem of the Sholtos',
+  'A Pure Woman Faithfully Presented', 'Lippincott’s Monthly Magazine', 'Blackwood’s Edinburgh Magazine',
+  'Pearson’s Magazine', 'The Century Magazine', 'All the Year Round', 'Household Words', 'Harper’s Weekly',
+  'The National Era', 'The Dark Blue', 'The Mercury Theatre on the Air', 'Vampyr', 'The Vampire Lovers', 'The Angel of Pain',
+  'The House by the Churchyard', 'Dublin University Magazine', 'The Phantom World', 'Basilikon Doron', 'Being and Time',
+  'Existentialism from Dostoevsky to Sartre', 'Green Hills of Africa', 'Ikiru', 'Iván Ilých and Hadji Murád',
+  'Prospero’s Books', 'Four Nights of a Dreamer', 'The Great Tradition', 'Apocalypse Now', 'Winter Notes on Summer Impressions', 'Poems on Various Subjects'
 ];
 // After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
 // these can only be the work, though elsewhere they also name a place or thing.
 const POSSESSIVE_TITLES = [
   'Animal Farm', 'Dubliners', 'Pygmalion', 'The Moonstone', 'The Prince', 'Utopia', 'Wuthering Heights',
   'The Willows', 'The Wendigo', 'Tess of the d’Urbervilles', 'Anne of Green Gables', 'Robinson Crusoe',
-  'Mrs Dalloway', 'Doctor Faustus', 'The Duchess of Malfi', 'Duchess of Malfi', 'The Merchant of Venice',
-  'The Blue Castle', 'The Hound of the Baskervilles', 'Middlemarch', 'Oroonoko', 'Pamela', 'Frankenstein',
-  'Jane Eyre', 'Jekyll and Hyde', 'Dracula', 'The Tower', 'White Nights', 'The Brothers Karamazov',
-  'The Overcoat', 'Ethan Frome', 'Chronicles', 'Poetics'
+  'Mrs Dalloway', 'Doctor Faustus', 'Duchess of Malfi', 'The Merchant of Venice',
+  'The Hound of the Baskervilles', 'Middlemarch', 'Oroonoko', 'Pamela', 'Frankenstein',
+  'Jane Eyre', 'Jekyll and Hyde', 'Dracula', 'The Tower', 'White Nights',
+  'Ethan Frome', 'Chronicles', 'Poetics', 'Pandosto', 'History of Civilization', 'Masquerade', 'Manfred', 'Dead of Night', 'Life of William Blake'
 ];
 // In a run of titles ("The Woman in White and The Moonstone") a name that
 // sits next to an italic title is a title too.
 const LISTED_TITLES = POSSESSIVE_TITLES.concat([
   'Alice', 'Tom Sawyer', 'Huckleberry Finn', 'Hamlet', 'Macbeth', 'Othello', 'King Lear', 'Julius Caesar',
   'Coriolanus', 'Cymbeline', 'Richard II', 'Richard III', 'Henry V', 'White Fang', 'Carmilla', 'Twelfth Night',
-  'Romeo and Juliet', 'Antony and Cleopatra', 'Titus Andronicus', 'Wuthering Heights', 'The Moonstone'
+  'Romeo and Juliet', 'Antony and Cleopatra', 'Titus Andronicus', 'Wuthering Heights', 'The Moonstone',
+  'Moreau', 'Troilus and Cressida', 'Pericles', 'Uncle Silas'
 ]);
+// Titles that are also the name of a character, a king or a place, set in
+// italics only where the sentence means the work. Each phrase is matched as
+// written, and the parts in braces are the titles.
+const TITLE_PHRASES = [
+  'from {King John} to {Henry VIII}, with {Macbeth} and {King Lear} for comparison',
+  'move from {King John} to {Henry VIII}', '{Macbeth} and {King Lear} sit at the edge',
+  'beside {Othello} and {Macbeth}, from Indu', '{Othello} and {Macbeth} remade in film',
+  '{Macbeth} and {Jekyll and Hyde} in one volume', '{Romeo and Juliet} and {Jekyll and Hyde} in one volume',
+  'rival {Macbeth} performances', 'a formidable rival to {Macbeth}, {Lear}, {Hamlet} and {Othello}',
+  'an earlier quarto against it as in {Hamlet} or {Othello}', 'Ophelia’s language in {Hamlet}',
+  ', {Troilus and Cressida} and {Hamlet} as plays that raise', 'puts it with {Hamlet} and the other plays',
+  '{Coriolanus} might be less interesting than {Hamlet} but was, with {Antony and Cleopatra},',
+  'In an essay mainly about {Hamlet}, Eliot named {Coriolanus} and {Antony and Cleopatra}',
+  'in a reversal of {Hamlet}', 'the theatre {Hamlet} was written for', 'Art criticism since {Hamlet} had',
+  'find each in {Hamlet} or {Titus Andronicus}',
+  'alongside {Othello} and the other so-called problem plays', 'the 1608 quarto of {King Lear}',
+  'from {Titus Andronicus} to {King Lear}', 'between {King Lear} and {Coriolanus}',
+  'the second quarto of {Romeo and Juliet}', '{Julius Caesar} opens in Rome', '{Julius Caesar} was first printed',
+  'commonly connected with {Julius Caesar}', 'close to {Henry V} and {Julius Caesar}',
+  'set between {Romeo and Juliet} and {Julius Caesar}', 'framework for {Cymbeline}', 'Nobody in {Cymbeline} is killed',
+  'dirge from {Cymbeline}', 'funeral song in {Cymbeline}', 'Composed alongside {Pericles},',
+  'The deposition staged in {Richard II}', 'run from {Richard II} to {Henry V}', 'arc from {Richard II} to {Henry V}',
+  'ahead of {Richard II}', 'the gardeners in {Richard II}', 'cut down to two, {Henry VI} and {Edward IV}, with {Richard III} to finish',
+  'the RSC’s 2022 {Henry VI} and {Richard III} productions renewed public access to the {Henry VI} / {Richard III} sequence',
+  'The early {Henry VI} plays and {Richard III} begin',
+  '{Henry VI} Parts 1–3 and {Richard III} form the earlier-written first tetralogy; {Richard II}, {Henry IV} Parts 1–2 and {Henry V} form the second',
+  'the later {Richard II}, two {Henry IV} plays and {Henry V} go back', 'the war with France in {Henry V}',
+  '{Henry V} has repeatedly been recruited', '{King John}’s pageantry', 'an adapted {Henry VI} / Wars of the Roses',
+  'printing the play as the third part of {Henry VI}', 'carried the plays from {Henry VI} through {Richard III}',
+  'All three parts of {Henry VI}, the plays', 'Both parts of {Henry IV} in one volume', 'built from both parts of {Henry IV}',
+  'as in {Henry IV Part 2}', 'the first part of {Henry IV} was printed', 'the two parts of {Henry IV} never allow',
+  'the dedication of {Venus and Adonis} (1593)', 'but {Venus and Adonis} ends with a flower and {Lucrece} with the fall',
+  'The opening of {Venus and Adonis}:', '{Edward III} was printed without', '{Edward III} belongs to that commercial world',
+  'gave to a king in {Edward III}', 'the book in which {Carmilla} appeared', 'In the Prologue to {Carmilla}',
+  'printed {Carmilla} first', 'from {Carmilla}, and Hammer Films’', 'for whom {Carmilla} was one of the sources of {Dracula}',
+  '{Carmilla} begins from the same situation', 'and {Carmilla} is collected with', 'its vampire plot from {Carmilla} and',
+  '{Carmilla} appeared twenty-five years before {Dracula}', 'Polidori’s {Vampyre}, {Varney}, {Carmilla} and {Dracula} itself',
+  'from Poe and {The Moonstone} to Sherlock Holmes, with {Dracula} and {Jekyll and Hyde} as investigations',
+  'How {Dracula} was written', 'Van Helsing gives in {Dracula}', 'rests on {Jane Eyre} alone', 'the novel’s echoes of {Jane Eyre}',
+  'Behn published {Oroonoko} in', 'publishes {Oroonoko: or, The Royal Slave}', '{Oroonoko: or, The Royal Slave} moves',
+  'the European {Pamela} afterlife', '{White Fang} first appeared in six monthly instalments in {Outing}',
+  'instalments in {Outing} from', 'The edition places {White Fang} within',
+  'Betteredge uses with {Robinson Crusoe} itself in {The Moonstone}', 'a voice built out of {Robinson Crusoe},',
+  'closes the book with {Robinson Crusoe}, as he opened it', 'his {Robinson Crusoe} at the opening of {The Moonstone}',
+  'and {Huckleberry Finn}, nine years later', '{Pudd’nhead Wilson} appeared in seven instalments',
+  'The trial in {Pudd’nhead Wilson}', 'courtroom scene in {Pudd’nhead Wilson}', 'How {Pudd’nhead Wilson} was written',
+  'The opening of {Ethan Frome}:', 'concrete concerns in {Ethan Frome} and the London novels. {Frankenstein} uses',
+  'The opening of {Mrs Dalloway}:', '{The Moonstone} ran in', 'prologue of {The Moonstone}', 'How {The Moonstone} was written',
+  'Sergeant Cuff in {The Moonstone}', '{The Wendigo} first appeared', 'publication of {The Wendigo}',
+  'every reading of {Utopia} as blueprint', 'Nothing in {Utopia} reaches the reader',
+  '1921, {Michael Robartes and the Dancer} contains', 'Everything in {Werther} is', 'We read {Werther} with no narrator',
+  'a Wall Street office in {Bartleby}', '{Animal Farm} is still in copyright',
+  'does in {Animal Farm}', '{Animal Farm} follows Soviet history', 'in the {Russian Messenger}', 'the subtitle {A Nightmare}; {Orthodoxy} followed',
+  'two months before the {War of the Worlds} broadcast', 'related 1594 quarto {A Shrew}', 'translating {ungeheueres Ungeziefer}',
+  'called {The Prince} the book of republicans', 'seventeen from {The Room in the Tower} and',
+  'William Harrison Ainsworth’s {Guy Fawkes}', 'Eliot called {The Moonstone} the first', '{The Moonstone} distributes its evidence',
+  'still call {Titus Andronicus} the best', 'rewrote it as {Titus Andronicus, or The Rape of Lavinia}',
+  '{Julius Caesar} extends the Shakespeare selection', 'close to {Romeo and Juliet}; no document',
+  'Published the same year as {Jekyll and Hyde}', 'Tourist: {Dracula} and the Anxiety', '{King Lear} exists in two versions',
+  'In {Venus and Adonis} the goddess', 'In {Venus and Adonis}, the goddess', 'witness his {Venus and Adonis} and his {Lucrece}',
+  'keep {Venus and Adonis} under his pillow', 'opens the path to {Richard III}', 'Geneva summer as {Frankenstein}',
+  'consults {Robinson Crusoe} in every crisis', 'recommends {Robinson Crusoe} as the whole', 'In {Wuthering Heights}, who owns the house',
+  '{Utopia} comes from the same circle', 'plays names {King John}', '{Timon of Athens} appears under two names',
+  'strength of {Jane Eyre}’s success', 'shaped how {Jane Eyre} was read', 'titled it {Moriae Encomium}, a pun',
+  'In {Émile}, Rousseau recommends', 'hunting; in {Lucrece} a Roman wife', 'which {Lucrece} (1594) supplied',
+  'tragedy {Appius and Virginia}', '(1863) and {Uncle Silas} (1864)'
+];
+const phraseText = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)');
+const titlePhrases = TITLE_PHRASES.map(phrase => {
+  const parts = phrase.split(/(\{[^}]+\})/).filter(Boolean);
+  return {
+    phrase,
+    titles: parts.map(part => part.startsWith('{')),
+    pattern: new RegExp('(?<![\\p{L}\\p{N}])' + parts.map(part => '(' + phraseText(part.replace(/^\{|\}$/g, '')) + ')').join('') + '(?![\\p{L}\\p{N}])', 'gu')
+  };
+});
+const usedTitlePhrases = new Set();
+// Ships' names, as in the house style for any named vessel.
+const shipPattern = /(?<=\b(?:[Tt]he|whaler) )(Pequod|Acushnet|Demeter)(?![\p{L}\p{N}])/gu;
 const titleAlternation = titles => titles.slice().sort((a, b) => b.length - a.length)
   .map(title => title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)'))
   .join('|');
@@ -1549,15 +1653,19 @@ function italiciseProseTitles(html, source) {
   const end = html.lastIndexOf('</main>');
   if (start < 0 || end < start) return html;
   const stack = [];
+  // A passage's running head names the book in plain type, as a printed
+  // page's running head does, so it is left as it is.
+  const runningHeads = [];
   const body = html.slice(start, end).replace(/<!--[\s\S]*?-->|<(script|style|svg|textarea|pre)\b[\s\S]*?<\/\1>|<(\/?)([a-zA-Z][\w-]*)\b[^>]*>|[^<]+/g, (token, rawElement, closing, name) => {
     if (rawElement || token.startsWith('<!--')) return token;
     if (name) {
       const tag = name.toLowerCase();
       if (closing) {
         const at = stack.lastIndexOf(tag);
-        if (at >= 0) stack.length = at;
+        if (at >= 0) { stack.length = at; runningHeads.length = at; }
       } else if (!VOID_ELEMENTS.has(tag) && !token.endsWith('/>')) {
         stack.push(tag);
+        runningHeads.push(/\bclass="[^"]*\bpassage-running-head\b/.test(token));
       }
       return token;
     }
@@ -1565,13 +1673,27 @@ function italiciseProseTitles(html, source) {
     for (let index = stack.length - 1; index >= 0; index -= 1) {
       if (PROSE_BLOCKS.has(stack[index])) { block = index; break; }
     }
-    if (block < 0 || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || stack.slice(block + 1).some(tag => PROSE_SKIP_INSIDE.has(tag))) return token;
+    if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || stack.slice(block + 1).some(tag => PROSE_SKIP_INSIDE.has(tag))) return token;
     const mark = (title, offset, text) => {
       if (titleReport) titleReport.push(pageHref(source) + '\t' + text.slice(Math.max(0, offset - 50), offset).replace(/\s+/g, ' ') + '[' + title + ']' + text.slice(offset + title.length, offset + title.length + 30).replace(/\s+/g, ' '));
       return '<em>' + title + '</em>';
     };
     let result = token.replace(proseTitlePattern, (title, _plain, _possessive, offset, text) => mark(title, offset, text));
     result = result.replace(occasionTitlePattern, (title, _name, offset, text) => mark(title, offset, text));
+    for (const { phrase, titles, pattern } of titlePhrases) {
+      result = result.replace(pattern, (...match) => {
+        usedTitlePhrases.add(phrase);
+        const text = match[titles.length + 2];
+        let offset = match[titles.length + 1];
+        return titles.map((isTitle, index) => {
+          const part = match[index + 1];
+          const out = isTitle ? mark(part, offset, text) : part;
+          offset += part.length;
+          return out;
+        }).join('');
+      });
+    }
+    result = result.replace(shipPattern, (ship, _name, offset, text) => mark(ship, offset, text));
     for (let round = 0; round < 4 && result.includes('<em>'); round += 1) {
       const next = result.replace(listedTitlePattern, (title, _after, _before, offset, text) => mark(title, offset, text));
       if (next === result) break;
@@ -1789,7 +1911,10 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
   }).join('\n') +
   '\n</urlset>\n';
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
-if (titleReport) fs.writeFileSync(process.env.ASTOR_TITLE_REPORT, titleReport.join('\n') + '\n');
+if (titleReport) {
+  const unused = TITLE_PHRASES.filter(phrase => !usedTitlePhrases.has(phrase)).map(phrase => 'UNUSED PHRASE\t' + phrase);
+  fs.writeFileSync(process.env.ASTOR_TITLE_REPORT, titleReport.concat(unused).join('\n') + '\n');
+}
 
 fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting headers.
 /*
