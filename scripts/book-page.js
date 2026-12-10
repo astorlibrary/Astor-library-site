@@ -434,18 +434,21 @@ function restructureBookPage(html, ctx) {
   // on its way. ASTOR_PRO below says what the place holds until then, and
   // where it should point once there is somewhere to send a reader. It
   // appears on the pages of books that have a study guide.
-  const proNote = ctx.pro === false || !guideSlug ? '' : astorProPlace(plain(titleHtml));
+  // The title as text, with entities such as &rsquo; turned back into
+  // characters, so that escaping it again does not print the entity itself.
+  const titleText = decodeBasic(plain(titleHtml));
+  const proNote = ctx.pro === false || !guideSlug ? '' : astorProPlace(titleText);
 
   const cover = coverSrc
-    ? '<figure class="book-cover"><img src="' + escapeHtml(coverSrc) + '" alt="' + escapeHtml(plain(titleHtml)) + ', Astor Library edition" width="400" height="600"></figure>'
+    ? '<figure class="book-cover"><img src="' + escapeHtml(coverSrc) + '" alt="' + escapeHtml(titleText) + ', Astor Library edition" width="400" height="600"></figure>'
     : '';
   const breadcrumb = '<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span>' +
-    '<a href="' + escapeHtml(collectionHref || '/library/') + '">' + escapeHtml(book.collection || 'Books') + '</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(plain(titleHtml)) + '</span></nav>';
+    '<a href="' + escapeHtml(collectionHref || '/library/') + '">' + escapeHtml(book.collection || 'Books') + '</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(titleText) + '</span></nav>';
   const author = book.authorHref && !/<a\b/.test(authorHtml)
     ? '<a href="' + escapeHtml(book.authorHref) + '">' + authorHtml + '</a>'
     : authorHtml;
   const detailsHtml = (kept.join('').match(/<dl class="book-details">[\s\S]*?<\/dl>/) || [''])[0];
-  const buyRows = formatRows(formats, coverSrc, editionList, decodeBasic(plain(titleHtml)), detailsHtml);
+  const buyRows = formatRows(formats, coverSrc, editionList, titleText, detailsHtml);
   const top = '<section class="book-top page-intro">' +
     '<div class="book-top-text">' +
     '<p class="book-author kicker">' + author + '</p>' +

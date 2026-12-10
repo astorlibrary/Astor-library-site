@@ -12,7 +12,7 @@
   "setting": "No single place: valleys, echoing greens and nurseries in Innocence; the streets of London, a church, a walled garden and the forests of the night in Experience",
   "readingTime": 20,
   "difficulty": 2,
-  "lengthNote": "Forty-five songs on fifty-four plates in a complete copy, nineteen of Innocence and twenty-six of Experience, with A Divine Image often printed as a forty-sixth; the order of the plates varies from copy to copy",
+  "lengthNote": "Forty-five songs on fifty-four plates in a complete copy, nineteen of Innocence and twenty-six of Experience, with ‘A Divine Image’ often printed as a forty-sixth; the order of the plates varies from copy to copy",
   "openingLine": "Piping down the valleys wild,",
   "summary": "Blake wrote, etched, printed and coloured these short songs himself. The Songs of Innocence of 1789 are sung by a Piper at a child’s request: lambs and shepherds, children at play, a little black boy, a chimney sweeper who dreams of an angel, and a God who shares every sorrow. In 1794 Blake joined them to the darker Songs of Experience under a new title, Shewing the Two Contrary States of the Human Soul. A Bard calls to a fallen Earth, a sweep in the snow blames God, Priest and King, a rose is sick, a garden of love is full of graves, a tiger burns in the forests of the night, and London’s streets echo with mind-forg’d manacles. Many poems answer one another across the two books.",
   "referenceStyle": "poem title, with Innocence or Experience where two poems share a title",
@@ -22,7 +22,7 @@
       "https://archive.org/download/poeticalworksofw00blakuoft/poeticalworksofw00blakuoft_djvu.txt",
       "https://www.gutenberg.org/cache/epub/574/pg574.txt"
     ],
-    "note": "Sampson’s text follows Blake’s own plates, keeping his spellings (Tyger, wooly, reduc’d) and capitals, and quotations follow it; its line numbers are left out. Blake’s punctuation varies from copy to copy, and the famous opening of The Tyger is given here as the plates have it. Gutenberg eBook 574 is a modernised text used only as a check on wording."
+    "note": "Sampson’s text follows Blake’s own plates, keeping his spellings (Tyger, wooly, reduc’d) and capitals, and quotations follow it; its line numbers are left out. Blake’s punctuation varies from copy to copy, and the famous opening of ‘The Tyger’ is given here as the plates have it. Gutenberg eBook 574 is a modernised text used only as a check on wording."
   },
   "structure": [
     {
@@ -136,7 +136,7 @@
       "id": "answering",
       "label": "Songs of Experience",
       "title": "The answering poems",
-      "summary": "Several Songs of Experience take the title or situation of a song of Innocence and answer it. Holy Thursday asks how children fed with a cold and usurous hand can be holy. The Chimney Sweeper’s parents have gone to church while he cries in the snow. The nurse’s face turns green and pale as she watches children play. A newborn leaps into a dangerous world and sulks on its mother’s breast. The Human Abstract shows pity itself depending on poverty.",
+      "summary": "Several Songs of Experience take the title or situation of a song of Innocence and answer it. ‘Holy Thursday’ asks how children fed with a cold and usurous hand can be holy. The Chimney Sweeper’s parents have gone to church while he cries in the snow. The nurse’s face turns green and pale as she watches children play. A newborn leaps into a dangerous world and sulks on its mother’s breast. ‘The Human Abstract’ shows pity itself depending on poverty.",
       "scenes": [
         {
           "ref": "Holy Thursday (Experience)",
@@ -191,8 +191,8 @@
     {
       "id": "city",
       "label": "Songs of Experience",
-      "title": "The Tyger and London",
-      "summary": "The Tyger asks what kind of maker could frame a creature of such fearful symmetry, and whether he who made the Lamb made the tiger too. London walks through chartered streets hearing mind-forg’d manacles in every voice, the sweeper’s cry blackening the church and the soldier’s sigh running in blood down palace walls. A little vagabond prefers the warm ale-house to the cold church, and a boy who questions the priest is burned.",
+      "title": "‘The Tyger’ and ‘London’",
+      "summary": "‘The Tyger’ asks what kind of maker could frame a creature of such fearful symmetry, and whether he who made the Lamb made the tiger too. ‘London’ walks through chartered streets hearing mind-forg’d manacles in every voice, the sweeper’s cry blackening the church and the soldier’s sigh running in blood down palace walls. A little vagabond prefers the warm ale-house to the cold church, and a boy who questions the priest is burned.",
       "scenes": [
         {
           "ref": "The Tyger",
@@ -304,7 +304,7 @@
     {
       "id": "black-boy",
       "name": "The little black boy",
-      "role": "Speaker of The Little Black Boy",
+      "role": "Speaker of ‘The Little Black Boy’",
       "summary": "Born in the southern wild, he has learned from his mother that God lives in the sun and that black bodies are only a cloud that will vanish when souls have learned to bear the beams of love. He imagines shading the English boy from God’s heat until he can bear it, so that the white boy will love him at last. His hope and his wish to be loved are among the most debated lines in the book.",
       "clue": "His mother taught him under a tree that the body is a cloud, and he hopes to shade an English child until he can bear God’s heat.",
       "firstAppearance": "The Little Black Boy",
@@ -322,7 +322,7 @@
     {
       "id": "mother",
       "name": "The little black boy’s mother",
-      "role": "The teacher in The Little Black Boy",
+      "role": "The teacher in ‘The Little Black Boy’",
       "summary": "She sits with her son under a tree before the heat of day and teaches him that God gives his light and heat away, that we are put on earth to learn to bear the beams of love, and that black bodies and sunburnt faces are a cloud, like a shady grove.",
       "clue": "Sitting down before the heat of day, she points to the rising sun and says that God lives there.",
       "firstAppearance": "The Little Black Boy",
@@ -340,7 +340,7 @@
     {
       "id": "sweep-innocence",
       "name": "Tom Dacre’s friend",
-      "role": "Speaker of The Chimney Sweeper in Innocence",
+      "role": "Speaker of ‘The Chimney Sweeper’ in Innocence",
       "summary": "A child sold by his father before he could say sweep, so that he could only cry weep! He comforts little Tom Dacre when his curly head is shaved, tells Tom’s dream of an angel freeing the sweepers, and ends with the lesson that if all do their duty they need not fear harm, a moral the poem leaves the reader to judge.",
       "clue": "Sold by his father before his tongue could say sweep, he sleeps in soot and tells a friend’s dream of coffins of black.",
       "firstAppearance": "The Chimney Sweeper (Innocence)",
@@ -384,7 +384,7 @@
     {
       "id": "sweep-experience",
       "name": "The sweep in the snow",
-      "role": "Speaker of The Chimney Sweeper in Experience",
+      "role": "Speaker of ‘The Chimney Sweeper’ in Experience",
       "summary": "A little black thing among the snow crying weep! in notes of woe. His parents have gone to church to pray; because he was happy on the heath they clothed him in the clothes of death. Because he still dances and sings they think they have done him no injury, and have gone to praise God and his Priest and King, who make up a heaven of our misery.",
       "clue": "His parents have gone up to church to pray, and he says they clothed him in the clothes of death because he was happy on the heath.",
       "firstAppearance": "The Chimney Sweeper (Experience)",
@@ -402,7 +402,7 @@
     {
       "id": "nurse-innocence",
       "name": "The nurse of Innocence",
-      "role": "Speaker of Nurse’s Song in Innocence",
+      "role": "Speaker of ‘Nurse’s Song’ in Innocence",
       "summary": "Her heart is at rest while the children laugh on the green. When the sun goes down she calls them home, and when they beg to play while it is still light she lets them play until the light fades.",
       "clue": "Her heart is at rest within her breast while children laugh, and she lets them play till the light fades away.",
       "firstAppearance": "Nurse’s Song (Innocence)",
@@ -420,7 +420,7 @@
     {
       "id": "nurse-experience",
       "name": "The nurse of Experience",
-      "role": "Speaker of Nurse’s Song in Experience",
+      "role": "Speaker of ‘Nurse’s Song’ in Experience",
       "summary": "Hearing whisperings in the dale, she remembers her own youth and her face turns green and pale. She calls the children home in the same words as her counterpart, and then tells them their spring and day are wasted in play, their winter and night in disguise.",
       "clue": "The days of her youth rise fresh in her mind, and her face turns green and pale.",
       "firstAppearance": "Nurse’s Song (Experience)",
@@ -438,7 +438,7 @@
     {
       "id": "infant-joy",
       "name": "The two-day-old infant",
-      "role": "The baby of Infant Joy",
+      "role": "The baby of ‘Infant Joy’",
       "summary": "Only two days old and without a name, this baby answers its mother that it is happy and its name is Joy. The poem is a dialogue of blessing.",
       "clue": "It has no name and is but two days old, and it gives itself a name for happiness.",
       "firstAppearance": "Infant Joy",
@@ -456,8 +456,8 @@
     {
       "id": "infant-sorrow",
       "name": "The struggling infant",
-      "role": "The baby of Infant Sorrow",
-      "summary": "Born while its mother groans and its father weeps, it leaps into a dangerous world like a fiend hid in a cloud, struggles against its swaddling bands, and decides to sulk upon its mother’s breast. It is Infant Joy seen from the other side.",
+      "role": "The baby of ‘Infant Sorrow’",
+      "summary": "Born while its mother groans and its father weeps, it leaps into a dangerous world like a fiend hid in a cloud, struggles against its swaddling bands, and decides to sulk upon its mother’s breast. It is ‘Infant Joy’ seen from the other side.",
       "clue": "Helpless, naked and piping loud, it strives against its swaddling bands and thinks it best to sulk.",
       "firstAppearance": "Infant Sorrow",
       "relationships": [
@@ -474,7 +474,7 @@
     {
       "id": "clod",
       "name": "The Clod of Clay",
-      "role": "The first singer in The Clod and the Pebble",
+      "role": "The first singer in ‘The Clod and the Pebble’",
       "summary": "Trodden by cattle’s feet, the clod sings that love seeks not itself to please but gives its ease for another and builds a Heaven in Hell’s despair.",
       "clue": "Trodden with the cattle’s feet, it sings of a love that builds a Heaven in Hell’s despair.",
       "firstAppearance": "The Clod and the Pebble",
@@ -492,7 +492,7 @@
     {
       "id": "pebble",
       "name": "The Pebble",
-      "role": "The second singer in The Clod and the Pebble",
+      "role": "The second singer in ‘The Clod and the Pebble’",
       "summary": "Lying in the brook, it warbles that love seeks only self to please, binds another to its delight, and builds a Hell in Heaven’s despite. The poem gives the two views equal stanzas and no verdict.",
       "clue": "It warbles in the brook that love binds another to its delight and builds a Hell in Heaven’s despite.",
       "firstAppearance": "The Clod and the Pebble",
@@ -510,7 +510,7 @@
     {
       "id": "vagabond",
       "name": "The little vagabond",
-      "role": "Speaker of The Little Vagabond",
+      "role": "Speaker of ‘The Little Vagabond’",
       "summary": "Poor and cold, this child tells his mother that the church is cold and the ale-house warm, and that if the church gave ale and a pleasant fire the congregation would sing and pray all day, and God would rejoice like a father and make peace with the Devil and the Barrel.",
       "clue": "He tells his mother that the ale-house is healthy and pleasant and warm, and that God would kiss the Devil if the church gave ale.",
       "firstAppearance": "The Little Vagabond",
@@ -548,13 +548,13 @@
     {
       "id": "class",
       "name": "Poverty and labour",
-      "summary": "The songs name the poverty of Blake’s London: climbing boys sold to sweep chimneys, charity children paraded through St Paul’s, soldiers and harlots in the streets, a rich and fruitful land where babes are reduced to misery. The Human Abstract suggests that the virtues of pity and mercy depend on the poverty that calls them out.",
+      "summary": "The songs name the poverty of Blake’s London: climbing boys sold to sweep chimneys, charity children paraded through St Paul’s, soldiers and harlots in the streets, a rich and fruitful land where babes are reduced to misery. ‘The Human Abstract’ suggests that the virtues of pity and mercy depend on the poverty that calls them out.",
       "development": "So your chimneys I sweep; Holy Thursday; Pity would be no more; the hapless Soldier’s sigh; the youthful Harlot’s curse."
     },
     {
       "id": "authority",
       "name": "Authority and the mind-forg’d manacles",
-      "summary": "Parents, priests, kings, schoolmasters and a jealous father of men all keep others bound, and Blake’s images of chains, bands, cages, charters and nets recur. In London he hears mind-forg’d manacles in every voice: the most powerful constraints are the ones people make and accept in their own minds.",
+      "summary": "Parents, priests, kings, schoolmasters and a jealous father of men all keep others bound, and Blake’s images of chains, bands, cages, charters and nets recur. In ‘London’ he hears mind-forg’d manacles in every voice: the most powerful constraints are the ones people make and accept in their own minds.",
       "development": "Earth’s heavy chain; the swaddling bands; the caged bird of The School Boy; charter’d streets; mind-forg’d manacles; the snare of The Human Abstract."
     },
     {
@@ -566,13 +566,13 @@
     {
       "id": "creation",
       "name": "Creation",
-      "summary": "The Lamb and The Tyger ask the same question from opposite sides: who made thee? In Innocence the answer comes in the next stanza: the gentle Lamb of God. In Experience the question is asked again and again, about a burning creature forged in a furnace, and the poem ends by asking whether the same maker made both. Blake leaves the answer open.",
+      "summary": "‘The Lamb’ and ‘The Tyger’ ask the same question from opposite sides: who made thee? In Innocence the answer comes in the next stanza: the gentle Lamb of God. In Experience the question is asked again and again, about a burning creature forged in a furnace, and the poem ends by asking whether the same maker made both. Blake leaves the answer open.",
       "development": "Little Lamb who made thee?; What immortal hand or eye; Did he who made the Lamb make thee?; Dare frame thy fearful symmetry."
     },
     {
       "id": "london",
       "name": "London",
-      "summary": "Blake’s city is present in the dome of St Paul’s, the Thames, the chimneys, the palace walls and the charter’d streets. London, the most concentrated poem in the book, compresses a whole society, church, army, marriage and the sale of sex, into sixteen lines heard on a night walk.",
+      "summary": "Blake’s city is present in the dome of St Paul’s, the Thames, the chimneys, the palace walls and the charter’d streets. ‘London’, the most concentrated poem in the book, compresses a whole society, church, army, marriage and the sale of sex, into sixteen lines heard on a night walk.",
       "development": "The high dome of Paul’s; the charter’d Thames; black’ning Church; Palace walls; midnight streets."
     }
   ],
@@ -587,25 +587,25 @@
       "id": "paired-poems",
       "name": "Paired poems",
       "definition": "Poems that share a title or situation and answer each other.",
-      "inThisBook": "Holy Thursday, The Chimney Sweeper and Nurse’s Song appear in both books, and Infant Joy, The Divine Image and The Lamb have clear counterparts in Infant Sorrow, The Human Abstract and The Tyger. Reading the pairs together shows each state limiting the other."
+      "inThisBook": "‘Holy Thursday’, ‘The Chimney Sweeper’ and ‘Nurse’s Song’ appear in both books, and ‘Infant Joy’, ‘The Divine Image’ and ‘The Lamb’ have clear counterparts in ‘Infant Sorrow’, ‘The Human Abstract’ and ‘The Tyger’. Reading the pairs together shows each state limiting the other."
     },
     {
       "id": "symbolic-objects",
       "name": "Symbols",
       "definition": "An object or creature that carries a meaning beyond itself.",
-      "inThisBook": "Lamb, tiger, rose, worm, sunflower, chains and charters work as symbols that gather meaning across the book without being pinned to one sense. The Sick Rose can be read as love, sexuality, the soul or England, and its brevity keeps all the readings open."
+      "inThisBook": "Lamb, tiger, rose, worm, sunflower, chains and charters work as symbols that gather meaning across the book without being pinned to one sense. ‘The Sick Rose’ can be read as love, sexuality, the soul or England, and its brevity keeps all the readings open."
     },
     {
       "id": "questions",
       "name": "Questions",
       "definition": "Questions that the poem does not answer, or answers only in part.",
-      "inThisBook": "The Lamb asks a question and answers it; The Tyger asks question after question and answers none. Holy Thursday in Experience and On Another’s Sorrow are built of questions too. The shift from answered to unanswered questions is one of the clearest differences between the two states."
+      "inThisBook": "‘The Lamb’ asks a question and answers it; ‘The Tyger’ asks question after question and answers none. ‘Holy Thursday’ in Experience and ‘On Another’s Sorrow’ are built of questions too. The shift from answered to unanswered questions is one of the clearest differences between the two states."
     },
     {
       "id": "refrain",
       "name": "Refrain and repetition",
       "definition": "A phrase brought back at intervals, so that its meaning shifts with what has happened since.",
-      "inThisBook": "Blake borrows the repetitions of hymns and nursery rhymes: Little Lamb, God bless thee!; Merrily, merrily, to welcome in the year; the repeated every of London. The first stanza of The Tyger returns at the end with one word changed, could becoming dare."
+      "inThisBook": "Blake borrows the repetitions of hymns and nursery rhymes: Little Lamb, God bless thee!; Merrily, merrily, to welcome in the year; the repeated every of ‘London’. The first stanza of ‘The Tyger’ returns at the end with one word changed, could becoming dare."
     },
     {
       "id": "hymn-metre",
@@ -659,7 +659,7 @@
       "reference": "The Lamb",
       "stage": "piper",
       "context": "A child speaks to a lamb in a meadow by a stream.",
-      "analysis": "A child asks the lamb a catechism question and then answers it: the maker is the Lamb of God, who became a little child. The question is simple and the answer is certain, which is the mark of Innocence. Its companion in Experience, The Tyger, asks the same question and gets no answer.",
+      "analysis": "A child asks the lamb a catechism question and then answers it: the maker is the Lamb of God, who became a little child. The question is simple and the answer is certain, which is the mark of Innocence. Its companion in Experience, ‘The Tyger’, asks the same question and gets no answer.",
       "themes": [
         "creation",
         "childhood"
@@ -681,7 +681,7 @@
       "reference": "The Lamb",
       "stage": "piper",
       "context": "In the second stanza the child answers its own question.",
-      "analysis": "Maker, lamb and child share one name, so creation is a family. The child, the creature and Christ are made equal by gentleness. The Tyger will break this circle by asking what kind of maker could frame a creature of fearful symmetry.",
+      "analysis": "Maker, lamb and child share one name, so creation is a family. The child, the creature and Christ are made equal by gentleness. ‘The Tyger’ will break this circle by asking what kind of maker could frame a creature of fearful symmetry.",
       "themes": [
         "creation",
         "religion"
@@ -702,8 +702,8 @@
       "speaker": "The two-day-old infant",
       "reference": "Infant Joy",
       "stage": "piper",
-      "context": "At the start of Infant Joy the newborn answers its mother.",
-      "analysis": "Before it can speak, the baby names itself Joy. The poem is a dialogue of blessing between mother and child. Infant Sorrow in Experience gives the same moment a different voice: a baby who leaps into a dangerous world and struggles against its bands.",
+      "context": "At the start of ‘Infant Joy’ the newborn answers its mother.",
+      "analysis": "Before it can speak, the baby names itself Joy. The poem is a dialogue of blessing between mother and child. ‘Infant Sorrow’ in Experience gives the same moment a different voice: a baby who leaps into a dangerous world and struggles against its bands.",
       "themes": [
         "childhood",
         "contraries"
@@ -854,7 +854,7 @@
       "reference": "Holy Thursday (Innocence)",
       "stage": "innocence-children",
       "context": "After the charity children have sung in St Paul’s, the poem ends with this line.",
-      "analysis": "Hebrews tells Christians to be kind to strangers, since some have entertained angels unawares, and the moral recalls it. It praises the charity children as angels, and it also warns the comfortable to be kind. The Experience Holy Thursday asks what kind of pity leaves children in misery.",
+      "analysis": "Hebrews tells Christians to be kind to strangers, since some have entertained angels unawares, and the moral recalls it. It praises the charity children as angels, and it also warns the comfortable to be kind. The Experience ‘Holy Thursday’ asks what kind of pity leaves children in misery.",
       "themes": [
         "religion",
         "class"
@@ -875,8 +875,8 @@
       "text": "For Mercy has a human heart, / Pity a human face, / And Love, the human form divine, / And Peace, the human dress.",
       "reference": "The Divine Image",
       "stage": "innocence-comfort",
-      "context": "Third stanza of The Divine Image.",
-      "analysis": "In four lines Blake sets out his theology: the virtues men pray to are God, and they have a human shape. The next stanzas extend the divine image to heathen, Turk and Jew. A Divine Image, etched later and rarely printed, answers it line for line with Cruelty, Jealousy, Terror and Secrecy.",
+      "context": "Third stanza of ‘The Divine Image’.",
+      "analysis": "In four lines Blake sets out his theology: the virtues men pray to are God, and they have a human shape. The next stanzas extend the divine image to heathen, Turk and Jew. ‘A Divine Image’, etched later and rarely printed, answers it line for line with Cruelty, Jealousy, Terror and Secrecy.",
       "themes": [
         "religion",
         "contraries"
@@ -918,7 +918,7 @@
       "text": "Can I see another’s woe, / And not be in sorrow too?",
       "reference": "On Another’s Sorrow",
       "stage": "innocence-comfort",
-      "context": "Opening of On Another’s Sorrow, the last song of Innocence.",
+      "context": "Opening of ‘On Another’s Sorrow’, the last song of Innocence.",
       "analysis": "Questions that answer themselves make up the poem: no, never can it be. Human sympathy is the model for God’s, who sits by every cradle weeping. It is Innocence’s strongest statement, and Experience’s poems of indifference are its counterweight.",
       "themes": [
         "religion",
@@ -1163,7 +1163,7 @@
       "reference": "Infant Sorrow",
       "stage": "answering",
       "context": "A newborn describes its birth.",
-      "analysis": "Birth is a fall into danger, and the baby is already a small fiend, rebellious and bound. Piping loud recalls the Piper of Innocence, now as a baby’s cry. The poem is the dark counterpart of Infant Joy.",
+      "analysis": "Birth is a fall into danger, and the baby is already a small fiend, rebellious and bound. Piping loud recalls the Piper of Innocence, now as a baby’s cry. The poem is the dark counterpart of ‘Infant Joy’.",
       "themes": [
         "childhood",
         "authority"
@@ -1186,7 +1186,7 @@
       "text": "Pity would be no more / If we did not make somebody Poor;",
       "reference": "The Human Abstract",
       "stage": "answering",
-      "context": "First lines of The Human Abstract, which answers The Divine Image.",
+      "context": "First lines of ‘The Human Abstract’, which answers ‘The Divine Image’.",
       "analysis": "Innocence’s virtues are shown to depend on injustice: pity needs the poor, mercy needs the unhappy. Blake does not dismiss the virtues; he asks what social arrangements they rest on, which makes this one of his most radical couplets.",
       "themes": [
         "class",
@@ -1209,7 +1209,7 @@
       "reference": "A Divine Image",
       "stage": "answering",
       "context": "Cruelty has a Human Heart, the poem begins.",
-      "analysis": "Blake etched this answer to The Divine Image and then left it out of every copy of the Songs issued in his lifetime. Printed here as in most editions, it matches each human virtue with a vice that has the same human features.",
+      "analysis": "Blake etched this answer to ‘The Divine Image’ and then left it out of every copy of the Songs issued in his lifetime. Printed here as in most editions, it matches each human virtue with a vice that has the same human features.",
       "themes": [
         "contraries",
         "authority"
@@ -1293,7 +1293,7 @@
       "text": "I was angry with my friend: / I told my wrath, my wrath did end. / I was angry with my foe: / I told it not, my wrath did grow.",
       "reference": "A Poison Tree",
       "stage": "love",
-      "context": "A Poison Tree begins with this quatrain.",
+      "context": "‘A Poison Tree’ begins with this quatrain.",
       "analysis": "Two couplets set out a psychology in nursery-rhyme form. Anger spoken ends; anger hidden grows, watered with fears and sunned with smiles, until it bears an apple that kills the foe. The echo of Eden makes secret resentment a kind of original sin.",
       "themes": [
         "love",
@@ -1315,7 +1315,7 @@
       "text": "Tyger Tyger, burning bright, / In the forests of the night; / What immortal hand or eye, / Could frame thy fearful symmetry?",
       "reference": "The Tyger",
       "stage": "city",
-      "context": "Blake drafted The Tyger in his Notebook; this is its first stanza.",
+      "context": "Blake drafted ‘The Tyger’ in his Notebook; this is its first stanza.",
       "analysis": "Burning in the dark, the tiger prompts a question about its maker. The drumming trochaic metre and the forge imagery of the next stanzas make creation a violent labour. In the final stanza, could becomes dare, and the question turns from ability to audacity.",
       "themes": [
         "creation"
@@ -1338,7 +1338,7 @@
       "reference": "The Tyger",
       "stage": "city",
       "context": "Fifth stanza, after the stars throw down their spears.",
-      "analysis": "At this point The Tyger addresses The Lamb directly. If one maker made the two creatures, gentleness and ferocity have the same source, and the poem cannot decide whether that is terrible or wonderful. The question is the book’s central contrary in two lines.",
+      "analysis": "At this point ‘The Tyger’ addresses ‘The Lamb’ directly. If one maker made the two creatures, gentleness and ferocity have the same source, and the poem cannot decide whether that is terrible or wonderful. The question is the book’s central contrary in two lines.",
       "themes": [
         "creation",
         "contraries"
@@ -1359,7 +1359,7 @@
       "text": "In every voice, in every ban, / The mind-forg’d manacles I hear.",
       "reference": "London",
       "stage": "city",
-      "context": "Second stanza of London, after every cry of every man and every infant.",
+      "context": "Second stanza of ‘London’, after every cry of every man and every infant.",
       "analysis": "Repeated, the word every makes the oppression universal, and the ban may be a curse, a proclamation or a banns of marriage. The manacles are forged in the mind: people have made and accepted their own chains. It is Blake’s most quoted image of how power works.",
       "themes": [
         "authority",
@@ -1382,7 +1382,7 @@
       "reference": "London",
       "stage": "city",
       "context": "Most of all, through midnight streets, the speaker hears the harlot’s curse.",
-      "analysis": "London ends with its fiercest compression. Prostitution and disease pass from the streets into marriage and infancy, and Marriage hearse fuses a wedding with a funeral. London’s moral economy destroys life at its beginning.",
+      "analysis": "‘London’ ends with its fiercest compression. Prostitution and disease pass from the streets into marriage and infancy, and Marriage hearse fuses a wedding with a funeral. London’s moral economy destroys life at its beginning.",
       "themes": [
         "london",
         "love",
@@ -1469,7 +1469,7 @@
     },
     {
       "year": 1824,
-      "label": "Charles Lamb hears The Tyger",
+      "label": "Charles Lamb hears ‘The Tyger’",
       "detail": "Lamb writes that he has heard of Blake’s poems but never seen them, and calls the tiger poem glorious.",
       "kind": "reception"
     },
@@ -1482,7 +1482,7 @@
     {
       "year": 1839,
       "label": "The first printed edition",
-      "detail": "Twelve years after Blake’s death, J. J. Garth Wilkinson prints the Songs in ordinary type for the first time, leaving out The Little Vagabond.",
+      "detail": "Twelve years after Blake’s death, J. J. Garth Wilkinson prints the Songs in ordinary type for the first time, leaving out ‘The Little Vagabond’.",
       "kind": "reception"
     },
     {
@@ -1509,7 +1509,7 @@
       "name": "St Paul’s Cathedral",
       "lat": 51.5138,
       "lon": -0.0984,
-      "note": "The high dome of Paul’s, into which the charity children flow like Thames waters in Holy Thursday."
+      "note": "The high dome of Paul’s, into which the charity children flow like Thames waters in ‘Holy Thursday’."
     },
     {
       "name": "Fountain Court, Strand",
