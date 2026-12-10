@@ -12,14 +12,14 @@
   "setting": "The Somerset coast and the Quantocks, the Wye valley above Tintern, and the roads, cottages and commons where the two poets kept meeting people worth listening to",
   "readingTime": 150,
   "difficulty": 4,
-  "lengthNote": "Twenty-three poems in 1798, opening with The Rime of the Ancyent Marinere and closing with Tintern Abbey; the Astor edition adds poems from the 1800 volume",
+  "lengthNote": "Twenty-three poems in 1798, opening with ‘The Rime of the Ancyent Marinere’ and closing with ‘Tintern Abbey’; the Astor edition adds poems from the 1800 volume",
   "openingLine": "It is an ancyent Marinere, And he stoppeth one of three.",
   "summary": "Two young poets published this anonymously in 1798 and changed what English poetry was allowed to be about. The subjects are people who had been comic or invisible in verse: a soldier’s widow on the roads, a woman whose child has died, an old huntsman who cannot cut through a root, a boy sent for the doctor who spends the night listening to the owls. The language is deliberately plain, the metre is borrowed from street ballads, and the book ends with a hundred and sixty lines of blank verse above the Wye that set the terms for the next century of poetry.",
   "referenceStyle": "poem title, and the Astor Library Edition’s line numbers where the poem is long enough to need them",
   "sourceText": {
     "label": "Project Gutenberg text of Lyrical Ballads, With a Few Other Poems (eBook 9622)",
     "url": "https://www.gutenberg.org/cache/epub/9622/pg9622.txt",
-    "note": "The 1798 first edition, with Coleridge’s original spelling of the Ancyent Marinere. The Astor edition also prints poems added in 1800; the quotations here are all from the 1798 texts. In Tintern Abbey the Astor edition counts each divided half-line as a line of its own, so from line 24 its numbers run one to three ahead of the usual count."
+    "note": "The 1798 first edition, with Coleridge’s original spelling of the Ancyent Marinere. The Astor edition also prints poems added in 1800; the quotations here are all from the 1798 texts. In ‘Tintern Abbey’ the Astor edition counts each divided half-line as a line of its own, so from line 24 its numbers run one to three ahead of the usual count."
   },
   "structure": [
     {
@@ -49,7 +49,7 @@
       "id": "experiments-in-speech",
       "label": "The talking poems",
       "title": "Wordsworth’s narrative poems",
-      "summary": "Many of Wordsworth’s poems sound like someone telling you a story at a gate. The diction is deliberately flat, the narrators are unreliable or obtuse, and the incidents are so slight that reviewers thought the book a joke. The Thorn is narrated by a garrulous retired sea captain; The Idiot Boy spends four hundred lines on a boy who is never in any danger.",
+      "summary": "Many of Wordsworth’s poems sound like someone telling you a story at a gate. The diction is deliberately flat, the narrators are unreliable or obtuse, and the incidents are so slight that reviewers thought the book a joke. ‘The Thorn’ is narrated by a garrulous retired sea captain; ‘The Idiot Boy’ spends four hundred lines on a boy who is never in any danger.",
       "scenes": [
         {
           "ref": "Goody Blake and Harry Gill",
@@ -76,7 +76,7 @@
     {
       "id": "children-and-the-poor",
       "label": "The dispossessed",
-      "title": "We Are Seven, The Last of the Flock and other poems of loss",
+      "title": "‘We Are Seven’, ‘The Last of the Flock’ and other poems of loss",
       "summary": "A cluster of poems about people who have lost something and will not be talked out of the loss: a girl who counts her dead siblings among the living, a shepherd down to his last sheep, a mother without a home. They are the most political poems in the book, and none of them argues.",
       "scenes": [
         {
@@ -104,7 +104,7 @@
     {
       "id": "the-doctrine",
       "label": "The arguing poems",
-      "title": "Expostulation and Reply, and The Tables Turned",
+      "title": "‘Expostulation and Reply’ and ‘The Tables Turned’",
       "summary": "Two short poems in dialogue set out the book’s position more baldly than the Advertisement dares: reading is not the only way of learning, and dissection destroys what it examines. They are quotable to the point of being misquoted.",
       "scenes": [
         {
@@ -205,7 +205,7 @@
     },
     {
       "id": "thorn-narrator",
-      "name": "The narrator of The Thorn",
+      "name": "The narrator of ‘The Thorn’",
       "role": "A retired sea captain with time on his hands",
       "summary": "Wordsworth’s note describes him as a man of slow faculties and deep feelings who has settled in a village where he knows nobody. He measures the pond, repeats himself, and passes on what he has heard, and the poem turns out to be about his way of telling, more than the events.",
       "clue": "Has measured the pond: three feet long, and two feet wide.",
@@ -224,7 +224,7 @@
     {
       "id": "little-maid",
       "name": "The little maid",
-      "role": "The eight-year-old of We are seven",
+      "role": "The eight-year-old of ‘We are seven’",
       "summary": "She lives in a churchyard cottage with two of her siblings buried twelve steps from the door, and counts them in. The adult questioner repeats the arithmetic three times and gets nowhere, and the poem ends with his failure; she is never corrected.",
       "clue": "Answers every argument about death with the same three words: we are seven.",
       "firstAppearance": "We are seven",
@@ -243,7 +243,7 @@
       "id": "questioner",
       "name": "The questioner",
       "role": "The adult voice in the child poems",
-      "summary": "He appears in We are seven and in Anecdote for Fathers, and in both he is the one who comes off worse. Wordsworth uses him to put the reader’s own reasonableness in the poem and let it be defeated by a child who is not arguing at all.",
+      "summary": "He appears in ‘We are seven’ and in ‘Anecdote for Fathers’, and in both he is the one who comes off worse. Wordsworth uses him to put the reader’s own reasonableness in the poem and let it be defeated by a child who is not arguing at all.",
       "clue": "Presses a child for a reason twice, and is taught something both times.",
       "firstAppearance": "We are seven",
       "relationships": [
@@ -296,7 +296,7 @@
     {
       "id": "dorothy",
       "name": "The sister above the Wye",
-      "role": "The listener of Tintern Abbey, addressed in the last fifty lines",
+      "role": "The listener of ‘Tintern Abbey’, addressed in the last fifty lines",
       "summary": "She is silent throughout and is given the poem’s whole argument to keep. Wordsworth turns from his own loss to her present pleasure, predicts her future grief, and asks her to remember that he stood there, so memory becomes something two people hold.",
       "clue": "Has wild eyes, and is told what she will need when the poet is gone.",
       "firstAppearance": "Tintern Abbey",
@@ -349,13 +349,13 @@
       "id": "nature",
       "name": "Nature as teacher",
       "summary": "Nature in this volume teaches. The poems set it directly against books, sermons and analysis, and credit it with the moral education the schoolroom claims.",
-      "development": "Stated as a joke against study in The Tables Turned, complicated in Lines written in early spring, and turned into something far stranger in Tintern Abbey, where the teacher is a presence the poet cannot name."
+      "development": "Stated as a joke against study in ‘The Tables Turned’, complicated in ‘Lines written in early spring’, and turned into something far stranger in ‘Tintern Abbey’, where the teacher is a presence the poet cannot name."
     },
     {
       "id": "memory",
       "name": "Memory",
       "summary": "The book’s last poem makes remembering an activity: a man measures his present feeling against one five years old and finds the loss and the compensation in the same landscape.",
-      "development": "Memory is a burden in the Marinere, a comfort in Tintern Abbey, and in both cases something that has to be told to another person before it can be borne."
+      "development": "Memory is a burden in the Marinere, a comfort in ‘Tintern Abbey’, and in both cases something that has to be told to another person before it can be borne."
     },
     {
       "id": "class",
@@ -367,13 +367,13 @@
       "id": "knowledge",
       "name": "Books and nature",
       "summary": "Two poems stage a straight argument about how a person learns, and the book’s most quoted line accuses science of killing what it examines. The position is more careful than the slogan: the poems attack dissection and praise attention.",
-      "development": "Expostulation and Reply raises it, The Tables Turned pushes it to an extreme, and Tintern Abbey then describes a kind of seeing that is neither idleness nor analysis."
+      "development": "‘Expostulation and Reply’ raises it, ‘The Tables Turned’ pushes it to an extreme, and ‘Tintern Abbey’ then describes a kind of seeing that is neither idleness nor analysis."
     },
     {
       "id": "isolation",
       "name": "Isolation",
       "summary": "A child who will not revise her count, a woman who sits on a mountain saying the same two words, a sailor nobody can help, a man cursed with a cold that no fire touches. The volume keeps arriving at someone who cannot be argued out of their condition.",
-      "development": "Early poems treat the isolation as a puzzle for the observer; by Tintern Abbey the poet has accepted that the only remedy on offer is another person’s presence."
+      "development": "Early poems treat the isolation as a puzzle for the observer; by ‘Tintern Abbey’ the poet has accepted that the only remedy on offer is another person’s presence."
     }
   ],
   "techniques": [
@@ -393,19 +393,19 @@
       "id": "blank-verse",
       "name": "Unrhymed pentameter",
       "definition": "Five-stress lines without rhyme, the metre of Milton and of English drama.",
-      "inThisBook": "Blank verse runs through the volume, in The Foster-Mother’s Tale, the Yew-tree lines, The Nightingale and The Dungeon, but Tintern Abbey gives it its longest and freest run: the sentences open out over whole paragraphs, and the change of scale is the change of subject."
+      "inThisBook": "Blank verse runs through the volume, in ‘The Foster-Mother’s Tale’, the Yew-tree lines, ‘The Nightingale’ and ‘The Dungeon’, but ‘Tintern Abbey’ gives it its longest and freest run: the sentences open out over whole paragraphs, and the change of scale is the change of subject."
     },
     {
       "id": "dialogue",
       "name": "Dialogue poems",
       "definition": "A poem built as an exchange between two speakers.",
-      "inThisBook": "Expostulation and Reply and The Tables Turned are two halves of one conversation; We are seven and Anecdote for Fathers are arguments the adult loses. Putting the opposition inside the poem stops the doctrine becoming a sermon."
+      "inThisBook": "‘Expostulation and Reply’ and ‘The Tables Turned’ are two halves of one conversation; ‘We are seven’ and ‘Anecdote for Fathers’ are arguments the adult loses. Putting the opposition inside the poem stops the doctrine becoming a sermon."
     },
     {
       "id": "direct-address",
       "name": "Address",
       "definition": "Turning from the reader to a named listener inside the text.",
-      "inThisBook": "The Marinere fixes the wedding guest; Tintern Abbey turns to a sister who never speaks. Both poems need a listener present, so that the reader is watching someone else being told."
+      "inThisBook": "The Marinere fixes the wedding guest; ‘Tintern Abbey’ turns to a sister who never speaks. Both poems need a listener present, so that the reader is watching someone else being told."
     },
     {
       "id": "landscape",
@@ -877,7 +877,7 @@
     },
     {
       "year": 1798,
-      "label": "Tintern Abbey composed",
+      "label": "‘Tintern Abbey’ composed",
       "detail": "Written in July, in Wordsworth’s head, on the walk back to Bristol from the Wye, and set down on arrival.",
       "kind": "work"
     },
@@ -902,7 +902,7 @@
     {
       "year": 1800,
       "label": "The second edition",
-      "detail": "Two volumes, Wordsworth’s name alone on the title page, Michael and the Lucy poems added, the Marinere respelled and moved out of first place.",
+      "detail": "Two volumes, Wordsworth’s name alone on the title page, ‘Michael’ and the Lucy poems added, the Marinere respelled and moved out of first place.",
       "kind": "work"
     },
     {
@@ -919,8 +919,8 @@
     },
     {
       "year": 1820,
-      "label": "Wordsworth cuts the mocked couplet from The Thorn",
-      "detail": "Wordsworth finally cuts the couplet in which the narrator measures the pond (‘three feet long, and two feet wide’) from The Thorn after twenty years of ridicule.",
+      "label": "Wordsworth cuts the mocked couplet from ‘The Thorn’",
+      "detail": "Wordsworth finally cuts the couplet in which the narrator measures the pond (‘three feet long, and two feet wide’) from ‘The Thorn’ after twenty years of ridicule.",
       "kind": "work"
     }
   ],

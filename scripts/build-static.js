@@ -1612,7 +1612,9 @@ const TITLE_PHRASES = [
   '{Utopia} comes from the same circle', 'plays names {King John}', '{Timon of Athens} appears under two names',
   'strength of {Jane Eyre}’s success', 'shaped how {Jane Eyre} was read', 'titled it {Moriae Encomium}, a pun',
   'In {Émile}, Rousseau recommends', 'hunting; in {Lucrece} a Roman wife', 'which {Lucrece} (1594) supplied',
-  'tragedy {Appius and Virginia}', '(1863) and {Uncle Silas} (1864)'
+  'tragedy {Appius and Virginia}', '(1863) and {Uncle Silas} (1864)',
+  // Benson's first volume shares its name with its title story; this means the book.
+  'preface to {The Room in the Tower}'
 ];
 const phraseText = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)');
 const titlePhrases = TITLE_PHRASES.map(phrase => {

@@ -18,6 +18,7 @@ const path = require('path');
 const { loadBooks } = require('./book-data');
 const additions = require('./study-additions');
 const { readingTimeLabel, sourceLabel, DIFFICULTY_WORDS } = require('./study-toolkit');
+const { searchDescription } = require('./text-excerpt');
 
 const root = process.cwd();
 
@@ -190,7 +191,8 @@ function relatedCards(book, titleFor) {
 function buildPage(book, edition, titleFor) {
   const stageWord = book.form === 'play' ? 'act by act' : 'section by section';
   const quotationCount = book.quotations.length;
-  const description = book.summary.replace(/\s+/g, ' ').slice(0, 155).replace(/[,;:\s]+\S*$/, '') + '.';
+  // Whole sentences, so a results page never shows a sentence cut off mid-way.
+  const description = searchDescription(book.summary.replace(/\s+/g, ' ').trim());
 
   return `<!doctype html>
 <html lang="en-GB">
