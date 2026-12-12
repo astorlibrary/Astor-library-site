@@ -636,7 +636,7 @@ const passages = [
   },
   {
     type: 'passage', typeLabel: 'Close reading', title: '“a sense sublime”',
-    description: 'The central movement of Tintern Abbey: the sounding cataract, the still sad music of humanity and what the eye half-creates.',
+    description: 'The central movement of ‘Tintern Abbey’: the sounding cataract, the still sad music of humanity and what the eye half-creates.',
     href: '/passage-room/tintern-abbey-sense-sublime/', image: '/Lyrical%20Ballads%20Main%20Cover.png', imageAlt: 'Astor Library Lyrical Ballads cover',
     relatedBooks: ['/books/lyrical-ballads/'], search: 'Tintern Abbey Wordsworth Lyrical Ballads sense sublime deeply interfused still sad music of humanity Romantic close reading'
   },
