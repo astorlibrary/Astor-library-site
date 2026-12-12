@@ -750,7 +750,7 @@ module.exports.push(
       { value: 'Afterlives', label: 'Stories can acquire a seasonal association after their first publication' }
     ],
     introduction: { heading: 'Distinguish the holiday from the history of the text.', paragraphs: [
-      'Some of these books were written for the season. Dickens published a Christmas book every year from 1843 to 1848, except 1847, to be bought and read at Christmas. Others found their season later. The Legend of Sleepy Hollow is set in autumn and has a ghost in it, but Irving did not write it for Halloween, and the edition shows how these stories came to be read at the end of October.',
+      'Some of these books were written for the season. Dickens published a Christmas book every year from 1843 to 1848, except 1847, to be bought and read at Christmas. Others found their season later. ‘The Legend of Sleepy Hollow’ is set in autumn and has a ghost in it, but Irving did not write it for Halloween, and the edition shows how these stories came to be read at the end of October.',
       'The two historical collections, A Victorian Christmas and A Victorian Bonfire Night, print the original documents beside chapters on food, charity, publishing and the law.'
     ] },
     methods: [

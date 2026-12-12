@@ -1496,7 +1496,7 @@ const PROSE_TITLES = [
   'The Call of the Wild', 'The Castle of Otranto', 'The Comedy of Errors', 'The Death of Ivan Ilyich',
   'The Diary of a Nobody', 'The Giant Wistaria', 'The Great Gatsby', 'The Haunted Man and the Ghost’s Bargain',
   'The Iliad', 'The Importance of Being Earnest', 'The Man Who Was Thursday', 'The Merry Wives of Windsor',
-  'The Metamorphosis', 'The Odyssey', 'The Picture of Dorian Gray', 'The Railway Children',
+  'The Metamorphosis', 'The Odyssey', 'The Picture of Dorian Gray', 'The Railway Children', 'The Railway Children Return',
   'The Rape of Lucrece', 'The Rape of the Lock', 'The Red Badge of Courage', 'The Rime of the Ancient Mariner',
   'The Scarlet Letter', 'The Sign of Four', 'The Sorrows of Young Werther', 'The Taming of the Shrew',
   'The Tragedy of Pudd’nhead Wilson', 'The Turn of the Screw', 'The Two Gentlemen of Verona',
@@ -1527,7 +1527,10 @@ const PROSE_TITLES = [
   'The National Era', 'The Dark Blue', 'The Mercury Theatre on the Air', 'Vampyr', 'The Vampire Lovers', 'The Angel of Pain',
   'The House by the Churchyard', 'Dublin University Magazine', 'The Phantom World', 'Basilikon Doron', 'Being and Time',
   'Existentialism from Dostoevsky to Sartre', 'Green Hills of Africa', 'Ikiru', 'Iván Ilých and Hadji Murád',
-  'Prospero’s Books', 'Four Nights of a Dreamer', 'The Great Tradition', 'Apocalypse Now', 'Winter Notes on Summer Impressions', 'Poems on Various Subjects'
+  'Prospero’s Books', 'Four Nights of a Dreamer', 'The Great Tradition', 'Apocalypse Now', 'Winter Notes on Summer Impressions', 'Poems on Various Subjects',
+  'The Troublesome Reign of King John', 'More Ghost Stories of an Antiquary', 'A Key to Uncle Tom’s Cabin', 'The Authoress of the Odyssey',
+  'Scrooge; or, Marley’s Ghost', 'Blackwood’s Magazine', 'Beeton’s Christmas Annual', 'Quarterly Review', 'Otechestvennye zapiski', 'Epokha',
+  'The Strand Magazine', 'Strand Magazine', 'Sibylline Leaves', 'Poems of Coleridge', 'The Sketch Book of Geoffrey Crayon, Gent.'
 ];
 // After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
 // these can only be the work, though elsewhere they also name a place or thing.
@@ -1537,7 +1540,8 @@ const POSSESSIVE_TITLES = [
   'Mrs Dalloway', 'Doctor Faustus', 'Duchess of Malfi', 'The Merchant of Venice',
   'The Hound of the Baskervilles', 'Middlemarch', 'Oroonoko', 'Pamela', 'Frankenstein',
   'Jane Eyre', 'Jekyll and Hyde', 'Dracula', 'The Tower', 'White Nights',
-  'Ethan Frome', 'Chronicles', 'Poetics', 'Pandosto', 'History of Civilization', 'Masquerade', 'Manfred', 'Dead of Night', 'Life of William Blake'
+  'Ethan Frome', 'Chronicles', 'Poetics', 'Pandosto', 'History of Civilization', 'Masquerade', 'Manfred', 'Dead of Night', 'Life of William Blake',
+  'Carmilla', 'Toad of Toad Hall', 'The Pioneer'
 ];
 // In a run of titles ("The Woman in White and The Moonstone") a name that
 // sits next to an italic title is a title too.
@@ -1545,7 +1549,7 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
   'Alice', 'Tom Sawyer', 'Huckleberry Finn', 'Hamlet', 'Macbeth', 'Othello', 'King Lear', 'Julius Caesar',
   'Coriolanus', 'Cymbeline', 'Richard II', 'Richard III', 'Henry V', 'White Fang', 'Carmilla', 'Twelfth Night',
   'Romeo and Juliet', 'Antony and Cleopatra', 'Titus Andronicus', 'Wuthering Heights', 'The Moonstone',
-  'Moreau', 'Troilus and Cressida', 'Pericles', 'Uncle Silas'
+  'Moreau', 'Troilus and Cressida', 'Pericles', 'Uncle Silas', 'The Double'
 ]);
 // Titles that are also the name of a character, a king or a place, set in
 // italics only where the sentence means the work. Each phrase is matched as
@@ -1614,7 +1618,13 @@ const TITLE_PHRASES = [
   'In {Émile}, Rousseau recommends', 'hunting; in {Lucrece} a Roman wife', 'which {Lucrece} (1594) supplied',
   'tragedy {Appius and Virginia}', '(1863) and {Uncle Silas} (1864)',
   // Benson's first volume shares its name with its title story; this means the book.
-  'preface to {The Room in the Tower}'
+  'preface to {The Room in the Tower}',
+  // Melville's novel had a different title in London; Blackwood's first
+  // collection is named for a story; the magazine is often just Blackwood's.
+  'as {The Whale} in London', '{The Empty House}, Blackwood’s first collection', '{Carmilla} begins in',
+  'in {Blackwood’s}', 'slide on {Blackwood’s} and the', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
+  'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
+  'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw'
 ];
 const phraseText = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)');
 const titlePhrases = TITLE_PHRASES.map(phrase => {
@@ -1679,7 +1689,11 @@ function italiciseProseTitles(html, source) {
     for (let index = stack.length - 1; index >= 0; index -= 1) {
       if (PROSE_BLOCKS.has(stack[index])) { block = index; break; }
     }
-    if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || stack.slice(block + 1).some(tag => PROSE_SKIP_INSIDE.has(tag))) return token;
+    // A timeline entry's bold label is a phrase of prose like any other
+    // ("Carmilla appears in In a Glass Darkly"), so its titles are set too.
+    const inside = stack.slice(block + 1);
+    const timelineLabel = stack[block] === 'dd' && inside.length === 1 && inside[0] === 'strong';
+    if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || (!timelineLabel && inside.some(tag => PROSE_SKIP_INSIDE.has(tag)))) return token;
     const mark = (title, offset, text) => {
       if (titleReport) titleReport.push(pageHref(source) + '\t' + text.slice(Math.max(0, offset - 50), offset).replace(/\s+/g, ' ') + '[' + title + ']' + text.slice(offset + title.length, offset + title.length + 30).replace(/\s+/g, ' '));
       return '<em>' + title + '</em>';
