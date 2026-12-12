@@ -322,16 +322,17 @@ function placeNamed(quotation, text) {
 // does not, the guide picks up to two lines no other theme has used, preferring
 // the places the theme's own account points to and lines filed under this
 // theme first, and prints each with its analysis.
-function themeEvidence(book, theme, shown) {
-  const byId = new Map(book.quotations.map(quotation => [quotation.id, quotation]));
-  if (Array.isArray(theme.evidence) && theme.evidence.length) {
-    return theme.evidence
-      .map(entry => ({ quotation: byId.get(entry.quote), note: entry.note }))
-      .filter(entry => entry.quotation);
-  }
-  const tagged = book.quotations.filter(quotation => (quotation.themes || []).includes(theme.id));
-  const fresh = tagged.filter(quotation => !shown.has(quotation));
-  if (!fresh.length) return tagged.slice(0, 1).map(quotation => ({ quotation, note: '' }));
+function chosenEvidence(theme) {
+  return Array.isArray(theme.evidence) && theme.evidence.length > 0;
+}
+
+function taggedLines(book, theme) {
+  return book.quotations.filter(quotation => (quotation.themes || []).includes(theme.id));
+}
+
+// The theme's lines not yet shown, best first.
+function rankedLines(book, theme, shown) {
+  const fresh = taggedLines(book, theme).filter(quotation => !shown.has(quotation));
   const account = theme.summary + ' ' + (theme.development || '');
   const named = stagesNamed(book, account);
   const order = new Map(book.quotations.map((quotation, index) => [quotation, index]));
@@ -339,27 +340,97 @@ function themeEvidence(book, theme, shown) {
     (placeNamed(quotation, account) ? 4 : 0) +
     (named.has(quotation.stage) ? 2 : 0) +
     ((quotation.themes || [])[0] === theme.id ? 2 : 0);
-  const ranked = fresh.slice().sort((a, b) => score(b) - score(a) || order.get(a) - order.get(b));
-  const first = ranked[0];
-  const second = ranked.find(quotation => quotation !== first && quotation.stage !== first.stage) || ranked[1];
-  return [first, second].filter(Boolean)
+  return fresh.sort((a, b) => score(b) - score(a) || order.get(a) - order.get(b));
+}
+
+// A second line, from a different part of the book where there is one.
+function secondLine(ranked, first) {
+  return ranked.find(quotation => quotation !== first && quotation.stage !== first.stage) || ranked.find(quotation => quotation !== first);
+}
+
+function themeEvidence(book, theme, shown) {
+  const byId = new Map(book.quotations.map(quotation => [quotation.id, quotation]));
+  if (chosenEvidence(theme)) {
+    return theme.evidence
+      .map(entry => ({ quotation: byId.get(entry.quote), note: entry.note }))
+      .filter(entry => entry.quotation);
+  }
+  const ranked = rankedLines(book, theme, shown);
+  if (!ranked.length) return taggedLines(book, theme).slice(0, 1).map(quotation => ({ quotation, note: '' }));
+  const order = new Map(book.quotations.map((quotation, index) => [quotation, index]));
+  return [ranked[0], secondLine(ranked, ranked[0])].filter(Boolean)
     .sort((a, b) => order.get(a) - order.get(b))
     .map(quotation => ({ quotation, note: '' }));
 }
 
-// A quotation that serves several themes is printed under one of them, so the
-// page does not show the same lines twice. A theme whose quotations have all
-// appeared above it still keeps one.
-function themes(book) {
-  const shown = new Set();
-  // Lines a record has chosen for one theme are not offered to another.
+// Lines a record has chosen for one theme are not offered to another.
+function recordChoices(book) {
   const byId = new Map(book.quotations.map(quotation => [quotation.id, quotation]));
+  const shown = new Set();
   for (const theme of book.themes) for (const entry of theme.evidence || []) if (byId.has(entry.quote)) shown.add(byId.get(entry.quote));
+  return shown;
+}
+
+// Each theme in page order takes its best two lines. `repeats` counts the
+// themes left with nothing new to show.
+function evidenceInOrder(book) {
+  const shown = recordChoices(book);
+  const picks = new Map();
+  let repeats = 0;
+  for (const theme of book.themes) {
+    const fresh = chosenEvidence(theme) || rankedLines(book, theme, shown).length > 0;
+    const evidence = themeEvidence(book, theme, shown);
+    if (!fresh && evidence.length) repeats += 1;
+    evidence.forEach(entry => shown.add(entry.quotation));
+    picks.set(theme, evidence);
+  }
+  return { picks, repeats };
+}
+
+// Every theme takes one line before any takes a second, the themes with the
+// fewest lines choosing first.
+function evidenceSpread(book) {
+  const shown = recordChoices(book);
+  const picks = new Map();
+  const automatic = book.themes.filter(theme => !chosenEvidence(theme));
+  for (const theme of book.themes) if (chosenEvidence(theme)) picks.set(theme, themeEvidence(book, theme, shown));
+  const scarcest = automatic.slice().sort((a, b) => taggedLines(book, a).length - taggedLines(book, b).length);
+  for (const theme of scarcest) {
+    const first = rankedLines(book, theme, shown)[0];
+    picks.set(theme, first ? [first] : []);
+    if (first) shown.add(first);
+  }
+  for (const theme of automatic) {
+    const lines = picks.get(theme);
+    if (lines.length !== 1) continue;
+    const second = secondLine(rankedLines(book, theme, shown), lines[0]);
+    if (second) { lines.push(second); shown.add(second); }
+  }
+  let repeats = 0;
+  const order = new Map(book.quotations.map((quotation, index) => [quotation, index]));
+  for (const theme of automatic) {
+    const lines = picks.get(theme);
+    if (!lines.length && taggedLines(book, theme).length) { lines.push(taggedLines(book, theme)[0]); repeats += 1; }
+    picks.set(theme, lines.sort((a, b) => order.get(a) - order.get(b)).map(quotation => ({ quotation, note: '' })));
+  }
+  return { picks, repeats };
+}
+
+// A quotation that serves several themes is printed under one of them, so the
+// page does not show the same lines twice. Where choosing in page order would
+// leave a theme with only lines already shown above it, every theme takes one
+// line before any takes a second; a theme that still has nothing new keeps one
+// line.
+function themes(book) {
+  let { picks, repeats } = evidenceInOrder(book);
+  if (repeats) {
+    const spread = evidenceSpread(book);
+    if (spread.repeats < repeats) picks = spread.picks;
+  }
   const stageWord = book.form === 'play' ? 'Through the play' : book.form === 'poem' ? 'Through the poem' : 'Through the book';
   const entries = book.themes.map(theme => {
     const tagged = book.quotations.filter(quotation => (quotation.themes || []).includes(theme.id));
-    const evidence = themeEvidence(book, theme, shown);
-    evidence.forEach(entry => shown.add(entry.quotation));
+    const evidence = picks.get(theme);
     const items = evidence.map(({ quotation, note }) =>
       '<div class="guide-evidence-item">' + shortQuote(book, quotation) +
       '<p class="guide-evidence-note">' + escapeHtml(note || quotation.analysis) + '</p></div>').join('');
@@ -421,13 +492,37 @@ function quotations(book) {
   ).join('');
 }
 
+// One line for each technique, a line no other technique has used where there
+// is one. If choosing in page order would print a line twice, the techniques
+// with the fewest lines choose first.
+function techniqueExamples(book) {
+  const linesFor = technique => book.quotations.filter(quotation => (quotation.techniques || []).includes(technique.id));
+  const choose = order => {
+    const shown = new Set();
+    const picks = new Map();
+    let repeats = 0;
+    for (const technique of order) {
+      const tagged = linesFor(technique);
+      const example = tagged.find(quotation => !shown.has(quotation));
+      if (example) shown.add(example);
+      else if (tagged.length) repeats += 1;
+      picks.set(technique, example || tagged[0]);
+    }
+    return { picks, repeats };
+  };
+  let chosen = choose(book.techniques);
+  if (chosen.repeats) {
+    const scarce = choose(book.techniques.slice().sort((a, b) => linesFor(a).length - linesFor(b).length));
+    if (scarce.repeats < chosen.repeats) chosen = scarce;
+  }
+  return chosen.picks;
+}
+
 function formAndLanguage(book) {
   if (!book.techniques.length) return '<p>There is no separate note on form and language for this book yet.</p>';
-  const shown = new Set();
+  const examples = techniqueExamples(book);
   const entries = book.techniques.map(technique => {
-    const tagged = book.quotations.filter(quotation => (quotation.techniques || []).includes(technique.id));
-    const example = tagged.find(quotation => !shown.has(quotation)) || tagged[0];
-    if (example) shown.add(example);
+    const example = examples.get(technique);
     return '<section class="guide-entry" id="astor-technique-' + escapeHtml(technique.id) + '">' +
       '<h2>' + escapeHtml(technique.name) + '</h2>' +
       '<p class="guide-definition">' + escapeHtml(technique.definition) + '</p>' +

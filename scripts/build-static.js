@@ -1643,6 +1643,10 @@ const listJoin = '(?:,| and| or| to|, and|, or)';
 const listedTitlePattern = new RegExp(
   '(?<=</em>' + listJoin + ' )(' + titleAlternation(LISTED_TITLES) + ')' + titleEnd +
   '|(?<![\\p{L}\\p{N}‘“"\'>])(' + titleAlternation(LISTED_TITLES) + ')(?=' + listJoin + ' <em>)', 'gu');
+// An initial is a capital and a full stop, followed by another initial or a
+// name. "I." is the pronoun or a regnal numeral, and a sentence that ends on a
+// letter ("Act V. It", "Hand D. The") is left to break as usual.
+const initialPattern = /(?<![\p{L}\p{N}.])((?!I\.)\p{Lu}\.) (?=\p{Lu}\.|(?!(?:The|It|He|She|They|We|This|That|These|In|On|At|As|A|An|His|Her|Its|But|And|From|Most|When|Then|There)(?![\p{L}’']))\p{Lu}[\p{L}’'])/gu;
 const PROSE_BLOCKS = new Set(['p', 'li', 'dd', 'td', 'figcaption']);
 const PROSE_SKIP_ANYWHERE = new Set(['nav', 'header', 'footer', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'select', 'button', 'label', 'summary', 'title']);
 const PROSE_SKIP_INSIDE = new Set(['a', 'em', 'i', 'cite', 'strong', 'b', 'q', 'code', 'small', 'time', 'abbr', 'mark', 'sup', 'option']);
@@ -1701,7 +1705,9 @@ function italiciseProseTitles(html, source) {
       if (next === result) break;
       result = next;
     }
-    return result;
+    // A name's initials stay with each other and with the surname
+    // ("E. F. Benson"), so no line ends on a stranded initial.
+    return result.replace(initialPattern, '$1&nbsp;');
   });
   return html.slice(0, start) + body + html.slice(end);
 }

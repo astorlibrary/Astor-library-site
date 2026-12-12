@@ -2364,6 +2364,13 @@ main .book-end-nav {
   border-bottom: 0;
 }
 
+/* A Study Edition page is a single section: its closing rule already
+   separates the end links, so they need no second rule of their own. */
+main.book-page .book-top + .book-end-nav {
+  margin-top: 0;
+  border-top: 0;
+}
+
 main .book-end-nav a {
   color: var(--text-muted, var(--ed-muted));
   font: 400 15px/1.4 var(--sans);
