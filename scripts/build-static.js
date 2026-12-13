@@ -1530,7 +1530,39 @@ const PROSE_TITLES = [
   'Prospero’s Books', 'Four Nights of a Dreamer', 'The Great Tradition', 'Apocalypse Now', 'Winter Notes on Summer Impressions', 'Poems on Various Subjects',
   'The Troublesome Reign of King John', 'More Ghost Stories of an Antiquary', 'A Key to Uncle Tom’s Cabin', 'The Authoress of the Odyssey',
   'Scrooge; or, Marley’s Ghost', 'Blackwood’s Magazine', 'Beeton’s Christmas Annual', 'Quarterly Review', 'Otechestvennye zapiski', 'Epokha',
-  'The Strand Magazine', 'Strand Magazine', 'Sibylline Leaves', 'Poems of Coleridge', 'The Sketch Book of Geoffrey Crayon, Gent.'
+  'The Strand Magazine', 'Strand Magazine', 'Sibylline Leaves', 'Poems of Coleridge', 'The Sketch Book of Geoffrey Crayon, Gent.',
+  'The Insulted and Injured',
+  // Titles first gathered from the timeline labels.
+  'The Passionate Pilgrim', 'Palladis Tamia', 'Orlando Furioso', 'Hecatommithi', 'Promos and Cassandra',
+  'Astrophil and Stella', 'Through the Looking-Glass', 'The Marriage of Heaven and Hell', 'Le Morte d’Arthur',
+  'Lady Windermere’s Fan', 'A Woman of No Importance', 'An Ideal Husband', 'The Time Machine',
+  'The Island of Doctor Moreau', 'Wide Sargasso Sea', 'Crime and Punishment', 'War and Peace', 'Mansfield Park',
+  'Northanger Abbey', 'Jude the Obscure', 'Far from the Madding Crowd', 'The Mayor of Casterbridge',
+  'David Copperfield', 'The House of Mirth', 'The Custom of the Country', 'Twice-Told Tales',
+  'The House of the Seven Gables', 'What Maisie Knew', 'Paradise Regained', 'Samson Agonistes', 'Areopagitica',
+  'A Tale of a Tub', 'The Battle of the Books', 'A Modest Proposal', 'Pillars of Society', 'Doktor Faustus',
+  'West Side Story', 'Kiss Me, Kate', 'Chimes at Midnight', 'Romeo + Juliet', 'The Napoleon of Notting Hill',
+  'The Night Land', 'The Voyage Out', 'Jacob’s Room', 'The Common Reader', 'Life of Charlotte Brontë',
+  'Seven Books of the Iliads', 'Troilus and Criseyde', 'Recuyell of the Historyes of Troye',
+  'The Shortest Way with the Dissenters', 'My Bondage and My Freedom', 'Life and Times of Frederick Douglass',
+  'A Vindication of the Rights of Woman', 'On the Origin of Species', 'Phantasms of the Living', 'Sir John in Love',
+  'Die lustigen Weiber von Windsor', 'Das Heimchen am Herd', 'Roméo et Juliette', 'Le notti bianche',
+  'The Boys from Syracuse', 'Catharine and Petruchio', 'Sauny the Scot', 'The Law Against Lovers',
+  'The Injured Princess', 'The Supernatural in Modern English Fiction', 'The Wind in the Rose-bush',
+  'Pictorial Review', 'The Two Magics', 'Idle Thoughts of an Idle Fellow', 'Three Men on the Bummel',
+  'The Story of the Treasure Seekers', 'Daemonologie', 'Declaration of Egregious Popish Impostures',
+  'The Famous Victories of Henry the Fifth', 'The True Tragedy of Richard the Third', 'The Taming of a Shrew',
+  'Seneca His Tenne Tragedies', 'Scillaes Metamorphosis', 'Farewell to Military Profession', 'Il Pecorone',
+  'Gesta Danorum', 'Anti-Machiavel', 'The Praise of Folly', 'Studies in the History of the Renaissance',
+  'Lord Arthur Savile’s Crime', 'Alice’s Adventures Under Ground', 'The Muppet Christmas Carol',
+  'Whistle and I’ll Come to You', 'Collier’s Weekly', 'The London Magazine', 'The New Magazine',
+  'Pall Mall Magazine', 'Weird Tales', 'Critical Review', 'Et dukkehjem', 'Kandukondain Kandukondain',
+  'Presumption; or, The Fate of Frankenstein', 'Travels into Several Remote Nations of the World',
+  'The Farther Adventures of Robinson Crusoe', 'Serious Reflections During the Life of Robinson Crusoe',
+  'A Yankee at the Court of King Arthur', 'The Drapier’s Letters', 'Essay on the Principle of Population',
+  'A Discovery of the Barmudas', 'A Voyage Round the World', 'General History of the Turks',
+  'The History of Timon of Athens, the Man-Hater', 'The Woman’s Prize, or The Tamer Tamed',
+  'Poems by Currer, Ellis and Acton Bell'
 ];
 // After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
 // these can only be the work, though elsewhere they also name a place or thing.
@@ -1541,7 +1573,7 @@ const POSSESSIVE_TITLES = [
   'The Hound of the Baskervilles', 'Middlemarch', 'Oroonoko', 'Pamela', 'Frankenstein',
   'Jane Eyre', 'Jekyll and Hyde', 'Dracula', 'The Tower', 'White Nights',
   'Ethan Frome', 'Chronicles', 'Poetics', 'Pandosto', 'History of Civilization', 'Masquerade', 'Manfred', 'Dead of Night', 'Life of William Blake',
-  'Carmilla', 'Toad of Toad Hall', 'The Pioneer'
+  'Carmilla', 'Toad of Toad Hall', 'The Pioneer', 'Pastorals'
 ];
 // In a run of titles ("The Woman in White and The Moonstone") a name that
 // sits next to an italic title is a title too.
@@ -1626,6 +1658,128 @@ const TITLE_PHRASES = [
   'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
   'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw'
 ];
+// Timeline labels whose titles none of the lists above can catch: the name
+// is also a character, a role or a common word, or the title is a rare one.
+// Each is the whole label as the guide data gives it, with its titles in
+// braces, and it is matched only as a whole label.
+const TIMELINE_LABELS = [
+  'Dickens begins reading the {Carol} in public', 'George Washington Cable gives Twain Malory’s {Le Morte d’Arthur}',
+  'British edition published as {A Yankee at the Court of King Arthur}', '{Peer Gynt} published',
+  '{Pillars of Society} published', '{Et dukkehjem} published in Copenhagen', 'Ibsen’s {Ghosts} published',
+  'Francis Meres lists the play in {Palladis Tamia}', '{The Hound of the Baskervilles} begins serialisation',
+  '{Alice’s Adventures Under Ground} given to Alice Liddell', '{Through the Looking-Glass} appears',
+  'Disney’s animated {Alice in Wonderland}', 'Painter’s {Palace of Pleasure}',
+  'Dorothy Scarborough’s {The Supernatural in Modern English Fiction}',
+  'Edith Wharton’s ‘Bewitched’ in {Pictorial Review}', 'Mary Sidney’s {Antonius} printed',
+  'Samuel Daniel’s {Cleopatra} published', '{Julius Caesar} first performed',
+  '{Antony and Cleopatra} most likely written', 'Dryden’s {All for Love} published', 'Lodge’s {Rosalynde} published',
+  'Marlowe’s {Hero and Leander} published', '{White Fang} published', 'First five stories published in {The Idler}',
+  '‘The Thing Invisible’ published in {The New Magazine}', 'Thomas Hull’s {The Twins}',
+  '{The Boys from Syracuse} opens on Broadway', 'North’s translation of Plutarch’s {Lives}',
+  'Shakespeare writes {Julius Caesar}', 'Shakespeare writes {Antony and Cleopatra}',
+  'Boucicault’s {Dot} opens in New York', 'Goldmark’s opera {Das Heimchen am Herd}', '{Cymbeline} written',
+  'D’Urfey rewrites it as {The Injured Princess}', 'Goethe’s {Faust, Part One}', 'Thomas Mann’s {Doktor Faustus}',
+  'Walter Pater’s {Studies in the History of the Renaissance}',
+  'Wilde publishes {Intentions} and {Lord Arthur Savile’s Crime}', '{De Profundis} is written in Reading Gaol',
+  'Polidori’s {The Vampyre} is published', '{Dracula} published by Archibald Constable and Company',
+  'Murnau’s {Nosferatu}', 'Two stories in the {Pall Mall Magazine}', 'Wharton’s {The House of Mirth} published',
+  '{Ethan Frome} published', 'Wharton’s {The Custom of the Country} published',
+  '{Frankenstein} published anonymously in three volumes',
+  '{Presumption; or, The Fate of Frankenstein} opens in London', '{David Copperfield} completed',
+  '{A Tale of a Tub} and {The Battle of the Books} published', 'Swift writes {The Drapier’s Letters}',
+  '{Travels into Several Remote Nations of the World} published', 'Swift’s {A Modest Proposal} published',
+  'Saxo Grammaticus writes the Amleth story into the {Gesta Danorum}', '{Hamlet} most likely completed',
+  'Kenneth Branagh films a full-text {Hamlet}', '{Almayer’s Folly}',
+  '{The Famous Victories of Henry the Fifth} printed', 'Orson Welles’s {Chimes at Midnight}',
+  '{Henry V} written and first performed', '{Poems by Currer, Ellis and Acton Bell}', '{Jane Eyre} published',
+  '{Wuthering Heights} and {Agnes Grey} appear', 'Gaskell’s {Life of Charlotte Brontë}',
+  'Stevenson’s {Kidnapped} published', 'Orson Welles’s modern-dress {Caesar}', 'Shakespeare writes {King John}',
+  'Sidney’s {Arcadia}', 'The anonymous {King Leir} performed',
+  'Harsnett’s {Declaration of Egregious Popish Impostures}', 'Nahum Tate’s {History of King Lear}',
+  'Coleridge begins {The Ancyent Marinere} on a walk', 'Southey’s hostile review in the {Critical Review}',
+  '{A Warning to the Curious} published', '{The Collected Ghost Stories} published',
+  'Jonathan Miller’s BBC film {Whistle and I’ll Come to You}', '{Macbeth} most likely written and first performed',
+  'Verdi’s {Macbeth} premieres in Florence',
+  'Orson Welles directs the Federal Theatre Project’s Black-cast {Macbeth}', 'Cinthio’s {Hecatommithi}',
+  'George Whetstone’s {Promos and Cassandra}', 'Davenant’s {The Law Against Lovers}', '{Henry IV Part 1} printed',
+  'Nicolai’s {Die lustigen Weiber von Windsor}', 'Verdi’s {Falstaff}', 'Vaughan Williams’s {Sir John in Love}',
+  '{Pierre} is published and the reviews turn hostile', '{The Voyage Out} published', '{Jacob’s Room} published',
+  '{Mrs Dalloway} published on 14 May', 'Woolf’s {The Common Reader} published',
+  'Ariosto’s {Orlando Furioso} first published', 'Bandello’s {Novelle}',
+  'Sir John Harington translates {Orlando Furioso}', 'The {Narrative} published in Boston',
+  'Chernyshevsky’s {What Is to Be Done?}', 'Cinthio’s {Hecatommithi} published',
+  'Knolles’s {General History of the Turks}', '{Areopagitica} published',
+  '{Paradise Regained} and {Samson Agonistes} published together', 'Blake begins {The Marriage of Heaven and Hell}',
+  '{Mansfield Park} published', '{Emma} published', '{Northanger Abbey} and {Persuasion} published together',
+  'Galton’s {Finger Prints} published', 'Serialised in {The Century}',
+  '{The True Tragedy of Richard the Third} printed', '{Robinson Crusoe} published',
+  '{The Farther Adventures of Robinson Crusoe} published',
+  '{Serious Reflections During the Life of Robinson Crusoe} published', 'Matteo Bandello publishes his {Novelle}',
+  'Arthur Brooke’s poem {Romeus and Juliet} published', 'Gounod’s {Roméo et Juliette}', '{West Side Story} opens',
+  'Baz Luhrmann’s {Romeo + Juliet}', 'Early version, {Elinor and Marianne}, probably written',
+  '{Kandukondain Kandukondain}, a Tamil film adaptation', 'Sidney’s {Astrophil and Stella} printed',
+  '{Venus and Adonis} published', 'Sonnets 138 and 144 printed in {The Passionate Pilgrim}',
+  'Gilchrist’s {Life of Blake}', '{The Taming of a Shrew}, a closely related play, printed',
+  'Fletcher’s {The Woman’s Prize, or The Tamer Tamed}', 'John Lacy’s {Sauny the Scot}',
+  'Garrick’s {Catharine and Petruchio}', '{Kiss Me, Kate} opens on Broadway', 'Serialised in {The Graphic}',
+  'Roman Polanski’s {Tess}', '{Pudd’nhead Wilson} published', '{At Fault}, Chopin’s first novel, published',
+  'Chopin’s {Bayou Folk} published', 'Chopin begins the novel, then titled {A Solitary Soul}',
+  'Malthus’s {Essay on the Principle of Population}', '{War and Peace} completed', '{Punch} begins publication',
+  'The serial begins in {Punch}', '{The White Devil} printed',
+  'National prohibition takes effect, and {This Side of Paradise} is published', 'Basil Rathbone’s {Hound}',
+  'Hammer’s {Hound}', 'Hodgson’s {The Night Land} published',
+  '{Lady Windermere’s Fan} opens at the St James’s Theatre', '{A Woman of No Importance} opens',
+  '{Earnest} written, largely at Worthing', '{An Ideal Husband} opens in January',
+  'Chesterton’s first novel, {The Napoleon of Notting Hill}', 'Chesterton dies; his {Autobiography} published',
+  '{The Moonstone} serialised', 'James Joyce’s {Ulysses}',
+  '‘The Nose’ appears, {The Government Inspector} is staged, and Gogol leaves Russia',
+  'Frederick of Prussia’s {Anti-Machiavel} appears',
+  '{The Story of the Treasure Seekers}, and the move to Well Hall', 'Serialisation in {The London Magazine}',
+  'George Shelvocke’s {A Voyage Round the World} published', 'Cook’s {Resolution} crosses the Antarctic Circle',
+  '{Frankenstein} quotes the poem', 'Hawthorne’s {Twice-Told Tales} published',
+  'Hawthorne’s {The House of the Seven Gables} published', 'Jourdain’s {A Discovery of the Barmudas} printed',
+  'Dryden and Davenant’s {The Enchanted Island}', '{Guy Domville} fails at the St James’s Theatre',
+  '{What Maisie Knew} published', 'Serialised in {Collier’s Weekly}', 'Jack Clayton’s film {The Innocents}',
+  'Montemayor’s {Diana}', '{The Wendigo} published', '{The Golden Age} published',
+  'Jonson mocks plays of this kind in {Bartholomew Fair}', 'Garrick’s {Florizel and Perdita}',
+  '{HMS Pinafore} opens in London', 'Jerome’s {Idle Thoughts of an Idle Fellow} published',
+  'The serial begins in {Home Chimes}', '{Three Men on the Bummel}, the sequel, published',
+  'Shadwell’s {The History of Timon of Athens, the Man-Hater}',
+  '{The New Oxford Shakespeare} prints it as a collaboration', '{Seneca His Tenne Tragedies} printed in English',
+  '{Titus Andronicus} written', 'Julie Taymor’s film {Titus}', 'Chaucer finishes {Troilus and Criseyde}',
+  'Caxton prints the {Recuyell of the Historyes of Troye}', 'Lydgate’s {Troy Book} printed',
+  'Chapman’s {Seven Books of the Iliads}', 'A rival {Troilus} for the Admiral’s Men',
+  'Dryden’s {Truth Found Too Late}', 'Barnabe Riche’s {Farewell to Military Profession}',
+  '{The Praise of Folly} printed', 'Machiavelli writes {The Prince}', 'Lodge’s {Scillaes Metamorphosis}',
+  '{The Time Machine} published', '{The Island of Doctor Moreau} published', '{White Fang} serialised and published',
+  'Visconti’s {Le notti bianche}', '{Poems by Currer, Ellis and Acton Bell} published',
+  '{Wuthering Heights} published', '{The Muppet Christmas Carol}',
+  'William Dean Howells praises the book in {Harper’s}', '{BBC Television Shakespeare}',
+  'Madeline Yale Wynne’s ‘The Little Room’ in {Harper’s}',
+  'Mary Wilkins Freeman collects {The Wind in the Rose-bush}',
+  'Olivia Howard Dunbar’s ‘The Shell of Sense’ in {Harper’s}', 'Ellen Glasgow’s ‘The Shadowy Third’ in {Scribner’s}',
+  '{See If You Like It; or, ’Tis All a Mistake}', 'A periodical called {The Cricket} is proposed and dropped',
+  'Dickens edits the {Daily News}', 'Mary Wollstonecraft publishes {A Vindication of the Rights of Woman}',
+  'William Godwin publishes {Political Justice}', 'Edison Studios releases the first screen {Frankenstein}',
+  '{Wide Sargasso Sea}', 'Darwin publishes {On the Origin of Species}', 'Francis Meres lists it in {Palladis Tamia}',
+  'James VI publishes {Daemonologie}', 'Simon Forman records seeing {Macbeth} at the Globe',
+  'Douglass founds {The North Star} in Rochester', 'Douglass publishes {My Bondage and My Freedom}',
+  'Douglass publishes {Life and Times of Frederick Douglass}',
+  'Defoe pilloried for {The Shortest Way with the Dissenters}', 'Lovecraft’s ‘The Outsider’ in {Weird Tales}',
+  'Wilkie Collins publishes {The Moonstone}', '{Far from the Madding Crowd}', '{The Mayor of Casterbridge}',
+  'The {Hound} in {The Strand}', '{Arabesques} includes ‘Nevsky Prospect’, ‘The Portrait’ and ‘Diary of a Madman’',
+  'The first {Rape of the Lock}', 'The {Sea Venture} wrecked on Bermuda', 'Collected in {The Two Magics}',
+  'Jerome publishes {My Life and Times}', 'Jonson jokes about it in {Bartholomew Fair}', '{Visum et Repertum}',
+  '{Uncle Silas}', '{Rights of Man}', 'Dickens reads the {Cricket} in public', 'Huysmans publishes {À rebours}',
+  '{Phantasms of the Living}', '{Dodo}', '{Dead of Night}', 'The whaleship {Essex} is sunk by a sperm whale',
+  '{Typee} makes him briefly famous', '{Crime and Punishment}', '{L’Esprit souterrain}',
+  '{First Impressions} drafted', '{First Impressions} offered to a publisher and refused', '{Plessy v. Ferguson}',
+  '{Songs of Innocence}', '{Songs of Experience} and the prospectus', 'The combined {Songs}', '{Jude the Obscure}',
+  '{A Confession}', 'Chesterton publishes {Heretics}', '{Il Pecorone} reaches print', 'The {Pastorals}',
+  '{The Dunciad}', '{Felix and Philiomena} at court', '{Diana} in English', '{The Nursery ‘Alice’}'
+];
+const timelineLabels = new Map(TIMELINE_LABELS.map(label => [label.replace(/[{}]/g, ''), label]));
+const usedTimelineLabels = new Set();
 const phraseText = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/’/g, '(?:’|&rsquo;|&#8217;)');
 const titlePhrases = TITLE_PHRASES.map(phrase => {
   const parts = phrase.split(/(\{[^}]+\})/).filter(Boolean);
@@ -1694,6 +1848,13 @@ function italiciseProseTitles(html, source) {
     const inside = stack.slice(block + 1);
     const timelineLabel = stack[block] === 'dd' && inside.length === 1 && inside[0] === 'strong';
     if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || (!timelineLabel && inside.some(tag => PROSE_SKIP_INSIDE.has(tag)))) return token;
+    if (timelineLabel) {
+      const marked = timelineLabels.get(token.replace(/&rsquo;|&#8217;/g, '’').replace(/&amp;/g, '&'));
+      if (marked) {
+        usedTimelineLabels.add(marked);
+        return marked.replace(/&/g, '&amp;').replace(/\{([^}]+)\}/g, '<em>$1</em>').replace(initialPattern, '$1&nbsp;');
+      }
+    }
     const mark = (title, offset, text) => {
       if (titleReport) titleReport.push(pageHref(source) + '\t' + text.slice(Math.max(0, offset - 50), offset).replace(/\s+/g, ' ') + '[' + title + ']' + text.slice(offset + title.length, offset + title.length + 30).replace(/\s+/g, ' '));
       return '<em>' + title + '</em>';
@@ -1935,6 +2096,7 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
 if (titleReport) {
   const unused = TITLE_PHRASES.filter(phrase => !usedTitlePhrases.has(phrase)).map(phrase => 'UNUSED PHRASE\t' + phrase);
+  unused.push(...TIMELINE_LABELS.filter(label => !usedTimelineLabels.has(label)).map(label => 'UNUSED LABEL\t' + label));
   fs.writeFileSync(process.env.ASTOR_TITLE_REPORT, titleReport.concat(unused).join('\n') + '\n');
 }
 
