@@ -12,8 +12,6 @@ require('./rebuild-concise-catalogue');
 require('./rebuild-october-catalogue').build();
 require('./rebuild-format-release');
 require('./rebuild-book-depth');
-require('./rebuild-resources');
-require('./rebuild-resource-additions');
 require('./rebuild-study-pages');
 require('./rebuild-generated-study-pages').build();
 require('./rebuild-study-index');
@@ -201,7 +199,7 @@ const html = `<!doctype html>
     <details class="browse-menu"><summary>Browse collections</summary><div class="browse-panel">
       <a class="browse-card" href="/ancient-epic/" style="--browse-image:url('/Ancient%20and%20Epic.png')"><span>Ancient &amp; Epic</span></a><a class="browse-card" href="/renaissance-early-modern/" style="--browse-image:url('/Renaissance%20and%20Early%20Modern.png')"><span>Renaissance &amp; Early Modern</span></a><a class="browse-card" href="/shakespeare/" style="--browse-image:url('/Shakespeare.png')"><span>Shakespeare</span></a><a class="browse-card" href="/restoration-enlightenment/" style="--browse-image:url('/Restoration%20and%20Enlightenment.png')"><span>Restoration &amp; Enlightenment</span></a><a class="browse-card" href="/romantic-regency/" style="--browse-image:url('/Romantic%20and%20Regency.png')"><span>Romantic &amp; Regency</span></a><a class="browse-card" href="/victorian/" style="--browse-image:url('/Victorian.png')"><span>Victorian</span></a><a class="browse-card" href="/american/" style="--browse-image:url('/American%20Classics.png')"><span>American Classics</span></a><a class="browse-card" href="/modern/" style="--browse-image:url('/Modern%20Classics.png')"><span>Modern Classics</span></a><a class="browse-card" href="/study/" style="--browse-image:url('/Study%20Resources.png')"><span>Study Editions</span></a>
     </div></details>
-    <a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a>
+    <a class="nav-link" href="/study/">Study editions</a>
   </nav>
 </header>
 <main class="page-wrap catalog-page">
@@ -211,7 +209,7 @@ const html = `<!doctype html>
   </section>
   <p id="catalog-empty" class="catalog-empty" hidden>No books match that search. Try a different title or author, or <a href="/explore/">search the whole catalogue</a>, which also covers guides, writers and subjects.</p>
 </main>
-<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and free literature resources.</p></div><div class="footer-links"><a href="/">Home</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a><a href="/resources/">Free resources</a></div></footer>
+<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a></div></footer>
 </body></html>`;
 
 fs.writeFileSync(path.join(root, 'library/index.html'), html);

@@ -218,15 +218,13 @@ function addEntry(kind, title, href, note, terms, image, also) {
 }
 
 // The names the search uses for each kind of page (assets/astor/search.mjs
-// says what each means to a reader): the web study guides are "Study guide",
-// the slide guides under /resources/ are "Slide guide", and the printed
-// Study Editions are "Study Edition".
+// says what each means to a reader): the web study guides are "Study guide"
+// and the printed Study Editions are "Study Edition".
 const discoveryGroups = [
   ['books', 'Book'],
   ['authors', 'Writer'],
   ['subjects', 'Subject'],
   ['collections', 'Collection'],
-  ['resources', 'Slide guide'],
   ['studyEditions', 'Study Edition'],
   ['passages', 'Close reading'],
   ['seasons', 'Seasonal']
@@ -260,9 +258,6 @@ for (const [group, label] of discoveryGroups) {
       const card = passageCards[item.href.split('/')[2]];
       note = card?.small || relatedTitles.join(', ');
       terms.push(item.search, ...relatedTitles, 'close reading passage annotated');
-    } else if (label === 'Slide guide') {
-      note = relatedTitles.join(', ') || item.subject || '';
-      terms.push(...relatedTitles, ...(item.tags || []).slice(0, 2), 'slides illustrated guide');
     } else if (label === 'Study Edition') {
       note = item.paired ? 'Two texts in one volume' : (related[0]?.author || '');
       terms.push(...relatedTitles, 'study edition printed print book buy');
@@ -366,7 +361,6 @@ for (const tool of [
   ['Tool', 'Close readings', '/passage-room/', 'Famous passages with notes on the exact words', 'close readings passages passage room annotated'],
   ['Tool', 'Quotations across the library', '/explore/quotations/', 'Every key line, by book, theme and technique', 'quotations quotes explorer filter'],
   ['Tool', 'Today’s five questions', '/today/', 'Five questions a day on books, plays and poems', 'daily puzzle today quiz five questions'],
-  ['Tool', 'Slide guides', '/resources/', 'Illustrated slides; a free account opens each guide after its first three', 'slides illustrated guides free resources presentations'],
   ['Tool', 'Study Editions', '/study/', 'Printed books with the text and study material together', 'study editions printed print'],
   ['Tool', 'My library', '/my-library/', 'Saved books, reading progress, scores and kept quotations', 'my library saved progress commonplace'],
   ['Tool', 'Literary terms', '/explore/techniques/', 'What each term means, with a line from a book using it', 'technique glossary terms devices'],

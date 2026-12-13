@@ -10,8 +10,8 @@
 // the words somebody might type }. Nothing here touches the page.
 
 // What each kind of result is called, and what a reader needs to know before
-// opening one: the web study guides are open, the slide guides ask for a free
-// account after their first slides, a Study Edition is a printed book.
+// opening one: the web study guides are open, a Study Edition is a printed
+// book.
 export const KINDS = {
   'Book': { label: 'Book', group: 'Books', note: 'The Astor edition' },
   'Study guide': { label: 'Study guide', group: 'Study guides', access: 'Free on the web' },
@@ -21,7 +21,6 @@ export const KINDS = {
   'Revise': { label: 'Revise', group: 'Revise', access: 'Free quizzes' },
   'Quotation': { label: 'Quotation', group: 'Quotations', access: 'With analysis' },
   'Close reading': { label: 'Close reading', group: 'Close readings', access: 'Free on the web' },
-  'Slide guide': { label: 'Slide guide', group: 'Slide guides', access: 'Free account after 3 slides' },
   'Study Edition': { label: 'Study Edition', group: 'Study Editions', access: 'Printed book' },
   'Character': { label: 'Character', group: 'Characters' },
   'Theme': { label: 'Theme', group: 'Themes' },
@@ -35,7 +34,7 @@ export const KINDS = {
 
 // The order the Search page sets its groups in.
 export const GROUP_ORDER = [
-  'Books', 'Study guides', 'Revise', 'Quotations', 'Acts, scenes and chapters', 'Close readings', 'Slide guides', 'Study Editions',
+  'Books', 'Study guides', 'Revise', 'Quotations', 'Acts, scenes and chapters', 'Close readings', 'Study Editions',
   'Characters', 'Themes', 'Literary terms', 'Writers', 'Subjects and collections', 'On the site'
 ];
 
@@ -50,20 +49,20 @@ export function kindInfo(kind) {
 // collection and the Christmas books before Scrooge, who matches only because
 // his book is A Christmas Carol. On an equal match, the pages a reader most
 // often wants come first: the book, its study guide, its key quotations and
-// its quizzes, then the printed Study Edition, the close readings and the
-// slide guides, and last the characters, themes and lines inside the guides.
+// its quizzes, then the printed Study Edition and the close readings, and
+// last the characters, themes and lines inside the guides.
 const WEIGHT = {
   Seasonal: 10, Writer: 10, Book: 9, 'Study guide': 8, 'Key quotations': 7, Revise: 7, Tool: 6,
-  'Study Edition': 6, 'Close reading': 5, 'Slide guide': 4, Subject: 4, Collection: 4, 'Guide part': 3,
+  'Study Edition': 6, 'Close reading': 5, Subject: 4, Collection: 4, 'Guide part': 3,
   Character: 2, Theme: 2, Technique: 2, Quotation: 1, Scene: 1
 };
 // Entries inside a larger page give up some of a name match to the page itself.
 const NAME_PENALTY = { Character: 1, Theme: 1, Technique: 1, Quotation: 2, 'Guide part': 4, Scene: 4 };
 // A name that is exactly what was typed comes first among its kind.
-const EXACT = new Set(['Book', 'Study guide', 'Key quotations', 'Revise', 'Study Edition', 'Writer', 'Seasonal', 'Subject', 'Collection', 'Tool', 'Slide guide', 'Close reading', 'Scene']);
+const EXACT = new Set(['Book', 'Study guide', 'Key quotations', 'Revise', 'Study Edition', 'Writer', 'Seasonal', 'Subject', 'Collection', 'Tool', 'Close reading', 'Scene']);
 // Kinds whose note names what they belong to (a book, a writer, a speaker).
 // Elsewhere the note is a description and counts as ordinary text.
-const OWNER_NOTE = new Set(['Book', 'Study guide', 'Guide part', 'Scene', 'Character', 'Theme', 'Quotation', 'Close reading', 'Slide guide', 'Study Edition']);
+const OWNER_NOTE = new Set(['Book', 'Study guide', 'Guide part', 'Scene', 'Character', 'Theme', 'Quotation', 'Close reading', 'Study Edition']);
 
 // Lower case, straight apostrophes dropped, punctuation read as a space, so
 // "Out damned spot" finds “Out, damned spot!” and "night's" finds “night’s”.
@@ -314,8 +313,8 @@ export function rank(entries, query) {
 
 // A short list for the palette: the best matches, with no one kind of result
 // allowed to crowd out the rest. A reader who types "Macbeth" sees the book,
-// the guide, the quotations, the quizzes, the Study Edition, a close reading
-// and a slide guide, not eleven things of one sort. The list carries `note`
+// the guide, the quotations, the quizzes, the Study Edition and a close
+// reading, not eleven things of one sort. The list carries `note`
 // when the search was respelled.
 export function shortlist(entries, query, limit = 12, perKind = 2) {
   const { results: all, note } = find(entries, query);

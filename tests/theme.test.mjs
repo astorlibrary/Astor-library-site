@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const theme = read('assets/theme.css');
-const sheets = ['styles', 'astor-study', 'navigation', 'home', 'account', 'seasons', 'presentation-viewer', 'seasonal-theme']
+const sheets = ['styles', 'astor-study', 'navigation', 'home', 'account', 'seasons', 'seasonal-theme']
   .map(name => ({ name, css: read(`assets/${name}.css`) }));
 
 const declared = css => new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(match => match[1]));
@@ -28,7 +28,7 @@ test('every dark-only token read by a stylesheet has a light fallback', () => {
 
 test('every theme token the stylesheets reach for is defined for dark mode', () => {
   const family = /^--(surface|surface-paper|surface-sand|surface-rgb|tint-amount|tint-ground|text|text-soft|text-muted|text-faint|line-rgb|wine-text|wine-rgb|gold-text|green-text|green-rgb|red-text|red-rgb|navy-rule|map-[a-z-]+|[a-z-]+-ink)$/;
-  const inline = [...['about', 'editorial', 'presentations', 'reading-routes', 'resources', 'site-index', 'study']
+  const inline = [...['about', 'editorial', 'reading-routes', 'site-index', 'study', 'gone']
     .map(page => ({ name: `${page}/index.html`, css: read(`${page}/index.html`) }))];
   for (const { name, css } of [...sheets, ...inline]) {
     for (const [, token] of css.matchAll(/var\((--[\w-]+)\s*,/g)) {

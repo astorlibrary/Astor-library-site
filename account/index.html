@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My Account | Astor Library</title>
-<meta name="description" content="Sign in or create a free account to read the slide guides in full and keep your place in them.">
+<meta name="description" content="Sign in to your Astor Library account, or change your email settings.">
 <meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="/assets/styles.css">
 <link rel="stylesheet" href="/assets/account.css">
@@ -12,9 +12,9 @@
 <script src="/assets/account.js" defer></script>
 </head>
 <body>
-<header class="site-header"><a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt=""><span class="word">LIBRARY</span></a><nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Resources</a></nav></header>
+<header class="site-header"><a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt=""><span class="word">LIBRARY</span></a><nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a></nav></header>
 <main class="account-page">
-  <section class="account-intro"><p class="kicker" data-account-intro-kicker>Account</p><h1 data-account-intro-title>Your Astor Library account.</h1><p data-account-intro-copy>The slide guides show their first three slides to everyone. A free account opens the rest and keeps your place. Nothing else on the site needs one.</p></section>
+  <section class="account-intro"><p class="kicker" data-account-intro-kicker>Account</p><h1 data-account-intro-title>Your Astor Library account.</h1><p data-account-intro-copy>Everything on Astor Library is open without an account. An account keeps your sign-in email and your choice about hearing from us.</p></section>
   <section class="account-shell" data-account-shell aria-label="Account access">
     <div class="account-main">
       <p class="account-loading" data-account-loading>Checking your account…</p>
@@ -35,13 +35,13 @@
           </form>
         </section>
         <section class="account-form" id="account-register-panel" role="tabpanel" aria-labelledby="account-register-tab" data-account-panel="register" hidden>
-          <h2>Create a free account.</h2><p>Your email is used for sign-in, account messages and resource access. Marketing email is optional.</p>
+          <h2>Create a free account.</h2><p>Your email is used for sign-in and account messages. Other email is optional.</p>
           <form data-register-form novalidate>
             <label for="register-email">Email address</label><input id="register-email" name="email" type="email" autocomplete="email" required>
             <label for="register-password">Password</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" aria-describedby="password-guidance" required>
             <p class="account-help" id="password-guidance">Use at least 8 characters. A password manager is recommended.</p>
             <label for="register-password-confirm">Confirm password</label><input id="register-password-confirm" name="password_confirm" type="password" autocomplete="new-password" minlength="8" required>
-            <label class="account-consent" for="marketing-consent"><input id="marketing-consent" name="marketing_consent" type="checkbox"><span>I would like to receive occasional emails from Astor Library about new books, resources and updates. I can withdraw this choice at any time.</span></label>
+            <label class="account-consent" for="marketing-consent"><input id="marketing-consent" name="marketing_consent" type="checkbox"><span>I would like to receive occasional emails from Astor Library about new books and updates. I can withdraw this choice at any time.</span></label>
             <p class="account-help">The marketing box is optional and is not selected for you. See the <a href="/privacy/">account and email privacy notice</a>.</p>
             <div class="account-turnstile" data-turnstile-action="signup" aria-label="Account security check"></div>
             <button class="account-submit" type="submit">Create account</button>
@@ -56,33 +56,12 @@
           <p class="account-dashboard-email">Signed in as <strong data-account-email></strong></p>
         </header>
 
-        <p class="account-library-status" data-library-status role="status" aria-live="polite">Loading your guides…</p>
-
-        <section class="account-library-section" aria-labelledby="continue-learning-title">
-          <header><p class="kicker">Last read</p><h3 id="continue-learning-title">Where you stopped</h3><p>Open a recently read guide at the last slide you reached.</p></header>
-          <div class="account-resource-grid account-resource-grid-featured" data-continue-list></div>
-          <p class="account-empty" data-continue-empty hidden>Open a slide guide and your place in it will appear here.</p>
-        </section>
-
-        <section class="account-library-section" aria-labelledby="saved-resources-title">
-          <header><p class="kicker">Saved</p><h3 id="saved-resources-title">Saved guides</h3><p>Guides you have saved, to come back to.</p></header>
-          <div class="account-resource-grid" data-saved-list></div>
-          <p class="account-empty" data-saved-empty hidden>You have not saved a guide yet. Use <strong>Save</strong> in any slide guide to add it here.</p>
-          <div class="account-load-more"><button class="account-secondary" type="button" data-load-more-saved hidden>Show more saved guides</button></div>
-        </section>
-
-        <section class="account-library-section" aria-labelledby="recently-viewed-title">
-          <header><p class="kicker">History</p><h3 id="recently-viewed-title">Recently opened</h3><p>The slide guides you opened most recently, newest first.</p></header>
-          <div class="account-recent-list" data-recent-list></div>
-          <p class="account-empty" data-recent-empty hidden>Guides you open will appear here.</p>
-        </section>
-
         <section class="account-library-section account-settings-section" aria-labelledby="account-settings-title">
           <header><p class="kicker">Settings</p><h3 id="account-settings-title">Account settings</h3><p>Your sign-in email, your email choice and your password. An account has no public profile.</p></header>
           <div class="account-settings-grid">
             <form class="account-form account-setting-card" data-consent-form>
               <h4>Astor Library email</h4>
-              <label class="account-toggle" for="current-marketing-consent"><span><strong>Occasional news and updates</strong><small>Receive email about new books, resources and Astor Library updates. This is optional.</small></span><input id="current-marketing-consent" data-current-consent name="marketing_consent" type="checkbox"><i aria-hidden="true"></i></label>
+              <label class="account-toggle" for="current-marketing-consent"><span><strong>Occasional news and updates</strong><small>Receive email about new books and Astor Library updates. This is optional.</small></span><input id="current-marketing-consent" data-current-consent name="marketing_consent" type="checkbox"><i aria-hidden="true"></i></label>
               <button class="account-submit" type="submit">Save email choice</button>
               <p class="account-status" data-form-status role="alert" tabindex="-1" hidden></p>
             </form>
@@ -105,8 +84,8 @@
           <details class="account-danger-zone">
             <summary>Delete this account</summary>
             <div class="account-danger-content">
-              <h4>Delete your account and saved guides</h4>
-              <p>This permanently removes your account, your saved guides, the list of guides you have opened and your email choice. It cannot be undone.</p>
+              <h4>Delete your account</h4>
+              <p>This permanently removes your account, your email choice and everything stored with the account. It cannot be undone.</p>
               <form class="account-delete-form" data-delete-account-form novalidate>
                 <label for="delete-account-password">Current password</label>
                 <input id="delete-account-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
@@ -121,9 +100,9 @@
         </section>
       </section>
     </div>
-    <aside class="account-aside"><p class="kicker">What needs an account</p><h2>Only the full slide guides.</h2><p>Books, writers, study guides, close readings, Revise and Today are all open without signing in.</p><p>Marketing consent stays separate from account access.</p></aside>
+    <aside class="account-aside"><p class="kicker">What needs an account</p><h2>Nothing on the site.</h2><p>Books, writers, study guides, close readings, Revise and Today are all open without signing in. My Library is kept in your browser.</p><p>Marketing consent stays separate from account access.</p></aside>
   </section>
 </main>
-<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and literature resources.</p></div><div class="footer-links"><a href="/resources/">Resources</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Support</a></div></footer>
+<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and study guides.</p></div><div class="footer-links"><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Support</a></div></footer>
 </body>
 </html>

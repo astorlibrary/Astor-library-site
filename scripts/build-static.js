@@ -37,8 +37,7 @@ function versionOf(assetPath) {
 
 const VERSIONED_ASSETS = [
   '/assets/styles.css', '/assets/astor-study.css', '/assets/home.css', '/assets/seasons.css',
-  '/assets/account.css', '/assets/presentation-viewer.css', '/assets/site.js', '/assets/catalogue.js',
-  '/assets/resources.js', '/assets/resource-library.js', '/assets/seasonal-theme.css',
+  '/assets/account.css', '/assets/site.js', '/assets/catalogue.js', '/assets/seasonal-theme.css',
   '/assets/theme.css', '/assets/editorial.css'
 ];
 
@@ -96,6 +95,8 @@ function optimisedImage(imagePath) {
 
 const excluded = new Set([
   '.agents',
+  // The retired slide guides are kept for the record but never published.
+  'archive',
   '.git',
   '.github',
   '.gitignore',
@@ -245,15 +246,6 @@ function bookContext(source) {
   return { book, collection };
 }
 
-function resourceContext(source) {
-  const href = pageHref(source);
-  if (!href.startsWith('/resources/') || href === '/resources/') return null;
-  const resource = discovery.resources?.find(item => item.href === href || item.legacyRoute === href);
-  if (!resource) return null;
-  const relatedBook = discovery.books?.find(book => resource.relatedBooks?.includes(book.href));
-  return { resource, relatedBook, href };
-}
-
 function authorContext(source) {
   const href = pageHref(source);
   if (!href.startsWith('/authors/') || href === '/authors/') return null;
@@ -396,43 +388,6 @@ function addAuthorStructuredData(html, source) {
   return html.replace('</head>', '<script type="application/ld+json" data-astor-author-schema>' + json + '</script></head>');
 }
 
-function addResourceStructuredData(html, source) {
-  const context = resourceContext(source);
-  if (!context || html.includes('data-astor-resource-schema')) return html;
-  const { resource, relatedBook, href } = context;
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'LearningResource',
-    name: resource.title,
-    description: resource.description,
-    url: absoluteUrl(href),
-    sameAs: resource.externalUrl,
-    image: resource.image ? absoluteUrl(optimisedImage(resource.image)) : undefined,
-    inLanguage: 'en-GB',
-    isAccessibleForFree: true,
-    learningResourceType: 'Study guide',
-    educationalUse: ['Reading', 'Study', 'Teaching'],
-    creator: { '@type': 'Organization', '@id': SITE_URL + '/#organization', name: 'Astor Library', url: SITE_URL + '/' },
-    publisher: { '@type': 'Organization', '@id': SITE_URL + '/#organization', name: 'Astor Library', url: SITE_URL + '/' },
-    publishingPrinciples: absoluteUrl('/editorial/'),
-    about: relatedBook
-      ? { '@type': 'Book', name: relatedBook.title, url: absoluteUrl(relatedBook.href), author: { '@type': 'Person', name: relatedBook.author } }
-      : (resource.tags || []).slice(0, 4).map(name => ({ '@type': 'Thing', name })),
-    isPartOf: { '@type': 'CollectionPage', name: 'Free literature resources', url: absoluteUrl('/resources/') },
-    breadcrumb: {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Slide guides', item: absoluteUrl('/resources/') },
-        ...(relatedBook ? [{ '@type': 'ListItem', position: 2, name: relatedBook.title, item: absoluteUrl(relatedBook.href) }] : []),
-        { '@type': 'ListItem', position: relatedBook ? 3 : 2, name: resource.title, item: absoluteUrl(href) }
-      ]
-    }
-  };
-  const canonical = html.includes('rel="canonical"') ? '' : '<link rel="canonical" href="' + absoluteUrl(href) + '">';
-  const json = JSON.stringify(schema).replace(/</g, '\\u003c');
-  return html.replace('</head>', canonical + '<script type="application/ld+json" data-astor-resource-schema>' + json + '</script></head>');
-}
-
 function addStudyStructuredData(html, source) {
   const study = studyContext(source);
   if (!study || html.includes('data-astor-study-schema')) return html;
@@ -484,7 +439,7 @@ function addCollectionStructuredData(html, source) {
     kind = 'Classic literature books';
   } else if (href === '/seasons/') {
     items = discovery.seasons || [];
-    kind = 'Seasonal books and resources';
+    kind = 'Seasonal reading';
   } else if (href === '/authors/') {
     items = discovery.authors || [];
     kind = 'Classic authors and writers';
@@ -499,9 +454,6 @@ function addCollectionStructuredData(html, source) {
       ? collection.relatedBooks.map(href => (discovery.books || []).find(book => book.href === href)).filter(Boolean)
       : (discovery.books || []).filter(book => book.collection === collection.title);
     kind = collection.title + ' books';
-  } else if (href === '/resources/') {
-    items = discovery.resources || [];
-    kind = 'Free literature study guides';
   } else if (href === '/study/') {
     items = discovery.studyEditions || [];
     kind = 'Literature study editions';
@@ -511,7 +463,6 @@ function addCollectionStructuredData(html, source) {
   } else if (href === '/explore/') {
     items = [
       ...(discovery.books || []),
-      ...(discovery.resources || []),
       ...(discovery.studyEditions || []),
       ...(discovery.authors || []),
       ...(discovery.subjects || []),
@@ -673,19 +624,18 @@ function addGlobalMetadata(html, source) {
   html = tightenSearchDescription(html);
   const href = pageHref(source);
   const title = plainText(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || 'Astor Library');
-  const description = plainText(html.match(/<meta\b[^>]*name="description"[^>]*content="([^"]+)"/i)?.[1] || 'Complete classic texts, study editions, explanatory notes and free literature resources from Astor Library.');
+  const description = plainText(html.match(/<meta\b[^>]*name="description"[^>]*content="([^"]+)"/i)?.[1] || 'Complete classic texts, study editions and explanatory notes from Astor Library.');
   const book = bookContext(source)?.book;
-  const resource = resourceContext(source)?.resource;
   const author = authorContext(source);
   const subject = subjectContext(source);
   const passage = passageContext(source);
   const study = studyContext(source);
   const season = discovery.seasons?.find(item => item.href === href);
-  const imageOwner = book || resource || passage || study || author || subject || season;
+  const imageOwner = book || passage || study || author || subject || season;
   const image = optimisedImage(imageOwner?.image) || '/assets/og-logo.jpg';
   const imageAlt = imageOwner?.imageAlt || (imageOwner?.title
     ? plainText(imageOwner.title) + ', Astor Library'
-    : 'Astor Library classic literature editions and resources');
+    : 'Astor Library classic literature editions');
   let metadata = '';
   const absoluteHref = absoluteUrl(href);
   const absoluteImage = absoluteUrl(image);
@@ -726,11 +676,11 @@ function addGlobalMetadata(html, source) {
           alternateName: ['Astor Library Editions', 'Astor Editions', 'astorlibrary.com'],
           url: SITE_URL + '/',
           logo: { '@type': 'ImageObject', url: absoluteUrl('/icon-512.png'), width: 512, height: 512 },
-          description: 'Astor Library is an independent publisher of classic literature editions, study editions and free literature resources.',
+          description: 'Astor Library is an independent publisher of annotated classic literature editions, study editions and study guides.',
           sameAs: ['https://ko-fi.com/astorlibrary'],
           publishingPrinciples: absoluteUrl('/editorial/'),
           founder: ASTOR_FOUNDER,
-          knowsAbout: ['Classic literature', 'English literature', 'Shakespeare', 'Literature study guides', 'Literature teaching resources']
+          knowsAbout: ['Classic literature', 'English literature', 'Shakespeare', 'Literature study guides']
         },
         {
           '@type': 'WebSite',
@@ -817,30 +767,9 @@ function addAuthorPassageLinks(html, source) {
     : html.replace(anchor, section + anchor);
 }
 
-function addResourceReadingNavigation(html, source) {
-  const context = resourceContext(source);
-  if (!context) return html;
-  const { resource, relatedBook } = context;
-  if (!html.includes('resource-breadcrumb')) {
-    const middle = relatedBook
-      ? '<a href="' + escapeHtml(relatedBook.href) + '">' + escapeHtml(relatedBook.title) + '</a><span aria-hidden="true">/</span>'
-      : '';
-    const breadcrumb = '<nav class="book-breadcrumb resource-breadcrumb" aria-label="Breadcrumb"><a href="/resources/">Slide guides</a><span aria-hidden="true">/</span>' + middle + '<span aria-current="page">' + escapeHtml(resource.title) + '</span></nav>';
-    const withIntro = html.replace('<section class="page-intro"', breadcrumb + '<section class="page-intro"');
-    html = withIntro === html ? html.replace(/(<main\b[^>]*>)/i, '$1' + breadcrumb) : withIntro;
-  }
-  if (!html.includes('resource-end-nav')) {
-    const bookLink = relatedBook ? '<a href="' + escapeHtml(relatedBook.href) + '">' + escapeHtml(relatedBook.title) + ' book page</a>' : '';
-    const endNav = '<nav class="book-end-nav resource-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a>' + bookLink + '<a href="/resources/">All slide guides</a><a href="/site-index/">Site index</a></nav>';
-    html = html.replace('</main>', endNav + '</main>');
-  }
-  return html;
-}
-
 function addEditorialCredit(html, source) {
   const book = bookContext(source)?.book;
-  const resource = resourceContext(source)?.resource;
-  if ((!book && !resource) || html.includes('class="astor-page-credit"')) return html;
+  if (!book || html.includes('class="astor-page-credit"')) return html;
   // A short catalogue page that has not yet been written up lists no sources
   // to check its claims against, so it says only where its copy came from.
   const conciseEdition = book && conciseCatalogue.find(edition => edition.href === book.href);
@@ -850,9 +779,7 @@ function addEditorialCredit(html, source) {
     ? 'Dates, publication details and historical claims are checked against the sources listed on this page.'
     : 'For reading, teaching and independent study.';
   const sourcesLink = book && /\bid="sources"/.test(html) ? '<a href="#sources">The sources <span aria-hidden="true">&darr;</span></a>' : '';
-  const credit = book
-    ? '<aside class="astor-page-credit" aria-label="About this page"><span><b>Edited by Haydn Wood</b>' + copy + '</span>' + sourcesLink + '<a href="/about/#editor">About the editor <span aria-hidden="true">&rarr;</span></a></aside>'
-    : '<aside class="astor-page-credit" aria-label="About this page"><span><b>Astor Library free guide</b>' + copy + '</span><a href="/editorial/">How we work <span aria-hidden="true">&rarr;</span></a></aside>';
+  const credit = '<aside class="astor-page-credit" aria-label="About this page"><span><b>Edited by Haydn Wood</b>' + copy + '</span>' + sourcesLink + '<a href="/about/#editor">About the editor <span aria-hidden="true">&rarr;</span></a></aside>';
   const withIntro = html.replace(/(<section class="[^"]*\bpage-intro\b[^"]*"[\s\S]*?<\/section>)/i, '$1' + credit);
   return withIntro === html ? html.replace(/(<main\b[^>]*>)/i, '$1' + credit) : withIntro;
 }
@@ -929,7 +856,6 @@ function addContextImageShelf(html, source) {
   if (html.includes('class="context-image-shelf"')) return html;
   const href = pageHref(source);
   const book = bookContext(source)?.book;
-  const resource = resourceContext(source)?.resource;
   const study = studyContext(source);
   const subject = subjectContext(source);
   const passage = passageContext(source);
@@ -938,7 +864,6 @@ function addContextImageShelf(html, source) {
   let label = 'Related catalogue pages';
 
   const booksFor = routes => (routes || []).map(route => discovery.books.find(item => item.href === route)).filter(Boolean);
-  const resourcesFor = routes => (discovery.resources || []).filter(item => item.relatedBooks?.some(route => routes.includes(route)));
   const studiesFor = routes => (discovery.studyEditions || []).filter(item => item.relatedBooks?.some(route => routes.includes(route)));
 
   if (book) {
@@ -947,23 +872,13 @@ function addContextImageShelf(html, source) {
     // push a book's own study edition off its page.
     candidates = [
       ...studiesFor(routes),
-      ...resourcesFor(routes),
       ...(discovery.books || []).filter(item => item.collection === book.collection && item.href !== book.href)
     ];
     label = 'For this book';
-  } else if (resource) {
-    const routes = resource.relatedBooks || [];
-    candidates = [
-      ...booksFor(routes),
-      ...studiesFor(routes),
-      ...resourcesFor(routes).filter(item => item.href !== resource.href)
-    ];
-    label = 'Books and related guides';
   } else if (study) {
     const routes = study.relatedBooks || [];
     candidates = [
       ...booksFor(routes),
-      ...resourcesFor(routes),
       ...studiesFor(routes).filter(item => item.href !== study.href)
     ];
     label = 'Books and related study';
@@ -973,7 +888,7 @@ function addContextImageShelf(html, source) {
     label = subject.title;
   } else if (passage) {
     const routes = passage.relatedBooks || [];
-    candidates = [...booksFor(routes), ...resourcesFor(routes), ...studiesFor(routes)];
+    candidates = [...booksFor(routes), ...studiesFor(routes)];
     label = 'Related to this passage';
   } else {
     return html;
@@ -1137,7 +1052,6 @@ function addGlobalNavigation(html, source) {
   const authorsCurrent = href === '/authors/' || href.startsWith('/authors/');
   const subjectsCurrent = href === '/subjects/' || href.startsWith('/subjects/');
   const readingRoutesCurrent = href === '/reading-routes/' || href.startsWith('/reading-routes/');
-  const resourcesCurrent = href === '/resources/' || href.startsWith('/resources/');
   const studyCurrent = href === '/study/' || href.startsWith('/study/');
   const passageCurrent = href === '/passage-room/' || href.startsWith('/passage-room/');
   const searchCurrent = href === '/explore/' || href.startsWith('/explore/');
@@ -1151,14 +1065,14 @@ function addGlobalNavigation(html, source) {
   const seasonsCurrent = inRoute('/seasons/');
   const aboutCurrent = href === '/about/' || href === '/editorial/';
   const booksSection = booksCurrent || seasonsCurrent || hardbacksCurrent || shakespeareCurrent || periodsCurrent || authorsCurrent || subjectsCurrent;
-  const studySection = studyCurrent || resourcesCurrent || passageCurrent || playCurrent;
+  const studySection = studyCurrent || passageCurrent || playCurrent;
   const exploreSection = searchCurrent || exploreToolsCurrent || readingRoutesCurrent;
 
   const guidesCurrent = inRoute('/guides/');
   const reviseCurrent = inRoute('/play/');
   const todayCurrent = href === '/today/';
   const booksMenuCurrent = booksSection || studyCurrent;
-  const exploreMenuCurrent = exploreSection || resourcesCurrent;
+  const exploreMenuCurrent = exploreSection;
 
   const header = `<header class="site-header astor-global-header">
   <div class="astor-header-identity">
@@ -1204,7 +1118,6 @@ function addGlobalNavigation(html, source) {
         <div class="astor-browse-panel astor-menu-panel is-two" id="astor-menu-explore">
           <div class="astor-menu-col">
             <h2>More to read</h2>
-            <a href="/resources/"${current(resourcesCurrent, href === '/resources/')}>Slide guides</a>
             <a href="/reading-routes/"${current(readingRoutesCurrent, href === '/reading-routes/')}>Reading routes</a>
             <a href="/today/"${current(todayCurrent)}>Today’s five questions</a>
           </div>
@@ -1229,9 +1142,9 @@ function addGlobalNavigation(html, source) {
 </header>`;
 
   const footer = `<footer class="site-footer astor-global-footer">
-  <div class="astor-footer-signature"><p class="footer-brand">Astor Library</p><p>Annotated editions of classic literature, with free study guides.</p></div>
+  <div class="astor-footer-signature"><p class="footer-brand">Astor Library</p><p>Annotated editions of classic literature, with study guides.</p></div>
   <div class="astor-footer-group"><h2>Books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The seasonal library</a><a href="/authors/">Writers</a><a href="/subjects/">Subjects</a></div>
-  <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/play/">Revise</a><a href="/today/">Today’s five questions</a><a href="/passage-room/">Close readings</a><a href="/resources/">Slide guides</a><a href="/explore/quotations/">Quotations</a><a href="/my-library/">My library</a></div>
+  <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/play/">Revise</a><a href="/today/">Today’s five questions</a><a href="/passage-room/">Close readings</a><a href="/explore/quotations/">Quotations</a><a href="/my-library/">My library</a></div>
   <div class="astor-footer-group"><h2>Astor</h2><a href="/about/">About</a><a href="/editorial/">Editorial standards</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Contact</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
 </footer>`;
 
@@ -1254,7 +1167,7 @@ function addGlobalNavigation(html, source) {
 }
 
 function discoveryTitle(href) {
-  for (const group of ['books', 'resources', 'studyEditions', 'passages', 'authors', 'subjects', 'collections', 'seasons']) {
+  for (const group of ['books', 'studyEditions', 'passages', 'authors', 'subjects', 'collections', 'seasons']) {
     const found = (discovery[group] || []).find(item => item.href === href);
     if (found) return plainText(found.title);
   }
@@ -1654,7 +1567,7 @@ const TITLE_PHRASES = [
   // Melville's novel had a different title in London; Blackwood's first
   // collection is named for a story; the magazine is often just Blackwood's.
   'as {The Whale} in London', '{The Empty House}, Blackwood’s first collection', '{Carmilla} begins in',
-  'in {Blackwood’s}', 'slide on {Blackwood’s} and the', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
+  'in {Blackwood’s}', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
   'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
   'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw'
 ];
@@ -1898,7 +1811,6 @@ function prepareHtml(html, source) {
   // the covers on each page say more about a collection than a drawing did.
   html = html.replace(/<figure class="collection-page-banner">[\s\S]*?<\/figure>\s*/g, '');
   html = addBookStructuredData(html, source);
-  html = addResourceStructuredData(html, source);
   html = addStudyStructuredData(html, source);
   html = addAuthorStructuredData(html, source);
   html = addCollectionStructuredData(html, source);
@@ -1912,7 +1824,6 @@ function prepareHtml(html, source) {
     html = buildBookPage(html, source);
   } else {
     html = addAuthorPassageLinks(html, source);
-    html = addResourceReadingNavigation(html, source);
     html = addEditorialCredit(html, source);
     html = addContextImageShelf(html, source);
     html = markCollectionPage(html, source);
@@ -1965,8 +1876,6 @@ function copyRecursive(source, destination) {
   // The thumbnail manifest is a build-time lookup only; publishing it would also
   // make every original upload look referenced to the dist image prune below.
   if (name === 'book-thumbnails.json') return;
-  // Presentation files are publishable and remain inside Workers Static Assets.
-  // The Worker runs first for this namespace and applies the three-slide account boundary.
 
   if (stat.isDirectory()) {
     fs.mkdirSync(destination, { recursive: true });
@@ -2138,11 +2047,6 @@ fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting 
   Referrer-Policy: no-referrer
   X-Robots-Tag: noindex, nofollow
 
-/presentations/*
-  X-Robots-Tag: noindex, follow
-
-/assets/presentations/*
-  X-Robots-Tag: noindex, noimageindex, noarchive
 `);
 
 // Publish only the root-level images that the generated site still references.

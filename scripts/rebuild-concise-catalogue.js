@@ -13,7 +13,7 @@ const start = '<!-- ASTOR CONCISE CATALOGUE START -->';
 const end = '<!-- ASTOR CONCISE CATALOGUE END -->';
 const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 const asset = name => '/' + encodeURIComponent(name).replace(/'/g, '%27');
-const header = '<header class="site-header"><a class="brand" href="/">Astor Library</a><nav class="nav" aria-label="Primary navigation"><a href="/explore/">Explore</a><a href="/library/">All books</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a><a href="/resources/">Free resources</a></nav></header>';
+const header = '<header class="site-header"><a class="brand" href="/">Astor Library</a><nav class="nav" aria-label="Primary navigation"><a href="/explore/">Explore</a><a href="/library/">All books</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a></nav></header>';
 const footer = '<footer class="site-footer"><p>Astor Library</p><a href="/library/">All books</a></footer>';
 
 function contents(book) {

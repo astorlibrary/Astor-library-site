@@ -27,8 +27,8 @@ checkout. The September restoration brings the newer About page, book-led homepa
 and one-book revision layout into `main` along with the catalogue updates.
 
 Publish the complete checked source with `wrangler deploy --keep-vars`, retaining
-both Astor domains and the `/go/*`, `/api/*` and `/assets/presentations/*` Worker
-routes. Verify the homepage, `/about/`, `/play/` and a `/go/` link on the live site
+both Astor domains and the Worker routes listed in `wrangler.toml` (`/go/*`,
+`/api/*` and the retired slide-guide addresses). Verify the homepage, `/about/`, `/play/` and a `/go/` link on the live site
 afterwards. Keep the published source on GitHub so the next editor starts from it.
 
 Permanent Amazon destinations are in `worker/book-links.json`; format buttons are
@@ -50,15 +50,16 @@ forces one, and `?date=YYYY-MM-DD` on the homepage shows another day's.
 
 The palette that opens over any page and the Search page at `/explore/` rank
 the same index (`assets/search-index.json`) with the same code
-(`assets/astor/search.mjs`). Results say what they are, because three things
+(`assets/astor/search.mjs`). Results say what they are, because two things
 on the site have "guide" or "study" in their names:
 
 - **Study guides** (`/guides/`) are web pages, free to read with no account.
-- **Slide guides** (`/resources/`) are illustrated slides. The first three of
-  each are open; a free account opens the rest.
 - **Study Editions** (`/study/`) are printed books.
 
-Use those three names wherever one of them is mentioned.
+Use those two names wherever one of them is mentioned. The old slide guides
+under `/resources/` were retired in December 2026; they are kept outside the
+build in `archive/slide-guides/` (see its `INVENTORY.md`), and the Worker
+answers their old addresses from `worker/retired-guides.mjs`.
 
 ## Astor Pro
 

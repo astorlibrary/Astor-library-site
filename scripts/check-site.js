@@ -1,6 +1,5 @@
 const fs = require('fs');
 const path = require('path');
-const resourceData = require('./resource-data');
 const authorProfileData = require('./author-profiles');
 const editionUpdateData = require('./edition-update-data');
 const formatReleaseData = require('./format-release-data');
@@ -14,7 +13,7 @@ const octoberCatalogue = require('./october-catalogue-data.json');
 
 const root = process.cwd();
 const SITE_URL = 'https://astorlibrary.com';
-const ignoredDirectories = new Set(['.git', 'dist', 'node_modules', 'supabase']);
+const ignoredDirectories = new Set(['.git', 'archive', 'dist', 'node_modules', 'supabase']);
 const htmlFiles = [];
 const failures = [];
 const warnings = [];
@@ -405,7 +404,7 @@ if (homepageSections.length !== 3 || homepageSections[0] !== 'home-intro' || !ho
   }
 }
 if (!homepage.includes('mailto:support@astorlibrary.com')) failures.push('The homepage is missing the support email');
-for (const href of ['/library/', '/shakespeare/', '/resources/', '/study/', '/passage-room/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
+for (const href of ['/library/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
   if (!homepage.includes('href="' + href + '"')) failures.push('The homepage is missing ' + href);
 }
 {
@@ -600,48 +599,16 @@ for (const icon of ['favicon.ico', 'favicon.svg', 'favicon-32x32.png', 'favicon-
   if (!fs.existsSync(path.join(root, icon))) failures.push('The site is missing ' + icon);
 }
 
-const resourcesHub = fs.readFileSync(path.join(root, 'resources', 'index.html'), 'utf8');
-const resourceCardCount = countMatches(resourcesHub, /class="resource-card"/g);
-if (!resourcesHub.includes('id="resource-search"')) failures.push('The resources page is missing its guide search');
-if (!resourcesHub.includes('/assets/resources.js')) failures.push('The resources page is missing its search script');
-if (countMatches(resourcesHub, /data-resource-filter=/g) < 7) failures.push('The resources page is missing its category filters');
-if (!resourcesHub.includes('class="resource-editorial"')) failures.push('The resources page is missing its explanation of how to use the free library');
-if (resourceCardCount !== resourceData.length) failures.push('The resources page contains ' + resourceCardCount + ' guides but should contain ' + resourceData.length);
-if (!resourcesHub.includes('data-resource-filter="eighteenth-century"')) failures.push('The resources page is missing its eighteenth-century fiction filter');
-for (const resource of resourceData) {
-  if (!resourcesHub.includes('href="' + resource.route + '"')) failures.push('The resources page is missing its Astor page for ' + resource.title);
-}
-if (/class="resource-card" href="https?:\/\//i.test(resourcesHub)) failures.push('The resources page still sends a guide card directly away from Astor Library');
-
-for (const resource of resourceData) {
-  const resourceFile = path.join(root, resource.route.replace(/^\//, ''), 'index.html');
-  if (!fs.existsSync(resourceFile)) {
-    failures.push('The resource page is missing: ' + resource.route);
-    continue;
-  }
-  const resourceHtml = fs.readFileSync(resourceFile, 'utf8');
-  for (const className of ['resource-layout', 'guide-reading', 'note-box', 'resource-open-band', 'resource-related']) {
-    if (!resourceHtml.includes('class="' + className)) failures.push(resource.route + ' is missing ' + className);
-  }
-  if (!resourceHtml.includes(resource.url)) failures.push(resource.route + ' is missing its online guide link');
-  const expectedImage = '/' + encodeURIComponent(resource.image).replace(/'/g, '%27');
-  if (!resourceHtml.includes(expectedImage)) failures.push(resource.route + ' is missing its cover');
-  const guideReading = resourceHtml.match(/<div class="guide-reading">[\s\S]*?<\/div>/)?.[0] || '';
-  if (!guideReading || countMatches(guideReading, /<article>/g) !== 3) {
-    failures.push(resource.route + ' must contain three reading notes');
-  }
-}
-
 const classicLiterature = fs.readFileSync(path.join(root, 'classic-literature', 'index.html'), 'utf8');
 if (!classicLiterature.includes('<h1>Classic literature editions.</h1>')) failures.push('The classic literature landing page is missing its main heading');
 if (countMatches(classicLiterature, /class="classic-period"/g) !== collectionFiles.length) failures.push('The classic literature landing page must link all literary collections');
-for (const href of ['/library/', '/reading-routes/', '/resources/']) {
+for (const href of ['/library/', '/reading-routes/', '/guides/']) {
   if (!classicLiterature.includes('href="' + href + '"')) failures.push('The classic literature landing page is missing ' + href);
 }
 
 const readingRoutes = fs.readFileSync(path.join(root, 'reading-routes', 'index.html'), 'utf8');
 if (countMatches(readingRoutes, /class="route-block"/g) !== 7) failures.push('Reading routes must contain seven complete routes');
-if (!readingRoutes.includes('/resources/dracula/complete-overview/')) failures.push('Reading routes are not connected to the free guides');
+if (!readingRoutes.includes('/guides/dracula/')) failures.push('Reading routes are not connected to the study guides');
 
 const subjectSlugs = require('./subject-data').map(subject => subject.slug);
 const subjectsHubFile = path.join(root, 'subjects', 'index.html');
@@ -1241,10 +1208,12 @@ if (fs.existsSync(distDir)) {
       if (!html.includes('href="mailto:support@astorlibrary.com"')) failures.push('dist/' + fileName + ' is missing the support email');
       if (!html.includes('class="astor-browse-menu')) failures.push('dist/' + fileName + ' is missing its grouped Browse disclosure');
       if (!html.includes('data-auth-link')) failures.push('dist/' + fileName + ' is missing its account-aware sign-in link');
-      for (const href of ['/library/', '/hardbacks/', '/shakespeare/', '/resources/', '/study/', '/passage-room/', '/explore/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
+      for (const href of ['/library/', '/hardbacks/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/explore/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
         if (!html.includes('href="' + href + '"')) failures.push('dist/' + fileName + ' is missing ' + href + ' from shared navigation');
       }
       if (/href=["']\/teach(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired Teaching Room route');
+      if (/href=["'](?:https?:\/\/astorlibrary\.com)?\/(?:resources|presentations)(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired slide guide');
+      if (/\bslide[- ]guides?\b|\billustrated guides?\b|\bfree resources\b/i.test(html.replace(/<script\b[\s\S]*?<\/script>/gi, ''))) failures.push('dist/' + fileName + ' still names the retired slide guides');
       if (/\bTeaching Rooms?\b/i.test(html)) failures.push('dist/' + fileName + ' still contains retired Teaching Room branding');
       if (html.includes('/assets/teaching.css')) failures.push('dist/' + fileName + ' still loads the retired Teaching Room stylesheet');
 
@@ -1269,7 +1238,7 @@ if (fs.existsSync(distDir)) {
         }
       }
       const isBookListing = fileName === 'library/index.html' || fileName === 'explore/index.html' || collectionFiles.includes(fileName) || fileName === hardbackCollectionFile;
-      const isOptimizedListing = isBookListing || fileName === 'resources/index.html' || fileName === 'study/index.html' || specialistCollectionFiles.includes(fileName);
+      const isOptimizedListing = isBookListing || fileName === 'study/index.html' || specialistCollectionFiles.includes(fileName);
       if (isOptimizedListing) {
         // With the banners gone, the first cover is the largest image above the
         // fold and may load eagerly; the rest wait.
@@ -1298,7 +1267,7 @@ if (fs.existsSync(distDir)) {
         }
       }
     }
-    if (/^(?:(?:authors|subjects|passage-room|teach|classic-literature|library|resources|study|explore|reading-routes|site-index|hardbacks|ancient-epic|renaissance-early-modern|shakespeare|restoration-enlightenment|romantic-regency|victorian|american|modern|russian)\/index\.html|shakespeare\/(?:apocrypha|expanded-scholarly-editions)\/index\.html)$/.test(fileName) && !html.includes('data-astor-collection-schema')) {
+    if (/^(?:(?:authors|subjects|passage-room|teach|classic-literature|library|study|explore|reading-routes|site-index|hardbacks|ancient-epic|renaissance-early-modern|shakespeare|restoration-enlightenment|romantic-regency|victorian|american|modern|russian)\/index\.html|shakespeare\/(?:apocrypha|expanded-scholarly-editions)\/index\.html)$/.test(fileName) && !html.includes('data-astor-collection-schema')) {
       failures.push('dist/' + fileName + ' is missing its collection description for search engines');
     }
     if (specialistCollectionFiles.includes(fileName)) {
@@ -1441,12 +1410,6 @@ if (fs.existsSync(distDir)) {
         failures.push('dist/' + fileName + ' is missing its book structured data');
       }
     }
-    if (/^resources\/[^/]+\/[^/]+\/index\.html$/.test(fileName)) {
-      if (!html.includes('data-astor-resource-schema')) failures.push('dist/' + fileName + ' is missing its free-guide description for search engines');
-      if (!html.includes('class="book-breadcrumb resource-breadcrumb"')) failures.push('dist/' + fileName + ' is missing its route back to free resources');
-      if (!html.includes('class="book-end-nav resource-end-nav"')) failures.push('dist/' + fileName + ' is missing its end-of-page choices');
-      if (!html.includes('class="astor-page-credit"') || !html.includes('href="/editorial/"')) failures.push('dist/' + fileName + ' is missing its editorial credit');
-    }
     if (/^(?:about|editorial)\/index\.html$/.test(fileName) && !html.includes('data-astor-identity-schema')) {
       failures.push('dist/' + fileName + ' is missing its Astor Library identity description');
     }
@@ -1512,35 +1475,21 @@ if (fs.existsSync(distDir)) {
   for (const privateEntry of ['worker', 'supabase', 'tests', 'docs', 'package.json', 'pnpm-lock.yaml', 'pnpm-workspace.yaml', 'AUTH_SETUP.md', '.dev.vars']) {
     if (fs.existsSync(path.join(distDir, privateEntry))) failures.push('dist exposes private or deployment-only source: ' + privateEntry);
   }
-  const presentationDirectory = path.join(distDir, 'assets', 'presentations');
-  const sourcePresentationDirectory = path.join(root, 'assets', 'presentations');
-  if (fs.existsSync(presentationDirectory)) {
-    const presentationAssets = directory => {
-      const files = [];
-      for (const deck of fs.readdirSync(directory)) {
-        const deckDirectory = path.join(directory, deck);
-        if (!fs.statSync(deckDirectory).isDirectory()) continue;
-        for (const file of fs.readdirSync(deckDirectory)) {
-          if (/^\d+\.png(?:\.part-\d{3})?$/.test(file)) files.push(deck + '/' + file);
-        }
-      }
-      return files.sort();
-    };
-    const sourceAssets = presentationAssets(sourcePresentationDirectory);
-    const deployedAssets = presentationAssets(presentationDirectory);
-    if (sourceAssets.length !== deployedAssets.length || sourceAssets.some((file, index) => file !== deployedAssets[index])) {
-      failures.push('dist does not contain the complete publishable presentation asset set');
-    }
-    if (!deployedAssets.some(file => Number(path.basename(file).match(/^(\d+)/)?.[1]) > 3)) {
-      failures.push('dist is missing the post-preview presentation assets required by the authenticated viewer');
-    }
-    const wrangler = fs.readFileSync(path.join(root, 'wrangler.toml'), 'utf8');
-    if (!['/api/*', '/assets/presentations/*', '/go/*'].every(route => (wrangler.match(/run_worker_first\s*=\s*\[([^\]]+)\]/)?.[1] || '').includes(JSON.stringify(route)))) {
-      failures.push('presentation assets are not routed through the account Worker');
-    }
-  }
-}
 
+  // The slide guides are retired. Nothing of theirs may be published, every
+  // old address must be answered by the Worker, and no page may link to them.
+  for (const retiredEntry of ['archive', 'resources', 'presentations', 'assets/presentations', 'assets/presentation-backdrops',
+    'assets/presentation-data.js', 'assets/presentation-viewer.css', 'assets/presentation-viewer.js', 'assets/resources.js',
+    'assets/resource-library.js', 'assets/resource-library-data.json']) {
+    if (fs.existsSync(path.join(distDir, retiredEntry))) failures.push('dist still publishes the retired slide guides: ' + retiredEntry);
+  }
+  const wrangler = fs.readFileSync(path.join(root, 'wrangler.toml'), 'utf8');
+  const workerFirst = wrangler.match(/run_worker_first\s*=\s*\[([^\]]+)\]/)?.[1] || '';
+  for (const route of ['/api/*', '/go/*', '/resources', '/resources/*', '/presentations', '/presentations/*', '/assets/presentations/*']) {
+    if (!workerFirst.includes(JSON.stringify(route))) failures.push('wrangler.toml does not send ' + route + ' to the Worker');
+  }
+  if (!fs.existsSync(path.join(distDir, 'gone', 'index.html'))) failures.push('dist is missing the page the Worker shows for a retired guide');
+}
 // --- the structured study data -------------------------------------------
 //
 // One JSON file per title feeds the book page, the study page, the explorers,

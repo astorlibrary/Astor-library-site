@@ -2,10 +2,10 @@
 //
 // Press / or Ctrl-K (Cmd-K) anywhere on the site and a box opens over the
 // page. It searches books, study guides, key quotations, the quizzes, close
-// readings, slide guides, Study Editions, writers, characters, themes and the
+// readings, Study Editions, writers, characters, themes and the
 // rest, so "Out, damned spot", "Macbeth quotes" and "Fleance" all reach a
 // page without a round trip. Each result says what it is, and whether it is
-// free on the web, needs a free account or is a printed book.
+// free on the web or a printed book.
 //
 // The ranking lives in search.mjs, which the Search page at /explore/ uses
 // too. The index is fetched the first time the palette opens, never on page

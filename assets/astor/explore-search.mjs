@@ -21,7 +21,6 @@ const GROUP_NOTE = {
   'Revise': 'Free quizzes and flashcards',
   'Quotations': 'Key lines with their references and analysis',
   'Close readings': 'Famous passages with notes on the words, free on the web',
-  'Slide guides': 'The first three slides are open; a free account opens the rest',
   'Study Editions': 'Printed books: the text with study material',
   'Characters': 'In the study guides',
   'Themes': 'In the study guides',

@@ -24,10 +24,10 @@ function escapeHtml(value) {
 
 const HEADER = `<header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
-  <nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a><a class="nav-link" href="/play/">Revise</a></nav>
+  <nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/play/">Revise</a></nav>
 </header>`;
 
-const FOOTER = `<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and free literature resources.</p></div><div class="footer-links"><a href="/library/">Books</a><a href="/study/">Study editions</a><a href="/play/">Revise</a><a href="/explore/">Search</a></div></footer>`;
+const FOOTER = `<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and study guides.</p></div><div class="footer-links"><a href="/library/">Books</a><a href="/study/">Study editions</a><a href="/play/">Revise</a><a href="/explore/">Search</a></div></footer>`;
 
 function endNav(links) {
   const all = links.concat([
@@ -438,7 +438,7 @@ function buildPages() {
   }));
 
   // The teachers' page (/for-teachers/) was retired in November 2026; its
-  // address redirects to the free guides (see _redirects).
+  // address redirects to the study guides (see _redirects).
   fs.rmSync(path.join(root, 'for-teachers'), { recursive: true, force: true });
 
   return written;

@@ -55,7 +55,7 @@ Core routes include:
 - `/shakespeare/` for Shakespeare as a separate collection
 - period collections such as `/victorian/` and `/american/`
 - `/study/` for study editions
-- `/resources/` for free resource landing pages
+- `/resources/` retired (December 2026): the Worker answers old addresses from `worker/retired-guides.mjs`; the decks are in `archive/slide-guides/`
 - `/authors/` for writer profiles
 - `/subjects/` for form, genre and historical subject guides
 - `/passage-room/` for annotated close readings

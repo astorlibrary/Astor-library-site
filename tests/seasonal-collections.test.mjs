@@ -10,7 +10,7 @@ const books = new Map(index.books.map(b => [b.href, b]));
 const root = path.resolve('dist');
 const htmlAt = href => fs.readFileSync(path.join(root, href, 'index.html'), 'utf8');
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-test('seasonal shelves retain their complete catalogue and resource membership', () => {
+test('seasonal shelves retain their complete catalogue and reading membership', () => {
   for (const s of helpers.seasons) {
     const hrefs = helpers.booksFor(s);
     assert.equal(new Set(hrefs).size, hrefs.length, `${s.slug}: duplicate book`);

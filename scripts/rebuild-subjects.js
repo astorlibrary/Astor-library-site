@@ -28,7 +28,7 @@ function siteHeader() {
     '<a class="browse-card" href="/american/" style="--browse-image:url(\'/American%20Classics.png\')"><span>American Classics</span></a>' +
     '<a class="browse-card" href="/modern/" style="--browse-image:url(\'/Modern%20Classics.png\')"><span>Modern Classics</span></a>' +
     '<a class="browse-card" href="/study/" style="--browse-image:url(\'/Study%20Resources.png\')"><span>Study Editions</span></a>' +
-    '</div></details><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a>' +
+    '</div></details><a class="nav-link" href="/study/">Study editions</a>' +
     '</nav></header>';
 }
 
@@ -89,10 +89,10 @@ function subjectPage(subject) {
     '<section class="subject-shelf" id="subject-books" aria-labelledby="subject-books-title"><div class="subject-shelf-head"><div><p class="kicker">Astor editions</p><h2 id="subject-books-title">Books in this subject guide.</h2></div><p>Each book has its own page, with a summary, publication history and notes.</p></div><div class="subject-book-grid">' + books + '</div></section>' +
     '<section class="subject-close-reading"><div><p class="kicker">Close reading</p><h2>' + escapeHtml(subject.reading.heading) + '</h2></div><div>' + subject.reading.paragraphs.map(function (paragraph) { return '<p>' + escapeHtml(paragraph) + '</p>'; }).join('') + '</div></section>' +
     '<section class="subject-terms" aria-labelledby="subject-terms-title"><div class="section-title"><p class="kicker">Terminology</p><h2 id="subject-terms-title">Four terms used in this guide.</h2></div><div>' + terms + '</div></section>' +
-    '<section class="subject-resources"><div><p class="kicker">Related resources</p><h2>Free guides and reading lists.</h2></div><div class="subject-resource-links">' + resources + '</div></section>' +
+    '<section class="subject-resources"><div><p class="kicker">Related reading</p><h2>Study guides and reading lists.</h2></div><div class="subject-resource-links">' + resources + '</div></section>' +
     '<section class="subject-sources"><div><p class="kicker">Sources</p><h2>Texts, archives and research collections.</h2></div><p>Where the texts, manuscripts, records and research behind this guide come from.</p><nav class="source-list" aria-label="' + escapeHtml(subject.title) + ' sources">' + sources + '</nav></section>' +
     '<nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="/subjects/">All subjects</a><a href="/library/">All books</a><a href="/explore/">Search the library <span aria-hidden="true">&rarr;</span></a></nav>' +
-    '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Subject guides, complete texts and free literature resources.</p></div><div class="footer-links"><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/library/">All books</a><a href="/resources/">Free resources</a></div></footer></body></html>';
+    '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Subject guides, complete texts and study guides.</p></div><div class="footer-links"><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/library/">All books</a></div></footer></body></html>';
 }
 
 function subjectIndex() {
@@ -103,10 +103,10 @@ function subjectIndex() {
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<title>Literature Subjects and Genre Guides | Astor Library</title><meta name="description" content="Guides to comedy, Gothic literature, tragedy, detective fiction, epic poetry, satire, narration, slavery, freedom and abolition, with links to relevant Astor editions."><link rel="stylesheet" href="/assets/styles.css"></head><body>' +
     siteHeader() + '<main id="main-content" class="page-wrap subjects-page"><section class="subjects-hero"><div><p class="kicker">Browse by subject</p><h1>Subject and genre guides.</h1><p class="deck">Each guide explains a form or a way of reading, with a short history, four key terms and the books in the catalogue that show it.</p><div class="button-row"><a class="button primary" href="#subject-guides">Choose a subject</a><a class="button secondary" href="/reading-routes/">Browse reading lists</a></div></div><div class="subjects-hero-words" aria-hidden="true"><span>Comedy</span><span>Gothic</span><span>Freedom</span><span>Narration</span><span>Epic</span></div></section>' +
-    '<section class="subjects-intro"><p>The guides distinguish related forms and explain how particular works use language, structure and narration. They also link to Astor editions and free resources for each subject.</p></section>' +
+    '<section class="subjects-intro"><p>The guides distinguish related forms and explain how particular works use language, structure and narration. They also link to the Astor editions and study guides for each subject.</p></section>' +
     '<section class="subject-directory" id="subject-guides" aria-labelledby="subject-guides-title"><div class="section-title"><p class="kicker">' + subjects.length + ' guides</p><h2 id="subject-guides-title">All subject guides.</h2></div>' + cards + '</section>' +
     '<section class="subjects-reference"><div><p class="kicker">Two indexes</p><h2>Subject guides and reading lists.</h2></div><div><p><strong>Subject guides explain a form or method.</strong> Each one includes a short history, terminology and links to relevant books.</p><p><strong>Reading lists group books around a question.</strong> The lists cover home, freedom, fear, power, evidence, voice and knowledge across different periods and genres.</p><div class="button-row"><a class="button primary" href="/reading-routes/">Open the reading lists</a><a class="button secondary" href="/explore/">Search the catalogue</a></div></div></section>' +
-    '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Subject guides, author pages, complete texts and study resources.</p></div><div class="footer-links"><a href="/authors/">Writers</a><a href="/library/">All books</a><a href="/reading-routes/">Reading routes</a><a href="/resources/">Free resources</a></div></footer></body></html>';
+    '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Subject guides, author pages, complete texts and study guides.</p></div><div class="footer-links"><a href="/authors/">Writers</a><a href="/library/">All books</a><a href="/reading-routes/">Reading routes</a></div></footer></body></html>';
 }
 
 const subjectsRoot = path.join(root, 'subjects');

@@ -6,23 +6,25 @@ import {
   createRecoveryCapability,
   hasRecentRecovery,
   isValidRecoveryCapabilitySecret,
-  PREVIEW_SLIDES,
   RECOVERY_CAPABILITY_TTL_SECONDS,
   verifyRecoveryCapability
 } from '../worker/security.mjs';
+import { retiredGuides } from '../worker/retired-guides.mjs';
 
-const presentationMetadata = fs.readFileSync(new URL('../assets/presentation-data.js', import.meta.url), 'utf8');
 const workerSource = fs.readFileSync(new URL('../worker/index.mjs', import.meta.url), 'utf8');
 const workerConfiguration = fs.readFileSync(new URL('../wrangler.toml', import.meta.url), 'utf8');
-const buildSource = fs.readFileSync(new URL('../scripts/build-static.js', import.meta.url), 'utf8');
-const packageSource = fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8');
-const metadataPreviewSlides = Number(presentationMetadata.match(/DEFAULT_PRESENTATION_PREVIEW_SLIDES\s*=\s*(\d+)/)?.[1]);
+const goneTemplate = '<html><head><title>No Longer Published | Astor Library</title></head><body><main><h1>This page is no longer published.</h1>' +
+  '<p class="deck" data-gone-deck>The page at this address is no longer published.</p><ul class="gone-links" data-gone-links hidden></ul></main></body></html>';
 
 function assetEnvironment(extra = {}) {
   return {
     ASSETS: {
       async fetch(request) {
-        return new Response(`asset:${new URL(request.url).pathname}`, {
+        const pathname = new URL(request.url).pathname;
+        if (pathname === '/gone/') {
+          return new Response(goneTemplate, { status: 200, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+        }
+        return new Response(`asset:${pathname}`, {
           status: 200,
           headers: { 'Content-Type': 'image/png' }
         });
@@ -32,59 +34,105 @@ function assetEnvironment(extra = {}) {
   };
 }
 
-test('public pages, preview slides and the explicit legacy backdrop remain public', async () => {
-  assert.equal(metadataPreviewSlides, PREVIEW_SLIDES, 'viewer and Worker preview boundaries must stay aligned');
+test('public pages are still served from Static Assets', async () => {
+  const response = await worker.fetch(new Request('https://astorlibrary.test/'), assetEnvironment());
+  assert.equal(response.status, 200);
+});
+
+test('a retired guide with a written equivalent moves permanently to it', async () => {
+  const env = assetEnvironment();
+  for (const [path, target] of [
+    ['/resources/macbeth/quick-guide/', '/guides/macbeth/'],
+    ['/resources/macbeth/quick-guide', '/guides/macbeth/'],
+    ['/resources/macbeth/quick-guide/index.html', '/guides/macbeth/'],
+    ['/resources/', '/guides/'],
+    ['/resources', '/guides/'],
+    ['/presentations/?presentation=macbeth-quick-guide&slide=4', '/guides/macbeth/'],
+    ['/resources/american/biography-of-lee-harper-1926-2016/', retiredGuides.routes['/resources/american/biography-of-harper-lee-1926-2016/'].to || '']
+  ]) {
+    if (!target) continue;
+    const response = await worker.fetch(new Request(`https://astorlibrary.test${path}`), env);
+    assert.equal(response.status, 301, path);
+    assert.equal(response.headers.get('Location'), `https://astorlibrary.test${target}`, path);
+  }
+});
+
+test('a retired guide with no written equivalent answers 410 with its title and related pages', async () => {
+  const env = assetEnvironment();
+  const route = '/resources/shakespeare/gender-power-omkara-maqbool/';
+  const entry = retiredGuides.routes[route];
+  assert.equal(entry.status, 410);
+  const response = await worker.fetch(new Request(`https://astorlibrary.test${route}`), env);
+  assert.equal(response.status, 410);
+  assert.equal(response.headers.get('X-Robots-Tag'), 'noindex');
+  const html = await response.text();
+  assert.match(html, /This page is no longer published/);
+  assert.ok(html.includes('Gender, Power &amp; Shakespeare'), 'the page names the retired guide');
+  for (const link of entry.links) assert.ok(html.includes(`href="${link.href}"`), link.href);
+  assert.doesNotMatch(html, /slide guide|illustrated guide/i);
+});
+
+test('unknown addresses under the retired namespaces answer 410, never the homepage', async () => {
+  const env = assetEnvironment();
+  for (const path of ['/resources/not-a-guide/', '/presentations/', '/presentations/?presentation=unknown']) {
+    const response = await worker.fetch(new Request(`https://astorlibrary.test${path}`), env);
+    assert.equal(response.status, 410, path);
+    assert.equal(response.headers.get('Location'), null, path);
+  }
+});
+
+test('the 410 page still works if the shared template cannot be loaded', async () => {
+  const env = { ASSETS: { async fetch() { return new Response('missing', { status: 404 }); } } };
+  const response = await worker.fetch(new Request('https://astorlibrary.test/resources/not-a-guide/'), env);
+  assert.equal(response.status, 410);
+  assert.match(await response.text(), /href="\/guides\/"/);
+});
+
+test('slide images and the saved-guide API are gone, without touching accounts', async () => {
   const env = assetEnvironment();
   for (const path of [
-    '/',
     '/api/presentations/demo/1.png',
-    '/assets/presentations/demo/3.png.part-001',
-    '/assets/presentations/romeo-and-juliet/backdrop.webp'
-  ]) {
-    const response = await worker.fetch(new Request(`https://astorlibrary.test${path}`), env);
-    assert.equal(response.status, 200, path);
-  }
-});
-
-test('protected slides and chunks fail closed when authentication is unavailable', async () => {
-  const env = assetEnvironment();
-  for (const path of [
     '/api/presentations/demo/4.png',
-    '/assets/presentations/demo/4.png',
-    '/assets/presentations/demo/4.png.part-001',
-    '/assets/presentations/demo/%34.png',
-    '/assets/presentations/demo/%34.png.part-001'
+    '/assets/presentations/demo/3.png.part-001',
+    '/assets/presentations/romeo-and-juliet/backdrop.webp',
+    '/assets/presentation-backdrops/macbeth.webp',
+    '/api/account/library',
+    '/api/account/resource'
   ]) {
     const response = await worker.fetch(new Request(`https://astorlibrary.test${path}`), env);
-    assert.equal(response.status, 503, path);
+    assert.equal(response.status, 410, path);
   }
+  assert.doesNotMatch(workerSource, /resource_library_items|mutate_resource_library/, 'the Worker no longer reads or writes saved guides');
+  assert.match(workerSource, /supabase\.rpc\('delete_my_account'\)/, 'account deletion is unchanged');
 });
 
-test('protected slide access checks live users so account deletion revokes outstanding sessions', () => {
-  const protectedAssetHandler = workerSource.match(/async function servePresentationAsset[\s\S]*?\n}/)?.[0] || '';
-  const protectedSlideHandler = workerSource.match(/async function servePresentationSlide[\s\S]*?\n}/)?.[0] || '';
-  assert.match(protectedAssetHandler, /supabase\.auth\.getUser\(\)/);
-  assert.match(protectedSlideHandler, /supabase\.auth\.getUser\(\)/);
-  assert.doesNotMatch(protectedAssetHandler, /supabase\.auth\.getClaims\(\)/);
-  assert.doesNotMatch(protectedSlideHandler, /supabase\.auth\.getClaims\(\)/);
-});
-
-test('publishable slides use the gated Static Assets namespace without an R2 subscription', () => {
+test('every retired address is routed to the Worker before Static Assets', () => {
+  const list = workerConfiguration.match(/run_worker_first\s*=\s*\[([^\]]+)\]/)?.[1] || '';
+  for (const route of ['/go/*', '/api/*', '/resources', '/resources/*', '/presentations', '/presentations/*', '/assets/presentations/*']) {
+    assert.ok(list.includes(JSON.stringify(route)), route);
+  }
   assert.doesNotMatch(workerConfiguration, /\[\[r2_buckets\]\]|PRESENTATIONS/);
-  assert.match(workerConfiguration, /run_worker_first\s*=\s*\["\/go\/\*", "\/api\/\*", "\/assets\/presentations\/\*"\]/);
-  assert.doesNotMatch(workerSource, /readSlideFromR2|env\.PRESENTATIONS/);
-  assert.match(workerSource, /const slide = await readSlideFromAssets\(request, env, route\.deck, route\.number\)/);
-  assert.doesNotMatch(buildSource, /Number\(presentationAsset\[1\]\)\s*>\s*3/);
-  assert.doesNotMatch(packageSource, /stage:presentations/);
 });
 
-test('the presentation namespace rejects unknown non-slide files', async () => {
-  const env = assetEnvironment();
-  const response = await worker.fetch(
-    new Request('https://astorlibrary.test/assets/presentations/demo/future-export.pdf'),
-    env
-  );
-  assert.equal(response.status, 404);
+test('the retirement map only ever points readers at pages on this site', () => {
+  const entries = [...Object.values(retiredGuides.routes), ...Object.values(retiredGuides.viewer)];
+  assert.ok(entries.length > 80);
+  for (const entry of entries) {
+    if (entry.route) {
+      assert.ok(retiredGuides.routes[entry.route], entry.route);
+      continue;
+    }
+    assert.ok([301, 410].includes(entry.status));
+    if (entry.status === 301) assert.match(entry.to, /^\/(?!\/)[a-z0-9/-]+\/$/);
+    for (const link of entry.links || []) assert.match(link.href, /^\/(?!\/)/);
+    if (entry.status === 301) {
+      assert.ok(!entry.to.startsWith('/resources/'), entry.to);
+      assert.ok(fs.existsSync(new URL('..' + entry.to + 'index.html', import.meta.url)), 'the written equivalent exists: ' + entry.to);
+    }
+    for (const link of entry.links || []) {
+      assert.ok(fs.existsSync(new URL('..' + link.href.replace(/#.*$/, '') + 'index.html', import.meta.url)), 'the related page exists: ' + link.href);
+    }
+  }
 });
 
 test('auth endpoints reject cross-origin requests before touching providers', async () => {
