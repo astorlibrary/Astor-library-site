@@ -12,7 +12,7 @@ import { snapshot, today, recentlyViewed, dailyResult, isRemembering } from './s
 import {
   loadFailed, loadShelf, loadBook, setAccent, keepAddress, preferredSlug,
   LIBRARY_QUIZZES, availableQuizzes, bookLines, lineSummary, shortTitle,
-  changeBookButton, coverImage, activityHref, modeToggle
+  changeBookButton, coverImage, activityHref, modeToggle, hasMotifs
 } from './revise-kit.mjs';
 
 const titleMount = document.querySelector('#rv-title');
@@ -73,7 +73,7 @@ function drawHero(meta, book) {
   if (!titleMount) return;
   clear(titleMount);
   titleMount.className = 'rv-start';
-  titleMount.classList.toggle('is-cover', Boolean(meta.edition?.motifs));
+  titleMount.classList.toggle('is-cover', hasMotifs());
   const cover = el('a', { class: 'rv-start-cover', href: book.href, 'aria-label': 'The Astor edition of ' + book.title }, [
     coverImage(meta, { width: 120, eager: true })
   ]);

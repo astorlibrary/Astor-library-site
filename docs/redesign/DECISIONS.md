@@ -231,3 +231,72 @@ the band drops it, so the date is printed once.
 **What did not change.** The nine URLs, the scheduling, priority and overlap
 rules in `home-calendar.json`, the book lists, close readings, study
 editions, reading notes and the structured data are as they were.
+
+## The study guides
+
+**Margin notes.** On a wide screen (1180px and up) a guide is set like an
+annotated page: the line itself in the measure and the analysis in a margin
+column beside it, starting level with the line it explains. This applies to
+the key quotations (reference and speaker to the left, the line, then the
+analysis in the margin and the themes under it), the characters (their key
+lines in the margin), What happens (the lines from each scene in the margin)
+and the themes (the note on each piece of evidence beside it). Between 900
+and 1180px there is not room for a third column, so the notes sit under the
+lines as before.
+
+**Finding one's way on a phone.** The index of acts or sections at the top of
+each part now stays at the top of the screen while one reads, and marks the
+section one is in. Two buttons beside it, Previous note and Next note, step
+from one quotation, character, scene or piece of evidence to the next and move
+the keyboard focus there, so the notes can be read in order with a thumb.
+Without JavaScript the index is a row of plain links and the buttons are not
+shown.
+
+**What did not change.** Every guide URL, the content, the structured data,
+Keep, Save and Mark as read, and the reading progress stored in the browser.
+One small fix: a kept quotation now keeps its line breaks, as " / ", where
+before the lines ran together. Quotations already kept are left as they are.
+
+## Close readings
+
+The index and the passages were already set as annotated pages with numbered
+notes; they now take the house type, rules and links like every other page.
+Nothing in the passages or their notes changed.
+
+## Revision
+
+Each book's revision pages used to be dressed in the colours and motifs of
+that book's cover, with a switch for readers to turn the dress off. They are
+now set in the house, like the rest of the site: paper, ink and the rubric,
+with the questions, options and flashcards as plain ruled forms rather than
+coloured tiles, monograms, stars and index cards. The dress is not deleted:
+one switch, `DRESS_EDITIONS` in `assets/astor/revise-kit.mjs`, turns it back
+on, and the edition colours in `scripts/editions.js` are untouched. While the
+dress is off, the old "plain or dressed" preference a reader may have saved
+is ignored but left in their browser.
+
+The questions, scoring, streaks, flashcard scheduling and everything stored
+in the browser work exactly as before.
+
+## My Library
+
+Restyled only. The five figures (saved books, sections read, quotations kept,
+quizzes done, flashcards due) sit in one row on a wide screen, and each
+section has a plain heading and a line saying where its contents come from.
+The store (`astor-library-v1` in the browser) and its keys are unchanged, so
+nothing a reader has saved is lost.
+
+## The account pages
+
+Appearance only: the house type, ruled tabs, small-capital labels and an ink
+button. The markup, the scripts, the security check, the sign-in and
+registration requests and the session handling are untouched. On a phone the
+form comes first and the note on what needs an account follows it. The
+signed-in view in the screenshots is a preview made by unhiding it, because
+no session exists outside the Worker.
+
+## The missing-page and retired-page pages
+
+Both now print the explanation across the measure with the site search
+under it, rather than squeezing the explanation into a narrow column. The
+search button is ink with small capitals, like the other buttons.
