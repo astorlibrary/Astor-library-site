@@ -13,7 +13,9 @@ const octoberCatalogue = require('./october-catalogue-data.json');
 
 const root = process.cwd();
 const SITE_URL = 'https://astorlibrary.com';
-const ignoredDirectories = new Set(['.git', 'archive', 'dist', 'node_modules', 'supabase']);
+// The same unpublished folders the build leaves out (build-static.js), so a
+// development page under docs/ is not counted as part of the site.
+const ignoredDirectories = new Set(['.agents', '.git', 'archive', 'dist', 'docs', 'node_modules', 'supabase']);
 const htmlFiles = [];
 const failures = [];
 const warnings = [];

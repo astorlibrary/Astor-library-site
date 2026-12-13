@@ -963,8 +963,6 @@ const seasonSwitch = '<script data-season-switch>(function(h){var t=' +
   JSON.stringify(themedSeasons.map(season => [season.slug, season.siteTheme.from, season.siteTheme.to])) +
   ',d=new Date(),k=("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),i,f,e;' +
   'for(i=0;i<t.length;i++){f=t[i][1];e=t[i][2];if(q?q[1]===t[i][0]:(f<=e?k>=f&&k<=e:k>=f||k<=e)){h.setAttribute("data-season",t[i][0]);break}}})(document.documentElement)</script>';
-const SEASON_BAT = '<svg viewBox="-60 -30 120 52" aria-hidden="true" focusable="false"><path fill="currentColor" d="M0-7 5-17 10-7Q26-28 58-26Q43-8 40 9Q24-4 17 13Q6 6 0 20Q-6 6-17 13Q-24-4-40 9Q-43-8-58-26Q-26-28-10-7L-5-17Z"/></svg>';
-const SEASON_PUMPKIN = '<svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 8.5c0-3 1.4-4.6 4.2-5.4" stroke="#7c9a4c" stroke-width="2.6" fill="none" stroke-linecap="round"/><ellipse cx="10.6" cy="19" rx="8" ry="9.6" fill="#d2611c"/><ellipse cx="21.4" cy="19" rx="8" ry="9.6" fill="#e9852b"/><ellipse cx="16" cy="19" rx="6.2" ry="10.2" fill="#f4a03f"/><path d="M12.6 9.6q-3.6 9.4 0 18.8M19.4 9.6q3.6 9.4 0 18.8" stroke="#c96a22" stroke-width="1" fill="none"/></svg>';
 
 function addSeasonalTheme(html, source) {
   if (!themedSeasons.length || /http-equiv=["']refresh["']/i.test(html) || !/<\/head>/i.test(html)) return html;
@@ -982,16 +980,16 @@ function addSeasonalTheme(html, source) {
     const seasonHref = hrefFor(season);
     // The homepage and the season's own page already wear the season.
     if (href !== '/' && href !== seasonHref && html.includes('<header class="site-header astor-global-header">') && !html.includes('data-season-ribbon="' + season.slug + '"')) {
-      const ribbon = '<div class="astor-season-ribbon-region" data-season-ribbon-region="' + season.slug + '" role="region" aria-label="' + escapeHtml(theme.ribbon) + '">' +
-        '<a class="astor-season-ribbon" data-season-ribbon="' + season.slug + '" href="' + seasonHref + '">' + SEASON_BAT +
+      const ribbon = '<div class="astor-season-ribbon-region" data-season-ribbon-region="' + season.slug + '" role="region" aria-label="The Seasonal Library: ' + escapeHtml(theme.ribbon) + '">' +
+        '<a class="astor-season-ribbon" data-season-ribbon="' + season.slug + '" href="' + seasonHref + '">' +
         '<strong>' + escapeHtml(theme.ribbon) + '</strong><span class="astor-season-ribbon-note">' + escapeHtml(theme.ribbonNote) + '</span>' +
         '<span class="astor-season-ribbon-link">' + escapeHtml(theme.ribbonLink) + ' <span aria-hidden="true">&rarr;</span></span></a></div>\n';
       html = html.replace('<header class="site-header astor-global-header">', ribbon + '<header class="site-header astor-global-header">');
     }
     const shelf = new Set(booksFor(season));
     if (shelf.has(href) && !html.includes('data-season-badge="' + season.slug + '"')) {
-      const badge = '<p class="astor-season-badge" data-season-badge="' + season.slug + '"><a href="' + seasonHref + '">' + SEASON_PUMPKIN + escapeHtml(theme.badge) + '</a></p>';
-      html = html.replace(/(<section class="page-intro[^"]*">\s*<div>)/, '$1' + badge);
+      const badge = '<p class="astor-season-badge" data-season-badge="' + season.slug + '"><a href="' + seasonHref + '">' + escapeHtml(theme.badge) + ' <span aria-hidden="true">&rarr;</span></a></p>';
+      html = html.replace(/(<section class="page-intro[^"]*">\s*<div>|<div class="book-top-text">)/, '$1' + badge);
     }
     if (href === '/library/') {
       html = html.replace(/<article class="catalog-card"([^>]*)>(\s*<a class="catalog-cover" href="([^"]+)")/g, (match, attributes, rest, cardHref) =>

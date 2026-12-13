@@ -93,6 +93,45 @@ round because they are dots or dials stay round), shows focus in the red on
 everything, and brings page titles down to a reading size. Page families that
 are redesigned set their own rules on top of it.
 
+## The homepage
+
+Three parts, in the order of a periodical's front pages:
+
+1. **The house and its books.** What Astor publishes, in one sentence and a
+   short deck, set at reading size rather than as a poster headline; the
+   search box beside it, drawn as a ruled line rather than a boxed field; and
+   one cover from each of the nine collections in a single row, each named
+   beneath (collection in small capitals, title in italic) and linking to the
+   collection. On a tablet the nine run five and four; on a phone three by
+   three, so all nine are always shown. There is still no line of catalogue
+   statistics.
+2. **The seasonal supplement**, described under the Seasonal Library below.
+3. **The close reading of the week**, set as a page of an annotated edition:
+   a running head, the heading and ways on in the inner column, the passage
+   in the text block with its two marked phrases, and their notes in the
+   outer margin. Notes are numbered in red figures, not in filled circles.
+   On a tablet the notes run in two columns under the passage; on a phone
+   they follow it. The weekly rotation, the passages and the notes are
+   unchanged and still read from the close readings themselves.
+
+A development-only page, `docs/redesign/seasonal-preview/index.html`
+(rebuilt by `node docs/redesign/seasonal-preview/build.js`), prints all
+sixteen seasonal variants in calendar order with their dates, with a light
+and dark switch. It opens straight from the file and is outside the build.
+
+## The Halloween dress
+
+From 1 to 31 October every page carries a slim ribbon above the header and
+the books on the Halloween shelf carry a line above the author's name. Both
+are now set in the house manner, in the Halloween collection's own night
+colours: the name in small capitals, the note in italic, the link in small
+capitals. The drawn bat, the pumpkins (including the one laid over catalogue
+covers), the glowing torch, the bats in the header and the churchyard
+skyline in the footer are gone, with their three SVG files. The dates, the
+switch that turns the dress on and off without a deploy, and the
+`?season=halloween` preview are unchanged. The line on book pages was not
+appearing on the current book-page layout; it is restored.
+
 ## The nine collections on the homepage
 
 One cover each, chosen from the existing homepage set:

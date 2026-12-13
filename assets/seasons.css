@@ -350,8 +350,10 @@ a.season-almanac-name:hover { text-decoration: underline; }
   grid-template-rows: auto 1fr;
   column-gap: 64px;
 }
-.home-season-portrait .home-season-grid,
 .home-season-square .home-season-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+/* A tall plate takes a narrower column, so that it stands about as high as
+   the copy and covers beside it; the covers grow to meet it. */
+.home-season-portrait .home-season-grid { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
 .home-season-copy { grid-area: copy; }
 .home-season-plate { grid-area: plate; align-self: start; }
 .home-season-covers { grid-area: covers; align-self: end; display: flex; gap: 16px; margin-top: 30px; }
@@ -382,6 +384,7 @@ a.season-almanac-name:hover { text-decoration: underline; }
 .home-season-masthead a:hover { text-decoration: underline; }
 .home-season .season-period { margin: 0; font-style: normal; color: inherit; font-size: inherit; }
 .home-season .season-cover { display: block; width: 92px; flex: none; }
+.home-season-portrait .season-cover { width: 116px; }
 .home-season .season-cover img { display: block; width: 100%; height: auto; }
 .home-season .season-cover:hover img,
 .home-season .season-shelf a:hover img { outline: 1px solid var(--s-ground-accent); outline-offset: 3px; }
