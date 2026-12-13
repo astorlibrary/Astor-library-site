@@ -140,6 +140,41 @@ Ancient & Epic (*The Odyssey*), Renaissance (*Paradise Lost*), Shakespeare
 Prejudice*), Victorian (*Jane Eyre*), American (*Moby-Dick*), Modern (*Mrs
 Dalloway*), Russian (*The Brothers Karamazov*).
 
+## The catalogue
+
+All books has two views of the same list, and remembers which one a reader
+last chose:
+
+- **Covers.** The covers are the catalogue's best asset, so they lead: six
+  to a row on a wide screen, five, four or three on a tablet, and two on a
+  phone. Under each are the collection in small capitals, the title, the
+  author in italic and, where there is one, a link to the study guide.
+- **List.** A bibliographic list, one entry to a book: a small cover, the
+  title and author, the collection, the formats it is sold in (paperback,
+  hardback, Kindle, study edition, read from `scripts/book-formats.json`)
+  and the study guide. On a phone each entry stacks under its cover.
+
+Search, the nine collection filters and the study-guide filter work on both
+views. On a phone the filters scroll sideways, as before. The view switch is
+hidden until the script runs, so without JavaScript the page is simply the
+covers.
+
+## Astor Pro
+
+Astor Pro stays in the architecture and nowhere else. The "Astor Pro —
+coming soon" panel is gone from every book page. The configuration in
+`scripts/book-page.js` is kept, and the panel appears again as soon as it is
+given a real link (see the README).
+
+## The painted collection banners
+
+The nine painted collection banners (`assets/home/*.jpg` and the matching
+images at the root) are no longer shown anywhere. They were the pictures
+behind the collection names in the old browse menu and in search. Search
+now shows each collection's representative cover, the same one the homepage
+uses. The banners are left out of the published site. The files themselves
+stay in the repository, so nothing is lost.
+
 ## Editorial presence
 
 Quoted only from Haydn Wood's own words on the About page, with a link to

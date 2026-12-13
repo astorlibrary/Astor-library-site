@@ -177,6 +177,17 @@ function studyMeta(book) {
   return '<p class="catalog-meta"><a href="/guides/' + escapeHtml(record.slug) + '/">Study guide</a></p>';
 }
 
+// The formats each book is sold in, for the list view: "Paperback · Hardback
+// · Kindle", in that order, then the Study Edition where there is one.
+const bookFormats = JSON.parse(fs.readFileSync(path.join(__dirname, 'book-formats.json'), 'utf8'));
+const FORMAT_ORDER = ['Paperback', 'Hardback', 'Kindle', 'Study edition'];
+function formatLine(book) {
+  const slug = book.href.split('/')[2];
+  const have = new Set((bookFormats[slug] || []).map(format => format.format));
+  const names = FORMAT_ORDER.filter(name => have.has(name)).map(name => name === 'Study edition' ? 'Study Edition' : name);
+  return names.length ? '<p class="catalog-formats">' + names.join(' · ') + '</p>' : '';
+}
+
 const filterButtons = ['All books', ...collections.map(([, label]) => label)]
   .map((label, index) => `<button type="button" class="catalog-filter${index === 0 ? ' is-active' : ''}" data-filter="${index === 0 ? 'all' : label}" aria-pressed="${index === 0 ? 'true' : 'false'}">${label}</button>`)
   .join('') +
@@ -185,12 +196,12 @@ const filterButtons = ['All books', ...collections.map(([, label]) => label)]
 const cards = sorted.map(book => `
       <article class="catalog-card" data-collection="${book.collection}" data-toolkit="${studyRecords.has(book.href) ? 'yes' : 'no'}" data-search="${escapeHtml([book.titleText, book.authorText, book.collection, ...book.subjects, textOnly(book.descriptionHtml)].join(' '))}">
         <a class="catalog-cover" href="${book.href}"><img src="${book.image}" alt="${escapeHtml(book.imageAlt)}" width="155" height="233" loading="lazy"></a>
-        <div class="catalog-card-copy"><p class="catalog-collection">${book.collection}</p><h2><a href="${book.href}">${book.titleHtml}</a></h2><p class="catalog-author">${book.authorHtml}</p>${studyMeta(book)}<p>${book.descriptionHtml}</p></div>
+        <div class="catalog-card-copy"><p class="catalog-collection">${book.collection}</p><h2><a href="${book.href}">${book.titleHtml}</a></h2><p class="catalog-author">${book.authorHtml}</p>${formatLine(book)}${studyMeta(book)}<p class="catalog-description">${book.descriptionHtml}</p></div>
       </article>`).join('');
 
 const html = `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All Books | Astor Library</title><meta name="description" content="Browse every Astor Library book across classical, Shakespearean, Renaissance, Restoration, Romantic, Victorian, American and modern literature."><link rel="stylesheet" href="/assets/styles.css"><script src="/assets/catalogue.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All Books | Astor Library</title><meta name="description" content="Browse every Astor Library book across classical, Shakespearean, Renaissance, Restoration, Romantic, Victorian, American and modern literature."><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/catalogue.css"><script src="/assets/catalogue.js" defer></script></head>
 <body>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
@@ -204,8 +215,8 @@ const html = `<!doctype html>
 </header>
 <main class="page-wrap catalog-page">
   <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century. Search by title, author or subject, or choose a collection.</p></div></section>
-  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title, author or subject</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div></section>
-  <section class="catalog-grid" aria-label="Astor Library books">${cards}
+  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title, author or subject</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
+  <section class="catalog-grid" data-view="covers" aria-label="Astor Library books">${cards}
   </section>
   <p id="catalog-empty" class="catalog-empty" hidden>No books match that search. Try a different title or author, or <a href="/explore/">search the whole catalogue</a>, which also covers guides, writers and subjects.</p>
 </main>

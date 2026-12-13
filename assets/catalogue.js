@@ -49,6 +49,26 @@
 
   search.addEventListener('input', updateCatalogue);
 
+  // Covers or a bibliographic list; the choice is remembered on this device.
+  const view = document.querySelector('.catalog-view');
+  if (view) {
+    const buttons = [...view.querySelectorAll('[data-view]')];
+    const show = name => {
+      grid.dataset.view = name;
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.view === name));
+    };
+    let saved = null;
+    try { saved = localStorage.getItem('astor-catalogue-view'); } catch (error) {}
+    if (saved === 'list' || saved === 'covers') show(saved);
+    for (const button of buttons) {
+      button.addEventListener('click', () => {
+        show(button.dataset.view);
+        try { localStorage.setItem('astor-catalogue-view', button.dataset.view); } catch (error) {}
+      });
+    }
+    view.hidden = false;
+  }
+
   if (toolkitFilter) {
     toolkitFilter.addEventListener('click', () => {
       toolkitOnly = !toolkitOnly;

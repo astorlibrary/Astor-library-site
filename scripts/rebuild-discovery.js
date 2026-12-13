@@ -8,17 +8,19 @@ const formatReleaseData = require('./format-release-data');
 const root = process.cwd();
 
 const collectionFiles = [
-  { file: 'ancient-epic/index.html', name: 'Ancient & Epic', href: '/ancient-epic/', image: '/assets/home/ancient-epic.jpg' },
-  { file: 'renaissance-early-modern/index.html', name: 'Renaissance & Early Modern', href: '/renaissance-early-modern/', image: '/assets/home/renaissance-early-modern.jpg' },
-  { file: 'shakespeare/index.html', name: 'Shakespeare', href: '/shakespeare/', image: '/assets/home/shakespeare.jpg' },
+  // Each collection is shown by a cover from it, the same nine as on the
+  // homepage (Russian already was); the painted banners are no longer used.
+  { file: 'ancient-epic/index.html', name: 'Ancient & Epic', href: '/ancient-epic/', image: '/The%20Odyssey.png' },
+  { file: 'renaissance-early-modern/index.html', name: 'Renaissance & Early Modern', href: '/renaissance-early-modern/', image: '/Paradise%20Lost%20Main%20Cover.png' },
+  { file: 'shakespeare/index.html', name: 'Shakespeare', href: '/shakespeare/', image: '/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png' },
   { file: 'shakespeare/apocrypha/index.html', name: 'Shakespeare Apocrypha', href: '/shakespeare/apocrypha/', image: '/Edward%20III%20Main%20Cover.png', relatedBooks: editionUpdateData.filter(book => book.range === 'apocrypha').map(book => '/books/' + book.slug + '/') },
   { file: 'shakespeare/expanded-scholarly-editions/index.html', name: 'Astor Shakespeare: Expanded Scholarly Editions', href: '/shakespeare/expanded-scholarly-editions/', image: '/Hamlet%20Scholarly%20Cover.png', relatedBooks: editionUpdateData.filter(book => book.range === 'expanded').map(book => '/books/' + book.slug + '/') },
   { file: 'hardbacks/index.html', name: 'Hardback Editions', href: '/hardbacks/', image: '/Great%20Gatsby%20Hardcover.png', relatedBooks: formatReleaseData.hardbacks.map(book => book.href) },
-  { file: 'restoration-enlightenment/index.html', name: 'Restoration & Enlightenment', href: '/restoration-enlightenment/', image: '/assets/home/restoration-enlightenment.jpg' },
-  { file: 'romantic-regency/index.html', name: 'Romantic & Regency', href: '/romantic-regency/', image: '/assets/home/romantic-regency.jpg' },
-  { file: 'victorian/index.html', name: 'Victorian', href: '/victorian/', image: '/assets/home/victorian.jpg' },
-  { file: 'american/index.html', name: 'American Classics', href: '/american/', image: '/assets/home/american-classics.jpg' },
-  { file: 'modern/index.html', name: 'Modern Classics', href: '/modern/', image: '/assets/home/modern-classics.jpg' },
+  { file: 'restoration-enlightenment/index.html', name: 'Restoration & Enlightenment', href: '/restoration-enlightenment/', image: '/Robinson%20Crusoe.png' },
+  { file: 'romantic-regency/index.html', name: 'Romantic & Regency', href: '/romantic-regency/', image: '/Pride%20and%20Prejudice.png' },
+  { file: 'victorian/index.html', name: 'Victorian', href: '/victorian/', image: '/Jane%20Eyre%20Main%20Cover.png' },
+  { file: 'american/index.html', name: 'American Classics', href: '/american/', image: '/Moby%20Dick.png' },
+  { file: 'modern/index.html', name: 'Modern Classics', href: '/modern/', image: '/Mrs%20Dalloway%20Main%20Cover.png' },
   { file: 'russian/index.html', name: 'Russian', href: '/russian/', image: '/Bothers%20Karamazov%20Main%20Cover.png' }
 ];
 
@@ -195,7 +197,7 @@ for (const match of libraryHtml.matchAll(bookPattern)) {
   if (!titleMatch || !imageMatch) throw new Error('Could not read a book card');
 
   const authorHtml = matchText(block, /<p class="catalog-author">([\s\S]*?)<\/p>/, 'book author');
-  const descriptionHtml = matchText(block, /<p>([\s\S]*?)<\/p><\/div>/, 'book description');
+  const descriptionHtml = matchText(block, /<p(?: class="catalog-description")?>([\s\S]*?)<\/p><\/div>/, 'book description');
   const title = textOnly(titleMatch[2]);
   const author = textOnly(authorHtml);
   const collection = textOnly(match[1]);

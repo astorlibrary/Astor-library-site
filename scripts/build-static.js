@@ -74,23 +74,12 @@ const thumbnailMapFile = path.join(root, 'assets', 'book-thumbnails.json');
 const bookThumbnails = fs.existsSync(thumbnailMapFile)
   ? JSON.parse(fs.readFileSync(thumbnailMapFile, 'utf8'))
   : {};
-const collectionBanners = {
-  '/Ancient%20and%20Epic.png': '/assets/home/ancient-epic.jpg',
-  '/Renaissance%20and%20Early%20Modern.png': '/assets/home/renaissance-early-modern.jpg',
-  '/Shakespeare.png': '/assets/home/shakespeare.jpg',
-  '/Restoration%20and%20Enlightenment.png': '/assets/home/restoration-enlightenment.jpg',
-  '/Romantic%20and%20Regency.png': '/assets/home/romantic-regency.jpg',
-  '/Victorian.png': '/assets/home/victorian.jpg',
-  '/American%20Classics.png': '/assets/home/american-classics.jpg',
-  '/Modern%20Classics.png': '/assets/home/modern-classics.jpg',
-  '/Study%20Resources.png': '/assets/home/study-editions.jpg'
-};
 
 // Social previews, JSON-LD and the image sitemap should advertise the optimised
 // catalogue thumbnails, never the multi-megabyte original uploads.
 function optimisedImage(imagePath) {
   if (!imagePath) return imagePath;
-  return collectionBanners[imagePath] || bookThumbnails[imagePath] || imagePath;
+  return bookThumbnails[imagePath] || imagePath;
 }
 
 const excluded = new Set([
@@ -174,7 +163,7 @@ function useBookThumbnail(tag, sourceFile, wrapper = '') {
     ? source
     : path.posix.resolve(pageDirectory, source);
   const alreadyThumbnail = resolvedSource.startsWith('/assets/book-thumbs/') && !/-360\.jpg$/.test(resolvedSource);
-  const thumbnail = collectionBanners[resolvedSource] || bookThumbnails[resolvedSource] || (alreadyThumbnail ? resolvedSource : '');
+  const thumbnail = bookThumbnails[resolvedSource] || (alreadyThumbnail ? resolvedSource : '');
   if (!thumbnail) return tag;
   let result = tag.replace(/\bsrc="[^"]+"/i, 'src="' + thumbnail + '"');
   // Lazy images with a declared width also get the 320px variant so small
@@ -1927,6 +1916,11 @@ for (const entry of fs.readdirSync(root)) {
   copyRecursive(path.join(root, entry), path.join(outDir, entry));
 }
 
+// The painted collection banners and homepage images in assets/home/ are no
+// longer shown anywhere, and the house uses no generated imagery, so they are
+// not published. The files stay in the repository for the record.
+fs.rmSync(path.join(outDir, 'assets', 'home'), { recursive: true, force: true });
+
 // The published discovery index drives client-side related-book shelves and
 // search results; point its images at the optimised thumbnails so those
 // features never load multi-megabyte original covers.
@@ -2049,9 +2043,6 @@ fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting 
 
 /assets/book-thumbs/*
   Cache-Control: public, max-age=31536000, immutable
-
-/assets/home/*
-  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 /assets/samples/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400

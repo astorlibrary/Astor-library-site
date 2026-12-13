@@ -260,9 +260,10 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml) {
 }
 
 // The place on a book page for Astor Pro: the complete text on screen, with
-// the edition's annotations. Until it opens the place says what is coming and
-// links nowhere. When it opens, give `href` the address (the book's title is
-// appended as ?book=<slug> if `perBook` is true) and change `status`.
+// the edition's annotations. It is kept in the page's architecture but prints
+// nothing until Pro opens: there is no public placeholder. When it opens,
+// give `href` the address and clear `status` (or set it to what should show
+// beside the name), and the place appears on every book with a study guide.
 const ASTOR_PRO = {
   status: 'Coming soon',
   name: 'Astor Pro',
@@ -273,6 +274,7 @@ const ASTOR_PRO = {
 };
 
 function astorProPlace(title) {
+  if (!ASTOR_PRO.href) return '';
   const note = escapeHtml(ASTOR_PRO.note).replace('{title}', '<cite>' + escapeHtml(title) + '</cite>');
   const action = ASTOR_PRO.href
     ? '<p class="book-pro-action"><a href="' + escapeHtml(ASTOR_PRO.href) + '">' + escapeHtml(ASTOR_PRO.action) + '</a></p>'
@@ -430,10 +432,10 @@ function restructureBookPage(html, ctx) {
       '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a><span>Ten questions on the book, then quizzes and flashcards on its key lines.</span></li>' +
       '</ul>'
     : '';
-  // Astor Pro, the complete text to read on screen with its annotations, is
-  // on its way. ASTOR_PRO below says what the place holds until then, and
-  // where it should point once there is somewhere to send a reader. It
-  // appears on the pages of books that have a study guide.
+  // Astor Pro, the complete text to read on screen with its annotations:
+  // ASTOR_PRO above holds its wording and address. Until it has an address
+  // it prints nothing; then it appears on the pages of books that have a
+  // study guide.
   // The title as text, with entities such as &rsquo; turned back into
   // characters, so that escaping it again does not print the entity itself.
   const titleText = decodeBasic(plain(titleHtml));

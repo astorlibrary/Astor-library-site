@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const theme = read('assets/theme.css');
-const sheets = ['styles', 'astor-study', 'navigation', 'editorial', 'home', 'account', 'seasons', 'seasonal-theme']
+const sheets = ['styles', 'astor-study', 'navigation', 'editorial', 'home', 'account', 'seasons', 'seasonal-theme', 'catalogue']
   .map(name => ({ name, css: read(`assets/${name}.css`) }));
 
 const declared = css => new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(match => match[1]));
