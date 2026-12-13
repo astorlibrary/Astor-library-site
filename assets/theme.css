@@ -172,16 +172,6 @@ html[data-theme="light"] {
     background: var(--h-paper);
   }
 
-  /* Seasonal pages keep their night heroes and art untouched. Only the
-     reading paper below them goes dark, tinted with that season's own colour. */
-  html[data-theme="dark"] .season-page {
-    --paper: color-mix(in srgb, var(--night) 24%, #121316);
-    --soft: color-mix(in srgb, var(--night) 46%, #121316);
-    --stage: color-mix(in srgb, var(--night) 40%, #121316);
-    --ink: var(--light);
-    --muted: color-mix(in srgb, var(--light) 74%, var(--night));
-  }
-
   /* A book's own colour, as text or a rule, is lifted towards the paper's
      colour until it reads. */
   html[data-theme="dark"] :is(main, .astor-toolkit, [data-kind], .shakespeare-collection-page, .shakespeare-standard-page, .shakespeare-scholarly-page, .shakespeare-apocrypha-page) {

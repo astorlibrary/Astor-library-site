@@ -113,3 +113,47 @@ script, and Cloudflare analytics are not reachable from this session. The
 Gamma workspace keeps view counts, but they count views of the Gamma
 documents, not readers of the exported slides on the site, so they are not
 recorded here as a measure of popularity.
+
+## The Seasonal Library
+
+**The index as an almanac.** The directory opens with a year chart: one row
+per collection, a bar across the months it is in season and a mark on the
+day for the dated festivals. The calendar data that already drives the
+homepage draws it, so the chart cannot drift from the scheduling. Below it
+the nine collections run in calendar order, except *Bonfire Night*, which
+leads at full width with the house anthology, *A Victorian Bonfire Night*,
+beside it.
+
+**Each collection as a publication.** A collection page now reads like a
+small illustrated supplement: a ground colour and accent of its own, a lead
+plate beside the title, a "Begin with" note naming the first three books,
+numbered sections (I, II, III) with further plates set between them, the
+close readings and study editions, the existing reading note with its
+sources, a list of the pictures with their rights, and the almanac again at
+the foot. Four collections are printed on a night ground (Halloween, Bonfire
+Night, Christmas, Fourth of July) and five on a paper ground. In dark mode
+the paper grounds turn to a dark tint of the same hue.
+
+**Pictures, not ornament.** The pictures are the 27 public-domain engravings,
+etchings and watercolours in `ARTWORK.md`, each captioned as a plate with
+its artist, date and holding institution. Every one is used, and the build
+fails if one is left out. Christmas uses Leech's plates for *A Christmas
+Carol* and the Maclise, Stanfield and Doyle plates for *The Chimes*. The
+drawn seasonal motifs (`scripts/seasonal-art.js`) are gone.
+
+**Picture credits.** A new page, `/picture-credits/`, lists every picture
+with its medium, catalogue record, licence and the basis for the attribution,
+and is linked from each collection and from the colophon.
+
+**The homepage supplement.** The seasonal band on the homepage is set in the
+same way: a running head ("The Seasonal Library" and the dates), the
+collection's kicker, title and deck, its lead plate, three covers and the
+shelf of six. The seven calendar features that are not collections (New
+Year, World Book Day, World Poetry Day, Easter, Shakespeare's birthday,
+Remembrance and Thanksgiving) carry no picture; their three covers are set
+large instead. When a kicker opens with the same date as the running head,
+the band drops it, so the date is printed once.
+
+**What did not change.** The nine URLs, the scheduling, priority and overlap
+rules in `home-calendar.json`, the book lists, close readings, study
+editions, reading notes and the structured data are as they were.

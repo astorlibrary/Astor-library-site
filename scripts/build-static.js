@@ -1159,7 +1159,7 @@ function addGlobalNavigation(html, source) {
   <nav class="astor-footer-groups" aria-label="Site contents">
     <div class="astor-footer-group"><h2>The books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The Seasonal Library</a><a href="/authors/">Writers</a><a href="/subjects/">Subjects</a><a href="/reading-routes/">Reading routes</a></div>
     <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/passage-room/">Close readings</a><a href="/play/">Revision</a><a href="/today/">Today’s five questions</a><a href="/explore/quotations/">Quotations</a><a href="/explore/techniques/">Literary terms</a><a href="/my-library/">My Library</a></div>
-    <div class="astor-footer-group"><h2>The house</h2><a href="/about/">About Astor Library</a><a href="/editorial/">Editorial standards</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Write to us</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
+    <div class="astor-footer-group"><h2>The house</h2><a href="/about/">About Astor Library</a><a href="/editorial/">Editorial standards</a><a href="/picture-credits/">Picture credits</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Write to us</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
   </nav>
   <p class="astor-colophon-imprint">Set in EB Garamond. Corrections and questions to <a href="mailto:support@astorlibrary.com">support@astorlibrary.com</a>.</p>
 </footer>`;

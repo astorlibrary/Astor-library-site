@@ -306,9 +306,9 @@ if (countMatches(homepageMain.match(/<div class="home-intro-covers"[\s\S]*?<\/di
 const seasonalBooks = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'content-index.json'), 'utf8')).books;
 const seasonalThumbnails = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'book-thumbnails.json'), 'utf8'));
 function checkSeasonalHero(hero, where) {
-  if (!/<h2 class="home-season-title" id="home-season-title">[^<]*(?:<em>[^<]+<\/em>[^<]*)?\.<\/h2>/.test(hero)) failures.push(where + ' is missing its seasonal title');
+  if (!/<h2 class="home-season-title" id="home-season-title">[^<]+<\/h2>/.test(hero)) failures.push(where + ' is missing its seasonal title');
   if (!/class="season-period">[^<]+/.test(hero)) failures.push(where + ' is missing the dates it covers');
-  if (countMatches(hero, /class="season-cover /g) !== 3) failures.push(where + ' must fan three covers');
+  if (countMatches(hero, /class="season-cover /g) !== 3) failures.push(where + ' must show three covers');
   if (!/data-home-occasion hidden/.test(hero)) failures.push(where + ' is missing its place for an occasion note');
   const shelf = hero.match(/<nav class="season-shelf"[\s\S]*?<\/nav>/i)?.[0] || '';
   const cards = [...shelf.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
