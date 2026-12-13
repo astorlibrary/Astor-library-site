@@ -68,25 +68,39 @@ printed formats. Its wording, and the address it should link to once Pro
 opens, are in `ASTOR_PRO` at the top of `restructureBookPage` in
 `scripts/book-page.js`.
 
+## Type, colour and the house layer
+
+The site is set in EB Garamond (in `assets/fonts/`, SIL Open Font License),
+with real small capitals and old-style figures. Its palette is one paper,
+three inks and one red; the decisions behind both are in
+`docs/redesign/DECISIONS.md`.
+
+- `assets/navigation.css` declares the typeface and the house tokens
+  (`--h-paper`, `--h-ink`, `--h-ink-soft`, `--h-ink-muted`, `--h-rule`,
+  `--h-rubric` and so on) and styles the masthead, the contents menus, the
+  colophon and the search box. `build-static.js` writes the masthead and
+  colophon into every page (`addGlobalNavigation`).
+- `assets/house.css` loads after every page stylesheet. It points the older
+  stylesheets' tokens at the house palette, sets one family everywhere but
+  code, turns small uppercase labels into small capitals and removes drop
+  shadows and rounded corners. New work should use the `--h-*` tokens.
+
 ## Light and dark themes
 
-The site has its original light theme and a warm-charcoal dark one. A reader's
-choice is kept in `localStorage` (`astor-theme`); until they make one, the page
-follows the system setting.
+A reader's choice is kept in `localStorage` (`astor-theme`); until they make
+one, the page follows the system setting.
 
 - `assets/theme.css` holds the whole dark palette and the toggle's styles.
   `build-static.js` adds it as the last stylesheet, puts a few lines ahead of every
   stylesheet that set `data-theme` on `<html>` before first paint, and builds the
-  toggle into the shared header. `assets/site.js` wires it up.
-- The other stylesheets keep their light colours where they were. A colour that
-  needs a dark counterpart is written `var(--token, <light colour>)`. The token is
-  defined only in dark mode, so light mode takes the fallback and is unchanged. For
-  new work use the tokens listed at the top of the dark block in `theme.css`
-  (`--surface`, `--text`, `--wine-text` and so on) and always give them a light
-  fallback; `tests/theme.test.mjs` fails on a bare token.
-- Navy bands, wine buttons, book covers and the seasonal artwork look the same in
-  both themes, so do not put a `filter` on images. Seasonal pages keep their night
-  heroes and take only a dark reading area tinted with their own colour.
+  toggle into the masthead. `assets/site.js` wires it up.
+- The `--h-*` tokens have a light value in `navigation.css` and a dark one in
+  `theme.css`, so they can be used bare. In the older stylesheets a colour that
+  needs a dark counterpart is written `var(--token, <light colour>)`; the token is
+  defined for dark mode in `theme.css`. `tests/theme.test.mjs` fails on a bare
+  dark-only token, and checks every ink against every paper.
+- Book covers and pictures look the same in both themes, so do not put a
+  `filter` on images (the torch, a black silhouette, is the one exception).
 - Print is always light.
 
 ## Study data

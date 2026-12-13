@@ -109,14 +109,16 @@ export function modeOverride() {
   } catch { return ''; }
 }
 
-// The reader's own choice wins; then a site-wide dark theme they chose; then
-// the edition's own mode.
+// The reader's own choice wins; then the site's dark page, whether they chose
+// it or their device asks for it (data-theme on <html> holds either); then the
+// edition's own mode.
 export function editionMode(edition) {
   const chosen = modeOverride();
   if (chosen) return chosen;
   let site = '';
   try { site = window.localStorage.getItem('astor-theme') || ''; } catch { /* optional */ }
   if (site === 'dark') return 'dark';
+  if (typeof document !== 'undefined' && document.documentElement.getAttribute('data-theme') === 'dark') return 'dark';
   return edition?.mode === 'dark' ? 'dark' : 'light';
 }
 

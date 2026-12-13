@@ -1,19 +1,19 @@
-/* Light and dark colour themes.
+/* Light and dark pages.
 
-   The stylesheets keep their light colours exactly where they always were.
-   Wherever a light colour needs a dark counterpart it is written as
-   var(--token, <light colour>): the token is not defined in light mode, so the
-   fallback is the original colour, and this file defines it for dark mode.
-   Changing the dark palette therefore means editing this file only.
+   The light values of the house tokens are in navigation.css, and house.css
+   points the older stylesheets' tokens at them. Wherever an older stylesheet
+   still writes a light colour as var(--token, <light colour>), the token is
+   defined here for the dark page only. Changing the dark palette therefore
+   means editing this file only.
 
    <html data-theme="light|dark"> is set before first paint by a small inline
    script (see themeInit in scripts/build-static.js) from the reader's saved
    choice, or from the system setting when they have not made one. The toggle
-   lives in the shared header and is wired up in site.js.
+   lives in the masthead and is wired up in site.js.
 
-   Dark is warm charcoal rather than black, with the same cream, wine and gold
-   as the light theme. Navy bands, wine buttons, book covers and seasonal art
-   are left as they are. */
+   The dark page is a blue-black, like a book read by lamplight in a dark room,
+   with the paper's colour turned into the ink. Covers and pictures are left as
+   they are. */
 
 /* The toggle only works with scripts running, so without them it is not shown. */
 html:not([data-theme]) [data-theme-toggle] {
@@ -24,78 +24,46 @@ html[data-theme="light"] {
   color-scheme: light;
 }
 
-.astor-global-header .astor-theme-toggle {
-  gap: 10px;
-  cursor: pointer;
-}
-
-.astor-theme-switch {
+/* The toggle: a small half-shaded circle, like a moon at the quarter. */
+.astor-theme-switch,
+.astor-theme-icon {
   position: relative;
-  width: 28px;
-  height: 16px;
+  width: 15px;
+  height: 15px;
   flex: none;
   display: block;
-  border: 1.5px solid currentColor;
-  border-radius: 999px;
-}
-
-.astor-theme-switch::after {
-  content: "";
-  position: absolute;
-  top: 2px;
-  left: 2px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: currentColor;
-  transition: transform 0.18s ease;
-}
-
-.astor-theme-toggle[aria-pressed="true"] .astor-theme-switch {
-  border-color: var(--astor-nav-gold);
-  background: var(--astor-nav-gold);
-  color: var(--astor-nav-navy);
-}
-
-.astor-theme-toggle[aria-pressed="true"] .astor-theme-switch::after {
-  transform: translateX(12px);
-}
-
-/* Beside the menu button on phones, where the navigation bar is folded away. */
-.astor-theme-toggle-compact {
-  display: none;
-}
-
-.astor-theme-icon {
-  width: 19px;
-  height: 19px;
-  display: block;
-  border: 2px solid currentColor;
+  border: 1.25px solid currentColor;
   border-radius: 50%;
   background: linear-gradient(90deg, currentColor 50%, transparent 50%);
 }
 
+.astor-theme-icon {
+  width: 18px;
+  height: 18px;
+  border-width: 1.5px;
+}
+
+.astor-theme-toggle[aria-pressed="true"] .astor-theme-switch,
+.astor-theme-toggle-compact[aria-pressed="true"] .astor-theme-icon {
+  background: linear-gradient(270deg, currentColor 50%, transparent 50%);
+}
+
+/* Until the masthead has room to spare the toggle shows its circle alone;
+   the words stay for screen readers. */
+@media (max-width: 1380px) and (min-width: 1041px) {
+  .astor-global-header .astor-theme-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 1040px) {
-  .astor-global-header .astor-nav-utilities .astor-theme-toggle {
+  html .astor-global-header .astor-nav-utilities .astor-theme-toggle {
     display: none;
-  }
-
-  .astor-global-header .astor-header-identity .astor-theme-toggle-compact {
-    width: 46px;
-    height: 46px;
-    padding: 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border: 0;
-    background: transparent;
-    color: var(--astor-nav-ink);
-    cursor: pointer;
-    touch-action: manipulation;
-  }
-
-  .astor-global-header .astor-header-identity {
-    grid-template-columns: minmax(0, 1fr) auto auto;
   }
 }
 
@@ -110,86 +78,118 @@ html[data-theme="light"] {
   html[data-theme="dark"] {
     color-scheme: dark;
 
-    /* Surfaces, from the page itself up to raised cards. */
-    --surface-paper: #1b1714;
-    --surface: #241f1b;
-    --surface-sand: #2e2721;
-    --surface-rgb: 36, 31, 27;
+    /* Surfaces, from the page itself up to raised panels. */
+    --surface-paper: #141518;
+    --surface: #1c1e22;
+    --surface-sand: #23262b;
+    --surface-rgb: 28, 30, 34;
     /* Pastel tints (passage cards, status panels) keep their hue at low strength. */
-    --tint-amount: 17%;
-    --tint-ground: #201b17;
+    --tint-amount: 15%;
+    --tint-ground: #181a1d;
 
-    /* Text: all comfortably above 4.5:1 on every surface above. */
-    --text: #f1e8dc;
-    --text-soft: #d6cabd;
-    --text-muted: #b5a89a;
-    --text-faint: #a39789;
-    --line-rgb: 255, 250, 244;
+    /* Text: all above 4.5:1 on every surface above. */
+    --text: #ebe5d9;
+    --text-soft: #cfc7b8;
+    --text-muted: #a8a194;
+    --text-faint: #9a9386;
+    --line-rgb: 235, 229, 217;
 
-    /* Accents, lightened where they are used as text or rules. */
-    --wine-text: #e8a6b0;
-    --wine-rgb: 232, 166, 176;
-    --gold-text: #e4c784;
-    --green-text: #8fd0a4;
-    --green-rgb: 110, 190, 140;
-    --red-text: #f4a79e;
-    --red-rgb: 240, 130, 120;
-    --navy-rule: #6f93b5;
+    /* The red, green and gold, lightened to read on the dark page. */
+    --wine-text: #ec8a73;
+    --wine-rgb: 236, 138, 115;
+    --gold-text: #dcc07e;
+    --green-text: #93c9a5;
+    --green-rgb: 120, 190, 150;
+    --red-text: #f19a86;
+    --red-rgb: 241, 154, 134;
+    --navy-rule: #7d9cc0;
+
+    /* The house tokens. */
+    --h-paper: #141518;
+    --h-paper-sunk: #1c1e22;
+    --h-paper-raised: #23262b;
+    --h-ink: #ebe5d9;
+    --h-ink-soft: #cfc7b8;
+    --h-ink-muted: #a8a194;
+    --h-ink-faint: #9a9386;
+    --h-rule: rgba(235, 229, 217, 0.16);
+    --h-rule-strong: rgba(235, 229, 217, 0.4);
+    --h-rubric: #ec8a73;
+    --h-green: #93c9a5;
+    --h-gold: #dcc07e;
 
     /* The older palettes, where a token has one job. */
-    --line: rgba(255, 250, 244, 0.14);
+    --line: rgba(235, 229, 217, 0.16);
     --paper: var(--surface-paper);
     --panel: var(--surface);
-    --astor-line: rgba(255, 250, 244, 0.14);
-    --astor-line-strong: rgba(255, 250, 244, 0.3);
+    --ink: var(--text);
+    --muted: var(--text-muted);
+    --cream: var(--surface-paper);
+    --burgundy: var(--wine-text);
+    --astor-line: rgba(235, 229, 217, 0.16);
+    --astor-line-strong: rgba(235, 229, 217, 0.32);
     --astor-panel: var(--surface);
     --astor-panel-sunk: var(--surface-sand);
     --astor-nav-ink: var(--text);
     --astor-nav-muted: var(--text-muted);
-    --astor-nav-line: rgba(255, 250, 244, 0.18);
+    --astor-nav-line: rgba(235, 229, 217, 0.18);
+    --astor-nav-paper: var(--surface-paper);
     --astor-nav-paper-deep: var(--surface-sand);
+    --astor-nav-wine: var(--wine-text);
+    --ed-ink: var(--text);
+    --ed-soft: var(--text-soft);
+    --ed-muted: var(--text-muted);
+    --ed-paper: var(--surface-paper);
+    --ed-paper-deep: var(--surface-sand);
+    --ed-rule: rgba(235, 229, 217, 0.16);
+    --ed-rule-strong: rgba(235, 229, 217, 0.32);
+    --ed-wine: var(--wine-text);
     --catalogue-ink: var(--text);
     --catalogue-muted: var(--text-muted);
     --catalogue-body: var(--text-soft);
     --catalogue-paper: var(--surface-paper);
+    --catalogue-cream: var(--surface-paper);
     --catalogue-sand: var(--surface-sand);
-    --catalogue-line: rgba(255, 250, 244, 0.16);
+    --catalogue-wine: var(--wine-text);
+    --catalogue-line: rgba(235, 229, 217, 0.16);
     --account-ink: var(--text);
     --account-muted: var(--text-muted);
-    --account-line: rgba(255, 250, 244, 0.2);
+    --account-line: rgba(235, 229, 217, 0.22);
     --account-paper: var(--surface);
+    --account-wine: var(--wine-text);
 
     /* The SVG map: dark water and land, light names, dark halos. */
-    --map-sea: #1d2a33;
-    --map-land: #2d2923;
-    --map-border: rgba(228, 199, 132, 0.38);
+    --map-sea: #18222b;
+    --map-land: #262a2f;
+    --map-border: rgba(220, 192, 126, 0.38);
     --map-grid: rgba(140, 170, 200, 0.12);
     --map-sea-label: rgba(170, 196, 222, 0.66);
-    --map-halo: rgba(27, 23, 20, 0.92);
-    --map-count: #1b1714;
+    --map-halo: rgba(20, 21, 24, 0.92);
+    --map-count: #141518;
   }
 
   html[data-theme="dark"] body {
-    background: var(--surface-paper);
+    background: var(--h-paper);
   }
 
-  /* Seasonal pages keep their night heroes, ribbons and art untouched. Only the
+  /* Seasonal pages keep their night heroes and art untouched. Only the
      reading paper below them goes dark, tinted with that season's own colour. */
   html[data-theme="dark"] .season-page {
-    --paper: color-mix(in srgb, var(--night) 24%, #15110f);
-    --soft: color-mix(in srgb, var(--night) 46%, #15110f);
-    --stage: color-mix(in srgb, var(--night) 40%, #15110f);
+    --paper: color-mix(in srgb, var(--night) 24%, #121316);
+    --soft: color-mix(in srgb, var(--night) 46%, #121316);
+    --stage: color-mix(in srgb, var(--night) 40%, #121316);
     --ink: var(--light);
     --muted: color-mix(in srgb, var(--light) 74%, var(--night));
   }
 
-  /* A book's own colour, as text or a rule, is lifted towards cream until it reads. */
+  /* A book's own colour, as text or a rule, is lifted towards the paper's
+     colour until it reads. */
   html[data-theme="dark"] :is(main, .astor-toolkit, [data-kind], .shakespeare-collection-page, .shakespeare-standard-page, .shakespeare-scholarly-page, .shakespeare-apocrypha-page) {
-    --book-accent-ink: color-mix(in srgb, var(--book-accent, #6e1f2b) 45%, #fffaf4);
-    --accent-ink: color-mix(in srgb, var(--accent, #6e1f2b) 45%, #fffaf4);
-    --astor-accent-ink: color-mix(in srgb, var(--astor-accent, var(--book-accent, #6e1f2b)) 45%, #fffaf4);
-    --kind-ink: color-mix(in srgb, var(--kind, #6e1f2b) 45%, #fffaf4);
-    --shakespeare-route-accent-ink: color-mix(in srgb, var(--shakespeare-route-accent, #6e1f2b) 45%, #fffaf4);
+    --book-accent-ink: color-mix(in srgb, var(--book-accent, #6e1f2b) 45%, #f4efe6);
+    --accent-ink: color-mix(in srgb, var(--accent, #6e1f2b) 45%, #f4efe6);
+    --astor-accent-ink: color-mix(in srgb, var(--astor-accent, var(--book-accent, #6e1f2b)) 45%, #f4efe6);
+    --kind-ink: color-mix(in srgb, var(--kind, #6e1f2b) 45%, #f4efe6);
+    --shakespeare-route-accent-ink: color-mix(in srgb, var(--shakespeare-route-accent, #6e1f2b) 45%, #f4efe6);
   }
 
   /* Reading paper on the passage pages keeps its three characters, in low light. */
@@ -198,19 +198,23 @@ html[data-theme="light"] {
   }
 
   html[data-theme="dark"] .passage-paper.paper-journal {
-    --paper: #2a241b;
+    --paper: #24221c;
   }
 
   html[data-theme="dark"] .passage-paper.paper-journal.paper-wallpaper {
-    --paper: #2c2719;
+    --paper: #26241a;
   }
 
-  /* The logo mark is a single black silhouette. */
+  /* The torch is a single black silhouette; on the dark page it takes the ink. */
   html[data-theme="dark"] .astor-global-header .brand .torch-mark {
-    filter: invert(0.93);
+    filter: invert(0.92) sepia(0.12);
   }
 
   html[data-theme="dark"][data-season="halloween"] .astor-global-header .brand .torch-mark {
-    filter: invert(0.93) drop-shadow(0 0 5px rgba(255, 150, 60, 0.6));
+    filter: invert(0.92) sepia(0.12);
+  }
+
+  html[data-theme="dark"] .button.primary {
+    color: var(--h-paper);
   }
 }

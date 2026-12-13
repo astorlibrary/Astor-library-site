@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const theme = read('assets/theme.css');
-const sheets = ['styles', 'astor-study', 'navigation', 'home', 'account', 'seasons', 'seasonal-theme']
+const sheets = ['styles', 'astor-study', 'navigation', 'editorial', 'home', 'account', 'seasons', 'seasonal-theme']
   .map(name => ({ name, css: read(`assets/${name}.css`) }));
 
 const declared = css => new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(match => match[1]));
@@ -62,7 +62,7 @@ function resolveTheme({ saved, system, storageThrows = false }) {
   const script = html.match(/<script data-theme-init>([\s\S]*?)<\/script>/)[1];
   const attributes = {};
   const style = {};
-  const meta = { content: '#fffaf4', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
+  const meta = { content: '#fbfaf6', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
   const root = {
     setAttribute: (name, content) => { attributes[name] = content; },
     style,
@@ -77,8 +77,8 @@ function resolveTheme({ saved, system, storageThrows = false }) {
 }
 
 test('first paint uses the saved choice, else the system setting, else light', () => {
-  assert.deepEqual(resolveTheme({ saved: 'dark', system: 'light' }), { theme: 'dark', scheme: 'dark', chrome: '#1b1714' });
-  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#fffaf4' });
+  assert.deepEqual(resolveTheme({ saved: 'dark', system: 'light' }), { theme: 'dark', scheme: 'dark', chrome: '#141518' });
+  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#fbfaf6' });
   assert.equal(resolveTheme({ system: 'dark' }).theme, 'dark');
   assert.equal(resolveTheme({ system: 'light' }).theme, 'light');
   assert.equal(resolveTheme({ saved: 'sepia', system: 'dark' }).theme, 'dark', 'an unknown stored value is ignored');

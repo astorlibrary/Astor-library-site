@@ -480,7 +480,7 @@
     root.setAttribute('data-theme', theme);
     root.style.colorScheme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#1b1714' : '#fffaf4');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#141518' : '#fbfaf6');
     for (const toggle of toggles) toggle.setAttribute('aria-pressed', String(theme === 'dark'));
   }
 

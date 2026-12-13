@@ -1,0 +1,288 @@
+/* Astor Library: the house layer.
+
+   The site was built over several years and its page stylesheets each set
+   their own type and colour. This file loads after all of them (and before
+   theme.css, the dark palette) and brings them into one house: one typeface,
+   one paper, three inks and one red; small capitals where there were tiny
+   tracked capitals; no drop shadows, glows or rounded boxes. Page families
+   that have been redesigned set their own rules on top of it.
+
+   The light values of the tokens are in navigation.css; theme.css redefines
+   them for the dark page. */
+
+/* --- The older stylesheets' tokens, pointed at the house palette ------------ */
+
+:root {
+  --surface-paper: var(--h-paper);
+  --surface: var(--h-paper);
+  --surface-sand: var(--h-paper-sunk);
+  --surface-rgb: 251, 250, 246;
+  --text: var(--h-ink);
+  --text-soft: var(--h-ink-soft);
+  --text-muted: var(--h-ink-muted);
+  --text-faint: var(--h-ink-faint);
+  --line: var(--h-rule);
+  --line-rgb: 27, 26, 23;
+  --wine-text: var(--h-rubric);
+  --wine-rgb: 155, 44, 31;
+  --gold-text: var(--h-gold);
+  --green-text: var(--h-green);
+  --green-rgb: 47, 93, 67;
+  --red-text: var(--h-rubric);
+  --red-rgb: 155, 44, 31;
+
+  --burgundy: var(--h-rubric);
+  --ink: var(--h-ink);
+  --paper: var(--h-paper);
+  --panel: var(--h-paper);
+  --muted: var(--h-ink-muted);
+  --cream: var(--h-paper);
+  --shadow: none;
+
+  --ed-ink: var(--h-ink);
+  --ed-soft: var(--h-ink-soft);
+  --ed-muted: var(--h-ink-muted);
+  --ed-paper: var(--h-paper);
+  --ed-paper-deep: var(--h-paper-sunk);
+  --ed-rule: var(--h-rule);
+  --ed-rule-strong: var(--h-rule-strong);
+  --ed-wine: var(--h-rubric);
+
+  --astor-line: var(--h-rule);
+  --astor-line-strong: var(--h-rule-strong);
+  --astor-panel: var(--h-paper);
+  --astor-panel-sunk: var(--h-paper-sunk);
+  --astor-sans: var(--h-serif);
+  --astor-green: var(--h-green);
+  --astor-red: var(--h-rubric);
+
+  --catalogue-ink: var(--h-ink);
+  --catalogue-muted: var(--h-ink-muted);
+  --catalogue-body: var(--h-ink-soft);
+  --catalogue-paper: var(--h-paper);
+  --catalogue-cream: var(--h-paper);
+  --catalogue-sand: var(--h-paper-sunk);
+  --catalogue-wine: var(--h-rubric);
+  --catalogue-line: var(--h-rule);
+  --catalogue-serif: var(--h-serif);
+  --catalogue-sans: var(--h-serif);
+
+  --account-paper: var(--h-paper);
+  --account-ink: var(--h-ink);
+  --account-muted: var(--h-ink-muted);
+  --account-line: var(--h-rule-strong);
+  --account-wine: var(--h-rubric);
+  --account-serif: var(--h-serif);
+  --account-sans: var(--h-serif);
+
+  --rx-radius: 0;
+  --rx-shadow: none;
+  --rx-shadow-lift: none;
+  --theme-aware: 1;
+}
+
+/* --- Paper and type ---------------------------------------------------------- */
+
+html body {
+  background: var(--h-paper);
+  color: var(--h-ink);
+  font-weight: 430;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* One family for everything but code. Typed email addresses and passwords
+   keep the system face, where a 1 and an l must not be confused. */
+html body :not(code, pre, kbd, samp, var, tt) {
+  font-family: var(--h-serif) !important;
+}
+
+html body :is(code, pre, kbd, samp, tt) {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace !important;
+  font-size: 0.86em;
+}
+
+html body :is(input[type="email"], input[type="password"], input[autocomplete="one-time-code"]) {
+  font-family: var(--h-ui) !important;
+}
+
+/* Running text takes old-style figures; tables, scores and ISBNs line up. */
+html body :is(table, .tnum, .isbn, [data-isbn], .rx-score, .rx-results-score, .astor-tnum) {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+::selection {
+  background: rgba(155, 44, 31, 0.16);
+}
+
+/* Page titles at a reading size, not a poster size. The homepage, the
+   seasonal pages and the Revise covers set their own. */
+html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *) {
+  font-weight: 400 !important;
+  font-size: clamp(31px, 3.7vw, 44px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.003em !important;
+}
+
+html body :is(h1, h2, h3, h4) em {
+  font-style: italic;
+}
+
+html body :is(h2, h3, h4):not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *) {
+  font-weight: 500;
+  letter-spacing: 0 !important;
+}
+
+/* --- No shadows, glows or rounded boxes ------------------------------------- */
+
+html body *,
+html body *::before,
+html body *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+/* What is round because it is a mark (a dot, a ring, a key on a dial) stays round. */
+html body :is(
+  .astor-search-icon, .astor-search-link > span, .astor-theme-icon, .astor-theme-switch,
+  input[type="radio"], .home-stage-signal span, .home-passage-page aside span,
+  .passage-text sup, .passage-margin article > span, .rx-monogram, .rx-shelf-close,
+  .rx-hero-start-arrow, .rx-option-mark, .rx-options.is-years .rx-key, .rx-hint-icon,
+  .rx-verdict-mark, .rx-next-arrow, .rx-ring-cards, .rx-acts-arrow, .rx-mode-toggle,
+  .today-letter, .home-feature-number
+),
+html body .catalog-hero-covers::before,
+html body .passage-card::after,
+html body .astor-timeline-year::before,
+html body .astor-tl-kind span::before,
+html body .astor-tl-kind-name::before,
+html body .rx-tile-line.is-due::after,
+html body .rx-library-years span::before,
+html body .rx-track.is-motifs li.is-now::after,
+html body .rx-results-hero.is-cover .rx-results-score::before {
+  border-radius: 50% !important;
+}
+
+/* Focus is always shown, in the red, whatever an older rule did with it. */
+html body :focus-visible {
+  outline: 2px solid var(--h-rubric) !important;
+  outline-offset: 2px;
+}
+
+/* --- Buttons: a ruled box with its label in small capitals -------------------- */
+
+html body .button {
+  min-height: 46px;
+  padding: 0 20px;
+  border: 1px solid var(--h-ink);
+  background: transparent;
+  color: var(--h-ink);
+  font-weight: 500;
+  font-size: 18px;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.07em;
+  text-transform: none;
+}
+
+html body .button.primary {
+  border-color: var(--h-ink);
+  background: var(--h-ink);
+  color: var(--h-paper);
+}
+
+html body .button.secondary {
+  background: transparent;
+  color: var(--h-ink);
+}
+
+html body .button:hover {
+  border-color: var(--h-rubric);
+  color: var(--h-rubric);
+}
+
+html body .button.primary:hover {
+  border-color: var(--h-rubric);
+  background: var(--h-rubric);
+  color: var(--h-paper);
+}
+
+/* --- Small capitals ----------------------------------------------------------
+
+   The older stylesheets set their labels in tiny tracked capitals, ten to
+   thirteen pixels high, mostly in a system sans. They are set here in the
+   face's own small capitals instead: the same footprint, lighter tracking,
+   and lowercase letters where a reader wants them. */
+
+html body :is(
+  .account-detail strong, .account-resource-kind, .archive-author-grid span, .archive-book small,
+  .archive-resource-card small, .archive-resource-cover>span, .archive-resource-image>span, .archive-resource-points,
+  .archive-sup-title, .archive-table-card small, .archive-table-label, .astor-buy-button,
+  .astor-chooser label, .astor-commonplace footer, .astor-compare-heading, .astor-connection-kind,
+  .astor-context-grid span, .astor-daily-strip h2, .astor-explorer-count, .astor-explorer-filters legend,
+  .astor-game-meta, .astor-game-order-label, .astor-game-verdict, .astor-home-counts dd,
+  .astor-letter, .astor-map-svg .astor-map-name, .astor-map-svg .astor-map-reference, .astor-movement-grid span,
+  .astor-page-credit b, .astor-place-book summary small, .astor-play-card .astor-play-kind, .astor-play-card .astor-play-stat,
+  .astor-question-grid span, .astor-quote-attribution, .astor-qx-field label, .astor-qx-search label,
+  .astor-qx-tags span, .astor-tag, .astor-term summary small, .astor-term-group > summary small,
+  .astor-tl-field label, .astor-tl-jump > span, .astor-tl-kind-name, .astor-tl-kinds legend,
+  .author-book-grid p, .author-directory-count, .book-breadcrumb, .book-chronology time,
+  .book-passage-grid span, .book-passage-resources>span, .catalog-collection, .catalog-meta,
+  .catalog-tools label, .context-image-shelf .context-image-link, .context-image-shelf a small, .edition-choice-grid b,
+  .edition-format-label, .explore-kind, .explore-tools>label, .guide-find label,
+  .guide-label, .guide-reading .year, .guides-find label, .hardback-format,
+  .home-desk-book span, .home-feature .home-feature-kicker, .home-finder-form label, .home-hero-proof b,
+  .home-library-door-grid span, .home-mobile-panel>p, .home-new-brief small, .home-passage-feature-list span,
+  .home-passage-folio-top, .home-passage-work, .home-period-nav span, .home-proof,
+  .home-reading-desk-foot, .home-reading-desk-head, .home-reference-legend, .home-season .season-shelf small,
+  .home-stage-note span, .kicker, .page-contents strong, .passage-card small,
+  .passage-card-form, .passage-classroom span, .passage-content-note strong, .passage-filter label,
+  .passage-hub-nav span, .passage-hub-principle span, .passage-question span, .passage-reading-hero aside span,
+  .passage-related a small, .passage-related-head span, .passage-room-head span, .passage-running-head,
+  .passage-shelf-head span, .passage-source-line, .passage-text .cue, .related-subjects>span,
+  .related-tool .related-label, .resource-availability, .resource-cover-panel figcaption, .resource-facts dt,
+  .resource-library-access, .resource-related-links span, .rv-start-kicker, .rx-after-title,
+  .rx-almanac-kicker, .rx-bar-kicker, .rx-card-kind, .rx-dossier-label,
+  .rx-hero-kicker, .rx-hero-panel-caption, .rx-hero-start-kicker, .rx-hero-title,
+  .rx-hero.is-cover .rx-hero-title, .rx-hub-library h2, .rx-hub-more h2, .rx-label,
+  .rx-library-kicker, .rx-map-label, .rx-next-kicker, .rx-order-end,
+  .rx-pv-label, .rx-pv-side b, .rx-results-badge, .rx-results-book,
+  .rx-results-hero.is-cover .rx-results-title, .rx-results-score span, .rx-results-title, .rx-results-what,
+  .rx-section-head h2), .rx-shelf-section h3, .rx-stem, .rx-story-title,
+  .rx-today-big span, .rx-verdict-word, .search-also h2, .search-browse h2,
+  .search-reference span, .search-row-kind, .season-art-caption, .season-book-backlinks p,
+  .season-breadcrumb, .season-eyebrow, .season-tile-period, .shakespeare-collection-route span,
+  .shakespeare-edition-pairs a, .shakespeare-reading-room-head span, .shakespeare-reading-table p, .shakespeare-specialist-gateways b,
+  .shakespeare-specialist-gateways span, .specialist-volume-card .year, .subject-book p, .today-book-label,
+  .today-kind, .year, html[data-ed-voice="caps"] :is(.rx-head h1, html[data-edition] .rx-card-kind.is-practice,
+  html[data-edition] main.has-band .rx-head h1, main.book-page .book-pro-status
+) {
+  text-transform: none !important;
+  font-variant-caps: all-small-caps !important;
+  font-size: 15px !important;
+  font-weight: 550 !important;
+  letter-spacing: 0.06em !important;
+}
+
+html body .account-resource-card-media::after {
+  text-transform: none !important;
+  font-variant-caps: all-small-caps !important;
+  font-size: 15px !important;
+  font-weight: 550 !important;
+  letter-spacing: 0.06em !important;
+}
+
+/* Labels that stood over headings in the red are set in the muted ink: the
+   red is kept for links and for the reader's current place. */
+html body :is(.kicker, .home-kicker, .season-eyebrow, .eyebrow) {
+  color: var(--h-ink-muted);
+}
+
+/* --- Print ---------------------------------------------------------------- */
+
+@media print {
+  html body {
+    background: #fff;
+    color: #000;
+  }
+}

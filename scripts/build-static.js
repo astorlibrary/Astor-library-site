@@ -38,7 +38,7 @@ function versionOf(assetPath) {
 const VERSIONED_ASSETS = [
   '/assets/styles.css', '/assets/astor-study.css', '/assets/home.css', '/assets/seasons.css',
   '/assets/account.css', '/assets/site.js', '/assets/catalogue.js', '/assets/seasonal-theme.css',
-  '/assets/theme.css', '/assets/editorial.css'
+  '/assets/theme.css', '/assets/editorial.css', '/assets/house.css'
 ];
 
 function versionAssets(html) {
@@ -663,7 +663,7 @@ function addGlobalMetadata(html, source) {
     metadata += '<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">';
     metadata += '<link rel="manifest" href="/site.webmanifest">';
   }
-  if (!/name="theme-color"/i.test(html)) metadata += '<meta name="theme-color" content="#fffaf4">';
+  if (!/name="theme-color"/i.test(html)) metadata += '<meta name="theme-color" content="#fbfaf6">';
 
   if (href === '/' && !html.includes('data-astor-website-schema')) {
     const websiteSchema = {
@@ -1006,11 +1006,11 @@ function addSeasonalTheme(html, source) {
 // put data-theme on <html>. They sit ahead of every stylesheet so a dark page
 // never starts light. assets/theme.css holds the dark palette and site.js the
 // toggle; the theme-color meta tells the phone's address bar which to wear.
-const themeInit = '<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fffaf4">' +
+const themeInit = '<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fbfaf6">' +
   '<script data-theme-init>(function(d){var t,m;try{t=localStorage.getItem("astor-theme")}catch(e){}' +
   'if(t!=="light"&&t!=="dark"){try{t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){t="light"}}' +
   'd.setAttribute("data-theme",t);d.style.colorScheme=t;m=d.querySelector("meta[name=theme-color]");' +
-  'if(m&&t==="dark")m.setAttribute("content","#1b1714")})(document.documentElement)</script>';
+  'if(m&&t==="dark")m.setAttribute("content","#141518")})(document.documentElement)</script>';
 
 const themeGuard = '<script data-theme-guard>(function(d){if(d.getAttribute("data-theme")&&!getComputedStyle(d).getPropertyValue("--theme-aware").trim()){' +
   'd.removeAttribute("data-theme");d.style.colorScheme=""}})(document.documentElement)</script>';
@@ -1026,9 +1026,11 @@ function addThemeSupport(html) {
   // base stylesheets carry --theme-aware, so if a page ever meets an older cached
   // one it drops back to the light theme instead of showing dark text on dark.
   // The house stylesheet and its typeface go in just ahead of the dark palette.
-  const fontPreload = '<link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>';
+  // house.css carries the house type and colour into the older page stylesheets.
+  const fontPreload = '<link rel="preload" href="/assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>';
   const editorial = html.includes('/assets/editorial.css') ? '' : '<link rel="stylesheet" href="/assets/editorial.css">';
-  return html.replace('</head>', fontPreload + editorial + '<link rel="stylesheet" href="/assets/theme.css">' + themeGuard + '</head>');
+  const house = html.includes('/assets/house.css') ? '' : '<link rel="stylesheet" href="/assets/house.css">';
+  return html.replace('</head>', fontPreload + editorial + house + '<link rel="stylesheet" href="/assets/theme.css">' + themeGuard + '</head>');
 }
 
 function addGlobalNavigation(html, source) {
@@ -1065,19 +1067,22 @@ function addGlobalNavigation(html, source) {
   const seasonsCurrent = inRoute('/seasons/');
   const aboutCurrent = href === '/about/' || href === '/editorial/';
   const booksSection = booksCurrent || seasonsCurrent || hardbacksCurrent || shakespeareCurrent || periodsCurrent || authorsCurrent || subjectsCurrent;
-  const studySection = studyCurrent || passageCurrent || playCurrent;
-  const exploreSection = searchCurrent || exploreToolsCurrent || readingRoutesCurrent;
 
   const guidesCurrent = inRoute('/guides/');
   const reviseCurrent = inRoute('/play/');
   const todayCurrent = href === '/today/';
-  const booksMenuCurrent = booksSection || studyCurrent;
-  const exploreMenuCurrent = exploreSection;
+  const booksMenuCurrent = (booksSection && !seasonsCurrent) || studyCurrent || readingRoutesCurrent;
+  const studyMenuCurrent = guidesCurrent || exploreToolsCurrent || href === '/explore/';
 
+  // The masthead. Two menus (Books and Study guides) and four plain links make
+  // the contents line; the reader's own things sit at the top right. A future
+  // subscription section would take its place here as one more plain link
+  // after Seasonal Library (and one more line in the colophon's Study group);
+  // nothing is shown for it until it exists.
   const header = `<header class="site-header astor-global-header">
   <div class="astor-header-identity">
-    <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-header-mark.png" alt="" width="24" height="54"><span class="word">LIBRARY</span></a>
     <p class="astor-header-strap">Annotated editions of classic literature</p>
+    <a class="brand" href="/" aria-label="Astor Library home"><span class="word">Astor</span><img class="torch-mark" src="/assets/astor-header-mark.png" alt="" width="24" height="54"><span class="word">Library</span></a>
     <a class="astor-search-compact" href="/explore/" data-astor-palette aria-label="Search"><span class="astor-search-icon" aria-hidden="true"></span></a>
     <button class="astor-theme-toggle-compact" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><span class="astor-theme-icon" aria-hidden="true"></span></button>
     <button class="site-nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span>Menu</span><span class="site-nav-mark" aria-hidden="true"></span></button>
@@ -1093,9 +1098,9 @@ function addGlobalNavigation(html, source) {
             <a href="/shakespeare/"${current(shakespeareCurrent, href === '/shakespeare/')}>Shakespeare</a>
             <a href="/study/"${current(studyCurrent, href === '/study/')}>Study Editions</a>
             <a href="/hardbacks/"${current(hardbacksCurrent, href === '/hardbacks/')}>Hardbacks</a>
-            <a href="/seasons/"${current(seasonsCurrent, href === '/seasons/')}>The seasonal library</a>
             <a href="/authors/"${current(authorsCurrent, href === '/authors/')}>Writers</a>
             <a href="/subjects/"${current(subjectsCurrent, href === '/subjects/')}>Subjects</a>
+            <a href="/reading-routes/"${current(readingRoutesCurrent, href === '/reading-routes/')}>Reading routes</a>
           </div>
           <div class="astor-menu-col">
             <h2>By period</h2>
@@ -1110,42 +1115,53 @@ function addGlobalNavigation(html, source) {
           </div>
         </div>
       </details>
-      <a class="nav-link" href="/guides/"${current(guidesCurrent, href === '/guides/')}>Study guides</a>
-      <a class="nav-link" href="/play/"${current(reviseCurrent || todayCurrent, href === '/play/')}>Revise</a>
-      <a class="nav-link" href="/passage-room/"${current(passageCurrent, href === '/passage-room/')}>Close readings</a>
-      <details class="astor-browse-menu astor-menu${exploreMenuCurrent ? ' is-current-section' : ''}">
-        <summary aria-controls="astor-menu-explore"><span>Explore</span></summary>
-        <div class="astor-browse-panel astor-menu-panel is-two" id="astor-menu-explore">
+      <details class="astor-browse-menu astor-menu${studyMenuCurrent ? ' is-current-section' : ''}">
+        <summary aria-controls="astor-menu-study"><span>Study guides</span></summary>
+        <div class="astor-browse-panel astor-menu-panel is-two" id="astor-menu-study">
           <div class="astor-menu-col">
-            <h2>More to read</h2>
-            <a href="/reading-routes/"${current(readingRoutesCurrent, href === '/reading-routes/')}>Reading routes</a>
-            <a href="/today/"${current(todayCurrent)}>Today’s five questions</a>
+            <h2>The guides</h2>
+            <a href="/guides/"${current(guidesCurrent, href === '/guides/')}>All study guides</a>
+            <a href="/explore/quotations/"${current(href === '/explore/quotations/')}>Quotations</a>
+            <a href="/explore/characters/"${current(href === '/explore/characters/')}>Characters</a>
+            <a href="/explore/themes/"${current(href === '/explore/themes/')}>Themes</a>
+            <a href="/explore/compare/"${current(href === '/explore/compare/')}>Compare two books</a>
           </div>
           <div class="astor-menu-col">
             <h2>Reference</h2>
-            <a href="/explore/quotations/"${current(href === '/explore/quotations/')}>Quotations</a>
             <a href="/explore/techniques/"${current(href === '/explore/techniques/')}>Literary terms</a>
             <a href="/explore/timeline/"${current(href === '/explore/timeline/')}>Timeline</a>
+            <a href="/explore/map/"${current(href === '/explore/map/')}>Map</a>
             <a href="/explore/"${current(href === '/explore/')}>Everything on the site</a>
           </div>
         </div>
       </details>
+      <a class="nav-link" href="/passage-room/"${current(passageCurrent, href === '/passage-room/')}>Close readings</a>
+      <a class="nav-link" href="/play/"${current(reviseCurrent || todayCurrent, href === '/play/')}>Revision</a>
+      <a class="nav-link" href="/seasons/"${current(seasonsCurrent, href === '/seasons/')}>Seasonal Library</a>
       <a class="nav-link" href="/about/"${current(aboutCurrent, href === '/about/')}>About</a>
     </div>
     <div class="astor-nav-utilities">
       <a class="astor-utility-link astor-search-link" href="/explore/" data-astor-palette${current(searchCurrent, href === '/explore/')}><span aria-hidden="true"></span>Search</a>
-      <a class="astor-utility-link astor-mylibrary-link" href="/my-library/"${current(myLibraryCurrent)}>My library</a>
-      <button class="astor-utility-link astor-theme-toggle" type="button" data-theme-toggle aria-pressed="false"><span class="astor-theme-switch" aria-hidden="true"></span>Dark mode</button>
+      <a class="astor-utility-link astor-mylibrary-link" href="/my-library/"${current(myLibraryCurrent)}>My Library</a>
       <a class="astor-utility-link astor-account-link" href="/account/" data-auth-link${current(accountCurrent, href === '/account/')}>Sign in</a>
+      <button class="astor-utility-link astor-theme-toggle" type="button" data-theme-toggle aria-pressed="false"><span class="astor-theme-switch" aria-hidden="true"></span><span class="astor-theme-label">Dark mode</span></button>
     </div>
   </nav>
 </header>`;
 
+  // The colophon: the house device, the line from the About page, the contents
+  // in three groups and the imprint.
   const footer = `<footer class="site-footer astor-global-footer">
-  <div class="astor-footer-signature"><p class="footer-brand">Astor Library</p><p>Annotated editions of classic literature, with study guides.</p></div>
-  <div class="astor-footer-group"><h2>Books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The seasonal library</a><a href="/authors/">Writers</a><a href="/subjects/">Subjects</a></div>
-  <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/play/">Revise</a><a href="/today/">Today’s five questions</a><a href="/passage-room/">Close readings</a><a href="/explore/quotations/">Quotations</a><a href="/my-library/">My library</a></div>
-  <div class="astor-footer-group"><h2>Astor</h2><a href="/about/">About</a><a href="/editorial/">Editorial standards</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Contact</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
+  <div class="astor-colophon-head">
+    <p class="footer-brand"><a href="/" aria-label="Astor Library home"><span class="astor-device" aria-hidden="true"></span></a></p>
+    <p class="astor-colophon-line">Annotated editions of classic novels, plays and poems, in paperback, hardback and Kindle, with free study guides.</p>
+  </div>
+  <nav class="astor-footer-groups" aria-label="Site contents">
+    <div class="astor-footer-group"><h2>The books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The Seasonal Library</a><a href="/authors/">Writers</a><a href="/subjects/">Subjects</a><a href="/reading-routes/">Reading routes</a></div>
+    <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/passage-room/">Close readings</a><a href="/play/">Revision</a><a href="/today/">Today’s five questions</a><a href="/explore/quotations/">Quotations</a><a href="/explore/techniques/">Literary terms</a><a href="/my-library/">My Library</a></div>
+    <div class="astor-footer-group"><h2>The house</h2><a href="/about/">About Astor Library</a><a href="/editorial/">Editorial standards</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Write to us</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
+  </nav>
+  <p class="astor-colophon-imprint">Set in EB Garamond. Corrections and questions to <a href="mailto:support@astorlibrary.com">support@astorlibrary.com</a>.</p>
 </footer>`;
 
   html = html.replace(/<header\b[^>]*\bclass=(?:"[^"]*\b(?:site-header|home-masthead)\b[^"]*"|'[^']*\b(?:site-header|home-masthead)\b[^']*')[^>]*>[\s\S]*?<\/header>/i, header);

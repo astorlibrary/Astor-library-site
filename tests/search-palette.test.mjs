@@ -120,5 +120,5 @@ test('on a phone, search is one tap from any page: a button beside Dark mode ope
     assert.ok(identity.indexOf('astor-search-compact') < identity.indexOf('astor-theme-toggle-compact'), page);
   }
   const css = fs.readFileSync(new URL('assets/navigation.css', root), 'utf8');
-  assert.match(css, /@media \(max-width: 1040px\)[\s\S]*?\.astor-search-compact \{[\s\S]*?display: inline-flex;/);
+  assert.match(css, /@media \(max-width: 1040px\)[\s\S]*?\.astor-search-compact[,\s][^}]*\{[^}]*display: inline-flex;/);
 });

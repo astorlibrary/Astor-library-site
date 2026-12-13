@@ -410,7 +410,7 @@ for (const href of ['/library/', '/shakespeare/', '/guides/', '/study/', '/passa
 {
   const builtHome = path.join(root, 'dist', 'index.html');
   const built = fs.existsSync(builtHome) ? fs.readFileSync(builtHome, 'utf8') : '';
-  if (built && countMatches(built, /class="astor-browse-menu astor-menu/g) !== 2) failures.push('The built header must have the Books and Explore menus');
+  if (built && countMatches(built, /class="astor-browse-menu astor-menu/g) !== 2) failures.push('The built header must have the Books and Study guides menus');
 }
 if (!homepage.includes('data-auth-link')) failures.push('The homepage is missing its account-aware sign-in link');
 if (homepage.includes('class="home-reading-desk"') || homepage.includes('class="home-library-doors"')) failures.push('The homepage still contains an older duplicate section');
