@@ -278,6 +278,20 @@ html body :is(.kicker, .home-kicker, .season-eyebrow, .eyebrow) {
   color: var(--h-ink-muted);
 }
 
+/* --- Tap targets ---------------------------------------------------------- */
+
+/* On phones and touch screens, links that stand on their own (breadcrumbs,
+   the links at the foot of a page, the almanac names) and the small buttons
+   in the guides keep a target at least 24px tall (WCAG 2.2, 2.5.8). Only the
+   padding changes; the type and spacing look the same. */
+@media (max-width: 760px), (pointer: coarse) {
+  html body :is(.book-breadcrumb, .season-breadcrumb, .book-end-nav, .passage-end-nav, .home-feature-routes) a,
+  html body :is(.book-format-more, .season-almanac-name, .season-text-link, .rx-bar-title, .guide-keep, .guide-read, .today-hint-button),
+  html body .guide-line-index > summary {
+    padding-block: 3px;
+  }
+}
+
 /* --- Print ---------------------------------------------------------------- */
 
 @media print {

@@ -227,7 +227,56 @@
 
   const passageSpread = document.querySelector('.passage-spread');
 
+  // Verse in a close reading: each line becomes a block with a hanging indent,
+  // so a line too long for a narrow screen turns over indented, as in a printed
+  // edition, instead of looking like a new line. A marked phrase that runs over
+  // a line end is split into one mark per line; only the first takes focus.
+  const setVerseLines = text => {
+    const isBlock = node => node.nodeType === 1 && node.matches('.cue, .stage, .gloss');
+    text.querySelectorAll(':scope > p').forEach(paragraph => {
+      paragraph.querySelectorAll(':scope > mark').forEach(mark => {
+        if (!mark.querySelector(':scope > br')) return;
+        const parts = [];
+        let part = mark.cloneNode(false);
+        [...mark.childNodes].forEach(node => {
+          if (node.nodeName === 'BR') {
+            parts.push(part, node);
+            part = mark.cloneNode(false);
+            part.removeAttribute('tabindex');
+            part.dataset.passageContinued = '';
+          } else {
+            part.appendChild(node);
+          }
+        });
+        parts.push(part);
+        mark.replaceWith(...parts);
+      });
+      const out = [];
+      let line = [];
+      const flush = () => {
+        if (line.some(node => node.nodeType === 1 || node.textContent.trim())) {
+          const span = document.createElement('span');
+          span.className = 'verse-line';
+          span.append(...line);
+          out.push(span);
+        }
+        line = [];
+      };
+      [...paragraph.childNodes].forEach(node => {
+        if (node.nodeName === 'BR') flush();
+        else if (isBlock(node)) { flush(); out.push(node); }
+        else line.push(node);
+      });
+      flush();
+      paragraph.replaceChildren(...out);
+    });
+    text.classList.add('has-verse-lines');
+  };
+
   if (passageSpread) {
+    passageSpread.querySelectorAll('.passage-text:not(.passage-prose)').forEach(text => {
+      if (!text.closest('.paper-aphorism')) setVerseLines(text);
+    });
     const marks = [...passageSpread.querySelectorAll('[data-passage-mark]')];
     const notes = [...passageSpread.querySelectorAll('[data-passage-note]')];
 
@@ -236,22 +285,39 @@
       notes.forEach(note => note.classList.toggle('is-active', note.dataset.passageNote === key));
     };
 
+    // Below a wide screen the notes follow the passage rather than sit beside
+    // it, so choosing a phrase there also takes the reader to its note.
+    const notesBelow = window.matchMedia?.('(max-width: 899px)');
+    const goToNote = key => {
+      const note = notes.find(item => item.dataset.passageNote === key);
+      if (!note || !notesBelow?.matches) return;
+      note.setAttribute('tabindex', '-1');
+      note.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' });
+      note.focus({ preventScroll: true });
+    };
+
     marks.forEach(mark => {
       const activate = () => showPassageNote(mark.dataset.passageMark);
+      if (mark.hasAttribute('data-passage-continued')) {
+        mark.addEventListener('click', () => { activate(); goToNote(mark.dataset.passageMark); });
+        mark.addEventListener('mouseenter', activate);
+        return;
+      }
       mark.setAttribute('role', 'button');
       mark.setAttribute('aria-label', 'Open note ' + (mark.querySelector('sup')?.textContent || '') + ' for ' + mark.childNodes[0]?.textContent.trim());
-      mark.addEventListener('click', activate);
+      mark.addEventListener('click', () => { activate(); goToNote(mark.dataset.passageMark); });
       mark.addEventListener('focus', activate);
       mark.addEventListener('mouseenter', activate);
       mark.addEventListener('keydown', event => {
         if (event.key === 'Enter' || event.key === ' ') {
           event.preventDefault();
           activate();
+          goToNote(mark.dataset.passageMark);
         }
       });
     });
     notes.forEach(note => {
-      note.addEventListener('mouseenter', () => showPassageNote(note.dataset.passageNote));
+      note.addEventListener('mouseenter', () => { if (!notesBelow?.matches) showPassageNote(note.dataset.passageNote); });
     });
     if (marks[0]) showPassageNote(marks[0].dataset.passageMark);
   }

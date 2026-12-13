@@ -997,7 +997,7 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   '</section>' +
   '</main>' +
   '<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div>' +
-  '<div class="footer-links"><a href="/about/">About</a><a href="/passage-room/">Passage Room</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/reading-routes/">Reading routes</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer>' +
+  '<div class="footer-links"><a href="/about/">About</a><a href="/passage-room/">Close readings</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/reading-routes/">Reading routes</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer>' +
   '</body></html>';
 
 fs.mkdirSync(path.join(root, 'explore'), { recursive: true });
@@ -1110,12 +1110,12 @@ const siteIndexHtml = '<!doctype html><html lang="en"><head>' +
     ['/my-library/', 'My library', 'Saved books, reading progress, scores and kept quotations']
   ].map(tool => '<a href="' + tool[0] + '"><span>' + tool[1] + '</span><small>' + tool[2] + '</small></a>').join('') + '</div></section>' +
   '<section class="index-group" id="seasons"><h2><a href="/seasons/">The seasonal library</a></h2><div class="index-links">' + seasons.map(season => '<a href="' + season.href + '"><span>' + escapeHtml(season.title) + '</span><small>Books and reading · open all year</small></a>').join('') + '</div></section>' +
-  '<section class="index-group" id="passages"><h2><a href="/passage-room/">The Passage Room</a></h2><div class="index-links">' + passageLinks + '</div></section>' +
+  '<section class="index-group" id="passages"><h2><a href="/passage-room/">Close readings</a></h2><div class="index-links">' + passageLinks + '</div></section>' +
   '<section class="index-group" id="subjects"><h2><a href="/subjects/">Subject guides</a></h2><div class="index-links">' + subjectLinks + '</div></section>' +
   '<section class="index-group" id="writers"><h2><a href="/authors/">Writers</a></h2><div class="index-links">' + authorLinks + '</div></section>' +
   '<div id="books">' + collectionSections + '</div>' +
   '<section class="index-group" id="study-editions"><h2><a href="/study/">Study editions</a></h2><div class="index-links">' + studyLinks + '</div></section>' +
-  '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/passage-room/">Passage Room</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/explore/">Explore</a><a href="/reading-routes/">Reading routes</a></div></footer></body></html>';
+  '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/passage-room/">Close readings</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/explore/">Explore</a><a href="/reading-routes/">Reading routes</a></div></footer></body></html>';
 
 fs.mkdirSync(path.join(root, 'site-index'), { recursive: true });
 fs.writeFileSync(path.join(root, 'site-index/index.html'), siteIndexHtml);

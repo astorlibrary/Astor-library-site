@@ -10,7 +10,7 @@ const octoberCatalogue = require('./october-catalogue-data.json');
 const { seasons, booksFor, hrefFor } = require('./seasonal-helpers');
 const { loadBooks } = require('./book-data');
 const { accentFor, motifSvg, motifSvgByName, motifName, identityFor } = require('./book-motifs');
-const { restructureBookPage } = require('./book-page');
+const { restructureBookPage, ASTOR_PRO } = require('./book-page');
 const { plainHubPage } = require('./hub-pages');
 const { passageRoutes } = require('./passage-routes');
 const { searchDescription } = require('./text-excerpt');
@@ -519,11 +519,11 @@ function addPassageStructuredData(html, source) {
     publisher: { '@type': 'Organization', '@id': SITE_URL + '/#organization', name: 'Astor Library', url: SITE_URL + '/', logo: { '@type': 'ImageObject', url: absoluteUrl('/icon-512.png') } },
     publishingPrinciples: absoluteUrl('/editorial/'),
     about: relatedBook ? { '@type': 'Book', name: relatedBook.title, url: absoluteUrl(relatedBook.href), author: { '@type': 'Person', name: relatedBook.author } } : undefined,
-    isPartOf: { '@type': 'CollectionPage', name: 'The Passage Room', url: absoluteUrl('/passage-room/') },
+    isPartOf: { '@type': 'CollectionPage', name: 'Close readings', url: absoluteUrl('/passage-room/') },
     breadcrumb: {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'The Passage Room', item: absoluteUrl('/passage-room/') },
+        { '@type': 'ListItem', position: 1, name: 'Close readings', item: absoluteUrl('/passage-room/') },
         ...(relatedBook ? [{ '@type': 'ListItem', position: 2, name: relatedBook.title, item: absoluteUrl(relatedBook.href) }] : []),
         { '@type': 'ListItem', position: relatedBook ? 3 : 2, name: passage.title, item: absoluteUrl(passage.href) }
       ]
@@ -744,7 +744,7 @@ function addAuthorPassageLinks(html, source) {
       '<b>Read the annotated passage <span aria-hidden="true">&rarr;</span></b></a>';
   }).join('');
   const more = passages.length > shown.length
-    ? '<a class="author-passage-more" href="/passage-room/">All ' + passages.length + ' close readings from this writer are in the Passage Room <span aria-hidden="true">&rarr;</span></a>'
+    ? '<a class="author-passage-more" href="/passage-room/">All ' + passages.length + ' close readings from this writer <span aria-hidden="true">&rarr;</span></a>'
     : '';
   const section = '<section class="book-passage-shelf author-passage-shelf" aria-labelledby="author-passage-title">' +
     '<div class="book-passage-shelf-head"><div><p class="kicker">Annotated passages</p><h2 id="author-passage-title">Close readings from this writer.</h2></div>' +
@@ -1062,10 +1062,14 @@ function addGlobalNavigation(html, source) {
   const studyMenuCurrent = guidesCurrent || exploreToolsCurrent || href === '/explore/';
 
   // The masthead. Two menus (Books and Study guides) and four plain links make
-  // the contents line; the reader's own things sit at the top right. A future
-  // subscription section would take its place here as one more plain link
-  // after Seasonal Library (and one more line in the colophon's Study group);
-  // nothing is shown for it until it exists.
+  // the contents line; the reader's own things sit at the top right. Astor Pro
+  // has its place here, after Seasonal Library, and in the colophon's Study
+  // group, but nothing is printed for it until ASTOR_PRO (scripts/book-page.js)
+  // has an address.
+  const proHref = ASTOR_PRO.href ? escapeHtml(ASTOR_PRO.href) : '';
+  const proName = escapeHtml(ASTOR_PRO.name);
+  const proLink = proHref ? `\n      <a class="nav-link astor-pro-link" href="${proHref}"${current(proHref.startsWith('/') && inRoute(proHref))}>${proName}</a>` : '';
+  const proFooterLink = proHref ? `<a href="${proHref}">${proName}</a>` : '';
   const header = `<header class="site-header astor-global-header">
   <div class="astor-header-identity">
     <p class="astor-header-strap">Annotated editions of classic literature</p>
@@ -1124,7 +1128,7 @@ function addGlobalNavigation(html, source) {
       </details>
       <a class="nav-link" href="/passage-room/"${current(passageCurrent, href === '/passage-room/')}>Close readings</a>
       <a class="nav-link" href="/play/"${current(reviseCurrent || todayCurrent, href === '/play/')}>Revision</a>
-      <a class="nav-link" href="/seasons/"${current(seasonsCurrent, href === '/seasons/')}>Seasonal Library</a>
+      <a class="nav-link" href="/seasons/"${current(seasonsCurrent, href === '/seasons/')}>Seasonal Library</a>${proLink}
       <a class="nav-link" href="/about/"${current(aboutCurrent, href === '/about/')}>About</a>
     </div>
     <div class="astor-nav-utilities">
@@ -1145,7 +1149,7 @@ function addGlobalNavigation(html, source) {
   </div>
   <nav class="astor-footer-groups" aria-label="Site contents">
     <div class="astor-footer-group"><h2>The books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The Seasonal Library</a><a href="/authors/">Writers</a><a href="/subjects/">Subjects</a><a href="/reading-routes/">Reading routes</a></div>
-    <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/passage-room/">Close readings</a><a href="/play/">Revision</a><a href="/today/">Today’s five questions</a><a href="/explore/quotations/">Quotations</a><a href="/explore/techniques/">Literary terms</a><a href="/my-library/">My Library</a></div>
+    <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/passage-room/">Close readings</a><a href="/play/">Revision</a><a href="/today/">Today’s five questions</a><a href="/explore/quotations/">Quotations</a><a href="/explore/techniques/">Literary terms</a>${proFooterLink}<a href="/my-library/">My Library</a></div>
     <div class="astor-footer-group"><h2>The house</h2><a href="/about/">About Astor Library</a><a href="/editorial/">Editorial standards</a><a href="/picture-credits/">Picture credits</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Write to us</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a><a href="/site-index/">Site index</a></div>
   </nav>
   <p class="astor-colophon-imprint">Set in EB Garamond. Corrections and questions to <a href="mailto:support@astorlibrary.com">support@astorlibrary.com</a>.</p>

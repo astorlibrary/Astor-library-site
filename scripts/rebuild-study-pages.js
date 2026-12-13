@@ -266,7 +266,7 @@ function buildPages() {
     bare: true,
     intro: '  <header class="today-head" id="astor-today-head"><h1 class="today-title">Today</h1><p class="today-deck">Five questions a day on books, plays and poems.</p></header>',
     mount: '  <div class="today-quiz" id="astor-daily-game"><p class="rv-loading">Finding today’s questions…</p></div>',
-    fallback: 'Today’s questions need JavaScript. The close readings in the <a href="/passage-room/">Passage Room</a> work without it.',
+    fallback: 'Today’s questions need JavaScript. The <a href="/passage-room/">close readings</a> work without it.',
     tail: '',
     links: [{ href: '/play/', label: 'Revise' }]
   }));

@@ -63,11 +63,12 @@ answers their old addresses from `worker/retired-guides.mjs`.
 
 ## Astor Pro
 
-Book pages keep a place for Astor Pro under the printed formats, but it
-prints nothing until Pro opens: there is no public placeholder. Its wording,
-and the address it should link to, are in `ASTOR_PRO` above
-`restructureBookPage` in `scripts/book-page.js`; once `href` is set, the place
-appears on every book page that has a study guide.
+Astor Pro has a place on book pages (under the printed formats), in the
+masthead's contents line (after Seasonal Library) and in the colophon, but
+nothing is printed for it until Pro opens: there is no public placeholder.
+Its wording, and the address it should link to, are in `ASTOR_PRO` above
+`restructureBookPage` in `scripts/book-page.js`. Once `href` is set, all three
+appear: the book-page place on every book that has a study guide.
 
 ## Type, colour and the house layer
 

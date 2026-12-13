@@ -162,9 +162,22 @@ covers.
 ## Astor Pro
 
 Astor Pro stays in the architecture and nowhere else. The "Astor Pro —
-coming soon" panel is gone from every book page. The configuration in
-`scripts/book-page.js` is kept, and the panel appears again as soon as it is
-given a real link (see the README).
+coming soon" panel is gone from every book page. One setting, `ASTOR_PRO` in
+`scripts/book-page.js`, holds Pro's name, wording and address. While the
+address is empty nothing is printed anywhere. Once it is set, three places
+appear together: Pro in the masthead's contents line after Seasonal Library,
+a line in the colophon's Study group, and a note on every book page with a
+study guide, linking to that book's text. The contents line was checked with
+Pro switched on at every width from 1024px to 1920px and in the phone menu;
+it still fits on one line.
+
+What Pro can attach to is already there and stable: the guides' key
+quotations carry permanent ids (`#astor-quote-fair-is-foul`), the close
+readings number their notes, book and guide addresses are unchanged, the
+margin-note layout of the guides and the weekly close reading is the one a
+digital text would use, and My Library's browser store is versioned
+(`astor-library-v1`) so it can be carried into an account later. No price,
+plan or sign-up is assumed.
 
 ## The painted collection banners
 
@@ -259,9 +272,31 @@ before the lines ran together. Quotations already kept are left as they are.
 
 ## Close readings
 
-The index and the passages were already set as annotated pages with numbered
-notes; they now take the house type, rules and links like every other page.
-Nothing in the passages or their notes changed.
+Each close reading is now set as a page of an edition, the same way as the
+weekly close reading on the homepage. A running head sits over the passage,
+which fills the text block. The numbered notes sit in the outer margin, and
+the note being read carries a red rule. The marked phrases are ruled beneath
+in red with a plain note number. This replaces a tinted sheet with a drop
+shadow, highlighter marks, numbers in red discs, and every note boxed inside
+a grey panel. The "paper" variants (a ruled journal page, a striped sheet for
+*The Yellow Wallpaper*) are gone. What remains is a book convention: a drop
+initial for openings, a fleuron for endings, a dateline for letters.
+
+Verse is set line by line with a hanging indent. A line too long for a phone
+turns over indented, as in a printed edition, rather than looking like a new
+line. Line numbers sit in the left margin on wider screens. Below 900px the
+notes follow the passage, and choosing a marked phrase takes the reader
+straight to its note.
+
+One old fault is fixed. A rule in the old stylesheet hid the line break after
+a speaker's name, but in these passages the name is followed directly by the
+first line, so the end of that line was hidden instead. In about sixty
+speeches the first line ran into the second ("I will tell you.The barge she
+sat in…"). Every break now shows.
+
+The words of the passages and their notes are unchanged. "Passage Room" was
+the section's old name; the breadcrumbs and links now say "Close readings",
+matching the masthead, and the address stays `/passage-room/`.
 
 ## Revision
 

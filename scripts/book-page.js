@@ -259,13 +259,14 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml) {
   }).join('');
 }
 
-// The place on a book page for Astor Pro: the complete text on screen, with
-// the edition's annotations. It is kept in the page's architecture but prints
-// nothing until Pro opens: there is no public placeholder. When it opens,
-// give `href` the address and clear `status` (or set it to what should show
-// beside the name), and the place appears on every book with a study guide.
+// Astor Pro: the complete text on screen, with the edition's annotations. It
+// is kept in the architecture but prints nothing until Pro opens: there is no
+// public placeholder. When it opens, give `href` the address. Then the place
+// on every book page with a study guide appears, and build-static.js adds Pro
+// to the contents line of the masthead (after Seasonal Library) and to the
+// colophon. `status`, if set, prints beside the name on book pages.
 const ASTOR_PRO = {
-  status: 'Coming soon',
+  status: '',
   name: 'Astor Pro',
   // {title} is the book's title, set in italics.
   note: 'The complete text of {title} to read on screen, with the edition’s annotations beside it.',
@@ -280,7 +281,7 @@ function astorProPlace(title) {
     ? '<p class="book-pro-action"><a href="' + escapeHtml(ASTOR_PRO.href) + '">' + escapeHtml(ASTOR_PRO.action) + '</a></p>'
     : '';
   return '<div class="book-pro" id="astor-pro"><p class="book-pro-head"><span class="book-pro-name">' + escapeHtml(ASTOR_PRO.name) + '</span>' +
-    '<span class="book-pro-status">' + escapeHtml(ASTOR_PRO.status) + '</span></p>' +
+    (ASTOR_PRO.status ? '<span class="book-pro-status">' + escapeHtml(ASTOR_PRO.status) + '</span>' : '') + '</p>' +
     '<p class="book-pro-note">' + note + '</p>' + action + '</div>';
 }
 
