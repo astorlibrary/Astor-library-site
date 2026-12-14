@@ -268,7 +268,7 @@
 }
 
 .catalog-page .catalog-author {
-  margin: 2px 0 0 !important;
+  margin: 5px 0 0 !important;
   color: var(--h-ink-soft);
   font-size: 16px;
   font-style: italic;
@@ -276,7 +276,9 @@
   line-height: 1.35;
 }
 
+/* With the 1px padding the link is a 24px target, clear of the title's. */
 .catalog-page .catalog-author a {
+  padding-block: 1px;
   text-decoration: none;
 }
 

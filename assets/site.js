@@ -303,8 +303,16 @@
         mark.addEventListener('mouseenter', activate);
         return;
       }
+      // The phrase names the button; its note describes it, so a screen
+      // reader hears the note on reaching the phrase. The number is shown,
+      // not read, as the note follows.
       mark.setAttribute('role', 'button');
-      mark.setAttribute('aria-label', 'Open note ' + (mark.querySelector('sup')?.textContent || '') + ' for ' + mark.childNodes[0]?.textContent.trim());
+      mark.querySelector('sup')?.setAttribute('aria-hidden', 'true');
+      const note = notes.find(item => item.dataset.passageNote === mark.dataset.passageMark);
+      if (note) {
+        note.id = note.id || 'passage-note-' + mark.dataset.passageMark;
+        mark.setAttribute('aria-describedby', note.id);
+      }
       mark.addEventListener('click', () => { activate(); goToNote(mark.dataset.passageMark); });
       mark.addEventListener('focus', activate);
       mark.addEventListener('mouseenter', activate);

@@ -29,7 +29,7 @@
             <label for="signin-email">Email address</label><input id="signin-email" name="email" type="email" autocomplete="email" required>
             <label for="signin-password">Password</label><input id="signin-password" name="password" type="password" autocomplete="current-password" minlength="8" required>
             <p class="account-help"><a href="/account/recover/">Forgot your password?</a></p>
-            <div class="account-turnstile" data-turnstile-action="signin" aria-label="Account security check"></div>
+            <div class="account-turnstile" data-turnstile-action="signin" role="group" aria-label="Account security check"></div>
             <button class="account-submit" type="submit">Sign in</button>
             <p class="account-status" data-form-status role="alert" tabindex="-1" hidden></p>
           </form>
@@ -43,7 +43,7 @@
             <label for="register-password-confirm">Confirm password</label><input id="register-password-confirm" name="password_confirm" type="password" autocomplete="new-password" minlength="8" required>
             <label class="account-consent" for="marketing-consent"><input id="marketing-consent" name="marketing_consent" type="checkbox"><span>I would like to receive occasional emails from Astor Library about new books and updates. I can withdraw this choice at any time.</span></label>
             <p class="account-help">The marketing box is optional and is not selected for you. See the <a href="/privacy/">account and email privacy notice</a>.</p>
-            <div class="account-turnstile" data-turnstile-action="signup" aria-label="Account security check"></div>
+            <div class="account-turnstile" data-turnstile-action="signup" role="group" aria-label="Account security check"></div>
             <button class="account-submit" type="submit">Create account</button>
             <p class="account-status" data-form-status role="alert" tabindex="-1" hidden></p>
           </form>

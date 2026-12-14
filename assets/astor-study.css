@@ -3959,3 +3959,33 @@ html body main { --book-accent: var(--h-rubric); --book-accent-ink: var(--h-rubr
 /* A heading that takes focus when a question changes does so for a screen
    reader; it is not a control, and needs no ring drawn round it. */
 html body :is(h1, h2, h3)[tabindex="-1"]:focus { outline: none; }
+
+/* Character maps in the house: the act switch is a row of underlined tabs,
+   the current one in red, rather than a filled red button among boxes; the
+   book chooser and the map lose their tinted panels. */
+html body .astor-stage-switch { gap: 4px 20px; margin: 4px 0 18px; border-bottom: 1px solid var(--h-rule); }
+html body .astor-filter {
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.2 var(--h-serif);
+  letter-spacing: 0;
+}
+html body .astor-filter:hover { color: var(--h-rubric); }
+html body .astor-filter[aria-pressed="true"] {
+  border-color: var(--h-rubric);
+  background: none;
+  color: var(--h-rubric);
+}
+html body .astor-filter:focus-visible { outline: 2px solid var(--h-rubric); outline-offset: 3px; }
+html body .astor-chooser { padding: 0; border: 0; background: none; }
+html body .astor-graph-wrap { border: 0; border-top: 1px solid var(--h-rule); background: none; }
+html body .astor-stage-switch + .astor-graph-wrap,
+html body .astor-graph-wrap { border-top: 0; }
+/* The key to the lines is a plain legend, not a row of boxed tags. */
+html body .astor-graph-key { gap: 6px 22px; }
+html body .astor-graph-key .astor-tag { min-height: 0; padding: 0; border: 0; background: none; color: var(--h-ink-muted); }

@@ -335,3 +335,38 @@ no session exists outside the Worker.
 Both now print the explanation across the measure with the site search
 under it, rather than squeezing the explanation into a narrow column. The
 search button is ink with small capitals, like the other buttons.
+
+## Language
+
+The interface and introductory copy was checked against the brief's list of
+banned phrases and for American spellings. Every match is inside a quotation
+from a book: Wordsworth's "Shakespeare unlocked his heart", Hotspur's "dive
+into the bottom of the deep", Pope's "glowing gems unlocks", and the American
+spellings of Twain, Chopin, Gilman, Paine and others. Those are left as
+written. The headings phrased as questions are study questions (in the close
+readings, the quizzes and the reading routes), not rhetorical ones, and are
+kept. "Passage Room" was renamed "Close readings" wherever a reader sees it,
+to match the masthead.
+
+## Accessibility
+
+- axe-core (WCAG 2.2 A and AA rules) finds no violations on 27 principal
+  pages, each checked in light and dark at 1440px and on a 390px phone.
+  Fixed on the way: the masthead name's accessible name now contains its
+  visible words; two labels on the Seasonal Library index and the picture
+  credits were too faint on the dark page; the guide's "Revise" button was
+  white on salmon in dark mode; the security-check box on the account forms
+  had a label but no role (it now has `role="group"`, the only change to
+  account markup); a character's name set on two lines in the map lost the
+  space between its words; and the marked phrases in the close readings are
+  now named by their own words and described by their notes.
+- Tap targets: standalone links and the small buttons in the guides are at
+  least 24px tall on phones, and the catalogue's author links at every width.
+- The keyboard order runs skip link, name, contents, search, My Library,
+  sign in, dark mode, then the page, and every stop shows a focus mark.
+  Smooth scrolling and transitions are switched off for readers who ask for
+  reduced motion.
+- The dark-mode switch keeps the label "Dark mode" in both states and says
+  whether it is on through `aria-pressed`, as a toggle button should. A label
+  that changed to "Light mode" would change the button's name as it is
+  pressed.

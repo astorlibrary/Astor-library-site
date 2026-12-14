@@ -973,15 +973,16 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
 .guide-links .guide-link-main {
   padding: 11px 20px;
-  background: var(--ed-wine);
-  color: #fffaf4;
+  background: var(--h-ink);
+  color: var(--h-paper);
   font-weight: 600;
   text-decoration: none;
 }
 
 .guide-links .guide-link-main:hover,
 .guide-links .guide-link-main:focus-visible {
-  background: #14233a;
+  background: var(--h-rubric);
+  color: #fff;
 }
 
 /* Context. */

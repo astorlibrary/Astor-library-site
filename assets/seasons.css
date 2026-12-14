@@ -529,6 +529,9 @@ a.season-almanac-name:hover { text-decoration: underline; }
    colours at night. Accents are lifted until they read on the dark page. */
 
 @media screen {
+  /* The default accent (the index and the picture credits, which have no
+     season of their own) is lifted too. */
+  html[data-theme="dark"] :is(.season-page, .home-season, .season-entry, .season-almanac-row, .credits-group):not([class*="theme-"]) { --s-ground: #221b14; --s-ground-ink: #ece2d2; --s-ground-soft: #bfb19d; --s-ground-accent: #e3976a; --s-ground-rule: rgba(236, 226, 210, 0.18); --s-accent: #e3976a; }
   html[data-theme="dark"] .theme-autumn { --s-ground: #221b14; --s-ground-ink: #ece2d2; --s-ground-soft: #bfb19d; --s-ground-accent: #e3976a; --s-ground-rule: rgba(236, 226, 210, 0.18); --s-accent: #e3976a; }
   html[data-theme="dark"] .theme-winter { --s-ground: #182026; --s-ground-ink: #e2e8ea; --s-ground-soft: #aab6bc; --s-ground-accent: #94b9d2; --s-ground-rule: rgba(226, 232, 234, 0.18); --s-accent: #94b9d2; }
   html[data-theme="dark"] .theme-spring { --s-ground: #1a2219; --s-ground-ink: #e3e8dc; --s-ground-soft: #adb7a6; --s-ground-accent: #a9c784; --s-ground-rule: rgba(227, 232, 220, 0.18); --s-accent: #a9c784; }
