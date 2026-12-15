@@ -5350,6 +5350,16 @@ html body main.authors-page .hub-entry h3 {
   font-size: 25px;
 }
 
+main.authors-page .author-book-links {
+  line-height: 1.8;
+}
+
+main.authors-page .author-book-links a {
+  padding: 2px 0;
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
 main.authors-page .author-directory-grid {
   grid-column: 2;
   columns: 3 15rem;
@@ -6155,12 +6165,13 @@ main .page-intro:has(+ :is(.hub-dates, .shakespeare-collection-routes)) {
 }
 
 .search-more {
-  margin: 6px 0 12px;
+  min-height: 30px;
+  margin: 4px 0 10px;
   padding: 0;
   border: 0;
   background: none;
   color: var(--wine-text, var(--ed-wine));
-  font: 400 15px/1.5 var(--sans);
+  font: 400 16px/1.5 var(--serif);
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
