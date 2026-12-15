@@ -1531,7 +1531,7 @@ const PROSE_TITLES = [
   'The Troublesome Reign of King John', 'More Ghost Stories of an Antiquary', 'A Key to Uncle Tom’s Cabin', 'The Authoress of the Odyssey',
   'Scrooge; or, Marley’s Ghost', 'Blackwood’s Magazine', 'Beeton’s Christmas Annual', 'Quarterly Review', 'Otechestvennye zapiski', 'Epokha',
   'The Strand Magazine', 'Strand Magazine', 'Sibylline Leaves', 'Poems of Coleridge', 'The Sketch Book of Geoffrey Crayon, Gent.',
-  'The Insulted and Injured',
+  'The Insulted and Injured', 'Rights of Man',
   // Titles first gathered from the timeline labels.
   'The Passionate Pilgrim', 'Palladis Tamia', 'Orlando Furioso', 'Hecatommithi', 'Promos and Cassandra',
   'Astrophil and Stella', 'Through the Looking-Glass', 'The Marriage of Heaven and Hell', 'Le Morte d’Arthur',
