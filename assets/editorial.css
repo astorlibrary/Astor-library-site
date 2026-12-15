@@ -7435,3 +7435,132 @@ main[data-hub="routes"] .route-tools a {
     font-size: 19px;
   }
 }
+
+/* --- The site index: a contents line, then side heads ---------------------
+   The index's own inline styles drew every entry as a bold tile; here the
+   sections are named in a contents line and each section's name stands in
+   the margin, with its entries in three ruled columns. */
+
+html body main:has(> .site-index-quick) {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+html body main:has(> .site-index-quick) > .page-intro {
+  margin-bottom: 0;
+  padding-bottom: 28px;
+  border-bottom: 0;
+}
+
+html body main .site-index-quick {
+  gap: 4px 30px;
+  margin: 8px 0 0;
+  padding: 16px 0 17px;
+  border-top: 1px solid var(--h-ink);
+  border-bottom: 1px solid var(--h-rule-strong);
+}
+
+html body main .site-index-quick a {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--h-ink);
+  font: italic 400 20px/1.35 var(--serif);
+  text-decoration: none;
+}
+
+html body main .site-index-quick a:hover,
+html body main .site-index-quick a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+html body main .index-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  padding: 30px 0 36px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+html body main .site-index-quick + .index-group {
+  border-top: 0;
+}
+
+html body main .index-group h2 {
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  font-size: clamp(26px, 2.3vw, 32px);
+  line-height: 1.1;
+}
+
+html body main .index-group h2 a {
+  color: var(--h-ink);
+}
+
+html body main .index-group h2 a:hover {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+html body main .index-links {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+}
+
+html body main .index-links > a {
+  gap: 2px;
+  min-height: 0;
+  padding: 11px 0 13px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+}
+
+html body main .index-links span {
+  color: var(--h-ink);
+  font: 400 19.5px/1.25 var(--serif);
+}
+
+html body main .index-links > a:hover span,
+html body main .index-links > a:focus-visible span {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+html body main .index-links small {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif);
+}
+
+@media (max-width: 980px) {
+  html body main .index-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html body main .index-group h2 {
+    position: static;
+    margin-bottom: 14px;
+  }
+
+  html body main .index-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  html body main:has(> .site-index-quick) {
+    padding: 22px 18px 72px;
+  }
+
+  html body main .index-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

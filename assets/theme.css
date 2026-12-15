@@ -208,6 +208,6 @@ html[data-theme="light"] {
   }
 
   html[data-theme="dark"] .button.primary {
-    color: var(--h-paper);
+    color: var(--h-action-ink);
   }
 }
