@@ -1641,7 +1641,7 @@ const TITLE_PHRASES = [
   'William Harrison Ainsworth’s {Guy Fawkes}', 'Eliot called {The Moonstone} the first', '{The Moonstone} distributes its evidence',
   'still call {Titus Andronicus} the best', 'rewrote it as {Titus Andronicus, or The Rape of Lavinia}',
   '{Julius Caesar} extends the Shakespeare selection', 'close to {Romeo and Juliet}; no document',
-  'Published the same year as {Jekyll and Hyde}', 'Tourist: {Dracula} and the Anxiety', '{King Lear} exists in two versions',
+  'The same year as {Jekyll and Hyde}', 'Tourist: {Dracula} and the Anxiety', '{King Lear} exists in two versions',
   'In {Venus and Adonis} the goddess', 'In {Venus and Adonis}, the goddess', 'witness his {Venus and Adonis} and his {Lucrece}',
   'keep {Venus and Adonis} under his pillow', 'opens the path to {Richard III}', 'Geneva summer as {Frankenstein}',
   'consults {Robinson Crusoe} in every crisis', 'recommends {Robinson Crusoe} as the whole', 'In {Wuthering Heights}, who owns the house',
