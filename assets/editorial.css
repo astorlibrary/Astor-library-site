@@ -5271,6 +5271,129 @@ main.passage-room-page .passage-card blockquote {
   }
 }
 
+/* Writers: a biographical dictionary. The section's name stands in the
+   margin; the biographies run in two columns and the full list of writers
+   in three, across the whole page rather than down one side of it. */
+main.authors-page {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.authors-page .hub-intro {
+  max-width: none;
+  padding: 22px 0 34px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+main.authors-page .hub-intro .deck {
+  max-width: 34em;
+}
+
+main.authors-page > section.featured-authors,
+main.authors-page > section.author-directory {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 30px 0 40px;
+}
+
+main.authors-page > section.author-directory {
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main.authors-page > section.featured-authors > h2,
+main.authors-page .author-directory-head {
+  grid-column: 1;
+}
+
+html body main.authors-page > section.featured-authors > h2,
+html body main.authors-page .author-directory-head h2 {
+  margin: 0 0 12px;
+  font-size: clamp(30px, 2.6vw, 38px);
+  line-height: 1.06;
+}
+
+main.authors-page .author-directory-head p {
+  margin: 0;
+  font-style: italic;
+}
+
+main.authors-page .hub-entries {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 44px;
+  max-width: none;
+}
+
+main.authors-page .hub-entry {
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 20px;
+  padding: 22px 0 24px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+main.authors-page .hub-entry-covers {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+main.authors-page .hub-entry-covers img {
+  width: 34px;
+}
+
+html body main.authors-page .hub-entry h3 {
+  font-size: 25px;
+}
+
+main.authors-page .author-directory-grid {
+  grid-column: 2;
+  columns: 3 15rem;
+  column-gap: 40px;
+  max-width: none;
+}
+
+@media (max-width: 980px) {
+  main.authors-page > section.featured-authors,
+  main.authors-page > section.author-directory {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.authors-page .hub-entries,
+  main.authors-page .author-directory-grid {
+    grid-column: 1;
+  }
+
+  main.authors-page .author-directory-head {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  main.authors-page .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  main.authors-page {
+    padding: 22px 18px 72px;
+  }
+
+  main.authors-page .hub-entry {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  main.authors-page .hub-entry-covers img {
+    width: 24px;
+  }
+}
+
 /* Hardbacks: one list per collection, with a buying link under each. */
 main[data-hub="hardbacks"] {
   max-width: 1120px;
