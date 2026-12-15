@@ -236,10 +236,19 @@
       notes.forEach(note => note.classList.toggle('is-active', note.dataset.passageNote === key));
     };
 
+    // The label names the whole marked phrase: every line of it, italic words
+    // included, without its note number or the passage's line numbers.
+    const markedPhrase = mark => {
+      const copy = mark.cloneNode(true);
+      copy.querySelectorAll('sup, .ln').forEach(node => node.remove());
+      copy.querySelectorAll('br').forEach(node => node.replaceWith(' '));
+      return copy.textContent.replace(/\s+/g, ' ').trim();
+    };
+
     marks.forEach(mark => {
       const activate = () => showPassageNote(mark.dataset.passageMark);
       mark.setAttribute('role', 'button');
-      mark.setAttribute('aria-label', 'Open note ' + (mark.querySelector('sup')?.textContent || '') + ' for ' + mark.childNodes[0]?.textContent.trim());
+      mark.setAttribute('aria-label', 'Open note ' + (mark.querySelector('sup')?.textContent || '') + ' for ' + markedPhrase(mark));
       mark.addEventListener('click', activate);
       mark.addEventListener('focus', activate);
       mark.addEventListener('mouseenter', activate);

@@ -120,7 +120,11 @@ function feature(slug) {
   if (!text) throw new Error(slug + ' has no passage text to feature');
   const isVerse = !/\bpassage-prose\b/.test(text[1]);
   // Line numbers belong to the full passage; a short extract does not need them.
-  const paragraphs = excerpt(text[2].replace(/<span class="ln"[^>]*>[\s\S]*?<\/span>/g, ''), isVerse);
+  // The extract also places each note number itself, so it drops the spans that
+  // tie a number to its word on the passage page.
+  const paragraphs = excerpt(text[2]
+    .replace(/<span class="ln"[^>]*>[\s\S]*?<\/span>/g, '')
+    .replace(/<span class="passage-tie">([\s\S]*?)<\/span>/g, '$1'), isVerse);
   const used = marksIn(paragraphs.join(' ')).slice(0, 2);
   if (used.length < 2) throw new Error(slug + ' does not give the homepage two marked phrases near its opening');
 

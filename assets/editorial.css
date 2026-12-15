@@ -1726,6 +1726,20 @@ main.book-page .book-study {
   border-top: 1px solid var(--line, var(--ed-rule));
 }
 
+/* A close reading's note number is a small round box, and a line may break
+   before a box even where no space divides it from the word it marks. The
+   word and its number are tied so the number never starts a line alone. */
+.passage-tie {
+  white-space: nowrap;
+}
+
+/* Straight after the buy list, the last format's rule already divides the
+   two, so the study list does not draw a second one beneath it. */
+main.book-page .book-formats + .book-study {
+  margin-top: 0;
+  border-top: 0;
+}
+
 main.book-page .book-study li {
   padding: 14px 0;
 }
