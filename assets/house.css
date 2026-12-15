@@ -260,6 +260,35 @@ html body :is(
   letter-spacing: 0 !important;
 }
 
+/* Controls and ways on that still carried the old heavy weight and tiny
+   size: the reader's tools in roman at a readable size, and a quotation's
+   source in italic like the other labels. */
+html body :is(
+  .passage-next nav a, .passage-end-nav a, .astor-qx-links a, .astor-qx-keep,
+  .astor-tl-view, .astor-tl-toggle, .account-danger-button
+) {
+  text-transform: none !important;
+  font-variant-caps: normal !important;
+  font-style: normal !important;
+  font-size: 16.5px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+}
+
+html body .account-help a,
+html body .rx-hint-icon {
+  font-weight: 500 !important;
+}
+
+html body .astor-qx-source {
+  text-transform: none !important;
+  font-variant-caps: normal !important;
+  font-style: italic !important;
+  font-size: 16.5px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+
 /* Breadcrumbs: the way back, in roman, quieter than the page they lead from. */
 html body :is(.book-breadcrumb, .season-breadcrumb) {
   text-transform: none !important;

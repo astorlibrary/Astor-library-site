@@ -163,17 +163,18 @@
   border: 1px solid var(--wine-text,var(--burgundy));
   background: transparent;
   color: var(--wine-text,var(--burgundy));
-  font-family: var(--astor-sans);
-  font-size: 12px;
-  font-weight: 800;
+  font-family: var(--serif, var(--astor-sans));
+  font-size: 15.5px;
+  font-weight: 500;
   min-height: 34px;
-  padding: 0 12px;
+  padding: 0 14px;
   cursor: pointer;
 }
 
 .astor-save-quote[aria-pressed="true"] {
-  background: var(--burgundy);
-  color: #fff8ef;
+  border-color: var(--h-action, var(--burgundy));
+  background: var(--h-action, var(--burgundy));
+  color: var(--h-action-ink, #fff8ef);
 }
 
 /* ----------------------------------------------------------- generic lists */
@@ -1108,7 +1109,7 @@ main:has(> #astor-dash) .section-title p:not(.kicker) {
   text-decoration: none;
 }
 .astor-alphabet a:hover,
-.astor-alphabet a:focus-visible { background: var(--burgundy); color: #fff8ef; outline: none; }
+.astor-alphabet a:focus-visible { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); outline: none; }
 .astor-letter {
   font-family: var(--astor-sans);
   font-size: 12px;
@@ -1299,7 +1300,7 @@ main:has(> #astor-dash) .section-title p:not(.kicker) {
 .astor-qx-search input:focus,
 .astor-qx-field select:focus { outline: 2px solid var(--wine-text,var(--burgundy)); outline-offset: 1px; }
 .astor-qx .astor-chip { background: none; color: var(--wine-text,var(--burgundy)); font-weight: 700; letter-spacing: 0; font-size: 13px; }
-.astor-qx .astor-chip:hover { background: var(--burgundy); color: #fff8ef; }
+.astor-qx .astor-chip:hover { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); }
 .astor-qx-clear { appearance: none; border: 0; background: none; padding: 0 4px; min-height: 32px; font: 700 13px var(--astor-sans); color: var(--text-muted,var(--muted)); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .astor-qx-list { display: grid; }
 .astor-qx-card { padding: 26px 0; border-top: 1px solid var(--astor-line); }
@@ -1330,7 +1331,7 @@ main:has(> #astor-dash) .section-title p:not(.kicker) {
 .astor-tl-views { display: inline-flex; border: 1px solid var(--wine-text,var(--burgundy)); }
 .astor-tl-view { appearance: none; border: 0; background: none; min-height: 42px; padding: 0 18px; font: 700 14px var(--astor-sans); color: var(--wine-text,var(--burgundy)); cursor: pointer; }
 .astor-tl-view + .astor-tl-view { border-left: 1px solid var(--wine-text,var(--burgundy)); }
-.astor-tl-view[aria-pressed="true"] { background: var(--burgundy); color: #fff8ef; }
+.astor-tl-view[aria-pressed="true"] { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); }
 .astor-tl-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; }
 .astor-tl-field label,
 .astor-tl-kinds legend { display: block; margin: 0 0 6px; padding: 0; font: 700 11px/1.2 var(--astor-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted,var(--muted)); }
