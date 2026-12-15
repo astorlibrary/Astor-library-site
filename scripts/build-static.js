@@ -1656,7 +1656,8 @@ const TITLE_PHRASES = [
   'as {The Whale} in London', '{The Empty House}, Blackwood’s first collection', '{Carmilla} begins in',
   'in {Blackwood’s}', 'slide on {Blackwood’s} and the', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
   'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
-  'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw'
+  'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw',
+  'out of Gogol’s {Overcoat}'
 ];
 // Timeline labels whose titles none of the lists above can catch: the name
 // is also a character, a role or a common word, or the title is a rare one.
