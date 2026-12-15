@@ -121,7 +121,7 @@ function feature(slug) {
   const isVerse = !/\bpassage-prose\b/.test(text[1]);
   // Line numbers belong to the full passage; a short extract does not need them.
   // The extract also places each note number itself, so it drops the spans that
-  // tie a number to its word on the passage page.
+  // tie a number to its word on the passage page and ties them again below.
   const paragraphs = excerpt(text[2]
     .replace(/<span class="ln"[^>]*>[\s\S]*?<\/span>/g, '')
     .replace(/<span class="passage-tie">([\s\S]*?)<\/span>/g, '$1'), isVerse);
@@ -137,8 +137,11 @@ function feature(slug) {
       return seen <= 2 ? '<mark>' + inner + '</mark>' : inner.replace(/<sup>[\s\S]*?<\/sup>/g, '');
     })
     // The number follows any punctuation that closes the phrase, as a note
-    // number does in print, so a comma is never left to start a line.
-    .replace(/(<sup>\d+<\/sup>)<\/mark>([,.;:!?”’]+)/g, '</mark>$2$1') + '</p>').join('');
+    // number does in print, so a comma is never left to start a line. The
+    // number is tied to that punctuation, or to the phrase's last word, so it
+    // never starts a line alone either.
+    .replace(/(<sup>\d+<\/sup>)<\/mark>([,.;:!?”’]+)/g, '</mark><span class="passage-tie">$2$1</span>')
+    .replace(/([^\s<>]+)(<sup>\d+<\/sup>)<\/mark>/g, '<span class="passage-tie">$1$2</span></mark>') + '</p>').join('');
 
   const notes = used.map(key => {
     const note = spread.match(new RegExp('<article data-passage-note="' + key + '"><span>(\\d+)</span><h2>([\\s\\S]*?)</h2><p>([\\s\\S]*?)</p></article>'));
