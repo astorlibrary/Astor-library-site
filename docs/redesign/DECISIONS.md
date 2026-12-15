@@ -3,6 +3,19 @@
 Private working notes (excluded from the public build). Updated as the work
 goes; the draft pull request carries the summary.
 
+## The second pass
+
+Haydn's review of the first pass kept the centred masthead, the double rule
+under the contents line and the nine collections on the homepage, and asked
+for: larger titles and headings; less tiny spaced uppercase, with more
+variety in author names, breadcrumbs, controls and buttons; a little of the
+old warmth in the paper and the old deep burgundy for the actions that
+matter and every link to buy; a more deliberate homepage opening; book pages
+recomposed as a printed publisher's catalogue presents one edition; and more
+difference between kinds of page. The sections below are updated in place;
+the new ones are *The type's three voices*, *Book pages*, *Collection pages*
+and *The indexes*.
+
 ## What the books themselves say
 
 The covers are the primary reference. Across the catalogue they share:
@@ -39,27 +52,53 @@ Libre Baskerville; see `typeface-comparison.png`):
   characters. Old-style figures in running text, lining tabular figures in
   tables, scores and ISBNs.
 - Small capitals with modest spacing replace the tiny tracked uppercase
-  labels. They are used for author names, navigation and bibliographic lines,
-  not as decoration above every heading.
+  labels, and since the second pass they are kept for the house's own
+  headings only (see *The type's three voices* below).
+- Titles are larger than in the first pass: a page title runs from 38px to
+  60px, a collection's name to 88px, and a book's title on its own page to
+  92px, which is the largest type on the site after the masthead.
 - One family for everything but code. A system face is kept only for typed
   email addresses and passwords, where a 1 and an l must not be confused.
 
+### The type's three voices
+
+The first pass put small capitals almost everywhere a label stood, which
+made a new formula of its own. Now the type speaks in three voices, each
+with its own work, and the lists in `assets/house.css` do not overlap:
+
+- **Small capitals** for the house's own headings only: the masthead's
+  contents line, the collection names (in the catalogue, on the homepage and
+  in the index of guides), running heads, speakers' names in the texts, the
+  almanac's months and the seasonal plates' numbers.
+- **Italic** for the editor's labels: the kind of a thing, its period, a
+  caption, a kicker, the author's name under a title, the note under a
+  search field.
+- **Roman** for what a reader does or counts: breadcrumbs, buttons, form
+  labels, tabs, filters, figures, dates and the utility links at the top
+  right.
+
 ## Colour
 
-One paper, three inks, one red. The red is the red of a title page (the
-rubric), kept for links and for the reader's current place; there is no
-second accent colour in the house chrome. Every ink clears 4.5:1 on every
-paper, in both themes (checked by `tests/theme.test.mjs`).
+One paper, three inks, one burgundy. The burgundy is the original site's
+deep wine, restored in the second pass in place of the brighter rubric red:
+it is the ground of the actions that matter most on a page (Search, Start,
+Sign in) and of every link to buy a book, and the colour of links and the
+reader's current place. There is no second accent colour in the house
+chrome. The paper is warmer than in the first pass, closer to the original
+site's, without its pink. Every ink clears 4.5:1 on every paper, in both
+themes (checked by `tests/theme.test.mjs`).
 
 | Token | Light | Dark |
 |---|---|---|
-| Paper | `#fbfaf6` | `#141518` |
-| Paper, sunk (colophon, panels) | `#f2efe8` | `#1c1e22` |
-| Ink | `#1b1a17` | `#ebe5d9` |
-| Ink, soft | `#3d3a35` | `#cfc7b8` |
-| Ink, muted | `#665f56` | `#a8a194` |
+| Paper | `#f9f4ed` | `#141518` |
+| Paper, sunk (colophon, panels, the GCSE band) | `#f1eae0` | `#1c1e22` |
+| Paper, raised | `#fffcf7` | `#23262b` |
+| Ink | `#1f1b18` | `#ebe5d9` |
+| Ink, soft | `#3f3933` | `#cfc7b8` |
+| Ink, muted | `#645b51` | `#a8a194` |
 | Rule | ink at 15% | ink at 16% |
-| Rubric | `#9b2c1f` | `#ec8a73` |
+| Burgundy (links, rubric) | `#6e1f2b` | `#e8a6b0` |
+| Burgundy (action ground) | `#6e1f2b`, `#561821` on hover | `#7d2a37`, `#93394a` on hover |
 
 The dark page is a blue-black rather than the earlier warm brown, so the
 book covers (mostly warm, deep grounds) sit on it without merging into it.
@@ -97,14 +136,19 @@ are redesigned set their own rules on top of it.
 
 Three parts, in the order of a periodical's front pages:
 
-1. **The house and its books.** What Astor publishes, in one sentence and a
-   short deck, set at reading size rather than as a poster headline; the
-   search box beside it, drawn as a ruled line rather than a boxed field; and
-   one cover from each of the nine collections in a single row, each named
-   beneath (collection in small capitals, title in italic) and linking to the
-   collection. On a tablet the nine run five and four; on a phone three by
-   three, so all nine are always shown. There is still no line of catalogue
-   statistics.
+1. **The house and its books.** Recomposed in the second pass on the same
+   nine-column grid as the row of covers beneath it, so the opening reads as
+   one composition: the line saying what Astor publishes runs across the
+   top, then the short deck over five columns and the search over the other
+   four, with three searches to try under it (a line of *Macbeth*, the
+   Gothic, Austen). The search is no longer stranded on its own; it is the
+   partner of the deck, the same width as the four covers beneath it. Then
+   the head of the shelf, with "See all the books" and "Free study guides",
+   and one cover from each of the nine collections in a single row, each
+   named beneath (collection in small capitals, title in italic) and linking
+   to the collection. On a tablet the nine run five and four; on a phone
+   three by three, so all nine are always shown. There is still no line of
+   catalogue statistics.
 2. **The seasonal supplement**, described under the Seasonal Library below.
 3. **The close reading of the week**, set as a page of an annotated edition:
    a running head, the heading and ways on in the inner column, the passage
@@ -158,6 +202,59 @@ Search, the nine collection filters and the study-guide filter work on both
 views. On a phone the filters scroll sideways, as before. The view switch is
 hidden until the script runs, so without JavaScript the page is simply the
 covers.
+
+## Book pages
+
+A book's page is now set as a printed publisher's catalogue sets one
+edition, in the order a catalogue entry is read:
+
+1. **The plate.** The cover stands on a field in its own colour (the ground
+   of its cover, read from `assets/edition-colours.json`, a little deeper so
+   the cover's edge shows). A pale cover, such as the Shakespeare ivories,
+   stands on a wash of its own accent colour instead. On a large screen the
+   cover stays in view while the entry is read. Every book has its own
+   field, so no two pages look alike, and nothing is added that is not
+   already on the book.
+2. **The entry.** The author in italic, the title large (up to 92px), the
+   deck, then *The Astor edition*: the formats with their pages, dates and
+   ISBNs, and the links to buy in burgundy.
+3. **The work.** Bibliographic particulars from the study records, set as a
+   catalogue's small table: when it was written, first published (or first
+   printed, before 1700), its form, its setting, its length, its collection
+   and its subjects. For prose, the opening line follows under "How it
+   begins", verified against the source text; verse and plays are left out
+   because their records store the lines run on.
+4. **The chronicle.** Its history (composition, publication, performance)
+   as a dated chronicle, the years in burgundy in the margin, the period
+   illustrations beside the entries they belong to with their captions.
+
+Every purchase URL and ISBN is unchanged (checked against the checkpoint:
+542 links and 233 ISBNs on 218 pages, none missing). The study editions'
+pages share the plate in a neutral tint.
+
+## Collection pages
+
+A collection's page is set as a section of the catalogue: its name large
+opposite the account of what it holds, a rule, then its books in two
+columns of entries, each with its cover, title, author, a short note and the
+links to buy. On a phone the entries are one column.
+
+## The indexes
+
+The study guides, close readings and writers were each a single narrow
+column down the left of the page. Each is now set as the kind of page it is:
+
+- **Study guides** is a reference index. The title and introduction on the
+  left, the search for a guide on the right as a ruled line; the GCSE set
+  texts on a tinted band with their key quotations and themes; then every
+  collection's guides in three columns, the collection's name in small
+  capitals in the margin.
+- **Close readings** is an anthology's contents. A centred title page, the
+  rooms as a line of contents in italic between a rule and a double rule,
+  then each room with its name and description held in the margin while its
+  quotations run beside it in two columns.
+- **Writers** is a biographical dictionary: the section names in the margin,
+  the biographies in two columns, the full list of writers in three.
 
 ## Astor Pro
 
@@ -323,7 +420,7 @@ nothing a reader has saved is lost.
 
 ## The account pages
 
-Appearance only: the house type, ruled tabs, small-capital labels and an ink
+Appearance only: the house type, ruled tabs, roman labels and a burgundy
 button. The markup, the scripts, the security check, the sign-in and
 registration requests and the session handling are untouched. On a phone the
 form comes first and the note on what needs an account follows it. The
@@ -334,7 +431,8 @@ no session exists outside the Worker.
 
 Both now print the explanation across the measure with the site search
 under it, rather than squeezing the explanation into a narrow column. The
-search button is ink with small capitals, like the other buttons.
+search button is burgundy with its word in roman, like the other principal
+actions.
 
 ## Language
 
