@@ -117,9 +117,10 @@ html body :is(table, .tnum, .isbn, [data-isbn], .rx-score, .rx-results-score, .a
 
 /* Page titles with the authority of a title page, though not at poster size.
    The homepage, the seasonal pages and the Revise covers set their own; a
-   book's own page, the collections and the two indexes of guides and close
-   readings set theirs larger still (see editorial.css). */
-html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *, main.book-page .book-top *, main.collection-page > .page-intro *, main.guides-home .guides-intro *, main.passage-room-page .hub-intro *) {
+   book's own page, the collections, the indexes of guides and close readings,
+   and the writers' and subjects' pages set theirs larger still (see
+   editorial.css). */
+html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *, main.book-page .book-top *, main.collection-page > .page-intro *, main.guides-home .guides-intro *, main.passage-room-page .hub-intro *, main.author-profile-page > .hub-intro *, main.subject-guide-page > .hub-intro *) {
   font-weight: 400 !important;
   font-size: clamp(38px, 4.5vw, 60px) !important;
   line-height: 1.04 !important;

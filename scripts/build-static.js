@@ -872,9 +872,9 @@ function addContextImageShelf(html, source) {
     ];
     label = 'Books and related study';
   } else if (subject) {
-    candidates = booksFor(subject.relatedBooks);
-    heading = 'Books in this subject.';
-    label = subject.title;
+    // A subject guide already lists every one of its books, with covers, in
+    // its own shelf; four of them again at the foot would only repeat it.
+    return html;
   } else if (passage) {
     const routes = passage.relatedBooks || [];
     candidates = [...booksFor(routes), ...studiesFor(routes)];

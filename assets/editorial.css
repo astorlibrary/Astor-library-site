@@ -5404,6 +5404,346 @@ main.authors-page .author-directory-grid {
   }
 }
 
+/* Writers and subjects: a monograph with side heads. The name runs large
+   with the chronology beside it; below, each section's heading stands in
+   the margin, held in view while its prose, points, books and passages run
+   across the rest of the page. The three columns of the page are shared by
+   every section (subgrid), so the margin is one line from top to foot. */
+:is(main.author-profile-page, main.subject-guide-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 5fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro {
+  max-width: none;
+  padding: 18px 0 40px;
+  border-bottom: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro:has(+ .hub-dates) {
+  grid-column: 1 / span 2;
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) > .hub-intro h1 {
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+  text-wrap: balance;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro .deck {
+  max-width: 34em;
+  margin-top: 24px;
+  font-size: 20.5px;
+}
+
+/* The chronology, beside the name. */
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+  grid-column: 3;
+  align-self: end;
+  max-width: none;
+  margin: 0 0 40px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates > div {
+  grid-template-columns: 4.2em minmax(0, 1fr);
+  gap: 14px;
+  padding: 9px 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates dt {
+  color: var(--h-rubric);
+  font-size: 19px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates dd {
+  font-size: 17px;
+}
+
+/* Every section: the head in the margin, the matter across. */
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-template-rows: auto 1fr;
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 30px 0 40px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > :is(.hub-intro, .hub-dates) + section {
+  border-top-color: var(--h-ink);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > * {
+  grid-column: 2 / -1;
+  min-width: 0;
+  max-width: none;
+  margin-top: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div {
+  display: contents;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child {
+  grid-column: 1;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) > section h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.3vw, 32px);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) p {
+  max-width: 38em;
+  font-size: 18.5px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p {
+  grid-column: 2 / -1;
+  max-width: 38em;
+  margin: 0 0 14px;
+  color: var(--h-ink-soft);
+  font-size: 19.5px;
+  line-height: 1.62;
+}
+
+/* The ways of writing and of reading: three columns of points. */
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 32px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+  padding-top: 12px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) h3 {
+  margin: 0 0 8px;
+  font-size: 23px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) p {
+  font-size: 17px;
+}
+
+/* The books, in two columns of entries. */
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+  grid-column: 1;
+  margin: 10px 0 0;
+  font-style: italic;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-books {
+  grid-row: 1 / span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-book {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 0 22px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-book-cover img {
+  box-shadow: none;
+  outline: 1px solid var(--h-rule);
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) .hub-book p.hub-book-meta {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif) !important;
+}
+
+/* A writer's close readings, two to a row. */
+main.author-profile-page .book-passage-shelf-head p {
+  margin: 10px 0 0;
+  font-size: 16.5px;
+  font-style: italic;
+}
+
+main.author-profile-page .book-passage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main.author-profile-page .book-passage-grid > a {
+  padding: 14px 0 20px;
+}
+
+main.author-profile-page .book-passage-grid blockquote {
+  font-size: clamp(22px, 1.9vw, 26px);
+}
+
+main.author-profile-page .book-passage-grid span {
+  font: italic 400 16px/1.4 var(--serif);
+}
+
+/* Terms, two to a row; sources and links as plain lists. */
+main.subject-guide-page .hub-terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main.subject-guide-page .hub-terms > div {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 12px 0 14px;
+}
+
+main.subject-guide-page .hub-terms dt {
+  font-size: 21px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .source-list {
+  display: block;
+  columns: 2 18rem;
+  column-gap: 40px;
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .source-list a {
+  display: block;
+  break-inside: avoid;
+  padding: 5px 0;
+  font-size: 17px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .context-image-shelf {
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .context-image-shelf header {
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .book-end-nav {
+  margin-top: 0;
+}
+
+@media (max-width: 1180px) {
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+    padding: 12px 0 8px;
+  }
+}
+
+@media (max-width: 980px) {
+  :is(main.author-profile-page, main.subject-guide-page) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro:has(+ .hub-dates),
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+    grid-column: 1;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro {
+    padding-bottom: 24px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+    max-width: 36rem;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    padding: 26px 0 32px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > *,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p,
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+    grid-column: 1;
+    grid-row: auto;
+    position: static;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child {
+    margin-bottom: 14px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+    margin: -6px 0 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points),
+  :is(main.author-profile-page, main.subject-guide-page) .hub-books,
+  main.author-profile-page .book-passage-grid,
+  main.subject-guide-page .hub-terms {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+    padding: 12px 0 8px;
+  }
+}
+
+@media (max-width: 640px) {
+  :is(main.author-profile-page, main.subject-guide-page) {
+    padding: 22px 18px 72px;
+  }
+
+  html body :is(main.author-profile-page, main.subject-guide-page) > .hub-intro h1 {
+    font-size: 44px !important;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro .deck {
+    font-size: 18.5px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p {
+    font-size: 18.5px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) .hub-book {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
 /* Hardbacks: one list per collection, with a buying link under each. */
 main[data-hub="hardbacks"] {
   max-width: 1120px;
