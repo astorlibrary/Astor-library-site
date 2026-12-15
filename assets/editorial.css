@@ -7159,3 +7159,279 @@ html body main[data-hub="passage"] .passage-after > div:last-child p {
     font-size: 17px;
   }
 }
+
+/* --- Hardbacks and reading lists: the catalogue's side heads --------------
+   Hardbacks is a section of the catalogue arranged by collection: each
+   collection's name in small capitals in the margin with a line on what it
+   holds, and its hardbacks in two columns. The reading lists are a short
+   book of questions: a numbered contents, then each question with its
+   account in the margin and its four books across the page. */
+
+main[data-hub="hardbacks"],
+main[data-hub="routes"] {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main[data-hub="hardbacks"] > .hub-intro,
+main[data-hub="routes"] > .hub-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  padding: 18px 0 36px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+main[data-hub="hardbacks"] > .hub-intro .deck,
+main[data-hub="routes"] > .hub-intro .deck {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 0.6em 0 0;
+  font-size: 19.5px;
+  line-height: 1.6;
+}
+
+html body main[data-hub="routes"] > .hub-intro h1 {
+  grid-column: 1;
+  margin: 0;
+  font-size: clamp(42px, 4.3vw, 62px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.018em !important;
+  text-wrap: balance;
+}
+
+main[data-hub="hardbacks"] .hardback-collection {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(36px, 5vw, 80px);
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 28px 0 34px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="hardbacks"] > .hub-intro + .hardback-collection {
+  border-top: 0;
+}
+
+html body main[data-hub="hardbacks"] .hardback-collection > h2 {
+  grid-column: 1;
+  position: sticky;
+  top: 24px;
+  margin: 6px 0 0;
+  color: var(--h-ink);
+  font-variant-caps: all-small-caps !important;
+  font-size: 21px !important;
+  font-weight: 500 !important;
+  line-height: 1.25;
+  letter-spacing: 0.07em !important;
+}
+
+main[data-hub="hardbacks"] .hardback-collection > .hub-lead {
+  grid-column: 1;
+  max-width: 20em;
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-style: italic;
+}
+
+main[data-hub="hardbacks"] .hub-books {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main[data-hub="hardbacks"] .hub-book {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 0 22px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+main[data-hub="hardbacks"] .hub-book-cover img,
+main[data-hub="routes"] .route-book img {
+  box-shadow: none;
+  outline: 1px solid var(--h-rule);
+}
+
+html body main[data-hub="hardbacks"] .hub-book p.hub-book-meta {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif) !important;
+}
+
+main[data-hub="hardbacks"] .hub-book .hub-book-links a {
+  font: 500 16.5px/1.4 var(--serif);
+}
+
+/* The reading lists: a numbered contents. */
+main[data-hub="routes"] .route-index {
+  counter-reset: route;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 32px;
+  max-width: none;
+  margin: 0;
+  padding: 18px 0 20px;
+  columns: auto;
+  border-bottom: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="routes"] .route-index a {
+  counter-increment: route;
+  display: grid;
+  grid-template-columns: 1.6em minmax(0, 1fr);
+  padding: 7px 0;
+  color: var(--h-ink);
+  font: italic 400 20px/1.3 var(--serif);
+  text-decoration: none;
+}
+
+main[data-hub="routes"] .route-index a::before {
+  content: counter(route);
+  color: var(--h-rubric);
+  font-style: normal;
+  font-variant-numeric: lining-nums;
+}
+
+main[data-hub="routes"] .route-index a:hover,
+main[data-hub="routes"] .route-index a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+main[data-hub="routes"] > section.route-block {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(36px, 5vw, 80px);
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 34px 0 40px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="routes"] > .route-index + section.route-block {
+  border-top: 0;
+}
+
+main[data-hub="routes"] .route-head {
+  grid-column: 1;
+}
+
+html body main[data-hub="routes"] .route-head h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 2.5vw, 36px);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+main[data-hub="routes"] .route-head p {
+  max-width: 26em;
+  font-size: 17.5px;
+  line-height: 1.6;
+}
+
+main[data-hub="routes"] .route-books {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  gap: 24px;
+  margin: 0;
+}
+
+main[data-hub="routes"] .route-book b {
+  font-size: 19px;
+}
+
+main[data-hub="routes"] .route-book small {
+  font: italic 400 16px/1.35 var(--serif);
+}
+
+main[data-hub="routes"] .route-tools {
+  grid-column: 1;
+  margin: 16px 0 0;
+}
+
+main[data-hub="routes"] .route-tools span {
+  display: block;
+  margin-bottom: 2px;
+  font-style: italic;
+}
+
+main[data-hub="routes"] .route-tools a {
+  display: inline-block;
+  margin: 0 16px 0 0;
+  padding: 3px 0;
+}
+
+@media (max-width: 980px) {
+  main[data-hub="hardbacks"] > .hub-intro,
+  main[data-hub="routes"] > .hub-intro,
+  main[data-hub="hardbacks"] .hardback-collection,
+  main[data-hub="routes"] > section.route-block {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  main[data-hub="hardbacks"] > .hub-intro .deck,
+  main[data-hub="routes"] > .hub-intro .deck,
+  main[data-hub="hardbacks"] .hardback-collection > *,
+  main[data-hub="routes"] > section.route-block > * {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  html body main[data-hub="hardbacks"] .hardback-collection > h2 {
+    position: static;
+  }
+
+  main[data-hub="hardbacks"] .hub-books,
+  main[data-hub="routes"] .route-books {
+    margin-top: 18px;
+  }
+
+  main[data-hub="routes"] .route-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main[data-hub="routes"] .route-tools {
+    order: 3;
+  }
+}
+
+@media (max-width: 760px) {
+  main[data-hub="hardbacks"] .hub-books {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  main[data-hub="hardbacks"],
+  main[data-hub="routes"] {
+    padding: 22px 18px 72px;
+  }
+
+  html body main[data-hub="routes"] > .hub-intro h1 {
+    font-size: 38px !important;
+  }
+
+  main[data-hub="routes"] .route-index {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="routes"] .route-index a {
+    font-size: 19px;
+  }
+}
