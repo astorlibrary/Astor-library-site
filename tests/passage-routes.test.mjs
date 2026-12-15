@@ -28,7 +28,7 @@ test('a scene is linked only when it is the one place named', () => {
   assert.equal(dagger.scene.ref, '2.1');
   assert.equal(dagger.id, 'act-2-2-1');
   // Dracula's guide groups chapters I and II together; chapter 2 falls inside.
-  assert.equal(sceneFor(books.get('dracula'), 'Chapter 2 · Jonathan Harker’s journal').scene.ref, 'Chapters I-II');
+  assert.equal(sceneFor(books.get('dracula'), 'Chapter 2 · Jonathan Harker’s journal').scene.ref, 'Chapters I–II');
   assert.equal(sceneFor(books.get('jane-eyre'), 'The opening'), null);
 });
 
