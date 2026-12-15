@@ -18,14 +18,14 @@
 }
 
 html {
-  background: var(--h-paper, #fbfaf6);
+  background: var(--h-paper, #f9f4ed);
   color: var(--h-ink, #1b1a17);
 }
 
 body {
   margin: 0;
   overflow-x: clip;
-  background: var(--h-paper, #fbfaf6);
+  background: var(--h-paper, #f9f4ed);
   color: var(--h-ink, #1b1a17);
 }
 
@@ -47,7 +47,7 @@ input {
 a:focus-visible,
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid var(--h-rubric, #9b2c1f);
+  outline: 2px solid var(--h-rubric, #6e1f2b);
   outline-offset: 3px;
 }
 
@@ -82,89 +82,89 @@ input:focus-visible {
   padding: 0 40px;
 }
 
-/* Small capitals for every label on the page. */
+/* Small capitals for the house's own headings on the page: the collections
+   and the running head of the close reading. */
 .home-intro-label,
 .home-intro-collection,
-.home-search label,
-.home-button,
-.home-intro-link,
 .home-feature-running {
   font-variant-caps: all-small-caps;
   font-variant-numeric: oldstyle-nums;
   letter-spacing: 0.07em;
 }
 
+/* The one action on the page that matters most, in the house burgundy. */
 .home-button {
   display: inline-block;
-  padding: 9px 18px 11px;
-  background: var(--h-ink);
-  color: var(--h-paper) !important;
+  padding: 10px 20px 11px;
+  background: var(--h-action);
+  color: var(--h-action-ink) !important;
   font-size: 18px;
+  font-weight: 500;
   line-height: 1.2;
   text-decoration: none;
 }
 
 .home-button:hover,
 .home-button:focus-visible {
-  background: var(--h-rubric);
+  background: var(--h-action-deep);
 }
 
-/* I. The house and its books. */
+/* I. The house and its books.
+
+   The masthead already says what Astor publishes, so the opening says it
+   once more at a reading size, then hands over to the two ways in: the
+   search, set beside the account of the editions as its equal, and the nine
+   collections, with the links to the whole catalogue at the head of them.
+   The statement, the search and the covers keep to one nine-column grid. */
 
 .home-intro {
-  padding: 48px 0 52px;
+  padding: 40px 0 56px;
 }
 
 .home-intro-grid {
   display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: 32px 64px;
-  align-items: end;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  grid-template-areas: "title title title title title title title title title"
+                       "deck  deck  deck  deck  deck  find  find  find  find";
+  column-gap: 24px;
+  align-items: start;
+}
+
+/* The two columns under the title share its first line. */
+.home-intro-copy {
+  display: contents;
 }
 
 .home-intro h1 {
-  margin: 0 0 14px;
-  font-size: clamp(30px, 2.8vw, 38px);
-  line-height: 1.15;
-  letter-spacing: -0.005em;
+  grid-area: title;
+  margin: 0 0 20px;
+  font-size: clamp(34px, 3.2vw, 44px);
+  line-height: 1.08;
+  letter-spacing: -0.012em;
   text-wrap: balance;
 }
 
 .home-intro-deck {
-  max-width: 34em;
-  margin: 0 0 22px;
+  grid-area: deck;
+  max-width: 31em;
+  margin: 0;
   color: var(--h-ink-soft);
   font-size: 20px;
   line-height: 1.5;
 }
 
-.home-intro-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 12px 28px;
-  margin: 0;
-}
-
-.home-intro-link {
-  font-size: 18px;
-  text-underline-offset: 4px;
-}
-
-.home-intro-link:hover {
-  color: var(--h-rubric);
-}
-
 .home-search {
+  grid-area: find;
   margin: 0;
-  padding-bottom: 2px;
 }
 
 .home-search label {
   display: block;
-  margin: 0 0 8px;
+  margin: 0;
   color: var(--h-ink-muted);
-  font-size: 17px;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 30px;
 }
 
 .home-search-row {
@@ -175,14 +175,14 @@ input:focus-visible {
 
 .home-search input {
   min-width: 0;
-  min-height: 48px;
+  min-height: 52px;
   padding: 0 2px;
   border: 0;
   border-radius: 0;
   background: transparent;
   color: var(--h-ink);
   font-family: var(--h-serif);
-  font-size: 22px;
+  font-size: 24px;
 }
 
 .home-search input::placeholder {
@@ -195,36 +195,87 @@ input:focus-visible {
 }
 
 .home-search button {
-  min-height: 48px;
-  padding: 0 4px 0 18px;
+  min-height: 52px;
+  padding: 0 2px 0 18px;
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: var(--h-ink);
+  color: var(--h-rubric);
   font-family: var(--h-serif);
-  font-size: 18px;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.07em;
+  font-size: 19px;
+  font-weight: 500;
   cursor: pointer;
 }
 
 .home-search button:hover {
+  color: var(--h-ink);
+}
+
+.home-search-try {
+  margin: 10px 0 0;
+  color: var(--h-ink-muted);
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.home-search-try a {
+  color: var(--h-ink-soft);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--h-rule-strong);
+}
+
+.home-search-try a:hover {
   color: var(--h-rubric);
+  text-decoration-color: currentColor;
 }
 
 /* One cover from each collection, in the order of literary history, each
-   named under its cover. */
+   named under its cover; the whole catalogue at the head of the row. */
 .home-intro-shelf {
-  margin-top: 44px;
-  padding-top: 12px;
-  border-top: 1px solid var(--h-rule);
+  margin-top: 48px;
+  padding-top: 14px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+.home-intro-shelf-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+  margin: 0 0 22px;
 }
 
 .home .home-intro-label {
-  margin: 0 0 18px;
-  color: var(--h-ink-muted);
-  font-size: 17px;
+  margin: 0;
+  color: var(--h-ink);
+  font-size: 19px;
   line-height: 1.4;
+}
+
+.home-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 28px;
+  margin: 0;
+}
+
+.home-intro-actions .home-intro-link {
+  order: -1;
+}
+
+.home-intro-link {
+  font-size: 18px;
+  font-style: italic;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.home-intro-link:hover {
+  color: var(--h-rubric);
 }
 
 .home-intro-covers {
@@ -243,7 +294,7 @@ input:focus-visible {
   aspect-ratio: 2 / 3;
   object-fit: cover;
   background: var(--h-paper-sunk);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .home-intro-covers a:hover img,
@@ -261,16 +312,16 @@ input:focus-visible {
 
 .home-intro-book {
   display: block;
-  margin-top: 2px;
-  color: var(--h-ink-soft);
-  font-size: 16px;
+  margin-top: 3px;
+  color: var(--h-ink);
+  font-size: 17px;
   font-style: italic;
   line-height: 1.3;
 }
 
 .home-intro-covers a:hover .home-intro-book {
-  color: var(--h-ink);
   text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
@@ -486,8 +537,13 @@ input:focus-visible {
 /* The longest one-word names (Renaissance, Shakespeare, Restoration) set
    smaller so that nine covers still fit in one row on a small laptop. */
 @media (max-width: 1259px) {
+  .home-intro-grid,
   .home-intro-covers {
-    gap: 22px 14px;
+    column-gap: 14px;
+  }
+
+  .home-intro-covers {
+    row-gap: 22px;
   }
 
   .home-intro-collection {
@@ -505,13 +561,20 @@ input:focus-visible {
     padding: 0 28px;
   }
 
+  /* The search goes under the account of the editions, at the same measure. */
   .home-intro-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 28px;
+    grid-template-areas: "title" "deck" "find";
+    row-gap: 0;
+  }
+
+  .home-intro-deck {
+    max-width: 34em;
   }
 
   .home-search {
     max-width: 34rem;
+    margin-top: 28px;
   }
 
   .home-intro-covers {
@@ -574,19 +637,38 @@ input:focus-visible {
   }
 
   .home-intro h1 {
-    font-size: 30px;
+    margin-bottom: 14px;
+    font-size: 31px;
   }
 
   .home-intro-deck {
-    font-size: 18px;
+    font-size: 18.5px;
+  }
+
+  .home-search {
+    margin-top: 24px;
   }
 
   .home-search input {
-    font-size: 20px;
+    font-size: 21px;
   }
 
   .home-intro-shelf {
-    margin-top: 34px;
+    margin-top: 36px;
+  }
+
+  /* The links to the whole catalogue go under the heading, as a line of their own. */
+  .home-intro-shelf-head {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .home-intro-actions {
+    margin-top: 12px;
+  }
+
+  .home-intro-actions .home-intro-link {
+    order: 0;
   }
 
   .home-intro-covers {

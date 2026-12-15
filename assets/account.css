@@ -842,9 +842,8 @@ html body .account-tabs button {
   border-bottom: 2px solid transparent;
   background: none;
   color: var(--h-ink-soft);
-  font: 400 18px/1 var(--h-serif);
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.07em;
+  font: 400 19px/1 var(--h-serif);
+  letter-spacing: 0;
 }
 
 html body .account-tabs button + button { border-left: 0; }
@@ -866,26 +865,24 @@ html body :is(.account-form, .account-signed-in) > p {
 
 html body .account-form label:not(.account-consent):not(.account-toggle) {
   color: var(--h-ink-soft);
-  font: 400 17px/1.3 var(--h-serif);
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.06em;
+  font: 500 17px/1.3 var(--h-serif);
+  letter-spacing: 0;
 }
 
 html body :is(.account-submit, .account-secondary) {
-  font: 400 18px/1 var(--h-serif);
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
+  font: 500 18px/1 var(--h-serif);
+  letter-spacing: 0.005em;
 }
 
 html body .account-submit {
-  border-color: var(--h-ink);
-  background: var(--h-ink);
-  color: var(--h-paper);
+  border-color: var(--h-action);
+  background: var(--h-action);
+  color: var(--h-action-ink);
 }
 
 html body .account-submit:hover:not(:disabled) {
-  border-color: var(--h-rubric);
-  background: var(--h-rubric);
+  border-color: var(--h-action-deep);
+  background: var(--h-action-deep);
 }
 
 /* Signed in: the heading on the page, without the wash or the large "AL". */

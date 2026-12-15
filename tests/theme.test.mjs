@@ -62,7 +62,7 @@ function resolveTheme({ saved, system, storageThrows = false }) {
   const script = html.match(/<script data-theme-init>([\s\S]*?)<\/script>/)[1];
   const attributes = {};
   const style = {};
-  const meta = { content: '#fbfaf6', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
+  const meta = { content: '#f9f4ed', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
   const root = {
     setAttribute: (name, content) => { attributes[name] = content; },
     style,
@@ -78,7 +78,7 @@ function resolveTheme({ saved, system, storageThrows = false }) {
 
 test('first paint uses the saved choice, else the system setting, else light', () => {
   assert.deepEqual(resolveTheme({ saved: 'dark', system: 'light' }), { theme: 'dark', scheme: 'dark', chrome: '#141518' });
-  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#fbfaf6' });
+  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#f9f4ed' });
   assert.equal(resolveTheme({ system: 'dark' }).theme, 'dark');
   assert.equal(resolveTheme({ system: 'light' }).theme, 'light');
   assert.equal(resolveTheme({ saved: 'sepia', system: 'dark' }).theme, 'dark', 'an unknown stored value is ignored');

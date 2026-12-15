@@ -52,23 +52,32 @@
 }
 .season-page [id] { scroll-margin-top: calc(var(--astor-header-height, 120px) + 16px); }
 
-.season-kicker,
-.season-label,
+/* The almanac's own headings (the months, the plates, the name of the
+   supplement and its shelves) are in small capitals. What the editor says
+   about a book or a picture is in italic, and the strip of places to jump to
+   is in roman, as the reader's controls are everywhere else. */
 .season-plate-number,
-.season-lead-label,
-.season-jump,
-.season-book-meta,
-.season-text-link,
-.season-resource-kind,
-.season-sources-label,
-.season-entry-count,
 .home-season-masthead,
 .season-shelf-title,
-.season-shelf small,
 .season-almanac-months {
   font-variant-caps: all-small-caps;
   font-variant-numeric: oldstyle-nums;
   letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+.season-kicker,
+.season-label,
+.season-lead-label,
+.season-resource-kind,
+.season-sources-label,
+.season-entry-count,
+.season-shelf small,
+.home-season .season-period {
+  font-style: italic;
+  font-variant-caps: normal;
+  font-variant-numeric: oldstyle-nums;
+  letter-spacing: 0;
   text-transform: none;
 }
 
@@ -94,7 +103,7 @@
 .season-hero-copy { grid-area: copy; }
 .season-hero-plate { grid-area: plate; align-self: start; }
 .season-hero-foot { grid-area: foot; align-self: end; }
-.season-kicker { margin: 0; font-size: 17px; color: var(--s-ground-accent); }
+.season-kicker { margin: 0; font-size: 20px; color: var(--s-ground-accent); }
 .season-hero h1 {
   font-size: clamp(40px, 4.3vw, 58px);
   font-weight: 400;
@@ -117,7 +126,7 @@
 }
 .season-lead-cover img { display: block; width: 104px; height: auto; }
 .season-lead-copy p { margin: 0; }
-.season-lead-label { font-size: 15px; color: var(--s-ground-soft); }
+.season-lead-label { font-size: 17px; color: var(--s-ground-soft); }
 .season-lead-title { font-size: 25px; line-height: 1.2; margin-top: 2px !important; }
 .season-lead-title a { text-decoration: none; }
 .season-lead-title a:hover { text-decoration: underline; }
@@ -158,7 +167,7 @@
   border-top: 1px solid var(--h-rule);
 }
 .season-introduction { border-top: 0; }
-.season-label { margin: 0 0 16px; font-size: 18px; font-weight: 500; line-height: 1.4; color: var(--s-accent); }
+.season-label { margin: 0 0 16px; font-size: 21px; font-weight: 400; line-height: 1.35; color: var(--s-accent); }
 .season-introduction p { font-size: 21px; line-height: 1.55; margin: 0 0 0.8em; max-width: 34em; }
 .season-introduction p:last-child { margin-bottom: 0; }
 
@@ -186,8 +195,8 @@
 .season-book h3 a:hover { text-decoration: underline; }
 .season-book-author { margin: 4px 0 10px; font-style: italic; font-size: 17px; color: var(--h-ink-muted); }
 .season-book-copy > p:not(.season-book-author):not(.season-book-meta) { margin: 0 0 10px; font-size: 17px; line-height: 1.5; }
-.season-book-meta { margin: 0 0 6px; font-size: 15px; color: var(--h-ink-muted); }
-.season-text-link { font-size: 16px; color: var(--s-accent); text-decoration: none; }
+.season-book-meta { margin: 0 0 6px; font-size: 16px; color: var(--h-ink-muted); font-variant-numeric: oldstyle-nums; }
+.season-text-link { font-size: 17.5px; font-weight: 500; color: var(--s-accent); text-decoration: none; }
 .season-text-link:hover { text-decoration: underline; }
 .season-book-grid:has(> .season-book:only-child) { grid-template-columns: minmax(0, 1fr); }
 .season-book:only-child { grid-template-columns: 176px minmax(0, 1fr); gap: 32px; }
@@ -204,7 +213,7 @@
 .season-resource-list { list-style: none; padding: 0; margin-top: 24px; margin-bottom: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
 .season-resource-list li { border-top: 1px solid var(--h-rule); }
 .season-resource { display: block; padding: 18px 0 22px; text-decoration: none; }
-.season-resource-kind { display: block; font-size: 15px; color: var(--s-accent); }
+.season-resource-kind { display: block; font-size: 17px; color: var(--s-accent); }
 .season-resource-title { display: block; margin: 2px 0 6px; font-size: 21px; line-height: 1.25; }
 .season-resource-text { display: block; font-size: 16px; line-height: 1.5; color: var(--h-ink-muted); }
 .season-resource:hover .season-resource-title { text-decoration: underline; text-underline-offset: 0.18em; }
@@ -275,7 +284,7 @@ a.season-almanac-name:hover { text-decoration: underline; }
 .season-entry h3 a { text-decoration: none; }
 .season-entry h3 a:hover { text-decoration: underline; }
 .season-entry-copy > p { margin: 0 0 10px; font-size: 17px; }
-.season-entry-count { font-size: 15px !important; color: var(--h-ink-muted); }
+.season-entry-count { font-size: 17px !important; color: var(--h-ink-muted); }
 .season-entry-credit { font-size: 15px !important; color: var(--h-ink-muted); }
 .season-entry-credit cite { font-style: italic; }
 .season-entry-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: stretch; }
@@ -374,17 +383,17 @@ a.season-almanac-name:hover { text-decoration: underline; }
   background: var(--s-ground-ink);
   color: var(--s-ground) !important;
   text-decoration: none;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.005em;
   font-size: 18px;
+  font-weight: 500;
 }
 .season-button:hover { background: var(--s-ground-accent); }
-.home-season .season-hero-actions a:not(.season-button) { font-variant-caps: all-small-caps; letter-spacing: 0.06em; font-size: 18px; }
+.home-season .season-hero-actions a:not(.season-button) { font-style: italic; font-size: 19px; }
 .home-season-masthead a { text-decoration: none; }
 .home-season-masthead a:hover { text-decoration: underline; }
-.home-season .season-period { margin: 0; font-style: normal; color: inherit; font-size: inherit; }
+.home-season .season-period { margin: 0; font-style: italic; color: inherit; font-size: 18px; }
 .home-season .season-cover { display: block; width: 92px; flex: none; }
-.home-season-portrait .season-cover { width: 116px; }
+.home-season-portrait .season-cover { width: min(168px, calc((100% - 32px) / 3)); }
 .home-season .season-cover img { display: block; width: 100%; height: auto; }
 .home-season .season-cover:hover img,
 .home-season .season-shelf a:hover img { outline: 1px solid var(--s-ground-accent); outline-offset: 3px; }
@@ -409,7 +418,7 @@ a.season-almanac-name:hover { text-decoration: underline; }
 .season-shelf-books { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
 .season-shelf-books a { display: flex; flex-direction: column; gap: 4px; text-decoration: none; min-width: 0; }
 .season-shelf-books img { display: block; width: 100%; max-width: 116px; height: auto; margin-bottom: 8px; }
-.season-shelf-books small { font-size: 15px; line-height: 1.3; color: var(--s-ground-accent); }
+.season-shelf-books small { font-size: 17px; line-height: 1.3; color: var(--s-ground-accent); }
 .season-shelf-books strong { font-weight: 500; font-size: 18px; line-height: 1.2; }
 .season-shelf-books a:hover strong { text-decoration: underline; }
 

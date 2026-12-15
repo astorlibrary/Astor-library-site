@@ -74,9 +74,8 @@
   color: var(--h-ink-muted);
   font-family: var(--h-serif);
   font-size: 17px;
-  font-weight: 400;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.07em;
+  font-weight: 500;
+  letter-spacing: 0;
   text-transform: none;
 }
 
@@ -139,10 +138,9 @@
   background: none;
   color: var(--h-ink-soft);
   font-family: var(--h-serif);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 400;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.06em;
+  letter-spacing: 0;
   cursor: pointer;
 }
 

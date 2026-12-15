@@ -652,7 +652,7 @@ function addGlobalMetadata(html, source) {
     metadata += '<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">';
     metadata += '<link rel="manifest" href="/site.webmanifest">';
   }
-  if (!/name="theme-color"/i.test(html)) metadata += '<meta name="theme-color" content="#fbfaf6">';
+  if (!/name="theme-color"/i.test(html)) metadata += '<meta name="theme-color" content="#f9f4ed">';
 
   if (href === '/' && !html.includes('data-astor-website-schema')) {
     const websiteSchema = {
@@ -993,7 +993,7 @@ function addSeasonalTheme(html, source) {
 // put data-theme on <html>. They sit ahead of every stylesheet so a dark page
 // never starts light. assets/theme.css holds the dark palette and site.js the
 // toggle; the theme-color meta tells the phone's address bar which to wear.
-const themeInit = '<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fbfaf6">' +
+const themeInit = '<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f9f4ed">' +
   '<script data-theme-init>(function(d){var t,m;try{t=localStorage.getItem("astor-theme")}catch(e){}' +
   'if(t!=="light"&&t!=="dark"){try{t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}catch(e){t="light"}}' +
   'd.setAttribute("data-theme",t);d.style.colorScheme=t;m=d.querySelector("meta[name=theme-color]");' +

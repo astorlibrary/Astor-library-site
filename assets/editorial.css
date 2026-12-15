@@ -973,16 +973,16 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
 .guide-links .guide-link-main {
   padding: 11px 20px;
-  background: var(--h-ink);
-  color: var(--h-paper);
-  font-weight: 600;
+  background: var(--h-action);
+  color: var(--h-action-ink);
+  font-weight: 500;
   text-decoration: none;
 }
 
 .guide-links .guide-link-main:hover,
 .guide-links .guide-link-main:focus-visible {
-  background: var(--h-rubric);
-  color: #fff;
+  background: var(--h-action-deep);
+  color: var(--h-action-ink);
 }
 
 /* Context. */
@@ -4854,17 +4854,16 @@ main .page-intro:has(+ :is(.hub-dates, .shakespeare-collection-routes)) {
   padding: 0 26px;
   border: 0;
   border-radius: 0;
-  background: var(--h-ink, var(--ed-ink));
-  color: var(--h-paper, #fffaf4);
-  font: 400 19px/1 var(--h-serif, var(--serif));
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
+  background: var(--h-action, var(--ed-wine));
+  color: var(--h-action-ink, #fffaf4);
+  font: 500 19px/1 var(--h-serif, var(--serif));
+  letter-spacing: 0.005em;
   cursor: pointer;
 }
 
 .search-form button:hover,
 .search-form button:focus-visible {
-  background: var(--h-rubric, var(--ed-wine));
+  background: var(--h-action-deep, var(--ed-wine));
 }
 
 .search-page #explore-count {

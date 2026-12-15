@@ -95,8 +95,8 @@ html[data-theme="light"] {
     --line-rgb: 235, 229, 217;
 
     /* The red, green and gold, lightened to read on the dark page. */
-    --wine-text: #ec8a73;
-    --wine-rgb: 236, 138, 115;
+    --wine-text: #e8a6b0;
+    --wine-rgb: 232, 166, 176;
     --gold-text: #dcc07e;
     --green-text: #93c9a5;
     --green-rgb: 120, 190, 150;
@@ -114,7 +114,10 @@ html[data-theme="light"] {
     --h-ink-faint: #9a9386;
     --h-rule: rgba(235, 229, 217, 0.16);
     --h-rule-strong: rgba(235, 229, 217, 0.4);
-    --h-rubric: #ec8a73;
+    --h-rubric: #e8a6b0;
+    --h-action: #7d2a37;
+    --h-action-deep: #93394a;
+    --h-action-ink: #f6efe6;
     --h-green: #93c9a5;
     --h-gold: #dcc07e;
 
