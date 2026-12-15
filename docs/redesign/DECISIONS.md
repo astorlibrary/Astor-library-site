@@ -77,6 +77,12 @@ with its own work, and the lists in `assets/house.css` do not overlap:
   labels, tabs, filters, figures, dates and the utility links at the top
   right.
 
+A sweep of 33 pages for text still set at weight 650 or more, or in tiny
+tracked capitals, found the last of the old controls: the Keep and Remove
+buttons, the quotation explorer, the timeline's switches, the close
+readings' ways on and the account page's danger button. They are now in the
+roman voice.
+
 ## Colour
 
 One paper, three inks, one burgundy. The burgundy is the original site's
@@ -254,7 +260,28 @@ column down the left of the page. Each is now set as the kind of page it is:
   then each room with its name and description held in the margin while its
   quotations run beside it in two columns.
 - **Writers** is a biographical dictionary: the section names in the margin,
-  the biographies in two columns, the full list of writers in three.
+  the biographies in two columns, the full list of writers in three. The
+  **subjects index** is set beside it the same way.
+- **A writer's page and a subject guide** are monographs with side heads.
+  The name runs large with the chronology beside it. Below, each section's
+  heading stands in the margin and stays in view while its prose, points,
+  books and passages run across the rest of the page. The page's three
+  columns are shared by every section (CSS subgrid), so the margin is one
+  line from top to foot. A subject guide no longer repeats four of its books
+  in a strip at the foot, because its own shelf already lists every one.
+- **Hardbacks** is arranged by collection: each collection's name in small
+  capitals in the margin, with a line on what it holds, and its hardbacks in
+  two columns, shown in their own (illustrated) hardback covers.
+- **The reading lists** open with a numbered contents. Each question follows
+  with its account in the margin and its four books across the page.
+- **The site index** had inline styles that drew every entry as a bold
+  tile. Its sections are now named in a contents line in italic, and each
+  section has its name in the margin and its entries in three ruled columns.
+
+The side head is the house's way of setting a reference page. A book's page
+(the plate), the homepage (the nine-column opening), the close readings
+(centred contents) and the Seasonal Library (the almanac) each keep a form
+of their own, so the variation runs between kinds of page, not within one.
 
 ## Astor Pro
 
@@ -460,6 +487,15 @@ to match the masthead.
   now named by their own words and described by their notes.
 - Tap targets: standalone links and the small buttons in the guides are at
   least 24px tall on phones, and the catalogue's author links at every width.
+- Second pass: axe-core finds no violations on 42 pages, each in light and
+  dark at 1440px and at 390px, including every new layout. On the way it
+  found, and I fixed, four dark-page states left over from the first pass,
+  where light words sat on the light accent: the main button on the site
+  index and three Shakespeare pages, the timeline's chosen view, the
+  quotation chips on hover and the writers' alphabet on focus. Each now uses
+  the burgundy action ground and its ink. The writers' book links, the
+  timeline's century links, the quotation explorer's tags and search's Show
+  all were raised to at least 24px on phones.
 - The keyboard order runs skip link, name, contents, search, My Library,
   sign in, dark mode, then the page, and every stop shows a focus mark.
   Smooth scrolling and transitions are switched off for readers who ask for
