@@ -8,11 +8,102 @@
 // of each page from what the page already says, keeps the book's history and
 // sources, and drops what repeats.
 //
-// The order is: the book (author, title, one introduction, cover), the Astor
-// edition and how to buy it, links to the study guide and revision, then the
-// book's own history, its sources, and a short foot.
+// The order is that of an entry in a printed publisher's catalogue: the cover
+// as a plate, printed on its own colour, facing the author, the title, one
+// introduction and the editions with their prices (here, the links to buy);
+// then the particulars of the work (when it was written and first printed,
+// its form, setting and length, and how it begins); the study guide and
+// revision; the book's own history, its sources, and a short foot.
 
+const fs = require('fs');
+const path = require('path');
 const { topLevelBlocks } = require('./normalise-book-page');
+
+// The colours each cover is printed in (scripts/build-edition-colours.mjs):
+// the plate behind the cover is drawn from them in editorial.css.
+// The accent is the hue of the cover's drawings (scripts/build-book-accents.js).
+function readAsset(name) {
+  const file = path.join(__dirname, '..', 'assets', name);
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+}
+const COVER_COLOURS = readAsset('edition-colours.json');
+const COVER_ACCENTS = readAsset('book-accents.json');
+
+function luminance(hex) {
+  const value = String(hex).replace('#', '');
+  const [r, g, b] = [0, 2, 4].map(at => parseInt(value.slice(at, at + 2), 16) / 255)
+    .map(channel => (channel <= 0.03928 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+// The attributes that print a book's opening on its cover's colours. A pale
+// cover (the Shakespeare plays are printed on a near-white) is marked so the
+// stylesheet can tint its plate with the hue of the cover's drawings, enough
+// for the cover to stand out on it.
+function plateAttributes(slug) {
+  const colours = COVER_COLOURS[slug];
+  if (!colours || !/^#[0-9a-f]{6}$/i.test(colours.ground) || !/^#[0-9a-f]{6}$/i.test(colours.ink)) return '';
+  const tone = luminance(colours.ground) > 0.5 ? 'pale' : luminance(colours.ground) > 0.2 ? 'mid' : 'deep';
+  const accent = /^#[0-9a-f]{6}$/i.test(COVER_ACCENTS[slug] || '') ? ';--cover-accent:' + COVER_ACCENTS[slug] : '';
+  return ' data-cover="' + tone + '" style="--cover:' + colours.ground + ';--cover-line:' + colours.ink + accent + '"';
+}
+
+// "Play · Tragedy", "Novel · Bildungsroman"; a genre that already names the
+// form ("Gothic novella") stands alone.
+function formLabel(record) {
+  const form = String(record.form || '').trim();
+  const genre = String(record.genre || '').trim();
+  if (!form) return genre;
+  const Form = form.charAt(0).toUpperCase() + form.slice(1);
+  if (!genre || genre.toLowerCase() === form.toLowerCase()) return Form;
+  if (genre.toLowerCase().includes(form.toLowerCase())) return genre;
+  return Form + ' · ' + genre;
+}
+
+function formatYear(year) {
+  const value = Number(year);
+  if (!Number.isFinite(value)) return String(year);
+  return value < 0 ? Math.abs(value) + ' BC' : String(value);
+}
+
+// The first sentence of a book in prose, as a catalogue quotes it. The study
+// records give it as one line, so verse (whose line breaks the record does
+// not keep) is left out rather than printed run together.
+const PROSE_FORMS = new Set(['novel', 'novella', 'story collection', 'memoir', 'non-fiction']);
+function openingHtml(record) {
+  let line = String(record?.openingLine || '').trim();
+  if (!line || !PROSE_FORMS.has(record.form) || line.length > 280) return '';
+  // A record that stops at a comma stops mid-sentence, and says so.
+  if (/[,;:]$/.test(line)) line = line.slice(0, -1) + '…';
+  return '<figure class="book-opening"><blockquote><p>' + escapeHtml(line) + '</p></blockquote><figcaption>How it begins</figcaption></figure>';
+}
+
+// The particulars of the work, from its study record, with its collection
+// and subjects, which every book has.
+function particularsHtml(book, record, collectionHref) {
+  const rows = [];
+  // "c. 1606" keeps its small c.
+  const capital = text => (/^c\. ?\d/.test(text) ? text : text.charAt(0).toUpperCase() + text.slice(1));
+  if (record) {
+    if (record.written) rows.push(['Written', escapeHtml(capital(String(record.written).trim()))]);
+    if (record.firstPublished) rows.push([Number(record.firstPublished) < 1700 ? 'First printed' : 'First published', escapeHtml(formatYear(record.firstPublished))]);
+    const form = formLabel(record);
+    if (form) rows.push(['Form', escapeHtml(form)]);
+    if (record.setting) rows.push(['Setting', escapeHtml(capital(String(record.setting).trim()))]);
+    if (record.lengthNote) rows.push(['Length', escapeHtml(capital(String(record.lengthNote).trim()))]);
+  }
+  if (book.collection) rows.push(['Collection', '<a href="' + escapeHtml(collectionHref || '/library/') + '">' + escapeHtml(book.collection) + '</a>']);
+  const subjects = (book.subjects || []).filter(subject => subject && subject.href && subject.title);
+  if (subjects.length) rows.push([subjects.length > 1 ? 'Subjects' : 'Subject', subjects.map(subject => '<a href="' + escapeHtml(subject.href) + '">' + escapeHtml(subject.title) + '</a>').join(', ')]);
+  const opening = openingHtml(record);
+  if (!rows.length && !opening) return '';
+  // Without a study record a book has only its collection and subjects; they
+  // stand under the entry rather than across the page.
+  const shape = opening ? ' has-opening' : rows.length <= 2 ? ' is-brief' : '';
+  return '<section class="book-particulars' + shape + '" aria-labelledby="book-particulars-title">' +
+    '<h2 class="book-particulars-title" id="book-particulars-title">The work</h2>' + opening +
+    '<dl>' + rows.map(([term, value]) => '<div><dt>' + term + '</dt><dd>' + value + '</dd></div>').join('') + '</dl></section>';
+}
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -452,20 +543,24 @@ function restructureBookPage(html, ctx) {
     : authorHtml;
   const detailsHtml = (kept.join('').match(/<dl class="book-details">[\s\S]*?<\/dl>/) || [''])[0];
   const buyRows = formatRows(formats, coverSrc, editionList, titleText, detailsHtml);
-  const top = '<section class="book-top page-intro">' +
+  // The plate and the entry face each other; the editions and the links to
+  // buy them close the entry, as the prices close one in a printed catalogue.
+  const slugOf = String(ctx.href || book.href || '').split('/')[2] || '';
+  const top = '<section class="book-top page-intro"' + plateAttributes(slugOf) + '>' +
+    '<div class="book-plate">' + cover + '</div>' +
     '<div class="book-top-text">' +
     '<p class="book-author kicker">' + author + '</p>' +
-    '<h1>' + titleHtml + '</h1>' +
+    '<h1' + (titleText.length > 24 ? ' class="is-long"' : '') + '>' + titleHtml + '</h1>' +
     decks.map(deck => '<p class="deck">' + deck + '</p>').join('') +
-    '</div>' + cover + '</section>' +
     '<section class="book-edition" id="buy" aria-labelledby="book-edition-title">' +
     '<h2 id="book-edition-title">The Astor edition</h2>' +
     (editionHtml ? '<div class="book-edition-note">' + editionHtml + '</div>' : '') +
     (buyRows ? '<ul class="book-formats astor-buy-list">' + buyRows + '</ul>' : '') +
     otherEdition +
-    linkLine +
-    proNote +
-    '</section>';
+    '</section>' +
+    '</div></section>' +
+    particularsHtml(book, ctx.record, collectionHref) +
+    (linkLine || proNote ? '<div class="book-free">' + linkLine + proNote + '</div>' : '');
 
   // --- the foot --------------------------------------------------------------------
   const extras = [];

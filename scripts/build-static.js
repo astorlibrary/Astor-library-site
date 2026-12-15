@@ -1204,6 +1204,7 @@ function buildBookPage(html, source) {
     guideSlug: record ? record.slug : null,
     passages,
     seasons: seasonLinks,
+    record: studyData.get(slug) || null,
     creditNote: ''
   });
   if (!html.includes('href="/assets/seasons.css"')) html = html.replace('</head>', '<link rel="stylesheet" href="/assets/seasons.css"></head>');
@@ -1243,14 +1244,14 @@ function addStudyEditionPage(html, source) {
     guide ? '<a href="' + guide + '">The free study guide</a>' : ''
   ].filter(Boolean).join('');
   const main = '\n<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/study/">Study Editions</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(copy.title) + '</span></nav>' +
-    '<section class="book-top page-intro study-edition-top"><div class="book-top-text">' +
+    '<section class="book-top page-intro study-edition-top"><div class="book-plate"><figure class="book-cover"><img src="' + escapeHtml(copy.cover) + '" alt="' + escapeHtml(copy.title) + ', Astor Study Edition cover" width="400" height="600"></figure></div><div class="book-top-text">' +
     '<p class="book-author kicker">' + escapeHtml(copy.author) + '</p>' +
     '<h1>' + escapeHtml(copy.title) + '</h1>' +
     '<p class="book-subtitle">Astor Study Edition</p>' +
     paragraphs +
     (contents ? '<h2 class="book-contents-title">In this edition</h2>' + contents : '') +
     '<p class="book-links study-edition-links">' + links + '</p>' +
-    '</div><figure class="book-cover"><img src="' + escapeHtml(copy.cover) + '" alt="' + escapeHtml(copy.title) + ', Astor Study Edition cover" width="400" height="600"></figure></section>' +
+    '</div></section>' +
     '<nav class="book-end-nav" aria-label="End of page"><a href="/study/">All Study Editions</a>' + (copy.book ? '<a href="' + escapeHtml(copy.book) + '">' + escapeHtml(copy.title) + '</a>' : '') + '<a href="/guides/">Study guides</a></nav>\n';
   html = html.slice(0, start) + main + html.slice(end);
   html = html.replace(/<main\b([^>]*)>/, (whole, attributes) => /class="/.test(attributes) ? '<main' + attributes.replace(/class="([^"]*)"/, 'class="$1 book-page study-edition-page"') + '>' : '<main' + attributes + ' class="page-wrap book-page study-edition-page">');

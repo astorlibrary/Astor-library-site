@@ -2748,6 +2748,583 @@ main .book-end-nav a:hover {
   }
 }
 
+/* --- Book pages: the catalogue entry ---------------------------------------
+
+   Each book's page opens as an entry in a printed publisher's catalogue: the
+   cover reproduced as a plate, on a ground drawn from the cover's own
+   colours (data-cover and --cover come from scripts/book-page.js), facing the
+   author, the title, one introduction and the editions with the links to buy
+   them. The particulars of the work follow in a ruled band; then the book's
+   history is set as a chronicle, its dates in the left margin and its
+   pictures in the right. A Study Edition page opens the same way, its
+   photographic cover on a plain plate. */
+
+main.book-page {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.book-page .book-top {
+  --plate: color-mix(in srgb, var(--cover, var(--h-paper-sunk)) 84%, #000);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0;
+  align-items: stretch;
+  margin: 20px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+main.book-page .study-edition-top {
+  --plate: color-mix(in srgb, var(--h-ink) 9%, var(--h-paper));
+}
+
+main.book-page .book-top[data-cover="mid"] {
+  --plate: color-mix(in srgb, var(--cover) 88%, #000);
+}
+
+/* A pale cover is printed on a ground tinted with the hue of its drawings. */
+main.book-page .book-top[data-cover="pale"] {
+  --plate: color-mix(in srgb, var(--cover-accent, var(--cover-line)) 24%, var(--cover));
+}
+
+main.book-page .book-top .book-plate {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  min-height: 100%;
+  padding: clamp(40px, 5vw, 76px) clamp(32px, 4vw, 64px);
+  background: var(--h-paper-sunk);
+  background: var(--plate);
+}
+
+main.book-page .book-top .book-cover {
+  width: min(100%, 360px);
+  margin: 0;
+}
+
+/* Beside a long entry the cover stays in view while the editions go by. */
+@media (min-width: 981px) and (min-height: 760px) {
+  main.book-page .book-top .book-cover {
+    position: sticky;
+    top: clamp(40px, 5vw, 76px);
+  }
+}
+
+main.book-page .book-top .book-cover img {
+  width: 100%;
+  outline: 1px solid color-mix(in srgb, var(--cover-line, #000) 55%, transparent);
+  outline-offset: 0;
+}
+
+main.book-page .book-top .book-top-text {
+  min-width: 0;
+  padding: 6px 0 0 clamp(36px, 5vw, 80px);
+}
+
+html body main.book-page .book-top .book-author {
+  margin: 0 0 10px;
+  color: var(--h-ink-soft) !important;
+  font-size: 22px !important;
+  font-style: italic !important;
+  line-height: 1.3;
+}
+
+html body main.book-page .book-top .book-author a {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(var(--h-rule-strong), var(--h-rule-strong));
+  background-size: 100% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+}
+
+html body main.book-page .book-top .book-author a:hover {
+  color: var(--h-rubric) !important;
+}
+
+main.book-page .book-top h1 {
+  max-width: 11em;
+  font-size: clamp(54px, 6.2vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+main.book-page .book-top h1.is-long {
+  font-size: clamp(42px, 4.4vw, 64px);
+  line-height: 1.04;
+  letter-spacing: -0.014em;
+}
+
+main.book-page .book-top .deck {
+  max-width: 33em;
+  margin: 26px 0 0;
+  color: var(--h-ink-soft);
+  font-size: 21px;
+  line-height: 1.55;
+}
+
+main.book-page .book-top .deck + .deck {
+  margin-top: 12px;
+  font-size: 19px;
+}
+
+/* The editions: a ruled specification, as the foot of a catalogue entry. */
+main.book-page .book-top .book-edition {
+  max-width: none;
+  margin: 38px 0 0;
+  padding: 18px 0 0;
+  border: 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+main.book-page .book-top .book-edition > h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+main.book-page .book-top .book-edition-note :is(p, li) {
+  color: var(--h-ink-soft);
+  font-size: 17.5px;
+  line-height: 1.55;
+}
+
+main.book-page .book-top .book-formats {
+  margin: 18px 0 0;
+  border-top: 1px solid var(--h-rule);
+}
+
+main.book-page .book-top .book-format {
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-top .book-format-name {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+main.book-page .book-top .book-format-note {
+  margin-top: 4px;
+  color: var(--h-ink-soft);
+  font-size: 16.5px;
+  line-height: 1.45;
+}
+
+main.book-page .book-format-details {
+  margin-top: 4px;
+  color: var(--h-ink-muted);
+  font: 400 15.5px/1.45 var(--h-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+main.book-page .book-format-more {
+  font: italic 400 16px/1.4 var(--h-serif);
+}
+
+main.book-page .book-format .astor-buy-button {
+  padding: 10px 18px 11px;
+  border-radius: 0;
+  font-family: var(--h-serif);
+}
+
+main.book-page .book-top .book-other-edition {
+  margin: 16px 0 0;
+  font-size: 17px;
+}
+
+/* The particulars of the work: how it begins under the plate, the rest in
+   two columns under the entry. */
+main.book-page .book-particulars {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  margin: 0;
+  padding: 34px 0 40px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-particulars-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main.book-page .book-opening {
+  grid-column: 1;
+  margin: 0;
+  padding: 0 clamp(24px, 3vw, 48px) 0 0;
+}
+
+main.book-page .book-opening blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.book-page .book-opening blockquote p {
+  margin: 0;
+  color: var(--h-ink);
+  font-size: clamp(24px, 2.1vw, 29px);
+  line-height: 1.32;
+  text-indent: -0.42em;
+  text-wrap: pretty;
+}
+
+main.book-page .book-opening blockquote p::before { content: "\201C"; }
+main.book-page .book-opening blockquote p::after { content: "\201D"; }
+
+main.book-page .book-opening figcaption {
+  margin-top: 12px;
+  color: var(--h-ink-muted);
+  font-size: 17px;
+  font-style: italic;
+}
+
+main.book-page .book-particulars dl {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 32px;
+  margin: 0;
+}
+
+main.book-page .book-particulars:is(.has-opening, .is-brief) dl {
+  grid-column: 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-left: clamp(36px, 5vw, 80px);
+}
+
+main.book-page .book-particulars dl > div {
+  min-width: 0;
+}
+
+main.book-page .book-particulars dt {
+  margin: 0 0 3px;
+  color: var(--h-ink-muted);
+  font-size: 16.5px;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+main.book-page .book-particulars dd {
+  margin: 0;
+  color: var(--h-ink);
+  font-size: 18px;
+  line-height: 1.45;
+  font-variant-numeric: oldstyle-nums;
+}
+
+main.book-page .book-particulars dd a {
+  color: var(--h-rubric);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* The two free things for the book, each with what it is. */
+main.book-page .book-free {
+  padding: 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-free .book-study {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0;
+  margin: 0;
+  border: 0;
+}
+
+main.book-page .book-free .book-study li {
+  padding: 22px 0 24px;
+}
+
+main.book-page .book-free .book-study li + li {
+  padding-left: clamp(36px, 5vw, 80px);
+}
+
+main.book-page .book-free .book-study a {
+  font-size: 26px;
+}
+
+main.book-page .book-free .book-study span {
+  max-width: 30em;
+  margin-top: 4px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif);
+}
+
+main.book-page .book-free .book-pro {
+  margin: 0;
+  padding: 18px 0 22px;
+}
+
+/* The book's history, set as a chronicle: the date in the left margin, the
+   account in a reading measure, the picture (where there is one) in the
+   right margin at a size it can be seen at. */
+main.book-page {
+  --chron-date: 160px;
+  --chron-gap: clamp(28px, 3vw, 48px);
+}
+
+main.book-page .book-body {
+  max-width: none;
+}
+
+main.book-page .book-body > :not(.section-title, .timeline, .book-contents),
+main.book-page .book-sources > :not(.section-title) {
+  max-width: 40em;
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+main.book-page .book-body > :is(.book-document-gallery, .book-source-grid) {
+  max-width: none;
+}
+
+main.book-page .book-contents {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px var(--chron-gap);
+  margin: 40px 0 0;
+}
+
+main.book-page .book-contents h2 {
+  flex: 0 0 var(--chron-date);
+  margin: 0;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+}
+
+main.book-page .book-body .book-contents ul {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  columns: auto;
+}
+
+main.book-page .book-body .section-title,
+main.book-page .book-sources .section-title {
+  margin: 72px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+main.book-page .book-body .section-title h2,
+main.book-page .book-sources .section-title h2 {
+  font-size: clamp(32px, 3vw, 42px);
+  line-height: 1.1;
+}
+
+main.book-page .book-body .timeline > .prod-card {
+  display: grid;
+  grid-template-columns: var(--chron-date) minmax(0, 40em) minmax(0, 1fr);
+  column-gap: var(--chron-gap);
+  row-gap: 0;
+  align-items: start;
+  margin: 30px 0 0;
+}
+
+main.book-page .book-body .timeline > .prod-card + .prod-card {
+  padding-top: 30px;
+}
+
+main.book-page .book-body .timeline > .prod-card > *,
+main.book-page .book-body .timeline > .prod-card.has-image > div > * {
+  grid-column: 2;
+}
+
+main.book-page .book-body .timeline > .prod-card.has-image > div {
+  display: contents;
+}
+
+main.book-page .book-body .timeline > .prod-card p.year,
+main.book-page .book-body .timeline > .prod-card.has-image > div > p.year {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 2px 0 0;
+  color: var(--h-rubric);
+  font: 400 24px/1.15 var(--h-serif) !important;
+  font-style: normal !important;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  overflow-wrap: anywhere;
+}
+
+main.book-page .book-body .timeline > .prod-card.has-image > figure {
+  grid-column: 3;
+  grid-row: 1 / span 40;
+  justify-self: start;
+  width: min(100%, 300px);
+  margin: 6px 0 0;
+}
+
+main.book-page .book-body figcaption {
+  margin-top: 10px;
+  font: italic 400 15.5px/1.45 var(--h-serif);
+}
+
+main.book-page .book-body .timeline > .prod-card h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+main.book-page .book-body :is(p:not(.year), li) {
+  font-size: 18.5px;
+}
+
+main.book-page .book-credit {
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+main.book-page .book-also {
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+/* A tablet: the plate goes above the entry, the cover at a reading size. */
+@media (max-width: 980px) {
+  main.book-page {
+    padding: 24px 28px 80px;
+    --chron-date: 110px;
+  }
+
+  main.book-page .book-top,
+  main.book-page .book-particulars,
+  main.book-page .book-free .book-study {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.book-page .book-top .book-plate {
+    padding: 40px 28px;
+  }
+
+  main.book-page .book-top .book-cover {
+    width: min(62%, 300px);
+  }
+
+  main.book-page .book-top .book-top-text {
+    padding: 30px 0 0;
+  }
+
+  main.book-page .book-opening {
+    padding: 0 0 26px;
+  }
+
+  main.book-page .book-particulars:is(.has-opening, .is-brief) dl {
+    grid-column: 1;
+    padding-left: 0;
+  }
+
+  main.book-page .book-particulars dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main.book-page .book-free .book-study li + li {
+    padding-left: 0;
+    border-top: 1px solid var(--h-rule);
+  }
+
+  main.book-page .book-body .timeline > .prod-card {
+    grid-template-columns: var(--chron-date) minmax(0, 1fr);
+  }
+
+  main.book-page .book-body .timeline > .prod-card.has-image > figure {
+    grid-column: 2;
+    grid-row: auto;
+    order: 10;
+    width: min(100%, 320px);
+    margin: 8px 0 6px;
+  }
+}
+
+/* A phone: one column throughout; the date stands over its heading. */
+@media (max-width: 620px) {
+  main.book-page {
+    padding: 16px 16px 72px;
+  }
+
+  main.book-page .book-top {
+    margin-top: 14px;
+  }
+
+  main.book-page .book-top .book-plate {
+    padding: 30px 20px;
+  }
+
+  main.book-page .book-top .book-cover {
+    width: min(64%, 240px);
+  }
+
+  main.book-page .book-top .book-top-text {
+    padding-top: 24px;
+  }
+
+  html body main.book-page .book-top .book-author {
+    font-size: 20px !important;
+  }
+
+  main.book-page .book-top h1 {
+    font-size: 46px;
+  }
+
+  main.book-page .book-top h1.is-long {
+    font-size: 36px;
+  }
+
+  main.book-page .book-top .deck {
+    font-size: 19px;
+  }
+
+  main.book-page .book-particulars dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  main.book-page .book-free .book-study a {
+    font-size: 24px;
+  }
+
+  main.book-page .book-body > :not(.section-title, .timeline, .book-contents),
+  main.book-page .book-sources > :not(.section-title),
+  main.book-page :is(.book-credit, .book-also) {
+    margin-left: 0;
+  }
+
+  main.book-page .book-contents h2 {
+    flex-basis: 100%;
+  }
+
+  main.book-page .book-body .timeline > .prod-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.book-page .book-body .timeline > .prod-card > *,
+  main.book-page .book-body .timeline > .prod-card.has-image > div > *,
+  main.book-page .book-body .timeline > .prod-card p.year,
+  main.book-page .book-body .timeline > .prod-card.has-image > div > p.year,
+  main.book-page .book-body .timeline > .prod-card.has-image > figure {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  main.book-page .book-body .timeline > .prod-card p.year {
+    margin-bottom: 4px;
+    font-size: 21px !important;
+  }
+}
+
+/* On the dark page a pale cover's plate is a lamplit grey, not a white. */
+@media screen {
+  html[data-theme="dark"] main.book-page .book-top[data-cover="pale"] {
+    --plate: color-mix(in srgb, var(--cover) 16%, var(--h-paper-sunk));
+  }
+}
+
 /* --- Collection pages: the books of a period, one under another ------------ */
 
 main.collection-page {
