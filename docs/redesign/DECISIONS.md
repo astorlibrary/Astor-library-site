@@ -311,6 +311,13 @@ field do not move when results appear: the search runs as you type, and a
 field that jumped at the first letter would move out from under the cursor.
 On a phone the names sit above their results in one column.
 
+Before a search, the page keeps its form: the three main ways in, the rest
+of the site in two ruled columns, the reference tools on one line and
+everything by name folded away. Its notes are now in italic at reading size
+rather than 14px sans, and each folded list opens with a burgundy sign at
+the right, as the map of settings opens its books, in place of the
+browser's triangle; its count is in italic old-style figures.
+
 ## The reference tools
 
 The tools under Explore shared one opening and one form: a single list

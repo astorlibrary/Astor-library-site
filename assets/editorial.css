@@ -8817,3 +8817,43 @@ html[data-theme="dark"] #astor-compare .astor-compare-onward { color: var(--h-ru
     border-top: 1px solid var(--h-rule);
   }
 }
+
+/* --- Search before a search: the notes at reading size, and the folded
+   lists of everything by name opened with a burgundy sign at the right, as
+   the map of settings opens its books, in place of the browser's triangle. */
+.search-also span {
+  font: italic 400 16px/1.45 var(--h-serif);
+}
+.search-reference {
+  font-size: 16.5px;
+}
+.search-browse-group summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 12px 0;
+  list-style: none;
+}
+.search-browse-group summary::-webkit-details-marker { display: none; }
+.search-browse-group summary::after {
+  content: '+';
+  margin-left: auto;
+  color: var(--h-rubric);
+  font: 400 22px/1 var(--h-serif);
+}
+.search-browse-group[open] summary::after { content: '\2212'; }
+.search-browse-group summary span {
+  font: italic 400 16.5px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums;
+}
+.search-browse-group summary:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 2px;
+}
+.search-browse-group li {
+  font: 400 16.5px/1.45 var(--h-serif);
+}
+.search-browse-group li span {
+  font-style: italic;
+  font-size: 15px;
+}
