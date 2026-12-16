@@ -8470,3 +8470,77 @@ main:has(#astor-quote-results) #astor-quote-count {
     font-size: 21px;
   }
 }
+
+/* Themes across the library: the same type as the glossary. Each theme's
+   books are a run of titles, so they are set in italic, as titles are, at
+   a reading size and measure. */
+main:has(#astor-theme-list) {
+  max-width: 1280px;
+}
+
+main:has(#astor-theme-list) #astor-theme-query {
+  min-height: 48px;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif, var(--serif));
+}
+
+main:has(#astor-theme-list) #astor-theme-query:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 4px;
+}
+
+#astor-theme-list .astor-explorer-count {
+  margin: 14px 0 18px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+#astor-theme-list > .astor-term {
+  border-bottom: 1px solid var(--h-rule);
+}
+
+#astor-theme-list > .astor-term summary {
+  padding: 16px 0 17px;
+  column-gap: 32px;
+}
+
+#astor-theme-list .astor-term-name {
+  font: 400 23px/1.2 var(--h-serif, var(--serif));
+  letter-spacing: -0.005em;
+}
+
+#astor-theme-list .astor-term-definition {
+  max-width: 62rem;
+  margin-top: 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.55 var(--h-serif, var(--serif));
+}
+
+#astor-theme-list .astor-term summary small {
+  align-self: start;
+  padding-top: 5px;
+}
+
+@media (max-width: 760px) {
+  #astor-theme-list .astor-term-name {
+    font-size: 20px;
+  }
+
+  #astor-theme-list .astor-term-definition {
+    font-size: 15.5px;
+  }
+}
+
+#astor-theme-search label {
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
