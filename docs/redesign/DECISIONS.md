@@ -236,8 +236,19 @@ edition, in the order a catalogue entry is read:
    illustrations beside the entries they belong to with their captions.
 
 Every purchase URL and ISBN is unchanged (checked against the checkpoint:
-542 links and 233 ISBNs on 218 pages, none missing). The study editions'
-pages share the plate in a neutral tint.
+542 links and 233 ISBNs on 218 pages, none missing).
+
+A Study Edition's page is set as the same kind of entry. Its cover is a
+painting rather than a flat ground, so the page is not printed in the
+cover's colour (measured, the covers' colours come out as browns and
+olives); every Study Edition stands on one deep plate, as a picture is set
+in a catalogue. The bulleted list of contents is a ruled list under "In this
+edition", and beneath it the buying line is set as the formats are on a
+standard edition's page, now with the edition's pages, date and ISBN. Those
+come from the same record in `scripts/book-formats.json` that the standard
+edition's page already shows; they were missing from the Study Edition's
+own page. The ways on to the standard edition and the free guide follow,
+and the breadcrumb now starts from All books.
 
 ## Collection pages
 

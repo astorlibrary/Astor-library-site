@@ -2180,6 +2180,48 @@ main.book-page .study-edition-top .book-edition-list {
   line-height: 1.6;
 }
 
+/* Its contents are a ruled list, the buying line beneath them set as the
+   formats are on a standard edition's page, then the two ways on. */
+main.book-page .study-edition-buy {
+  margin: 36px 0 0;
+  padding: 26px 0 0;
+  border-top: 1px solid var(--h-rule-strong);
+}
+main.book-page .study-edition-buy .book-contents-title {
+  margin: 0 0 14px;
+  font: 400 clamp(26px, 2.2vw, 30px)/1.15 var(--h-serif);
+}
+main.book-page .study-edition-top .book-edition-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 36rem;
+}
+main.book-page .study-edition-top .book-edition-list li {
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--h-rule);
+  color: var(--h-ink);
+}
+main.book-page .study-edition-top .book-edition-list li + li { margin-top: 0; }
+main.book-page .study-edition-buy .book-formats { margin-top: 28px; }
+main.book-page .study-edition-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 22px 0 0;
+}
+main.book-page .study-edition-links a {
+  font: 500 18px/1.4 var(--h-serif);
+  color: var(--h-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+main.book-page .study-edition-links a::after {
+  content: ' \2192';
+  color: var(--h-rubric);
+}
+
 /* The book's history: plain sections, one after another. */
 main.book-page .book-body {
   max-width: 46rem;
@@ -2809,8 +2851,14 @@ main.book-page .book-top {
   border: 0;
 }
 
+/* A Study Edition's cover is a painting, not a flat ground, so its page is
+   not printed in the cover's colour: the cover stands on one deep plate, as
+   a picture is set in a catalogue. */
 main.book-page .study-edition-top {
-  --plate: color-mix(in srgb, var(--h-ink) 9%, var(--h-paper));
+  --plate: #24201e;
+}
+html[data-theme="dark"] main.book-page .study-edition-top {
+  --plate: #0d0d0e;
 }
 
 main.book-page .book-top[data-cover="mid"] {

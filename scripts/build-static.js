@@ -1247,19 +1247,31 @@ function addStudyEditionPage(html, source) {
     .map(text => text.replace('Study Edition of ' + copy.title + ' ', 'Study Edition of <em>' + copy.title + '</em> '))
     .map(text => '<p class="deck">' + text + '</p>').join('');
   const contents = (copy.contents || []).length ? '<ul class="book-edition-list">' + copy.contents.map(item => '<li>' + escapeHtml(item) + '</li>').join('') + '</ul>' : '';
+  // The edition's own record in book-formats.json, found by its buying link,
+  // gives the same pages, date and ISBN its standard edition's page shows.
+  const format = Object.values(bookFormats).flat().find(entry => entry && entry.url === copy.buy) || {};
+  const details = [
+    format.pages ? format.pages + ' pages' : '',
+    format.published ? 'Published ' + format.published : '',
+    format.isbn ? 'ISBN ' + format.isbn : ''
+  ].filter(Boolean).map(text => '<span>' + escapeHtml(text) + '</span>').join('&nbsp;· ');
+  const buy = '<ul class="book-formats astor-buy-list"><li class="book-format astor-buy-item"><div class="book-format-text"><p class="book-format-name">Astor Study Edition</p>' +
+    (details ? '<p class="book-format-details">' + details + '</p>' : '') +
+    '</div><p class="astor-buy-actions"><a class="book-format-buy astor-buy-button" href="' + escapeHtml(copy.buy) + '" rel="noopener">Buy on Amazon</a></p></li></ul>';
   const links = [
-    '<a class="book-format-buy" href="' + escapeHtml(copy.buy) + '" rel="noopener">Buy on Amazon</a>',
     copy.book ? '<a href="' + escapeHtml(copy.book) + '">The standard Astor edition</a>' : '',
     guide ? '<a href="' + guide + '">The free study guide</a>' : ''
   ].filter(Boolean).join('');
-  const main = '\n<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/study/">Study Editions</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(copy.title) + '</span></nav>' +
+  const main = '\n<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="/study/">Study Editions</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(copy.title) + '</span></nav>' +
     '<section class="book-top page-intro study-edition-top"><div class="book-plate"><figure class="book-cover"><img src="' + escapeHtml(copy.cover) + '" alt="' + escapeHtml(copy.title) + ', Astor Study Edition cover" width="400" height="600"></figure></div><div class="book-top-text">' +
     '<p class="book-author kicker">' + escapeHtml(copy.author) + '</p>' +
     '<h1>' + escapeHtml(copy.title) + '</h1>' +
     '<p class="book-subtitle">Astor Study Edition</p>' +
     paragraphs +
-    (contents ? '<h2 class="book-contents-title">In this edition</h2>' + contents : '') +
-    '<p class="book-links study-edition-links">' + links + '</p>' +
+    '<section class="book-edition study-edition-buy" id="buy" aria-labelledby="study-edition-title">' +
+    '<h2 class="book-contents-title" id="study-edition-title">In this edition</h2>' + contents + buy +
+    '</section>' +
+    (links ? '<p class="book-links study-edition-links">' + links + '</p>' : '') +
     '</div></section>' +
     '<nav class="book-end-nav" aria-label="End of page"><a href="/study/">All Study Editions</a>' + (copy.book ? '<a href="' + escapeHtml(copy.book) + '">' + escapeHtml(copy.title) + '</a>' : '') + '<a href="/guides/">Study guides</a></nav>\n';
   html = html.slice(0, start) + main + html.slice(end);
