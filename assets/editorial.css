@@ -7766,3 +7766,162 @@ main.guide-home .guide-source {
     font-size: 24px;
   }
 }
+
+/* Search results: an index with side heads.
+
+   The head (title, field, count) keeps its place whether or not there are
+   results, because the search runs as you type and the field must not move
+   under the cursor. Below it each kind of result takes the margin for its
+   name and the reason to open it, and its rows run in two columns, as in the
+   index of a printed catalogue. Rows read across, then down, so the order of
+   relevance survives. */
+.search-page #explore-count {
+  margin-top: 14px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 17px/1.5 var(--h-serif, var(--serif));
+}
+
+.search-results {
+  max-width: none;
+  margin-top: 26px;
+}
+
+.search-results .search-none {
+  max-width: 38em;
+  font-size: 21px;
+}
+
+.search-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+  padding: 26px 0 30px;
+  border-top: 1px solid var(--h-rule-strong, var(--ed-rule-strong));
+}
+
+.search-group h2 {
+  grid-row: 1 / span 2;
+  align-self: start;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  display: block;
+  font: 400 clamp(26px, 2.4vw, 32px)/1.1 var(--h-serif, var(--serif));
+  letter-spacing: -0.005em;
+}
+
+.search-group h2 small {
+  display: block;
+  max-width: 15em;
+  margin-top: 10px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+.search-list {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  align-content: start;
+}
+
+.search-list li,
+.search-list li + li {
+  border-top: 1px solid var(--h-rule, var(--line));
+}
+
+.search-list li:nth-child(-n + 2) {
+  border-top: 0;
+}
+
+.search-list a {
+  height: 100%;
+  padding: 13px 0 14px;
+}
+
+.search-list a.has-cover {
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.search-list img {
+  width: 58px;
+}
+
+.search-row-title {
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.search-row-note {
+  margin-top: 4px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 16px/1.4 var(--h-serif, var(--serif));
+}
+
+.search-more {
+  grid-column: 2;
+  justify-self: start;
+  margin: 10px 0 0;
+  font-size: 17px;
+}
+
+@media (max-width: 900px) {
+  .search-group {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    padding-top: 22px;
+  }
+
+  .search-group h2 {
+    grid-row: auto;
+    position: static;
+    margin-bottom: 10px;
+  }
+
+  .search-group h2 small {
+    max-width: none;
+    margin-top: 4px;
+  }
+
+  .search-list,
+  .search-more {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .search-list li:nth-child(2) {
+    border-top: 1px solid var(--h-rule, var(--line));
+  }
+
+  .search-list a.has-cover {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .search-list img {
+    width: 48px;
+  }
+
+  .search-row-title {
+    font-size: 19.5px;
+  }
+}
+
+/* An anthology's note can name ten writers; three lines is enough to know the
+   book, and its page lists them all. */
+.search-row-note {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
