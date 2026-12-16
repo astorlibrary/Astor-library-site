@@ -286,6 +286,12 @@ filler sentences are gone; the one useful note (that every standard edition
 is still on sale) joins the deck. The site checks read the source pages,
 which are unchanged; the build recomposes them.
 
+A scholarly edition's page, and an Apocrypha volume's, had its breadcrumb,
+its collection line and its closing link all pointing at the main
+Shakespeare page, which does not list it. They now lead to the shelf that
+does: "Shakespeare Apocrypha" or "Shakespeare: Scholarly Editions" (the
+shelf's own title without the house name).
+
 ## The indexes
 
 The study guides, close readings and writers were each a single narrow
@@ -318,6 +324,9 @@ column down the left of the page. Each is now set as the kind of page it is:
 - **The site index** had inline styles that drew every entry as a bold
   tile. Its sections are now named in a contents line in italic, and each
   section has its name in the margin and its entries in three ruled columns.
+- **The site index** now has its title at the size of the other reference
+  pages, and its account of what it holds no longer sets the figures in
+  bold. Its two actions stay boxes, as the house sets actions.
 - **Classic literature**, the guide to the catalogue, was one narrow column
   down the left of the page. The title now runs large opposite its account
   (the deck, then how to search the books, as one column), and each section

@@ -1295,11 +1295,24 @@ function discoveryTitle(href) {
 // Every book page is rebuilt into one shape by book-page.js: the book, the
 // edition and how to buy it, the way into the study guide, then the book's own
 // history and sources.
+// The scholarly editions and the Apocrypha are listed on shelves of their
+// own, not on the main Shakespeare page; their pages' breadcrumb, collection
+// line and closing link lead to the shelf that lists them.
+const specialistShelves = {
+  apocrypha: { title: 'Shakespeare Apocrypha', href: '/shakespeare/apocrypha/' },
+  expanded: { title: 'Shakespeare: Scholarly Editions', href: '/shakespeare/expanded-scholarly-editions/' }
+};
+const specialistShelfBySlug = new Map(require('./edition-update-data')
+  .filter(entry => specialistShelves[entry.range])
+  .map(entry => [entry.slug, specialistShelves[entry.range]]));
+
 function buildBookPage(html, source) {
   const context = bookContext(source);
   if (!context) return html;
-  const { book, collection } = context;
-  const slug = book.href.split('/')[2];
+  const slug = context.book.href.split('/')[2];
+  const shelf = specialistShelfBySlug.get(slug);
+  const book = shelf ? { ...context.book, collection: shelf.title } : context.book;
+  const collection = shelf || context.collection;
   const record = studyData.get(slug) || studyEditions.get(slug);
   const passages = (discovery.passages || []).filter(passage => (passage.relatedBooks || []).includes(book.href) || (record && (passage.relatedBooks || []).includes(record.href)));
   const seasonLinks = seasons.filter(season => booksFor(season).includes(book.href)).map(season => ({ href: hrefFor(season), title: season.shortTitle || season.title }));
