@@ -34,7 +34,7 @@ function bookRef(book) {
 
 function quotationSource(book, quotation) {
   return quotation.reference
-    ? book.title + ' ' + quotation.reference
+    ? book.title + ', ' + quotation.reference
     : book.title;
 }
 

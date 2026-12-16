@@ -265,7 +265,8 @@ html body :is(
    source in italic like the other labels. */
 html body :is(
   .passage-next nav a, .passage-end-nav a, .astor-qx-links a, .astor-qx-keep,
-  .astor-tl-view, .astor-tl-toggle, .account-danger-button
+  .astor-tl-view, .astor-tl-toggle, .account-danger-button,
+  .rx-keep, .rx-more > summary, .rx-links a
 ) {
   text-transform: none !important;
   font-variant-caps: normal !important;
@@ -276,9 +277,25 @@ html body :is(
 }
 
 html body .account-help a,
+html body .privacy-notice a,
+html body .astor-link-button,
+html body .astor-place-link,
 html body .rx-hint-icon {
   font-weight: 500 !important;
 }
+
+/* The flashcards' labels: where a line stands in the deck and where it
+   comes from, in italic like the other labels; the keyboard hint plain. */
+html body :is(.rx-flip-state, .rx-where, .rx-flip-where, .rx-box-label, .rx-flip-prompt) {
+  text-transform: none !important;
+  font-style: italic !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+}
+html body :is(.rx-flip-state, .rx-where, .rx-flip-where, .rx-flip-prompt) { font-size: 17px !important; line-height: 1.35 !important; }
+html body .rx-box-label { font-size: 15.5px !important; }
+html body .rx-kbd { font-weight: 400 !important; font-size: 13px !important; }
+html body .astor-place-link { font-size: 15.5px !important; }
 
 html body .astor-qx-source {
   text-transform: none !important;
