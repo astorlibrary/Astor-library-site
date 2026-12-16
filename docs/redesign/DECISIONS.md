@@ -257,6 +257,20 @@ opposite the account of what it holds, a rule, then its books in two
 columns of entries, each with its cover, title, author, a short note and the
 links to buy. On a phone the entries are one column.
 
+The Shakespeare page holds forty-four editions. Its panel listed them by
+genre, but the entries below ran in the order they had been added to the
+catalogue: *Julius Caesar*, *Romeo and Juliet*, *Henry VI, Part 3*, *Much
+Ado*. The entries now follow the panel. There are five sections, Histories,
+Comedies, Tragedies, Late plays and Poems, each in the panel's alphabetical
+order. Each section opens on an ink rule with its name set large and its
+count in italic beneath it. The two poems' existing note stands beside the
+Poems heading. Each genre name in the panel leads down to its section, and
+the panel's five genres now run across the page instead of four with the
+poems turned under the histories. Every entry had repeated "William
+Shakespeare" under its title as a link back to the same page, so the name
+is left out here. The cards are moved whole, so every link to buy is kept.
+The source file is unchanged; the build does the grouping.
+
 ## The indexes
 
 The study guides, close readings and writers were each a single narrow

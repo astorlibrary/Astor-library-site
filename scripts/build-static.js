@@ -800,11 +800,42 @@ function shakespeareByGenre(html) {
   }
   const sortKey = link => link.replace(/<[^>]+>/g, '').replace(/^The /, '');
   for (const group of groups) group[1].sort((a, b) => sortKey(a).localeCompare(sortKey(b), 'en'));
+  const genreId = name => 'shakespeare-' + name.toLowerCase().replace(/[^a-z]+/g, '-');
   const table = '<div class="shakespeare-reading-table">' + groups.filter(group => group[1].length)
-    .map(([name, links]) => '<article><h3>' + name + '</h3>' + links.join('') + '</article>').join('') + '</div>';
-  return html
+    .map(([name, links]) => '<article><h3><a href="#' + genreId(name) + '">' + name + '</a></h3>' + links.join('') + '</article>').join('') + '</div>';
+  html = html
     .replace(/<div class="shakespeare-reading-table">[\s\S]*?<\/div>(?=<div class="button-row">)/, table)
     .replace('<h2 id="shakespeare-room-title">Browse the plays by genre.</h2>', '<h2 id="shakespeare-room-title">The plays and poems by genre</h2>');
+
+  // The shelf below the panel had run in the order the editions were added
+  // to the catalogue (Julius Caesar, Romeo and Juliet, Henry VI Part 3, Much
+  // Ado...). It now follows the panel: the same five genres, the same
+  // alphabetical order, each under its own heading. The cards themselves are
+  // moved whole, so every link in them is kept.
+  return html.replace(/<section class="timeline" id="full-shelf">([\s\S]*?)<\/section>/, (whole, shelf) => {
+    const poemNote = (shelf.match(/<div class="section-title shakespeare-poem-divider">[\s\S]*?<\/h2>\s*(<p>[\s\S]*?<\/p>)/) || [])[1] || '';
+    const shelves = groups.map(([name]) => [name, []]);
+    const unplaced = [];
+    for (const card of shelf.matchAll(/<article class="edition-card[^"]*">[\s\S]*?<\/article>/g)) {
+      const label = (card[0].match(/<p class="year">([^<]*)<\/p>/) || [])[1] || '';
+      const title = ((card[0].match(/<h2>([\s\S]*?)<\/h2>/) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/,\s*William Shakespeare$/, '').trim();
+      const index = place(label, title);
+      (index >= 0 ? shelves[index][1] : unplaced).push([title, card[0]]);
+    }
+    if (unplaced.length) shelves.push(['More editions', unplaced]);
+    const numbers = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen'];
+    const sections = shelves.filter(([, cards]) => cards.length).map(([name, cards]) => {
+      cards.sort((a, b) => sortKey(a[0]).localeCompare(sortKey(b[0]), 'en'));
+      const count = (numbers[cards.length] || String(cards.length)) + (cards.length === 1 ? ' edition' : ' editions');
+      const id = genreId(name);
+      return '<section class="shakespeare-genre" id="' + id + '" aria-labelledby="' + id + '-title">' +
+        '<header class="shakespeare-genre-head"><h2 id="' + id + '-title">' + name + '</h2>' +
+        '<p class="shakespeare-genre-count">' + count.charAt(0).toUpperCase() + count.slice(1) + '</p>' +
+        (name === 'Poems' && poemNote ? poemNote.replace('<p>', '<p class="shakespeare-genre-note">') : '') +
+        '</header><div class="shakespeare-genre-entries">' + cards.map(card => card[1]).join('') + '</div></section>';
+    }).join('');
+    return '<section class="timeline shakespeare-shelf" id="full-shelf" aria-label="Every edition, by genre">' + sections + '</section>';
+  });
 }
 
 // A period collection lists its books one under another. The page gets a
@@ -816,6 +847,8 @@ function markCollectionPage(html, source) {
   html = html.replace(/<main\b([^>]*)\bclass="([^"]*)"/, (whole, before, classes) => '<main' + before + 'class="' + classes + ' collection-page"');
   html = html.replace(/(<section class="page-intro"><div>)<p class="kicker">[^<]*<\/p>(<h1>[\s\S]*?)\.(<\/h1>)/, '$1$2$3');
   if (href === '/shakespeare/') html = shakespeareByGenre(html);
+  // On the Shakespeare page each entry sits under its genre's heading.
+  const titleTag = href === '/shakespeare/' ? 'h3' : 'h2';
   // Each entry is rebuilt to the same shape: the cover and the title lead to
   // the book's page, then the author, the description and where to buy it.
   // The cards had been written at different times with different labels
@@ -828,12 +861,16 @@ function markCollectionPage(html, source) {
     const image = (body.match(/<img\b[^>]*>/) || [''])[0];
     const description = (body.match(/<\/h2>\s*<p>([\s\S]*?)<\/p>/) || [])[1] || escapeHtml(book.description || '');
     const buy = (body.match(/<a class="button secondary" href="(https?:[^"]+)"/) || [])[1];
-    const author = book.authorHref
+    // An entry whose author's page is the page it is on (every one on the
+    // Shakespeare page) does not repeat the name and a link back to itself.
+    const author = book.authorHref === href
+      ? ''
+      : book.authorHref
       ? '<a href="' + escapeHtml(book.authorHref) + '">' + escapeHtml(book.author) + '</a>'
       : escapeHtml(book.author || '');
     return '<article class="edition-card collection-entry' + extra + '">' +
       '<a class="collection-entry-cover" href="' + escapeHtml(page) + '" tabindex="-1" aria-hidden="true">' + image + '</a>' +
-      '<div><h2><a href="' + escapeHtml(page) + '"><em>' + escapeHtml(book.title) + '</em></a></h2>' +
+      '<div><' + titleTag + '><a href="' + escapeHtml(page) + '"><em>' + escapeHtml(book.title) + '</em></a></' + titleTag + '>' +
       (author ? '<p class="collection-entry-author">' + author + '</p>' : '') +
       '<p>' + description + '</p>' +
       (buy ? '<p class="collection-entry-links"><a href="' + escapeHtml(buy) + '" rel="noopener">Buy on Amazon</a></p>' : '') +
