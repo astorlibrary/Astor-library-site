@@ -941,3 +941,89 @@ html body .account-library-section > header > p:not(.kicker) {
 html body .account-setting-card {
   background: none;
 }
+
+/* The privacy notice: set as the editorial standards are, a side head with
+   the text at reading size beside it, rather than headings near the title's
+   size over small grey type. Every paragraph of a section stays in the text
+   column; before, a second paragraph fell under the heading. */
+html body main.account-page:has(> .privacy-notice) {
+  width: auto;
+  max-width: 1040px;
+  padding: 48px 24px 96px;
+}
+
+html body main.account-page:has(> .privacy-notice) .account-intro {
+  max-width: 44rem;
+  margin-bottom: 0;
+  padding: 0 0 36px;
+}
+
+html body main.account-page:has(> .privacy-notice) .account-intro p:not(.kicker) {
+  color: var(--h-ink-soft);
+  font: 400 clamp(20px, 2vw, 23px)/1.5 var(--h-serif);
+}
+
+html body .privacy-notice {
+  border-top: 0;
+}
+
+html body main .privacy-notice a {
+  font-weight: 400 !important;
+}
+
+html body .privacy-notice section {
+  grid-template-columns: 220px minmax(0, 1fr);
+  column-gap: 48px;
+  row-gap: 0;
+  padding: 36px 0;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+html body .privacy-notice h2 {
+  grid-column: 1;
+  grid-row: 1 / span 12;
+  margin: 4px 0 0;
+  color: var(--h-ink);
+  font: 400 26px/1.2 var(--h-serif) !important;
+  letter-spacing: 0;
+}
+
+html body .privacy-notice p {
+  grid-column: 2;
+  max-width: 38em;
+  margin: 0 0 16px;
+  color: var(--h-ink-soft);
+  font: 400 19px/1.62 var(--h-serif);
+}
+
+html body .privacy-notice p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  html body main.account-page:has(> .privacy-notice) {
+    padding: 32px 16px 72px;
+  }
+
+  html body .privacy-notice,
+  html body main.account-page:has(> .privacy-notice) .account-intro {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  html body .privacy-notice section {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 28px 0;
+  }
+
+  html body .privacy-notice h2 {
+    grid-row: auto;
+    margin: 0 0 14px;
+  }
+
+  html body .privacy-notice p {
+    grid-column: 1;
+    font-size: 18px;
+  }
+}

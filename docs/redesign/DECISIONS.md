@@ -638,6 +638,12 @@ message the form shows after a request were still at 13px; they are now at
 reading size, and the links in the account help and the privacy notice are
 roman rather than bold.
 
+The privacy notice is set as the editorial standards are: a side head at 26px
+with the text beside it at reading size in the soft ink, on the same measure.
+Its headings had been nearly the size of the title over 15px grey type, and
+the second paragraph of "Information collected" fell into the heading's
+column. The wording is unchanged.
+
 ## The missing-page and retired-page pages
 
 Both now print the explanation across the measure with the site search
