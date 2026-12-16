@@ -627,6 +627,11 @@ section has a plain heading and a line saying where its contents come from.
 The store (`astor-library-v1` in the browser) and its keys are unchanged, so
 nothing a reader has saved is lost.
 
+Before anything is saved, each section says so in one italic sentence under
+its heading, where it used to print small grey type in a dashed box. The same
+holds wherever a list is empty: a search in the glossary or the quotations
+with no match, a tool whose data did not load, and the offline page.
+
 ## The offline page
 
 It listed what the device had kept by bare address ("/books/macbeth/",

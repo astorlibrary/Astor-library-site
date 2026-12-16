@@ -309,6 +309,18 @@ html body .rx-bar {
   border-left: 1px solid var(--rx-line, var(--h-rule));
 }
 
+/* Where a list is still empty (My Library before anything is saved, a
+   search with no match, a tool that did not load), one sentence in italic,
+   as the house sets a note, rather than small type in a dashed box. */
+html body .astor-empty {
+  margin: 0;
+  padding: 14px 0 4px;
+  border: 0;
+  background: none;
+  color: var(--h-ink-soft);
+  font: italic 400 19px/1.5 var(--h-serif);
+}
+
 /* The character maps' names in roman, as the house sets a label, not in bold. */
 html body .astor-graph :is(.astor-node text, .astor-node-label) {
   font-weight: 500;

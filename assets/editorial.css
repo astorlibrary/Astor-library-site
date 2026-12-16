@@ -8098,12 +8098,7 @@ html body #astor-offline-list .offline-group h2 {
 
 /* Before anything is kept: one quiet sentence, not a dashed box. */
 #astor-offline-list .astor-empty {
-  margin: 0;
   padding: 28px 0 8px;
-  border: 0;
-  background: none;
-  color: var(--h-ink-soft);
-  font: italic 400 20px/1.45 var(--h-serif);
 }
 
 @media (max-width: 760px) {
