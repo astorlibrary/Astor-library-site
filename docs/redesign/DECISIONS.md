@@ -318,6 +318,11 @@ column down the left of the page. Each is now set as the kind of page it is:
 - **The site index** had inline styles that drew every entry as a bold
   tile. Its sections are now named in a contents line in italic, and each
   section has its name in the margin and its entries in three ruled columns.
+- **Classic literature**, the guide to the catalogue, was one narrow column
+  down the left of the page. The title now runs large opposite its account
+  (the deck, then how to search the books, as one column), and each section
+  has its heading in the margin: the nine collections in two ruled columns
+  beside it, then the editions and the other ways to browse.
 
 The side head is the house's way of setting a reference page. A book's page
 (the plate), the homepage (the nine-column opening), the close readings

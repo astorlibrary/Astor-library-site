@@ -303,10 +303,12 @@ function classicPage(html, discovery) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bclassic-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     const collections = (discovery && discovery.collections) || [];
     const books = (discovery && discovery.books) || [];
+    // How to search the books continues the deck, inside the introduction,
+    // so the two read as one account opposite the title.
+    const searchNote = '<p class="classic-search-note">All ' + books.length + ' books can be searched by title, writer, period or subject on the <a href="/library/">All books</a> page. Each book page introduces the book, lists what the Astor edition contains with every format and where to buy it, and gives its publication history and sources. Most also link to a free study guide.</p>';
     body = body.replace(/<section class="classic-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p></section>');
-    body = body.replace(/<section class="classic-intro">[\s\S]*?<\/section>/,
-      '<section class="classic-intro hub-section"><p>All ' + books.length + ' books can be searched by title, writer, period or subject on the <a href="/library/">All books</a> page. Each book page introduces the book, lists what the Astor edition contains with every format and where to buy it, and gives its publication history and sources. Most also link to a free study guide.</p></section>');
+      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p>' + searchNote + '</section>');
+    body = body.replace(/\s*<section class="classic-intro">[\s\S]*?<\/section>/, '');
     body = body.replace(/<section class="section-title">[\s\S]*?<\/section>\s*/, '');
     body = body.replace(/<section class="classic-periods"([^>]*)>([\s\S]*?)<\/section>/, (section, attributes, content) => {
       const entries = [...content.matchAll(/<a class="classic-period" href="([^"]+)">([\s\S]*?)<\/a>/g)].map(match => {

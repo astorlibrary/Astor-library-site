@@ -6590,6 +6590,201 @@ main[data-hub="classic"] .hub-links li {
   font: 400 18px/1.6 var(--serif);
 }
 
+/* The classic literature page is a guide to the catalogue, and was one
+   narrow column down the left of the page. It is now set as the other
+   reference pages are: the title large opposite its account, then each
+   section's heading in the margin with its matter beside it, the nine
+   collections in two columns. */
+main[data-hub="classic"] {
+  max-width: 1280px;
+  padding: 36px 40px 96px;
+}
+
+main[data-hub="classic"] .hub-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  padding: 18px 0 0;
+  border-bottom: 0;
+}
+
+html body main[data-hub="classic"] .hub-intro h1 {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+  text-wrap: balance;
+}
+
+main[data-hub="classic"] .hub-intro .deck {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 0.5em 0 0;
+  font-size: 19.5px;
+  line-height: 1.6;
+}
+
+/* How to search the books continues the deck, in the same column, and the
+   introduction's rule falls beneath it. */
+main[data-hub="classic"] .hub-intro {
+  grid-template-rows: auto auto 1fr;
+  row-gap: 0;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+html body main[data-hub="classic"] .hub-intro h1 {
+  grid-row: 1 / span 3;
+}
+
+main[data-hub="classic"] .hub-intro .classic-search-note {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 16px 0 0;
+  color: var(--h-ink-soft);
+  font: 400 18px/1.65 var(--h-serif);
+}
+
+main[data-hub="classic"] .hub-intro .classic-search-note a {
+  color: var(--h-rubric);
+  text-underline-offset: 3px;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(32px, 4vw, 64px);
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 36px 0 40px;
+  border-top: 1px solid var(--h-rule);
+}
+
+main[data-hub="classic"] .classic-periods {
+  border-top: 0 !important;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) > h2 {
+  grid-column: 1;
+  grid-row: 1 / span 9;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) > :not(h2) {
+  grid-column: 2;
+  max-width: 40em;
+}
+
+main[data-hub="classic"] .hub-section.classic-periods > .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(32px, 4vw, 56px);
+  max-width: none;
+  margin: 0;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry {
+  display: block;
+  margin: 0;
+  padding: 4px 0 26px;
+  border: 0;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry + .hub-entry:not(:nth-child(2)) {
+  padding-top: 22px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body main[data-hub="classic"] .classic-periods .hub-entry h3 {
+  margin: 0;
+  font: 400 26px/1.2 var(--h-serif) !important;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry h3 a {
+  color: var(--h-ink);
+  text-decoration: none;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry h3 a:hover,
+main[data-hub="classic"] .classic-periods .hub-entry h3 a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry p.hub-book-meta {
+  margin: 4px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry p:not(.hub-book-meta) {
+  margin: 8px 0 0;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.6 var(--h-serif);
+}
+
+@media (max-width: 900px) {
+  main[data-hub="classic"] {
+    padding: 24px 28px 80px;
+  }
+
+  main[data-hub="classic"] .hub-intro,
+  main[data-hub="classic"] .hub-section:not(.classic-intro) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="classic"] .hub-intro .deck,
+  main[data-hub="classic"] .hub-intro .classic-search-note,
+  main[data-hub="classic"] .hub-section:not(.classic-intro) > :not(h2) {
+    grid-column: 1;
+  }
+
+  html body main[data-hub="classic"] .hub-intro h1 {
+    grid-row: auto;
+  }
+
+  main[data-hub="classic"] .hub-intro .deck {
+    margin-top: 20px;
+  }
+
+  main[data-hub="classic"] .hub-section:not(.classic-intro) > h2 {
+    grid-row: auto;
+    position: static;
+    margin-bottom: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  main[data-hub="classic"] {
+    padding: 20px 16px 72px;
+  }
+
+  html body main[data-hub="classic"] .hub-intro h1 {
+    font-size: 46px !important;
+  }
+
+  main[data-hub="classic"] .hub-section.classic-periods > .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="classic"] .classic-periods .hub-entry:nth-child(2) {
+    padding-top: 22px;
+    border-top: 1px solid var(--h-rule);
+  }
+}
+
 /* The annotated passage on a phone: at 24px a line held about 28 characters,
    so nearly every line of verse broke and stranded its last word. */
 @media (max-width: 560px) {
