@@ -33,7 +33,7 @@ const sections = calendar.themes.map((theme, i) => {
     .replace(/(src|srcset)="\/assets\//g, '$1="' + up + 'assets/')
     .replace(/, \/assets\//g, ', ' + up + 'assets/')
     // One page holds sixteen of these, so each keeps its own heading id.
-    .replace(/home-season-title/g, 'home-season-title-' + theme.slug);
+    .replace(/(id|aria-labelledby)="home-season-title"/g, '$1="home-season-title-' + theme.slug + '"');
   const kind = theme.season ? 'Collection: ' + theme.season : 'Calendar feature';
   const priority = theme.priority ? '; priority ' + theme.priority : '';
   return '<div class="preview-entry" id="' + theme.slug + '"><p class="preview-label"><span>' + (i + 1) + ' of ' + calendar.themes.length +
