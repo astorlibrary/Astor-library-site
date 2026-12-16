@@ -1,4 +1,4 @@
-// My library: everything this browser has remembered, and the controls to
+// My Library: everything this browser has remembered, and the controls to
 // export or forget it.
 //
 // There is no account behind this page. If it is empty, that is because this

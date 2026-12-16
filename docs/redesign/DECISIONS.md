@@ -662,6 +662,11 @@ its heading, where it used to print small grey type in a dashed box. The same
 holds wherever a list is empty: a search in the glossary or the quotations
 with no match, a tool whose data did not load, and the offline page.
 
+The page is called My Library in the masthead and the footer, but the page's
+own title, its breadcrumb, the Save button on every guide and the links at
+the foot of the revision pages said "My library". It is now My Library
+everywhere a reader sees it.
+
 ## The offline page
 
 It listed what the device had kept by bare address ("/books/macbeth/",

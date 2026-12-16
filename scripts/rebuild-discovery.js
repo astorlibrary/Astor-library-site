@@ -1107,7 +1107,7 @@ const siteIndexHtml = '<!doctype html><html lang="en"><head>' +
     ['/explore/techniques/', 'Literary terms', 'Literary terms, with examples'],
     ['/explore/map/', 'Map of settings', 'Where the books are set'],
     ['/explore/compare/', 'Compare two texts', 'Shared themes and techniques side by side'],
-    ['/my-library/', 'My library', 'Saved books, reading progress, scores and kept quotations']
+    ['/my-library/', 'My Library', 'Saved books, reading progress, scores and kept quotations']
   ].map(tool => '<a href="' + tool[0] + '"><span>' + tool[1] + '</span><small>' + tool[2] + '</small></a>').join('') + '</div></section>' +
   '<section class="index-group" id="seasons"><h2><a href="/seasons/">The seasonal library</a></h2><div class="index-links">' + seasons.map(season => '<a href="' + season.href + '"><span>' + escapeHtml(season.title) + '</span><small>Books and reading · open all year</small></a>').join('') + '</div></section>' +
   '<section class="index-group" id="passages"><h2><a href="/passage-room/">Close readings</a></h2><div class="index-links">' + passageLinks + '</div></section>' +

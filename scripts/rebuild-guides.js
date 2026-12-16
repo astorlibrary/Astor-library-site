@@ -714,7 +714,7 @@ function guideIndex(book, bookInfo) {
     <h2 id="guide-contents-title">Contents</h2>
     ${contents}
   </section>
-  <p class="guide-links"><a class="guide-link-main" href="/play/?book=${escapeHtml(book.slug)}">Revise ${escapeHtml(shortTitle(book))}</a><a href="${escapeHtml(book.href)}#buy">The Astor edition in print</a><button class="guide-save" type="button" data-guide-save hidden>Save to My library</button></p>
+  <p class="guide-links"><a class="guide-link-main" href="/play/?book=${escapeHtml(book.slug)}">Revise ${escapeHtml(shortTitle(book))}</a><a href="${escapeHtml(book.href)}#buy">The Astor edition in print</a><button class="guide-save" type="button" data-guide-save hidden>Save to My Library</button></p>
   ${sourceNote(book)}
 </main>`;
   return shell({

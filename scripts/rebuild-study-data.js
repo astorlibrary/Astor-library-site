@@ -362,7 +362,7 @@ for (const tool of [
   ['Tool', 'Quotations across the library', '/explore/quotations/', 'Every key line, by book, theme and technique', 'quotations quotes explorer filter'],
   ['Tool', 'Today’s five questions', '/today/', 'Five questions a day on books, plays and poems', 'daily puzzle today quiz five questions'],
   ['Tool', 'Study Editions', '/study/', 'Printed books with the text and study material together', 'study editions printed print'],
-  ['Tool', 'My library', '/my-library/', 'Saved books, reading progress, scores and kept quotations', 'my library saved progress commonplace'],
+  ['Tool', 'My Library', '/my-library/', 'Saved books, reading progress, scores and kept quotations', 'my library saved progress commonplace'],
   ['Tool', 'Literary terms', '/explore/techniques/', 'What each term means, with a line from a book using it', 'technique glossary terms devices'],
   ['Tool', 'Literature timeline', '/explore/timeline/', 'Every book in order, with its dates', 'timeline history dates'],
   ['Tool', 'Character maps', '/explore/characters/', 'Who is linked to whom in each book', 'characters relationships map diagram'],

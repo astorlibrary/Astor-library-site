@@ -205,7 +205,7 @@ function buildPages() {
     mount: `  <div class="rv-hub" id="rv-hub"><p class="rv-loading">Finding your book…</p></div>`,
     fallback: 'The quizzes need JavaScript. The key quotations are in each <a href="/guides/">study guide</a>.',
     tail: '',
-    links: [{ href: '/today/', label: 'Today' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/today/', label: 'Today' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- one page per game ---
@@ -250,7 +250,7 @@ function buildPages() {
     mount: '  <div class="rv-quiz" id="astor-flashcards"></div>',
     fallback: 'The flashcards need JavaScript. The same quotations are on each book page.',
     tail: OTHER_ACTIVITIES,
-    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- today ---
@@ -404,18 +404,18 @@ function buildPages() {
     module: 'offline.mjs',
     mount: '  <div id="astor-offline-list"><p class="astor-inline-note">Checking what is saved\u2026</p></div>',
     fallback: 'This page lists what your browser has kept, which needs JavaScript.',
-    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- my library ---
   written.push(page({
     dir: 'my-library',
-    title: 'My library | Astor Library',
+    title: 'My Library | Astor Library',
     description: 'Your saved books, recent pages, reading progress, scores and kept quotations, all in your browser.',
-    kicker: 'My library',
+    kicker: 'My Library',
     heading: 'What you have been reading.',
     deck: 'Your saved books, reading progress, scores and kept quotations, all stored in this browser.',
-    breadcrumb: '<a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">My library</span>',
+    breadcrumb: '<a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">My Library</span>',
     module: 'my-library.mjs',
     mount: `  <section class="astor-dash-grid" id="astor-dash" aria-label="Your reading at a glance"></section>
   <section class="section-title" id="saved"><p class="kicker">Saved</p><h2>Books you have kept.</h2><p>Saved with the button on any study guide.</p></section>

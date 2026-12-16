@@ -42,17 +42,17 @@ function setUpSave(root, book, live) {
   const paint = () => {
     const saved = isSaved(book.href);
     button.setAttribute('aria-pressed', String(saved));
-    button.textContent = saved ? 'Saved to My library' : 'Save to My library';
+    button.textContent = saved ? 'Saved to My Library' : 'Save to My Library';
   };
   paint();
   button.addEventListener('click', () => {
     const saved = toggleSaved({ href: book.href, title: book.title, slug: book.slug, kind: 'book' });
     paint();
-    announce(live, saved ? book.title + ' saved to My library.' : book.title + ' removed from My library.');
+    announce(live, saved ? book.title + ' saved to My Library.' : book.title + ' removed from My Library.');
   });
 }
 
-// "Read" ticks on What happens. They feed My library's progress list.
+// "Read" ticks on What happens. They feed My Library's progress list.
 function setUpProgress(root, book, live) {
   if (!isRemembering()) return;
   for (const stage of root.querySelectorAll('.guide-stage[data-stage]')) {
