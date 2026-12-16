@@ -58,7 +58,9 @@ function setUpProgress(root, book, live) {
   for (const stage of root.querySelectorAll('.guide-stage[data-stage]')) {
     const id = stage.dataset.stage;
     const label = stage.querySelector('h2')?.firstChild?.textContent?.trim() || 'this part';
-    const button = el('button', { class: 'guide-read', type: 'button', 'aria-label': 'Mark ' + label + ' as read' });
+    // The name begins with the words on the button, so that someone using
+    // voice control can say what they see; aria-pressed carries the state.
+    const button = el('button', { class: 'guide-read', type: 'button', 'aria-label': 'Mark as read: ' + label });
     const paint = () => {
       const done = bookProgress(book.slug).stages.includes(id);
       button.setAttribute('aria-pressed', String(done));
