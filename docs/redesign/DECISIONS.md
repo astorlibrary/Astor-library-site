@@ -14,8 +14,8 @@ matter and every link to buy; a more deliberate homepage opening; book pages
 recomposed as a printed publisher's catalogue presents one edition; and more
 difference between kinds of page. The sections below are updated in place;
 the new ones are *The type's three voices*, *Book pages*, *Collection pages*,
-*The indexes* and *Search*, and *The study guides* gains *A guide's opening
-page*.
+*The indexes*, *Search* and *The reference tools*, and *The study guides*
+gains *A guide's opening page*.
 
 ## What the books themselves say
 
@@ -299,6 +299,36 @@ do not stretch the row (the book's page lists them all). The title and
 field do not move when results appear: the search runs as you type, and a
 field that jumped at the first letter would move out from under the cursor.
 On a phone the names sit above their results in one column.
+
+## The reference tools
+
+The tools under Explore shared one opening and one form: a single list
+across the full width, in small type. Each is now set as the printed
+reference work it is.
+
+- **Literary terms** is a glossary. The alphabet runs across the page as a
+  thumb index between a rule and a double rule. Each letter stands large in
+  burgundy in the margin and stays in view while its terms run beside it at
+  a reading measure. To make that possible the script now groups each
+  letter's terms in a section labelled by its letter; the letters keep
+  their ids, so the alphabet's links are unchanged.
+- **The timeline** is a chronology. Each century takes the margin and
+  stays in view. The year is in burgundy old-style figures, then the book,
+  with its writer and form in italic on one line with the button that opens
+  its own dates. The view of every date shares the layout. The book named
+  in each date's line is now underlined as well as coloured, because in
+  dark mode the colour alone was too close to the words beside it.
+- **Every quotation** is set as a guide sets its key quotations: the line
+  large with its source in italic beneath, and the note on it (where it
+  comes, what it does, its themes and techniques, the link to the guide,
+  Keep) in the margin beside it. The script wraps each card's line and note
+  in their own groups. The note still follows the line in the reading
+  order.
+- **Themes across the library** takes the glossary's type. Each theme's
+  books, a run of titles, are set in italic, as titles are.
+- In all four the search is a ruled line with its label in italic. The
+  character maps, the map of settings and the side-by-side comparison
+  already had forms of their own and are unchanged.
 
 ## Astor Pro
 
