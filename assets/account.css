@@ -158,7 +158,7 @@
 .account-submit:disabled { cursor: wait; opacity: .65; }
 .account-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .account-actions-spaced { margin-top: 24px; }
-.account-help { margin-top: 18px; font: 13px/1.5 var(--account-sans); }
+.account-help { margin-top: 18px; font: 16.5px/1.5 var(--account-sans); }
 .account-help a { color: var(--wine-text,var(--account-wine)); font-weight: 750; }
 
 .account-turnstile {
@@ -177,11 +177,14 @@
   border-left: 4px solid var(--navy-rule,var(--account-navy));
   background: color-mix(in srgb,#e8eef3 var(--tint-amount,100%),var(--tint-ground,#e8eef3));
   color: var(--account-ink);
-  font: 13px/1.5 var(--account-sans);
+  font: 16px/1.5 var(--account-sans);
 }
 
 .account-status[data-kind="error"] { border-color: var(--red-text,#a12632); background: color-mix(in srgb,#f7e7e6 var(--tint-amount,100%),var(--tint-ground,#f7e7e6)); }
 .account-status[data-kind="success"] { border-color: var(--green-text,#34614c); background: color-mix(in srgb,#e7f1eb var(--tint-amount,100%),var(--tint-ground,#e7f1eb)); }
+/* The message after a request is in full ink, not the muted ink of the
+   form's other paragraphs, so it stays legible on its tinted ground in dark. */
+.account-form > p.account-status { color: var(--account-ink); }
 .account-status:focus { outline: 3px solid var(--wine-text,var(--account-wine)); outline-offset: 2px; }
 .account-loading { min-height: 210px; display: grid; place-items: center; font: 700 14px/1.5 var(--account-sans); }
 

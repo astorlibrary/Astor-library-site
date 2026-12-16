@@ -984,7 +984,8 @@ main:has(> #astor-dash) .section-title p:not(.kicker) {
 
 .astor-inline-note {
   font-family: var(--astor-sans);
-  font-size: 13px;
+  font-style: italic;
+  font-size: 16px;
   line-height: 1.6;
   color: var(--text-muted,#5a514c);
   margin: 12px 0 0;
@@ -3682,7 +3683,7 @@ html[data-theme] #rv-title.rv-start:not(:has(.rv-start-cover)) { min-height: 176
 .rx-hub-more .rx-hub-group li { border-top: 1px solid var(--rx-line); border-bottom: 0; }
 .rx-hub-more .rx-hub-row, .rx-hub-library .rx-hub-row { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 2px; gap: 1px 14px; }
 .rx-hub-more .rx-hub-name, .rx-hub-library .rx-hub-name { font-size: 18px; }
-.rx-hub-more .rx-hub-note, .rx-hub-library .rx-hub-note { grid-column: 1; grid-row: 2; font: 400 14px/1.4 var(--astor-sans, system-ui, sans-serif); color: var(--rx-muted); }
+.rx-hub-more .rx-hub-note, .rx-hub-library .rx-hub-note { grid-column: 1; grid-row: 2; font: italic 400 16px/1.4 var(--astor-sans, system-ui, sans-serif); color: var(--rx-muted); }
 .rx-hub-more .rx-hub-status, .rx-hub-library .rx-hub-status { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
 .rx-hub-progress { margin-top: 18px; font-size: 16px; }
 .rx-hub-library { margin-top: 40px; }

@@ -340,10 +340,13 @@ reference work it is.
   lowercase them, which also lowercased the names in them ("pooter's
   self-portrait"); it now quotes each heading as the guide writes it and
   counts in words.
-- **The map of settings** keeps its form. Its place names are in roman
+- **The map of settings** and **the character maps** keep their forms.
+  Their hints under the map ("Tap a marker…") are in italic at reading
+  size rather than 13px. On the map of settings the place names are in roman
   rather than bold, and each book's count of places now sits at the right,
   beside the sign that opens it, so the counts read down one column instead
-  of floating in the middle of each row. The character maps are unchanged.
+  of floating in the middle of each row. The names inside the character
+  maps' drawings stay bold at 13px, so they hold their own against the lines.
 
 ## Astor Pro
 
@@ -534,7 +537,10 @@ button. The markup, the scripts, the security check, the sign-in and
 registration requests and the session handling are untouched. On a phone the
 form comes first and the note on what needs an account follows it. The
 signed-in view in the screenshots is a preview made by unhiding it, because
-no session exists outside the Worker.
+no session exists outside the Worker. "Forgot your password?" and the
+message the form shows after a request were still at 13px; they are now at
+reading size, and the links in the account help and the privacy notice are
+roman rather than bold.
 
 ## The missing-page and retired-page pages
 
