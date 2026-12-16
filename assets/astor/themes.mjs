@@ -124,7 +124,7 @@ function entry(theme, open) {
       block.append(el('blockquote', { class: 'astor-game-quote' }, [el('p', { text: quotation.text })]));
       block.append(el('p', {
         class: 'astor-quote-attribution',
-        text: (quotation.speaker ? quotation.speaker + ' · ' : '') + book.title + ' ' + quotation.reference
+        text: (quotation.speaker ? quotation.speaker + ' · ' : '') + book.title + (quotation.reference ? ', ' + quotation.reference : '')
       }));
     }
     grid.append(block);

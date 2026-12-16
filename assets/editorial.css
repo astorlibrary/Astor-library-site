@@ -9125,6 +9125,75 @@ main:has(#astor-theme-list) #astor-theme-query:focus-visible {
   }
 }
 
+/* --- An opened theme or literary term -----------------------------------------
+   Each book's note is an entry, not a card: a hairline above it rather than a
+   burgundy bar, its title in ink, underlined only when pointed at, the account
+   at reading size, the quotation under the thin rubric rule a quotation has in
+   the revision rounds, and its source in italic. Three notes to a row at most,
+   so the account keeps a reading measure. */
+#astor-theme-list .astor-term-body {
+  padding: 0 0 26px;
+}
+
+html body .astor-term-body .astor-note-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 10px 44px;
+}
+
+html body .astor-term-body .astor-note {
+  padding-top: 18px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body .astor-term-body .astor-note-title {
+  margin: 0 0 6px;
+  font: 400 23px/1.2 var(--h-serif) !important;
+  letter-spacing: 0 !important;
+}
+
+html body .astor-term-body .astor-note-title a {
+  color: var(--h-ink);
+  text-decoration: none;
+}
+
+html body .astor-term-body .astor-note-title a:hover,
+html body .astor-term-body .astor-note-title a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+html body .astor-term-body .astor-note p {
+  margin: 0 0 12px;
+  color: var(--h-ink-soft);
+  font: 400 17.5px/1.55 var(--h-serif);
+}
+
+html body .astor-term-body .astor-note p.astor-quote-attribution {
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.45 var(--h-serif);
+}
+
+html body .astor-term-body .astor-note .astor-note-aside {
+  padding-left: 14px;
+  border-left: 1px solid var(--h-rule-strong);
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+
+html body .astor-term-body .astor-game-quote {
+  margin: 16px 0 8px;
+  padding: 2px 0 2px 16px;
+  border-left: 2px solid var(--h-rubric);
+}
+
+html body .astor-term-body .astor-game-quote p {
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 19px/1.45 var(--h-serif);
+}
+
 #astor-theme-search label {
   color: var(--h-ink-muted);
   font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;

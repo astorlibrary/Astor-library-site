@@ -410,6 +410,14 @@ reference work it is.
   lowercase them, which also lowercased the names in them ("pooter's
   self-portrait"); it now quotes each heading as the guide writes it and
   counts in words.
+- **An opened theme or literary term** shows each book's note. The notes
+  were cards with a burgundy bar along the top, four to a row on the themes
+  page, with their accounts in small type and their quotations under a thick
+  burgundy bar. They are now entries under a hairline, at most three to a
+  row, with the account at reading size, the title in ink and the quotation
+  under the thin rule a quotation has in the revision rounds. The source now
+  reads "The Picture of Dorian Gray, Chapter X" with a comma, where the title
+  used to run straight into the place.
 - **The map of settings** and **the character maps** keep their forms.
   Their hints under the map ("Tap a marker…") are in italic at reading
   size rather than 13px. On the map of settings the place names are in roman
