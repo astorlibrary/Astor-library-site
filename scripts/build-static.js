@@ -1010,7 +1010,9 @@ function addContextImageShelf(html, source) {
   const section = '<section class="' + sectionClass + '" aria-labelledby="context-image-shelf-title">' +
     '<header><p class="kicker">' + escapeHtml(label) + '</p><h2 id="context-image-shelf-title">' + escapeHtml(heading) + '</h2></header>' +
     '<div>' + cards + '</div></section>';
-  const beforeEndNavigation = html.replace(/(<nav class="book-end-nav\b)/i, section + '$1');
+  // The shelf comes before the page's last way on (the next book, the next
+  // passage), so a page still ends with where to go next.
+  const beforeEndNavigation = html.replace(/(<nav class="(?:book|passage)-end-nav\b)/i, section + '$1');
   return beforeEndNavigation === html ? html.replace('</main>', section + '</main>') : beforeEndNavigation;
 }
 

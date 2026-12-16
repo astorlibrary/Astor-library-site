@@ -608,6 +608,16 @@ The words of the passages and their notes are unchanged. "Passage Room" was
 the section's old name; the breadcrumbs and links now say "Close readings",
 matching the masthead, and the address stays `/passage-room/`.
 
+The index of close readings ended in a burgundy panel, the last on the site,
+holding a note on how the passages are chosen. Burgundy is kept for buying
+and the main action on a page, so the note now closes the page on paper, in
+the rooms' own columns: its heading beside, the note and three ways on in the
+wider column. On each close reading the short shelf of the editions it comes
+from had a heading of 60px, twice the size of the page's other closing
+headings, and stood after the link to the next passage. It now has the same
+32px heading and column as those sections, and comes before the links, so a
+reading still ends with where to go next.
+
 ## Revision
 
 Each book's revision pages used to be dressed in the colours and motifs of
