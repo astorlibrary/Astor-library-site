@@ -437,6 +437,18 @@ Gamma workspace keeps view counts, but they count views of the Gamma
 documents, not readers of the exported slides on the site, so they are not
 recorded here as a measure of popularity.
 
+Two sentences outlived the guides. The classic-literature page listed, as
+its last way to browse, "to Shakespeare, Victorian novels, poetry and drama
+(a free account opens each one after its first three slides)": the link to
+the guides had gone, but the sentence had stayed. The account confirmation
+page still said "Your resource will reopen after confirmation. The first
+three slides remain available as a public preview at any time." The first
+is removed. The second now says what the confirmation does, as read from
+`assets/account.js` and the Worker: the reader is signed in and taken back
+to the page they signed up from, or to their account. Nothing in the
+account scripts changed. `check-site.js` now fails on that wording as well
+as on the guides' names and addresses.
+
 ## The Seasonal Library
 
 **The index as an almanac.** The directory opens with a year chart: one row

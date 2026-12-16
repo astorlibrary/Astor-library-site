@@ -1215,7 +1215,10 @@ if (fs.existsSync(distDir)) {
       }
       if (/href=["']\/teach(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired Teaching Room route');
       if (/href=["'](?:https?:\/\/astorlibrary\.com)?\/(?:resources|presentations)(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired slide guide');
-      if (/\bslide[- ]guides?\b|\billustrated guides?\b|\bfree resources\b/i.test(html.replace(/<script\b[\s\S]*?<\/script>/gi, ''))) failures.push('dist/' + fileName + ' still names the retired slide guides');
+      // The guides' own wording outlived them in two places: "a free account
+      // opens each one after its first three slides" and "Your resource will
+      // reopen after confirmation".
+      if (/\bslide[- ]guides?\b|\billustrated guides?\b|\bfree resources\b|\bthree slides\b|\bpublic preview\b|\byour resource\b/i.test(html.replace(/<script\b[\s\S]*?<\/script>/gi, ''))) failures.push('dist/' + fileName + ' still names the retired slide guides');
       if (/\bTeaching Rooms?\b/i.test(html)) failures.push('dist/' + fileName + ' still contains retired Teaching Room branding');
       if (html.includes('/assets/teaching.css')) failures.push('dist/' + fileName + ' still loads the retired Teaching Room stylesheet');
 

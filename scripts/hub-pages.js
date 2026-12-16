@@ -331,8 +331,7 @@ function classicPage(html, discovery) {
       '<li><a href="/library/">All books</a>, searchable by title, writer, period or subject</li>' +
       '<li><a href="/reading-routes/">Reading lists</a> that group books from different periods around a question</li>' +
       '<li><a href="/subjects/">Subject guides</a> to forms such as tragedy, comedy and Gothic fiction</li>' +
-      '<li><a href="/guides/">Study guides</a> to each book, free to read</li>' +
-      '<li> to Shakespeare, Victorian novels, poetry and drama (a free account opens each one after its first three slides)</li></ul></section>');
+      '<li><a href="/guides/">Study guides</a> to each book, free to read</li></ul></section>');
     body = stripHeadingStops(stripLabels(body));
     return open.replace('<main', '<main data-hub="classic"') + body + close;
   });
