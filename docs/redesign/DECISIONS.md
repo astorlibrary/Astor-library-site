@@ -387,7 +387,10 @@ reference work it is.
   with its writer and form in italic on one line with the button that opens
   its own dates. The view of every date shares the layout. The book named
   in each date's line is now underlined as well as coloured, because in
-  dark mode the colour alone was too close to the words beside it.
+  dark mode the colour alone was too close to the words beside it. A
+  book's opened dates keep a date before Christ ("1184 BC") on one line,
+  where its column used to break it in two, and on a phone they run back
+  under the year across the whole column instead of three indents deep.
 - **Every quotation** is set as a guide sets its key quotations: the line
   large with its source in italic beneath, and the note on it (where it
   comes, what it does, its themes and techniques, the link to the guide,
