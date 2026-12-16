@@ -607,6 +607,15 @@ line after an answer ("It's *Dracula*.") is set at reading size. A quotation's
 source reads "Dracula, Chapter XIV" with a comma, where the title used to run
 straight into the place.
 
+The question card and the back of a flashcard had a thick burgundy or green
+bar along the top, and the bar naming the book being revised one down its
+left side. The card is now ruled in ink above, as the reference pages are,
+and the bar is a plain hairline box; the context sprint's event takes the
+same thin rule as a quotation in the other rounds. The quiet controls under a
+question ("50:50", "First letters", "Skip", "Show the next one") and the
+story-order tally were the last bold sans on the site; they are in roman at
+the size of the other controls.
+
 ## My Library
 
 Restyled only. The five figures (saved books, sections read, quotations kept,

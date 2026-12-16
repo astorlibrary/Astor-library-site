@@ -266,7 +266,7 @@ html body :is(
 html body :is(
   .passage-next nav a, .passage-end-nav a, .astor-qx-links a, .astor-qx-keep,
   .astor-tl-view, .astor-tl-toggle, .account-danger-button,
-  .rx-keep, .rx-more > summary, .rx-links a
+  .rx-keep, .rx-more > summary, .rx-links a, .rx-button.is-quiet
 ) {
   text-transform: none !important;
   font-variant-caps: normal !important;
@@ -295,6 +295,24 @@ html body :is(.rx-flip-state, .rx-where, .rx-flip-where, .rx-box-label, .rx-flip
 html body :is(.rx-flip-state, .rx-where, .rx-flip-where, .rx-flip-prompt) { font-size: 17px !important; line-height: 1.35 !important; }
 html body .rx-box-label { font-size: 15.5px !important; }
 html body .rx-kbd { font-weight: 400 !important; font-size: 13px !important; }
+html body .rx-story-tally { font: 400 16px/1 var(--h-serif) !important; letter-spacing: 0 !important; }
+
+/* Revision's question card, the back of a flashcard and the bar naming the
+   book being revised, without the thick coloured bars along their top and
+   left edges: the card is ruled in ink above, as the reference pages are,
+   and the bar is a plain hairline box. */
+html body :is(.rx-card, .rx-flip-face.is-back) {
+  border-top: 1px solid var(--h-ink);
+}
+
+html body .rx-bar {
+  border-left: 1px solid var(--rx-line, var(--h-rule));
+}
+
+/* The context sprint's event is ruled as a quotation is in the other rounds. */
+html body .rx-event {
+  border-left-width: 2px;
+}
 html body .astor-place-link { font-size: 15.5px !important; }
 
 html body .astor-qx-source {
