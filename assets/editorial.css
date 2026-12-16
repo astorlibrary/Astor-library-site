@@ -356,9 +356,11 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   margin: 18px 0 0;
 }
 
+/* Wide enough for the longest single word a label holds ("Supernumerary",
+   "superintendent"), so no label runs into its summary. */
 .guide-scenes > div {
   display: grid;
-  grid-template-columns: 5.5rem minmax(0, 1fr);
+  grid-template-columns: 7rem minmax(0, 1fr);
   gap: 16px;
   padding: 7px 0;
   border-top: 1px solid var(--line, rgba(31, 27, 24, 0.08));
@@ -1336,10 +1338,16 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
     font-size: 21px;
   }
 
-  .guide-scenes > div,
   .guide-dates dl > div {
     grid-template-columns: 4.2rem minmax(0, 1fr);
     gap: 12px;
+  }
+
+  /* A phone has no room for a label column ("Act I, the confidence"), so the
+     label sits above its summary. */
+  .guide-scenes > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
   }
 
   .guide-pager a {
@@ -2034,6 +2042,32 @@ main.book-page .book-study {
   gap: 0 32px;
   list-style: none;
   border-top: 1px solid var(--line, var(--ed-rule));
+}
+
+/* As on the home page, a heading shares its words evenly across its lines
+   instead of leaving one word on the last, and a paragraph avoids ending on a
+   single short word. Only the style of wrapping changes, so text set not to
+   wrap still does not. The Halloween page keeps its own setting. */
+main:not(.theme-halloween) :is(h1, h2, h3) {
+  text-wrap-style: balance;
+}
+
+main:not(.theme-halloween) p {
+  text-wrap-style: pretty;
+}
+
+/* A close reading's note number is a small round box, and a line may break
+   before a box even where no space divides it from the word it marks. The
+   word and its number are tied so the number never starts a line alone. */
+.passage-tie {
+  white-space: nowrap;
+}
+
+/* Straight after the buy list, the last format's rule already divides the
+   two, so the study list does not draw a second one beneath it. */
+main.book-page .book-formats + .book-study {
+  margin-top: 0;
+  border-top: 0;
 }
 
 main.book-page .book-study li {

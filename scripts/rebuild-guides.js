@@ -538,6 +538,20 @@ function withTitles(text) {
   return escapeHtml(text).replace(/\*([^*]+)\*/g, '<cite>$1</cite>');
 }
 
+// A preface, a letter or a lecture is described rather than named, so it is
+// set in roman with only the book it names in italic, as in “Introduction to
+// the Arden edition of *The Tempest*”, and an essay printed as a preface is
+// that preface, not something in it. A named work is italic throughout.
+function criticSource(view) {
+  const described = /\*|^(?:Introduction|Preface|Afterword|Letter|Lecture|Notes) (?:to|on)\b/.test(view.work);
+  const year = escapeHtml(view.year);
+  let work = described ? withTitles(view.work) : '<cite>' + escapeHtml(view.work) + '</cite>';
+  // A publisher in brackets shares them with the year: “(Feminist Press, 1973)”.
+  work = described && /\)$/.test(view.work) ? work.replace(/\)$/, ', ' + year + ')') : work + ' (' + year + ')';
+  if (!view.essay) return work;
+  return '‘' + withTitles(view.essay) + '’, ' + (described ? work.charAt(0).toLowerCase() + work.slice(1) : 'in ' + work);
+}
+
 function context(book) {
   const parts = [];
   const timeline = (book.timeline || []).slice().sort((a, b) => a.year - b.year);
@@ -556,7 +570,7 @@ function context(book) {
     parts.push('<section class="guide-criticism" aria-labelledby="guide-criticism-title"><h2 id="guide-criticism-title">Critics</h2>' +
       book.criticalViews.map(view =>
         '<div class="guide-critic"><h3>' + escapeHtml(view.critic) + '</h3>' +
-        '<p class="guide-critic-work">' + (view.essay ? '“' + escapeHtml(view.essay.replace(/“/g, '‘').replace(/”/g, '’')) + '”, in ' : '') + '<cite>' + escapeHtml(view.work) + '</cite> (' + escapeHtml(view.year) + ')</p>' +
+        '<p class="guide-critic-work">' + criticSource(view) + '</p>' +
         '<p>' + withTitles(view.summary) + '</p></div>'
       ).join('') +
       '<p class="guide-small">The summaries are our own. Short quotations are from the works named or from the ' + (['play', 'poem'].includes(book.form) ? book.form : 'book') + '.</p>' +

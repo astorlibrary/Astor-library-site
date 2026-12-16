@@ -1461,7 +1461,7 @@ const PROSE_TITLES = [
   'The Troublesome Reign of King John', 'More Ghost Stories of an Antiquary', 'A Key to Uncle Tom’s Cabin', 'The Authoress of the Odyssey',
   'Scrooge; or, Marley’s Ghost', 'Blackwood’s Magazine', 'Beeton’s Christmas Annual', 'Quarterly Review', 'Otechestvennye zapiski', 'Epokha',
   'The Strand Magazine', 'Strand Magazine', 'Sibylline Leaves', 'Poems of Coleridge', 'The Sketch Book of Geoffrey Crayon, Gent.',
-  'The Insulted and Injured',
+  'The Insulted and Injured', 'Rights of Man',
   // Titles first gathered from the timeline labels.
   'The Passionate Pilgrim', 'Palladis Tamia', 'Orlando Furioso', 'Hecatommithi', 'Promos and Cassandra',
   'Astrophil and Stella', 'Through the Looking-Glass', 'The Marriage of Heaven and Hell', 'Le Morte d’Arthur',
@@ -1571,7 +1571,7 @@ const TITLE_PHRASES = [
   'William Harrison Ainsworth’s {Guy Fawkes}', 'Eliot called {The Moonstone} the first', '{The Moonstone} distributes its evidence',
   'still call {Titus Andronicus} the best', 'rewrote it as {Titus Andronicus, or The Rape of Lavinia}',
   '{Julius Caesar} extends the Shakespeare selection', 'close to {Romeo and Juliet}; no document',
-  'Published the same year as {Jekyll and Hyde}', 'Tourist: {Dracula} and the Anxiety', '{King Lear} exists in two versions',
+  'The same year as {Jekyll and Hyde}', 'Tourist: {Dracula} and the Anxiety', '{King Lear} exists in two versions',
   'In {Venus and Adonis} the goddess', 'In {Venus and Adonis}, the goddess', 'witness his {Venus and Adonis} and his {Lucrece}',
   'keep {Venus and Adonis} under his pillow', 'opens the path to {Richard III}', 'Geneva summer as {Frankenstein}',
   'consults {Robinson Crusoe} in every crisis', 'recommends {Robinson Crusoe} as the whole', 'In {Wuthering Heights}, who owns the house',
@@ -1586,7 +1586,8 @@ const TITLE_PHRASES = [
   'as {The Whale} in London', '{The Empty House}, Blackwood’s first collection', '{Carmilla} begins in',
   'in {Blackwood’s}', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
   'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
-  'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw'
+  'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw',
+  'out of Gogol’s {Overcoat}'
 ];
 // Timeline labels whose titles none of the lists above can catch: the name
 // is also a character, a role or a common word, or the title is a rare one.

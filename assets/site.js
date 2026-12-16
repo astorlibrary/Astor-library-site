@@ -227,6 +227,15 @@
 
   const passageSpread = document.querySelector('.passage-spread');
 
+  // A marked phrase is named by its own words: every line of it, italic words
+  // included, without its note number or the passage's line numbers.
+  const markedPhrase = mark => {
+    const copy = mark.cloneNode(true);
+    copy.querySelectorAll('sup, .ln').forEach(node => node.remove());
+    copy.querySelectorAll('br').forEach(node => node.replaceWith(' '));
+    return copy.textContent.replace(/\s+/g, ' ').trim();
+  };
+
   // Verse in a close reading: each line becomes a block with a hanging indent,
   // so a line too long for a narrow screen turns over indented, as in a printed
   // edition, instead of looking like a new line. A marked phrase that runs over
@@ -274,6 +283,12 @@
   };
 
   if (passageSpread) {
+    // Named before the verse is set in lines, so that a phrase split at a line
+    // end still carries the whole phrase as its name: each part is copied with
+    // its attributes.
+    passageSpread.querySelectorAll('[data-passage-mark]').forEach(mark => {
+      mark.dataset.passagePhrase = markedPhrase(mark);
+    });
     passageSpread.querySelectorAll('.passage-text:not(.passage-prose)').forEach(text => {
       if (!text.closest('.paper-aphorism')) setVerseLines(text);
     });
@@ -307,6 +322,11 @@
       // reader hears the note on reaching the phrase. The number is shown,
       // not read, as the note follows.
       mark.setAttribute('role', 'button');
+      // A phrase set whole is named by its own words. One split at a line end
+      // shows only its first line here, so it takes the whole phrase as its name.
+      if (mark.dataset.passagePhrase && mark.dataset.passagePhrase !== markedPhrase(mark)) {
+        mark.setAttribute('aria-label', mark.dataset.passagePhrase);
+      }
       mark.querySelector('sup')?.setAttribute('aria-hidden', 'true');
       const note = notes.find(item => item.dataset.passageNote === mark.dataset.passageMark);
       if (note) {
