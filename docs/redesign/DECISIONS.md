@@ -326,9 +326,24 @@ reference work it is.
   order.
 - **Themes across the library** takes the glossary's type. Each theme's
   books, a run of titles, are set in italic, as titles are.
-- In all four the search is a ruled line with its label in italic. The
-  character maps, the map of settings and the side-by-side comparison
-  already had forms of their own and are unchanged.
+- In all four the search is a ruled line with its label in italic.
+- **Two books side by side** is set as the facing pages of a parallel
+  text. The two choosers stand over their columns with the swap between
+  them. The pair's title is centred between a rule and a double rule, with
+  *and* in italic. Each section is named in italic between two short rules,
+  and the themes both guides share are named in roman a step below. The two
+  books run either side of one centre rule; each column is headed by its
+  book's title (a link to its page) and author, and its facts are a ruled
+  list of terms. The boxes and the bordered list items are gone, and the
+  closing buttons are burgundy links. On a phone the columns stack with a
+  rule between them. The sentence naming the shared themes used to
+  lowercase them, which also lowercased the names in them ("pooter's
+  self-portrait"); it now quotes each heading as the guide writes it and
+  counts in words.
+- **The map of settings** keeps its form. Its place names are in roman
+  rather than bold, and each book's count of places now sits at the right,
+  beside the sign that opens it, so the counts read down one column instead
+  of floating in the middle of each row. The character maps are unchanged.
 
 ## Astor Pro
 
@@ -496,6 +511,13 @@ is ignored but left in their browser.
 
 The questions, scoring, streaks, flashcard scheduling and everything stored
 in the browser work exactly as before.
+
+The last labels in small bold sans (the flashcard's state, its source and the
+names of the boxes under it, "Why?" after an answer, and Keep this line) now
+follow the house's voices: labels in italic, controls in roman. The verdict
+line after an answer ("It's *Dracula*.") is set at reading size. A quotation's
+source reads "Dracula, Chapter XIV" with a comma, where the title used to run
+straight into the place.
 
 ## My Library
 
