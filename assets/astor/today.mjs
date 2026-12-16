@@ -102,7 +102,9 @@ function play(questions, day, round) {
     const feedback = el('div', { class: 'today-feedback', hidden: true });
     card.append(count, prompt, options, el('div', { class: 'today-hint-row' }, [hintButton, hintText]), feedback);
     mount.append(card);
-    prompt.focus({ preventScroll: true });
+    // At page load focus stays where the reader is, as in the other rounds;
+    // after Next it goes to the new question.
+    if (index > 0) prompt.focus({ preventScroll: true });
 
     function answer(position) {
       if (picks[index] !== undefined) return;
