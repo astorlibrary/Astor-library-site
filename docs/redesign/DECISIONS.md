@@ -485,6 +485,18 @@ the keyboard focus there, so the notes can be read in order with a thumb.
 Without JavaScript the index is a row of plain links and the buttons are not
 shown.
 
+**The small type.** The furniture around the notes was still in 13–15px,
+some of it bold: each quotation's line reference, speaker and Keep, the
+note on where the line comes, its themes, the ways about the page and their
+counts, the themes to filter by, the folded list of every line, Mark as
+read, the line each theme cites, the edition and Revise under the contents,
+and Previous and Next. It now takes the house's voices at reading size:
+references in burgundy roman (lining figures, which read as numbers where
+old-style figures made "1.1.12" look like capitals), speakers, notes and
+labels in italic, controls in roman. The themes to filter by lose their
+boxes and read as a line of links, the chosen one in burgundy; the folded
+list opens with a burgundy sign rather than the browser's triangle.
+
 **What did not change.** Every guide URL, the content, the structured data,
 Keep, Save and Mark as read, and the reading progress stored in the browser.
 One small fix: a kept quotation now keeps its line breaks, as " / ", where

@@ -8857,3 +8857,105 @@ html[data-theme="dark"] #astor-compare .astor-compare-onward { color: var(--h-ru
   font-style: italic;
   font-size: 15px;
 }
+
+/* --- A guide's chapter pages: the small type ----------------------------
+   The margin of each key quotation (its line reference, speaker and Keep),
+   the ways about the page, the themes to filter by, the folded list of
+   every line, the edition and Revise under the contents, and Previous and
+   Next were still in 13–15px, some of it bold. They take the house's voices
+   at reading size: references in burgundy old-style figures, speakers and
+   labels in italic, controls in roman. The themes to filter by lose their
+   boxes and read as a line of links, the chosen one in burgundy. */
+.guide-ref-place {
+  color: var(--h-rubric);
+  font: 500 17px/1.3 var(--h-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0;
+}
+.guide-ref-speaker {
+  font: italic 400 16.5px/1.35 var(--h-serif);
+}
+.guide-keep {
+  font: 400 16px/1.4 var(--h-serif);
+}
+.guide-jump a {
+  font: 400 17px/1.4 var(--h-serif);
+}
+.guide-jump-count {
+  font: italic 400 15.5px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+.guide-find-themes {
+  gap: 4px 22px;
+}
+.guide-find-themes a {
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 1px solid var(--h-rule-strong);
+  color: var(--h-ink);
+  font: 400 16.5px/1.35 var(--h-serif);
+}
+.guide-find-themes a:hover,
+.guide-find-themes a:focus-visible {
+  color: var(--h-rubric);
+  border-bottom-color: currentColor;
+}
+.guide-find-themes a[aria-current="true"] {
+  background: none;
+  color: var(--h-rubric);
+  border-bottom: 2px solid currentColor;
+  font-weight: 500;
+}
+.guide-body .guide-find-status {
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+.guide-line-index summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 4px 0;
+  list-style: none;
+  color: var(--h-ink);
+  font: 500 17px/1.4 var(--h-serif);
+}
+.guide-line-index summary::-webkit-details-marker { display: none; }
+.guide-line-index summary::before {
+  content: '+';
+  width: 0.8em;
+  color: var(--h-rubric);
+  font: 400 21px/1 var(--h-serif);
+}
+.guide-line-index[open] summary::before { content: '\2212'; }
+.guide-line-index .guide-ref-place { font-size: 16px; }
+.guide-line-words { font-size: 17px; }
+.guide-toc-book b {
+  font: 500 16.5px/1.3 var(--h-serif);
+}
+.guide-toc-book small {
+  font: italic 400 15.5px/1.35 var(--h-serif);
+}
+.guide-toc-revise {
+  font: 500 16.5px/1.3 var(--h-serif);
+}
+.guide-pager small {
+  font: italic 400 16.5px/1.3 var(--h-serif);
+}
+.guide-body .guide-quote-moment {
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+.guide-body .guide-quote-tags {
+  font: 400 16px/1.5 var(--h-serif);
+}
+.guide-read {
+  font: 400 16px/1.4 var(--h-serif);
+}
+/* The line a theme cites: its speaker and reference in burgundy roman, as
+   the key quotations give them, not small and bold. */
+.guide-example footer,
+.guide-example footer a {
+  font: 500 16px/1.4 var(--h-serif) !important;
+  letter-spacing: 0 !important;
+}
+.study-index .study-card p + p {
+  font-size: 15.5px;
+}
