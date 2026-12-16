@@ -321,6 +321,39 @@ html body .astor-empty {
   font: italic 400 19px/1.5 var(--h-serif);
 }
 
+/* The choosers in the explore tools (book, theme, period and the rest): their
+   words at the size of their labels rather than 14px. Below 16px, a phone's
+   browser also zooms the whole page when one is tapped. */
+html body main select {
+  font-size: 17px !important;
+}
+
+/* The map's credit line (OpenFreeMap, OpenMapTiles, OpenStreetMap) in the
+   house face rather than 11px sans; on phones its links get the 24px target
+   the other standalone links have. */
+html body .astor-slippy .maplibregl-ctrl-attrib {
+  font: 400 13.5px/1.5 var(--h-serif);
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  html body .astor-slippy .maplibregl-ctrl-attrib a {
+    display: inline-block;
+    padding-block: 4px;
+  }
+}
+
+/* On a phone, where the choosers stack, each takes the full width, so a
+   short one does not stop short of the one below it. */
+@media (max-width: 560px) {
+  html body main .astor-chooser > div {
+    flex: 1 1 100%;
+  }
+
+  html body main .astor-chooser > div > select {
+    width: 100%;
+  }
+}
+
 /* The character maps' names in roman, as the house sets a label, not in bold. */
 html body .astor-graph :is(.astor-node text, .astor-node-label) {
   font-weight: 500;

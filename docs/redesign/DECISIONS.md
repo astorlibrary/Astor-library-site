@@ -714,6 +714,16 @@ to match the masthead.
   now named by their own words and described by their notes.
 - Tap targets: standalone links and the small buttons in the guides are at
   least 24px tall on phones, and the catalogue's author links at every width.
+- The choosers in the explore tools (book, theme, period and the rest on the
+  quotations, the timeline, two books side by side, the character maps, the
+  map and the themes) were at 14px or 15px. They are now 17px, the size of
+  their labels; below 16px a phone's browser also zooms the whole page when
+  one is tapped. Every other field on the site was already 16px or more. On a
+  phone each chooser now takes the full width, so a short one ("Go to" on
+  the map) no longer stops short of the one below it.
+- The map's credit line (OpenFreeMap, OpenMapTiles, OpenStreetMap) was in
+  11px sans and its links were 16px tall on phones. It is in the house face
+  at 13.5px, and the links have a 24px target on phones.
 - Second pass: axe-core finds no violations on 42 pages, each in light and
   dark at 1440px and at 390px, including every new layout. On the way it
   found, and I fixed, four dark-page states left over from the first pass,
