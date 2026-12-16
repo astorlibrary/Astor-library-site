@@ -328,15 +328,21 @@ function card(quotation) {
     links.append(save);
   }
 
+  // The line with its source, then the note on it, as a guide sets its key
+  // quotations: on a wide screen the note stands in the margin beside the line.
   return el('article', { class: 'astor-qx-card' }, [
-    el('blockquote', {}, [el('p', { text: quotation.text })]),
-    el('p', { class: 'astor-qx-source', text: source }),
-    quotation.context ? el('p', { class: 'astor-qx-context', text: quotation.context }) : null,
-    quotation.analysis ? el('p', { class: 'astor-qx-analysis', text: quotation.analysis }) : null,
-    themes.length || techniques.length ? el('div', { class: 'astor-qx-tags' }, [
-      themes.length ? el('p', {}, [el('span', { text: 'Themes' }), ...themes]) : null,
-      techniques.length ? el('p', {}, [el('span', { text: 'Techniques' }), ...techniques]) : null
-    ]) : null,
-    links
+    el('div', { class: 'astor-qx-line' }, [
+      el('blockquote', {}, [el('p', { text: quotation.text })]),
+      el('p', { class: 'astor-qx-source', text: source })
+    ]),
+    el('div', { class: 'astor-qx-note' }, [
+      quotation.context ? el('p', { class: 'astor-qx-context', text: quotation.context }) : null,
+      quotation.analysis ? el('p', { class: 'astor-qx-analysis', text: quotation.analysis }) : null,
+      themes.length || techniques.length ? el('div', { class: 'astor-qx-tags' }, [
+        themes.length ? el('p', {}, [el('span', { text: 'Themes' }), ...themes]) : null,
+        techniques.length ? el('p', {}, [el('span', { text: 'Techniques' }), ...techniques]) : null
+      ]) : null,
+      links
+    ])
   ]);
 }

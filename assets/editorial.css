@@ -8378,3 +8378,95 @@ main:has(#astor-timeline) .astor-tl-summary {
     --kind: var(--navy-rule, #7d9cc0);
   }
 }
+
+/* Every quotation: set as a guide sets its key quotations. The line runs
+   large with its source beneath, and the note on it (where it comes, what
+   it does, its themes and techniques) stands in the margin beside it. The
+   search is a ruled line, as in the glossary. */
+main:has(#astor-quote-results) {
+  max-width: 1280px;
+}
+
+main:has(#astor-quote-results) .astor-qx-search input {
+  min-height: 48px;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif, var(--serif));
+}
+
+main:has(#astor-quote-results) .astor-qx-search input:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 4px;
+}
+
+main:has(#astor-quote-results) #astor-quote-count {
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+#astor-quote-results .astor-qx-card {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: 56px;
+  padding: 30px 0 32px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-quote-results .astor-qx-card:first-child {
+  padding-top: 8px;
+  border-top: 0;
+}
+
+#astor-quote-results .astor-qx-card blockquote {
+  margin: 0 0 12px;
+}
+
+#astor-quote-results .astor-qx-card blockquote p {
+  max-width: none;
+  font: 400 clamp(22px, 1.9vw, 26px)/1.4 var(--h-serif, var(--serif));
+  color: var(--h-ink);
+}
+
+#astor-quote-results .astor-qx-source {
+  margin: 0;
+}
+
+#astor-quote-results .astor-qx-note {
+  padding-top: 5px;
+}
+
+#astor-quote-results .astor-qx-context {
+  margin: 0 0 8px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-quote-results .astor-qx-analysis {
+  margin: 0 0 14px;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.55 var(--h-serif, var(--serif));
+}
+
+#astor-quote-results .astor-qx-links {
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  #astor-quote-results .astor-qx-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #astor-quote-results .astor-qx-note {
+    padding-top: 14px;
+  }
+
+  #astor-quote-results .astor-qx-card blockquote p {
+    font-size: 21px;
+  }
+}
