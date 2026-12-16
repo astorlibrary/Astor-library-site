@@ -7721,6 +7721,77 @@ main[data-hub="hardbacks"] .hub-book {
   border-bottom: 0;
 }
 
+/* --- One rule over a side-headed section --------------------------------------
+   Where a section's side head sits beside its entries, the section's own rule
+   heads the first row, and the entries' rules begin with the second. Each
+   first-row rule lies along the top edge of its list, so a strip of the page's
+   colour one pixel high covers them, however many columns there are; a focus
+   ring, which is drawn outside the entry, is left whole. When the side head
+   stacks above its list (980px and below), the first rule stays, between the
+   heading and the entries. */
+@media (min-width: 981px) {
+  :is(.featured-authors, .subject-directory) > .hub-entries,
+  .author-directory-grid,
+  .author-method-grid,
+  .author-shelf > .hub-books,
+  .author-passage-shelf > .book-passage-grid,
+  .subject-method-grid,
+  .subject-book-grid,
+  .subject-terms > .hub-terms,
+  .subject-sources > .source-list,
+  .index-group > .index-links {
+    position: relative;
+  }
+
+  :is(.featured-authors, .subject-directory) > .hub-entries::before,
+  .author-directory-grid::before,
+  .author-method-grid::before,
+  .author-shelf > .hub-books::before,
+  .author-passage-shelf > .book-passage-grid::before,
+  .subject-method-grid::before,
+  .subject-book-grid::before,
+  .subject-terms > .hub-terms::before,
+  .subject-sources > .source-list::before,
+  .index-group > .index-links::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--h-paper);
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 761px) {
+  #astor-offline-list .offline-list {
+    position: relative;
+  }
+
+  #astor-offline-list .offline-list::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--h-paper);
+    pointer-events: none;
+  }
+}
+
+/* Beside the side head, the collection's own rule heads its first row of
+   books; a second rule a line below it read as a stutter. */
+@media (min-width: 981px) {
+  main[data-hub="hardbacks"] .hub-book:nth-child(-n + 2) {
+    padding-top: 6px;
+    border-top: 0;
+  }
+}
+
 main[data-hub="hardbacks"] .hub-book-cover img,
 main[data-hub="routes"] .route-book img {
   box-shadow: none;

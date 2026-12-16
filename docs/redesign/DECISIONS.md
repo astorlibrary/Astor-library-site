@@ -338,6 +338,15 @@ The side head is the house's way of setting a reference page. A book's page
 (centred contents) and the Seasonal Library (the almanac) each keep a form
 of their own, so the variation runs between kinds of page, not within one.
 
+Where the side head sits beside its entries, the section's own rule now heads
+the first row by itself. Each entry carried a rule above it, so the first row
+drew a second, lighter rule a line below the section's, which read as a
+stutter; the entries' rules now begin with the second row. This holds on
+Writers and the writers' pages, Subjects and the subject guides, the site
+index, Hardbacks and the offline page. When the side head stacks above its
+entries, on tablets and phones, the first rule stays, between the heading
+and the list.
+
 ## Search
 
 Before anything is typed, search shows three ways in, set large, and the
