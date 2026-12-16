@@ -13,8 +13,9 @@ old warmth in the paper and the old deep burgundy for the actions that
 matter and every link to buy; a more deliberate homepage opening; book pages
 recomposed as a printed publisher's catalogue presents one edition; and more
 difference between kinds of page. The sections below are updated in place;
-the new ones are *The type's three voices*, *Book pages*, *Collection pages*
-and *The indexes*.
+the new ones are *The type's three voices*, *Book pages*, *Collection pages*,
+*The indexes* and *Search*, and *The study guides* gains *A guide's opening
+page*.
 
 ## What the books themselves say
 
@@ -283,6 +284,22 @@ The side head is the house's way of setting a reference page. A book's page
 (centred contents) and the Seasonal Library (the almanac) each keep a form
 of their own, so the variation runs between kinds of page, not within one.
 
+## Search
+
+Before anything is typed, search shows three ways in, set large, and the
+rest of the site as a list; that is unchanged. The results were a single
+narrow column down the left of the page. They are now set as an index:
+each kind of result (books, study guides, close readings, quotations,
+characters and so on) has its name in the margin, with a line in italic on
+what it takes to open it, and its rows run in two columns. The rows read
+across, then down, so the order of relevance survives. Book rows carry a
+larger cover, and the line under every title is in italic, as author names
+are elsewhere; it stops at three lines so that an anthology's ten writers
+do not stretch the row (the book's page lists them all). The title and
+field do not move when results appear: the search runs as you type, and a
+field that jumped at the first letter would move out from under the cursor.
+On a phone the names sit above their results in one column.
+
 ## Astor Pro
 
 Astor Pro stays in the architecture and nowhere else. The "Astor Pro —
@@ -370,6 +387,19 @@ rules in `home-calendar.json`, the book lists, close readings, study
 editions, reading notes and the structured data are as they were.
 
 ## The study guides
+
+**A guide's opening page** (second pass) is set as the title page and
+contents of a printed guide. The author in italic, the title at the size of a
+book page's, "A study guide" under it, the summary and dates, and the cover
+on a plate of the edition's own colour, the same plate the book's page uses,
+taken from `scripts/edition-colours.json` (dark covers on a deepened ground,
+pale ones on a tint of their accent). The six parts follow across the whole
+width as a contents in three columns: a large burgundy old-style figure,
+the part's name at heading size and, in italic, what it covers ("Five acts,
+scene by scene"; "22 lines, each with its reference and analysis"). On a
+phone the plate comes first and the contents runs in one column. The margin
+contents on every chapter page uses the same burgundy figures, so the pages
+of a guide read as one book.
 
 **Margin notes.** On a wide screen (1180px and up) a guide is set like an
 annotated page: the line itself in the measure and the analysis in a margin
@@ -495,7 +525,12 @@ to match the masthead.
   quotation chips on hover and the writers' alphabet on focus. Each now uses
   the burgundy action ground and its ink. The writers' book links, the
   timeline's century links, the quotation explorer's tags and search's Show
-  all were raised to at least 24px on phones.
+  all were raised to at least 24px on phones. The guides' opening pages,
+  their chapter pages and search (results, no results and the empty page)
+  were checked the same way after they were recomposed; that found the
+  "Mark as read" buttons on What happens named "Mark Books 1–4 as read",
+  which a voice-control user saying the words on the button would not reach.
+  They are now named "Mark as read: Books 1–4".
 - The keyboard order runs skip link, name, contents, search, My Library,
   sign in, dark mode, then the page, and every stop shows a focus mark.
   Smooth scrolling and transitions are switched off for readers who ask for
