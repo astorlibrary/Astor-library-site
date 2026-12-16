@@ -162,7 +162,10 @@ Three parts, in the order of a periodical's front pages:
    in the text block with its two marked phrases, and their notes in the
    outer margin. Notes are numbered in red figures, not in filled circles.
    On a tablet the notes run in two columns under the passage; on a phone
-   they follow it. The weekly rotation, the passages and the notes are
+   they follow it. Between 1000px and 1200px, where three columns left the
+   introduction about twenty characters wide, the heading and ways on keep
+   the inner column and the notes go under the passage in two columns, as
+   on a tablet. The weekly rotation, the passages and the notes are
    unchanged and still read from the close readings themselves.
 
 A development-only page, `docs/redesign/seasonal-preview/index.html`

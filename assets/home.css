@@ -556,6 +556,32 @@ input:focus-visible {
   }
 }
 
+/* Between 1000px and 1200px three columns left the introduction about twenty
+   characters wide. The close reading takes two: its head and ways on to the
+   left, the passage to the right with its notes beneath in two columns. */
+@media (min-width: 1000px) and (max-width: 1199px) {
+  .home-feature-grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    grid-template-areas:
+      "head text"
+      "on   notes";
+    grid-template-rows: auto 1fr;
+  }
+
+  .home-feature-notes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 32px;
+    margin-top: 30px;
+    padding: 20px 0 0 25px;
+    border-top: 1px solid var(--h-rule);
+  }
+
+  .home-feature-notes li + li {
+    margin-top: 0;
+  }
+}
+
 @media (max-width: 999px) {
   .home-wrap {
     padding: 0 28px;
