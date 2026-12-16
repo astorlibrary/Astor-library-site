@@ -309,6 +309,11 @@ html body .rx-bar {
   border-left: 1px solid var(--rx-line, var(--h-rule));
 }
 
+/* The character maps' names in roman, as the house sets a label, not in bold. */
+html body .astor-graph :is(.astor-node text, .astor-node-label) {
+  font-weight: 500;
+}
+
 /* The context sprint's event is ruled as a quotation is in the other rounds. */
 html body .rx-event {
   border-left-width: 2px;

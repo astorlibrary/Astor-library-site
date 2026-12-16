@@ -407,7 +407,10 @@ reference work it is.
   rather than bold, and each book's count of places now sits at the right,
   beside the sign that opens it, so the counts read down one column instead
   of floating in the middle of each row. The names inside the character
-  maps' drawings stay bold at 13px, so they hold their own against the lines.
+  maps' drawings were bold at 13px; they are now in roman at 15px (13px on a
+  phone), which holds them against the lines as well without the weight. The
+  drawing measures each name as it is set, so the larger names still clear
+  one another.
 
 ## Astor Pro
 
