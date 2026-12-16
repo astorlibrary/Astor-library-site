@@ -8178,3 +8178,203 @@ html body #astor-technique-list .astor-letter {
     font-size: 16px;
   }
 }
+
+/* The timeline: a chronology.
+
+   Each century takes the margin and stays in view while its years run
+   beside it, the year in burgundy old-style figures, then the book with its
+   writer and form in italic and its own dates folded beneath. Both views,
+   the books and every date, share the layout. */
+main:has(#astor-timeline) {
+  max-width: 1280px;
+}
+
+#astor-timeline .astor-tl-summary,
+main:has(#astor-timeline) .astor-tl-summary {
+  margin: 16px 0 22px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-century {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: 40px;
+  padding: 18px 0 30px;
+  border-top: 1px solid var(--h-rule-strong);
+  scroll-margin-top: 20px;
+}
+
+#astor-timeline .astor-tl-century h2 {
+  grid-column: 1;
+  align-self: start;
+  position: sticky;
+  top: 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 400 clamp(34px, 3.4vw, 48px)/1.02 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  letter-spacing: -0.01em;
+}
+
+#astor-timeline .astor-tl-years {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 54rem;
+}
+
+#astor-timeline .astor-tl-year {
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 0 24px;
+  padding: 14px 0 15px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+#astor-timeline .astor-tl-years > .astor-tl-year:first-child {
+  padding-top: 6px;
+}
+
+#astor-timeline .astor-tl-years > .astor-tl-year:last-child {
+  border-bottom: 0;
+}
+
+#astor-timeline .astor-tl-year > .astor-tl-date {
+  color: var(--h-rubric);
+  font: 400 25px/1.1 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+#astor-timeline .astor-tl-entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#astor-timeline .astor-tl-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 18px;
+}
+
+#astor-timeline .astor-tl-book + .astor-tl-book,
+#astor-timeline .astor-tl-event + .astor-tl-event {
+  margin-top: 14px;
+}
+
+#astor-timeline .astor-tl-title {
+  flex: 1 0 100%;
+  font: 400 23px/1.2 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-meta {
+  margin: 4px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-toggle {
+  margin: 4px 0 0;
+  padding: 3px 0;
+  color: var(--h-rubric);
+}
+
+#astor-timeline .astor-tl-dates {
+  flex: 1 0 100%;
+  margin-top: 12px;
+}
+
+#astor-timeline .astor-tl-label {
+  font: 400 19px/1.35 var(--h-serif, var(--serif));
+}
+
+/* The book a date belongs to is a link within the line, so it is underlined
+   as well as coloured: in dark mode the colour alone is too close to the
+   words beside it. */
+#astor-timeline .astor-tl-event .astor-tl-meta a {
+  font-weight: 400;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 3px;
+}
+
+#astor-timeline .astor-tl-event .astor-tl-meta a:hover {
+  text-decoration-color: currentColor;
+}
+
+#astor-timeline .astor-tl-detail {
+  color: var(--h-ink-soft);
+  font: 400 16.5px/1.5 var(--h-serif, var(--serif));
+}
+
+@media (max-width: 760px) {
+  #astor-timeline .astor-tl-century {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 16px;
+  }
+
+  #astor-timeline .astor-tl-century h2 {
+    position: static;
+    margin-bottom: 8px;
+    font-size: 34px;
+  }
+
+  #astor-timeline .astor-tl-years {
+    grid-column: 1;
+  }
+
+  #astor-timeline .astor-tl-year {
+    grid-template-columns: 4.2rem minmax(0, 1fr);
+    gap: 0 14px;
+  }
+
+  #astor-timeline .astor-tl-year > .astor-tl-date {
+    font-size: 21px;
+  }
+
+  #astor-timeline .astor-tl-title {
+    font-size: 20px;
+  }
+}
+
+/* A book's own dates, opened in the timeline: the years in old-style
+   figures and the notes in the book face, not small bold sans. */
+#astor-timeline .astor-tl-written {
+  color: var(--h-ink-soft);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-written span {
+  font-weight: 400;
+}
+
+#astor-timeline .astor-tl-own li {
+  grid-template-columns: 3.6rem minmax(0, 1fr);
+}
+
+#astor-timeline .astor-tl-own .astor-tl-date {
+  color: var(--h-ink-muted);
+  font: 400 19px/1.3 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+#astor-timeline .astor-tl-more {
+  margin-top: 16px;
+  font: 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-more a {
+  color: var(--h-rubric);
+  text-underline-offset: 3px;
+}
+
+/* The dot that marks a context date is navy; on the dark page it takes the
+   lighter navy the dark theme already uses for rules. */
+@media screen {
+  html[data-theme="dark"] [data-kind="context"] {
+    --kind: var(--navy-rule, #7d9cc0);
+  }
+}
