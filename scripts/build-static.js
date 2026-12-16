@@ -10,7 +10,7 @@ const octoberCatalogue = require('./october-catalogue-data.json');
 const { seasons, booksFor, hrefFor } = require('./seasonal-helpers');
 const { loadBooks } = require('./book-data');
 const { accentFor, motifSvg, motifSvgByName, motifName, identityFor } = require('./book-motifs');
-const { restructureBookPage, ASTOR_PRO } = require('./book-page');
+const { restructureBookPage, plateAttributes, ASTOR_PRO } = require('./book-page');
 const { plainHubPage } = require('./hub-pages');
 const { passageRoutes } = require('./passage-routes');
 const { searchDescription } = require('./text-excerpt');
@@ -839,6 +839,15 @@ function markCollectionPage(html, source) {
       (buy ? '<p class="collection-entry-links"><a href="' + escapeHtml(buy) + '" rel="noopener">Buy on Amazon</a></p>' : '') +
       '</div></article>';
   });
+}
+
+// A guide's opening page prints its cover on a plate of the cover's own
+// colour, as the book's page does, so the guide and the edition read as one.
+function addGuidePlate(html) {
+  if (!/<main\b[^>]*class="[^"]*\bguide-home\b/.test(html)) return html;
+  const slug = html.match(/data-guide-href="\/books\/([a-z0-9-]+)\/"/)?.[1];
+  const attributes = slug ? plateAttributes(slug) : '';
+  return attributes ? html.replace('<header class="guide-intro">', '<header class="guide-intro"' + attributes + '>') : html;
 }
 
 function addContextImageShelf(html, source) {
@@ -1836,6 +1845,7 @@ function prepareHtml(html, source) {
     html = addContextImageShelf(html, source);
     html = markCollectionPage(html, source);
     html = addStudyEditionPage(html, source);
+    html = addGuidePlate(html);
     html = addPassageRoutes(html, source);
     html = plainHubPage(html, pageHref(source), discovery);
   }

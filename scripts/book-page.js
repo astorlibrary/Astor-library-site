@@ -608,4 +608,4 @@ function restructureBookPage(html, ctx) {
   return out;
 }
 
-module.exports = { restructureBookPage, STUDY_HEADINGS, ASTOR_PRO };
+module.exports = { restructureBookPage, plateAttributes, STUDY_HEADINGS, ASTOR_PRO };

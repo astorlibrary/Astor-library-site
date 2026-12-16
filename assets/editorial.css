@@ -7564,3 +7564,205 @@ html body main .index-links small {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* --- A guide's opening page: title page and contents -----------------------
+   The guide's title is set as large as its book's, with the author and "A
+   study guide" in italic. Its cover stands on a plate of the cover's own
+   colour, as on the book's page, so the guide and the edition read as one.
+   The six parts are a contents page across the full width: large numerals,
+   the part's name, and in italic what it holds. */
+
+main.guide-home {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.guide-home .guide-intro {
+  --plate: color-mix(in srgb, var(--cover, var(--h-paper-sunk)) 84%, #000);
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: clamp(36px, 5vw, 80px);
+  align-items: stretch;
+  padding: 14px 0 44px;
+  border-bottom: 0;
+}
+
+main.guide-home .guide-intro[data-cover="mid"] {
+  --plate: color-mix(in srgb, var(--cover) 88%, #000);
+}
+
+main.guide-home .guide-intro[data-cover="pale"] {
+  --plate: color-mix(in srgb, var(--cover-accent, var(--cover-line)) 24%, var(--cover));
+}
+
+main.guide-home .guide-intro-text {
+  align-self: center;
+}
+
+html body main.guide-home .guide-author {
+  margin: 0 0 8px;
+  color: var(--h-ink-soft);
+  font: italic 400 22px/1.3 var(--serif) !important;
+}
+
+html body main.guide-home .guide-intro h1 {
+  max-width: 11em;
+  margin: 0;
+  font-size: clamp(54px, 6.2vw, 92px) !important;
+  line-height: 0.96 !important;
+  letter-spacing: -0.024em !important;
+  text-wrap: balance;
+}
+
+main.guide-home .guide-kind {
+  margin: 14px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 23px/1.3 var(--serif);
+}
+
+main.guide-home .guide-summary {
+  max-width: 34em;
+  margin-top: 26px;
+  font-size: 20.5px;
+}
+
+main.guide-home .guide-cover {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: clamp(28px, 3.4vw, 52px);
+  background: var(--h-paper-sunk);
+  background: var(--plate);
+  box-shadow: none;
+}
+
+main.guide-home .guide-cover img {
+  width: min(100%, 240px);
+  outline: 1px solid color-mix(in srgb, var(--cover-line, var(--h-ink)) 30%, transparent);
+}
+
+/* The contents, across the page. */
+main.guide-home .guide-contents-block {
+  max-width: none;
+  padding: 34px 0 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+html body main.guide-home .guide-contents-block h2 {
+  margin: 0 0 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 20px/1.3 var(--serif);
+}
+
+main.guide-home .guide-contents {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 40px;
+  border-top: 0;
+}
+
+main.guide-home .guide-contents li {
+  border-top: 1px solid var(--h-rule-strong);
+  border-bottom: 0;
+}
+
+main.guide-home .guide-contents a {
+  display: grid;
+  grid-template-columns: 1.15em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 14px;
+  padding: 18px 0 24px;
+  font-size: clamp(25px, 2.2vw, 30px);
+  line-height: 1.12;
+}
+
+main.guide-home .guide-toc-number {
+  min-width: 0;
+  color: var(--h-rubric);
+  font: 400 1.5em/1 var(--serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+main.guide-home .guide-contents-name small {
+  margin-top: 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.4 var(--serif);
+}
+
+main.guide-home .guide-contents a:hover .guide-contents-name,
+main.guide-home .guide-contents a:focus-visible .guide-contents-name {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+main.guide-home .guide-links {
+  max-width: none;
+  margin-top: 26px;
+}
+
+/* The quieter links beside the burgundy button are plain text; padding gives
+   them a target a thumb can find without making them look like buttons. */
+.guide-links a:not(.guide-link-main),
+.guide-links .guide-save {
+  padding-block: 10px;
+}
+
+main.guide-home .guide-source {
+  max-width: 46em;
+}
+
+@media screen {
+  html[data-theme="dark"] main.guide-home .guide-intro[data-cover="pale"] {
+    --plate: color-mix(in srgb, var(--cover) 16%, var(--h-paper-sunk));
+  }
+}
+
+@media (max-width: 980px) {
+  main.guide-home .guide-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+    gap: 32px;
+  }
+
+  main.guide-home .guide-contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  main.guide-home {
+    padding: 22px 18px 72px;
+  }
+
+  main.guide-home .guide-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding-bottom: 34px;
+  }
+
+  main.guide-home .guide-cover {
+    order: -1;
+    width: auto;
+    padding: 26px;
+  }
+
+  main.guide-home .guide-cover img {
+    width: min(46%, 180px);
+  }
+
+  html body main.guide-home .guide-intro h1 {
+    font-size: 48px !important;
+  }
+
+  main.guide-home .guide-summary {
+    font-size: 19px;
+  }
+
+  main.guide-home .guide-contents {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.guide-home .guide-contents a {
+    padding: 14px 0 18px;
+    font-size: 24px;
+  }
+}
