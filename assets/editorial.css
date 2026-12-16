@@ -8959,3 +8959,22 @@ html[data-theme="dark"] #astor-compare .astor-compare-onward { color: var(--h-ru
 .study-index .study-card p + p {
   font-size: 15.5px;
 }
+
+/* --- The last small notes elsewhere: a close reading's "Before reading",
+   the themes index's asides, the timeline's counts beside each century and
+   the flashcard's reminder of the line: italic at reading size. */
+main[data-hub="passage"] .passage-classroom .passage-classroom-label {
+  font: italic 400 16.5px/1.4 var(--h-serif);
+}
+.astor-note .astor-note-aside {
+  font-style: italic;
+  font-size: 16px;
+}
+#astor-timeline small,
+.astor-tl-jump small {
+  font: italic 400 15px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+.rx-flip-small {
+  font-size: 16px;
+}
