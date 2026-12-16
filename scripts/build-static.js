@@ -878,6 +878,67 @@ function markCollectionPage(html, source) {
   });
 }
 
+// The Shakespeare page's two sister shelves, the scholarly editions and the
+// Apocrypha, opened on a coloured banner of fanned covers with two buttons,
+// a strip of figures and a section heading, then boxed cards with two or
+// three buttons each. They are now set as the main Shakespeare page is: the
+// title large opposite its account, the three Shakespeare shelves beneath,
+// then the editions as entries in two columns. The source pages are kept as
+// they are (the site checks read them); every link is carried across.
+function plainSpecialistShelf(html) {
+  if (!/<main\b[^>]*class="[^"]*\bspecialist-collection-page\b/.test(html)) return html;
+  const hero = html.match(/<section class="specialist-collection-hero">[\s\S]*?<\/section>/)?.[0];
+  if (!hero) return html;
+  const title = hero.match(/<h1>([\s\S]*?)<\/h1>/)?.[1] || '';
+  const deck = hero.match(/<p class="deck">([\s\S]*?)<\/p>/)?.[1] || '';
+  const note = (html.match(/<section class="specialist-collection-note"><p><strong>[^<]*<\/strong>\s*([\s\S]*?)<\/p><\/section>/) || [])[1] || '';
+  // The scholarly editions' note says where the standard editions are; the
+  // Apocrypha's repeats the deck's "in numerical order".
+  const extra = /counterpart/.test(note) ? ' ' + note.trim() : '';
+  // A series title is set as a line above the name: "The Astor Shakespeare"
+  // over "Scholarly Editions". The heading's words are unchanged.
+  const heading = title.replace(/^(The Astor Shakespeare):\s*/, '<span class="collection-series">$1<span class="collection-series-colon">:</span></span> ');
+  const intro = '<section class="page-intro"><div><h1>' + heading + '</h1><p class="deck">' + deck + extra + '</p></div></section>';
+  const routes = html.match(/<nav class="shakespeare-collection-routes"[\s\S]*?<\/nav>/)?.[0] || '';
+  const grid = html.match(/<section class="specialist-volume-grid">([\s\S]*?)<\/section>/);
+  if (!grid) return html;
+  const shelfName = (html.match(/<section class="section-title" id="complete-range">[\s\S]*?<h2>([^<]*)<\/h2>/) || [])[1]?.replace(/\.$/, '') || 'The editions';
+  const entries = grid[1]
+    .replace(/<article class="specialist-volume-card">([\s\S]*?)<\/article>/g, (whole, body) => {
+      const page = body.match(/<a class="button primary" href="(\/books\/[^"]+)"/)?.[1];
+      if (!page) return whole;
+      const buy = body.match(/<a class="button secondary" href="(https?:[^"]+)"/)?.[1];
+      const standard = body.match(/<a class="button secondary" href="(\/books\/[^"]+)">Standard edition<\/a>/)?.[1];
+      // The edition's own cover (the second of a pair, or the only one).
+      const images = body.match(/<img\b[^>]*>/g) || [];
+      const image = images[images.length - 1] || '';
+      const label = body.match(/<p class="year">([^<]*)<\/p>/)?.[1] || '';
+      const name = body.match(/<h2>([\s\S]*?)<\/h2>/)?.[1] || '';
+      const description = body.match(/<\/h2>\s*<p>([\s\S]*?)<\/p>/)?.[1] || '';
+      // "Volume I" numbers a volume; "Expanded Scholarly Edition", the same
+      // on every entry, is the page's own title.
+      const volume = /^Volume\b/.test(label) ? '<p class="collection-entry-volume">' + label + '</p>' : '';
+      const links = [
+        buy ? '<a href="' + buy + '" rel="noopener">Buy on Amazon</a>' : '',
+        standard ? '<a href="' + standard + '">The standard edition</a>' : ''
+      ].filter(Boolean).join('');
+      return '<article class="specialist-volume-card collection-entry">' +
+        '<a class="collection-entry-cover" href="' + page + '" tabindex="-1" aria-hidden="true">' + image + '</a>' +
+        '<div>' + volume + '<h2><a href="' + page + '">' + name + '</a></h2>' +
+        '<p>' + description + '</p>' +
+        (links ? '<p class="collection-entry-links">' + links + '</p>' : '') +
+        '</div></article>';
+    });
+  const shelf = '<section class="timeline specialist-shelf" id="complete-range" aria-label="' + shelfName + '">' + entries + '</section>';
+  return html
+    .replace(routes, () => '')
+    .replace(hero, () => intro + routes)
+    .replace(/\s*<section class="specialist-collection-note">[\s\S]*?<\/section>/, '')
+    .replace(/\s*<section class="section-title" id="complete-range">[\s\S]*?<\/section>/, '')
+    .replace(grid[0], () => shelf)
+    .replace(/(<main\b[^>]*class="[^"]*)"/, '$1 specialist-shelf-page"');
+}
+
 // A guide's opening page prints its cover on a plate of the cover's own
 // colour, as the book's page does, so the guide and the edition read as one.
 function addGuidePlate(html) {
@@ -1894,6 +1955,7 @@ function prepareHtml(html, source) {
     html = addEditorialCredit(html, source);
     html = addContextImageShelf(html, source);
     html = markCollectionPage(html, source);
+    html = plainSpecialistShelf(html);
     html = addStudyEditionPage(html, source);
     html = addGuidePlate(html);
     html = addPassageRoutes(html, source);

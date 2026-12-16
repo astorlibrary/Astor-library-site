@@ -271,6 +271,21 @@ Shakespeare" under its title as a link back to the same page, so the name
 is left out here. The cards are moved whole, so every link to buy is kept.
 The source file is unchanged; the build does the grouping.
 
+The Shakespeare page's two sister shelves, the scholarly editions and the
+Apocrypha, were still in the previous design. Each opened on a navy or
+burgundy banner of fanned covers with two buttons, then a strip of bold
+figures, a section heading and boxed cards with two or three buttons each,
+in small sans-serif type. They are now set as the main page is: the title
+large opposite its account, the three Shakespeare shelves beneath, an ink
+rule, then the editions as entries in two columns. "The Astor Shakespeare"
+stands as an italic line over "Scholarly Editions"; the heading's words are
+unchanged. An Apocrypha volume's number stands over its title in the rubric.
+A scholarly edition shows its own cover, and its standard counterpart is a
+link beside the link to buy. The figures strip and the section heading's
+filler sentences are gone; the one useful note (that every standard edition
+is still on sale) joins the deck. The site checks read the source pages,
+which are unchanged; the build recomposes them.
+
 ## The indexes
 
 The study guides, close readings and writers were each a single narrow

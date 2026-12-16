@@ -3921,6 +3921,52 @@ main.collection-page .shakespeare-genre-entries > .collection-entry {
   }
 }
 
+/* The scholarly editions and the Apocrypha: set as the main Shakespeare
+   page is. A series title stands as an italic line over the name; an
+   Apocrypha volume's number stands over its title in the rubric. */
+html body main.collection-page > .page-intro h1 .collection-series {
+  display: block;
+  margin: 0 0 0.35em;
+  color: var(--h-ink-muted);
+  font: italic 400 clamp(22px, 2.2vw, 28px)/1.2 var(--h-serif);
+  letter-spacing: 0;
+}
+
+main.collection-page .collection-series-colon {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main.collection-page .collection-entry .collection-entry-volume {
+  margin: 0 0 4px;
+  color: var(--h-rubric);
+  font: italic 400 18px/1.3 var(--h-serif);
+  font-variant-numeric: lining-nums;
+}
+
+main.specialist-shelf-page .collection-entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+
+main.specialist-shelf-page .collection-entry-links a {
+  padding: 3px 0;
+}
+
+main.specialist-shelf-page > .book-breadcrumb {
+  margin-bottom: 4px;
+}
+
+main.collection-page > .specialist-shelf {
+  margin-top: 44px;
+  border-top: 1px solid var(--h-ink);
+}
+
 /* --- All books: styled in catalogue.css ------------------------------------- */
 
 /* --- Search the catalogue (/explore/) ------------------------------------------ */
