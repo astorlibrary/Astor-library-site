@@ -236,17 +236,15 @@ function heroData(theme) {
   return { ...f, openAllYear: false, label: f.headline.replace(/\*/g, ''), varied: f.varied !== false };
 }
 // Each season's supplement prints that collection's first plate beside the
-// copy; the occasions in between (Easter, Shakespeare's birthday and the
-// rest) are set as type alone, with their three books as the picture.
+// copy, with its shelf of six under the copy; the occasions in between
+// (Easter, Shakespeare's birthday and the rest) are set as type alone, with
+// the six books where a season prints its plate. Each book is shown once:
+// the three "hero" books are among the six, so they are not set again.
 function homeHero(theme) {
   const h = heroData(theme);
-  if (h.heroBooks.length !== 3 || h.shelf.length !== 6) throw new Error('Calendar theme ' + theme.slug + ' needs three hero books and a shelf of six');
+  if (h.shelf.length !== 6) throw new Error('Calendar theme ' + theme.slug + ' needs a shelf of six');
   const d = h.collection ? design.collections[h.collection] : null;
   const lead = d ? design.picture(d.plates[0]) : null;
-  const covers = '<div class="home-season-covers">' + h.heroBooks.map((href, i) => {
-    const b = book(href);
-    return '<a class="season-cover season-cover-' + i + '" href="' + e(href) + '">' + cover(b) + '<span class="home-season-cover-title">' + e(b.title) + '</span></a>';
-  }).join('') + '</div>';
   const shelf = h.shelf.map(item => '<a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<small>' + e(item.label) + '</small><strong>' + item.title + '</strong></a>').join('');
   const actions = h.cta
     ? '<p class="season-hero-actions"><a class="season-button" href="' + e(h.cta.href) + '">' + e(h.cta.text) + ' <span aria-hidden="true">&rarr;</span></a><a href="/seasons/">All ' + seasonCount + ' collections</a></p>'
@@ -259,9 +257,9 @@ function homeHero(theme) {
     '<p class="season-kicker">' + e(h.kicker) + '</p>' +
     '<h2 class="home-season-title" id="home-season-title">' + headline(h.headline) + '</h2>' +
     '<p class="season-deck">' + e(h.deck) + '</p>' + actions +
-    '</div>' + (lead ? design.plate(d.plates[0], 1, { sizes: '(min-width: 1000px) 50vw, 100vw', className: 'home-season-plate' }) : '') + covers + '</div>' +
+    '</div>' + (lead ? design.plate(d.plates[0], 1, { sizes: '(min-width: 1000px) 50vw, 100vw', className: 'home-season-plate' }) : '') +
     '<nav class="season-shelf" aria-label="' + e(h.label) + ' reading from the Astor catalogue">' + (h.shelfTitle ? '<p class="season-shelf-title">' + e(h.shelfTitle) + '</p>' : '') + '<div class="season-shelf-books">' + shelf + '</div></nav>' +
-    '</div></section>';
+    '</div></div></section>';
 }
 
 const heroes = new Map(calendar.themes.map(theme => [theme.slug, homeHero(theme)]));

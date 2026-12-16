@@ -519,12 +519,21 @@ and is linked from each collection and from the colophon.
 
 **The homepage supplement.** The seasonal band on the homepage is set in the
 same way: a running head ("The Seasonal Library" and the dates), the
-collection's kicker, title and deck, its lead plate, three covers and the
-shelf of six. The seven calendar features that are not collections (New
-Year, World Book Day, World Poetry Day, Easter, Shakespeare's birthday,
-Remembrance and Thanksgiving) carry no picture; their three covers are set
-large instead. When a kicker opens with the same date as the running head,
-the band drops it, so the date is printed once.
+collection's kicker, title and deck, its lead plate and the shelf of six.
+The seven calendar features that are not collections (New Year, World Book
+Day, World Poetry Day, Easter, Shakespeare's birthday, Remembrance and
+Thanksgiving) carry no picture. When a kicker opens with the same date as the
+running head, the band drops it, so the date is printed once.
+
+The band used to set three of the six books large and then all six again in
+the shelf beneath, so in fifteen of the sixteen bands the same three covers
+appeared twice within one screen. Each book now appears once. In a season the
+six stand under the copy, beside the plate, as a short list (a small cover,
+the line on why, the title) that ends level with the plate's caption; between
+1000px and 1200px they run under copy and plate together, three across. In
+an occasion the six stand where a season prints its plate, in two rows of
+three. On a phone the shelf still scrolls sideways under the copy and plate.
+The three "hero" books stay in the data, where the collection pages use them.
 
 **What did not change.** The nine URLs, the scheduling, priority and overlap
 rules in `home-calendar.json`, the book lists, close readings, study

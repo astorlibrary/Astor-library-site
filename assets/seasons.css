@@ -47,7 +47,7 @@
 .season-page a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 .season-page a:hover { color: var(--s-accent); }
 .season-wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
-.season-sr-only, .home-season-cover-title {
+.season-sr-only {
   position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
 .season-page [id] { scroll-margin-top: calc(var(--astor-header-height, 120px) + 16px); }
@@ -361,11 +361,10 @@ a.season-almanac-name:hover { text-decoration: underline; }
 }
 .home-season-square .home-season-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 /* A tall plate takes a narrower column, so that it stands about as high as
-   the copy and covers beside it; the covers grow to meet it. */
+   the copy and the shelf beside it. */
 .home-season-portrait .home-season-grid { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
 .home-season-copy { grid-area: copy; }
 .home-season-plate { grid-area: plate; align-self: start; }
-.home-season-covers { grid-area: covers; align-self: end; display: flex; gap: 16px; margin-top: 30px; }
 .home-season .season-kicker { color: var(--s-ground-accent); }
 .home-season .home-season-title {
   margin: 8px 0 14px;
@@ -392,28 +391,22 @@ a.season-almanac-name:hover { text-decoration: underline; }
 .home-season-masthead a { text-decoration: none; }
 .home-season-masthead a:hover { text-decoration: underline; }
 .home-season .season-period { margin: 0; font-style: italic; color: inherit; font-size: 18px; }
-.home-season .season-cover { display: block; width: 92px; flex: none; }
-.home-season-portrait .season-cover { width: min(168px, calc((100% - 32px) / 3)); }
-.home-season .season-cover img { display: block; width: 100%; height: auto; }
-.home-season .season-cover:hover img,
 .home-season .season-shelf a:hover img { outline: 1px solid var(--s-ground-accent); outline-offset: 3px; }
 .home-season .season-plate figcaption { color: var(--s-ground-soft); }
 .home-season .season-plate-number { color: var(--s-ground-accent); }
 .home-season-plate.season-plate-portrait img { width: auto; max-width: 100%; max-height: 600px; }
 .home-season-plate.season-plate-square img { width: auto; max-width: 100%; max-height: 560px; }
 
-/* The occasions between the seasons are set as type, with their three
-   books large where a season prints its plate. */
-.home-season-occasion .home-season-grid { grid-template-areas: "copy covers"; grid-template-rows: auto; align-items: end; }
-.home-season-occasion .home-season-covers { justify-content: flex-end; gap: 24px; margin-top: 0; }
-.home-season-occasion .season-cover { width: min(200px, 30%); }
+/* The occasions between the seasons are set as type, with their six books
+   where a season prints its plate. */
+.home-season-occasion .home-season-grid { grid-template-areas: "copy covers"; grid-template-rows: auto; align-items: start; }
 
 .home-season .home-occasion { margin: 0 0 14px; padding-left: 12px; border-left: 2px solid var(--s-ground-accent); font-style: italic; font-size: 17px; max-width: 34em; }
 .home-season .home-occasion[hidden] { display: none; }
 .home-season .home-occasion a { color: var(--s-ground-accent); }
 .home-season .home-occasion-line { display: block; }
 
-.home-season .season-shelf { margin-top: 38px; padding-top: 16px; border-top: 1px solid var(--s-ground-rule); }
+.home-season .season-shelf { grid-area: covers; margin-top: 38px; padding-top: 16px; border-top: 1px solid var(--s-ground-rule); }
 .season-shelf-title { margin: 0 0 14px; font-size: 17px; color: var(--s-ground-soft); }
 .season-shelf-books { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
 .season-shelf-books a { display: flex; flex-direction: column; gap: 4px; text-decoration: none; min-width: 0; }
@@ -421,6 +414,32 @@ a.season-almanac-name:hover { text-decoration: underline; }
 .season-shelf-books small { font-size: 17px; line-height: 1.3; color: var(--s-ground-accent); }
 .season-shelf-books strong { font-weight: 500; font-size: 18px; line-height: 1.2; }
 .season-shelf-books a:hover strong { text-decoration: underline; }
+
+/* On a wide screen a season's six stand under the copy, beside the plate, as
+   a short list: a small cover, the line on why, the title. The list ends
+   level with the plate's caption. An occasion's six stand where the plate
+   would, in two rows of three. */
+@media (min-width: 1000px) {
+  .home-season-grid > .season-shelf { align-self: end; margin-top: 34px; }
+  .home-season:not(.home-season-occasion) .season-shelf-books { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 28px; }
+  .home-season-portrait .season-shelf-books { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .home-season:not(.home-season-occasion) .season-shelf-books a { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 14px; row-gap: 2px; align-items: start; }
+  .home-season:not(.home-season-occasion) .season-shelf-books img { grid-row: 1 / span 2; width: 52px; margin: 0; }
+  .home-season:not(.home-season-occasion) .season-shelf-books small { font-size: 16px; }
+  .home-season:not(.home-season-occasion) .season-shelf-books strong { font-size: 17.5px; }
+  .home-season-occasion .home-season-grid > .season-shelf { align-self: start; margin-top: 0; padding-top: 0; border-top: 0; }
+  .home-season-occasion .season-shelf-title { margin-top: 2px; }
+  .home-season-occasion .season-shelf-books { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 28px; }
+  .home-season-occasion .season-shelf-books img { max-width: 112px; }
+}
+
+/* Between 1000px and 1200px the column beside the plate is too narrow for
+   the list, so the six run under copy and plate together, three across. */
+@media (min-width: 1000px) and (max-width: 1199px) {
+  .home-season:not(.home-season-occasion) .home-season-grid { grid-template-areas: "copy plate" "covers covers"; grid-template-rows: auto auto; }
+  .home-season:not(.home-season-occasion) .home-season-grid > .season-shelf { align-self: start; }
+  .home-season:not(.home-season-occasion) .season-shelf-books { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
 
 /* While the calendar swaps in the right band for the day, the old one is
    kept out of sight so it never flashes past. */
@@ -453,7 +472,6 @@ a.season-almanac-name:hover { text-decoration: underline; }
   .season-hero-plate.season-plate-portrait img,
   .home-season-plate.season-plate-portrait img { max-height: 70vh; }
   .season-hero-foot .season-lead { margin-top: 32px; }
-  .home-season-occasion .home-season-covers { justify-content: flex-start; margin-top: 28px; }
   .season-introduction,
   .season-note,
   .season-credits,
@@ -512,9 +530,6 @@ a.season-almanac-name:hover { text-decoration: underline; }
   .home-season-masthead { margin-bottom: 18px; }
   .home-season .home-season-title { font-size: clamp(32px, 9vw, 42px); }
   .home-season .season-deck { font-size: 18px; }
-  .home-season .season-cover { width: calc((100% - 32px) / 3); max-width: 110px; }
-  .home-season-occasion .season-cover { width: calc((100% - 32px) / 3); max-width: 150px; }
-  .home-season-occasion .home-season-covers { gap: 16px; }
   /* On a phone the shelf scrolls sideways rather than doubling the band. */
   .season-shelf-books { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; }
   .season-shelf-books a { flex: 0 0 116px; scroll-snap-align: start; }
