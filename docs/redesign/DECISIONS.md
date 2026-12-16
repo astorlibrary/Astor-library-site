@@ -615,6 +615,17 @@ section has a plain heading and a line saying where its contents come from.
 The store (`astor-library-v1` in the browser) and its keys are unchanged, so
 nothing a reader has saved is lost.
 
+## The offline page
+
+It listed what the device had kept by bare address ("/books/macbeth/",
+"/play/") in the book page's boxed notes. Each page is now named by its own
+title, read from the copy the device keeps, so the names are there without a
+connection, and falls back to the address if that copy cannot be read. The
+list is set under side heads, "Books and study pages" and "Tools", as ruled
+entries in two columns, as the other reference pages are; before anything is
+kept it says so in one italic sentence rather than a dashed box. The service
+worker and what it keeps are unchanged.
+
 ## The account pages
 
 Appearance only: the house type, ruled tabs, roman labels and a burgundy

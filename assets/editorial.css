@@ -8043,6 +8043,83 @@ html body main .index-links small {
   }
 }
 
+/* --- The offline page ---------------------------------------------------------
+   What this device keeps, each page named by its own title, under side heads
+   as the other reference pages are, in place of the book page's boxed notes
+   and a list of bare addresses. */
+
+#astor-offline-list .offline-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(32px, 4vw, 64px);
+  align-items: start;
+  padding: 28px 0 34px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-offline-list .offline-group:first-child {
+  border-top: 0;
+}
+
+html body #astor-offline-list .offline-group h2 {
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 28px/1.15 var(--h-serif) !important;
+}
+
+#astor-offline-list .offline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2;
+  column-gap: clamp(32px, 4vw, 56px);
+}
+
+#astor-offline-list .offline-list li {
+  break-inside: avoid;
+  margin: 0;
+  padding: 9px 0 10px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-offline-list .offline-list a {
+  color: var(--h-ink);
+  font: 400 19px/1.35 var(--h-serif);
+  text-decoration: none;
+}
+
+#astor-offline-list .offline-list a:hover,
+#astor-offline-list .offline-list a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Before anything is kept: one quiet sentence, not a dashed box. */
+#astor-offline-list .astor-empty {
+  margin: 0;
+  padding: 28px 0 8px;
+  border: 0;
+  background: none;
+  color: var(--h-ink-soft);
+  font: italic 400 20px/1.45 var(--h-serif);
+}
+
+@media (max-width: 760px) {
+  #astor-offline-list .offline-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html body #astor-offline-list .offline-group h2 {
+    margin-bottom: 12px;
+  }
+
+  #astor-offline-list .offline-list {
+    columns: 1;
+  }
+}
+
 /* --- A guide's opening page: title page and contents -----------------------
    The guide's title is set as large as its book's, with the author and "A
    study guide" in italic. Its cover stands on a plate of the cover's own
