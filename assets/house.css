@@ -400,6 +400,20 @@ html[data-ed-voice="caps"] :is(.rx-head h1, html[data-edition] .rx-card-kind.is-
   letter-spacing: 0.06em !important;
 }
 
+/* A book's title is set in italic wherever it heads its own entry, as the
+   collection pages, the Study Editions and the Hardbacks already set it: in
+   the catalogue, on a writer's or a subject's page and in a seasonal
+   collection, and where a collection's opening names its other books in a
+   sentence. Lists that are an index of links (the guides, the browse list
+   in search, the Shakespeare table, the homepage's six for the season under
+   their notes in italic) keep the index's roman. */
+html body :is(
+  .catalog-card-copy h2 a, .hub-book h3 a, .season-book-copy h3 a,
+  .season-lead-title a, .season-lead-others a, .season-entry-anthology p > a
+) {
+  font-style: italic;
+}
+
 /* Labels that stood over headings in the red are set in the muted ink: the
    burgundy is kept for links, for actions and for the reader's place. */
 html body :is(.kicker, .home-kicker, .season-eyebrow, .eyebrow) {

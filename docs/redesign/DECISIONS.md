@@ -84,6 +84,16 @@ buttons, the quotation explorer, the timeline's switches, the close
 readings' ways on and the account page's danger button. They are now in the
 roman voice.
 
+**Titles that head an entry.** A book's title heading its own entry, beside
+its cover, was set two ways: in italic on the collection pages, the Study
+Editions and the Hardbacks, and in roman in the catalogue, on the writers'
+and subjects' pages and in the seasonal collections. It is now italic in all
+of them, as titles are in the text, and so is a title named in a seasonal
+collection's opening ("Then *American Christmas Stories* and *A Victorian
+Christmas*"). Lists that are an index of links keep the roman: the guides,
+the search results, the Shakespeare table and the homepage's six books for
+the season, where each title sits under its note in italic.
+
 ## Colour
 
 One paper, three inks, one burgundy. The burgundy is the original site's
