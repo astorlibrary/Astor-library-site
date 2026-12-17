@@ -516,6 +516,14 @@ fails if one is left out. Christmas uses Leech's plates for *A Christmas
 Carol* and the Maclise, Stanfield and Doyle plates for *The Chimes*. The
 drawn seasonal motifs (`scripts/seasonal-art.js`) are gone.
 
+The short account under each numbered section printed its titles in roman
+("The Turn of the Screw opens with ghost stories…") while the collection's
+introduction above set them in italic. The site sets titles in italic at
+build time but leaves anything inside a `<header>` alone, and the section
+heads were headers. They are now plain blocks, so their titles are set like
+the rest of the page's prose (23 titles on four collection pages). Halloween
+keeps its own exclusion from that pass.
+
 **Picture credits.** A new page, `/picture-credits/`, lists every picture
 with its medium, catalogue record, licence and the basis for the attribution,
 and is linked from each collection and from the colophon.

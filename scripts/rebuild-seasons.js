@@ -89,7 +89,7 @@ for (const s of seasons) {
   const later = d.plates.slice(1);
   let plateNumber = 1;
   const nextPlate = () => later.length ? design.plate(later.shift(), ++plateNumber, { sizes: '(min-width: 1000px) 720px, 100vw', className: 'season-plate-inset' }) : '';
-  const sections = s.sections.map((section, i) => '<section class="season-books" id="shelf-' + (i + 1) + '"><header class="season-section-head"><p class="season-section-number">' + design.roman(i + 1) + '</p><h2>' + e(section.title) + '</h2><p>' + e(section.description) + '</p></header>' +
+  const sections = s.sections.map((section, i) => '<section class="season-books" id="shelf-' + (i + 1) + '"><div class="season-section-head"><p class="season-section-number">' + design.roman(i + 1) + '</p><h2>' + e(section.title) + '</h2><p>' + e(section.description) + '</p></div>' +
     '<div class="season-book-grid">' + section.books.map(bookEntry).join('') + '</div></section>' + (i < s.sections.length - 1 ? nextPlate() : '')).join('');
   const gathered = later.length ? '<section class="season-plates" aria-label="More pictures">' + later.splice(0).map((id, i, all) => design.plate(id, ++plateNumber, { sizes: all.length > 1 ? '(min-width: 1000px) 560px, 100vw' : '(min-width: 1000px) 720px, 100vw' })).join('') + '</section>' : '';
   const contents = ['<a href="#books">' + pluralise(hrefs.length, 'book', 'books') + '</a>'];
