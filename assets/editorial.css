@@ -1409,7 +1409,10 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
    - characters: who they are in the text block, their key lines beside it;
    - what happens: each scene in the text block, its key line beside it;
    - form and language: how the book uses each term in the text block, what
-     the term means beside it, as a glossary sets its definitions.
+     the term means beside it, as a glossary sets its definitions;
+   - context: the chronology in the text block; the map in the text block
+     with its key beside it, as an atlas sets one; each critic's account in
+     the text block and the work it comes from beside the name.
 
    Below this width the notes follow what they belong to, as before. */
 
@@ -1562,6 +1565,75 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
     grid-column: 3;
     grid-row: 1 / -1;
     margin: 6px 0 0 !important;
+    color: var(--h-ink-soft, var(--ed-soft)) !important;
+    font-size: 16.5px !important;
+    line-height: 1.55;
+  }
+
+  /* Context. The sections reach across so their rules run the width of the
+     page, as the other parts' do; what is not a note stays in the text
+     block. */
+  .guide-body-context > .guide-jump,
+  .guide-body-context > section {
+    margin-right: calc(-1 * var(--guide-reach));
+  }
+
+  .guide-body-context .guide-dates > *,
+  .guide-body-context .guide-criticism > :not(.guide-critic) {
+    margin-right: var(--guide-reach);
+  }
+
+  .guide-body-context .guide-places {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+
+  .guide-body-context .guide-places > * {
+    grid-column: 1;
+  }
+
+  .guide-body-context .guide-places > .guide-place-list {
+    grid-column: 3;
+    grid-row: 2 / -1;
+    margin: 14px 0 0;
+  }
+
+  .guide-body-context .guide-place-list > div {
+    padding: 8px 0 9px;
+  }
+
+  .guide-body-context .guide-place-list > div:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .guide-body-context .guide-place-list dt {
+    font-size: 17.5px;
+  }
+
+  .guide-body-context .guide-place-list dd {
+    color: var(--h-ink-soft, var(--ed-soft));
+    font-size: 16.5px;
+    line-height: 1.55;
+  }
+
+  .guide-body-context .guide-critic {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+
+  .guide-body-context .guide-critic > * {
+    grid-column: 1;
+  }
+
+  .guide-body-context .guide-critic > .guide-critic-work {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    margin: 5px 0 0 !important;
     color: var(--h-ink-soft, var(--ed-soft)) !important;
     font-size: 16.5px !important;
     line-height: 1.55;

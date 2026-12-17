@@ -614,8 +614,12 @@ margin), the themes (the note on each piece of evidence beside it), and Form
 and language, where each term's definition stands in the margin level with
 it, as a glossary sets its definitions, and the measure keeps how the book
 uses the term and the example; it had been the one part of a guide set in a
-single column with the margin empty. Between 900 and 1180px there is not
-room for a third column, so the notes sit under the lines as before.
+single column with the margin empty. The Context page uses the margin too:
+the chronology keeps to the measure, the map's key stands beside the map as
+an atlas sets one, and each critic's account runs in the measure with the
+work it comes from in the margin, level with the critic's name. Between 900
+and 1180px there is not room for a third column, so the notes sit under the
+lines as before.
 
 **Finding one's way on a phone.** The index of acts or sections at the top of
 each part now stays at the top of the screen while one reads, and marks the
