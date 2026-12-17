@@ -909,6 +909,10 @@ to match the masthead.
   "Mark as read" buttons on What happens named "Mark Books 1–4 as read",
   which a voice-control user saying the words on the button would not reach.
   They are now named "Mark as read: Books 1–4".
+  The same slip was found on a key quotation once kept: the button reading
+  "Kept" was named "Remove from your commonplace book". It is now named
+  "Kept in your commonplace book", its pressed state saying the rest, and
+  the clear-search button in the quotation explorer is named by its term.
 - The keyboard order runs skip link, name, contents, search, My Library,
   sign in, dark mode, then the page, and every stop shows a focus mark.
   Smooth scrolling and transitions are switched off for readers who ask for

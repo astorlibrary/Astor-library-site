@@ -95,7 +95,9 @@ function setUpKeep(root, book, live) {
       const kept = inCommonplace(id);
       button.setAttribute('aria-pressed', String(kept));
       button.textContent = kept ? 'Kept' : 'Keep';
-      button.setAttribute('aria-label', (kept ? 'Remove from' : 'Keep in') + ' your commonplace book');
+      // The name begins with the word on the button, so that someone using
+      // voice control can say what they see; aria-pressed carries the state.
+      button.setAttribute('aria-label', (kept ? 'Kept' : 'Keep') + ' in your commonplace book');
     };
     button.addEventListener('click', () => {
       toggleCommonplace({ id, text, reference, book: book.title, bookHref: book.href });
