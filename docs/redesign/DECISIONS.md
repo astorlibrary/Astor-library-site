@@ -115,7 +115,7 @@ The changes below are grouped by area.
 
 **Left alone**
 
-- The study guides' prose. The close-reading prose was flagged in the report, and on Haydn's instruction every proposal was applied (see the report's *What was applied*).
+- The study guides' prose, apart from one *Doctor Faustus* line that repeated a superlative cut from its close reading. The close-reading prose was flagged in the report, and on Haydn's instruction every proposal was applied (see the report's *What was applied*).
 - The seasonal collection descriptions, which double as meta descriptions.
 - The wording in Revise and My Library, beside Astor Pro work.
 - "Free study guides" and "Open all year", at Haydn's request.

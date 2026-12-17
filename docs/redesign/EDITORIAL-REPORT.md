@@ -395,7 +395,7 @@ Two cards on the close-readings index repeated the same claims and were changed 
 
 None of the meta descriptions carried the flagged wording, so they are unchanged.
 
-The study guides were outside this report and are unchanged. One line there repeats a claim edited here: the *Doctor Faustus* guide's key quotations begin "The most famous compliment in English drama is a question…".
+The study guides were outside this report. At Haydn's request, the one line there that repeated a claim edited here was changed to match. The *Doctor Faustus* guide's key quotations now begin "The compliment is a question, and its measure of beauty is a fleet of warships." The rest of the guides are unchanged.
 
 Anything in Part 1 can be restored from the appendices.
 
