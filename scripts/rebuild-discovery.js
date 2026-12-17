@@ -167,7 +167,6 @@ function siteHeader() {
     '<a class="nav-link" href="/">Home</a>' +
     '<a class="nav-link" href="/explore/">Explore</a>' +
     '<a class="nav-link" href="/passage-room/">Passages</a>' +
-    '<a class="nav-link" href="/subjects/">Subjects</a>' +
     '<a class="nav-link" href="/authors/">Writers</a>' +
     '<a class="nav-link" href="/library/">All books</a>' +
     '<details class="browse-menu"><summary>Browse collections</summary><div class="browse-panel">' +
@@ -348,7 +347,7 @@ const subjects = subjectData.map(function (subject) {
 books.forEach(function (book) {
   book.subjects = subjects
     .filter(function (subject) { return subject.relatedBooks.includes(book.href); })
-    .map(function (subject) { return { title: subject.title, href: subject.href }; });
+    .map(function (subject) { return { title: subject.title }; });
 });
 
 const passages = [
@@ -906,12 +905,11 @@ if (!books.length || !authors.length || !studyEditions.length || !collections.le
 }
 
 const seasons = require('./seasonal-helpers').discoveryEntries(books);
-const entries = passages.concat(subjects, books, authors, studyEditions, collections, seasons);
+const entries = passages.concat(books, authors, studyEditions, collections, seasons);
 const index = {
   counts: {
     books: books.length,
     authors: authors.length,
-    subjects: subjects.length,
     studyEditions: studyEditions.length,
     collections: collections.length,
     passages: passages.length,
@@ -920,7 +918,6 @@ const index = {
   },
   books: books,
   authors: authors,
-  subjects: subjects,
   studyEditions: studyEditions,
   collections: collections,
   passages: passages,
@@ -971,18 +968,16 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   '<div class="search-results" id="explore-results" hidden></div>' +
   '<section class="search-start" id="explore-start" aria-label="Where to start">' +
   '<ul class="search-lead">' +
-  '<li><a href="/guides/"><b>Study guides</b><span>What happens, the characters, the themes and the key quotations of ' + guideRecords.length + ' books. Free to read on the web, no account.</span></a></li>' +
+  '<li><a href="/guides/"><b>Study guides</b><span>What happens, the characters, the themes and the key quotations of ' + guideRecords.length + ' books.</span></a></li>' +
   '<li><a href="/play/"><b>Revise</b><span>Ten questions on the book you are studying, then quizzes and flashcards on its key lines.</span></a></li>' +
-  '<li><a href="/library/"><b>Books</b><span>' + books.length + ' Astor editions in print: the complete text with summaries, notes and the history of the book.</span></a></li>' +
+  '<li><a href="/library/"><b>Books</b><span>' + books.length + ' Astor editions in print.</span></a></li>' +
   '</ul>' +
   '<div class="search-also"><h2>Also on the site</h2><ul>' +
-  '<li><a href="/passage-room/">Close readings</a><span>' + passages.length + ' famous passages with notes on the exact words. Free on the web.</span></li>' +
+  '<li><a href="/passage-room/">Close readings</a><span>' + passages.length + ' famous passages with notes on the exact words.</span></li>' +
   '<li><a href="/explore/quotations/">Quotations</a><span>Every key line in the guides, by book, theme and technique.</span></li>' +
   '<li><a href="/study/">Study Editions</a><span>Printed books with the text and its study material in one volume.</span></li>' +
   '<li><a href="/authors/">Writers</a><span>' + authors.length + ' lives, with every Astor edition by each.</span></li>' +
-  '<li><a href="/subjects/">Subjects</a><span>Gothic, tragedy, detective fiction, satire and eight more.</span></li>' +
   '<li><a href="/seasons/">The seasonal library</a><span>Reading for Halloween, Bonfire Night, Christmas and the rest of the year.</span></li>' +
-  '<li><a href="/reading-routes/">Reading routes</a><span>Book lists that cross the periods.</span></li>' +
   '</ul></div>' +
   '<p class="search-reference"><span>Reference</span> <a href="/explore/techniques/">Literary terms</a> <a href="/explore/timeline/">Timeline</a> <a href="/explore/characters/">Character maps</a> <a href="/explore/themes/">Themes across the library</a> <a href="/explore/map/">Map of settings</a> <a href="/explore/compare/">Two books side by side</a></p>' +
   '</section>' +
@@ -992,12 +987,11 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   browseList('Close readings', passages) +
   browseList('Study Editions', byTitle(studyEditions.filter(function (item) { return String(item.href).startsWith('/'); }))) +
   browseList('Writers', byTitle(authors)) +
-  browseList('Subjects', subjects) +
   browseList('Seasons', entries.filter(function (entry) { return entry.type === 'season'; })) +
   '</section>' +
   '</main>' +
   '<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div>' +
-  '<div class="footer-links"><a href="/about/">About</a><a href="/passage-room/">Close readings</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/reading-routes/">Reading routes</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer>' +
+  '<div class="footer-links"><a href="/about/">About</a><a href="/passage-room/">Close readings</a><a href="/authors/">Writers</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer>' +
   '</body></html>';
 
 fs.mkdirSync(path.join(root, 'explore'), { recursive: true });
@@ -1036,89 +1030,11 @@ const authorsHtml = '<!doctype html><html lang="en"><head>' +
   '<section class="authors-intro"><p>Anthologies are listed under each writer they include.</p></section>' +
   '<section class="featured-authors" aria-labelledby="featured-authors-title"><div class="section-title"><p class="kicker">Lives</p><h2 id="featured-authors-title">Biographies.</h2></div>' + featuredAuthorCards + '</section>' +
   '<section class="author-directory" id="all-writers" aria-labelledby="all-writers-title"><div class="author-directory-head"><div><p class="kicker">A to Z</p><h2 id="all-writers-title">All writers.</h2></div><p>' + authors.length + ' writers, each listed with their books.</p></div><div class="author-directory-grid">' + authorDirectoryCards + '</div></section>' +
-  '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Author pages, complete classic texts and study guides.</p></div><div class="footer-links"><a href="/library/">All books</a><a href="/explore/">Search</a><a href="/reading-routes/">Reading routes</a></div></footer></body></html>';
+  '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Author pages, complete classic texts and study guides.</p></div><div class="footer-links"><a href="/library/">All books</a><a href="/explore/">Search</a></div></footer></body></html>';
 
 fs.mkdirSync(path.join(root, 'authors'), { recursive: true });
 fs.writeFileSync(path.join(root, 'authors/index.html'), authorsHtml);
 
-const collectionSections = collections.map(function (collection) {
-  const collectionBooks = collection.relatedBooks?.length
-    ? collection.relatedBooks.map(function (href) { return books.find(function (book) { return book.href === href; }); }).filter(Boolean)
-    : books.filter(function (book) { return book.collection === collection.title; });
-  const links = collectionBooks
-    .sort(function (a, b) { return a.title.localeCompare(b.title, 'en'); })
-    .map(function (book) {
-      return '<a href="' + escapeHtml(book.href) + '"><span>' + escapeHtml(book.title) + '</span><small>' + escapeHtml(book.author) + '</small></a>';
-    }).join('');
-  return '<section class="index-group" id="index-' + collection.href.replace(/\//g, '') + '"><h2><a href="' + collection.href + '">' + escapeHtml(collection.title) + '</a></h2><div class="index-links">' + links + '</div></section>';
-}).join('');
-
-const studyLinks = studyEditions
-  .slice()
-  .sort(function (a, b) { return a.title.localeCompare(b.title, 'en'); })
-  .map(function (edition) {
-    const external = /^https?:\/\//i.test(edition.href);
-    const label = external ? edition.typeLabel + ' · on Amazon &nearr;' : edition.typeLabel;
-    return '<a href="' + escapeHtml(edition.href) + '"' + (external ? ' target="_blank" rel="noopener noreferrer"' : '') + '><span>' + escapeHtml(edition.title) + '</span><small>' + label + '</small></a>';
-  })
-  .join('');
-
-const authorLinks = authors
-  .map(function (author) { return '<a href="' + escapeHtml(author.href) + '"><span>' + escapeHtml(author.title) + '</span><small>' + author.bookCount + (author.bookCount === 1 ? ' book' : ' books') + '</small></a>'; })
-  .join('');
-
-const subjectLinks = subjects
-  .map(function (subject) { return '<a href="' + escapeHtml(subject.href) + '"><span>' + escapeHtml(subject.title) + '</span><small>' + subject.bookCount + (subject.bookCount === 1 ? ' book' : ' books') + ' in the guide</small></a>'; })
-  .join('');
-
-const passageLinks = passages
-  .map(function (passage) { return '<a href="' + escapeHtml(passage.href) + '"><span>' + escapeHtml(passage.title) + '</span><small>' + escapeHtml(passage.typeLabel) + '</small></a>'; })
-  .join('');
-
-const siteIndexHtml = '<!doctype html><html lang="en"><head>' +
-  '<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
-  '<title>Site Index | Astor Library</title><meta name="description" content="Every Astor Library book, close reading, writer, subject guide, free guide, study edition and reading route, on one page.">' +
-  '<link rel="stylesheet" href="/assets/styles.css"><style>' +
-  '.site-index-quick{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 60px}.site-index-quick a{font-family:system-ui,-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif;font-weight:800;color:var(--wine-text,var(--burgundy));border:1px solid var(--line);background:var(--surface,#fff8ef);padding:10px 13px;text-decoration:none}.index-group{border-top:1px solid var(--line);padding:38px 0 14px}.index-group h2{font-size:clamp(34px,5vw,58px);line-height:.95;letter-spacing:-.04em;margin:0 0 22px}.index-group h2 a{text-decoration:none}.index-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.index-links>a{display:flex;flex-direction:column;gap:6px;min-height:92px;border:1px solid var(--line);background:rgba(var(--surface-rgb,255,248,239),0.86);padding:15px;text-decoration:none}.index-links span{font-size:21px;font-weight:700;line-height:1.08}.index-links small{font-family:system-ui,-apple-system,BlinkMacSystemFont,\'Segoe UI\',sans-serif;color:var(--text-muted,var(--muted));line-height:1.35}@media(max-width:820px){.index-links{grid-template-columns:1fr}}' +
-  '</style></head><body>' + siteHeader() +
-  '<main class="page-wrap"><section class="page-intro"><div><p class="kicker">Complete directory</p><h1>Site index.</h1><p class="deck">Links to every book, close reading, writer, subject guide, study edition and collection currently available from Astor Library.</p></div><aside class="source-note"><p><strong>' + books.length + ' books, ' + passages.length + ' close readings, ' + subjects.length + ' subject guides, ' + authors.length + ' writers and ' + studyEditions.length + ' study editions, plus the study tools.</strong> Use the catalogue search to filter these entries, or browse the sections below.</p><div class="button-row"><a class="button primary" href="/explore/">Search everything</a><a class="button secondary" href="/passage-room/">Read a passage</a></div></aside></section>' +
-  '<nav class="site-index-quick" aria-label="Site index sections"><a href="#seasons">Seasons</a><a href="#passages">Close readings</a><a href="#subjects">Subjects</a><a href="#writers">Writers</a><a href="#books">Books by collection</a><a href="#study-editions">Study editions</a><a href="#tools">Study tools</a><a href="/about/">About Astor Library</a><a href="/editorial/">Editorial standards</a></nav>' +
-  // The tools are part of the site and belong in a page that calls itself a
-  // complete directory; they are listed by hand because there are few of them
-  // and each needs a sentence rather than a category.
-  '<section class="index-group" id="tools"><h2><a href="/play/">Study tools</a></h2><div class="index-links">' + [
-    ['/guides/', 'Study guides', 'Plot, characters, themes, quotations, language and context'],
-    ['/play/', 'Revise', 'Quizzes and flashcards on each book'],
-    ['/play/who-said-it/', 'Who said it?', 'Name the speaker of a line'],
-    ['/play/fill-the-line/', 'Fill the line', 'Put the missing words back into a speech'],
-    ['/play/theme-match/', 'Theme match', 'Decide which theme a quotation carries'],
-    ['/play/technique-spotter/', 'Technique spotter', 'Name the device doing the work'],
-    ['/play/character-identification/', 'Who is this?', 'A character described without being named'],
-    ['/play/order-the-plot/', 'Order the plot', 'Put acts, chapters and scenes back in sequence'],
-    ['/play/which-book/', 'Which book?', 'One line, the whole library'],
-    ['/play/context-sprint/', 'Which year?', 'Place an event in the right year'],
-    ['/play/opening-lines/', 'Opening lines', 'Name the book from its first sentence'],
-    ['/play/flashcards/', 'Flashcards', 'Spaced repetition over a title’s quotations'],
-    ['/today/', 'Today', 'Five questions a day on books, plays and poems'],
-    ['/explore/quotations/', 'Quotation explorer', 'Search and filter every quotation'],
-    ['/explore/timeline/', 'Literature timeline', 'Every book in order, with its dates'],
-    ['/explore/characters/', 'Character maps', 'Who is linked to whom in each book'],
-    ['/explore/themes/', 'Themes across the library', 'Themes the books share'],
-    ['/explore/techniques/', 'Literary terms', 'Literary terms, with examples'],
-    ['/explore/map/', 'Map of settings', 'Where the books are set'],
-    ['/explore/compare/', 'Compare two texts', 'Shared themes and techniques side by side'],
-    ['/my-library/', 'My Library', 'Saved books, reading progress, scores and kept quotations']
-  ].map(tool => '<a href="' + tool[0] + '"><span>' + tool[1] + '</span><small>' + tool[2] + '</small></a>').join('') + '</div></section>' +
-  '<section class="index-group" id="seasons"><h2><a href="/seasons/">The seasonal library</a></h2><div class="index-links">' + seasons.map(season => '<a href="' + season.href + '"><span>' + escapeHtml(season.title) + '</span><small>Books and reading · open all year</small></a>').join('') + '</div></section>' +
-  '<section class="index-group" id="passages"><h2><a href="/passage-room/">Close readings</a></h2><div class="index-links">' + passageLinks + '</div></section>' +
-  '<section class="index-group" id="subjects"><h2><a href="/subjects/">Subject guides</a></h2><div class="index-links">' + subjectLinks + '</div></section>' +
-  '<section class="index-group" id="writers"><h2><a href="/authors/">Writers</a></h2><div class="index-links">' + authorLinks + '</div></section>' +
-  '<div id="books">' + collectionSections + '</div>' +
-  '<section class="index-group" id="study-editions"><h2><a href="/study/">Study editions</a></h2><div class="index-links">' + studyLinks + '</div></section>' +
-  '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/passage-room/">Close readings</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/explore/">Explore</a><a href="/reading-routes/">Reading routes</a></div></footer></body></html>';
-
-fs.mkdirSync(path.join(root, 'site-index'), { recursive: true });
-fs.writeFileSync(path.join(root, 'site-index/index.html'), siteIndexHtml);
 
 console.log('Rebuilt discovery with ' + entries.length + ' searchable entries.');
 

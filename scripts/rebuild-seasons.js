@@ -113,12 +113,12 @@ for (const s of seasons) {
     '<div class="season-wrap season-content">' +
     '<section class="season-introduction" id="books"><h2 class="season-label">The collection</h2><div>' + s.intro.map(p => '<p>' + e(p) + '</p>').join('') + '</div></section>' +
     sections + gathered +
-    (free.length ? '<section class="season-resources" id="resources"><header class="season-section-head"><h2>Close readings</h2><p>Passages from these books, read line by line, free on this site.</p></header>' + resourceList(free) + '</section>' : '') +
+    (free.length ? '<section class="season-resources" id="resources"><header class="season-section-head"><h2>Close readings</h2><p>Passages from these books, read line by line.</p></header>' + resourceList(free) + '</section>' : '') +
     (studies.length ? '<section class="season-resources" id="study-editions"><header class="season-section-head"><h2>Study editions</h2><p>Printed editions for students, with closer analysis, key quotations and context.</p></header>' + resourceList(studies) + '</section>' : '') +
     '<aside class="season-note" id="reading-note"><h2 class="season-label">A note on the season</h2><div><h3>' + e(s.readingNote.title) + '</h3>' + s.readingNote.paragraphs.map(p => '<p>' + e(p) + '</p>').join('') +
     (s.readingNote.sources?.length ? '<p class="season-sources-label">Sources</p><ol class="season-sources">' + s.readingNote.sources.map(r => '<li><a href="' + e(r.href) + '">' + e(r.label) + '</a></li>').join('') + '</ol>' : '') + '</div></aside>' +
     '<section class="season-credits" id="pictures"><h2 class="season-label">The pictures</h2><div><ol>' + design.credits(d.plates) + '</ol>' +
-    '<p>Every picture is a historical print, drawing or printed page, reproduced from a public collection without retouching. <a href="/picture-credits/">All picture credits and rights</a>.</p></div></section>' +
+    '<p><a href="/picture-credits/">All picture credits</a></p></div></section>' +
     '<section class="season-year" aria-labelledby="season-year-title"><h2 class="season-label" id="season-year-title">The rest of the year</h2><div>' + almanac(s.slug) + '</div></section>' +
     '</div></main><script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, '\\u003c') + '</script>' + footer;
   const dir = path.join('seasons', s.slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, 'index.html'), html);
@@ -150,7 +150,7 @@ for (const s of seasons) {
   const home = head('The Seasonal Library', 'Books for Halloween, Christmas, Bonfire Night and the changing seasons, with close readings and study editions.') +
     '<main class="season-page season-index" id="main-content">' +
     '<header class="season-index-head"><div class="season-wrap"><p class="season-kicker">A year of reading</p><h1>The Seasonal Library</h1>' +
-    '<p class="season-deck">' + SeasonCount + ' collections for the seasons and festivals of the year, each printed with pictures from the period. Every collection stays open all year.</p></div></header>' +
+    '<p class="season-deck">' + SeasonCount + ' collections for the seasons and festivals of the year, each printed with pictures from the period.</p></div></header>' +
     '<div class="season-wrap season-content">' +
     '<section class="season-year season-year-index" aria-labelledby="almanac-title"><h2 class="season-label" id="almanac-title">The almanac</h2><div>' + almanac(null) + '</div></section>' +
     '<section class="season-directory" aria-labelledby="collections-title"><h2 class="season-label" id="collections-title">The collections</h2><ol class="season-entries">' + [...inCalendarOrder.filter(s => s.slug === 'bonfire-night'), ...inCalendarOrder.filter(s => s.slug !== 'bonfire-night')].map(entry).join('') + '</ol></section>' +
@@ -178,7 +178,7 @@ for (const s of seasons) {
   if (used.size !== design.inventory.length) throw new Error('A picture in the inventory is not used by any collection');
   const page = head('Picture credits', 'The historical engravings, drawings and printed pages used in the Astor Seasonal Library, with their artists, sources and licences.') +
     '<main class="season-page credits-page" id="main-content"><header class="season-index-head"><div class="season-wrap"><p class="season-kicker">The Seasonal Library</p><h1>Picture credits</h1>' +
-    '<p class="season-deck">The pictures in the Seasonal Library are historical prints, drawings and printed pages, reproduced from public collections. Each was checked for use by a commercial publisher before it was chosen.</p></div></header>' +
+    '<p class="season-deck">The pictures in the Seasonal Library are historical prints, drawings and printed pages, reproduced from public collections.</p></div></header>' +
     '<div class="season-wrap season-content"><section class="season-introduction"><h2 class="season-label">The rights</h2><div>' +
     '<p>Pictures from The Metropolitan Museum of Art are released by the Museum under Creative Commons Zero, and those from Wellcome Collection carry the Public Domain Mark: both may be used for any purpose. The British Library released its scans of the 1843 <cite>Christmas Carol</cite> plates, and the 1845 <cite>Chimes</cite> pages come from the University of California Libraries’ copy on the Internet Archive, recorded there as not in copyright.</p>' +
     '<p>Every artist here died more than seventy years ago. In the United Kingdom a faithful photograph or scan of a flat work that is out of copyright does not create a new copyright, so the reproductions are as free to use as the originals.</p>' +

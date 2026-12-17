@@ -1,4 +1,4 @@
-// Gives the writer, subject, passage and reading-list pages the same plain
+// Gives the writer and passage pages the same plain
 // shape as the book and collection pages.
 //
 // These pages were built as showpieces: a coloured panel at the top with a
@@ -106,64 +106,6 @@ function authorPage(html) {
   });
 }
 
-// --- subject guides ---------------------------------------------------------------
-function subjectPage(html) {
-  return html.replace(/(<main\b[^>]*class="[^"]*\bsubject-guide-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
-    body = body.replace(/<section class="subject-guide-hero">[\s\S]*?<\/section>/, hero => {
-      const title = headingText(inner(hero, 'h1'));
-      const deck = inner(hero, 'p', 'deck');
-      return '<section class="page-intro hub-intro subject-guide-hero"><h1>' + title + '</h1>' + (deck ? '<p class="deck">' + deck + '</p>' : '') + '</section>';
-    });
-    body = body.replace(/<section class="subject-facts"[^>]*>[\s\S]*?<\/section>/, facts => datesList(facts, 'subject-dates'));
-    // The opening heading is a thesis or an instruction; the section is the
-    // guide's introduction, and says so.
-    body = body.replace(/(<section class="subject-opening">[\s\S]*?)<h2>[\s\S]*?<\/h2>/, '$1<h2>Introduction</h2>');
-    body = body.replace(/<section class="subject-method"([^>]*)>([\s\S]*?)<\/section>/, (method, attributes, content) => {
-      const id = (content.match(/<h2 id="([^"]+)"/) || [])[1] || 'subject-method-title';
-      const points = [...content.matchAll(/<article><span>\d+\s*·\s*([\s\S]*?)<\/span><h3>([\s\S]*?)<\/h3><p>([\s\S]*?)<\/p><\/article>/g)]
-        .map(match => '<article><h3>' + match[1] + '</h3><p>' + headingText(match[2]) + '. ' + match[3] + '</p></article>');
-      return '<section class="subject-method hub-section"' + attributes + '><h2 id="' + id + '">What to look for</h2><div class="subject-method-grid hub-points">' + points.join('') + '</div></section>';
-    });
-    body = body.replace(/<section class="subject-shelf"([^>]*)>([\s\S]*?)<\/section>/, (shelf, attributes, content) => {
-      const id = (content.match(/<h2 id="([^"]+)"/) || [])[1] || 'subject-books-title';
-      const cards = [...content.matchAll(/<article class="subject-book"><a href="([^"]+)">([\s\S]*?)<\/a><\/article>/g)].map(match => {
-        const card = match[2];
-        const year = plain(inner(card.replace(/<img\b[^>]*>/, ''), 'p'));
-        const author = plain(inner(card, 'small'));
-        return bookEntry({
-          href: match[1],
-          ...imageOf(card),
-          title: inner(card, 'h3'),
-          meta: [author, year].filter(Boolean).join(' · '),
-          copy: inner(card, 'span').replace(/<span aria-hidden="true">[\s\S]*$/, '')
-        });
-      });
-      return '<section class="subject-shelf hub-section"' + attributes + '><h2 id="' + id + '">The books</h2><div class="subject-book-grid hub-books">' + cards.join('') + '</div></section>';
-    });
-    body = body.replace(/<section class="subject-close-reading">([\s\S]*?)<\/section>/, (reading, content) => {
-      const lead = headingText(inner(content, 'h2'));
-      const paragraphs = [...content.matchAll(/<p>([\s\S]*?)<\/p>/g)].map(match => match[1]);
-      if (lead && paragraphs.length) paragraphs[0] = lead + '. ' + paragraphs[0];
-      return '<section class="subject-close-reading hub-section"><h2>Reading closely</h2>' + paragraphs.map(text => '<p>' + text + '</p>').join('') + '</section>';
-    });
-    body = body.replace(/<section class="subject-terms"([^>]*)>([\s\S]*?)<\/section>/, (terms, attributes, content) => {
-      const id = (content.match(/<h2 id="([^"]+)"/) || [])[1] || 'subject-terms-title';
-      const items = [...content.matchAll(/<article><h3>([\s\S]*?)<\/h3><p>([\s\S]*?)<\/p><\/article>/g)].map(match => '<div><dt>' + match[1] + '</dt><dd>' + match[2] + '</dd></div>');
-      return '<section class="subject-terms hub-section"' + attributes + '><h2 id="' + id + '">Terms</h2><dl class="hub-terms">' + items.join('') + '</dl></section>';
-    });
-    body = body.replace(/<section class="subject-resources">([\s\S]*?)<\/section>/, (resources, content) => {
-      const links = [...content.matchAll(/<a href="([^"]+)"><b>([\s\S]*?)<\/b><span>([\s\S]*?)<\/span><\/a>/g)].map(match => '<li><a href="' + match[1] + '">' + match[2] + '</a> ' + match[3] + '</li>');
-      return links.length ? '<section class="subject-resources hub-section"><h2>See also</h2><ul class="hub-links">' + links.join('') + '</ul></section>' : '';
-    });
-    body = body.replace(/<section class="subject-sources">([\s\S]*?)<\/section>/, (sources, content) => {
-      const list = (content.match(/<nav class="source-list"[\s\S]*?<\/nav>/) || [''])[0];
-      return '<section class="subject-sources hub-section"><h2>Sources</h2>' + list + '</section>';
-    });
-    body = stripHeadingStops(stripLabels(body));
-    return open + body + close;
-  });
-}
-
 // --- the two directories ------------------------------------------------------------
 function coversOf(block, count) {
   return [...block.matchAll(/<img\b[^>]*\bsrc="([^"]+)"[^>]*>/g)].slice(0, count).map(match => '<img src="' + match[1] + '" alt="" loading="lazy" decoding="async">').join('');
@@ -196,26 +138,6 @@ function authorsIndex(html) {
   });
 }
 
-function subjectsIndex(html) {
-  return html.replace(/(<main\b[^>]*class="[^"]*\bsubjects-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
-    body = body.replace(/<section class="subjects-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + inner(hero, 'h1') + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + ' There are also <a href="/reading-routes/">reading lists</a> that group books around a question.</p></section>');
-    body = body.replace(/<section class="subjects-intro">[\s\S]*?<\/section>\s*/, '');
-    body = body.replace(/(<section class="subject-directory"[^>]*>)([\s\S]*?)(<\/section>)/, (section, start, content, end) => {
-      const entries = [...content.matchAll(/<article class="subject-directory-card"><a href="([^"]+)">([\s\S]*?)<\/a><\/article>/g)].map(match => {
-        const card = match[2];
-        const text = card.replace(/<div class="subject-index-covers"[\s\S]*?<\/div>/, '');
-        const count = (plain(inner(text, 'p', 'kicker')).match(/(\d+ books?)/) || [])[1] || '';
-        return directoryEntry(match[1], coversOf(card, 3), inner(text, 'h2'), count, inner(text.replace(/<p class="kicker">[\s\S]*?<\/p>/, ''), 'p'));
-      });
-      return start + '<h2 id="subject-guides-title">All subject guides</h2><div class="hub-entries">' + entries.join('') + '</div>' + end;
-    });
-    body = body.replace(/<section class="subjects-reference">[\s\S]*?<\/section>\s*/, '');
-    body = stripHeadingStops(stripLabels(body));
-    return open + body + close;
-  });
-}
-
 // --- the Passage Room ---------------------------------------------------------------
 function passageHub(html) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bpassage-room-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
@@ -230,18 +152,6 @@ function passageHub(html) {
     body = body.replace(/<i class="passage-card-form">[\s\S]*?<\/i>|<span class="passage-card-number">[\s\S]*?<\/span>|<b>Read with the notes <span aria-hidden="true">&rarr;<\/span><\/b>/g, '');
     body = stripHeadingStops(stripLabels(body));
     return open + body + close;
-  });
-}
-
-// --- reading lists --------------------------------------------------------------------
-function readingRoutes(html, href) {
-  if (href !== '/reading-routes/') return html;
-  return html.replace(/(<main\b[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
-    body = body.replace(/<section class="page-intro"><div class="route-intro">([\s\S]*?)<\/div>\s*<aside class="source-note">[\s\S]*?<\/aside><\/section>/, (intro, content) =>
-      '<section class="page-intro hub-intro">' + content.replace(/<p class="kicker">[\s\S]*?<\/p>\s*/, '') + '</section>');
-    body = body.replace(/<span class="route-number">[\s\S]*?<\/span>/g, '');
-    body = stripHeadingStops(stripLabels(body));
-    return open.replace('<main', '<main data-hub="routes"') + body + close;
   });
 }
 
@@ -303,11 +213,8 @@ function classicPage(html, discovery) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bclassic-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     const collections = (discovery && discovery.collections) || [];
     const books = (discovery && discovery.books) || [];
-    // How to search the books continues the deck, inside the introduction,
-    // so the two read as one account opposite the title.
-    const searchNote = '<p class="classic-search-note">All ' + books.length + ' books can be searched by title, writer, period or subject on the <a href="/library/">All books</a> page. Each book page introduces the book, lists what the Astor edition contains with every format and where to buy it, and gives its publication history and sources. Most also link to a free study guide.</p>';
     body = body.replace(/<section class="classic-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p>' + searchNote + '</section>');
+      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p></section>');
     body = body.replace(/\s*<section class="classic-intro">[\s\S]*?<\/section>/, '');
     body = body.replace(/<section class="section-title">[\s\S]*?<\/section>\s*/, '');
     body = body.replace(/<section class="classic-periods"([^>]*)>([\s\S]*?)<\/section>/, (section, attributes, content) => {
@@ -330,10 +237,9 @@ function classicPage(html, discovery) {
       '<section class="classic-reading hub-section"><h2>The editions</h2><p>Every Astor edition prints the complete text. The prose editions add chapter summaries, explanatory notes and historical context; the Shakespeare editions add scene summaries, line numbers and notes on the same page. Study Editions, printed for students, add closer analysis, key quotations and context. Some books are also published in hardback or for Kindle.</p></section>');
     body = body.replace(/<section class="section-title">[\s\S]*?<\/section>\s*<section class="classic-ways">[\s\S]*?<\/section>/,
       '<section class="classic-ways hub-section"><h2>More ways to browse</h2><ul class="hub-links">' +
-      '<li><a href="/library/">All books</a>, searchable by title, writer, period or subject</li>' +
-      '<li><a href="/reading-routes/">Reading lists</a> that group books from different periods around a question</li>' +
-      '<li><a href="/subjects/">Subject guides</a> to forms such as tragedy, comedy and Gothic fiction</li>' +
-      '<li><a href="/guides/">Study guides</a> to each book, free to read</li></ul></section>');
+      '<li><a href="/library/">All books</a></li>' +
+      '<li><a href="/authors/">Writers</a></li>' +
+      '<li><a href="/guides/">Study guides</a></li></ul></section>');
     body = stripHeadingStops(stripLabels(body));
     return open.replace('<main', '<main data-hub="classic"') + body + close;
   });
@@ -344,11 +250,8 @@ function plainHubPage(html, href, discovery) {
   html = passagePage(html);
   html = hardbacksPage(html);
   html = authorPage(html);
-  html = subjectPage(html);
   html = authorsIndex(html);
-  html = subjectsIndex(html);
   html = passageHub(html);
-  html = readingRoutes(html, href);
   return html;
 }
 

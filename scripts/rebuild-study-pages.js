@@ -278,7 +278,7 @@ function buildPages() {
     description: 'Search every quotation in the Astor Library study guides by word or speaker, or narrow them by book, character, theme, technique or period.',
     kicker: 'Explore',
     heading: 'Every quotation.',
-    deck: 'Every quotation in the study guides, each checked word for word against its source text. Search by word or speaker, or narrow by book, character, theme or technique.',
+    deck: 'Search by word or speaker, or narrow by book, character, theme or technique.',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Quotations</span>',
     module: 'quotation-explorer.mjs',
     mount: `  <div class="astor-qx">
@@ -372,7 +372,7 @@ function buildPages() {
   <div id="astor-map-list"></div>`,
     fallback: 'The map needs JavaScript. Each book page names its settings in the “At a glance” panel.',
     tail: '',
-    links: [{ href: '/explore/timeline/', label: 'Timeline' }, { href: '/subjects/travel-and-landscape/', label: 'Travel &amp; landscape' }]
+    links: [{ href: '/explore/timeline/', label: 'Timeline' }]
   }));
 
   // --- explore: compare ---
@@ -389,7 +389,7 @@ function buildPages() {
     intro: '  <div class="astor-chooser" id="astor-compare-chooser" data-paired="' + escapeHtml(JSON.stringify(PAIRED_EDITIONS)) + '"></div>',
     mount: '  <div id="astor-compare"></div>',
     fallback: 'This needs JavaScript. Each book page lists its own themes and techniques.',
-    links: [{ href: '/reading-routes/', label: 'Reading routes' }, { href: '/explore/quotations/', label: 'Quotation explorer' }]
+    links: [{ href: '/explore/quotations/', label: 'Quotation explorer' }]
   }));
 
   // --- offline ---

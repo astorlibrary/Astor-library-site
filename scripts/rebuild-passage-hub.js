@@ -76,7 +76,7 @@ const sections = ROOMS.map(([key, title, heading, deck]) =>
 
 let hub = fs.readFileSync(hubFile, 'utf8');
 const start = hub.indexOf('    <nav class="passage-hub-nav"');
-const end = hub.lastIndexOf('  </section>\n  <section class="passage-next">');
+const end = hub.lastIndexOf('  </section>\n</main>');
 if (start < 0 || end < 0) throw new Error('Could not find the rooms section of the Passage Room hub');
 hub = hub.slice(0, start) + '    ' + nav + '\n' + sections + hub.slice(end);
 

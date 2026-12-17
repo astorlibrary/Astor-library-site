@@ -41,7 +41,6 @@ test('seasonal pages are discoverable, canonical and accurately described for se
     assert.equal(seo.metadata(html).noindex,false);
     assert.ok(sitemap.includes('https://astorlibrary.com'+href));
     assert.ok(search.includes(`href="${href}"`));
-    assert.ok(htmlAt('/site-index/').includes(`href="${href}"`));
     const schemas=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     const collection=schemas.filter(s=>s['@type']==='CollectionPage');
     assert.equal(collection.length,1);

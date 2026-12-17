@@ -28,7 +28,7 @@ test('every dark-only token read by a stylesheet has a light fallback', () => {
 
 test('every theme token the stylesheets reach for is defined for dark mode', () => {
   const family = /^--(surface|surface-paper|surface-sand|surface-rgb|tint-amount|tint-ground|text|text-soft|text-muted|text-faint|line-rgb|wine-text|wine-rgb|gold-text|green-text|green-rgb|red-text|red-rgb|navy-rule|map-[a-z-]+|[a-z-]+-ink)$/;
-  const inline = [...['about', 'editorial', 'reading-routes', 'site-index', 'study', 'gone']
+  const inline = [...['about', 'study', 'gone']
     .map(page => ({ name: `${page}/index.html`, css: read(`${page}/index.html`) }))];
   for (const { name, css } of [...sheets, ...inline]) {
     for (const [, token] of css.matchAll(/var\((--[\w-]+)\s*,/g)) {

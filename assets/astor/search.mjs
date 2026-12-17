@@ -9,33 +9,31 @@
 // one entry per destination, { k: kind, t: title, h: address, n: note, s:
 // the words somebody might type }. Nothing here touches the page.
 
-// What each kind of result is called, and what a reader needs to know before
-// opening one: the web study guides are open, a Study Edition is a printed
-// book.
+// What each kind of result is called; a Study Edition is marked as a
+// printed book.
 export const KINDS = {
   'Book': { label: 'Book', group: 'Books', note: 'The Astor edition' },
-  'Study guide': { label: 'Study guide', group: 'Study guides', access: 'Free on the web' },
-  'Key quotations': { label: 'Study guide', group: 'Study guides', access: 'Free on the web' },
-  'Guide part': { label: 'Study guide', group: 'Study guides', access: 'Free on the web' },
-  'Scene': { label: 'What happens', group: 'Acts, scenes and chapters', access: 'Free on the web' },
-  'Revise': { label: 'Revise', group: 'Revise', access: 'Free quizzes' },
+  'Study guide': { label: 'Study guide', group: 'Study guides' },
+  'Key quotations': { label: 'Study guide', group: 'Study guides' },
+  'Guide part': { label: 'Study guide', group: 'Study guides' },
+  'Scene': { label: 'What happens', group: 'Acts, scenes and chapters' },
+  'Revise': { label: 'Revise', group: 'Revise' },
   'Quotation': { label: 'Quotation', group: 'Quotations', access: 'With analysis' },
-  'Close reading': { label: 'Close reading', group: 'Close readings', access: 'Free on the web' },
+  'Close reading': { label: 'Close reading', group: 'Close readings' },
   'Study Edition': { label: 'Study Edition', group: 'Study Editions', access: 'Printed book' },
   'Character': { label: 'Character', group: 'Characters' },
   'Theme': { label: 'Theme', group: 'Themes' },
   'Technique': { label: 'Literary term', group: 'Literary terms' },
   'Writer': { label: 'Writer', group: 'Writers' },
-  'Subject': { label: 'Subject', group: 'Subjects and collections' },
-  'Collection': { label: 'Collection', group: 'Subjects and collections' },
-  'Seasonal': { label: 'Season', group: 'Subjects and collections' },
+  'Collection': { label: 'Collection', group: 'Collections' },
+  'Seasonal': { label: 'Season', group: 'Collections' },
   'Tool': { label: 'On the site', group: 'On the site' }
 };
 
 // The order the Search page sets its groups in.
 export const GROUP_ORDER = [
   'Books', 'Study guides', 'Revise', 'Quotations', 'Acts, scenes and chapters', 'Close readings', 'Study Editions',
-  'Characters', 'Themes', 'Literary terms', 'Writers', 'Subjects and collections', 'On the site'
+  'Characters', 'Themes', 'Literary terms', 'Writers', 'Collections', 'On the site'
 ];
 
 export function kindInfo(kind) {

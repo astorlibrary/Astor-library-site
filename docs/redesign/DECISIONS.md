@@ -17,6 +17,34 @@ the new ones are *The type's three voices*, *Book pages*, *Collection pages*,
 *The indexes*, *Search* and *The reference tools*, and *The study guides*
 gains *A guide's opening page*.
 
+## What was taken out
+
+Haydn's third note: remove what is unnecessary, and stop explaining and
+reassuring. Withdrawn, each with a permanent redirect in `_redirects` and a
+check in `check-site.js` that the pages and links stay gone:
+
+- the twelve subject guides and their index (`/subjects/*` to `/guides/`);
+- the reading routes, which the site also called reading lists
+  (`/reading-routes/*` to `/library/`);
+- the editorial standards page (to `/about/`) and the site index (to
+  `/explore/`, whose "Everything, by name" lists the same pages).
+
+Book pages lose their Subject row; the subjects stay in the data only as the
+genre in each book's structured data. Close readings lose the "Read the
+tragedy guide" buttons; the retired slide guides that redirected to a subject
+now go to Shakespeare or Ancient & Epic.
+
+Lines cut because they explained or reassured: "free to read here with no
+account", "every quotation has been checked against a named text", "each one
+covers …", "Free on the web" in search results, "The summaries are our own",
+"checked for use by a commercial publisher", the book pages' "Dates and
+publication details are checked against the sources listed", About's *How
+the facts are checked* and *What needs an account*, and the account page's
+"Nothing on the site" aside. Intros on the guides, Study Editions, hardbacks,
+All books, close readings and quotations pages are now a line each. The
+privacy notice keeps the wording Haydn approved, less its mention of subject
+pages.
+
 ## What the books themselves say
 
 The covers are the primary reference. Across the catalogue they share:

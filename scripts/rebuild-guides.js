@@ -573,7 +573,6 @@ function context(book) {
         '<p class="guide-critic-work">' + criticSource(view) + '</p>' +
         '<p>' + withTitles(view.summary) + '</p></div>'
       ).join('') +
-      '<p class="guide-small">The summaries are our own. Short quotations are from the works named or from the ' + (['play', 'poem'].includes(book.form) ? book.form : 'book') + '.</p>' +
       '</section>');
   }
   const jump = [];
@@ -785,7 +784,7 @@ function guidesHome(books, discovery) {
   const setTexts = SET_TEXTS.map(slug => books.find(book => book.slug === slug)).filter(Boolean);
   const setGroup = setTexts.length
     ? '<section class="guides-group guides-set" aria-labelledby="guides-set-title" data-guides-set><h2 id="guides-set-title">Set for GCSE</h2>' +
-      '<p class="guides-set-note">The Shakespeare plays and nineteenth-century novels on AQA’s GCSE English Literature list, each with a way straight to its key quotations and themes.</p>' +
+      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p>' +
       '<ul class="guides-list guides-set-list">' + setTexts.map(book =>
         '<li><a href="' + guideHref(book.slug) + '"><span class="guides-title">' + escapeHtml(shortTitle(book)) + '</span><span class="guides-author">' + escapeHtml(book.author) + '</span></a>' +
         '<span class="guides-set-links"><a href="' + guideHref(book.slug, 'quotations') + '">Key quotations</a><a href="' + guideHref(book.slug, 'themes') + '">Themes</a></span></li>').join('') +
@@ -795,7 +794,7 @@ function guidesHome(books, discovery) {
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
   <header class="guides-intro">
     <h1>Study guides</h1>
-    <p>Guides to <span data-astor-count="guides">${books.length}</span> books in the Astor catalogue, free to read here with no account. Each one covers what happens, the characters, the themes, key quotations, form and language, and the book’s historical context. Every quotation has been checked against a named text of the book.</p>
+    <p>Guides to <span data-astor-count="guides">${books.length}</span> books in the Astor catalogue.</p>
     <form class="guides-find" action="/explore/" role="search" data-guides-find>
       <label for="guides-find-input">Find a guide</label>
       <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">

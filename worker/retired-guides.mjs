@@ -52,7 +52,7 @@ export const retiredGuides = {
     },
     "/resources/shakespeare/tragedies-overview/": {
       "status": 301,
-      "to": "/subjects/tragedy/"
+      "to": "/shakespeare/"
     },
     "/resources/midsummer-nights-dream/study-guide/": {
       "status": 301,
@@ -411,10 +411,6 @@ export const retiredGuides = {
         {
           "href": "/guides/the-odyssey/",
           "label": "The Odyssey: study guide"
-        },
-        {
-          "href": "/subjects/epic-poetry/",
-          "label": "Epic poetry: a subject guide"
         }
       ]
     },
@@ -429,10 +425,6 @@ export const retiredGuides = {
         {
           "href": "/books/a-yorkshire-tragedy/",
           "label": "A Yorkshire Tragedy: the Astor edition"
-        },
-        {
-          "href": "/subjects/tragedy/",
-          "label": "Tragedy: a subject guide"
         }
       ]
     },
@@ -451,10 +443,6 @@ export const retiredGuides = {
         {
           "href": "/guides/the-duchess-of-malfi/",
           "label": "The Duchess of Malfi: study guide"
-        },
-        {
-          "href": "/subjects/tragedy/",
-          "label": "Tragedy: a subject guide"
         }
       ]
     },
@@ -552,7 +540,7 @@ export const retiredGuides = {
     },
     "/resources/ancient-epic/epic-tradition-homer-milton/": {
       "status": 301,
-      "to": "/subjects/epic-poetry/"
+      "to": "/ancient-epic/"
     },
     "/resources/victorian/vampire-before-dracula/": {
       "status": 410,
@@ -565,10 +553,6 @@ export const retiredGuides = {
         {
           "href": "/guides/carmilla/",
           "label": "Carmilla: study guide"
-        },
-        {
-          "href": "/subjects/gothic-literature/",
-          "label": "Gothic literature: a subject guide"
         }
       ]
     },
@@ -613,10 +597,6 @@ export const retiredGuides = {
         {
           "href": "/guides/the-moonstone/",
           "label": "The Moonstone: study guide"
-        },
-        {
-          "href": "/subjects/detective-fiction/",
-          "label": "Detective fiction: a subject guide"
         }
       ]
     },
@@ -657,10 +637,6 @@ export const retiredGuides = {
         {
           "href": "/guides/white-fang/",
           "label": "White Fang: study guide"
-        },
-        {
-          "href": "/subjects/travel-and-landscape/",
-          "label": "Travel and landscape: a subject guide"
         }
       ]
     },

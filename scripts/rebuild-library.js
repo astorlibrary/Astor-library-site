@@ -206,7 +206,7 @@ const html = `<!doctype html>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
   <nav class="nav" aria-label="Primary navigation">
-    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/subjects/">Subjects</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
+    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
     <details class="browse-menu"><summary>Browse collections</summary><div class="browse-panel">
       <a class="browse-card" href="/ancient-epic/" style="--browse-image:url('/Ancient%20and%20Epic.png')"><span>Ancient &amp; Epic</span></a><a class="browse-card" href="/renaissance-early-modern/" style="--browse-image:url('/Renaissance%20and%20Early%20Modern.png')"><span>Renaissance &amp; Early Modern</span></a><a class="browse-card" href="/shakespeare/" style="--browse-image:url('/Shakespeare.png')"><span>Shakespeare</span></a><a class="browse-card" href="/restoration-enlightenment/" style="--browse-image:url('/Restoration%20and%20Enlightenment.png')"><span>Restoration &amp; Enlightenment</span></a><a class="browse-card" href="/romantic-regency/" style="--browse-image:url('/Romantic%20and%20Regency.png')"><span>Romantic &amp; Regency</span></a><a class="browse-card" href="/victorian/" style="--browse-image:url('/Victorian.png')"><span>Victorian</span></a><a class="browse-card" href="/american/" style="--browse-image:url('/American%20Classics.png')"><span>American Classics</span></a><a class="browse-card" href="/modern/" style="--browse-image:url('/Modern%20Classics.png')"><span>Modern Classics</span></a><a class="browse-card" href="/study/" style="--browse-image:url('/Study%20Resources.png')"><span>Study Editions</span></a>
     </div></details>
@@ -214,19 +214,18 @@ const html = `<!doctype html>
   </nav>
 </header>
 <main class="page-wrap catalog-page">
-  <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century. Search by title, author or subject, or choose a collection.</p></div></section>
-  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title, author or subject</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
+  <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century.</p></div></section>
+  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title or author</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
   <section class="catalog-grid" data-view="covers" aria-label="Astor Library books">${cards}
   </section>
   <p id="catalog-empty" class="catalog-empty" hidden>No books match that search. Try a different title or author, or <a href="/explore/">search the whole catalogue</a>, which also covers guides, writers and subjects.</p>
 </main>
-<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a></div></footer>
+<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a></div></footer>
 </body></html>`;
 
 fs.writeFileSync(path.join(root, 'library/index.html'), html);
 
 console.log(`Rebuilt the library with ${sorted.length} books.`);
-require('./rebuild-subjects');
 require('./rebuild-discovery');
 require('./rebuild-passage-hub');
 

@@ -223,7 +223,6 @@ function addEntry(kind, title, href, note, terms, image, also) {
 const discoveryGroups = [
   ['books', 'Book'],
   ['authors', 'Writer'],
-  ['subjects', 'Subject'],
   ['collections', 'Collection'],
   ['studyEditions', 'Study Edition'],
   ['passages', 'Close reading'],

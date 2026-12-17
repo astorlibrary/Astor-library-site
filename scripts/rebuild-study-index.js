@@ -57,8 +57,7 @@ function rebuildStudyIndex() {
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><span aria-current="page">Study Editions</span></nav>
   <header class="editorial-intro">
     <h1>Study Editions</h1>
-    <p class="editorial-lede">The Astor Study Editions are printed books for students at school and university. Each prints the text with closer analysis than a standard Astor edition: commentary on the scenes or chapters, key quotations, characters and themes, and, in many editions, critical perspectives and help with essays and exam answers.</p>
-    <p>Every standard Astor edition already has a summary of each chapter or scene and explanatory notes. What each Study Edition adds is listed on its page.</p>
+    <p class="editorial-lede">Printed editions for students at school and university, with commentary on each scene or chapter, key quotations, characters and themes.</p>
   </header>
   <section class="study-shelf" aria-labelledby="study-single">
     <h2 id="study-single">Single texts</h2>

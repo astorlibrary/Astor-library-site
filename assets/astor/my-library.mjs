@@ -70,7 +70,7 @@ function renderDash(index) {
   const titles = Object.keys(progress).length;
   if (!savedBooks().length && !readStages && !commonplace().length && !played && !studied.length) {
     mounts.dash.append(el('div', { class: 'astor-dash-welcome' }, [
-      el('p', { text: 'Nothing is kept here yet. As you use the site, this page gathers the books you save from a study guide, the sections you mark as read, the lines you keep from the key quotations, and your Revise scores. It is all stored in this browser, with no account.' }),
+      el('p', { text: 'Nothing is kept here yet. As you use the site, this page gathers the books you save, the sections you mark as read, the lines you keep and your Revise scores. It is stored in this browser.' }),
       el('p', { class: 'astor-dash-welcome-links' }, [
         el('a', { href: '/guides/', text: 'Open a study guide' }),
         el('a', { href: '/play/', text: 'Start a Revise round' })

@@ -11,7 +11,8 @@ const hrefs = (query, limit = 12) => shortlist(entries, query, limit).map(entry 
 test('every entry in the search index is a kind the search knows how to label', () => {
   for (const entry of entries) assert.ok(KINDS[entry.k], 'unknown kind ' + entry.k + ' on ' + entry.t);
   assert.ok(!entries.some(entry => entry.k === 'Slide guide' || /^\/(?:resources|presentations)\//.test(entry.h)), 'the retired slide guides are out of the search');
-  assert.equal(kindInfo('Study guide').access, 'Free on the web');
+  assert.equal(kindInfo('Study guide').access, undefined);
+  assert.ok(!entries.some(entry => /^\/(?:subjects|reading-routes|editorial|site-index)\//.test(entry.h)), 'the withdrawn pages are out of the search');
   assert.equal(kindInfo('Study Edition').access, 'Printed book');
 });
 

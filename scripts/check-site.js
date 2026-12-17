@@ -408,7 +408,7 @@ if (homepageSections.length !== 3 || homepageSections[0] !== 'home-intro' || !ho
   }
 }
 if (!homepage.includes('mailto:support@astorlibrary.com')) failures.push('The homepage is missing the support email');
-for (const href of ['/library/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
+for (const href of ['/library/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/authors/', '/account/', '/privacy/']) {
   if (!homepage.includes('href="' + href + '"')) failures.push('The homepage is missing ' + href);
 }
 {
@@ -555,15 +555,10 @@ if (!fs.existsSync(macbethStudyFile)) {
   if (macbethStudyWords < 1500) failures.push('The Macbeth study page is too slight at ' + macbethStudyWords + ' words');
 }
 
-const editorialFile = path.join(root, 'editorial', 'index.html');
-if (!fs.existsSync(editorialFile)) {
-  failures.push('The site is missing its editorial standards page');
-} else {
-  const editorial = fs.readFileSync(editorialFile, 'utf8');
-  if (!/<h1>Editorial standards<\/h1>/.test(editorial)) failures.push('The editorial standards page is missing its title');
-  for (const id of ['ed-quotations', 'ed-facts', 'ed-criticism', 'ed-summaries', 'ed-images']) {
-    if (!editorial.includes('id="' + id + '"')) failures.push('The editorial standards page is missing its section #' + id);
-  }
+// Editorial standards and the site index were withdrawn; their addresses
+// redirect (see _redirects).
+for (const gone of ['editorial', 'site-index']) {
+  if (fs.existsSync(path.join(root, gone))) failures.push('The withdrawn /' + gone + '/ page is back in the source');
 }
 
 const authorsHub = fs.readFileSync(path.join(root, 'authors', 'index.html'), 'utf8');
@@ -606,34 +601,17 @@ for (const icon of ['favicon.ico', 'favicon.svg', 'favicon-32x32.png', 'favicon-
 const classicLiterature = fs.readFileSync(path.join(root, 'classic-literature', 'index.html'), 'utf8');
 if (!classicLiterature.includes('<h1>Classic literature editions.</h1>')) failures.push('The classic literature landing page is missing its main heading');
 if (countMatches(classicLiterature, /class="classic-period"/g) !== collectionFiles.length) failures.push('The classic literature landing page must link all literary collections');
-for (const href of ['/library/', '/reading-routes/', '/guides/']) {
+for (const href of ['/library/', '/guides/']) {
   if (!classicLiterature.includes('href="' + href + '"')) failures.push('The classic literature landing page is missing ' + href);
 }
 
-const readingRoutes = fs.readFileSync(path.join(root, 'reading-routes', 'index.html'), 'utf8');
-if (countMatches(readingRoutes, /class="route-block"/g) !== 7) failures.push('Reading routes must contain seven complete routes');
-if (!readingRoutes.includes('/guides/dracula/')) failures.push('Reading routes are not connected to the study guides');
-
-const subjectSlugs = require('./subject-data').map(subject => subject.slug);
-const subjectsHubFile = path.join(root, 'subjects', 'index.html');
-if (!fs.existsSync(subjectsHubFile)) {
-  failures.push('The subjects directory is missing');
-} else {
-  const subjectsHub = fs.readFileSync(subjectsHubFile, 'utf8');
-  if (!subjectsHub.includes('<h1>Subject and genre guides.</h1>')) failures.push('The subjects directory is missing its main heading');
-  if (countMatches(subjectsHub, /class="subject-directory-card"/g) !== subjectSlugs.length) failures.push('The subjects directory must contain every subject guide');
+// The subject guides and reading routes were withdrawn; their addresses
+// redirect (see _redirects) and nothing may build them again.
+for (const gone of ['subjects', 'reading-routes']) {
+  if (fs.existsSync(path.join(root, gone))) failures.push('The withdrawn /' + gone + '/ pages are back in the source');
 }
-
-for (const subjectSlug of subjectSlugs) {
-  const subjectFile = path.join(root, 'subjects', subjectSlug, 'index.html');
-  if (!fs.existsSync(subjectFile)) {
-    failures.push('The subject guide is missing: ' + subjectSlug);
-    continue;
-  }
-  const subjectHtml = fs.readFileSync(subjectFile, 'utf8');
-  for (const className of ['subject-guide-hero', 'subject-method-grid', 'subject-book-grid', 'subject-terms', 'subject-sources']) {
-    if (!subjectHtml.includes('class="' + className)) failures.push(subjectSlug + ' is missing ' + className);
-  }
+for (const rule of ['/subjects/* /guides/ 301', '/reading-routes/* /library/ 301']) {
+  if (!fs.readFileSync(path.join(root, '_redirects'), 'utf8').includes(rule)) failures.push('The redirects are missing: ' + rule);
 }
 
 const authorsHubFile = path.join(root, 'authors', 'index.html');
@@ -1152,14 +1130,7 @@ if (!fs.existsSync(discoveryFile)) {
     } else if (JSON.stringify(hardbackCollection.relatedBooks || []) !== JSON.stringify(formatReleaseData.hardbacks.map(book => book.href))) {
       failures.push('The discovery index has the wrong hardback collection membership');
     }
-    if (discovery.subjects?.length !== subjectSlugs.length) failures.push('The discovery index must contain every subject guide');
-    for (const subject of discovery.subjects || []) {
-      if (!subject.relatedBooks?.length) failures.push(subject.title + ' has no books in the discovery index');
-      for (const href of subject.relatedBooks || []) {
-        if (!(discovery.books || []).some(book => book.href === href)) failures.push(subject.title + ' points to an unknown book: ' + href);
-      }
-    }
-    if (!(discovery.books || []).some(book => book.subjects?.length)) failures.push('Books are not connected to their subject guides');
+    if (discovery.subjects || /"\/subjects\//.test(discoveryText)) failures.push('The discovery index still lists the withdrawn subject guides');
     if (/&(?:#\d+|#x[0-9a-f]+|[a-z]+);/i.test(discoveryText)) {
       failures.push('The discovery index contains an undecoded HTML character');
     }
@@ -1212,10 +1183,11 @@ if (fs.existsSync(distDir)) {
       if (!html.includes('href="mailto:support@astorlibrary.com"')) failures.push('dist/' + fileName + ' is missing the support email');
       if (!html.includes('class="astor-browse-menu')) failures.push('dist/' + fileName + ' is missing its grouped Browse disclosure');
       if (!html.includes('data-auth-link')) failures.push('dist/' + fileName + ' is missing its account-aware sign-in link');
-      for (const href of ['/library/', '/hardbacks/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/explore/', '/authors/', '/subjects/', '/reading-routes/', '/account/', '/privacy/']) {
+      for (const href of ['/library/', '/hardbacks/', '/shakespeare/', '/guides/', '/study/', '/passage-room/', '/explore/', '/authors/', '/account/', '/privacy/']) {
         if (!html.includes('href="' + href + '"')) failures.push('dist/' + fileName + ' is missing ' + href + ' from shared navigation');
       }
       if (/href=["']\/teach(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired Teaching Room route');
+      if (/href=["'](?:https?:\/\/astorlibrary\.com)?\/(?:subjects|reading-routes|editorial|site-index)(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a withdrawn subject guide or reading route');
       if (/href=["'](?:https?:\/\/astorlibrary\.com)?\/(?:resources|presentations)(?:\/|["'#?])/i.test(html)) failures.push('dist/' + fileName + ' still links to a retired slide guide');
       // The guides' own wording outlived them in two places: "a free account
       // opens each one after its first three slides" and "Your resource will
@@ -1274,7 +1246,7 @@ if (fs.existsSync(distDir)) {
         }
       }
     }
-    if (/^(?:(?:authors|subjects|passage-room|teach|classic-literature|library|study|explore|reading-routes|site-index|hardbacks|ancient-epic|renaissance-early-modern|shakespeare|restoration-enlightenment|romantic-regency|victorian|american|modern|russian)\/index\.html|shakespeare\/(?:apocrypha|expanded-scholarly-editions)\/index\.html)$/.test(fileName) && !html.includes('data-astor-collection-schema')) {
+    if (/^(?:(?:authors|passage-room|teach|classic-literature|library|study|explore|hardbacks|ancient-epic|renaissance-early-modern|shakespeare|restoration-enlightenment|romantic-regency|victorian|american|modern|russian)\/index\.html|shakespeare\/(?:apocrypha|expanded-scholarly-editions)\/index\.html)$/.test(fileName) && !html.includes('data-astor-collection-schema')) {
       failures.push('dist/' + fileName + ' is missing its collection description for search engines');
     }
     if (specialistCollectionFiles.includes(fileName)) {
@@ -1313,9 +1285,6 @@ if (fs.existsSync(distDir)) {
     if (/^teach\/[^/]+\/index\.html$/.test(fileName) && !html.includes('data-astor-teaching-schema')) {
       failures.push('dist/' + fileName + ' is missing its teaching-room description for search engines');
     }
-    if (/^subjects\/[^/]+\/index\.html$/.test(fileName) && !html.includes('data-astor-collection-schema')) {
-      failures.push('dist/' + fileName + ' is missing its subject description for search engines');
-    }
     if (/^authors\/[^/]+\/index\.html$/.test(fileName)) {
       if (!html.includes('data-astor-author-schema')) failures.push('dist/' + fileName + ' is missing its writer description for search engines');
       const authorData = html.match(/<script type="application\/ld\+json" data-astor-author-schema>([\s\S]*?)<\/script>/i);
@@ -1340,7 +1309,7 @@ if (fs.existsSync(distDir)) {
       if (!html.includes('class="book-end-nav"')) {
         failures.push('dist/' + fileName + ' is missing its end-of-page choices');
       }
-      if (!html.includes('class="book-credit"') || !html.includes('href="/editorial/"')) {
+      if (!html.includes('class="book-credit"')) {
         failures.push('dist/' + fileName + ' is missing its editorial credit');
       }
       const bookHref = '/' + fileName.replace(/index\.html$/, '');
@@ -1417,7 +1386,7 @@ if (fs.existsSync(distDir)) {
         failures.push('dist/' + fileName + ' is missing its book structured data');
       }
     }
-    if (/^(?:about|editorial)\/index\.html$/.test(fileName) && !html.includes('data-astor-identity-schema')) {
+    if (fileName === 'about/index.html' && !html.includes('data-astor-identity-schema')) {
       failures.push('dist/' + fileName + ' is missing its Astor Library identity description');
     }
     if (fileName === 'index.html') {
@@ -1428,7 +1397,7 @@ if (fs.existsSync(distDir)) {
         try {
           const schema = JSON.parse(websiteData[1]);
           const organisation = schema['@graph']?.find(item => item['@type'] === 'Organization');
-          if (!organisation?.publishingPrinciples?.endsWith('/editorial/') || !organisation?.sameAs?.includes('https://ko-fi.com/astorlibrary')) {
+          if (!organisation?.publishingPrinciples?.endsWith('/about/') || !organisation?.sameAs?.includes('https://ko-fi.com/astorlibrary')) {
             failures.push('dist/index.html has an incomplete Astor Library identity description');
           }
         } catch {
@@ -1440,9 +1409,6 @@ if (fs.existsSync(distDir)) {
 
   if (!fs.existsSync(path.join(distDir, 'assets/content-index.json'))) {
     failures.push('dist is missing the discovery index');
-  }
-  if (!fs.existsSync(path.join(distDir, 'site-index', 'index.html'))) {
-    failures.push('dist is missing the crawlable site index');
   }
   if (!fs.existsSync(path.join(distDir, '_redirects'))) {
     failures.push('dist is missing its permanent redirect rules');

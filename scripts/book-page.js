@@ -78,8 +78,8 @@ function openingHtml(record) {
   return '<figure class="book-opening"><blockquote><p>' + escapeHtml(line) + '</p></blockquote><figcaption>How it begins</figcaption></figure>';
 }
 
-// The particulars of the work, from its study record, with its collection
-// and subjects, which every book has.
+// The particulars of the work, from its study record, with its collection,
+// which every book has.
 function particularsHtml(book, record, collectionHref) {
   const rows = [];
   // "c. 1606" keeps its small c.
@@ -93,12 +93,10 @@ function particularsHtml(book, record, collectionHref) {
     if (record.lengthNote) rows.push(['Length', escapeHtml(capital(String(record.lengthNote).trim()))]);
   }
   if (book.collection) rows.push(['Collection', '<a href="' + escapeHtml(collectionHref || '/library/') + '">' + escapeHtml(book.collection) + '</a>']);
-  const subjects = (book.subjects || []).filter(subject => subject && subject.href && subject.title);
-  if (subjects.length) rows.push([subjects.length > 1 ? 'Subjects' : 'Subject', subjects.map(subject => '<a href="' + escapeHtml(subject.href) + '">' + escapeHtml(subject.title) + '</a>').join(', ')]);
   const opening = openingHtml(record);
   if (!rows.length && !opening) return '';
-  // Without a study record a book has only its collection and subjects; they
-  // stand under the entry rather than across the page.
+  // Without a study record a book has only its collection; it stands under
+  // the entry rather than across the page.
   const shape = opening ? ' has-opening' : rows.length <= 2 ? ' is-brief' : '';
   return '<section class="book-particulars' + shape + '" aria-labelledby="book-particulars-title">' +
     '<h2 class="book-particulars-title" id="book-particulars-title">The work</h2>' + opening +
@@ -570,14 +568,9 @@ function restructureBookPage(html, ctx) {
   if ((seasons || []).length) {
     extras.push('<p><span>In the seasonal library</span> ' + seasons.map(season => '<a href="' + escapeHtml(season.href) + '">' + escapeHtml(season.title) + '</a>').join(', ') + '</p>');
   }
-  // The credit only points to a source list when the page has one.
-  const checked = ctx.creditNote
-    ? escapeHtml(ctx.creditNote) + ' See the <a href="/editorial/">editorial standards</a>.'
-    : sourcesHtml
-    ? 'Dates and publication details are checked against the sources listed on this page, as described in the <a href="/editorial/">editorial standards</a>.'
-    : 'See the <a href="/editorial/">editorial standards</a> for how pages are written and checked.';
+  const checked = ctx.creditNote ? ' ' + escapeHtml(ctx.creditNote) : '';
   const foot = (extras.length ? '<aside class="book-also" aria-label="Elsewhere on Astor Library">' + extras.join('') + '</aside>' : '') +
-    '<p class="book-credit">Edited by Haydn Wood. ' + checked + '</p>';
+    '<p class="book-credit">Edited by Haydn Wood.' + checked + '</p>';
   const endNav = '<nav class="book-end-nav" aria-label="End of page">' +
     '<a href="#main-content">Back to the top</a>' +
     (book.authorHref ? '<a href="' + escapeHtml(book.authorHref) + '">More by ' + escapeHtml(book.author) + '</a>' : '') +
