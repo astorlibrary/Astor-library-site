@@ -4145,3 +4145,21 @@ html body .rx-button.is-secondary {
 html body .rx-button.is-secondary:hover { border-color: var(--h-rubric); color: var(--h-rubric); transform: none; }
 html body .rx-deck-end .rx-results-actions { gap: 8px; }
 html body .rx-deck-end .rx-results-actions .rx-button { width: min(100%, 360px); }
+
+/* The book picker behind "Change book" is a small catalogue: the periods are
+   controls in roman, each book's title under its cover is in italic, as the
+   catalogue sets it, with its author and the count at the size of a caption
+   rather than 12px sans. The note under an option once a question is
+   answered ("King of Scotland") is at the same caption size. */
+html body .rx-chip { min-height: 40px; padding: 0 14px; font: 400 16px/1.25 var(--h-serif); letter-spacing: 0; }
+html body .rx-chip[aria-pressed="true"] { background: var(--h-action); border-color: var(--h-action); color: var(--h-action-ink); }
+html body .rx-shelf-title { color: var(--h-ink); font: italic 400 16.5px/1.25 var(--h-serif); }
+html body .rx-shelf-author { color: var(--h-ink-muted); font: 400 15px/1.35 var(--h-serif); }
+html body .rx-shelf-count { color: var(--h-ink-muted); font: 400 15px/1.3 var(--h-serif); font-variant-numeric: lining-nums; }
+html body .rx-shelf-none { color: var(--h-ink-muted); font: italic 400 17px/1.5 var(--h-serif); }
+html body .rx-shelf-search { font: 400 17px var(--h-serif); }
+html body .rx-option-gloss { margin-top: 5px; color: var(--h-ink-soft); font: 400 15px/1.45 var(--h-serif); }
+@media (max-width: 640px) {
+  html body .rx-head-deck { font-size: 16px; }
+}
+html body .rx-shelf-book.is-current .rx-shelf-cover { outline: 2px solid var(--h-rubric); outline-offset: 3px; }

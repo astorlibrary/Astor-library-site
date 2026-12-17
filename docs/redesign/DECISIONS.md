@@ -763,6 +763,16 @@ valid list; it is now one item. The flashcards' "Still learning" fold and
 their second buttons follow, and Today's "Right" and "Missed" are in italic
 at reading size.
 
+The book picker behind "Change book" is set as a small catalogue: the
+periods are controls in roman, where they were 13px semibold sans; each
+title under its cover is in italic, as the catalogue sets it, with its author
+and the count of books at caption size rather than 12px; the current book is
+marked by a rule in the rubric rather than its edition's colour. The note
+that appears under an option once a question is answered ("King of
+Scotland", what a theme means) was 11.5–13px; it is at caption size. On a
+phone that makes the answered tiles in Theme match taller, which is the
+price of being able to read them.
+
 ## My Library
 
 Restyled only. The five figures (saved books, sections read, quotations kept,
