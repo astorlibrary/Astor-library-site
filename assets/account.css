@@ -1027,3 +1027,28 @@ html body .privacy-notice p:last-child {
     font-size: 18px;
   }
 }
+
+/* The signed-in settings and the consent line in the house's voices. These
+   are only seen once signed in, or on Create account, and still had the
+   first pass's 11-13px type at weights up to 900: the address signed in
+   with, the email choice and its note, the account access note, Delete this
+   account and its form. They are now at reading size in roman, the address
+   in the ink rather than bold. The wording is unchanged. */
+html body .account-dashboard-heading .account-dashboard-email {
+  color: var(--h-ink-soft);
+  font: 400 17px/1.5 var(--h-serif);
+}
+html body .account-dashboard-email strong { color: var(--h-ink); font-weight: 400; }
+html body .account-toggle strong { color: var(--h-ink); font: 400 18px/1.35 var(--h-serif); }
+html body .account-toggle small { margin-top: 4px; color: var(--h-ink-soft); font: 400 16px/1.5 var(--h-serif); }
+html body .account-consent { color: var(--h-ink-soft); font: 400 16px/1.5 var(--h-serif); }
+html body .account-consent span { font: inherit; }
+html body :is(.account-setting-card, .account-danger-content) > p {
+  color: var(--h-ink-soft);
+  font: 400 17px/1.55 var(--h-serif);
+}
+html body .account-danger-zone > summary { color: var(--h-rubric); font: 400 18px/1.3 var(--h-serif); }
+html body .account-delete-form label { color: var(--h-ink-soft); font: 500 17px/1.3 var(--h-serif); letter-spacing: 0; }
+html body .account-delete-form label strong { color: var(--h-ink); font-weight: 400; letter-spacing: 0.04em; }
+/* Change sign-in email sat flush against the password field above it. */
+html body .account-setting-card input:not([type="checkbox"]) + .account-submit { margin-top: 20px; }

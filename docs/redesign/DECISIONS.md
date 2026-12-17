@@ -795,6 +795,17 @@ message the form shows after a request were still at 13px; they are now at
 reading size, and the links in the account help and the privacy notice are
 roman rather than bold.
 
+The signed-in view is seen only once signed in, so the scans of the pages as
+a visitor finds them had missed it. It kept the first pass's 11-13px type at
+weights up to 900: the address signed in with (in bold), the email choice
+and its note, the note on account access, Delete this account and the labels
+of its form. The consent line on Create account was 13px. All are now at
+reading size in roman, the address in the ink, and Change sign-in email no
+longer sits flush against the field above it. The wording is unchanged. The
+screenshots now answer the page's own session request locally as the live
+service answers a reader who is signed out; before, the local server had no
+answer and the sign-in shot showed the error message a failed request gives.
+
 The privacy notice is set as the editorial standards are: a side head at 26px
 with the text beside it at reading size in the soft ink, on the same measure.
 Its headings had been nearly the size of the title over 15px grey type, and
