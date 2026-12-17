@@ -92,7 +92,10 @@ of them, as titles are in the text, and so is a title named in a seasonal
 collection's opening ("Then *American Christmas Stories* and *A Victorian
 Christmas*"). Lists that are an index of links keep the roman: the guides,
 the search results, the Shakespeare table and the homepage's six books for
-the season, where each title sits under its note in italic.
+the season, where each title sits under its note in italic. The reading
+routes' books and the shelf of editions that closes each close reading are
+entries of this kind, a cover with its title beneath, and take the italic
+too.
 
 ## Colour
 

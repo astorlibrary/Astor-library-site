@@ -402,15 +402,18 @@ html[data-ed-voice="caps"] :is(.rx-head h1, html[data-edition] .rx-card-kind.is-
 
 /* A book's title is set in italic wherever it heads its own entry, as the
    collection pages, the Study Editions and the Hardbacks already set it: in
-   the catalogue, on a writer's or a subject's page and in a seasonal
-   collection, and where a collection's opening names its other books in a
+   the catalogue, on a writer's or a subject's page, in a seasonal
+   collection, in the reading routes and on the shelf of editions that ends a
+   close reading, and where a collection's opening names its other books in a
    sentence. Lists that are an index of links (the guides, the browse list
    in search, the Shakespeare table, the homepage's six for the season under
    their notes in italic) keep the index's roman. */
 html body :is(
   .catalog-card-copy h2 a, .hub-book h3 a, .season-book-copy h3 a,
   .season-lead-title a, .season-lead-others a, .season-entry-anthology p > a
-) {
+),
+html body main[data-hub="routes"] .route-book b,
+html body .context-image-shelf .context-image-copy strong {
   font-style: italic;
 }
 
