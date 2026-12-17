@@ -134,7 +134,7 @@ function feature(slug) {
   const body = paragraphs.map(paragraph => '<p>' + paragraph
     .replace(/<mark\b[^>]*data-passage-mark="[^"]+"[^>]*>([\s\S]*?)<\/mark>/g, (whole, inner) => {
       seen += 1;
-      return seen <= 2 ? '<mark>' + inner + '</mark>' : inner.replace(/<sup>[\s\S]*?<\/sup>/g, '');
+      return seen <= 2 ? '<mark data-note="' + seen + '">' + inner + '</mark>' : inner.replace(/<sup>[\s\S]*?<\/sup>/g, '');
     })
     // The number follows any punctuation that closes the phrase, as a note
     // number does in print, so a comma is never left to start a line. The
@@ -170,24 +170,25 @@ function feature(slug) {
     ? '<a class="home-feature-book" href="' + escapeHtml(bookHref) + '"><img src="' + escapeHtml(cover) + '" alt="' + escapeHtml(bookTitle) + ', Astor Library edition" width="120" height="180" loading="lazy" decoding="async"></a>'
     : '';
 
-  // Set as a page of an annotated edition: a running head, then the heading
-  // and its ways on, the passage, and its notes in the outer margin.
+  // Set as a page of an annotated edition: the heading and where the passage
+  // comes from, the passage, and its notes in the outer margin. The phrases
+  // are not ruled: each carries its note's number, and is lit when its note
+  // is pointed at.
   return '<section class="home-feature" data-home-feature="' + escapeHtml(slug) + '" aria-labelledby="home-feature-title">' +
     '<div class="home-wrap">' +
-    '<p class="home-feature-running"><span class="home-feature-kicker">A close reading for the week</span>' +
-    (where ? '<span class="home-feature-where">' + escapeHtml(where) + '</span>' : '') + '</p>' +
     '<div class="home-feature-grid">' +
     '<header class="home-feature-head">' +
     '<h2 id="home-feature-title"><a href="' + href + '">' + title + '</a></h2>' +
+    (where ? '<p class="home-feature-where">' + escapeHtml(where) + '</p>' : '') +
     (deck ? '<p class="home-feature-deck">' + deck + '</p>' : '') +
     '</header>' +
     '<div class="home-feature-page">' +
     '<blockquote class="home-feature-text' + (isVerse ? ' is-verse' : ' is-prose') + '">' + body + '</blockquote>' +
-    '<ol class="home-feature-notes">' + notes.map(note =>
-      '<li><span class="home-feature-number" aria-hidden="true">' + note.number + '</span><h3>' + note.heading + '</h3><p>' + note.text + '</p></li>').join('') + '</ol>' +
+    '<ol class="home-feature-notes">' + notes.map((note, i) =>
+      '<li data-note="' + (i + 1) + '"><span class="home-feature-number" aria-hidden="true">' + note.number + '</span><h3>' + note.heading + '</h3><p>' + note.text + '</p></li>').join('') + '</ol>' +
     '</div>' +
     '<div class="home-feature-on">' +
-    '<p class="home-feature-actions"><a class="home-button" href="' + href + '">Read all ' + (words[total] || total) + ' notes</a></p>' +
+    '<p class="home-feature-actions"><a class="home-feature-more" href="' + href + '">Read all ' + (words[total] || total) + ' notes</a></p>' +
     (routes.length ? '<div class="home-feature-book-row">' + coverLink + '<p class="home-feature-routes">' + routes.join('') + '</p></div>' : '') +
     '</div>' +
     '</div></div></section>';

@@ -44,25 +44,29 @@ const alt = {
   'homer-tompkins-square-1868': 'A policeman faces a large crowd of children on an open square, with firecrackers going off on the ground and houses beyond.'
 };
 
+// home: the picture the homepage prints while the collection is in season.
+// plates: the pictures on the collection's own page, the first at its head.
+// No picture is used in both places.
 // months: the spans the collection belongs to, as [first month, last month];
-// day: the festival's own date, [month, day], marked on the almanac.
+// day: the festival's own date, [month, day].
 // ground: 'night' prints the collection's opening on a dark ground.
 const collections = {
-  'winter': { plates: ['palmer-folding-last-sheep-1850', 'leech-winter-pike'], months: [[12, 2]], ground: 'paper' },
-  'valentines-day': { plates: ['greenaway-valentine-couple-1876', 'greenaway-valentine-doves-1876', 'lace-valentine-1880'], months: [[2, 2]], day: [2, 14], ground: 'paper' },
-  'spring': { plates: ['palmer-early-ploughman-1861', 'palmer-skylark-1850', 'greenaway-under-the-window-1878'], months: [[3, 5]], ground: 'paper' },
-  'summer': { plates: ['leech-riverside', 'leech-hot-weather'], months: [[6, 8]], ground: 'paper' },
-  'fourth-of-july': { plates: ['homer-fireworks-1868', 'homer-tompkins-square-1868'], months: [[7, 7]], day: [7, 4], ground: 'night' },
-  'autumn': { plates: ['palmer-weary-ploughman', 'palmer-rising-moon'], months: [[9, 11]], ground: 'paper' },
-  'halloween': { plates: ['palmer-lonely-tower-1879', 'stothard-halloween-1835'], months: [[10, 10]], day: [10, 31], ground: 'night' },
-  'bonfire-night': { plates: ['rowlandson-bonfire-1813', 'cruikshank-dee-guy-fawkes-1841', 'visscher-execution-1606', 'rowlandson-bonfire-1813-sheet'], months: [[11, 11]], day: [11, 5], ground: 'night' },
-  'christmas': { plates: ['leech-fezziwig-1843', 'maclise-chimes-frontispiece-1845', 'leech-marleys-ghost-1843', 'stanfield-chimes-old-church-1845', 'leech-third-visitor-1843', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845'], months: [[12, 1]], day: [12, 25], ground: 'night' }
+  'winter': { home: 'leech-winter-pike', plates: ['palmer-folding-last-sheep-1850'], months: [[12, 2]], ground: 'paper' },
+  'valentines-day': { home: 'greenaway-valentine-couple-1876', plates: ['greenaway-valentine-doves-1876', 'lace-valentine-1880'], months: [[2, 2]], day: [2, 14], ground: 'paper' },
+  'spring': { home: 'palmer-early-ploughman-1861', plates: ['palmer-skylark-1850', 'greenaway-under-the-window-1878'], months: [[3, 5]], ground: 'paper' },
+  'summer': { home: 'leech-hot-weather', plates: ['leech-riverside'], months: [[6, 8]], ground: 'paper' },
+  'fourth-of-july': { home: 'homer-fireworks-1868', plates: ['homer-tompkins-square-1868'], months: [[7, 7]], day: [7, 4], ground: 'night' },
+  'autumn': { home: 'palmer-rising-moon', plates: ['palmer-weary-ploughman'], months: [[9, 11]], ground: 'paper' },
+  'halloween': { home: 'stothard-halloween-1835', plates: ['palmer-lonely-tower-1879'], months: [[10, 10]], day: [10, 31], ground: 'night' },
+  'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841', 'rowlandson-bonfire-1813-sheet'], months: [[11, 11]], day: [11, 5], ground: 'night' },
+  'christmas': { home: 'leech-fezziwig-1843', plates: ['leech-third-visitor-1843', 'maclise-chimes-frontispiece-1845', 'leech-marleys-ghost-1843', 'stanfield-chimes-old-church-1845', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845'], months: [[12, 1]], day: [12, 25], ground: 'night' }
 };
-// The year as the almanac reads it, from January.
+// The collections in the order of the year, from January.
 const calendarOrder = Object.keys(collections);
 
 for (const [slug, c] of Object.entries(collections)) {
-  for (const id of c.plates) {
+  if (c.plates.includes(c.home)) throw new Error(slug + ' prints its homepage picture on its own page as well');
+  for (const id of [c.home, ...c.plates]) {
     if (!art.has(id)) throw new Error(slug + ' names a picture missing from the inventory: ' + id);
     if (!alt[id]) throw new Error('No description for the picture ' + id);
   }
@@ -84,12 +88,11 @@ function orientation(item) {
   const ratio = item.large.width / item.large.height;
   return ratio > 1.15 ? 'landscape' : ratio < 0.87 ? 'portrait' : 'square';
 }
-// One printed plate: the picture, its number, and a caption that names the
-// artist, the work and where it is kept. sizes is the layout's own guess.
-function plate(id, number, { sizes = '(min-width: 1000px) 50vw, 100vw', eager = false, className = '' } = {}) {
+// One picture and a caption that names the work, the artist and where it is
+// kept. sizes is the layout's own guess.
+function plate(id, { sizes = '(min-width: 1000px) 50vw, 100vw', eager = false, className = '' } = {}) {
   const p = picture(id);
-  const caption = '<figcaption><span class="season-plate-number">Plate ' + roman(number) + '</span> ' +
-    '<cite>' + esc(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + esc(p.artist) + ', ' + esc(p.date) + '. ' +
+  const caption = '<figcaption><cite>' + esc(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + esc(p.artist) + ', ' + esc(p.date) + '. ' +
     '<span class="season-plate-holder">' + esc(holder(p)) + '.</span></figcaption>';
   return '<figure class="season-plate season-plate-' + orientation(p) + (className ? ' ' + className : '') + '">' +
     '<img src="' + esc(p.small.path) + '" srcset="' + esc(p.small.path) + ' ' + p.small.width + 'w, ' + esc(p.large.path) + ' ' + p.large.width + 'w" sizes="' + esc(sizes) + '"' +
@@ -98,9 +101,9 @@ function plate(id, number, { sizes = '(min-width: 1000px) 50vw, 100vw', eager = 
 }
 // The credit list printed at the foot of each collection.
 function credits(ids) {
-  return ids.map((id, i) => {
+  return ids.map(id => {
     const p = picture(id);
-    return '<li><span class="season-plate-number">Plate ' + roman(i + 1) + '</span> ' + esc(p.attribution) + ' ' +
+    return '<li>' + esc(p.attribution) + ' ' +
       '<a href="' + esc(p.object_url) + '">Catalogue record</a>. ' + esc(p.licence.replace(/ \(.*\)$/, '')) + '.</li>';
   }).join('');
 }
