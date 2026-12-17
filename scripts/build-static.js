@@ -1168,7 +1168,9 @@ function addGlobalNavigation(html, source) {
   const reviseCurrent = inRoute('/play/');
   const todayCurrent = href === '/today/';
   const booksMenuCurrent = (booksSection && !seasonsCurrent) || studyCurrent || readingRoutesCurrent;
-  const studyMenuCurrent = guidesCurrent || exploreToolsCurrent || href === '/explore/';
+  // Search (/explore/) has its own link at the top right, which it marks; the
+  // Study guides menu is marked only for the guides and the reference tools.
+  const studyMenuCurrent = guidesCurrent || exploreToolsCurrent;
 
   // The masthead. Two menus (Books and Study guides) and four plain links make
   // the contents line; the reader's own things sit at the top right. Astor Pro

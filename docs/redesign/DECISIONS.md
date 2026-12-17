@@ -131,6 +131,11 @@ book covers (mostly warm, deep grounds) sit on it without merging into it.
 - Search, My Library, Sign in and the dark page sit small at the top right.
   On phones: one line with the name, Search, the dark page and Menu, which
   opens the contents over the whole screen.
+- The section one is in is marked once: in burgundy, underlined, on the
+  contents line. The Search page is marked only by Search at the top right;
+  it had also marked the Study guides menu, because the menu's reference
+  column lists it, which gave the page two marks and set a search of the
+  whole site under the guides.
 - The colophon at the foot of every page has the stacked house device (the
   original logo, used as a mask so it takes the ink colour in both themes),
   the line about the editions from the About page, the contents in three
