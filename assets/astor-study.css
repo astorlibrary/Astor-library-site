@@ -4003,3 +4003,88 @@ html body .rx-options.is-covers .rx-option-text { font-style: italic; }
 html body .rx-aside { max-width: 70ch; font: 400 16px/1.6 var(--h-serif); color: var(--h-ink-soft); }
 html body .rx-aside b { font-style: italic; font-weight: 400; color: var(--h-ink); }
 html body .today-verdict b { font-style: italic; font-weight: 400; }
+
+/* My Library as a reader's commonplace book. The figures, the books kept,
+   the progress and the scores share one ruled row of columns, each headed
+   by its label in italic with its account beneath at reading size (they
+   were 12-13px). The books kept and the pages opened lose their boxes. A
+   kept quotation is set as a guide sets its key quotations: the line in
+   italic, ruled down its left side, and where it comes in burgundy roman;
+   on a wide screen the reader's own note is written in the margin beside
+   it, as a note is in a commonplace book. */
+html body main:has(> #astor-dash) .astor-dash-tile b {
+  margin-bottom: 8px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-dash-tile small {
+  margin-top: 8px;
+  color: var(--h-ink-soft);
+  font: 400 16px/1.5 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-dash-tile small a { display: inline-block; padding: 2px 0; color: var(--h-rubric); text-underline-offset: 3px; }
+html body main:has(> #astor-dash) .astor-shelf { gap: 0 16px; margin: 24px 0 40px; }
+html body main:has(> #astor-dash) .astor-shelf a {
+  padding: 12px 0 14px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+  font-family: var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-shelf b { color: var(--h-ink); font: 400 19px/1.3 var(--h-serif); }
+html body main:has(> #astor-dash) .astor-shelf a:hover b { color: var(--h-rubric); }
+html body main:has(> #astor-dash) .astor-shelf small { margin-top: 4px; color: var(--h-ink-muted); font: 400 16px/1.4 var(--h-serif); }
+html body main:has(> #astor-dash) .astor-commonplace { gap: 0; margin: 24px 0 32px; }
+html body main:has(> #astor-dash) .astor-commonplace article {
+  padding: 22px 0 20px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+}
+html body main:has(> #astor-dash) .astor-commonplace blockquote {
+  margin: 0;
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--h-rule-strong);
+}
+html body main:has(> #astor-dash) .astor-commonplace blockquote p {
+  margin: 0;
+  color: var(--h-ink);
+  font: italic 400 21px/1.45 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-commonplace footer {
+  margin: 8px 0 0 22px;
+  font: 400 16px/1.4 var(--h-serif);
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0;
+  text-transform: none;
+}
+html body main:has(> #astor-dash) .astor-commonplace footer a { display: inline-block; padding: 2px 0; color: var(--h-rubric); text-decoration: none; }
+html body main:has(> #astor-dash) .astor-commonplace footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+html body main:has(> #astor-dash) .astor-commonplace textarea {
+  width: calc(100% - 22px);
+  margin: 14px 0 0 22px;
+  padding: 10px 12px;
+  border: 1px solid var(--h-rule);
+  background: var(--h-paper-raised);
+  color: var(--h-ink);
+  font: 400 16px/1.55 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-commonplace textarea::placeholder { color: var(--h-ink-muted); font-style: italic; }
+html body main:has(> #astor-dash) .astor-commonplace .astor-quote-foot { margin: 12px 0 0 22px; padding: 0; border: 0; }
+@media (min-width: 1000px) {
+  html body main:has(> #astor-dash) .astor-shelf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  html body main:has(> #astor-dash) .astor-commonplace article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px 20rem;
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+  html body main:has(> #astor-dash) .astor-commonplace article > * { grid-column: 1; }
+  html body main:has(> #astor-dash) .astor-commonplace article > textarea {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    width: 100%;
+    margin: 0;
+    min-height: 96px;
+  }
+}

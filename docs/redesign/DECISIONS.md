@@ -753,6 +753,20 @@ its heading, where it used to print small grey type in a dashed box. The same
 holds wherever a list is empty: a search in the glossary or the quotations
 with no match, a tool whose data did not load, and the offline page.
 
+**Once used.** The first pass styled the page as a visitor first sees it,
+empty. With books kept and quotations saved it still showed the earlier
+furniture: notes under the figures and the dates under each book in 12-13px,
+the books kept and the pages opened as boxed cards, and each kept quotation
+in a box with a thick burgundy bar, the line in roman and its reference in
+small capitals. It is now a reader's commonplace book. The figures, books,
+progress and scores share one ruled row of columns (five on a wide screen),
+each with its label in italic and its account at reading size. A kept
+quotation is set as a guide sets its key quotations: the line in italic,
+ruled down its left side, and where it comes in burgundy roman. On a wide
+screen the reader's note is written in the margin beside the line; on a
+phone it follows the line. What is stored, and how notes are saved, are
+unchanged.
+
 The page is called My Library in the masthead and the footer, but the page's
 own title, its breadcrumb, the Save button on every guide and the links at
 the foot of the revision pages said "My library". It is now My Library
