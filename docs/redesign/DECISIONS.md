@@ -391,6 +391,13 @@ rather than 14px sans, and each folded list opens with a burgundy sign at
 the right, as the map of settings opens its books, in place of the
 browser's triangle; its count is in italic old-style figures.
 
+The search box that opens over any page from Search at the top right had its
+heading, "Search Astor Library", in bold italic, the browser's weight for
+the element it is set in; it is now italic at the normal weight, as labels
+are. The button that clears a search field was the browser's own, a bright
+blue cross in Chromium, in the box and in every search field on the site; it
+is now a cross in the muted ink that turns burgundy when pointed at.
+
 ## The reference tools
 
 The tools under Explore shared one opening and one form: a single list
