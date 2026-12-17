@@ -4,7 +4,7 @@ This goes with the second editorial and design pass on the branch `claude/gifted
 
 **Part 1** lists the interface copy removed directly, as the brief allowed: introductions to what is on the page, counts, labels, instructions for clicking, and wording that repeated a heading or a link. Wherever the removed text was more than a label, the original is given here or in the appendices, so any of it can be put back.
 
-**Part 2** covers the literary writing: the introductions, numbered notes, essays and questions of the 90 close readings, and the weekly close reading on the homepage. **None of it has been changed.** Each item gives the original wording, the concern and a proposed edit. The proposals cut, qualify or ask for a check against the text. None of them supplies new analysis.
+**Part 2** covers the literary writing: the introductions, numbered notes, essays and questions of the 90 close readings, and the weekly close reading on the homepage. Each item gives the original wording, the concern and a proposed edit. The proposals cut, qualify or ask for a check against the text. None of them supplies new analysis. Haydn reviewed the report and asked for every proposal to be applied. They were applied on 17 December 2026, and *What was applied*, at the end of Part 2, gives the final wording wherever it differs from the proposal.
 
 The homepage's weekly close reading is built from the close-reading page itself (`scripts/rebuild-home-feature.js` reads `passage-room/<slug>/index.html`). An edit to a reading therefore reaches the homepage at the next rebuild, and nothing needs editing twice.
 
@@ -145,7 +145,7 @@ Where a book has its own note on the edition, that note stays. All formats, ISBN
 
 ---
 
-## Part 2. The literary writing: flagged, not changed
+## Part 2. The literary writing: flagged, then applied
 
 **Method.** I read the introductions, notes, essays and questions of all 90 close readings and searched them for constructions that tend to mark generated prose. Then I read every match in context. The searches found:
 
@@ -360,10 +360,44 @@ Those are guidance worth keeping. The weakness is the uniform form, not the cont
 
 ---
 
-## How to act on this
+## What was applied
 
-Mark the items you accept, even just by number, and I can apply them to the source pages in `passage-room/<slug>/index.html` and rebuild; the homepage follows automatically. Anything in Part 1 can be restored from the appendices.
+On Haydn's instruction, every proposal in A, B1, B3, C, D1 and D2 was applied to the close-reading pages. The homepage features, the close-readings index and the card copy were rebuilt from them. B2, D3 and D4 proposed no change.
 
+Where a proposal offered a choice, or the sentence needed a word changed to read properly, the final wording is:
+
+- **A2, *Doctor Faustus*.** Neither superlative is kept. The introduction now ends at "…to bring him Helen of Troy." Note 1 begins "The compliment measures beauty in warships."
+- **A4, *Richard II*.** "…waiting for a verb." The whole of "that arrives like a verdict" is cut, which also removes one of the D2 uses.
+- **A5, *The Wind in the Willows*.** "The chapter ends by taking the memory away." On its own, "It" would have referred to nothing.
+- **A6, *Cymbeline*.** The sentence is cut. The first sentence already calls the song a funeral song.
+- **A8, *Troilus and Cressida*.** "The speech is a famous defence of hierarchy, spoken by a schemer to justify a trick." "In English" went with the superlative.
+- **A11, *The Picture of Dorian Gray*.** "Read alone, the Preface is a much-quoted statement of aestheticism." Cutting the sentence would have broken its pair, "Read against its novel…".
+- **B1, *Doctor Faustus*.** Checked against the speech as printed:
+  - "Fairer than the evening air / Clad in the beauty of a thousand stars" is neither fire nor ruin.
+  - The essay now reads "Most terms of the praise are catastrophic."
+  - Note 6 is headed "The myths end in ruin", since the note covers Semele and Arethusa.
+- **B3, *The War of the Worlds*.** "Wells's novel has its moral from the first page: the Martians are…"
+- **C5, *The Metamorphosis*.** "…relief at his death is that of a household adjusting to an inconvenience." Cutting only "the logic of" left "follows a household", which reads as if the family comes after one.
+- **D1, *The Fly* and *The Scarlet Letter*.**
+  - *The Fly*: the introduction now ends "…and the story ends in a forgetting." The essay keeps its sentence about the last line.
+  - *The Scarlet Letter*: the essay loses "The reader learns the book's method before meeting its people." Note 5 keeps "the reader is made the final court".
+- **D2, "arrives".**
+  - Changed to "comes" in six places: *Henry VIII* (note 6), *Much Ado* (note 2), *The Prince* (note 2), *The Winter's Tale* (essay), *Uncle Tom's Cabin* (note 4) and *King John* (essay).
+  - Kept as figurative uses: *Great Expectations* ("Self-knowledge arrives grammatically"), *The Wind in the Willows* ("dread and comfort arrive together") and *Macbeth* ("Blood arrives last").
+  - Also kept: the literal uses, and "arrives at its finding".
+
+Two cards on the close-readings index repeated the same claims and were changed to match:
+
+| Card | Was | Now |
+|---|---|---|
+| *Cymbeline* | "Perhaps the most beautiful dirge in English, sung over someone who is not dead." | "A dirge sung over someone who is not dead." |
+| *Doctor Faustus* | "The most famous praise of beauty in English drama is made entirely of burning things." | "Praise of beauty made largely of burning things." |
+
+None of the meta descriptions carried the flagged wording, so they are unchanged.
+
+The study guides were outside this report and are unchanged. One line there repeats a claim edited here: the *Doctor Faustus* guide's key quotations begin "The most famous compliment in English drama is a question…".
+
+Anything in Part 1 can be restored from the appendices.
 
 ---
 

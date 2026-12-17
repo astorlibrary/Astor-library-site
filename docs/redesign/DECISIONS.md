@@ -9,10 +9,10 @@ Haydn's brief for the second editorial and design pass asked for less: fewer
 rules, almost no small capitals, italics only for titles and emphasis, no
 introductions that describe what is beneath them, no counts, no labels that
 repeat a heading, and a homepage that reaches the books at once. The
-literary writing was not to be rewritten; `EDITORIAL-REPORT.md` lists what
-was removed from the interface, with the originals, and flags the
-close-reading prose that reads as generated, with proposals for Haydn to
-accept or refuse. `removed-copy.json` holds the removed seasonal, collection
+literary writing was not to be rewritten without review; `EDITORIAL-REPORT.md`
+lists what was removed from the interface, with the originals, and flags the
+close-reading prose that reads as generated, with proposals. Haydn asked for
+all of them to be applied, and they were. `removed-copy.json` holds the removed seasonal, collection
 and instruction copy, so it can be restored.
 
 **What other publishers do.** Eleven publishers' and journals' homepages were
@@ -115,7 +115,7 @@ The changes below are grouped by area.
 
 **Left alone**
 
-- The literary prose (see the report).
+- The study guides' prose. The close-reading prose was flagged in the report, and on Haydn's instruction every proposal was applied (see the report's *What was applied*).
 - The seasonal collection descriptions, which double as meta descriptions.
 - The wording in Revise and My Library, beside Astor Pro work.
 - "Free study guides" and "Open all year", at Haydn's request.
