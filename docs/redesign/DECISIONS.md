@@ -609,10 +609,13 @@ annotated page: the line itself in the measure and the analysis in a margin
 column beside it, starting level with the line it explains. This applies to
 the key quotations (reference and speaker to the left, the line, then the
 analysis in the margin and the themes under it), the characters (their key
-lines in the margin), What happens (the lines from each scene in the margin)
-and the themes (the note on each piece of evidence beside it). Between 900
-and 1180px there is not room for a third column, so the notes sit under the
-lines as before.
+lines in the margin), What happens (the lines from each scene in the
+margin), the themes (the note on each piece of evidence beside it), and Form
+and language, where each term's definition stands in the margin level with
+it, as a glossary sets its definitions, and the measure keeps how the book
+uses the term and the example; it had been the one part of a guide set in a
+single column with the margin empty. Between 900 and 1180px there is not
+room for a third column, so the notes sit under the lines as before.
 
 **Finding one's way on a phone.** The index of acts or sections at the top of
 each part now stays at the top of the screen while one reads, and marks the

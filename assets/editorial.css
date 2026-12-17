@@ -1407,7 +1407,9 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
      analysis and its themes in the margin;
    - themes: each line of evidence in the text block, what it shows beside it;
    - characters: who they are in the text block, their key lines beside it;
-   - what happens: each scene in the text block, its key line beside it.
+   - what happens: each scene in the text block, its key line beside it;
+   - form and language: how the book uses each term in the text block, what
+     the term means beside it, as a glossary sets its definitions.
 
    Below this width the notes follow what they belong to, as before. */
 
@@ -1438,6 +1440,8 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   .guide-body-themes .guide-entry,
   .guide-body-characters > .guide-jump,
   .guide-body-characters .guide-entry,
+  .guide-body-form-and-language > .guide-jump,
+  .guide-body-form-and-language .guide-entry,
   .guide-body-what-happens > .guide-jump,
   .guide-body-what-happens .guide-stage {
     margin-right: calc(-1 * var(--guide-reach));
@@ -1538,6 +1542,29 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   .guide-body-characters .guide-entry-lines .guide-label {
     display: block;
     margin: 0 0 4px;
+  }
+
+  /* Form and language. The definition stands in the margin level with the
+     term, in the margin's smaller size; the text block keeps the term, how
+     the book uses it and the example. */
+  .guide-body-form-and-language .guide-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: repeat(6, auto) 1fr;
+    align-items: start;
+  }
+
+  .guide-body-form-and-language .guide-entry > * {
+    grid-column: 1;
+  }
+
+  .guide-body-form-and-language .guide-entry > .guide-definition {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    margin: 6px 0 0 !important;
+    color: var(--h-ink-soft, var(--ed-soft)) !important;
+    font-size: 16.5px !important;
+    line-height: 1.55;
   }
 
   /* What happens. */
