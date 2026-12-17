@@ -577,6 +577,15 @@ fragment as it sets the page, which puts 39 titles in italic (*Love's
 Labour's Lost* in the Spring hero, *Pride and Prejudice* at Easter, and the
 book named over each close reading, as the page built that day names it).
 
+A comparison of every title the build sets in italic, page by page, against
+`main` found one more loss, and it was this branch's own: when the close
+readings and study editions at the foot of each collection were recomposed,
+the line describing each became a `<span>` inside its link, which the title
+pass does not read ("The opening of Ethan Frome", "The vision of Pan in The
+Wind in the Willows"). It is a paragraph again, so those titles are in
+italic as they were. Every other title `main` sets and this branch does not
+was on the retired slide guides or in the lines that listed them.
+
 **Picture credits.** A new page, `/picture-credits/`, lists every picture
 with its medium, catalogue record, licence and the basis for the attribution,
 and is linked from each collection and from the colophon.

@@ -63,10 +63,12 @@ function bookEntry(href) {
     '<p class="season-book-meta">' + e(b.collection) + ' · ' + formatsOf(href) + '</p>' +
     '<a class="season-text-link" href="' + e(href) + '">The edition <span aria-hidden="true">→</span></a></div></article>';
 }
+// The description is a paragraph, not a span, so that the site's pass that
+// sets titles in italic reads it as prose, as it reads a paragraph anywhere.
 function resourceList(items) {
   return '<ul class="season-resource-list">' + items.map(r => '<li><a class="season-resource" href="' + e(r.href) + '">' +
     '<span class="season-resource-kind">' + (r.type === 'study' ? 'Study edition' : r.type === 'passage' ? 'Close reading' : 'On this site') + '</span>' +
-    '<span class="season-resource-title">' + e(r.title) + '</span><span class="season-resource-text">' + e(r.description) + '</span></a></li>').join('') + '</ul>';
+    '<span class="season-resource-title">' + e(r.title) + '</span><p class="season-resource-text">' + e(r.description) + '</p></a></li>').join('') + '</ul>';
 }
 // The opening of each collection names the edition to begin with, and shows
 // the others beside it.
