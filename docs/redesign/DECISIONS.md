@@ -547,6 +547,14 @@ phrases add *The Idler*, a magazine whose name is also a word, where
 Carnacki's stories first appeared; the guide's line had set *The New
 Magazine* in italic beside it in roman.
 
+The homepage's seasonal heroes and weekly close readings are also published
+as fragments, which the reader's browser swaps in when the day has moved on
+since the build, and the title pass had never read them: only the one built
+into the page that day had its titles in italic. The build now sets each
+fragment as it sets the page, which puts 39 titles in italic (*Love's
+Labour's Lost* in the Spring hero, *Pride and Prejudice* at Easter, and the
+book named over each close reading, as the page built that day names it).
+
 **Picture credits.** A new page, `/picture-credits/`, lists every picture
 with its medium, catalogue record, licence and the basis for the attribution,
 and is linked from each collection and from the colophon.

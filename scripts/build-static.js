@@ -2072,6 +2072,23 @@ for (const entry of fs.readdirSync(root)) {
 // not published. The files stay in the repository for the record.
 fs.rmSync(path.join(outDir, 'assets', 'home'), { recursive: true, force: true });
 
+// The homepage's seasonal heroes and weekly close readings are also published
+// as fragments, which the reader's browser swaps in when the day has moved on
+// since the build. Each is set as the hero built into the page is: its
+// apostrophes curled and its titles in italic, as they would be on the
+// homepage itself.
+for (const dir of ['home-heroes', 'home-features']) {
+  const fragmentDir = path.join(outDir, 'assets', dir);
+  if (!fs.existsSync(fragmentDir)) continue;
+  for (const name of fs.readdirSync(fragmentDir).filter(file => file.endsWith('.json'))) {
+    const file = path.join(fragmentDir, name);
+    const fragment = JSON.parse(fs.readFileSync(file, 'utf8'));
+    const set = italiciseProseTitles('<main>' + curlApostrophes(fragment.html) + '</main>', path.join(root, 'index.html'));
+    fragment.html = set.slice('<main>'.length, -'</main>'.length);
+    fs.writeFileSync(file, JSON.stringify(fragment));
+  }
+}
+
 // The published discovery index drives client-side related-book shelves and
 // search results; point its images at the optimised thumbnails so those
 // features never load multi-megabyte original covers.
