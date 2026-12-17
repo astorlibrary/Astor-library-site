@@ -508,6 +508,8 @@ sources, a list of the pictures with their rights, and the almanac again at
 the foot. Four collections are printed on a night ground (Halloween, Bonfire
 Night, Christmas, Fourth of July) and five on a paper ground. In dark mode
 the paper grounds turn to a dark tint of the same hue.
+In the almanac at the foot, the collection one is reading is marked in the
+burgundy, as the navigation marks the current page, rather than in bold.
 
 **Pictures, not ornament.** The pictures are the 27 public-domain engravings,
 etchings and watercolours in `ARTWORK.md`, each captioned as a plate with
@@ -605,6 +607,13 @@ old-style figures made "1.1.12" look like capitals), speakers, notes and
 labels in italic, controls in roman. The themes to filter by lose their
 boxes and read as a line of links, the chosen one in burgundy; the folded
 list opens with a burgundy sign rather than the browser's triangle.
+
+**The Context page's chronology and places.** The last bold on the site was
+here: each date and its event in semibold, run into the account of it, and
+the place names under the map. A chronology is now set as a printed edition
+sets one: the year in roman figures, the event in roman on its own line in
+the ink, and its account beneath in the softer ink, the way the critics
+further down the page are set. The place names take the same roman.
 
 **What did not change.** Every guide URL, the content, the structured data,
 Keep, Save and Mark as read, and the reading progress stored in the browser.

@@ -1014,21 +1014,28 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   border-top: 1px solid var(--line, rgba(31, 27, 24, 0.08));
 }
 
+/* A chronology as a printed edition sets one: the year in roman figures, the
+   event in roman on its own line in the ink, and its account beneath in the
+   softer ink, as the places and the critics below are set. No bold. */
 .guide-dates dt {
   color: var(--text, var(--ed-ink));
-  font: 600 17px/1.5 var(--serif);
+  font: 400 19px/1.4 var(--serif);
   font-variant-numeric: lining-nums tabular-nums;
 }
 
 .guide-dates dd {
   margin: 0;
   color: var(--text-soft, var(--ed-soft));
-  font: 400 18px/1.5 var(--serif);
+  font: 400 17px/1.5 var(--serif);
 }
 
 .guide-dates dd strong {
+  display: block;
+  margin-bottom: 2px;
   color: var(--text, var(--ed-ink));
-  font-weight: 600;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.4;
 }
 
 .guide-place-list > div {
@@ -1037,7 +1044,8 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 }
 
 .guide-place-list dt {
-  font: 600 18px/1.4 var(--serif);
+  color: var(--text, var(--ed-ink));
+  font: 400 19px/1.4 var(--serif);
 }
 
 .guide-place-list dd {
