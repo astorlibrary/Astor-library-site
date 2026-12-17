@@ -82,18 +82,21 @@ function authorPage(html) {
     // The shelf: a list of the books with their covers.
     body = body.replace(/<section class="author-shelf"([^>]*)>([\s\S]*?)<\/section>/, (shelf, attributes, content) => {
       const id = (content.match(/<h2 id="([^"]+)"/) || [])[1] || 'books-title';
-      const count = plain((content.match(/<div class="author-shelf-head"><div>[\s\S]*?<\/div>\s*<p>([\s\S]*?)<\/p>/) || [])[1]);
-      const cards = [...content.matchAll(/<article>\s*<a href="([^"]+)">([\s\S]*?)<\/a>\s*<\/article>/g)].map(match => {
-        const card = match[2];
-        return bookEntry({
-          href: match[1],
-          ...imageOf(card),
-          title: inner(card, 'h3'),
-          meta: plain(inner(card.replace(/<img\b[^>]*>/, ''), 'p')),
-          copy: inner(card, 'span').replace(/<span aria-hidden="true">[\s\S]*$/, '')
-        });
-      });
-      return '<section class="author-shelf hub-section"' + attributes + '><h2 id="' + id + '">Books</h2>' + (count ? '<p class="hub-lead">' + count + '</p>' : '') + '<div class="hub-books">' + cards.join('') + '</div></section>';
+      const books = [...content.matchAll(/<article>\s*<a href="([^"]+)">([\s\S]*?)<\/a>\s*<\/article>/g)].map(match => ({
+        href: match[1],
+        card: match[2],
+        meta: plain(inner(match[2].replace(/<img\b[^>]*>/, ''), 'p'))
+      }));
+      // The collection beside each book, only where the writer's books are in more than one.
+      const oneCollection = new Set(books.map(book => book.meta)).size < 2;
+      const cards = books.map(({ href, card, meta }) => bookEntry({
+        href,
+        ...imageOf(card),
+        title: inner(card, 'h3'),
+        meta: oneCollection ? '' : meta,
+        copy: inner(card, 'span').replace(/<span aria-hidden="true">[\s\S]*$/, '')
+      }));
+      return '<section class="author-shelf hub-section"' + attributes + '><h2 id="' + id + '">Books</h2><div class="hub-books">' + cards.join('') + '</div></section>';
     });
     body = body.replace(/(<section class="author-sources"[\s\S]*?)<h2>[\s\S]*?<\/h2>/, '$1<h2>Sources</h2>');
     // Close readings: the quotation, the book and the note. Their running
@@ -122,14 +125,15 @@ function directoryEntry(href, covers, title, meta, copy) {
 function authorsIndex(html) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bauthors-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     body = body.replace(/<section class="authors-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p></section>');
+      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1></section>');
     body = body.replace(/<section class="authors-intro">[\s\S]*?<\/section>\s*/, '');
     body = body.replace(/(<section class="featured-authors"[^>]*>)([\s\S]*?)(<\/section>)/, (section, start, content, end) => {
       const heading = (content.match(/<h2 id="featured-authors-title">[\s\S]*?<\/h2>/) || [''])[0];
       const entries = [...content.matchAll(/<article class="featured-author-card"><a href="([^"]+)">([\s\S]*?)<\/a>\s*<\/article>/g)].map(match => {
         const card = match[2];
         const text = card.replace(/<div class="author-cover-stack"[\s\S]*?<\/div>/, '');
-        return directoryEntry(match[1], coversOf(card, 3), headingText(inner(text, 'h2')), plain(inner(text, 'p', 'kicker')).replace(/ in the library$/, ''), inner(text.replace(/<p class="kicker">[\s\S]*?<\/p>/, ''), 'p'));
+        // The covers beside the name show the books; no count of them.
+        return directoryEntry(match[1], coversOf(card, 3), headingText(inner(text, 'h2')), '', inner(text.replace(/<p class="kicker">[\s\S]*?<\/p>/, ''), 'p'));
       });
       return start + heading + '<div class="hub-entries">' + entries.join('') + '</div>' + end;
     });
@@ -143,12 +147,14 @@ function passageHub(html) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bpassage-room-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     const manifesto = (body.match(/<section class="passage-manifesto"[^>]*>([\s\S]*?)<\/section>/) || [])[1] || '';
     body = body.replace(/<section class="passage-hub-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p>' + manifesto.replace(/<p>/g, '<p class="hub-lead">') + '</section>');
+      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1>' + manifesto.replace(/<p>/g, '<p class="hub-lead">') + '</section>');
     body = body.replace(/<section class="passage-manifesto"[^>]*>[\s\S]*?<\/section>\s*/, '');
-    body = body.replace(/<nav class="passage-hub-nav" aria-label="Rooms"><span>Rooms<\/span>/, '<nav class="passage-hub-nav" aria-label="Rooms">');
-    // Each room: its name as the heading, its description as one line.
+    // The kinds of passage, by name: no counts.
+    body = body.replace(/(<nav class="passage-hub-nav") aria-label="Rooms"><span>Rooms<\/span>/, '$1 aria-label="Kinds of passage">');
+    body = body.replace(/(<nav class="passage-hub-nav"[\s\S]*?<\/nav>)/, nav => nav.replace(/<small>\d+<\/small>/g, ''));
+    // Each kind: its name as the heading and nothing more; the readings show what it holds.
     body = body.replace(/<div class="passage-room-head"><div><span>([\s\S]*?)<\/span><h3 id="([^"]+)">([\s\S]*?)<\/h3>\s*<\/div>\s*<p>([\s\S]*?)<\/p>\s*<\/div>/g,
-      (head, name, id, line, description) => '<div class="passage-room-head"><h2 id="' + id + '">' + name + '</h2><p>' + description + '</p></div>');
+      (head, name, id) => '<div class="passage-room-head"><h2 id="' + id + '">' + name + '</h2></div>');
     body = body.replace(/<i class="passage-card-form">[\s\S]*?<\/i>|<span class="passage-card-number">[\s\S]*?<\/span>|<b>Read with the notes <span aria-hidden="true">&rarr;<\/span><\/b>/g, '');
     body = stripHeadingStops(stripLabels(body));
     return open + body + close;
@@ -160,10 +166,11 @@ function hardbacksPage(html) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bhardback-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     const note = inner((body.match(/<section class="hardback-editorial-note"[\s\S]*?<\/section>/) || [''])[0], 'p');
     body = body.replace(/<section class="hardback-hero">[\s\S]*?<\/section>/, hero =>
-      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1><p class="deck">' + inner(hero, 'p', 'deck') + '</p>' + (note ? '<p class="hub-lead">' + note + '</p>' : '') + '</section>');
+      '<section class="page-intro hub-intro"><h1>' + headingText(inner(hero, 'h1')) + '</h1>' + (note ? '<p class="hub-lead">' + note + '</p>' : '') + '</section>');
     body = body.replace(/<section class="hardback-editorial-note"[\s\S]*?<\/section>\s*/, '');
+    // Each collection by its name alone: the books beside it say what it holds.
     body = body.replace(/<div class="hardback-collection-heading"><div>[\s\S]*?(<h2[^>]*>[\s\S]*?<\/h2>)\s*<\/div>\s*(<p>[\s\S]*?<\/p>)?\s*<a class="home-text-link" href="([^"]+)">[\s\S]*?<\/a><\/div>/g,
-      (heading, h2, intro, href) => h2 + (intro ? intro.replace('<p>', '<p class="hub-lead">') : ''));
+      (heading, h2) => h2);
     body = body.replace(/<div class="hardback-grid">([\s\S]*?)<\/div>\s*(?=<\/section>)/g, (grid, cards) => {
       const entries = [...cards.matchAll(/<article class="hardback-card">([\s\S]*?)<\/article>/g)].map(match => {
         const card = match[1];

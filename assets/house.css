@@ -173,21 +173,18 @@ html body :focus-visible {
   outline-offset: 2px;
 }
 
-/* --- Three voices ------------------------------------------------------------
+/* --- Two voices ----------------------------------------------------------------
 
    The older stylesheets set every label in tiny tracked capitals, ten to
-   thirteen pixels high, mostly in a system sans. Setting them all in small
-   capitals instead made one voice of everything. The house now has three:
-
-   Small capitals, for the house's own headings: the masthead, the names of
-   the collections, the running heads and speakers of a play, the almanac.
-   Italic, for the editor's labels: kickers, kinds, captions, tags.
-   Roman, for the reader's controls and for figures: breadcrumbs, buttons,
-   form labels, filters, dates and counts.
+   thirteen pixels high, mostly in a system sans. The house sets them in
+   roman, at the size of the text around them, and lets position and the
+   muted ink say that they are labels. Italic is kept for the titles of
+   works, for emphasis and for the occasional editorial aside; small
+   capitals for the masthead and the speakers and running heads of a play.
 
    The lists below do not overlap, so none of them has to win over another. */
 
-/* The editor's labels: italic, at the size of the text around them. */
+/* Labels: roman, at the size of the text around them, in the muted ink. */
 html body :is(
   .account-detail strong, .account-resource-kind, .archive-author-grid span, .archive-book small,
   .archive-resource-card small, .archive-resource-cover>span, .archive-resource-image>span, .archive-resource-points,
@@ -228,7 +225,8 @@ html body :is(
 ) {
   text-transform: none !important;
   font-variant-caps: normal !important;
-  font-style: italic !important;
+  font-style: normal !important;
+  color: var(--h-ink-muted);
   font-size: 17px !important;
   font-weight: 400 !important;
   letter-spacing: 0 !important;
@@ -384,9 +382,10 @@ html body :is(.book-breadcrumb, .season-breadcrumb) {
   letter-spacing: 0 !important;
 }
 
-/* The house's own headings keep their small capitals. */
+/* Small capitals for a play's speakers and running heads, the glossary's
+   letters and the names on the maps. */
 html body :is(
-  .catalog-collection, .astor-letter, .astor-map-svg .astor-map-name, .astor-map-svg .astor-map-reference,
+  .astor-letter, .astor-map-svg .astor-map-name, .astor-map-svg .astor-map-reference,
   .home-passage-folio-top, .passage-running-head, .passage-text .cue,
   .rx-hero-title, .rx-hero.is-cover .rx-hero-title
 ),
@@ -510,4 +509,137 @@ html body .astor-buy-button.is-unavailable {
     background: #fff;
     color: #000;
   }
+}
+
+/* --- Restraint -----------------------------------------------------------------
+
+   The third pass. A line is drawn where it does work: the double rule under
+   the masthead, the edges of form fields and buttons, the rows of a table
+   of formats, prices and particulars, tabs and disclosure lists. Elsewhere
+   space and type do the separating: no rules between sections, under
+   introductions, round cards, between the items of a list, beside a
+   quotation or under a running head. */
+
+html body :is(
+  main .page-intro, main .hub-intro, main.collection-page > .page-intro,
+  .study-index .editorial-intro, main.authors-page > section.author-directory,
+  main.authors-page .author-directory-card, main.authors-page .hub-entry,
+  main.collection-page .collection-entry, main.collection-page .shakespeare-genre-head,
+  main.collection-page .shakespeare-collection-route, main.collection-page .shakespeare-reading-table article,
+  main.passage-room-page .passage-card, main.passage-room-page .passage-room-head, main.passage-room-page .passage-hub-nav,
+  main[data-hub="passage"] .passage-routes, main[data-hub="passage"] .passage-routes li,
+  main[data-hub="passage"] .passage-related-grid a, main[data-hub="passage"] .passage-reading-hero,
+  main[data-hub="passage"] .passage-source-line, main[data-hub="passage"] .passage-running-head,
+  main[data-hub="passage"] .context-image-shelf > div, .passage-context aside a, .passage-after > div,
+  .passage-end-nav,
+  main.book-page .book-body .prod-card, main.book-page .source-list a, main .source-list a,
+  main.book-page .book-body .section-title, main.book-page .book-sources .section-title, main .section-title,
+  main.book-page .book-free, main.book-page .book-also, main .book-end-nav,
+  main.author-profile-page > section, main.author-profile-page .hub-book, main.author-profile-page .book-passage-grid > a,
+  main.author-profile-page .author-method-grid > article, main.author-profile-page .hub-points > article,
+  main.author-profile-page > .hub-dates, .hub-dates > div, .hub-terms > div,
+  main[data-hub="hardbacks"] .hub-book, main[data-hub="hardbacks"] .hardback-collection,
+  main.guides-home .guides-group, main.guides-home .guides-set, main.guides-home .guides-set-list li,
+  main.guide-home .guide-contents-block, main.guide-home .guide-contents li,
+  .guide-toc ol, .guide-toc li a, .guide-stage, .guide-scenes > div, .guide-pager, .guide-jump,
+  .guide-line-index ol, .guide-line-index li, .guide-quote, .guide-quote blockquote, .guide-quote-group > h2,
+  #astor-timeline .astor-tl-century, #astor-timeline .astor-tl-year, .astor-tl-controls, .astor-qx-controls,
+  #astor-quote-results .astor-qx-card,
+  .search-lead, .search-also, .search-also li, .search-reference, .search-browse,
+  .about-section, .editorial-section, html body .privacy-notice section,
+  .rx-hub-more .rx-hub-group li, .rx-hub-library .rx-hub-group li, .rx-hub-today, html body .rv-start, .today-card,
+  html body main:has(> #astor-dash) .astor-shelf a, html body .account-shell, html body .account-single-panel,
+  .home-intro-shelf, .home-feature-running, .home-feature-text, .home-season .season-shelf, .home-season-masthead,
+  .catalog-page .catalog-tools, .catalog-page .catalog-view,
+  .season-books, .season-book, .season-resources, .season-resource-list li, .season-introduction, .season-note,
+  .season-credits, .season-credits li, .season-year, .season-plates, .season-index-head, .season-directory,
+  .season-entry, .season-entry-wide, .season-index-credits, .credits-group, .credits-list li,
+  .context-image-shelf img
+) {
+  border-top-width: 0 !important;
+  border-bottom-width: 0 !important;
+  border-left-width: 0 !important;
+  border-right-width: 0 !important;
+}
+
+/* Roman for whatever is not the title of a work: authors' names, dates,
+   counts, captions, kinds, the words of a quotation, table labels, notes. */
+html body :is(
+  .catalog-collection, .catalog-page .catalog-author, main.guides-home .guides-author, main.guides-home .guides-set-note,
+  .search-browse-group li span, .search-browse-group summary span, .search-also span,
+  #astor-timeline .astor-tl-meta, #astor-timeline .astor-tl-summary, main:has(#astor-timeline) .astor-tl-summary,
+  .astor-qx-source, html body .astor-qx-source, #astor-quote-results .astor-qx-context,
+  .guide-line-words, .guide-ref-speaker, .guide-body .guide-quote-moment, .guide-stage-title, .guide-pager small,
+  .guide-toc-book small, main.guide-home .guide-contents-name small, main.guide-home .guide-kind,
+  html body main.guide-home .guide-author, html body main.guide-home .guide-contents-block h2,
+  main .hub-book p.hub-book-meta, main .hub-entry p.hub-book-meta, main[data-hub="hardbacks"] .hardback-collection > .hub-lead,
+  main .hub-section > .hub-lead, main.author-profile-page .book-passage-shelf-head p, main.authors-page .author-directory-head p,
+  main.book-page .book-particulars dt, main.book-page .book-body figcaption, main.book-page .book-opening figcaption,
+  main.book-page .book-free .book-study span, main.book-page .book-format-more, main.book-page .book-contents h2,
+  main.book-page .book-format-edition, main.book-page .book-subtitle,
+  main.collection-page .shakespeare-genre-head .shakespeare-genre-count,
+  main.passage-room-page .passage-hub-nav a, main[data-hub="passage"] .passage-classroom .passage-classroom-label,
+  .rx-hub-more .rx-hub-note, .rx-hub-library .rx-hub-note, .rx-hub-today-date, .today-date, .rv-start-author,
+  .astor-explorer-count, .about-role, html body .astor-empty,
+  .season-kicker, .season-label, .season-lead-label, .season-resource-kind, .season-sources-label, .season-entry-count,
+  .season-shelf small, .season-book-author, .season-lead-author, .season-period, .season-hero-actions a,
+  .home-feature-notes h3, .home .home-feature-notes h3, .home-search label, .home-search-try, .home-intro-link, .home-feature-kicker
+) {
+  font-style: normal !important;
+}
+
+/* A book's collection, in the catalogue, is a plain label. */
+html body .catalog-collection {
+  font-variant-caps: normal !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  color: var(--h-ink-muted) !important;
+}
+
+/* A close reading at rest is a page of type: the phrases carry their note
+   numbers and are not ruled. A phrase is lit, faintly, while it or its note
+   is pointed at, focused or chosen (site.js marks the pair .is-active on
+   hover, focus, click and tap), and its note's heading takes the red. */
+:root { --h-highlight: rgba(110, 31, 43, 0.09); }
+html[data-theme="dark"] { --h-highlight: rgba(233, 150, 140, 0.16); }
+
+html body main[data-hub="passage"] .passage-text mark {
+  text-decoration: none;
+  border-radius: 1px;
+  transition: background-color 0.15s ease;
+}
+
+html body main[data-hub="passage"] .passage-text mark:hover,
+html body main[data-hub="passage"] .passage-text mark.is-active {
+  text-decoration: none;
+  background: var(--h-highlight);
+}
+
+html body main[data-hub="passage"] .passage-text mark:focus-visible {
+  background: var(--h-highlight);
+}
+
+html body main[data-hub="passage"] .passage-margin article.is-active::before {
+  background: transparent;
+}
+
+html body main[data-hub="passage"] .passage-margin article.is-active h2 {
+  color: var(--h-rubric);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html body main[data-hub="passage"] .passage-text mark { transition: none; }
+}
+
+/* A label a screen reader needs and a sighted reader does not. */
+.astor-visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
 }

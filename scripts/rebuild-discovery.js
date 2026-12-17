@@ -312,7 +312,9 @@ for (const match of studyHtml.matchAll(studyPattern)) {
 
 const collections = collectionFiles.map(function (collection) {
   const html = read(collection.file);
-  const deckHtml = matchText(html, /<p class="deck">([\s\S]*?)<\/p>/, collection.name + ' introduction');
+  // A collection page opens on its books, without an introduction; its
+  // description for search is the one it gives search engines.
+  const deckHtml = matchText(html, /<meta name="description" content="([^"]*)">/, collection.name + ' description');
   return {
     type: 'collection',
     typeLabel: 'Collection',
@@ -937,7 +939,7 @@ fs.writeFileSync(path.join(root, 'assets/content-index.json'), JSON.stringify(in
 
 function browseList(title, items, label) {
   if (!items.length) return '';
-  return '<details class="search-browse-group"><summary>' + escapeHtml(title) + ' <span>' + items.length + '</span></summary><ul>' +
+  return '<details class="search-browse-group"><summary>' + escapeHtml(title) + '</summary><ul>' +
     items.map(function (item) {
       const note = label ? label(item) : '';
       return '<li><a href="' + escapeHtml(item.href) + '">' + escapeHtml(item.title) + '</a>' + (note ? ' <span>' + escapeHtml(note) + '</span>' : '') + '</li>';
@@ -961,23 +963,23 @@ const exploreHtml = '<!doctype html><html lang="en-GB"><head>' +
   '<main class="page-wrap search-page">' +
   '<header class="search-head"><h1>Search</h1>' +
   '<form class="search-form" role="search" action="/explore/" method="get">' +
-  '<label for="explore-search">A title, a writer, a character, or a few words of a line</label>' +
+  '<label class="astor-visually-hidden" for="explore-search">A title, a writer, a character, or a few words of a line</label>' +
   '<div class="search-form-row"><input id="explore-search" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Macbeth, Scrooge">' +
   '<button type="submit">Search</button></div></form>' +
   '<p class="search-count" id="explore-count" role="status"></p></header>' +
   '<div class="search-results" id="explore-results" hidden></div>' +
   '<section class="search-start" id="explore-start" aria-label="Where to start">' +
   '<ul class="search-lead">' +
-  '<li><a href="/guides/"><b>Study guides</b><span>What happens, the characters, the themes and the key quotations of ' + guideRecords.length + ' books.</span></a></li>' +
-  '<li><a href="/play/"><b>Revise</b><span>Ten questions on the book you are studying, then quizzes and flashcards on its key lines.</span></a></li>' +
-  '<li><a href="/library/"><b>Books</b><span>' + books.length + ' Astor editions in print.</span></a></li>' +
+  '<li><a href="/guides/"><b>Study guides</b></a></li>' +
+  '<li><a href="/play/"><b>Revise</b></a></li>' +
+  '<li><a href="/library/"><b>Books</b></a></li>' +
   '</ul>' +
   '<div class="search-also"><h2>Also on the site</h2><ul>' +
-  '<li><a href="/passage-room/">Close readings</a><span>' + passages.length + ' famous passages with notes on the exact words.</span></li>' +
-  '<li><a href="/explore/quotations/">Quotations</a><span>Every key line in the guides, by book, theme and technique.</span></li>' +
-  '<li><a href="/study/">Study Editions</a><span>Printed books with the text and its study material in one volume.</span></li>' +
-  '<li><a href="/authors/">Writers</a><span>' + authors.length + ' lives, with every Astor edition by each.</span></li>' +
-  '<li><a href="/seasons/">The seasonal library</a><span>Reading for Halloween, Bonfire Night, Christmas and the rest of the year.</span></li>' +
+  '<li><a href="/passage-room/">Close readings</a></li>' +
+  '<li><a href="/explore/quotations/">Quotations</a></li>' +
+  '<li><a href="/study/">Study Editions</a></li>' +
+  '<li><a href="/authors/">Writers</a></li>' +
+  '<li><a href="/seasons/">The Seasonal Library</a></li>' +
   '</ul></div>' +
   '<p class="search-reference"><span>Reference</span> <a href="/explore/techniques/">Literary terms</a> <a href="/explore/timeline/">Timeline</a> <a href="/explore/characters/">Character maps</a> <a href="/explore/themes/">Themes across the library</a> <a href="/explore/map/">Map of settings</a> <a href="/explore/compare/">Two books side by side</a></p>' +
   '</section>' +
@@ -1019,7 +1021,7 @@ const authorDirectoryCards = authors.map(function (author) {
   const name = authorProfiles[author.title]
     ? '<a href="' + escapeHtml(author.href) + '">' + escapeHtml(author.title) + '</a>'
     : escapeHtml(author.title);
-  return '<article class="author-directory-card" id="' + slugify(author.title) + '"><p class="author-directory-count">' + author.bookCount + (author.bookCount === 1 ? ' book' : ' books') + '</p><h2>' + name + '</h2><div class="author-book-links">' + bookLinks + '</div></article>';
+  return '<article class="author-directory-card" id="' + slugify(author.title) + '"><h2>' + name + '</h2><div class="author-book-links">' + bookLinks + '</div></article>';
 }).join('');
 
 const authorsHtml = '<!doctype html><html lang="en"><head>' +
@@ -1029,7 +1031,7 @@ const authorsHtml = '<!doctype html><html lang="en"><head>' +
   '<main class="page-wrap authors-page"><section class="authors-hero"><div><p class="kicker">The catalogue</p><h1>Writers.</h1><p class="deck">Every writer in the catalogue, with links to their books, guides and study editions.</p><div class="button-row"><a class="button primary" href="#all-writers">See every writer</a><a class="button secondary" href="/library/">Browse all books</a></div></div><div class="authors-hero-shelf" aria-hidden="true"><img src="/Great%20Expectations.png" alt=""><img src="/Pride%20and%20Prejudice.png" alt=""><img src="/Adventures%20of%20Sherlock%20Holmes.png" alt=""></div></section>' +
   '<section class="authors-intro"><p>Anthologies are listed under each writer they include.</p></section>' +
   '<section class="featured-authors" aria-labelledby="featured-authors-title"><div class="section-title"><p class="kicker">Lives</p><h2 id="featured-authors-title">Biographies.</h2></div>' + featuredAuthorCards + '</section>' +
-  '<section class="author-directory" id="all-writers" aria-labelledby="all-writers-title"><div class="author-directory-head"><div><p class="kicker">A to Z</p><h2 id="all-writers-title">All writers.</h2></div><p>' + authors.length + ' writers, each listed with their books.</p></div><div class="author-directory-grid">' + authorDirectoryCards + '</div></section>' +
+  '<section class="author-directory" id="all-writers" aria-labelledby="all-writers-title"><div class="author-directory-head"><div><p class="kicker">A to Z</p><h2 id="all-writers-title">All writers.</h2></div></div><div class="author-directory-grid">' + authorDirectoryCards + '</div></section>' +
   '</main><footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Author pages, complete classic texts and study guides.</p></div><div class="footer-links"><a href="/library/">All books</a><a href="/explore/">Search</a></div></footer></body></html>';
 
 fs.mkdirSync(path.join(root, 'authors'), { recursive: true });

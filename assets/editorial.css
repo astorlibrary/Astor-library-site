@@ -3015,17 +3015,13 @@ html body main.book-page .book-top .book-author {
   margin: 0 0 10px;
   color: var(--h-ink-soft) !important;
   font-size: 22px !important;
-  font-style: italic !important;
+  font-style: normal !important;
   line-height: 1.3;
 }
 
 html body main.book-page .book-top .book-author a {
   color: inherit;
   text-decoration: none;
-  background-image: linear-gradient(var(--h-rule-strong), var(--h-rule-strong));
-  background-size: 100% 1px;
-  background-position: 0 100%;
-  background-repeat: no-repeat;
 }
 
 html body main.book-page .book-top .book-author a:hover {
@@ -3707,7 +3703,7 @@ main.collection-page .collection-entry :is(h2, h3) {
 }
 
 main.collection-page .collection-entry .collection-entry-author {
-  font-style: italic;
+  font-style: normal;
 }
 
 main.collection-page .collection-entry-links a {
@@ -3917,13 +3913,6 @@ main.collection-page .shakespeare-reading-table h3 a {
   color: inherit;
   font: inherit;
   text-decoration: none;
-}
-
-main.collection-page .shakespeare-reading-table h3 a::after {
-  content: "\2193" / "";
-  margin-left: 0.3em;
-  color: var(--h-rubric);
-  font-size: 0.8em;
 }
 
 main.collection-page .shakespeare-reading-table h3 a:hover,
@@ -5356,11 +5345,11 @@ main.guides-home .guides-group > h2 {
 
 html body main.guides-home .guides-group:not(.guides-set) > h2 {
   color: var(--h-ink);
-  font-variant-caps: all-small-caps !important;
-  font-size: 21px !important;
-  font-weight: 500 !important;
+  font-variant-caps: normal !important;
+  font-size: 23px !important;
+  font-weight: 400 !important;
   line-height: 1.25;
-  letter-spacing: 0.07em !important;
+  letter-spacing: 0 !important;
 }
 
 main.guides-home .guides-list {
@@ -7897,11 +7886,11 @@ html body main[data-hub="hardbacks"] .hardback-collection > h2 {
   top: 24px;
   margin: 6px 0 0;
   color: var(--h-ink);
-  font-variant-caps: all-small-caps !important;
-  font-size: 21px !important;
-  font-weight: 500 !important;
+  font-variant-caps: normal !important;
+  font-size: 23px !important;
+  font-weight: 400 !important;
   line-height: 1.25;
-  letter-spacing: 0.07em !important;
+  letter-spacing: 0 !important;
 }
 
 main[data-hub="hardbacks"] .hardback-collection > .hub-lead {
@@ -8490,16 +8479,13 @@ main.guide-home .guide-contents {
 }
 
 main.guide-home .guide-contents li {
-  border-top: 1px solid var(--h-rule-strong);
+  border-top: 0;
   border-bottom: 0;
 }
 
 main.guide-home .guide-contents a {
-  display: grid;
-  grid-template-columns: 1.15em minmax(0, 1fr);
-  align-items: baseline;
-  gap: 14px;
-  padding: 18px 0 24px;
+  display: block;
+  padding: 14px 0 22px;
   font-size: clamp(25px, 2.2vw, 30px);
   line-height: 1.12;
 }

@@ -43,50 +43,43 @@ const collectionCopy = {
     title: 'Ancient and Epic Literature | Astor Library',
     description: 'Astor editions of the Iliad, Odyssey and Aeneid, with material on epic form, oral tradition, war, homecoming, exile, translation and empire.',
     kicker: 'Period',
-    heading: 'Ancient &amp; Epic.',
-    deck: 'Homer&rsquo;s <em>Iliad</em> and <em>Odyssey</em> in Samuel Butler&rsquo;s prose, and Virgil&rsquo;s <em>Aeneid</em> in John Dryden&rsquo;s verse. The <em>Iliad</em> covers a few weeks of the Trojan War and the anger of Achilles; the <em>Odyssey</em> is the long way home; the <em>Aeneid</em> follows Aeneas from burning Troy to Italy.'
+    heading: 'Ancient &amp; Epic.'
   },
   'renaissance-early-modern/index.html': {
     title: 'Renaissance and Early Modern Literature | Astor Library',
     description: 'Astor editions of Skelton, More, Machiavelli, Marlowe, Webster and Milton, with material on Tudor poetry, humanism, drama, epic, print and political power.',
     kicker: 'Period',
-    heading: 'Renaissance &amp; Early Modern.',
-    deck: 'Tudor verse, political thought, tragedy and epic: Skelton&rsquo;s poems, More&rsquo;s <em>Utopia</em>, Machiavelli&rsquo;s <em>The Prince</em>, Marlowe&rsquo;s <em>Doctor Faustus</em>, Webster&rsquo;s <em>The Duchess of Malfi</em>, Milton&rsquo;s <em>Paradise Lost</em> and the writings of Charles I. Most of them are about who holds power, and how.'
+    heading: 'Renaissance &amp; Early Modern.'
   },
   'shakespeare/index.html': {
     title: 'Shakespeare Standard Editions, Scholarly Editions and Apocrypha | Astor Library',
     description: 'Browse Astor standard editions of all 37 Shakespeare plays and the poetry, with separate collections for The Astor Shakespeare scholarly editions and Shakespeare Apocrypha.',
     kicker: 'Shakespeare',
-    heading: 'Shakespeare.',
-    deck: 'All thirty-seven plays and the poems in the standard Astor editions. The longer scholarly editions, and the plays once printed under Shakespeare&rsquo;s name (the Apocrypha), have shelves of their own.'
+    heading: 'Shakespeare.'
   },
   'restoration-enlightenment/index.html': {
     title: 'Restoration and Enlightenment Literature | Astor Library',
     description: 'Astor editions of Defoe, Swift and Richardson, with material on travel, survival, satire, letters, print culture, commerce and the developing English novel.',
     kicker: 'Period',
-    heading: 'Restoration &amp; Enlightenment.',
-    deck: 'Behn&rsquo;s <em>Oroonoko</em>, Defoe&rsquo;s <em>Robinson Crusoe</em>, Swift&rsquo;s <em>Gulliver&rsquo;s Travels</em> and Richardson&rsquo;s <em>Pamela</em>: an enslaved prince, a castaway, a satire dressed as a travel book, and a servant&rsquo;s letters. Between them they show the English novel taking shape.'
+    heading: 'Restoration &amp; Enlightenment.'
   },
   'romantic-regency/index.html': {
     title: 'Romantic and Regency Literature | Astor Library',
     description: 'Astor editions of Goethe, Coleridge, Keats, Austen and Shelley, with material on Romantic poetry and fiction, courtship, inheritance, nature, guilt, science and the Gothic.',
     kicker: 'Period',
-    heading: 'Romantic &amp; Regency.',
-    deck: 'Goethe&rsquo;s <em>Werther</em>, Wordsworth and Coleridge&rsquo;s <em>Lyrical Ballads</em>, Coleridge&rsquo;s poems and <em>Ancient Mariner</em>, the last book of poems Keats published, two of Austen&rsquo;s novels and Mary Shelley&rsquo;s <em>Frankenstein</em>. Austen&rsquo;s courtships answer to money and inheritance; Shelley&rsquo;s creature learns to speak, and accuses the man who made him.'
+    heading: 'Romantic &amp; Regency.'
   },
   'victorian/index.html': {
     title: 'Victorian Literature | Astor Library',
     description: 'Victorian editions by Dickens, the Brontës, Hardy, Stevenson, Stoker, Wilde, Wells, Conan Doyle, Henry James and Ibsen, including Jane Eyre and Christmas writing, with notes and context.',
     kicker: 'Period',
-    heading: 'Victorian.',
-    deck: 'Dickens&rsquo;s Christmas books and <em>Great Expectations</em>, Charlotte Bront&euml;&rsquo;s <em>Jane Eyre</em> and Emily Bront&euml;&rsquo;s <em>Wuthering Heights</em>, Hardy&rsquo;s <em>Tess of the d&rsquo;Urbervilles</em>, Wilkie Collins&rsquo;s <em>The Woman in White</em> and <em>The Moonstone</em>, Stevenson&rsquo;s <em>Jekyll and Hyde</em>, Stoker&rsquo;s <em>Dracula</em>, Wilde&rsquo;s <em>Dorian Gray</em> and <em>The Importance of Being Earnest</em>, Conan Doyle&rsquo;s Sherlock Holmes, Wells&rsquo;s <em>The War of the Worlds</em>, Henry James&rsquo;s <em>The Turn of the Screw</em> and Ibsen&rsquo;s <em>A Doll&rsquo;s House</em>, with Victorian ghost stories and the comedy of <em>Three Men in a Boat</em> and <em>The Diary of a Nobody</em>.'
+    heading: 'Victorian.'
   },
   'modern/index.html': {
     title: 'Modern Classic Literature | Astor Library',
     description: 'Astor editions of Joyce, Shaw, Virginia Woolf, Yeats, Wilfred Owen, G. K. Chesterton and George Orwell, with material on modernism, London, consciousness, political language, conspiracy and revolution.',
     kicker: 'Period',
-    heading: 'Modern.',
-    deck: 'Books from the turn of the twentieth century onwards: Kafka&rsquo;s <em>The Metamorphosis</em>, Joyce&rsquo;s <em>Dubliners</em>, Shaw&rsquo;s <em>Pygmalion</em>, Woolf&rsquo;s <em>Mrs Dalloway</em>, <em>To the Lighthouse</em> and <em>A Room of One&rsquo;s Own</em>, Yeats&rsquo;s <em>The Tower</em>, Wilfred Owen&rsquo;s war poems, Chesterton, Mansfield and Orwell&rsquo;s <em>Animal Farm</em>, with ghost stories by M. R. James and Algernon Blackwood and children&rsquo;s classics from <em>The Railway Children</em> to <em>The Wind in the Willows</em>.'
+    heading: 'Modern.'
   }
 };
 
@@ -243,28 +236,22 @@ function shakespeareRoutes(active) {
     {
       id: 'standard',
       href: '/shakespeare/',
-      eyebrow: 'Main Shakespeare shelf',
-      title: 'Standard editions',
-      copy: 'All thirty-seven plays and the poetry in the regular Astor series.'
+      title: 'Standard editions'
     },
     {
       id: 'scholarly',
       href: '/shakespeare/expanded-scholarly-editions/',
-      eyebrow: 'The Astor Shakespeare',
-      title: 'Scholarly editions',
-      copy: 'Five plays with extended textual, critical and performance material.'
+      title: 'Scholarly editions'
     },
     {
       id: 'apocrypha',
       href: '/shakespeare/apocrypha/',
-      eyebrow: 'Associated plays',
-      title: 'Shakespeare Apocrypha',
-      copy: 'Eight numbered editions from the disputed and collaborative canon.'
+      title: 'Shakespeare Apocrypha'
     }
   ];
 
   return '<nav class="shakespeare-collection-routes" aria-label="Shakespeare collections">' + routes.map(route =>
-    '<a class="shakespeare-collection-route route-' + route.id + (active === route.id ? ' is-current' : '') + '" href="' + route.href + '"' + (active === route.id ? ' aria-current="page"' : '') + '><span>' + route.eyebrow + '</span><strong>' + route.title + '</strong><small>' + route.copy + '</small></a>'
+    '<a class="shakespeare-collection-route route-' + route.id + (active === route.id ? ' is-current' : '') + '" href="' + route.href + '"' + (active === route.id ? ' aria-current="page"' : '') + '><strong>' + route.title + '</strong></a>'
   ).join('') + '</nav>';
 }
 
@@ -278,7 +265,7 @@ function updateCollection(relative, additions) {
     html = html
       .replace(/<title>[\s\S]*?<\/title>/, '<title>' + copy.title + '</title>')
       .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + copy.description + '">')
-      .replace(/<section class="page-intro">[\s\S]*?<\/section>/, '<section class="page-intro"><div><p class="kicker">' + copy.kicker + '</p><h1>' + copy.heading + '</h1><p class="deck">' + copy.deck + '</p></div></section>');
+      .replace(/<section class="page-intro">[\s\S]*?<\/section>/, '<section class="page-intro"><div><p class="kicker">' + copy.kicker + '</p><h1>' + copy.heading + '</h1></div></section>');
   }
   let body = '';
   if (relative === 'shakespeare/index.html') {

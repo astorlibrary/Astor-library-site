@@ -209,9 +209,9 @@ function render() {
   const first = items[0].year;
   const last = items[items.length - 1].year;
   const summary = el('p', { class: 'astor-tl-summary', text: state.view === 'books'
-    ? items.length + (items.length === 1 ? ' book' : ' books') + ', first published ' + formatYear(first) + ' to ' + formatYear(last) + '. Open a book to see its own dates.'
+    ? items.length + (items.length === 1 ? ' book' : ' books') + ', first published ' + formatYear(first) + ' to ' + formatYear(last) + '.'
     : items.length > 100
-      ? 'Dates from every book, ' + formatYear(first) + ' to ' + formatYear(last) + '. Jump to a century, or untick a kind of date, to narrow the list.'
+      ? 'Dates from every book, ' + formatYear(first) + ' to ' + formatYear(last) + '.'
       : items.length + (items.length === 1 ? ' date' : ' dates') + ', ' + formatYear(first) + ' to ' + formatYear(last) + '.' });
   const markedBook = state.view === 'events' && state.mark && books.find(book => book.slug === state.mark);
   if (markedBook) {
@@ -244,11 +244,7 @@ function renderJump(buckets) {
   jump.hidden = false;
   jump.append(el('span', { text: 'Jump to' }));
   for (const bucket of buckets) {
-    const count = bucket.years.reduce((total, year) => total + year.items.length, 0);
-    jump.append(el('a', { href: '#astor-tl-' + bucket.id }, [
-      bucket.label.replace(/^The /, ''),
-      el('small', { text: String(count) })
-    ]));
+    jump.append(el('a', { href: '#astor-tl-' + bucket.id, text: bucket.label.replace(/^The /, '') }));
   }
 }
 

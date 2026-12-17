@@ -566,8 +566,8 @@ function goneHeaders(type) {
 export function fillGonePage(template, entry) {
   const title = entry.title ? '<i>' + escapeHtml(entry.title) + '</i>' : '';
   const deck = title
-    ? title + ' is no longer published on Astor Library.' + (entry.links?.length ? ' These pages cover the same ground.' : ' The books, study guides and close readings are all still here.')
-    : 'The page at this address is no longer published. The books, study guides and close readings are all still here.';
+    ? title + ' is no longer published on Astor Library.' + (entry.links?.length ? ' These pages cover the same ground.' : '')
+    : '';
   const links = (entry.links || [])
     .filter(link => typeof link?.href === 'string' && link.href.startsWith('/') && !link.href.startsWith('//'))
     .map(link => '<li><a href="' + escapeHtml(link.href) + '">' + escapeHtml(link.label || link.href) + '</a></li>')

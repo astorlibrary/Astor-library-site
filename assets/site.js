@@ -347,7 +347,8 @@
     notes.forEach(note => {
       note.addEventListener('mouseenter', () => { if (!notesBelow?.matches) showPassageNote(note.dataset.passageNote); });
     });
-    if (marks[0]) showPassageNote(marks[0].dataset.passageMark);
+    // Nothing is lit until the reader points at a phrase or a note: at rest
+    // the passage is a page of type.
   }
 
   const motionStage = document.querySelector('[data-motion-stage]');
@@ -501,8 +502,8 @@
     const wrap = document.createElement('div');
     wrap.className = 'passage-filter';
     wrap.innerHTML =
-      '<label for="passage-filter-input">Filter readings</label>' +
-      '<input type="search" id="passage-filter-input" autocomplete="off" placeholder="Search by work, quotation or theme…">' +
+      '<label class="astor-visually-hidden" for="passage-filter-input">Search the close readings</label>' +
+      '<input type="search" id="passage-filter-input" autocomplete="off" placeholder="A work, a line or a theme">' +
       '<p class="passage-filter-count" role="status" aria-live="polite" hidden></p>';
     nav.insertAdjacentElement('afterend', wrap);
     const input = wrap.querySelector('input');

@@ -59,7 +59,7 @@ ${HEADER}
 <main id="main-content" class="page-wrap">
   <nav class="book-breadcrumb" aria-label="Breadcrumb">${breadcrumb}</nav>
 ${bare ? '' : `  <section class="page-intro">
-    <div><p class="kicker">${escapeHtml(kicker)}</p><h1>${escapeHtml(heading)}</h1><p class="deck">${deck}</p></div>
+    <div>${kicker ? `<p class="kicker">${escapeHtml(kicker)}</p>` : ''}<h1>${escapeHtml(heading)}</h1>${deck ? `<p class="deck">${deck}</p>` : ''}</div>
   </section>
 `}${intro || ''}
 ${mount || ''}
@@ -276,9 +276,9 @@ function buildPages() {
     dir: 'explore/quotations',
     title: 'Quotation explorer | Astor Library',
     description: 'Search every quotation in the Astor Library study guides by word or speaker, or narrow them by book, character, theme, technique or period.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Every quotation.',
-    deck: 'Search by word or speaker, or narrow by book, character, theme or technique.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Quotations</span>',
     module: 'quotation-explorer.mjs',
     mount: `  <div class="astor-qx">
@@ -295,9 +295,9 @@ function buildPages() {
     dir: 'explore/timeline',
     title: 'Literature timeline | Astor Library',
     description: 'Every book with an Astor Library study guide, in order of first publication, with the dates around each one: when it was written and performed, the history it came out of, and what happened to it afterwards.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'When each book appeared.',
-    deck: 'Every book with a study guide, in order of first publication. Open a book to see its own dates, or switch to every date to see what else was happening at the time.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Timeline</span>',
     module: 'chronology.mjs',
     mount: `  <div id="astor-timeline-controls" class="astor-tl-controls"></div>
@@ -312,9 +312,9 @@ function buildPages() {
     dir: 'explore/characters',
     title: 'Character maps | Astor Library',
     description: 'Character maps for each Astor Library study guide, showing how the connections change act by act or section by section.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Character maps.',
-    deck: 'Pick a book to see how its characters are linked, then choose an act or section to see who is connected at that point.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Character maps</span>',
     module: 'characters.mjs',
     intro: '  <div class="astor-chooser" id="astor-character-chooser"></div>',
@@ -330,9 +330,9 @@ function buildPages() {
     dir: 'explore/themes',
     title: 'Themes across the library | Astor Library',
     description: 'Every theme in the Astor Library catalogue, book by book, with the quotations that carry it.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Themes across the library.',
-    deck: 'Search for a theme or a book. Each theme lists the books that deal with it, with a quotation from each.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Themes</span>',
     module: 'themes.mjs',
     mount: `  <div class="astor-chooser" id="astor-theme-search"></div>
@@ -346,9 +346,9 @@ function buildPages() {
     dir: 'explore/techniques',
     title: 'Literary terms | Astor Library',
     description: 'A glossary of literary techniques, each explained and shown at work in a line from a book.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Literary terms.',
-    deck: 'What each term means, with a line from a book using it.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Literary terms</span>',
     module: 'techniques.mjs',
     mount: `  <div class="astor-chooser" id="astor-technique-search"></div>
@@ -362,9 +362,9 @@ function buildPages() {
     dir: 'explore/map',
     title: 'Map of settings | Astor Library',
     description: 'Where the books are set: an interactive map of the places in the Astor Library catalogue, with what happens at each.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Map of settings.',
-    deck: 'The places where the books are set, on one map. Choose a book or a region to narrow it down.',
+    deck: '',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Map of settings</span>',
     module: 'map.mjs',
     intro: '  <div class="astor-chooser" id="astor-map-controls"></div>',
@@ -380,9 +380,9 @@ function buildPages() {
     dir: 'explore/compare',
     title: 'Two books side by side | Astor Library',
     description: 'Put two Astor Library titles side by side: when and how each was written, where it is set, and the themes its study guide covers.',
-    kicker: 'Explore',
+    kicker: '',
     heading: 'Two books side by side.',
-    deck: 'Choose two books to set their dates, settings and themes next to each other. Where the study guides treat a theme under the same heading in both books, a line from each is paired.',
+    deck: 'Where the study guides treat a theme under the same heading in both books, a line from each is paired.',
     breadcrumb: '<a href="/explore/">Search</a><span aria-hidden="true">/</span><span aria-current="page">Two books side by side</span>',
     module: 'compare.mjs',
     // The pairs Astor prints in one volume, so the page can point to the book.
@@ -412,17 +412,17 @@ function buildPages() {
     dir: 'my-library',
     title: 'My Library | Astor Library',
     description: 'Your saved books, recent pages, reading progress, scores and kept quotations, all in your browser.',
-    kicker: 'My Library',
+    kicker: '',
     heading: 'What you have been reading.',
-    deck: 'Your saved books, reading progress, scores and kept quotations, all stored in this browser.',
+    deck: '',
     breadcrumb: '<a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">My Library</span>',
     module: 'my-library.mjs',
     mount: `  <section class="astor-dash-grid" id="astor-dash" aria-label="Your reading at a glance"></section>
-  <section class="section-title" id="saved"><p class="kicker">Saved</p><h2>Books you have kept.</h2><p>Saved with the button on any study guide.</p></section>
+  <section class="section-title" id="saved"><p class="kicker">Saved</p><h2>Books you have kept.</h2></section>
   <div id="astor-saved"></div>
-  <section class="section-title" id="progress"><p class="kicker">Progress</p><h2>Reading progress.</h2><p>The acts and sections you have marked as read.</p></section>
+  <section class="section-title" id="progress"><p class="kicker">Progress</p><h2>Reading progress.</h2></section>
   <div id="astor-progress"></div>
-  <section class="section-title" id="recent"><p class="kicker">Recently viewed</p><h2>Recent pages.</h2><p>The last pages you opened on this device.</p></section>
+  <section class="section-title" id="recent"><p class="kicker">Recently viewed</p><h2>Recent pages.</h2></section>
   <div id="astor-recent"></div>
   <section class="section-title" id="commonplace"><p class="kicker">Commonplace book</p><h2>Quotations you have kept.</h2><p>Add a note to any of them. The whole book exports as plain text.</p></section>
   <div id="astor-commonplace"></div>
