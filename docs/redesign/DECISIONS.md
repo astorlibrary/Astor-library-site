@@ -459,6 +459,13 @@ reference work it is.
   phone), which holds them against the lines as well without the weight. The
   drawing measures each name as it is set, so the larger names still clear
   one another.
+- **The quotation explorer, once filtered,** lists the filters in force
+  as small buttons that remove them. They were 13px bold sans with a 13px
+  bold "Clear all"; they are now in roman at the size of the other
+  controls, in the rubric, with a book's name in italic. The button that
+  clears the search showed the search ("“blood” ×") but was named only
+  "Clear the search", so a reader using voice control could not ask for it
+  by what they saw; its name now includes the term.
 
 ## Astor Pro
 

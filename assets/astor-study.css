@@ -4163,3 +4163,10 @@ html body .rx-option-gloss { margin-top: 5px; color: var(--h-ink-soft); font: 40
   html body .rx-head-deck { font-size: 16px; }
 }
 html body .rx-shelf-book.is-current .rx-shelf-cover { outline: 2px solid var(--h-rubric); outline-offset: 3px; }
+
+/* The quotation explorer's filters in force: removable, in roman in the
+   rubric at the size of the other controls, a book's name in italic. */
+html body .astor-qx .astor-chip { min-height: 36px; padding: 0 12px; border-color: var(--h-rule-strong); background: none; color: var(--h-rubric); font: 400 16px/1.2 var(--h-serif); letter-spacing: 0; }
+html body .astor-qx .astor-chip:hover { border-color: var(--h-rubric); background: none; color: var(--h-rubric); }
+html body .astor-qx .astor-qx-clear { min-height: 36px; color: var(--h-ink-muted); font: 400 16px/1.2 var(--h-serif); }
+html body .astor-qx .astor-qx-clear:hover { color: var(--h-rubric); }
