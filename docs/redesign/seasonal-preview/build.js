@@ -6,7 +6,8 @@
 // dates it runs, so they can be reviewed together in light and dark. It lives
 // under docs/, which the build leaves out, so it is never published.
 //
-// Run from the repository root after the seasonal pages are generated:
+// Run from the repository root after the seasonal pages are generated, and
+// after build-static if the titles should be set in italic as on the site:
 //   node docs/redesign/seasonal-preview/build.js
 // Then open docs/redesign/seasonal-preview/index.html in a browser. Pictures,
 // covers and type load from the repository's own assets by relative path, so
@@ -29,7 +30,10 @@ const when = theme => theme.when.map(w => {
 const escape = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const sections = calendar.themes.map((theme, i) => {
-  const fragment = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'home-heroes', theme.slug + '.json'), 'utf8')).html
+  // The built fragments, where there are any, carry the build's italics.
+  const built = path.join(root, 'dist', 'assets', 'home-heroes', theme.slug + '.json');
+  const source = fs.existsSync(built) ? built : path.join(root, 'assets', 'home-heroes', theme.slug + '.json');
+  const fragment = JSON.parse(fs.readFileSync(source, 'utf8')).html
     .replace(/(src|srcset)="\/assets\//g, '$1="' + up + 'assets/')
     .replace(/, \/assets\//g, ', ' + up + 'assets/')
     // One page holds sixteen of these, so each keeps its own heading id.
