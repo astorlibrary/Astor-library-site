@@ -689,6 +689,11 @@ question ("50:50", "First letters", "Skip", "Show the next one") and the
 story-order tally were the last bold sans on the site; they are in roman at
 the size of the other controls.
 
+On the Revise home and in a round, the breadcrumb and the closing links ran
+the full width of the page while the book and its questions sat in a
+narrower column. They now start where the column starts, as they do on
+Today.
+
 ## My Library
 
 Restyled only. The five figures (saved books, sections read, quotations kept,

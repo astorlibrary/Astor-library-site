@@ -3674,6 +3674,10 @@ html[data-theme] #rv-title.rv-start:not(:has(.rv-start-cover)) { min-height: 176
 
 /* The other activities: one list, smaller than the button above it. */
 #rv-hub { max-width: 880px; }
+/* The breadcrumb and the closing links line up with the book's column, on the
+   Revise home and in a round, as they do on Today. */
+main:has(> .rv-start, > .rv-quiz) > .book-breadcrumb,
+main:has(> .rv-start, > .rv-quiz) > .book-end-nav { max-width: 880px; margin-left: auto; margin-right: auto; }
 .rx-hub-more { margin-top: 30px; }
 .rx-hub-more h2, .rx-hub-library h2 {
   margin: 0 0 8px; color: var(--rx-muted);
