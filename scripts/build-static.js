@@ -1644,6 +1644,9 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
 // italics only where the sentence means the work. Each phrase is matched as
 // written, and the parts in braces are the titles.
 const TITLE_PHRASES = [
+  // Douglass’s book by its short name; other characters’ “Narratives” are
+  // sections of a novel (Dr. Lanyon’s, Hartright’s) and stay in roman.
+  'Douglass’s {Narrative}', 'read the {Narrative} for his account',
   'from {King John} to {Henry VIII}, with {Macbeth} and {King Lear} for comparison',
   'move from {King John} to {Henry VIII}', '{Macbeth} and {King Lear} sit at the edge',
   'beside {Othello} and {Macbeth}, from Indu', '{Othello} and {Macbeth} remade in film',
