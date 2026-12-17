@@ -1,28 +1,19 @@
 import { handleBookRedirect, handleStoreCountry } from './book-redirects.mjs';
 import { createServerClient } from '@supabase/ssr';
 import { parseCookie, stringifySetCookie } from 'cookie';
-import { presentations } from '../assets/presentation-data.js';
+import { retiredGuides } from './retired-guides.mjs';
 import {
   createRecoveryCapability,
   hasRecentAuthentication,
   hasRecentRecovery,
-  encodeLibraryCursor,
   isValidRecoveryCapabilitySecret,
-  isSafeResourceId,
-  isValidLastSlide,
-  LIBRARY_PAGE_SIZE,
-  LIBRARY_RECENT_LIMIT,
   normaliseEmailTokenHash,
   normaliseEmailTokenType,
   normalisePkceFlowId,
-  parseLibraryCursor,
-  PREVIEW_SLIDES,
   RECOVERY_CAPABILITY_TTL_SECONDS,
   verifyRecoveryCapability
 } from './security.mjs';
 
-const KNOWN_RESOURCE_IDS = new Set(Object.keys(presentations));
-const RESOURCE_ACTIONS = new Set(['view', 'save', 'unsave']);
 const RECOVERY_CAPABILITY_COOKIE = 'astor_recovery_capability';
 const requestResponseAppliers = new WeakMap();
 
@@ -64,7 +55,7 @@ function isLocalOrigin(request, env) {
   return hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '[::1]';
 }
 
-function safeNext(value, fallback = '/resources/') {
+function safeNext(value, fallback = '/account/') {
   if (typeof value !== 'string' || !value.startsWith('/') || value.startsWith('//')) return fallback;
   try {
     const url = new URL(value, 'https://astorlibrary.invalid');
@@ -291,18 +282,8 @@ async function accountPayload(supabase, user, canResetPassword = false) {
 
 async function requireUser(supabase) {
   const { data, error } = await supabase.auth.getUser();
-  if (error || !data.user) throw new PublicError('Sign in to use your resource library.', 401);
+  if (error || !data.user) throw new PublicError('Sign in to continue.', 401);
   return data.user;
-}
-
-function libraryRecord(row, saved = false) {
-  const record = {
-    resourceId: row.resource_id,
-    lastViewedAt: row.last_viewed_at || null,
-    lastSlide: Number.isSafeInteger(row.last_slide) ? row.last_slide : null
-  };
-  if (saved) record.savedAt = row.saved_at;
-  return record;
 }
 
 async function handleAuth(request, env, action) {
@@ -490,114 +471,6 @@ async function handleAuth(request, env, action) {
   throw new PublicError('Not found.', 404);
 }
 
-async function handleAccountLibrary(request, env) {
-  assertSameOrigin(request, env);
-  if (request.method !== 'GET') throw new PublicError('Method not allowed.', 405);
-
-  const url = new URL(request.url);
-  const cursorValues = url.searchParams.getAll('cursor');
-  const hasUnknownParameter = [...url.searchParams.keys()].some(key => key !== 'cursor');
-  const cursor = cursorValues.length <= 1 ? parseLibraryCursor(cursorValues[0] ?? null) : false;
-  if (hasUnknownParameter || cursor === false) throw new PublicError('Use a valid saved-resource cursor.');
-
-  const client = createRequestClient(request, env);
-  const { supabase, apply } = client;
-  const user = await requireUser(supabase);
-
-  let savedQuery = supabase
-    .from('resource_library_items')
-    .select('resource_id, saved_at, last_viewed_at, last_slide')
-    .eq('user_id', user.id)
-    .not('saved_at', 'is', null)
-    .order('saved_at', { ascending: false })
-    .order('resource_id', { ascending: true })
-    .limit(LIBRARY_PAGE_SIZE + 1);
-  if (cursor) {
-    const timestamp = `"${cursor.savedAt}"`;
-    savedQuery = savedQuery.or(
-      `saved_at.lt.${timestamp},and(saved_at.eq.${timestamp},resource_id.gt.${cursor.resourceId})`
-    );
-  }
-
-  const [savedResult, savedCountResult, recentResult] = await Promise.all([
-    savedQuery,
-    supabase
-      .from('resource_library_items')
-      .select('resource_id', { count: 'exact', head: true })
-      .eq('user_id', user.id)
-      .not('saved_at', 'is', null),
-    supabase
-      .from('resource_library_items')
-      .select('resource_id, last_viewed_at, last_slide')
-      .eq('user_id', user.id)
-      .not('last_viewed_at', 'is', null)
-      .order('last_viewed_at', { ascending: false })
-      .order('resource_id', { ascending: true })
-      .limit(LIBRARY_RECENT_LIMIT)
-  ]);
-
-  if (savedResult.error || savedCountResult.error || recentResult.error) {
-    throw new PublicError('Your resource library could not be loaded. Try again.', 500);
-  }
-
-  const savedRows = savedResult.data || [];
-  const savedHasMore = savedRows.length > LIBRARY_PAGE_SIZE;
-  const savedPage = savedRows.slice(0, LIBRARY_PAGE_SIZE);
-  const lastSaved = savedPage.at(-1);
-
-  return apply(json({
-    saved: savedPage.map(row => libraryRecord(row, true)),
-    savedTotal: savedCountResult.count ?? 0,
-    recent: (recentResult.data || []).map(row => libraryRecord(row)),
-    savedCursor: savedHasMore && lastSaved
-      ? encodeLibraryCursor(lastSaved.saved_at, lastSaved.resource_id)
-      : null,
-    savedHasMore,
-    savedLimit: LIBRARY_PAGE_SIZE
-  }));
-}
-
-async function handleAccountResource(request, env) {
-  assertSameOrigin(request, env);
-  if (request.method !== 'POST') throw new PublicError('Method not allowed.', 405);
-  const body = await readJson(request);
-  const action = body.action;
-  const resourceId = body.resourceId;
-  const lastSlide = body.lastSlide == null ? null : body.lastSlide;
-
-  if (!RESOURCE_ACTIONS.has(action)) throw new PublicError('Choose a valid resource-library action.');
-  const presentation = isSafeResourceId(resourceId) ? presentations[resourceId] : null;
-  if (!presentation || !KNOWN_RESOURCE_IDS.has(resourceId)) {
-    throw new PublicError('Choose a valid Astor Library resource.');
-  }
-  if (!isValidLastSlide(lastSlide) ||
-      (lastSlide !== null && (action !== 'view' || lastSlide > presentation.slideCount))) {
-    throw new PublicError('Use a valid slide number for this resource.');
-  }
-
-  const client = createRequestClient(request, env);
-  const { supabase, apply } = client;
-  await requireUser(supabase);
-
-  const { data, error } = await supabase.rpc('mutate_resource_library', {
-    p_action: action,
-    p_resource_id: resourceId,
-    p_last_slide: lastSlide
-  });
-  if (error) throw new PublicError('Your resource library could not be updated. Try again.', 500);
-
-  const row = Array.isArray(data) ? data[0] : data;
-  return apply(json({
-    ok: true,
-    action,
-    resourceId,
-    saved: Boolean(row?.saved_at),
-    savedAt: row?.saved_at || null,
-    lastViewedAt: row?.last_viewed_at || null,
-    lastSlide: Number.isSafeInteger(row?.last_slide) ? row.last_slide : null
-  }));
-}
-
 async function handleAccountDelete(request, env) {
   assertSameOrigin(request, env);
   if (request.method !== 'POST') throw new PublicError('Method not allowed.', 405);
@@ -653,114 +526,86 @@ function normalisedPathname(url) {
   }
 }
 
-function slideNumber(pathname) {
-  const match = pathname.match(/^\/assets\/presentations\/[^/]+\/(\d+)\.png(?:\.part-\d{3})?$/);
-  return match ? Number(match[1]) : null;
+// The retired slide guides. Old guide addresses go to a written page that
+// covers the same ground (301) or to a page that says the guide has gone and
+// links to the nearest related pages (410). The slide images and the saved-guide
+// API answer 410 Gone. Readers' accounts and stored rows are left untouched.
+const RETIRED_API = new Set(['/api/account/library', '/api/account/resource']);
+const GONE_PAGE = '/gone/';
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, character => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[character]);
 }
 
-async function servePresentationAsset(request, env, pathname) {
-  if (request.method !== 'GET' && request.method !== 'HEAD') throw new PublicError('Method not allowed.', 405);
-  const number = slideNumber(pathname);
-
-  // One legacy viewer backdrop and the first three numbered slides are intentionally public.
-  if (number === null) {
-    if (pathname === '/assets/presentations/romeo-and-juliet/backdrop.webp') return env.ASSETS.fetch(request);
-    throw new PublicError('Not found.', 404);
+export function retiredGuideEntry(pathname, searchParams) {
+  if (pathname === '/resources' || pathname.startsWith('/resources/')) {
+    let route = pathname.replace(/\/index\.html$/, '/');
+    if (!route.endsWith('/')) route += '/';
+    return retiredGuides.routes[route] || { status: 410, title: '', links: [] };
   }
-  if (number < 1) throw new PublicError('Not found.', 404);
-  if (number <= PREVIEW_SLIDES) return env.ASSETS.fetch(request);
-
-  const client = createRequestClient(request, env);
-  // Check the user with the Auth server, rather than trusting the JWT alone.
-  // This makes account deletion revoke protected-slide access on other devices
-  // as soon as their next slide request is made.
-  const { data, error } = await client.supabase.auth.getUser();
-  if (error || !data?.user) {
-    return client.apply(json({
-      error: 'Sign in to continue past the preview.',
-      code: 'RESOURCE_SIGN_IN_REQUIRED',
-      previewSlides: PREVIEW_SLIDES
-    }, 401));
+  if (pathname === '/presentations' || pathname.startsWith('/presentations/')) {
+    const id = searchParams?.get('presentation') || searchParams?.get('deck') || '';
+    const viewer = Object.prototype.hasOwnProperty.call(retiredGuides.viewer, id) ? retiredGuides.viewer[id] : null;
+    if (viewer?.route) return retiredGuides.routes[viewer.route] || { status: 410, title: '', links: [] };
+    return viewer || { status: 410, title: '', links: [] };
   }
-
-  const asset = await env.ASSETS.fetch(request);
-  const headers = new Headers(asset.headers);
-  headers.set('Cache-Control', 'private, no-store');
-  headers.set('Vary', 'Cookie');
-  return client.apply(new Response(asset.body, {
-    status: asset.status,
-    statusText: asset.statusText,
-    headers
-  }));
+  return null;
 }
 
-function presentationSlideRoute(pathname) {
-  const match = pathname.match(/^\/api\/presentations\/([a-z0-9-]+)\/(\d+)\.png$/);
-  if (!match) return null;
-  const number = Number(match[2]);
-  if (!Number.isSafeInteger(number) || number < 1 || number > 250) return null;
-  return { deck: match[1], number };
+function goneHeaders(type) {
+  return {
+    'Content-Type': type,
+    'Cache-Control': 'public, max-age=3600',
+    'X-Robots-Tag': 'noindex',
+    'X-Content-Type-Options': 'nosniff'
+  };
 }
 
-function assetRequest(request, pathname) {
-  const url = new URL(request.url);
-  url.pathname = pathname;
-  url.search = '';
-  return new Request(url, {
-    method: 'GET',
-    headers: { Accept: 'image/avif,image/webp,image/png,image/*,*/*;q=0.8' }
-  });
+export function fillGonePage(template, entry) {
+  const title = entry.title ? '<i>' + escapeHtml(entry.title) + '</i>' : '';
+  const deck = title
+    ? title + ' is no longer published on Astor Library.' + (entry.links?.length ? ' These pages cover the same ground.' : ' The books, study guides and close readings are all still here.')
+    : 'The page at this address is no longer published. The books, study guides and close readings are all still here.';
+  const links = (entry.links || [])
+    .filter(link => typeof link?.href === 'string' && link.href.startsWith('/') && !link.href.startsWith('//'))
+    .map(link => '<li><a href="' + escapeHtml(link.href) + '">' + escapeHtml(link.label || link.href) + '</a></li>')
+    .join('');
+  return template
+    .replace(/(<p class="deck" data-gone-deck>)[\s\S]*?(<\/p>)/, (match, open, close) => open + deck + close)
+    .replace('<ul class="gone-links" data-gone-links hidden></ul>', links ? '<ul class="gone-links" data-gone-links>' + links + '</ul>' : '');
 }
 
-async function readSlideFromAssets(request, env, deck, number) {
-  const base = `/assets/presentations/${deck}/${number}.png`;
-  const direct = await env.ASSETS.fetch(assetRequest(request, base));
-  if (direct.ok) return direct;
-
-  const parts = [];
-  for (let index = 1; index <= 16; index += 1) {
-    const path = `${base}.part-${String(index).padStart(3, '0')}`;
-    const response = await env.ASSETS.fetch(assetRequest(request, path));
-    if (!response.ok) break;
-    parts.push(await response.arrayBuffer());
+async function handleRetiredGuides(request, env, url, pathname) {
+  if (RETIRED_API.has(pathname)) {
+    return json({ error: 'This part of the account has been retired.' }, 410);
   }
-  if (!parts.length) return null;
-  return new Response(new Blob(parts, { type: 'image/png' }), {
-    headers: {
-      'Content-Type': 'image/png',
-      'X-Content-Type-Options': 'nosniff'
-    }
-  });
-}
-
-async function servePresentationSlide(request, env, route) {
-  if (request.method !== 'GET') throw new PublicError('Method not allowed.', 405);
-  let client = null;
-
-  if (route.number > PREVIEW_SLIDES) {
-    client = createRequestClient(request, env);
-    const { data, error } = await client.supabase.auth.getUser();
-    if (error || !data?.user) {
-      return client.apply(json({
-        error: 'Sign in to continue past the preview.',
-        code: 'RESOURCE_SIGN_IN_REQUIRED',
-        previewSlides: PREVIEW_SLIDES
-      }, 401));
-    }
+  if (pathname.startsWith('/api/presentations/') || pathname.startsWith('/assets/presentations/') ||
+      pathname.startsWith('/assets/presentation-backdrops/')) {
+    return new Response('Gone', { status: 410, headers: goneHeaders('text/plain; charset=utf-8') });
   }
-
-  const slide = await readSlideFromAssets(request, env, route.deck, route.number);
-  if (!slide) {
-    const missing = json({ error: 'This slide could not be found.' }, 404);
-    return client ? client.apply(missing) : missing;
+  const entry = retiredGuideEntry(pathname, url.searchParams);
+  if (!entry) return null;
+  if (entry.status === 301 && typeof entry.to === 'string' && entry.to.startsWith('/') && !entry.to.startsWith('//')) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: new URL(entry.to, url.origin).toString(), 'Cache-Control': 'public, max-age=86400' }
+    });
   }
-  const headers = new Headers(slide.headers);
-  headers.set('Cache-Control', route.number <= PREVIEW_SLIDES
-    ? 'public, max-age=3600, stale-while-revalidate=86400'
-    : 'private, no-store');
-  if (route.number > PREVIEW_SLIDES) headers.set('Vary', 'Cookie');
-  const response = new Response(slide.body, { status: slide.status, headers });
-  return client ? client.apply(response) : response;
+  let page = null;
+  try {
+    const response = await env.ASSETS.fetch(new Request(new URL(GONE_PAGE, url.origin), { method: 'GET' }));
+    if (response.ok) page = await response.text();
+  } catch {
+    page = null;
+  }
+  const html = page && page.includes('data-gone-deck')
+    ? fillGonePage(page, entry)
+    : '<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>No longer published | Astor Library</title><meta name="robots" content="noindex"></head><body><main><h1>This page is no longer published.</h1>' +
+      fillGonePage('<p class="deck" data-gone-deck></p><ul class="gone-links" data-gone-links hidden></ul>', entry) +
+      '<p><a href="/guides/">Study guides</a> · <a href="/library/">All books</a> · <a href="/passage-room/">Close readings</a> · <a href="/">Astor Library</a></p></main></body></html>';
+  return new Response(request.method === 'HEAD' ? null : html, { status: 410, headers: goneHeaders('text/html; charset=utf-8') });
 }
 
 export default {
@@ -770,10 +615,8 @@ export default {
     const url = new URL(request.url);
     try {
       const pathname = normalisedPathname(url);
-      const slide = presentationSlideRoute(pathname);
-      if (slide) return await servePresentationSlide(request, env, slide);
-      if (pathname === '/api/account/library') return await handleAccountLibrary(request, env);
-      if (pathname === '/api/account/resource') return await handleAccountResource(request, env);
+      const retired = await handleRetiredGuides(request, env, url, pathname);
+      if (retired) return retired;
       if (pathname === '/api/account/delete') return await handleAccountDelete(request, env);
       if (pathname === '/api/account' || pathname.startsWith('/api/account/')) {
         throw new PublicError('Not found.', 404);
@@ -781,9 +624,6 @@ export default {
       if (pathname.startsWith('/api/auth/')) {
         const action = pathname.slice('/api/auth/'.length).replace(/\/+$/, '');
         return await handleAuth(request, env, action);
-      }
-      if (pathname.startsWith('/assets/presentations/')) {
-        return await servePresentationAsset(request, env, pathname);
       }
       return env.ASSETS.fetch(request);
     } catch (error) {

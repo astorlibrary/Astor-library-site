@@ -90,26 +90,40 @@ function row(heading, leftContent, rightContent) {
   ]);
 }
 
-// "Written 1843", but a note that carries its own verb stands as it is
-// ("Drafted 1796–97 as First Impressions; revised 1811–12").
-function writtenLine(written) {
-  const text = String(written || '').trim();
-  if (!text) return '';
-  return /^(c\. ?)?\d/.test(text) ? 'Written ' + text : text;
+// Each book heads its own column, as on the facing pages of a parallel
+// text: its title and author, what it is about, then its facts as a list of
+// terms. A note on when it was written that carries its own verb ("Drafted
+// 1796–97 as First Impressions; revised 1811–12") stands as it is.
+function facts(book) {
+  const written = String(book.written || '').trim();
+  const entries = [
+    ['Form', book.genre || book.form],
+    ['Period', book.period],
+    written ? ['Written', written] : null,
+    book.firstPublished ? [book.firstPublished < 1700 ? 'First printed' : 'First published', String(book.firstPublished)] : null,
+    book.setting ? ['Setting', book.setting] : null,
+    ['Structure', book.structure.length + ' ' + (book.form === 'play' ? 'acts' : 'sections')]
+  ].filter(Boolean);
+  return [
+    el('h3', { class: 'astor-compare-title' }, [el('a', { href: book.href || '/books/' + book.slug + '/', text: book.title })]),
+    book.author ? el('p', { class: 'astor-compare-author', text: book.author }) : null,
+    el('p', { class: 'astor-analysis', text: book.summary }),
+    el('dl', { class: 'astor-compare-facts' }, entries.flatMap(([term, value]) => [
+      el('dt', { text: term }),
+      el('dd', { text: value })
+    ]))
+  ].filter(Boolean);
 }
 
-function facts(book) {
-  return [
-    el('p', { class: 'astor-analysis', text: book.summary }),
-    el('ul', { class: 'astor-question-list' }, [
-      el('li', { text: 'Form: ' + (book.genre || book.form) }),
-      el('li', { text: 'Period: ' + book.period }),
-      book.written ? el('li', { text: writtenLine(book.written) }) : null,
-      book.firstPublished ? el('li', { text: (book.firstPublished < 1700 ? 'First printed ' : 'First published ') + book.firstPublished }) : null,
-      book.setting ? el('li', { text: 'Setting: ' + book.setting }) : null,
-      el('li', { text: 'Structure: ' + book.structure.length + ' ' + (book.form === 'play' ? 'acts' : 'sections') })
-    ].filter(Boolean))
-  ];
+// Headings are named as the guides write them, proper names and all:
+// ‘Pooter’s self-portrait’, ‘Class’ and ‘Friendship’.
+function headingList(names) {
+  const quoted = names.map(name => '‘' + name + '’');
+  return quoted.length < 2 ? quoted.join('') : quoted.slice(0, -1).join(', ') + ' and ' + quoted[quoted.length - 1];
+}
+
+function countWord(count) {
+  return ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][count] || String(count);
 }
 
 function shared(left, right, key) {
@@ -135,15 +149,15 @@ function render(left, right, edition) {
   panel.append(el('div', { class: 'astor-toolkit-head' }, [
     el('div', {}, [
       el('p', { class: 'kicker', text: 'Side by side' }),
-      el('h2', { text: left.title + ' and ' + right.title }),
+      el('h2', {}, [left.title, el('span', { class: 'astor-compare-and', text: ' and ' }), right.title]),
       edition ? el('p', {}, [
         'Astor prints these two in one volume: ',
         el('a', { href: edition.href, text: edition.title + ', Paired Study Edition' }),
         '.'
       ]) : null,
       sharedThemes.length ? el('p', {
-        text: 'The two study guides treat ' + (sharedThemes.length === 1 ? 'one theme' : sharedThemes.length + ' themes') +
-          ' under the same heading: ' + sharedThemes.map(theme => theme.name.toLowerCase()).join(', ') + '.'
+        text: 'The two study guides treat ' + (sharedThemes.length === 1 ? 'one theme' : countWord(sharedThemes.length) + ' themes') +
+          ' under the same heading: ' + headingList(sharedThemes.map(theme => theme.name)) + '.'
       }) : null
     ])
   ]));
@@ -157,7 +171,7 @@ function render(left, right, edition) {
       const rightTheme = right.themes.find(item => item.id === theme.id);
       const leftQuote = left.quotations.find(quotation => (quotation.themes || []).includes(theme.id));
       const rightQuote = right.quotations.find(quotation => (quotation.themes || []).includes(theme.id));
-      panel.append(el('div', { class: 'astor-compare-row' }, [
+      panel.append(el('div', { class: 'astor-compare-row is-shared' }, [
         el('p', { class: 'astor-compare-heading', text: theme.name }),
         el('div', { class: 'astor-compare-grid' }, [
           el('div', {}, quoteBlock(left, leftTheme, leftQuote)),
@@ -179,14 +193,10 @@ function render(left, right, edition) {
     ));
   }
 
-  panel.append(row('Read on',
-    [el('div', { class: 'button-row' }, [
-      el('a', { class: 'button secondary', href: '/guides/' + left.slug + '/', text: 'Study guide to ' + left.title })
-    ])],
-    [el('div', { class: 'button-row' }, [
-      el('a', { class: 'button secondary', href: '/guides/' + right.slug + '/', text: 'Study guide to ' + right.title })
-    ])]
-  ));
+  const onward = book => [el('a', { class: 'astor-compare-onward', href: '/guides/' + book.slug + '/' }, [
+    'Study guide to ' + book.title, el('span', { 'aria-hidden': 'true', text: ' →' })
+  ])];
+  panel.append(row('Read on', onward(left), onward(right)));
 
   mount.append(panel);
 }

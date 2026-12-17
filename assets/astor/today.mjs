@@ -102,7 +102,9 @@ function play(questions, day, round) {
     const feedback = el('div', { class: 'today-feedback', hidden: true });
     card.append(count, prompt, options, el('div', { class: 'today-hint-row' }, [hintButton, hintText]), feedback);
     mount.append(card);
-    prompt.focus({ preventScroll: true });
+    // At page load focus stays where the reader is, as in the other rounds;
+    // after Next it goes to the new question.
+    if (index > 0) prompt.focus({ preventScroll: true });
 
     function answer(position) {
       if (picks[index] !== undefined) return;
@@ -122,7 +124,7 @@ function play(questions, day, round) {
           : [el('b', { text: 'Not quite.' }), ' The answer is ', ...rich(question.options[question.answer]), '.']),
         el('p', { class: 'today-explanation' }, rich(question.explanation))
       );
-      if (question.link) feedback.append(el('p', { class: 'today-more' }, [el('a', { href: question.link.href, text: plain(question.link.label) })]));
+      if (question.link) feedback.append(el('p', { class: 'today-more' }, [el('a', { href: question.link.href }, rich(question.link.label))]));
       const next = el('button', { type: 'button', class: 'today-next', text: index + 1 < questions.length ? 'Next question' : 'See how you did' });
       next.addEventListener('click', () => { index += 1; show(); });
       feedback.append(next);
@@ -185,7 +187,7 @@ function renderEnd(questions, result, day, round) {
         ...(right || pick === undefined || pick === null ? [] : [' (you chose ', ...rich(question.options[pick]), ')'])
       ]),
       el('p', { class: 'today-explanation' }, rich(question.explanation)),
-      question.link ? el('p', { class: 'today-more' }, [el('a', { href: question.link.href, text: plain(question.link.label) })]) : null
+      question.link ? el('p', { class: 'today-more' }, [el('a', { href: question.link.href }, rich(question.link.label))]) : null
     ]));
   });
   const shareText = 'Astor Library, Today, ' + day + '\n' + shareGrid(result.marks || []) + ' ' + result.score + '/' + total + '\nhttps://astorlibrary.com/today/';

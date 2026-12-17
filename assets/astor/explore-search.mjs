@@ -16,12 +16,10 @@ const form = input?.closest('form');
 
 // What a reader should know about a whole group before opening anything in it.
 const GROUP_NOTE = {
-  'Books': 'Astor editions in print, each with its own page',
-  'Study guides': 'Free to read on the web, no account',
-  'Revise': 'Free quizzes and flashcards',
+  'Books': 'Astor editions in print',
+  'Revise': 'Quizzes and flashcards',
   'Quotations': 'Key lines with their references and analysis',
-  'Close readings': 'Famous passages with notes on the words, free on the web',
-  'Slide guides': 'The first three slides are open; a free account opens the rest',
+  'Close readings': 'Famous passages with notes on the words',
   'Study Editions': 'Printed books: the text with study material',
   'Characters': 'In the study guides',
   'Themes': 'In the study guides',
@@ -122,7 +120,7 @@ function drawRow(entry, groupName) {
   const info = kindInfo(entry.k);
   // Inside a group every row is the same kind of thing, so the label is only
   // worth printing where the group mixes kinds.
-  const mixed = groupName === 'Subjects and collections' || groupName === 'On the site';
+  const mixed = groupName === 'Collections' || groupName === 'On the site';
   return el('li', {}, [
     el('a', { href: entry.h, class: entry.i ? 'has-cover' : '' }, [
       entry.i ? el('img', { src: entry.i, alt: '', width: '48', height: '72', loading: 'lazy', decoding: 'async' }) : null,

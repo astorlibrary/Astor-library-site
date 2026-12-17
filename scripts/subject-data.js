@@ -48,10 +48,9 @@ module.exports = [
       { term: 'The sublime', copy: 'The awe, close to fear, that vast, dangerous or powerful things produce: mountains, storms, the sea.' }
     ],
     resources: [
-      { href: '/resources/frankenstein/study-guide/', label: 'Frankenstein study guide', copy: 'Creation, responsibility and narrative form.' },
-      { href: '/resources/dracula/complete-overview/', label: 'Dracula: complete overview', copy: 'Plot, documents, characters and context.' },
-      { href: '/resources/dracula/gender-roles/', label: 'Gender roles in Dracula', copy: 'Desire, conduct and late-Victorian anxiety.' },
-      { href: '/resources/dorian-gray/introduction/', label: 'The Picture of Dorian Gray: an introduction', copy: 'Art, influence, secrecy and the portrait as record.' }
+      { href: '/guides/frankenstein/', label: 'Frankenstein study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/dracula/', label: 'Dracula study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/dorian-gray/', label: 'The Picture of Dorian Gray study guide', copy: 'What happens, the characters, the themes and the key quotations.' }
     ],
     sources: [
       { href: 'https://www.bl.uk/stories/blogs/posts/spine-tingling-stories-in-the-blood-curdling-british-library', label: 'British Library: Gothic stories in the collection' },
@@ -116,8 +115,7 @@ module.exports = [
       { term: 'Festive comedy', copy: 'Comedy in which the usual rules are relaxed for a holiday, a night or a stay in the forest, and then return, a little changed.' }
     ],
     resources: [
-      { href: '/resources/midsummer-nights-dream/study-guide/', label: 'A Midsummer Night’s Dream study guide', copy: 'Follow court, forest, performance and the play’s three comic worlds.' },
-      { href: '/resources/shakespeare/gender-power-omkara-maqbool/', label: 'Gender and power in Shakespeare', copy: 'Performance, authority and adaptation across Shakespeare’s genres.' },
+      { href: '/guides/a-midsummer-nights-dream/', label: 'A Midsummer Night’s Dream study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
       { href: '/books/as-you-like-it/', label: 'As You Like It reading page', copy: 'Read disguise, pastoral work, four courtships and the epilogue in depth.' }
     ],
     sources: [
@@ -180,9 +178,9 @@ module.exports = [
       { term: 'Deposition', copy: 'The removal of a reigning monarch. It raises the question of who has the right to judge a king.' }
     ],
     resources: [
-      { href: '/resources/richard-ii/study-guide/', label: 'Richard II study guide', copy: 'Deposition, divine kingship, succession and the rival performances of Richard and Bolingbroke.' },
-      { href: '/resources/macbeth/quick-guide/', label: 'Macbeth quick study guide', copy: 'Regicide, prophecy, Scotland and the language used to make violent succession appear inevitable.' },
-      { href: '/resources/king-lear/summary-guide/', label: 'King Lear summary guide', copy: 'Follow the division of the kingdom through family judgement, rule and national suffering.' },
+      { href: '/guides/richard-ii/', label: 'Richard II study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/macbeth/', label: 'Macbeth study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/king-lear/', label: 'King Lear study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
       { href: '/reading-routes/#power', label: 'Reading route: why must power be performed?', copy: 'Compare Shakespearean rule with political prose and fable across the wider library.' }
     ],
     sources: [
@@ -246,12 +244,9 @@ module.exports = [
       { term: 'Catastrophe', copy: 'The last part of a tragedy, in which the deaths or the ruin the play has been heading towards take place.' }
     ],
     resources: [
-      { href: '/resources/shakespeare/tragedies-overview/', label: 'Shakespeare’s tragedies overview', copy: 'A free guide to the genre across several plays.' },
-      { href: '/resources/macbeth/summary-analysis/', label: 'Macbeth summary and analysis', copy: 'The action, characters and central passages.' },
-      { href: '/resources/macbeth/quick-guide/', label: 'Macbeth quick study guide', copy: 'Prophecy, equivocation, guilt and James I.' },
-      { href: '/resources/antony-and-cleopatra/themes-critical-contexts/', label: 'Antony and Cleopatra: themes and contexts', copy: 'Rome, Egypt, gender, empire and Plutarch.' },
-      { href: '/resources/shakespeare/gender-power-omkara-maqbool/', label: 'Gender, power and Shakespeare', copy: 'Othello and Macbeth remade in film.' },
-      { href: '/resources/king-lear/summary-guide/', label: 'King Lear summary guide', copy: 'A summary of the play.' }
+      { href: '/guides/macbeth/', label: 'Macbeth study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/antony-and-cleopatra/', label: 'Antony and Cleopatra study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/king-lear/', label: 'King Lear study guide', copy: 'What happens, the characters, the themes and the key quotations.' }
     ],
     sources: [
       { href: 'https://emed.folger.edu/drfaust', label: 'Folger: Doctor Faustus in early print and performance' },
@@ -307,7 +302,7 @@ module.exports = [
       { term: 'Case narrative', copy: 'The written account of an investigation, as Watson’s are of Holmes’s cases.' }
     ],
     resources: [
-      { href: '/resources/dracula/complete-overview/', label: 'Dracula: complete overview', copy: 'See how the novel builds a case from separate documents.' },
+      { href: '/guides/dracula/', label: 'Dracula study guide', copy: 'What happens, the characters, the themes and the key quotations.' }
     ],
     sources: [
       { href: 'https://librariesandarchives.portsmouth.gov.uk/archive-service-and-history-centre/our-collections/conan-doyle-collection/', label: 'Portsmouth History Centre: Conan Doyle collection' },
@@ -362,7 +357,7 @@ module.exports = [
     ],
     resources: [
       { href: '/reading-routes/#home', label: 'Reading route: what makes a home?', copy: 'Place Homer and Virgil beside Shakespearean exile and return.' },
-      { href: '/resources/moby-dick/study-guide/', label: 'Moby-Dick study guide', copy: 'Follow the voyage, forms of knowledge and epic reach of the novel.' }
+      { href: '/guides/moby-dick/', label: 'Moby-Dick study guide', copy: 'What happens, the characters, the themes and the key quotations.' }
     ],
     sources: [
       { href: 'https://scaife.perseus.org/library/urn:cts:greekLit:tlg0012.tlg001/', label: 'Perseus: editions and translations of the Iliad' },
@@ -418,8 +413,7 @@ module.exports = [
       { term: 'Fable', copy: 'A short tale, often about animals, that shows how people behave.' }
     ],
     resources: [
-      { href: '/reading-routes/#power', label: 'Reading route: why must power be performed?', copy: 'Move from political prose into Shakespeare’s public stages.' },
-      { href: '/resources/shakespeare/tragedies-overview/', label: 'Shakespeare’s tragedies overview', copy: 'See political language tested through tragic drama.' }
+      { href: '/reading-routes/#power', label: 'Reading route: why must power be performed?', copy: 'Move from political prose into Shakespeare’s public stages.' }
     ],
     sources: [
       { href: 'https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/animal-farm/', label: 'The Orwell Foundation: Animal Farm' },
@@ -476,10 +470,8 @@ module.exports = [
     ],
     resources: [
       { href: '/reading-routes/#story', label: 'Reading route: who gets to tell the story?', copy: 'Compare four narrators whose right to speak is also part of the action.' },
-      { href: '/resources/pamela/psychological-analysis/', label: 'Pamela’s psyche', copy: 'A psychological approach to Richardson’s first-person letter writing.' },
-      { href: '/resources/great-expectations/study-guide/', label: 'Great Expectations study guide', copy: 'Follow Pip’s memory, ambition and changing judgement.' },
-      { href: '/resources/dracula/complete-overview/', label: 'Dracula: complete overview', copy: 'Read the novel’s documentary form alongside plot and context.' },
-      { href: '/resources/modern/half-of-a-yellow-sun-diaspora/', label: 'Half of a Yellow Sun: diaspora and exile', copy: 'Limited witnesses, historical memory and the struggle over who may write the book.' }
+      { href: '/guides/great-expectations/', label: 'Great Expectations study guide', copy: 'What happens, the characters, the themes and the key quotations.' },
+      { href: '/guides/dracula/', label: 'Dracula study guide', copy: 'What happens, the characters, the themes and the key quotations.' }
     ],
     sources: [
       { href: 'https://www.loc.gov/item/14003386/', label: 'Library of Congress: 1845 Narrative of the Life of Frederick Douglass' },

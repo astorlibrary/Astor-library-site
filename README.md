@@ -27,8 +27,8 @@ checkout. The September restoration brings the newer About page, book-led homepa
 and one-book revision layout into `main` along with the catalogue updates.
 
 Publish the complete checked source with `wrangler deploy --keep-vars`, retaining
-both Astor domains and the `/go/*`, `/api/*` and `/assets/presentations/*` Worker
-routes. Verify the homepage, `/about/`, `/play/` and a `/go/` link on the live site
+both Astor domains and the Worker routes listed in `wrangler.toml` (`/go/*`,
+`/api/*` and the retired slide-guide addresses). Verify the homepage, `/about/`, `/play/` and a `/go/` link on the live site
 afterwards. Keep the published source on GitHub so the next editor starts from it.
 
 Permanent Amazon destinations are in `worker/book-links.json`; format buttons are
@@ -50,42 +50,59 @@ forces one, and `?date=YYYY-MM-DD` on the homepage shows another day's.
 
 The palette that opens over any page and the Search page at `/explore/` rank
 the same index (`assets/search-index.json`) with the same code
-(`assets/astor/search.mjs`). Results say what they are, because three things
+(`assets/astor/search.mjs`). Results say what they are, because two things
 on the site have "guide" or "study" in their names:
 
 - **Study guides** (`/guides/`) are web pages, free to read with no account.
-- **Slide guides** (`/resources/`) are illustrated slides. The first three of
-  each are open; a free account opens the rest.
 - **Study Editions** (`/study/`) are printed books.
 
-Use those three names wherever one of them is mentioned.
+Use those two names wherever one of them is mentioned. The old slide guides
+under `/resources/` were retired in December 2026; they are kept outside the
+build in `archive/slide-guides/` (see its `INVENTORY.md`), and the Worker
+answers their old addresses from `worker/retired-guides.mjs`.
 
 ## Astor Pro
 
-Book pages that have a study guide carry a place for Astor Pro under the
-printed formats. Its wording, and the address it should link to once Pro
-opens, are in `ASTOR_PRO` at the top of `restructureBookPage` in
-`scripts/book-page.js`.
+Astor Pro has a place on book pages (under the printed formats), in the
+masthead's contents line (after Seasonal Library) and in the colophon, but
+nothing is printed for it until Pro opens: there is no public placeholder.
+Its wording, and the address it should link to, are in `ASTOR_PRO` above
+`restructureBookPage` in `scripts/book-page.js`. Once `href` is set, all three
+appear: the book-page place on every book that has a study guide.
+
+## Type, colour and the house layer
+
+The site is set in EB Garamond (in `assets/fonts/`, SIL Open Font License),
+with real small capitals and old-style figures. Its palette is one paper,
+three inks and one red; the decisions behind both are in
+`docs/redesign/DECISIONS.md`.
+
+- `assets/navigation.css` declares the typeface and the house tokens
+  (`--h-paper`, `--h-ink`, `--h-ink-soft`, `--h-ink-muted`, `--h-rule`,
+  `--h-rubric` and so on) and styles the masthead, the contents menus, the
+  colophon and the search box. `build-static.js` writes the masthead and
+  colophon into every page (`addGlobalNavigation`).
+- `assets/house.css` loads after every page stylesheet. It points the older
+  stylesheets' tokens at the house palette, sets one family everywhere but
+  code, turns small uppercase labels into small capitals and removes drop
+  shadows and rounded corners. New work should use the `--h-*` tokens.
 
 ## Light and dark themes
 
-The site has its original light theme and a warm-charcoal dark one. A reader's
-choice is kept in `localStorage` (`astor-theme`); until they make one, the page
-follows the system setting.
+A reader's choice is kept in `localStorage` (`astor-theme`); until they make
+one, the page follows the system setting.
 
 - `assets/theme.css` holds the whole dark palette and the toggle's styles.
   `build-static.js` adds it as the last stylesheet, puts a few lines ahead of every
   stylesheet that set `data-theme` on `<html>` before first paint, and builds the
-  toggle into the shared header. `assets/site.js` wires it up.
-- The other stylesheets keep their light colours where they were. A colour that
-  needs a dark counterpart is written `var(--token, <light colour>)`. The token is
-  defined only in dark mode, so light mode takes the fallback and is unchanged. For
-  new work use the tokens listed at the top of the dark block in `theme.css`
-  (`--surface`, `--text`, `--wine-text` and so on) and always give them a light
-  fallback; `tests/theme.test.mjs` fails on a bare token.
-- Navy bands, wine buttons, book covers and the seasonal artwork look the same in
-  both themes, so do not put a `filter` on images. Seasonal pages keep their night
-  heroes and take only a dark reading area tinted with their own colour.
+  toggle into the masthead. `assets/site.js` wires it up.
+- The `--h-*` tokens have a light value in `navigation.css` and a dark one in
+  `theme.css`, so they can be used bare. In the older stylesheets a colour that
+  needs a dark counterpart is written `var(--token, <light colour>)`; the token is
+  defined for dark mode in `theme.css`. `tests/theme.test.mjs` fails on a bare
+  dark-only token, and checks every ink against every paper.
+- Book covers and pictures look the same in both themes, so do not put a
+  `filter` on images (the torch, a black silhouette, is the one exception).
 - Print is always light.
 
 ## Study data

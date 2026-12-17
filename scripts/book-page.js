@@ -8,11 +8,100 @@
 // of each page from what the page already says, keeps the book's history and
 // sources, and drops what repeats.
 //
-// The order is: the book (author, title, one introduction, cover), the Astor
-// edition and how to buy it, links to the study guide and revision, then the
-// book's own history, its sources, and a short foot.
+// The order is that of an entry in a printed publisher's catalogue: the cover
+// as a plate, printed on its own colour, facing the author, the title, one
+// introduction and the editions with their prices (here, the links to buy);
+// then the particulars of the work (when it was written and first printed,
+// its form, setting and length, and how it begins); the study guide and
+// revision; the book's own history, its sources, and a short foot.
 
+const fs = require('fs');
+const path = require('path');
 const { topLevelBlocks } = require('./normalise-book-page');
+
+// The colours each cover is printed in (scripts/build-edition-colours.mjs):
+// the plate behind the cover is drawn from them in editorial.css.
+// The accent is the hue of the cover's drawings (scripts/build-book-accents.js).
+function readAsset(name) {
+  const file = path.join(__dirname, '..', 'assets', name);
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+}
+const COVER_COLOURS = readAsset('edition-colours.json');
+const COVER_ACCENTS = readAsset('book-accents.json');
+
+function luminance(hex) {
+  const value = String(hex).replace('#', '');
+  const [r, g, b] = [0, 2, 4].map(at => parseInt(value.slice(at, at + 2), 16) / 255)
+    .map(channel => (channel <= 0.03928 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4));
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+// The attributes that print a book's opening on its cover's colours. A pale
+// cover (the Shakespeare plays are printed on a near-white) is marked so the
+// stylesheet can tint its plate with the hue of the cover's drawings, enough
+// for the cover to stand out on it.
+function plateAttributes(slug) {
+  const colours = COVER_COLOURS[slug];
+  if (!colours || !/^#[0-9a-f]{6}$/i.test(colours.ground) || !/^#[0-9a-f]{6}$/i.test(colours.ink)) return '';
+  const tone = luminance(colours.ground) > 0.5 ? 'pale' : luminance(colours.ground) > 0.2 ? 'mid' : 'deep';
+  const accent = /^#[0-9a-f]{6}$/i.test(COVER_ACCENTS[slug] || '') ? ';--cover-accent:' + COVER_ACCENTS[slug] : '';
+  return ' data-cover="' + tone + '" style="--cover:' + colours.ground + ';--cover-line:' + colours.ink + accent + '"';
+}
+
+// "Play · Tragedy", "Novel · Bildungsroman"; a genre that already names the
+// form ("Gothic novella") stands alone.
+function formLabel(record) {
+  const form = String(record.form || '').trim();
+  const genre = String(record.genre || '').trim();
+  if (!form) return genre;
+  const Form = form.charAt(0).toUpperCase() + form.slice(1);
+  if (!genre || genre.toLowerCase() === form.toLowerCase()) return Form;
+  if (genre.toLowerCase().includes(form.toLowerCase())) return genre;
+  return Form + ' · ' + genre;
+}
+
+function formatYear(year) {
+  const value = Number(year);
+  if (!Number.isFinite(value)) return String(year);
+  return value < 0 ? Math.abs(value) + ' BC' : String(value);
+}
+
+// The first sentence of a book in prose, as a catalogue quotes it. The study
+// records give it as one line, so verse (whose line breaks the record does
+// not keep) is left out rather than printed run together.
+const PROSE_FORMS = new Set(['novel', 'novella', 'story collection', 'memoir', 'non-fiction']);
+function openingHtml(record) {
+  let line = String(record?.openingLine || '').trim();
+  if (!line || !PROSE_FORMS.has(record.form) || line.length > 280) return '';
+  // A record that stops at a comma stops mid-sentence, and says so.
+  if (/[,;:]$/.test(line)) line = line.slice(0, -1) + '…';
+  return '<figure class="book-opening"><blockquote><p>' + escapeHtml(line) + '</p></blockquote><figcaption>How it begins</figcaption></figure>';
+}
+
+// The particulars of the work, from its study record, with its collection,
+// which every book has.
+function particularsHtml(book, record, collectionHref) {
+  const rows = [];
+  // "c. 1606" keeps its small c.
+  const capital = text => (/^c\. ?\d/.test(text) ? text : text.charAt(0).toUpperCase() + text.slice(1));
+  if (record) {
+    if (record.written) rows.push(['Written', escapeHtml(capital(String(record.written).trim()))]);
+    if (record.firstPublished) rows.push([Number(record.firstPublished) < 1700 ? 'First printed' : 'First published', escapeHtml(formatYear(record.firstPublished))]);
+    const form = formLabel(record);
+    if (form) rows.push(['Form', escapeHtml(form)]);
+    if (record.setting) rows.push(['Setting', escapeHtml(capital(String(record.setting).trim()))]);
+    if (record.lengthNote) rows.push(['Length', escapeHtml(capital(String(record.lengthNote).trim()))]);
+  }
+  if (book.collection) rows.push(['Collection', '<a href="' + escapeHtml(collectionHref || '/library/') + '">' + escapeHtml(book.collection) + '</a>']);
+  const opening = openingHtml(record);
+  if (!rows.length && !opening) return '';
+  // Without a study record a book has only its collection; it stands under
+  // the entry rather than across the page.
+  const shape = opening ? ' has-opening' : rows.length <= 2 ? ' is-brief' : '';
+  return '<section class="book-particulars' + shape + '" aria-labelledby="book-particulars-title">' +
+    '<h2 class="book-particulars-title" id="book-particulars-title">The work</h2>' + opening +
+    '<dl>' + rows.map(([term, value]) => '<div><dt>' + term + '</dt><dd>' + value + '</dd></div>').join('') + '</dl></section>';
+}
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -259,12 +348,14 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml) {
   }).join('');
 }
 
-// The place on a book page for Astor Pro: the complete text on screen, with
-// the edition's annotations. Until it opens the place says what is coming and
-// links nowhere. When it opens, give `href` the address (the book's title is
-// appended as ?book=<slug> if `perBook` is true) and change `status`.
+// Astor Pro: the complete text on screen, with the edition's annotations. It
+// is kept in the architecture but prints nothing until Pro opens: there is no
+// public placeholder. When it opens, give `href` the address. Then the place
+// on every book page with a study guide appears, and build-static.js adds Pro
+// to the contents line of the masthead (after Seasonal Library) and to the
+// colophon. `status`, if set, prints beside the name on book pages.
 const ASTOR_PRO = {
-  status: 'Coming soon',
+  status: '',
   name: 'Astor Pro',
   // {title} is the book's title, set in italics.
   note: 'The complete text of {title} to read on screen, with the edition’s annotations beside it.',
@@ -273,12 +364,13 @@ const ASTOR_PRO = {
 };
 
 function astorProPlace(title) {
+  if (!ASTOR_PRO.href) return '';
   const note = escapeHtml(ASTOR_PRO.note).replace('{title}', '<cite>' + escapeHtml(title) + '</cite>');
   const action = ASTOR_PRO.href
     ? '<p class="book-pro-action"><a href="' + escapeHtml(ASTOR_PRO.href) + '">' + escapeHtml(ASTOR_PRO.action) + '</a></p>'
     : '';
   return '<div class="book-pro" id="astor-pro"><p class="book-pro-head"><span class="book-pro-name">' + escapeHtml(ASTOR_PRO.name) + '</span>' +
-    '<span class="book-pro-status">' + escapeHtml(ASTOR_PRO.status) + '</span></p>' +
+    (ASTOR_PRO.status ? '<span class="book-pro-status">' + escapeHtml(ASTOR_PRO.status) + '</span>' : '') + '</p>' +
     '<p class="book-pro-note">' + note + '</p>' + action + '</div>';
 }
 
@@ -430,10 +522,10 @@ function restructureBookPage(html, ctx) {
       '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a><span>Ten questions on the book, then quizzes and flashcards on its key lines.</span></li>' +
       '</ul>'
     : '';
-  // Astor Pro, the complete text to read on screen with its annotations, is
-  // on its way. ASTOR_PRO below says what the place holds until then, and
-  // where it should point once there is somewhere to send a reader. It
-  // appears on the pages of books that have a study guide.
+  // Astor Pro, the complete text to read on screen with its annotations:
+  // ASTOR_PRO above holds its wording and address. Until it has an address
+  // it prints nothing; then it appears on the pages of books that have a
+  // study guide.
   // The title as text, with entities such as &rsquo; turned back into
   // characters, so that escaping it again does not print the entity itself.
   const titleText = decodeBasic(plain(titleHtml));
@@ -449,20 +541,24 @@ function restructureBookPage(html, ctx) {
     : authorHtml;
   const detailsHtml = (kept.join('').match(/<dl class="book-details">[\s\S]*?<\/dl>/) || [''])[0];
   const buyRows = formatRows(formats, coverSrc, editionList, titleText, detailsHtml);
-  const top = '<section class="book-top page-intro">' +
+  // The plate and the entry face each other; the editions and the links to
+  // buy them close the entry, as the prices close one in a printed catalogue.
+  const slugOf = String(ctx.href || book.href || '').split('/')[2] || '';
+  const top = '<section class="book-top page-intro"' + plateAttributes(slugOf) + '>' +
+    '<div class="book-plate">' + cover + '</div>' +
     '<div class="book-top-text">' +
     '<p class="book-author kicker">' + author + '</p>' +
-    '<h1>' + titleHtml + '</h1>' +
+    '<h1' + (titleText.length > 24 ? ' class="is-long"' : '') + '>' + titleHtml + '</h1>' +
     decks.map(deck => '<p class="deck">' + deck + '</p>').join('') +
-    '</div>' + cover + '</section>' +
     '<section class="book-edition" id="buy" aria-labelledby="book-edition-title">' +
     '<h2 id="book-edition-title">The Astor edition</h2>' +
     (editionHtml ? '<div class="book-edition-note">' + editionHtml + '</div>' : '') +
     (buyRows ? '<ul class="book-formats astor-buy-list">' + buyRows + '</ul>' : '') +
     otherEdition +
-    linkLine +
-    proNote +
-    '</section>';
+    '</section>' +
+    '</div></section>' +
+    particularsHtml(book, ctx.record, collectionHref) +
+    (linkLine || proNote ? '<div class="book-free">' + linkLine + proNote + '</div>' : '');
 
   // --- the foot --------------------------------------------------------------------
   const extras = [];
@@ -472,14 +568,9 @@ function restructureBookPage(html, ctx) {
   if ((seasons || []).length) {
     extras.push('<p><span>In the seasonal library</span> ' + seasons.map(season => '<a href="' + escapeHtml(season.href) + '">' + escapeHtml(season.title) + '</a>').join(', ') + '</p>');
   }
-  // The credit only points to a source list when the page has one.
-  const checked = ctx.creditNote
-    ? escapeHtml(ctx.creditNote) + ' See the <a href="/editorial/">editorial standards</a>.'
-    : sourcesHtml
-    ? 'Dates and publication details are checked against the sources listed on this page, as described in the <a href="/editorial/">editorial standards</a>.'
-    : 'See the <a href="/editorial/">editorial standards</a> for how pages are written and checked.';
+  const checked = ctx.creditNote ? ' ' + escapeHtml(ctx.creditNote) : '';
   const foot = (extras.length ? '<aside class="book-also" aria-label="Elsewhere on Astor Library">' + extras.join('') + '</aside>' : '') +
-    '<p class="book-credit">Edited by Haydn Wood. ' + checked + '</p>';
+    '<p class="book-credit">Edited by Haydn Wood.' + checked + '</p>';
   const endNav = '<nav class="book-end-nav" aria-label="End of page">' +
     '<a href="#main-content">Back to the top</a>' +
     (book.authorHref ? '<a href="' + escapeHtml(book.authorHref) + '">More by ' + escapeHtml(book.author) + '</a>' : '') +
@@ -510,4 +601,4 @@ function restructureBookPage(html, ctx) {
   return out;
 }
 
-module.exports = { restructureBookPage, STUDY_HEADINGS, ASTOR_PRO };
+module.exports = { restructureBookPage, plateAttributes, STUDY_HEADINGS, ASTOR_PRO };

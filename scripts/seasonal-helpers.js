@@ -7,6 +7,6 @@ function discoveryEntries(books) {
 }
 function resourcesFor(s, index) {
   const selected = new Set(s.resourceBooks || booksFor(s));
-  return ['resources', 'passages', 'studyEditions'].flatMap(key => index[key] || []).filter(r => !s.excludedResources?.includes(r.href) && (r.relatedBooks?.some(href => selected.has(href)) || s.resources?.includes(r.href)));
+  return ['passages', 'studyEditions'].flatMap(key => index[key] || []).filter(r => !s.excludedResources?.includes(r.href) && (r.relatedBooks?.some(href => selected.has(href)) || s.resources?.includes(r.href)));
 }
 module.exports = { seasons, e, hrefFor, booksFor, discoveryEntries, resourcesFor };

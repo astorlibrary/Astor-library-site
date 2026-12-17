@@ -88,14 +88,23 @@ function render(techniques, query, openId) {
     return;
   }
 
+  // Each letter is a group, its letter beside its terms as in a printed
+  // glossary. A search has no letters: its matches form one group.
   let letter = '';
+  let terms = null;
   for (const technique of shown) {
     const first = initial(technique.name);
-    if (first !== letter && !words.length) {
+    if (!terms || (first !== letter && !words.length)) {
       letter = first;
-      listMount.append(el('h2', { class: 'astor-letter', id: 'astor-letter-' + letter, text: letter }));
+      terms = el('div', { class: 'astor-letter-terms' });
+      listMount.append(el('section', words.length
+        ? { class: 'astor-letter-group is-found' }
+        : { class: 'astor-letter-group', 'aria-labelledby': 'astor-letter-' + letter }, [
+        words.length ? null : el('h2', { class: 'astor-letter', id: 'astor-letter-' + letter, text: letter }),
+        terms
+      ]));
     }
-    listMount.append(entry(technique, technique.id === openId || words.length > 0));
+    terms.append(entry(technique, technique.id === openId || words.length > 0));
   }
 }
 
@@ -122,7 +131,7 @@ function entry(technique, open) {
       block.append(el('blockquote', { class: 'astor-game-quote' }, [el('p', { text: quotation.text })]));
       block.append(el('p', {
         class: 'astor-quote-attribution',
-        text: (quotation.speaker ? quotation.speaker + ' · ' : '') + example.title + ' ' + quotation.reference
+        text: (quotation.speaker ? quotation.speaker + ' · ' : '') + example.title + (quotation.reference ? ', ' + quotation.reference : '')
       }));
     }
     grid.append(block);

@@ -21,7 +21,7 @@ const ACTION_COPY = {
   email_change: ['Confirm your email address change.', 'Confirm email change']
 };
 const ACTION_DESTINATIONS = {
-  email: '/resources/',
+  email: '/account/',
   recovery: '/account/reset/',
   email_change: '/account/'
 };

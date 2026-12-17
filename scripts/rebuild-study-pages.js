@@ -24,10 +24,10 @@ function escapeHtml(value) {
 
 const HEADER = `<header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
-  <nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a><a class="nav-link" href="/play/">Revise</a></nav>
+  <nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/play/">Revise</a></nav>
 </header>`;
 
-const FOOTER = `<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and free literature resources.</p></div><div class="footer-links"><a href="/library/">Books</a><a href="/study/">Study editions</a><a href="/play/">Revise</a><a href="/explore/">Search</a></div></footer>`;
+const FOOTER = `<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Classic books, study editions and study guides.</p></div><div class="footer-links"><a href="/library/">Books</a><a href="/study/">Study editions</a><a href="/play/">Revise</a><a href="/explore/">Search</a></div></footer>`;
 
 function endNav(links) {
   const all = links.concat([
@@ -205,7 +205,7 @@ function buildPages() {
     mount: `  <div class="rv-hub" id="rv-hub"><p class="rv-loading">Finding your book…</p></div>`,
     fallback: 'The quizzes need JavaScript. The key quotations are in each <a href="/guides/">study guide</a>.',
     tail: '',
-    links: [{ href: '/today/', label: 'Today' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/today/', label: 'Today' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- one page per game ---
@@ -250,7 +250,7 @@ function buildPages() {
     mount: '  <div class="rv-quiz" id="astor-flashcards"></div>',
     fallback: 'The flashcards need JavaScript. The same quotations are on each book page.',
     tail: OTHER_ACTIVITIES,
-    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- today ---
@@ -266,7 +266,7 @@ function buildPages() {
     bare: true,
     intro: '  <header class="today-head" id="astor-today-head"><h1 class="today-title">Today</h1><p class="today-deck">Five questions a day on books, plays and poems.</p></header>',
     mount: '  <div class="today-quiz" id="astor-daily-game"><p class="rv-loading">Finding today’s questions…</p></div>',
-    fallback: 'Today’s questions need JavaScript. The close readings in the <a href="/passage-room/">Passage Room</a> work without it.',
+    fallback: 'Today’s questions need JavaScript. The <a href="/passage-room/">close readings</a> work without it.',
     tail: '',
     links: [{ href: '/play/', label: 'Revise' }]
   }));
@@ -278,7 +278,7 @@ function buildPages() {
     description: 'Search every quotation in the Astor Library study guides by word or speaker, or narrow them by book, character, theme, technique or period.',
     kicker: 'Explore',
     heading: 'Every quotation.',
-    deck: 'Every quotation in the study guides, each checked word for word against its source text. Search by word or speaker, or narrow by book, character, theme or technique.',
+    deck: 'Search by word or speaker, or narrow by book, character, theme or technique.',
     breadcrumb: '<a href="/explore/">Explore</a><span aria-hidden="true">/</span><span aria-current="page">Quotations</span>',
     module: 'quotation-explorer.mjs',
     mount: `  <div class="astor-qx">
@@ -372,7 +372,7 @@ function buildPages() {
   <div id="astor-map-list"></div>`,
     fallback: 'The map needs JavaScript. Each book page names its settings in the “At a glance” panel.',
     tail: '',
-    links: [{ href: '/explore/timeline/', label: 'Timeline' }, { href: '/subjects/travel-and-landscape/', label: 'Travel &amp; landscape' }]
+    links: [{ href: '/explore/timeline/', label: 'Timeline' }]
   }));
 
   // --- explore: compare ---
@@ -389,7 +389,7 @@ function buildPages() {
     intro: '  <div class="astor-chooser" id="astor-compare-chooser" data-paired="' + escapeHtml(JSON.stringify(PAIRED_EDITIONS)) + '"></div>',
     mount: '  <div id="astor-compare"></div>',
     fallback: 'This needs JavaScript. Each book page lists its own themes and techniques.',
-    links: [{ href: '/reading-routes/', label: 'Reading routes' }, { href: '/explore/quotations/', label: 'Quotation explorer' }]
+    links: [{ href: '/explore/quotations/', label: 'Quotation explorer' }]
   }));
 
   // --- offline ---
@@ -404,18 +404,18 @@ function buildPages() {
     module: 'offline.mjs',
     mount: '  <div id="astor-offline-list"><p class="astor-inline-note">Checking what is saved\u2026</p></div>',
     fallback: 'This page lists what your browser has kept, which needs JavaScript.',
-    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My library' }]
+    links: [{ href: '/play/', label: 'Revise' }, { href: '/my-library/', label: 'My Library' }]
   }));
 
   // --- my library ---
   written.push(page({
     dir: 'my-library',
-    title: 'My library | Astor Library',
+    title: 'My Library | Astor Library',
     description: 'Your saved books, recent pages, reading progress, scores and kept quotations, all in your browser.',
-    kicker: 'My library',
+    kicker: 'My Library',
     heading: 'What you have been reading.',
     deck: 'Your saved books, reading progress, scores and kept quotations, all stored in this browser.',
-    breadcrumb: '<a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">My library</span>',
+    breadcrumb: '<a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">My Library</span>',
     module: 'my-library.mjs',
     mount: `  <section class="astor-dash-grid" id="astor-dash" aria-label="Your reading at a glance"></section>
   <section class="section-title" id="saved"><p class="kicker">Saved</p><h2>Books you have kept.</h2><p>Saved with the button on any study guide.</p></section>
@@ -438,7 +438,7 @@ function buildPages() {
   }));
 
   // The teachers' page (/for-teachers/) was retired in November 2026; its
-  // address redirects to the free guides (see _redirects).
+  // address redirects to the study guides (see _redirects).
   fs.rmSync(path.join(root, 'for-teachers'), { recursive: true, force: true });
 
   return written;

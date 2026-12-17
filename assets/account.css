@@ -158,7 +158,7 @@
 .account-submit:disabled { cursor: wait; opacity: .65; }
 .account-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .account-actions-spaced { margin-top: 24px; }
-.account-help { margin-top: 18px; font: 13px/1.5 var(--account-sans); }
+.account-help { margin-top: 18px; font: 16.5px/1.5 var(--account-sans); }
 .account-help a { color: var(--wine-text,var(--account-wine)); font-weight: 750; }
 
 .account-turnstile {
@@ -177,11 +177,14 @@
   border-left: 4px solid var(--navy-rule,var(--account-navy));
   background: color-mix(in srgb,#e8eef3 var(--tint-amount,100%),var(--tint-ground,#e8eef3));
   color: var(--account-ink);
-  font: 13px/1.5 var(--account-sans);
+  font: 16px/1.5 var(--account-sans);
 }
 
 .account-status[data-kind="error"] { border-color: var(--red-text,#a12632); background: color-mix(in srgb,#f7e7e6 var(--tint-amount,100%),var(--tint-ground,#f7e7e6)); }
 .account-status[data-kind="success"] { border-color: var(--green-text,#34614c); background: color-mix(in srgb,#e7f1eb var(--tint-amount,100%),var(--tint-ground,#e7f1eb)); }
+/* The message after a request is in full ink, not the muted ink of the
+   form's other paragraphs, so it stays legible on its tinted ground in dark. */
+.account-form > p.account-status { color: var(--account-ink); }
 .account-status:focus { outline: 3px solid var(--wine-text,var(--account-wine)); outline-offset: 2px; }
 .account-loading { min-height: 210px; display: grid; place-items: center; font: 700 14px/1.5 var(--account-sans); }
 
@@ -777,3 +780,275 @@
   .account-setting-card, .account-danger-content { padding: 18px; }
   .account-toggle { grid-template-columns: 1fr; }
 }
+
+/* --- The house ---------------------------------------------------------------
+   The account pages set like the rest of the site: headings at reading size,
+   the note on what needs an account as a ruled column beside the form rather
+   than a navy panel, the two forms chosen by underlined small capitals, and
+   the buttons in the house ink. Only appearance changes here: the forms, their
+   fields, the security check and the script behind them are as they were. */
+
+html body .account-intro h1,
+html body .account-dashboard-heading h2 {
+  font: 400 clamp(34px, 3.4vw, 44px)/1.1 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body .account-intro p:not(.kicker) {
+  font: 400 18px/1.55 var(--h-serif);
+}
+
+html body .account-shell,
+html body .account-single-panel {
+  border: 0;
+  border-top: 1px solid var(--h-rule-strong);
+  background: none;
+}
+
+html body .account-main {
+  padding: 32px 48px 0 0;
+}
+
+html body .account-aside {
+  padding: 32px 0 0 40px;
+  border-left: 1px solid var(--h-rule);
+  background: none;
+  color: var(--h-ink);
+}
+
+html body .account-aside h2 {
+  margin: 0 0 12px;
+  color: var(--h-ink);
+  font: 400 26px/1.2 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body .account-aside :is(p, li) {
+  color: var(--h-ink-soft);
+  font: 400 17px/1.55 var(--h-serif);
+}
+
+html body .account-aside .kicker { color: var(--h-ink-muted); }
+html body .account-aside a { color: var(--h-rubric); }
+
+html body .account-tabs {
+  display: flex;
+  gap: 28px;
+  border: 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+html body .account-tabs button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--h-ink-soft);
+  font: 400 19px/1 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body .account-tabs button + button { border-left: 0; }
+
+html body .account-tabs button[aria-selected="true"] {
+  background: none;
+  color: var(--h-rubric);
+  border-bottom-color: var(--h-rubric);
+}
+
+html body :is(.account-form, .account-signed-in) h2 {
+  font: 400 30px/1.15 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body :is(.account-form, .account-signed-in) > p {
+  font: 400 17px/1.55 var(--h-serif);
+}
+
+html body .account-form label:not(.account-consent):not(.account-toggle) {
+  color: var(--h-ink-soft);
+  font: 500 17px/1.3 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body :is(.account-submit, .account-secondary) {
+  font: 500 18px/1 var(--h-serif);
+  letter-spacing: 0.005em;
+}
+
+html body .account-submit {
+  border-color: var(--h-action);
+  background: var(--h-action);
+  color: var(--h-action-ink);
+}
+
+html body .account-submit:hover:not(:disabled) {
+  border-color: var(--h-action-deep);
+  background: var(--h-action-deep);
+}
+
+/* Signed in: the heading on the page, without the wash or the large "AL". */
+html body .account-dashboard-heading {
+  padding: 0 0 24px;
+  border: 0;
+  border-bottom: 1px solid var(--h-rule);
+  background: none;
+}
+
+html body .account-dashboard-heading::after { content: none; }
+
+@media (max-width: 760px) {
+  html body .account-main { padding: 28px 0 0; }
+
+  /* The form first: a reader on this page has usually come to sign in. */
+  html body .account-aside {
+    order: 1;
+    margin-top: 32px;
+    padding: 24px 0 0;
+    border-top: 1px solid var(--h-rule);
+    border-left: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  html body .account-main,
+  html body .account-aside {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+}
+
+/* The settings: one ruled section with the three forms side by side, each
+   in a single box, not boxes inside a tinted box. */
+html body .account-library-section,
+html body .account-settings-section {
+  margin-top: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+html body .account-library-section > header h3 {
+  font: 400 30px/1.15 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body .account-library-section > header > p:not(.kicker) {
+  font: 400 17px/1.55 var(--h-serif);
+}
+
+html body .account-setting-card {
+  background: none;
+}
+
+/* The privacy notice: set as the editorial standards are, a side head with
+   the text at reading size beside it, rather than headings near the title's
+   size over small grey type. Every paragraph of a section stays in the text
+   column; before, a second paragraph fell under the heading. */
+html body main.account-page:has(> .privacy-notice) {
+  width: auto;
+  max-width: 1040px;
+  padding: 48px 24px 96px;
+}
+
+html body main.account-page:has(> .privacy-notice) .account-intro {
+  max-width: 44rem;
+  margin-bottom: 0;
+  padding: 0 0 36px;
+}
+
+html body main.account-page:has(> .privacy-notice) .account-intro p:not(.kicker) {
+  color: var(--h-ink-soft);
+  font: 400 clamp(20px, 2vw, 23px)/1.5 var(--h-serif);
+}
+
+html body .privacy-notice {
+  border-top: 0;
+}
+
+html body main .privacy-notice a {
+  font-weight: 400 !important;
+}
+
+html body .privacy-notice section {
+  grid-template-columns: 220px minmax(0, 1fr);
+  column-gap: 48px;
+  row-gap: 0;
+  padding: 36px 0;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+html body .privacy-notice h2 {
+  grid-column: 1;
+  grid-row: 1 / span 12;
+  margin: 4px 0 0;
+  color: var(--h-ink);
+  font: 400 26px/1.2 var(--h-serif) !important;
+  letter-spacing: 0;
+}
+
+html body .privacy-notice p {
+  grid-column: 2;
+  max-width: 38em;
+  margin: 0 0 16px;
+  color: var(--h-ink-soft);
+  font: 400 19px/1.62 var(--h-serif);
+}
+
+html body .privacy-notice p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  html body main.account-page:has(> .privacy-notice) {
+    padding: 32px 16px 72px;
+  }
+
+  html body .privacy-notice,
+  html body main.account-page:has(> .privacy-notice) .account-intro {
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  html body .privacy-notice section {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 28px 0;
+  }
+
+  html body .privacy-notice h2 {
+    grid-row: auto;
+    margin: 0 0 14px;
+  }
+
+  html body .privacy-notice p {
+    grid-column: 1;
+    font-size: 18px;
+  }
+}
+
+/* The signed-in settings and the consent line in the house's voices. These
+   are only seen once signed in, or on Create account, and still had the
+   first pass's 11-13px type at weights up to 900: the address signed in
+   with, the email choice and its note, the account access note, Delete this
+   account and its form. They are now at reading size in roman, the address
+   in the ink rather than bold. The wording is unchanged. */
+html body .account-dashboard-heading .account-dashboard-email {
+  color: var(--h-ink-soft);
+  font: 400 17px/1.5 var(--h-serif);
+}
+html body .account-dashboard-email strong { color: var(--h-ink); font-weight: 400; }
+html body .account-toggle strong { color: var(--h-ink); font: 400 18px/1.35 var(--h-serif); }
+html body .account-toggle small { margin-top: 4px; color: var(--h-ink-soft); font: 400 16px/1.5 var(--h-serif); }
+html body .account-consent { color: var(--h-ink-soft); font: 400 16px/1.5 var(--h-serif); }
+html body .account-consent span { font: inherit; }
+html body :is(.account-setting-card, .account-danger-content) > p {
+  color: var(--h-ink-soft);
+  font: 400 17px/1.55 var(--h-serif);
+}
+html body .account-danger-zone > summary { color: var(--h-rubric); font: 400 18px/1.3 var(--h-serif); }
+html body .account-delete-form label { color: var(--h-ink-soft); font: 500 17px/1.3 var(--h-serif); letter-spacing: 0; }
+html body .account-delete-form label strong { color: var(--h-ink); font-weight: 400; letter-spacing: 0.04em; }
+/* Change sign-in email sat flush against the password field above it. */
+html body .account-setting-card input:not([type="checkbox"]) + .account-submit { margin-top: 20px; }

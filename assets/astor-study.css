@@ -163,17 +163,18 @@
   border: 1px solid var(--wine-text,var(--burgundy));
   background: transparent;
   color: var(--wine-text,var(--burgundy));
-  font-family: var(--astor-sans);
-  font-size: 12px;
-  font-weight: 800;
+  font-family: var(--serif, var(--astor-sans));
+  font-size: 15.5px;
+  font-weight: 500;
   min-height: 34px;
-  padding: 0 12px;
+  padding: 0 14px;
   cursor: pointer;
 }
 
 .astor-save-quote[aria-pressed="true"] {
-  background: var(--burgundy);
-  color: #fff8ef;
+  border-color: var(--h-action, var(--burgundy));
+  background: var(--h-action, var(--burgundy));
+  color: var(--h-action-ink, #fff8ef);
 }
 
 /* ----------------------------------------------------------- generic lists */
@@ -845,6 +846,29 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 
 .astor-dash-tile small { display: block; margin-top: 8px; font-size: 13px; color: var(--text-muted,#5a514c); line-height: 1.5; }
 
+/* The page itself (main holds #astor-dash): the five figures in one row on a
+   wide screen, and each part headed at reading size, not as a poster. Its
+   small label repeated the heading ("Saved", "Books you have kept"), so the
+   heading stands alone. */
+@media (min-width: 1000px) {
+  main:has(> #astor-dash) .astor-dash-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+main:has(> #astor-dash) .section-title { margin-top: 52px; }
+main:has(> #astor-dash) .section-title .kicker { display: none; }
+
+html body main:has(> #astor-dash) .section-title h2 {
+  margin: 0;
+  font: 400 30px/1.15 var(--h-serif, var(--serif));
+  letter-spacing: 0;
+}
+
+main:has(> #astor-dash) .section-title p:not(.kicker) {
+  margin: 6px 0 0;
+  color: var(--h-ink-muted, #5a514c);
+  font: 400 17px/1.45 var(--h-serif, var(--serif));
+}
+
 .astor-shelf {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
@@ -960,7 +984,8 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 
 .astor-inline-note {
   font-family: var(--astor-sans);
-  font-size: 13px;
+  font-style: italic;
+  font-size: 16px;
   line-height: 1.6;
   color: var(--text-muted,#5a514c);
   margin: 12px 0 0;
@@ -1085,7 +1110,7 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
   text-decoration: none;
 }
 .astor-alphabet a:hover,
-.astor-alphabet a:focus-visible { background: var(--burgundy); color: #fff8ef; outline: none; }
+.astor-alphabet a:focus-visible { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); outline: none; }
 .astor-letter {
   font-family: var(--astor-sans);
   font-size: 12px;
@@ -1276,7 +1301,7 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 .astor-qx-search input:focus,
 .astor-qx-field select:focus { outline: 2px solid var(--wine-text,var(--burgundy)); outline-offset: 1px; }
 .astor-qx .astor-chip { background: none; color: var(--wine-text,var(--burgundy)); font-weight: 700; letter-spacing: 0; font-size: 13px; }
-.astor-qx .astor-chip:hover { background: var(--burgundy); color: #fff8ef; }
+.astor-qx .astor-chip:hover { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); }
 .astor-qx-clear { appearance: none; border: 0; background: none; padding: 0 4px; min-height: 32px; font: 700 13px var(--astor-sans); color: var(--text-muted,var(--muted)); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .astor-qx-list { display: grid; }
 .astor-qx-card { padding: 26px 0; border-top: 1px solid var(--astor-line); }
@@ -1288,7 +1313,7 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 .astor-qx-analysis { margin: 0 0 12px; max-width: 46em; font: 15px/1.65 var(--astor-sans); color: var(--text-soft,#3f3833); }
 .astor-qx-tags p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 6px; }
 .astor-qx-tags span { margin-right: 2px; font: 700 11px var(--astor-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted,var(--muted)); }
-.astor-qx-tag { appearance: none; border: 0; border-bottom: 1px solid var(--astor-line-strong); background: none; padding: 0 0 1px; font: 13px var(--astor-sans); color: var(--text,var(--ink)); cursor: pointer; }
+.astor-qx-tag { appearance: none; border: 0; border-bottom: 1px solid var(--astor-line-strong); background: none; padding: 3px 0 2px; font: 15.5px/1.3 var(--serif, var(--astor-sans)); color: var(--text,var(--ink)); cursor: pointer; }
 .astor-qx-tag:hover,
 .astor-qx-tag[aria-pressed="true"] { color: var(--wine-text,var(--burgundy)); border-color: var(--wine-text,var(--burgundy)); }
 .astor-qx-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 12px 0 0; font: 700 13px var(--astor-sans); }
@@ -1307,7 +1332,7 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 .astor-tl-views { display: inline-flex; border: 1px solid var(--wine-text,var(--burgundy)); }
 .astor-tl-view { appearance: none; border: 0; background: none; min-height: 42px; padding: 0 18px; font: 700 14px var(--astor-sans); color: var(--wine-text,var(--burgundy)); cursor: pointer; }
 .astor-tl-view + .astor-tl-view { border-left: 1px solid var(--wine-text,var(--burgundy)); }
-.astor-tl-view[aria-pressed="true"] { background: var(--burgundy); color: #fff8ef; }
+.astor-tl-view[aria-pressed="true"] { background: var(--h-action, var(--burgundy)); color: var(--h-action-ink, #fff8ef); }
 .astor-tl-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 20px; }
 .astor-tl-field label,
 .astor-tl-kinds legend { display: block; margin: 0 0 6px; padding: 0; font: 700 11px/1.2 var(--astor-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted,var(--muted)); }
@@ -1325,9 +1350,9 @@ html[data-theme] #astor-timeline-controls:empty { min-height: 114px; }
 .astor-tl-jump { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; margin: 0 0 6px; font: 14px var(--astor-sans); }
 .astor-tl-jump[hidden] { display: none; }
 .astor-tl-jump > span { font: 700 11px var(--astor-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted,var(--muted)); }
-.astor-tl-jump a { color: var(--text,var(--ink)); text-decoration: none; border-bottom: 1px solid var(--astor-line-strong); }
+.astor-tl-jump a { display: inline-block; padding: 3px 0 2px; color: var(--text,var(--ink)); font: 16px/1.3 var(--serif, var(--astor-sans)); text-decoration: none; border-bottom: 1px solid var(--astor-line-strong); }
 .astor-tl-jump a:hover { color: var(--wine-text,var(--burgundy)); border-color: var(--wine-text,var(--burgundy)); }
-.astor-tl-jump small { margin-left: 5px; font-size: 11px; color: var(--text-muted,var(--muted)); }
+.astor-tl-jump small { margin-left: 5px; font-size: 13px; color: var(--text-muted,var(--muted)); }
 .astor-tl { margin: 0 0 64px; }
 .astor-tl-summary { margin: 14px 0 6px; font: 14px/1.55 var(--astor-sans); color: var(--text-muted,var(--muted)); }
 .astor-tl-unmark { appearance: none; border: 0; background: none; padding: 0; font: inherit; color: var(--wine-text,var(--burgundy)); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
@@ -1967,7 +1992,7 @@ i.rx-tile-line.is-due::after { width: 6px; height: 6px; top: -3px; right: -3px; 
 .rx-keep { appearance: none; padding: 6px 0; border: 0; background: none; cursor: pointer; font: 700 13.5px/1.3 var(--astor-sans); color: var(--rx-muted); }
 .rx-keep:hover, .rx-keep[aria-pressed="true"] { color: var(--rx-gold); color: color-mix(in srgb, var(--rx-gold) 70%, var(--rx-ink)); }
 .rx-onward { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--rx-line); }
-.rx-onward-key { font: 12px var(--astor-sans); color: var(--rx-muted); }
+.rx-onward-key { font: italic 15px var(--astor-sans); color: var(--rx-muted); }
 .rx-button.is-onward span:last-child { transition: transform .15s var(--rx-ease); }
 .rx-button.is-onward:hover span:last-child { transform: translateX(3px); }
 
@@ -2091,7 +2116,7 @@ i.rx-tile-line.is-due::after { width: 6px; height: 6px; top: -3px; right: -3px; 
 .rx-rate:hover { transform: translateY(-2px); }
 .rx-rate.is-not:hover { background: color-mix(in srgb, var(--rx-wrong) 7%, var(--rx-paper)); }
 .rx-deck-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin: 0; }
-.rx-deck-keys { font: 12px var(--astor-sans); color: var(--rx-muted); }
+.rx-deck-keys { font: italic 15px var(--astor-sans); color: var(--rx-muted); }
 .rx-boxes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; margin: 8px 0 0; padding: 16px; list-style: none; border-radius: 10px; background: var(--rx-sunk); }
 .rx-box { display: grid; justify-items: center; gap: 2px; text-align: center; }
 .rx-box-stack { position: relative; width: 44px; height: 40px; margin-bottom: 4px; }
@@ -2099,7 +2124,7 @@ i.rx-tile-line.is-due::after { width: 6px; height: 6px; top: -3px; right: -3px; 
 .rx-box.is-known .rx-box-stack i { background: color-mix(in srgb, var(--rx-accent) 30%, var(--rx-paper)); border-color: var(--rx-accent-ink); }
 .rx-box b { font: 400 20px/1 Georgia, 'Times New Roman', serif; color: var(--rx-ink); }
 .rx-box-label { font: 700 11.5px/1.2 var(--astor-sans); color: var(--rx-soft); }
-.rx-box-note { font: 11px/1.2 var(--astor-sans); color: var(--rx-muted); }
+.rx-box-note { font: italic 13.5px/1.2 var(--astor-sans); color: var(--rx-muted); }
 .rx-ring-cards { width: 120px; height: 120px; border-radius: 50%; border: 9px solid var(--rx-accent); flex: 0 0 auto; }
 .rx-deck-missed { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
 .rx-deck-missed li { display: grid; gap: 3px; padding: 12px 16px; border-radius: 6px; background: var(--rx-sunk); }
@@ -2387,7 +2412,7 @@ html[data-theme="dark"] .rx-options.is-tiles .rx-option:not(.is-right):not(.is-w
 .rx-verdict { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; margin: 0; }
 .rx-verdict-mark { width: 36px; height: 36px; }
 .rx-verdict-word { font: 400 21px/1.15 Georgia, 'Times New Roman', serif; letter-spacing: -.01em; text-transform: none; }
-.rx-verdict-line { margin: 2px 0 0; font: 14px/1.4 var(--astor-sans); color: var(--rx-soft); }
+.rx-verdict-line { margin: 2px 0 0; font: 16.5px/1.4 var(--astor-sans); color: var(--rx-soft); }
 .rx-verdict .rx-button.is-onward { min-height: 46px; padding: 0 20px; }
 .rx-more { margin-top: 8px; }
 .rx-more > summary { display: inline-flex; align-items: center; gap: 6px; padding: 6px 2px; cursor: pointer; list-style: none; font: 700 13.5px/1.2 var(--astor-sans); color: var(--wine-text,var(--burgundy)); }
@@ -2528,7 +2553,7 @@ html[data-theme="dark"] .rx-options.is-tiles .rx-option:not(.is-right):not(.is-w
   .rx-verdict { gap: 10px; }
   .rx-verdict-mark { width: 32px; height: 32px; }
   .rx-verdict-word { font-size: 18px; }
-  .rx-verdict-line { font-size: 13px; }
+  .rx-verdict-line { font-size: 16px; }
   .rx-verdict .rx-button.is-onward { width: auto; min-height: 44px; padding: 0 16px; }
   .rx-more-body { max-height: 40vh; overflow-y: auto; }
   .rx-results { padding: 20px 16px; gap: 14px; }
@@ -3212,8 +3237,8 @@ html[data-edition] .rx-feedback.is-shown .rx-verdict-mark { background: var(--ed
 html[data-edition] .rx-feedback .rx-verdict-word { font: 400 21px/1.15 Georgia, 'Times New Roman', serif; }
 html[data-edition] .rx-feedback.is-right .rx-verdict-word { color: var(--ed-right); }
 html[data-edition] .rx-feedback.is-wrong .rx-verdict-word { color: var(--ed-wrong); }
-html[data-edition] .rx-feedback .rx-verdict-line { color: var(--ed-ink); font-size: 14.5px; }
-html[data-edition] .rx-feedback .rx-verdict-line b { font-weight: 700; }
+html[data-edition] .rx-feedback .rx-verdict-line { color: var(--ed-ink); font-size: 16.5px; }
+html[data-edition] .rx-feedback .rx-verdict-line b { font-weight: 600; }
 html[data-edition] .rx-feedback .rx-button.is-onward { min-height: 48px; padding: 0 20px; border-radius: var(--rx-r-tile); }
 html[data-edition] .rx-feedback .rx-more { margin-top: 8px; border-top: 1px solid var(--ed-line); }
 html[data-edition] .rx-feedback .rx-more > summary { min-height: 40px; display: flex; align-items: center; color: var(--ed-accent-text); }
@@ -3649,6 +3674,10 @@ html[data-theme] #rv-title.rv-start:not(:has(.rv-start-cover)) { min-height: 176
 
 /* The other activities: one list, smaller than the button above it. */
 #rv-hub { max-width: 880px; }
+/* The breadcrumb and the closing links line up with the book's column, on the
+   Revise home and in a round, as they do on Today. */
+main:has(> .rv-start, > .rv-quiz) > .book-breadcrumb,
+main:has(> .rv-start, > .rv-quiz) > .book-end-nav { max-width: 880px; margin-left: auto; margin-right: auto; }
 .rx-hub-more { margin-top: 30px; }
 .rx-hub-more h2, .rx-hub-library h2 {
   margin: 0 0 8px; color: var(--rx-muted);
@@ -3658,7 +3687,7 @@ html[data-theme] #rv-title.rv-start:not(:has(.rv-start-cover)) { min-height: 176
 .rx-hub-more .rx-hub-group li { border-top: 1px solid var(--rx-line); border-bottom: 0; }
 .rx-hub-more .rx-hub-row, .rx-hub-library .rx-hub-row { grid-template-columns: minmax(0, 1fr) auto; padding: 10px 2px; gap: 1px 14px; }
 .rx-hub-more .rx-hub-name, .rx-hub-library .rx-hub-name { font-size: 18px; }
-.rx-hub-more .rx-hub-note, .rx-hub-library .rx-hub-note { grid-column: 1; grid-row: 2; font: 400 14px/1.4 var(--astor-sans, system-ui, sans-serif); color: var(--rx-muted); }
+.rx-hub-more .rx-hub-note, .rx-hub-library .rx-hub-note { grid-column: 1; grid-row: 2; font: italic 400 16px/1.4 var(--astor-sans, system-ui, sans-serif); color: var(--rx-muted); }
 .rx-hub-more .rx-hub-status, .rx-hub-library .rx-hub-status { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
 .rx-hub-progress { margin-top: 18px; font-size: 16px; }
 .rx-hub-library { margin-top: 40px; }
@@ -3721,7 +3750,6 @@ html[data-edition] .rx-after a:is(:hover, :focus-visible) { color: var(--ed-acce
 .today-count { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
 .today-kind { color: var(--wine-text, var(--burgundy, #6e1f2b)); font: 600 12px/1.4 var(--astor-sans, system-ui, sans-serif); letter-spacing: .08em; text-transform: uppercase; }
 .today-deck.is-occasion { color: var(--text, #201c1a); font-style: italic; }
-.today-more a { font-weight: 600; }
 .today-book { margin: 26px 0 6px; padding: 18px 0; border-top: 1px solid var(--line, rgba(32, 28, 26, .3)); border-bottom: 1px solid var(--line, rgba(32, 28, 26, .3)); }
 .today-book-label { margin: 0 0 4px; color: var(--text-muted, #6a6058); font: 600 12px/1.4 var(--astor-sans, system-ui, sans-serif); letter-spacing: .08em; text-transform: uppercase; }
 .today-book-title { margin: 0; font: 400 clamp(28px, 4vw, 38px)/1.1 var(--serif, Georgia, serif); }
@@ -3749,3 +3777,396 @@ html[data-edition] .rx-after a:is(:hover, :focus-visible) { color: var(--ed-acce
     scroll-snap-align: start;
   }
 }
+
+/* =============================================================================
+   rx: the house
+   The Revise pages in the house's own paper, inks and red, like the rest of
+   the site. revise-kit.mjs no longer dresses them in each book's colours and
+   drawings (DRESS_EDITIONS), so the rules above for html[data-edition] lie
+   idle. What colour remains tells the reader something: green for right, red
+   for wrong. The book's cover heads the page; nothing else is drawn, and the
+   labels are small capitals like everywhere else.
+   ============================================================================= */
+
+/* The Revise home: the book on the page, not in a coloured block. */
+html body .rv-start {
+  max-width: 880px;
+  padding: 0 0 26px;
+  overflow: visible;
+  background: none;
+  color: var(--h-ink);
+  border-bottom: 1px solid var(--h-rule);
+  --rv-on-paper: var(--h-ink);
+  --rv-on-button: var(--h-paper);
+}
+
+@media (max-width: 560px) {
+  html body .rv-start { margin-right: 0; margin-left: 0; }
+}
+
+html body .rv-start-kicker { color: var(--h-ink-muted); }
+html body .rv-start-author { color: var(--h-ink-soft); }
+html body .rv-start-note { color: var(--h-ink-muted); font: 400 16px/1.45 var(--h-serif); }
+
+html body :is(.rv-start-change, .rx-change) {
+  min-height: 0;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--h-ink);
+  font: italic 400 17px/1.3 var(--h-serif);
+  letter-spacing: 0;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+html body :is(.rv-start-change, .rx-change):hover { color: var(--h-rubric); }
+html body .rx-change-icon { display: none; }
+
+html body :is(.rv-start-button, .rx-button.is-primary) {
+  background: var(--h-action);
+  color: var(--h-action-ink);
+  font-family: var(--h-serif);
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  transition: none;
+  filter: none;
+}
+
+html body .rv-start-button { min-height: 48px; padding: 0 22px; font-size: 19px; }
+html body :is(.rv-start-button, .rx-button.is-primary):hover { transform: none; background: var(--h-action-deep); color: var(--h-action-ink); filter: none; }
+html body :is(.rv-start-change, .rv-start-button, .rx-change):focus-visible { outline: 2px solid var(--h-rubric); outline-offset: 3px; }
+
+/* The question. Its kind is a label in small capitals; the line is quoted as
+   the guides quote it, ruled in red down its left side. */
+html body .rx-card-kind {
+  padding: 0;
+  background: none;
+  color: var(--h-rubric);
+  font: 400 15px/1.2 var(--h-serif);
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+}
+
+html body .rx-card-kind :is(.rv-drawing, svg),
+html body .rx-card-emblem { display: none; }
+
+html body .rx-quote,
+html body .rx-quote:is(.is-speech, .is-cloze, .is-opening) {
+  padding: 2px 0 2px 20px;
+  border: 0;
+  border-left: 2px solid var(--h-rubric);
+  background: none;
+}
+
+html body .rx-quote::before,
+html body .rx-quote.is-speech::after { content: none; }
+
+/* The answers: ruled boxes in the house ink, lettered for the keyboard. */
+html body .rx-option {
+  border: 1px solid var(--h-rule-strong);
+  background: var(--h-paper);
+  font-family: var(--h-serif);
+  transition: border-color 0.15s ease, background-color 0.2s ease, opacity 0.2s ease;
+}
+
+html body .rx-option:hover:not(:disabled) { transform: none; border-color: var(--h-ink); }
+html body .rx-options.is-tiles .rx-option:nth-child(n) { --tile: var(--h-rule-strong); border-left-width: 1px; }
+
+html body .rx-key,
+html body .rx-options.is-tiles .rx-option:not(.is-right):not(.is-wrong) .rx-key {
+  border-color: var(--h-rule-strong);
+  background: none;
+  color: var(--h-ink-muted);
+  font: 400 16px/1 var(--h-serif);
+  font-variant-caps: all-small-caps;
+}
+
+/* A character's initials in a coloured disc told the reader nothing the name
+   beside it did not; the names stand alone. */
+html body .rx-monogram { display: none; }
+
+/* The words to place in a line: flat, like the answers. */
+html body .rx-word {
+  border: 1px solid var(--h-rule-strong);
+  background: var(--h-paper);
+  font-family: var(--h-serif);
+}
+
+html body .rx-word:hover:not(:disabled) { transform: none; border-color: var(--h-ink); }
+
+/* The score and the run of right answers, as words. */
+html body .rx-score,
+html body .rx-run.is-live {
+  padding: 0;
+  border: 0;
+  background: none;
+  animation: none;
+}
+
+html body .rx-score .rx-score-star { display: none; }
+
+/* The acts of the play, and the three ways through the flashcards, as a line
+   of small-capital links with the current one underlined in red. */
+html body .rx-act {
+  min-height: 36px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--h-ink-soft);
+  font: 400 17px/1 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body .rx-act .rv-drawing { display: none; }
+html body .rx-act.is-here { background: none; border-color: var(--h-rubric); color: var(--h-rubric); }
+
+html body .rx-modes {
+  padding: 0;
+  background: none;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+html body .rx-mode {
+  background: none;
+  border-bottom: 2px solid transparent;
+}
+
+html body .rx-mode[aria-checked="true"] { background: none; border-bottom-color: var(--h-rubric); }
+html body .rx-mode[aria-checked="true"] b { color: var(--h-rubric); }
+
+/* The flashcard: a plain ruled card, without the lines of an index card. */
+html body .rx-flip-face,
+html body .rx-flip-face.is-front {
+  border: 1px solid var(--h-rule-strong);
+  background: var(--h-paper);
+}
+
+html body .rx-flip-face.is-back { background: var(--h-paper-sunk); }
+html body .rx-flip.is-leaning-got .rx-flip-face { outline: 2px solid var(--rx-right); }
+html body .rx-flip.is-leaning-not .rx-flip-face { outline: 2px solid var(--rx-wrong); }
+
+html body .rx-boxes {
+  padding: 14px 0;
+  background: none;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 1px solid var(--h-rule);
+}
+
+/* The accent is the house red, which has its own value on the dark page. */
+html body main { --book-accent: var(--h-rubric); --book-accent-ink: var(--h-rubric); }
+
+/* A heading that takes focus when a question changes does so for a screen
+   reader; it is not a control, and needs no ring drawn round it. */
+html body :is(h1, h2, h3)[tabindex="-1"]:focus { outline: none; }
+
+/* Character maps in the house: the act switch is a row of underlined tabs,
+   the current one in red, rather than a filled red button among boxes; the
+   book chooser and the map lose their tinted panels. */
+html body .astor-stage-switch { gap: 4px 20px; margin: 4px 0 18px; border-bottom: 1px solid var(--h-rule); }
+html body .astor-filter {
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  background: none;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.2 var(--h-serif);
+  letter-spacing: 0;
+}
+html body .astor-filter:hover { color: var(--h-rubric); }
+html body .astor-filter[aria-pressed="true"] {
+  border-color: var(--h-rubric);
+  background: none;
+  color: var(--h-rubric);
+}
+html body .astor-filter:focus-visible { outline: 2px solid var(--h-rubric); outline-offset: 3px; }
+html body .astor-chooser { padding: 0; border: 0; background: none; }
+html body .astor-graph-wrap { border: 0; border-top: 1px solid var(--h-rule); background: none; }
+html body .astor-stage-switch + .astor-graph-wrap,
+html body .astor-graph-wrap { border-top: 0; }
+/* The key to the lines is a plain legend, not a row of boxed tags. */
+html body .astor-graph-key { gap: 6px 22px; }
+html body .astor-graph-key .astor-tag { min-height: 0; padding: 0; border: 0; background: none; color: var(--h-ink-muted); }
+
+/* Answers in the house's voices. The answer named after a question ("It's
+   Ambition.") is in the ink rather than in bold, a book's title in italic;
+   the titles under the covers in Which book? and Opening lines are italic,
+   as they are in the catalogue; the note on a theme or a technique is at
+   the size of the analysis above it, its name run in in italic; Today's
+   verdict is in italic in its own colour, as the rounds' verdicts are. */
+html body .rx-verdict-line :is(b, em) { font-weight: 400; color: var(--h-ink); }
+html body .rx-options.is-covers .rx-option-text { font-style: italic; }
+html body .rx-aside { max-width: 70ch; font: 400 16px/1.6 var(--h-serif); color: var(--h-ink-soft); }
+html body .rx-aside b { font-style: italic; font-weight: 400; color: var(--h-ink); }
+html body .today-verdict b { font-style: italic; font-weight: 400; }
+
+/* My Library as a reader's commonplace book. The figures, the books kept,
+   the progress and the scores share one ruled row of columns, each headed
+   by its label in italic with its account beneath at reading size (they
+   were 12-13px). The books kept and the pages opened lose their boxes. A
+   kept quotation is set as a guide sets its key quotations: the line in
+   italic, ruled down its left side, and where it comes in burgundy roman;
+   on a wide screen the reader's own note is written in the margin beside
+   it, as a note is in a commonplace book. */
+html body main:has(> #astor-dash) .astor-dash-tile b {
+  margin-bottom: 8px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-dash-tile small {
+  margin-top: 8px;
+  color: var(--h-ink-soft);
+  font: 400 16px/1.5 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-dash-tile small a { display: inline-block; padding: 2px 0; color: var(--h-rubric); text-underline-offset: 3px; }
+html body main:has(> #astor-dash) .astor-shelf { gap: 0 16px; margin: 24px 0 40px; }
+html body main:has(> #astor-dash) .astor-shelf a {
+  padding: 12px 0 14px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+  font-family: var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-shelf b { color: var(--h-ink); font: 400 19px/1.3 var(--h-serif); }
+html body main:has(> #astor-dash) .astor-shelf a:hover b { color: var(--h-rubric); }
+html body main:has(> #astor-dash) .astor-shelf small { margin-top: 4px; color: var(--h-ink-muted); font: 400 16px/1.4 var(--h-serif); }
+html body main:has(> #astor-dash) .astor-commonplace { gap: 0; margin: 24px 0 32px; }
+html body main:has(> #astor-dash) .astor-commonplace article {
+  padding: 22px 0 20px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+}
+html body main:has(> #astor-dash) .astor-commonplace blockquote {
+  margin: 0;
+  padding: 2px 0 2px 20px;
+  border-left: 2px solid var(--h-rule-strong);
+}
+html body main:has(> #astor-dash) .astor-commonplace blockquote p {
+  margin: 0;
+  color: var(--h-ink);
+  font: italic 400 21px/1.45 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-commonplace footer {
+  margin: 8px 0 0 22px;
+  font: 400 16px/1.4 var(--h-serif);
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0;
+  text-transform: none;
+}
+html body main:has(> #astor-dash) .astor-commonplace footer a { display: inline-block; padding: 2px 0; color: var(--h-rubric); text-decoration: none; }
+html body main:has(> #astor-dash) .astor-commonplace footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+html body main:has(> #astor-dash) .astor-commonplace textarea {
+  width: calc(100% - 22px);
+  margin: 14px 0 0 22px;
+  padding: 10px 12px;
+  border: 1px solid var(--h-rule);
+  background: var(--h-paper-raised);
+  color: var(--h-ink);
+  font: 400 16px/1.55 var(--h-serif);
+}
+html body main:has(> #astor-dash) .astor-commonplace textarea::placeholder { color: var(--h-ink-muted); font-style: italic; }
+html body main:has(> #astor-dash) .astor-commonplace .astor-quote-foot { margin: 12px 0 0 22px; padding: 0; border: 0; }
+@media (min-width: 1000px) {
+  html body main:has(> #astor-dash) .astor-shelf { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  html body main:has(> #astor-dash) .astor-commonplace article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 44px 20rem;
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+  html body main:has(> #astor-dash) .astor-commonplace article > * { grid-column: 1; }
+  html body main:has(> #astor-dash) .astor-commonplace article > textarea {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    width: 100%;
+    margin: 0;
+    min-height: 96px;
+  }
+}
+
+/* A round's closing screen, in the house's voices. The verdict is a
+   sentence, in roman at the size of a heading, where it was in the masthead's
+   small capitals; the line under it is at reading size; "New round" and the
+   fold that opens the misses are quiet controls in roman, in the rubric. The
+   misses are ruled entries, as on the reference pages: the line in italic,
+   the right answer in the ink with the reader's choice after it, as Today
+   gives it, and the note under them at reading size. The flashcards' "Still
+   learning" fold and Today's marks follow. */
+html body .rx-results .rx-results-title {
+  margin: 22px 0 0;
+  color: var(--h-ink);
+  font: 400 26px/1.2 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+  font-variant-caps: normal;
+}
+html body .rx-results .rx-results-sub { margin: 8px auto 0; max-width: 40ch; color: var(--h-ink-soft); font: 400 17px/1.5 var(--h-serif); }
+html body .rx-results .rx-results-note { margin: 8px 0 0; color: var(--h-ink-muted); font: 400 16px/1.45 var(--h-serif); font-variant-numeric: lining-nums; }
+html body .rx-results .rx-text-button { color: var(--h-rubric); font: 400 17px/1 var(--h-serif); letter-spacing: 0; }
+html body .rx-results > .rx-review { max-width: 560px; }
+html body .rx-results > .rx-review > summary { min-height: 44px; padding: 8px; color: var(--h-rubric); font: 400 17px/1.3 var(--h-serif); }
+html body .rx-results > .rx-review > summary::after { font: 400 18px/1 var(--h-serif); }
+html body .rx-results > .rx-review > :is(.rx-review-list, .rx-deck-missed) { gap: 0; margin: 10px 0 0; border-bottom: 1px solid var(--h-rule); }
+html body .rx-results :is(.rx-review-item, .rx-deck-missed li) {
+  display: grid;
+  gap: 6px;
+  padding: 16px 0 18px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  border-radius: 0;
+  background: none;
+}
+html body .rx-results .rx-review-item > p { margin: 0; }
+html body .rx-results .rx-review-item .rx-review-line,
+html body .rx-results .rx-deck-missed q { color: var(--h-ink); font: italic 400 18px/1.45 var(--h-serif); }
+html body .rx-results .rx-review-item .rx-review-line.is-clue { font-style: normal; }
+html body .rx-results .rx-review-answer { display: block; margin: 0; color: var(--h-ink-muted); font: 400 17px/1.45 var(--h-serif); }
+html body .rx-results .rx-review-answer > :first-child { color: var(--h-ink); font-weight: 400; }
+html body .rx-results .rx-review-answer b { color: inherit; font-weight: 400; }
+html body .rx-results .rx-review-answer em { font-style: italic; }
+html body .rx-results .rx-review-reason { margin: 0; color: var(--h-ink-soft); font: 400 16.5px/1.55 var(--h-serif); }
+html body .rx-results .rx-deck-missed span { color: var(--h-ink-muted); font: 400 16px/1.45 var(--h-serif); font-variant-numeric: lining-nums; }
+html body .rx-results > .rx-review > .rx-review-note { margin: 14px 0 0; color: var(--h-ink-muted); font: italic 400 16.5px/1.5 var(--h-serif); }
+html body .today-review .today-mark { margin-right: 3px; font: italic 400 17px/1 var(--h-serif); letter-spacing: 0; }
+html body .rx-button.is-secondary {
+  border: 1px solid var(--h-rule-strong);
+  background: transparent;
+  color: var(--h-ink);
+  font-family: var(--h-serif);
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  box-shadow: none;
+}
+html body .rx-button.is-secondary:hover { border-color: var(--h-rubric); color: var(--h-rubric); transform: none; }
+html body .rx-deck-end .rx-results-actions { gap: 8px; }
+html body .rx-deck-end .rx-results-actions .rx-button { width: min(100%, 360px); }
+
+/* The book picker behind "Change book" is a small catalogue: the periods are
+   controls in roman, each book's title under its cover is in italic, as the
+   catalogue sets it, with its author and the count at the size of a caption
+   rather than 12px sans. The note under an option once a question is
+   answered ("King of Scotland") is at the same caption size. */
+html body .rx-chip { min-height: 40px; padding: 0 14px; font: 400 16px/1.25 var(--h-serif); letter-spacing: 0; }
+html body .rx-chip[aria-pressed="true"] { background: var(--h-action); border-color: var(--h-action); color: var(--h-action-ink); }
+html body .rx-shelf-title { color: var(--h-ink); font: italic 400 16.5px/1.25 var(--h-serif); }
+html body .rx-shelf-author { color: var(--h-ink-muted); font: 400 15px/1.35 var(--h-serif); }
+html body .rx-shelf-count { color: var(--h-ink-muted); font: 400 15px/1.3 var(--h-serif); font-variant-numeric: lining-nums; }
+html body .rx-shelf-none { color: var(--h-ink-muted); font: italic 400 17px/1.5 var(--h-serif); }
+html body .rx-shelf-search { font: 400 17px var(--h-serif); }
+html body .rx-option-gloss { margin-top: 5px; color: var(--h-ink-soft); font: 400 15px/1.45 var(--h-serif); }
+@media (max-width: 640px) {
+  html body .rx-head-deck { font-size: 16px; }
+}
+html body .rx-shelf-book.is-current .rx-shelf-cover { outline: 2px solid var(--h-rubric); outline-offset: 3px; }
+
+/* The quotation explorer's filters in force: removable, in roman in the
+   rubric at the size of the other controls, a book's name in italic. */
+html body .astor-qx .astor-chip { min-height: 36px; padding: 0 12px; border-color: var(--h-rule-strong); background: none; color: var(--h-rubric); font: 400 16px/1.2 var(--h-serif); letter-spacing: 0; }
+html body .astor-qx .astor-chip:hover { border-color: var(--h-rubric); background: none; color: var(--h-rubric); }
+html body .astor-qx .astor-qx-clear { min-height: 36px; color: var(--h-ink-muted); font: 400 16px/1.2 var(--h-serif); }
+html body .astor-qx .astor-qx-clear:hover { color: var(--h-rubric); }

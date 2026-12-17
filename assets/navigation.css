@@ -1,60 +1,105 @@
-/* Shared Astor Library type, header and footer.
+/* Astor Library: the house type, the masthead, the navigation and the colophon.
 
-   Every page loads this file, so the house typeface and the colour tokens
-   that the rest of the site leans on are declared here too. */
+   Every page loads this file, so the typeface and the colour tokens the rest
+   of the site leans on are declared here. The dark values of the same tokens
+   are in theme.css; assets/house.css carries the type and colour into the
+   older page stylesheets. */
+
+/* EB Garamond (Georg Duffner and Octavio Pardo, SIL Open Font License; see
+   fonts/OFL-EBGaramond.txt). Garamond's small x-height sets about an eighth
+   smaller than the face the site's sizes were drawn for, so every face is
+   enlarged by 12 per cent here and the sizes elsewhere can stay as they are. */
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "EB Garamond";
   font-style: normal;
-  font-weight: 200 800;
+  font-weight: 400 800;
   font-display: swap;
-  src: url("/assets/fonts/newsreader-latin.woff2") format("woff2-variations"), url("/assets/fonts/newsreader-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  size-adjust: 112%;
+  src: url("/assets/fonts/eb-garamond-latin.woff2") format("woff2-variations"), url("/assets/fonts/eb-garamond-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2160-217F, U+2191, U+2193, U+2212, U+2215, U+2E3A-2E3B, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "EB Garamond";
   font-style: italic;
-  font-weight: 200 800;
+  font-weight: 400 800;
   font-display: swap;
-  src: url("/assets/fonts/newsreader-latin-italic.woff2") format("woff2-variations"), url("/assets/fonts/newsreader-latin-italic.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  size-adjust: 112%;
+  src: url("/assets/fonts/eb-garamond-italic-latin.woff2") format("woff2-variations"), url("/assets/fonts/eb-garamond-italic-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2160-217F, U+2191, U+2193, U+2212, U+2215, U+2E3A-2E3B, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "EB Garamond";
   font-style: normal;
-  font-weight: 200 800;
+  font-weight: 400 800;
   font-display: swap;
-  src: url("/assets/fonts/newsreader-latin-ext.woff2") format("woff2-variations"), url("/assets/fonts/newsreader-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 112%;
+  src: url("/assets/fonts/eb-garamond-latin-ext.woff2") format("woff2-variations"), url("/assets/fonts/eb-garamond-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0370-03FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "EB Garamond";
   font-style: italic;
-  font-weight: 200 800;
+  font-weight: 400 800;
   font-display: swap;
-  src: url("/assets/fonts/newsreader-latin-ext-italic.woff2") format("woff2-variations"), url("/assets/fonts/newsreader-latin-ext-italic.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  size-adjust: 112%;
+  src: url("/assets/fonts/eb-garamond-italic-latin-ext.woff2") format("woff2-variations"), url("/assets/fonts/eb-garamond-italic-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0370-03FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
+/* The house palette. Paper, three inks, the rule, and one red: the red of a
+   title page, used for links, the current place and very little else. Every
+   ink clears 4.5:1 on every paper. */
 :root {
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --astor-nav-ink: #1f1b18;
-  --astor-nav-muted: #5f5650;
-  --astor-nav-paper: #fbf8f3;
-  --astor-nav-paper-deep: #f2ece3;
-  --astor-nav-sand: #e8dfd2;
-  --astor-nav-navy: #14233a;
-  --astor-nav-navy-light: #1d3150;
-  --astor-nav-wine: #6e1f2b;
-  --astor-nav-gold: #d8b86f;
-  --astor-nav-line: rgba(31, 27, 24, 0.14);
-  --astor-nav-serif: var(--serif);
-  --astor-nav-sans: var(--sans);
-  --astor-header-height: 113px;
+  --h-serif: "EB Garamond", Garamond, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --h-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --h-paper: #f9f4ed;
+  --h-paper-sunk: #f1eae0;
+  --h-paper-raised: #fffcf7;
+  --h-ink: #1f1b18;
+  --h-ink-soft: #3f3933;
+  --h-ink-muted: #645b51;
+  --h-ink-faint: #6f665b;
+  --h-rule: rgba(31, 27, 24, 0.15);
+  --h-rule-strong: rgba(31, 27, 24, 0.4);
+  /* The house burgundy: links, the reader's place, and (as a ground) the
+     actions that matter most, above all the links to buy a book. */
+  --h-rubric: #6e1f2b;
+  --h-action: #6e1f2b;
+  --h-action-deep: #561821;
+  --h-action-ink: #fbf5ee;
+  --h-green: #2f5d43;
+  --h-gold: #7a5a12;
+
+  --h-measure: 36em;
+  --h-gutter: max(24px, calc((100% - 1280px) / 2));
+
+  --serif: var(--h-serif);
+  --sans: var(--h-serif);
+  --astor-nav-serif: var(--h-serif);
+  --astor-nav-sans: var(--h-serif);
+  --astor-nav-ink: var(--h-ink);
+  --astor-nav-muted: var(--h-ink-muted);
+  --astor-nav-paper: var(--h-paper);
+  --astor-nav-paper-deep: var(--h-paper-sunk);
+  --astor-nav-line: var(--h-rule);
+  --astor-nav-wine: var(--h-rubric);
+  --astor-header-height: 141px;
+  --theme-aware: 1;
+}
+
+html {
+  background: var(--h-paper);
+  color: var(--h-ink);
+  font-family: var(--h-serif);
+  font-kerning: normal;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 html,
@@ -63,15 +108,25 @@ body {
   overflow-x: clip;
 }
 
+/* A visually hidden label, read aloud but not shown. */
+.astor-sr {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
 .skip-link {
   position: fixed;
   z-index: 9999;
   top: 8px;
   left: 8px;
   padding: 12px 16px;
-  background: var(--astor-nav-wine);
-  color: #fff;
-  font: 700 14px/1 var(--sans);
+  background: var(--h-ink);
+  color: var(--h-paper);
+  font: 500 17px/1 var(--h-serif);
   transform: translateY(-160%);
 }
 
@@ -80,24 +135,27 @@ body {
 }
 
 /* Revise, Today and Compare fill their pages after loading. With the main
-   area filling the screen below the header (113px, or 57px when compact),
-   the footer starts at the foot of the screen and does not jump down it
-   while they do. */
+   area filling the screen below the masthead the footer starts at the foot
+   of the screen and does not jump down it while they do. */
 main#main-content {
-  min-height: calc(100vh - 113px);
-}
-
-@media (max-width: 1040px) {
-  main#main-content { min-height: calc(100vh - 57px); }
+  min-height: calc(100vh - var(--astor-header-height));
 }
 
 @media print {
   main#main-content { min-height: 0; }
 }
 
-/* The header: a masthead row and a navigation row, both on the page's own paper. */
+/* ---------------------------------------------------------------------------
+   The masthead.
 
-.astor-global-header.site-header {
+   On a wide screen: the line about the house at the left, the name and torch
+   in the middle, the reader's own things (search, My Library, sign in, the
+   dark page) at the right, and the contents beneath, closed by a thick and a
+   thin rule like the head of a journal. The older stylesheet also styles
+   .site-header, so these rules begin with html to stay ahead of it.
+   --------------------------------------------------------------------------- */
+
+html .astor-global-header.site-header {
   position: relative;
   z-index: 1200;
   width: 100%;
@@ -107,149 +165,163 @@ main#main-content {
   padding: 0;
   display: block;
   border: 0;
-  border-bottom: 1px solid var(--line, var(--astor-nav-line));
-  background: var(--surface-paper, var(--astor-nav-paper));
+  border-radius: 0;
+  background: var(--h-paper);
   box-shadow: none;
-  color: var(--text, var(--astor-nav-ink));
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  color: var(--h-ink);
+  font-family: var(--h-serif);
 }
 
-.astor-header-identity {
+html .astor-global-header.site-header::after {
+  content: "";
+  display: block;
+  height: 2px;
+  margin: 0 var(--h-gutter);
+  border-top: 2px solid var(--h-ink);
+  border-bottom: 1px solid var(--h-ink);
+  box-sizing: content-box;
+}
+
+html .astor-global-header .astor-header-identity {
   width: 100%;
-  min-height: 64px;
+  min-height: 92px;
   margin: 0;
-  padding: 0 max(24px, calc((100% - 1240px) / 2));
+  padding: 0 var(--h-gutter);
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   gap: 24px;
   align-items: center;
   background: transparent;
 }
 
-.astor-global-header.site-header .brand {
+html .astor-global-header .astor-header-strap {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+  max-width: 17em;
+  margin: 0;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.3 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html .astor-global-header .brand {
+  grid-column: 2;
+  grid-row: 1;
   width: max-content;
   min-width: 0;
+  margin: 0;
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  color: var(--text, var(--astor-nav-ink));
+  gap: 14px;
+  color: var(--h-ink);
   text-decoration: none;
 }
 
-.astor-global-header.site-header .brand .word {
+html .astor-global-header .brand .word {
   color: inherit;
-  font: 500 17px/1 var(--serif);
-  letter-spacing: 0.24em;
+  font: 500 23px/1 var(--h-serif);
+  font-variant-numeric: lining-nums;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
 }
 
-.astor-global-header.site-header .brand .torch-mark {
-  width: 20px;
-  height: 44px;
-  flex: 0 0 20px;
+/* The space after the last letter of a tracked word, taken back so the
+   torch sits in the true middle. */
+html .astor-global-header .brand .word:last-child {
+  margin-right: -0.22em;
+}
+
+html .astor-global-header .brand .torch-mark {
+  width: 22px;
+  height: 50px;
+  flex: 0 0 22px;
   object-fit: contain;
 }
 
-.astor-header-strap {
-  grid-column: 3;
-  justify-self: end;
-  margin: 0;
-  color: var(--text-muted, var(--astor-nav-muted));
-  font: italic 400 16px/1.2 var(--serif);
+html .astor-global-header .brand:hover,
+html .astor-global-header .brand:focus-visible {
+  color: var(--h-ink);
 }
 
-.astor-global-header.site-header .site-nav-toggle {
+html .astor-global-header .site-nav-toggle,
+html .astor-global-header .astor-search-compact,
+html .astor-global-header .astor-theme-toggle-compact {
   display: none;
 }
 
-.astor-global-header.site-header .astor-primary-nav {
-  position: relative;
+/* The contents line. */
+
+html .astor-global-header .astor-primary-nav {
+  position: static;
   width: 100%;
-  min-height: 48px;
+  min-height: 0;
   margin: 0;
-  padding: 0 max(24px, calc((100% - 1240px) / 2));
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: stretch;
-  gap: 16px;
+  padding: 0 var(--h-gutter);
+  display: block;
   border: 0;
-  border-top: 1px solid var(--line, var(--astor-nav-line));
   background: transparent;
-  color: var(--text, var(--astor-nav-ink));
-  font-family: var(--sans);
+  color: var(--h-ink);
+  font-family: var(--h-serif);
 }
 
-.astor-primary-links,
-.astor-nav-utilities {
+html .astor-global-header .astor-primary-links {
   min-width: 0;
+  margin: 0;
   display: flex;
+  justify-content: center;
   align-items: stretch;
+  flex-wrap: wrap;
+  gap: 0 6px;
+  border-top: 1px solid var(--h-rule);
 }
 
-.astor-primary-links {
-  justify-content: flex-start;
-  margin-left: -12px;
-}
-
-.astor-nav-utilities {
-  justify-content: flex-end;
-  margin-right: -10px;
-}
-
-.astor-global-header .astor-primary-nav .nav-link,
-.astor-global-header .astor-browse-menu > summary,
-.astor-global-header .astor-utility-link {
+html .astor-global-header .astor-primary-nav .nav-link,
+html .astor-global-header .astor-browse-menu > summary {
   position: relative;
-  min-height: 47px;
-  padding: 0 12px;
+  min-height: 46px;
+  padding: 0 14px;
   display: inline-flex;
   align-items: center;
   border: 0;
   background: transparent;
-  color: var(--text, var(--astor-nav-ink));
-  font: 500 15px/1.2 var(--sans);
-  letter-spacing: 0;
+  color: var(--h-ink);
+  font: 500 18px/1.2 var(--h-serif);
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.09em;
   text-decoration: none;
   text-transform: none;
   white-space: nowrap;
+  cursor: pointer;
 }
 
-.astor-global-header .astor-utility-link {
-  padding: 0 10px;
-  color: var(--text-muted, var(--astor-nav-muted));
-  font-size: 14px;
-  font-weight: 400;
+html .astor-global-header .astor-primary-nav .nav-link:hover,
+html .astor-global-header .astor-browse-menu > summary:hover {
+  color: var(--h-rubric);
 }
 
-.astor-nav-number {
-  display: none;
+/* The page you are on: the red of the title page, and a short rule beneath. */
+html .astor-global-header .astor-primary-nav .nav-link[aria-current],
+html .astor-global-header .astor-browse-menu.is-current-section > summary {
+  color: var(--h-rubric);
 }
 
-.astor-global-header .astor-primary-nav .nav-link::after,
-.astor-global-header .astor-browse-menu > summary::before {
+html .astor-global-header .astor-primary-nav .nav-link[aria-current]::after,
+html .astor-global-header .astor-browse-menu.is-current-section > summary::before {
   content: "";
   position: absolute;
-  right: 12px;
-  bottom: -1px;
-  left: 12px;
-  height: 2px;
-  background: var(--wine-text, var(--astor-nav-wine));
-  opacity: 0;
+  right: 14px;
+  bottom: 9px;
+  left: 14px;
+  height: 1px;
+  background: currentColor;
 }
 
-.astor-global-header .astor-primary-nav .nav-link:hover,
-.astor-global-header .astor-browse-menu > summary:hover,
-.astor-global-header .astor-utility-link:hover {
-  color: var(--wine-text, var(--astor-nav-wine));
-}
-
-.astor-global-header .astor-primary-nav .nav-link[aria-current],
-.astor-global-header .astor-browse-menu.is-current-section > summary,
-.astor-global-header .astor-utility-link[aria-current] {
-  color: var(--text, var(--astor-nav-ink));
-}
-
-.astor-global-header .astor-primary-nav .nav-link[aria-current]::after,
-.astor-global-header .astor-browse-menu.is-current-section > summary::before {
-  opacity: 1;
+html .astor-global-header .astor-browse-menu.is-current-section > summary::before {
+  right: 30px;
 }
 
 .astor-browse-menu {
@@ -257,7 +329,6 @@ main#main-content {
 }
 
 .astor-browse-menu > summary {
-  cursor: pointer;
   list-style: none;
 }
 
@@ -265,43 +336,43 @@ main#main-content {
   display: none;
 }
 
-.astor-browse-menu > summary::after {
+html .astor-global-header .astor-browse-menu > summary::after {
   content: "";
-  width: 6px;
-  height: 6px;
-  margin: -4px 0 0 9px;
-  flex: 0 0 6px;
-  border-right: 1.25px solid currentColor;
-  border-bottom: 1.25px solid currentColor;
+  width: 5px;
+  height: 5px;
+  margin: -3px 0 0 9px;
+  flex: 0 0 5px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
   transform: rotate(45deg);
-  opacity: 0.7;
 }
 
-.astor-browse-menu[open] > summary::after {
+html .astor-global-header .astor-browse-menu[open] > summary::after {
   margin-top: 4px;
   transform: rotate(225deg);
 }
 
-.astor-browse-panel {
+/* A menu opens as a page of contents hung beneath the rule. */
+html .astor-global-header .astor-browse-panel {
   position: absolute;
   z-index: 10;
-  top: calc(100% + 1px);
+  top: calc(100% + 5px);
   left: 0;
-  width: 560px;
+  width: 600px;
   max-width: calc(100vw - 48px);
-  padding: 26px 28px 28px;
+  padding: 26px 32px 30px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 32px;
-  border: 1px solid var(--line, var(--astor-nav-line));
-  border-top: 0;
-  background: var(--surface-paper, var(--astor-nav-paper));
-  box-shadow: 0 18px 40px rgba(31, 27, 24, 0.08);
-  color: var(--text, var(--astor-nav-ink));
+  gap: 0 40px;
+  border: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: var(--h-paper);
+  box-shadow: none;
+  color: var(--h-ink);
 }
 
-.astor-browse-panel:not(.is-two) {
-  width: 300px;
+html .astor-global-header .astor-browse-panel:not(.is-two) {
+  width: 320px;
   grid-template-columns: 1fr;
 }
 
@@ -309,40 +380,87 @@ main#main-content {
   display: none;
 }
 
-.astor-menu-col {
+html .astor-global-header .astor-menu-col {
   min-width: 0;
   display: flex;
   flex-direction: column;
 }
 
-.astor-menu-col h2 {
-  margin: 0 0 8px;
-  color: var(--text-muted, var(--astor-nav-muted));
-  font: 400 13px/1.3 var(--sans);
+html .astor-global-header .astor-menu-col h2 {
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--h-rule);
+  color: var(--h-ink-muted);
+  font: 500 16px/1.3 var(--h-serif);
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.08em;
+  text-transform: none;
 }
 
-.astor-menu-col.is-continued {
-  padding-top: 25px;
-}
-
-.astor-menu-col a {
-  padding: 6px 0;
-  color: var(--text, var(--astor-nav-ink));
-  font: 400 18px/1.3 var(--serif);
+html .astor-global-header .astor-menu-col a {
+  padding: 5px 0;
+  color: var(--h-ink);
+  font: 400 19px/1.3 var(--h-serif);
   text-decoration: none;
 }
 
-.astor-menu-col a:hover,
-.astor-menu-col a:focus-visible,
-.astor-menu-col a[aria-current] {
-  color: var(--wine-text, var(--astor-nav-wine));
+html .astor-global-header .astor-menu-col a:hover,
+html .astor-global-header .astor-menu-col a:focus-visible,
+html .astor-global-header .astor-menu-col a[aria-current] {
+  color: var(--h-rubric);
+}
+
+html .astor-global-header .astor-menu-col a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/* The reader's own things, kept small at the top right of the masthead. */
+
+html .astor-global-header .astor-nav-utilities {
+  position: absolute;
+  top: 0;
+  right: var(--h-gutter);
+  height: 92px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+html .astor-global-header .astor-utility-link {
+  position: relative;
+  min-height: 44px;
+  padding: 0 9px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink-muted);
+  font: 400 17px/1.2 var(--h-serif);
+  letter-spacing: 0;
+  text-decoration: none;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+html .astor-global-header .astor-utility-link:last-child {
+  margin-right: -9px;
+}
+
+html .astor-global-header .astor-utility-link:hover,
+html .astor-global-header .astor-utility-link[aria-current] {
+  color: var(--h-rubric);
 }
 
 .astor-search-link > span {
   position: relative;
-  width: 12px;
-  height: 12px;
-  margin-right: 8px;
+  width: 11px;
+  height: 11px;
   display: block;
   border: 1.25px solid currentColor;
   border-radius: 50%;
@@ -363,7 +481,7 @@ main#main-content {
 .astor-global-header a:focus-visible,
 .astor-global-header summary:focus-visible,
 .astor-global-header button:focus-visible {
-  outline: 2px solid var(--wine-text, var(--astor-nav-wine));
+  outline: 2px solid var(--h-rubric);
   outline-offset: -2px;
 }
 
@@ -371,165 +489,165 @@ body.is-site-menu-open {
   overflow: hidden;
 }
 
-/* The footer. */
-
-.astor-global-footer.site-footer {
-  width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 56px max(24px, calc((100% - 1240px) / 2)) 60px;
-  display: grid;
-  grid-template-columns: minmax(220px, 1.3fr) repeat(3, minmax(140px, 0.8fr));
-  gap: 40px;
-  border: 0;
-  background: var(--astor-nav-navy);
-  color: #efe7dd;
-  font-family: var(--sans);
-}
-
-.astor-global-footer.site-footer .astor-footer-signature .footer-brand {
-  margin: 0 0 10px;
-  color: #fbf6ef;
-  font: 400 28px/1.1 var(--serif);
-}
-
-.astor-global-footer.site-footer .astor-footer-signature > p:last-child {
-  max-width: 280px;
-  margin: 0;
-  color: #d7cdc2;
-  font: 15px/1.55 var(--serif);
-}
-
-.astor-global-footer.site-footer .astor-footer-group {
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.astor-global-footer.site-footer .astor-footer-group h2 {
-  margin: 0 0 10px;
-  color: #b9c3d0;
-  font: 400 13px/1.3 var(--sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-.astor-global-footer.site-footer .astor-footer-group a {
-  padding: 5px 0;
-  color: #f3ece4;
-  font: 400 15px/1.4 var(--sans);
-  text-decoration: none;
-}
-
-.astor-global-footer.site-footer .astor-footer-group a:hover,
-.astor-global-footer.site-footer .astor-footer-group a:focus-visible {
-  color: var(--astor-nav-gold);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-@media (max-width: 1180px) and (min-width: 1041px) {
-  .astor-global-header .astor-primary-nav .nav-link,
-  .astor-global-header .astor-browse-menu > summary {
-    padding-right: 10px;
-    padding-left: 10px;
+/* The strap gives way first as the screen narrows, then the space between,
+   then the name itself takes a size smaller. */
+@media (max-width: 1240px) and (min-width: 1041px) {
+  html .astor-global-header .astor-header-strap {
+    font-size: 16px;
+    max-width: 11em;
   }
 
-  .astor-header-strap {
-    display: none;
+  html .astor-global-header .astor-primary-nav .nav-link,
+  html .astor-global-header .astor-browse-menu > summary {
+    padding-right: 11px;
+    padding-left: 11px;
   }
 }
 
-/* Phones and tablets: one sticky row with the name and a Menu button. */
+@media (max-width: 1140px) and (min-width: 1041px) {
+  html .astor-global-header .astor-header-strap {
+    visibility: hidden;
+  }
+
+  html .astor-global-header .brand .word {
+    font-size: 20px;
+  }
+
+  html .astor-global-header .astor-utility-link {
+    padding: 0 6px;
+    letter-spacing: 0.05em;
+  }
+
+  html .astor-global-header .astor-utility-link:last-child {
+    margin-right: -6px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Phones and tablets: one line that stays at the top, with the name, Search,
+   the dark page and Menu. Menu opens the contents over the whole screen.
+   --------------------------------------------------------------------------- */
 
 @media (max-width: 1040px) {
   :root {
     --astor-header-height: 57px;
   }
 
-  .astor-global-header.site-header {
+  html .astor-global-header.site-header {
     position: sticky;
     top: 0;
+    border-bottom: 1px solid var(--h-ink);
   }
 
-  .astor-header-identity {
-    width: 100%;
-    min-height: 56px;
-    padding: 0 16px;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 8px;
-  }
-
-  .astor-header-strap {
+  html .astor-global-header.site-header::after {
     display: none;
   }
 
-  .astor-global-header.site-header .brand .word {
-    font-size: 14px;
+  html .astor-global-header .astor-header-identity {
+    min-height: 56px;
+    padding: 0 12px 0 16px;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    gap: 2px;
+  }
+
+  html .astor-global-header .astor-header-strap {
+    display: none;
+  }
+
+  html .astor-global-header .brand {
+    grid-column: 1;
+    gap: 9px;
+  }
+
+  html .astor-global-header .brand .word {
+    font-size: 16px;
     letter-spacing: 0.2em;
   }
 
-  .astor-global-header.site-header .brand .torch-mark {
-    width: 16px;
-    height: 36px;
-    flex-basis: 16px;
+  html .astor-global-header .brand .word:last-child {
+    margin-right: 0;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-toggle {
-    min-width: 72px;
-    min-height: 44px;
+  html .astor-global-header .brand .torch-mark {
+    width: 15px;
+    height: 34px;
+    flex-basis: 15px;
+  }
+
+  html .astor-global-header .astor-header-identity .astor-search-compact,
+  html .astor-global-header .astor-header-identity .astor-theme-toggle-compact {
+    width: 44px;
+    height: 44px;
     padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: transparent;
+    color: var(--h-ink);
+    text-decoration: none;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  html .astor-global-header.site-nav-ready .site-nav-toggle {
+    min-width: 76px;
+    min-height: 44px;
+    padding: 0 4px 0 8px;
     display: inline-flex;
     align-items: center;
     justify-content: flex-end;
     gap: 10px;
     border: 0;
     background: transparent;
-    color: var(--text, var(--astor-nav-ink));
-    font: 500 15px/1 var(--sans);
+    color: var(--h-ink);
+    font: 500 18px/1 var(--h-serif);
+    font-variant-caps: all-small-caps;
+    letter-spacing: 0.08em;
+    cursor: pointer;
     touch-action: manipulation;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark,
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::before,
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::after {
+  html .astor-global-header.site-nav-ready .site-nav-mark,
+  html .astor-global-header.site-nav-ready .site-nav-mark::before,
+  html .astor-global-header.site-nav-ready .site-nav-mark::after {
     width: 18px;
-    height: 1.5px;
+    height: 1.25px;
     display: block;
     background: currentColor;
     transition: top 0.18s ease, transform 0.18s ease;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark {
+  html .astor-global-header.site-nav-ready .site-nav-mark {
     position: relative;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::before,
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::after {
+  html .astor-global-header.site-nav-ready .site-nav-mark::before,
+  html .astor-global-header.site-nav-ready .site-nav-mark::after {
     content: "";
     position: absolute;
     left: 0;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::before {
+  html .astor-global-header.site-nav-ready .site-nav-mark::before {
     top: -6px;
   }
 
-  .astor-global-header.site-header.site-nav-ready .site-nav-mark::after {
+  html .astor-global-header.site-nav-ready .site-nav-mark::after {
     top: 6px;
   }
 
-  .astor-global-header.site-header.is-site-menu-open .site-nav-mark {
+  html .astor-global-header.is-site-menu-open .site-nav-mark {
     transform: rotate(45deg);
   }
 
-  .astor-global-header.site-header.is-site-menu-open .site-nav-mark::before,
-  .astor-global-header.site-header.is-site-menu-open .site-nav-mark::after {
+  html .astor-global-header.is-site-menu-open .site-nav-mark::before,
+  html .astor-global-header.is-site-menu-open .site-nav-mark::after {
     top: 0;
     transform: rotate(90deg);
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-primary-nav {
+  html .astor-global-header.site-header.site-nav-ready .astor-primary-nav.nav {
     position: fixed;
     z-index: 1190;
     top: var(--astor-header-height);
@@ -538,128 +656,193 @@ body.is-site-menu-open {
     left: 0;
     width: 100%;
     height: calc(100dvh - var(--astor-header-height));
-    min-height: 0;
-    margin: 0;
-    padding: 8px 20px calc(32px + env(safe-area-inset-bottom));
+    max-height: none;
+    padding: 8px 20px calc(36px + env(safe-area-inset-bottom));
     display: none;
-    grid-template-columns: 1fr;
-    align-content: start;
-    gap: 24px;
+    border: 0;
     overflow-y: auto;
     overscroll-behavior: contain;
-    border-top: 1px solid var(--line, var(--astor-nav-line));
-    background: var(--surface-paper, var(--astor-nav-paper));
+    background: var(--h-paper);
     -webkit-overflow-scrolling: touch;
   }
 
-  .astor-global-header.site-header.site-nav-ready.is-site-menu-open .astor-primary-nav {
-    display: grid;
+  html .astor-global-header.site-header.site-nav-ready.is-site-menu-open .astor-primary-nav.nav {
+    display: block;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-primary-links {
-    margin: 0;
-    display: grid;
-    grid-template-columns: 1fr;
+  html .astor-global-header.site-nav-ready .astor-primary-links {
+    display: block;
+    border-top: 0;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-primary-nav .nav-link,
-  .astor-global-header.site-header.site-nav-ready .astor-browse-menu > summary {
+  html .astor-global-header.site-nav-ready .astor-primary-nav .nav-link,
+  html .astor-global-header.site-nav-ready .astor-browse-menu > summary {
     width: 100%;
-    min-height: 56px;
-    padding: 8px 0;
+    min-height: 58px;
+    padding: 10px 0;
+    display: flex;
     justify-content: flex-start;
-    border-bottom: 1px solid var(--line, var(--astor-nav-line));
-    font: 400 23px/1.15 var(--serif);
+    border-bottom: 1px solid var(--h-rule);
+    font: 400 25px/1.15 var(--h-serif);
+    font-variant-caps: normal;
+    letter-spacing: 0;
     white-space: normal;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-primary-nav .nav-link::after,
-  .astor-global-header.site-header.site-nav-ready .astor-browse-menu > summary::before {
+  html .astor-global-header.site-nav-ready .astor-primary-nav .nav-link[aria-current]::after,
+  html .astor-global-header.site-nav-ready .astor-browse-menu.is-current-section > summary::before {
     display: none;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-primary-nav .nav-link[aria-current],
-  .astor-global-header.site-header.site-nav-ready .astor-browse-menu.is-current-section > summary {
-    color: var(--wine-text, var(--astor-nav-wine));
-  }
-
-  .astor-global-header.site-header.site-nav-ready .astor-browse-menu > summary::after {
+  html .astor-global-header.site-nav-ready .astor-browse-menu > summary::after {
+    width: 7px;
+    height: 7px;
     margin-left: auto;
+    margin-right: 6px;
+    flex-basis: 7px;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-browse-panel {
+  html .astor-global-header.site-nav-ready .astor-browse-panel {
     position: static;
     width: 100%;
-    padding: 8px 0 18px;
+    max-width: none;
+    padding: 6px 0 20px;
     grid-template-columns: 1fr 1fr;
-    gap: 0 20px;
+    gap: 0 24px;
     border: 0;
-    border-bottom: 1px solid var(--line, var(--astor-nav-line));
-    box-shadow: none;
+    border-bottom: 1px solid var(--h-rule);
     background: transparent;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-menu-col.is-continued {
-    padding-top: 0;
+  html .astor-global-header.site-nav-ready .astor-menu-col h2 {
+    margin-top: 12px;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-menu-col h2 {
-    margin-top: 10px;
+  html .astor-global-header.site-nav-ready .astor-menu-col a {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    font-size: 19px;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-menu-col a {
-    font-size: 17px;
-  }
-
-  .astor-global-header.site-header.site-nav-ready .astor-nav-utilities {
-    margin: 0;
+  html .astor-global-header.site-nav-ready .astor-nav-utilities {
+    position: static;
+    height: auto;
+    margin: 22px 0 0;
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 6px 22px;
+    gap: 4px 24px;
   }
 
-  .astor-global-header.site-header.site-nav-ready .astor-utility-link {
+  html .astor-global-header.site-nav-ready .astor-utility-link {
     min-height: 44px;
     padding: 0;
-    color: var(--text, var(--astor-nav-ink));
-    font-size: 16px;
+    color: var(--h-ink);
+    font-size: 19px;
   }
 
-  .astor-global-header.site-header:not(.site-nav-ready) .astor-primary-nav {
-    width: 100%;
-    padding: 0 8px;
-    display: block;
+  html .astor-global-header.site-nav-ready .astor-utility-link:last-child {
+    margin-right: 0;
+  }
+
+  /* Before the script has run, the contents simply scroll sideways. */
+  html .astor-global-header:not(.site-nav-ready) .astor-primary-links {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
     overflow-x: auto;
   }
 
-  .astor-global-header.site-header:not(.site-nav-ready) .astor-nav-utilities {
+  html .astor-global-header:not(.site-nav-ready) .astor-nav-utilities {
     display: none;
-  }
-
-  .astor-global-footer.site-footer {
-    padding: 44px 24px 48px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px 24px;
-  }
-
-  .astor-footer-signature {
-    grid-column: 1 / -1;
   }
 }
 
 @media (max-width: 520px) {
-  .astor-global-header.site-header.site-nav-ready .astor-browse-panel {
+  html .astor-global-header.site-nav-ready .astor-browse-panel {
     grid-template-columns: 1fr;
   }
+}
 
-  .astor-global-header.site-header.site-nav-ready .astor-menu-col.is-continued {
-    margin-top: -10px;
+/* On phones the name tightens to leave room for Search, the dark page and
+   Menu; on the narrowest, Menu shows its mark alone (the word stays for
+   screen readers). */
+@media (max-width: 480px) {
+  html .astor-global-header .astor-header-identity {
+    padding: 0 8px 0 14px;
   }
 
-  .astor-global-footer.site-footer {
-    padding: 40px 20px 44px;
+  html .astor-global-header .brand {
+    gap: 7px;
   }
+
+  html .astor-global-header .brand .word {
+    font-size: 14px;
+    letter-spacing: 0.16em;
+  }
+
+  html .astor-global-header .brand .torch-mark {
+    width: 13px;
+    height: 30px;
+    flex-basis: 13px;
+  }
+
+  html .astor-global-header .astor-header-identity .astor-search-compact,
+  html .astor-global-header .astor-header-identity .astor-theme-toggle-compact {
+    width: 40px;
+  }
+
+  html .astor-global-header.site-nav-ready .site-nav-toggle {
+    min-width: 68px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 374px) {
+  html .astor-global-header .astor-header-identity {
+    padding-left: 10px;
+  }
+
+  html .astor-global-header .brand .word {
+    font-size: 13px;
+    letter-spacing: 0.13em;
+  }
+}
+
+@media (max-width: 359px) {
+  html .astor-global-header.site-nav-ready .site-nav-toggle {
+    min-width: 44px;
+    justify-content: center;
+  }
+
+  html .astor-global-header.site-nav-ready .site-nav-toggle > span:first-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+.astor-search-icon {
+  position: relative;
+  width: 15px;
+  height: 15px;
+  display: block;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+.astor-search-icon::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  bottom: -3px;
+  width: 7px;
+  height: 1.5px;
+  background: currentColor;
+  transform: rotate(45deg);
+  transform-origin: right center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -673,8 +856,148 @@ body.is-site-menu-open {
   }
 }
 
-/* The site-wide search palette lives here rather than in astor-study.css so
-   that every page can open it without loading the study stylesheet. */
+/* ---------------------------------------------------------------------------
+   The colophon. The foot of every page is set like the last page of a book:
+   the house device, a line about the house, the contents in three short
+   columns, and the imprint.
+   --------------------------------------------------------------------------- */
+
+html .astor-global-footer.site-footer {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 72px var(--h-gutter) 56px;
+  display: block;
+  border: 0;
+  border-top: 1px solid var(--h-ink);
+  background: var(--h-paper-sunk);
+  color: var(--h-ink);
+  font-family: var(--h-serif);
+  text-align: center;
+}
+
+html .astor-global-footer .astor-colophon-head {
+  margin: 0 auto;
+}
+
+html .astor-global-footer .footer-brand {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+html .astor-global-footer .astor-device {
+  width: 86px;
+  height: 128px;
+  display: block;
+  background: currentColor;
+  -webkit-mask: url("/assets/astor-device.png") center / contain no-repeat;
+  mask: url("/assets/astor-device.png") center / contain no-repeat;
+}
+
+html .astor-global-footer .astor-colophon-line {
+  max-width: 30em;
+  margin: 22px auto 0;
+  color: var(--h-ink-soft);
+  font: italic 400 19px/1.45 var(--h-serif);
+}
+
+html .astor-global-footer .astor-footer-groups {
+  max-width: 880px;
+  margin: 48px auto 0;
+  padding-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 40px;
+  border-top: 1px solid var(--h-rule);
+  text-align: left;
+}
+
+html .astor-global-footer .astor-footer-group {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+html .astor-global-footer .astor-footer-group h2 {
+  margin: 0 0 10px;
+  color: var(--h-ink-muted);
+  font: italic 400 19px/1.3 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+html .astor-global-footer .astor-footer-group a {
+  padding: 4px 0;
+  color: var(--h-ink);
+  font: 400 18px/1.35 var(--h-serif);
+  text-decoration: none;
+}
+
+html .astor-global-footer a:hover,
+html .astor-global-footer a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+html .astor-global-footer a:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 2px;
+}
+
+html .astor-global-footer .astor-colophon-imprint {
+  max-width: 880px;
+  margin: 44px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--h-rule);
+  color: var(--h-ink-muted);
+  font: 400 16px/1.6 var(--h-serif);
+}
+
+html .astor-global-footer .astor-colophon-imprint a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--h-rule-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 720px) {
+  html .astor-global-footer.site-footer {
+    padding: 56px 20px 44px;
+  }
+
+  html .astor-global-footer .astor-footer-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 24px;
+  }
+
+  html .astor-global-footer .astor-footer-group a {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media (max-width: 420px) {
+  html .astor-global-footer .astor-footer-groups {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  html .astor-global-footer.site-footer {
+    display: none !important;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   The search box opens over any page, so it lives here rather than in a page
+   stylesheet. A sheet of paper with a ruled field, results listed beneath.
+   --------------------------------------------------------------------------- */
 
 .astor-palette {
   position: fixed;
@@ -685,212 +1008,163 @@ body.is-site-menu-open {
   height: 100%;
   max-height: none;
   margin: 0;
+  padding: 10vh 16px 16px;
   border: 0;
   box-sizing: border-box;
-  color: var(--astor-nav-ink);
   display: grid;
   align-items: start;
   justify-items: center;
-  padding: 10vh 16px 16px;
-  background: rgba(16, 38, 59, .42);
+  background: rgba(31, 27, 24, 0.5);
+  color: var(--h-ink);
 }
 
 .astor-palette:not([open]) { display: none; }
 .astor-palette::backdrop { background: transparent; }
 body:has(.astor-palette[open]) { overflow: hidden; }
-.astor-palette-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 20px 0; font: 700 16px/1.4 var(--astor-nav-serif); }
-.astor-palette-close { min-height: 44px; padding: 8px 12px; border: 0; background: transparent; color: var(--wine-text,var(--astor-nav-wine)); cursor: pointer; font: 700 13px var(--astor-nav-sans); }
-.astor-palette-close:focus-visible { outline: 2px solid var(--wine-text,var(--astor-nav-wine)); }
+
+.astor-palette-heading {
+  padding: 14px 22px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font: italic 400 18px/1.4 var(--h-serif);
+  letter-spacing: 0;
+  color: var(--h-ink-muted);
+}
+
+.astor-palette-heading strong { font-weight: 400; }
+
+/* The clear button in a search field. Chromium drew its own, a bright blue
+   cross foreign to the page; it is now a cross in the muted ink, burgundy
+   when pointed at, wherever a search field has one. */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-left: 10px;
+  background-color: var(--h-ink-muted, #6b625c);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 4l10 10M14 4L4 14' stroke='black' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M4 4l10 10M14 4L4 14' stroke='black' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  cursor: pointer;
+}
+
+input[type="search"]::-webkit-search-cancel-button:hover { background-color: var(--h-rubric, #6e1f2b); }
+
+.astor-palette-close {
+  min-height: 44px;
+  padding: 8px 0 8px 12px;
+  border: 0;
+  background: transparent;
+  color: var(--h-rubric);
+  cursor: pointer;
+  font: 400 17px var(--h-serif);
+  letter-spacing: 0;
+}
+
+.astor-palette-close:focus-visible { outline: 2px solid var(--h-rubric); }
 
 .astor-palette-box {
-  width: min(680px, 100%);
-  background: var(--surface,var(--astor-nav-paper));
-  border: 1px solid var(--astor-nav-line);
-  box-shadow: 0 24px 60px rgba(16, 38, 59, .3);
+  width: min(700px, 100%);
   max-height: 80dvh;
   min-height: 0;
-  overflow: hidden;
-  border-radius: 8px;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: var(--h-paper);
+  box-shadow: none;
 }
 
 .astor-palette input {
-  border: 0;
-  border-bottom: 1px solid var(--astor-nav-line);
-  background: transparent;
-  font-family: var(--astor-nav-sans);
-  font-size: 18px;
-  padding: 18px 20px;
-  color: var(--astor-nav-ink);
   width: 100%;
-  box-sizing: border-box;
+  padding: 14px 22px 16px;
   flex-shrink: 0;
+  box-sizing: border-box;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif);
 }
 
-.astor-palette input:focus { outline: none; box-shadow: inset 0 -3px 0 var(--astor-nav-wine); }
+.astor-palette input::placeholder { color: var(--h-ink-faint); font-style: italic; }
+.astor-palette input:focus { outline: none; border-bottom-color: var(--h-rubric); box-shadow: inset 0 -1px 0 var(--h-rubric); }
 
 .astor-palette-results { overflow: auto; margin: 0; padding: 6px 0; list-style: none; }
 
 .astor-palette-results li a {
+  padding: 10px 22px;
   display: grid;
-  grid-template-columns: 104px minmax(0, 1fr) auto;
-  gap: 12px;
+  grid-template-columns: 116px minmax(0, 1fr) auto;
+  gap: 14px;
   align-items: baseline;
-  padding: 10px 20px;
-  text-decoration: none;
   color: inherit;
-  font-family: var(--astor-nav-sans);
+  font-family: var(--h-serif);
+  text-decoration: none;
 }
 
 .astor-palette-results li a:hover,
 .astor-palette-results li a:focus,
-.astor-palette-results li[aria-selected="true"] a { background: rgba(var(--wine-rgb,110,31,43),0.1); outline: none; }
+.astor-palette-results li[aria-selected="true"] a { background: var(--h-paper-sunk); outline: none; }
 
-.astor-palette-kind { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--wine-text,var(--astor-nav-wine)); }
-.astor-palette-title { font-size: 15px; line-height: 1.4; }
-.astor-palette-title small { display: block; color: var(--text-muted,#5a514c); font-size: 13px; }
-.astor-palette-hint { margin: 0; padding: 12px 20px; border-top: 1px solid var(--astor-nav-line); font-family: var(--astor-nav-sans); font-size: 12px; color: var(--text-muted,#5a514c); }
+.astor-palette-results li[aria-selected="true"] .astor-palette-title { color: var(--h-rubric); }
+
+.astor-palette-kind {
+  color: var(--h-ink-muted);
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.astor-palette-title { font-size: 19px; line-height: 1.35; }
+.astor-palette-title small { display: block; color: var(--h-ink-muted); font-size: 16px; font-style: italic; }
+
+.astor-palette-hint {
+  margin: 0;
+  padding: 12px 22px;
+  border-top: 1px solid var(--h-rule);
+  color: var(--h-ink-muted);
+  font: 400 16px/1.45 var(--h-serif);
+}
+
 .astor-palette-hint:has(.astor-palette-all) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
-.astor-palette-all { color: var(--wine-text,var(--astor-nav-wine)); font-size: 14px; font-weight: 600; text-underline-offset: 3px; }
+.astor-palette-all { color: var(--h-rubric); font-size: 17px; text-underline-offset: 0.2em; }
 .astor-palette-all[hidden] { display: none; }
-.astor-palette-hint.is-note { border-top: 0; padding: 8px 20px 4px; font-size: 13px; }
-/* What it takes to open a result: free on the web, a free account, a printed book. */
-.astor-palette-access { color: var(--text-muted,#5a514c); font-size: 12px; white-space: nowrap; }
+.astor-palette-hint.is-note { border-top: 0; padding: 8px 22px 4px; }
 
+/* What it takes to open a result: free on the web, a free account, a printed book. */
+.astor-palette-access { color: var(--h-ink-muted); font-size: 15px; font-style: italic; white-space: nowrap; }
 
 @media (max-width: 680px) {
   .astor-palette { padding: 4vh 8px 8px; }
-  .astor-palette-results li a { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .astor-palette-results li a { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .astor-palette-access { white-space: normal; }
 }
 
+/* On paper the masthead keeps the name and drops everything that needs a screen. */
 @media print {
-  .astor-palette { display: none !important; }
-  /* A fixed element prints on every page; the keyboard link has no use on paper. */
-  .skip-link { display: none !important; }
-}
-
-/* Small capitals are a house habit, but eight and nine pixels cannot be read
-   on a phone. Nothing a reader is meant to read goes below eleven there. */
-@media (max-width: 680px) {
-  .site-nav-toggle span,
-  .site-footer h2,
-  .home-kicker, .home-more, .home-support-button, .home-browse-cols h3,
-  .autumn-session span, .autumn-session b, .autumn-shelf small,
-  .book-breadcrumb a, .book-breadcrumb span,
-  .astor-page-credit b, p.year, .related-label,
-  .book-passage-grid a > span, .book-passage-resources > span,
-  .catalog-collection, .catalog-meta-mark, span.tag,
-  .hardback-format, .hardback-author, .hardbacks-page a.button,
-  .season-eyebrow, .season-tile-period,
-  .author-directory-count, .passage-card-form, .passage-source-line,
-  .passage-reading-page sup, .passage-reading-page small,
-  .shakespeare-collection-route > span, .shakespeare-reading-table article > p,
-  .context-image-copy small, .context-image-link span,
-  .passage-hub-principle > span, .passage-hub-nav > span, .passage-hub-nav small,
-  .passage-filter label, .passage-room-head span, .passage-card > small,
-  .passage-reading-hero aside > span, .passage-running-head span,
-  .passage-margin article > span, .passage-question > span,
-  .passage-classroom article > span, .passage-related-head > span,
-  .hardback-card-copy .button-row a.button, .home-text-link > span,
-  .astor-movement-grid article > span, .astor-context-grid article > span,
-  .astor-question-grid article > span,
-  .autumn-dates em, .home-book-list small,
-  .home-wrap a > span > small, .edition-format-label,
-  .explore-card .explore-kind, .editorial-principles article > span,
-  .edition-choice-grid a > span > b, .book-passage-grid a > b > span {
-    font-size: 11px !important;
-  }
-}
-
-/* Search beside the dark-mode button where the navigation bar is folded away,
-   so a phone reaches it in one tap from any page. It opens the same search
-   box as the Search link in the full bar, and is a link to the Search page
-   when scripts do not run. */
-.astor-search-compact {
-  display: none;
-}
-
-.astor-search-icon {
-  position: relative;
-  width: 16px;
-  height: 16px;
-  display: block;
-  border: 2px solid currentColor;
-  border-radius: 50%;
-}
-
-.astor-search-icon::after {
-  content: "";
-  position: absolute;
-  right: -6px;
-  bottom: -3px;
-  width: 7px;
-  height: 2px;
-  background: currentColor;
-  transform: rotate(45deg);
-  transform-origin: right center;
-}
-
-@media (max-width: 1040px) {
-  .astor-global-header.site-header .astor-header-identity .astor-search-compact {
-    width: 46px;
-    height: 46px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--text, var(--astor-nav-ink));
-    text-decoration: none;
-    touch-action: manipulation;
-  }
-
-  .astor-global-header.site-header .astor-header-identity {
-    grid-template-columns: minmax(0, 1fr) auto auto auto;
-  }
-}
-
-/* On a phone the wordmark, Search, Dark mode and Menu share one line; the
-   wordmark tightens a little so nothing overlaps, and on the narrowest
-   screens Menu shows its mark alone (the word stays for screen readers). */
-@media (max-width: 420px) {
-  .astor-global-header.site-header .astor-header-identity {
-    gap: 2px;
-  }
-
-  .astor-global-header.site-header .brand {
-    gap: 7px;
-  }
-
-  .astor-global-header.site-header .brand .word {
-    font-size: 12px;
-    letter-spacing: 0.14em;
-  }
-
-  .astor-global-header.site-header .astor-header-identity .astor-search-compact,
-  .astor-global-header.site-header .astor-header-identity .astor-theme-toggle-compact {
-    width: 42px;
-  }
-}
-
-@media (max-width: 359px) {
-  .astor-global-header.site-header.site-nav-ready .site-nav-toggle {
-    min-width: 44px;
-    justify-content: center;
-  }
-
-  .astor-global-header.site-header.site-nav-ready .site-nav-toggle > span:first-child {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-  }
-}
-
-@media print {
-  .astor-search-compact {
+  .astor-palette,
+  .skip-link,
+  .astor-search-compact,
+  .astor-theme-toggle-compact,
+  .site-nav-toggle,
+  .astor-header-strap,
+  .astor-global-header .astor-primary-nav {
     display: none !important;
+  }
+
+  html .astor-global-header.site-header {
+    position: static;
+    border-bottom: 1px solid #000;
+  }
+
+  html .astor-global-header.site-header::after {
+    display: none;
   }
 }

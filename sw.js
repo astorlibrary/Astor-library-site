@@ -20,7 +20,10 @@ const CORE = [
   '/offline/',
   '/assets/styles.css',
   '/assets/navigation.css',
+  '/assets/editorial.css',
+  '/assets/house.css',
   '/assets/theme.css',
+  '/assets/fonts/eb-garamond-latin.woff2',
   '/assets/astor-study.css',
   '/assets/revise-index.json'
 ].concat(MODULES);

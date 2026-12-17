@@ -12,8 +12,6 @@ require('./rebuild-concise-catalogue');
 require('./rebuild-october-catalogue').build();
 require('./rebuild-format-release');
 require('./rebuild-book-depth');
-require('./rebuild-resources');
-require('./rebuild-resource-additions');
 require('./rebuild-study-pages');
 require('./rebuild-generated-study-pages').build();
 require('./rebuild-study-index');
@@ -179,6 +177,17 @@ function studyMeta(book) {
   return '<p class="catalog-meta"><a href="/guides/' + escapeHtml(record.slug) + '/">Study guide</a></p>';
 }
 
+// The formats each book is sold in, for the list view: "Paperback · Hardback
+// · Kindle", in that order, then the Study Edition where there is one.
+const bookFormats = JSON.parse(fs.readFileSync(path.join(__dirname, 'book-formats.json'), 'utf8'));
+const FORMAT_ORDER = ['Paperback', 'Hardback', 'Kindle', 'Study edition'];
+function formatLine(book) {
+  const slug = book.href.split('/')[2];
+  const have = new Set((bookFormats[slug] || []).map(format => format.format));
+  const names = FORMAT_ORDER.filter(name => have.has(name)).map(name => name === 'Study edition' ? 'Study Edition' : name);
+  return names.length ? '<p class="catalog-formats">' + names.join(' · ') + '</p>' : '';
+}
+
 const filterButtons = ['All books', ...collections.map(([, label]) => label)]
   .map((label, index) => `<button type="button" class="catalog-filter${index === 0 ? ' is-active' : ''}" data-filter="${index === 0 ? 'all' : label}" aria-pressed="${index === 0 ? 'true' : 'false'}">${label}</button>`)
   .join('') +
@@ -187,37 +196,36 @@ const filterButtons = ['All books', ...collections.map(([, label]) => label)]
 const cards = sorted.map(book => `
       <article class="catalog-card" data-collection="${book.collection}" data-toolkit="${studyRecords.has(book.href) ? 'yes' : 'no'}" data-search="${escapeHtml([book.titleText, book.authorText, book.collection, ...book.subjects, textOnly(book.descriptionHtml)].join(' '))}">
         <a class="catalog-cover" href="${book.href}"><img src="${book.image}" alt="${escapeHtml(book.imageAlt)}" width="155" height="233" loading="lazy"></a>
-        <div class="catalog-card-copy"><p class="catalog-collection">${book.collection}</p><h2><a href="${book.href}">${book.titleHtml}</a></h2><p class="catalog-author">${book.authorHtml}</p>${studyMeta(book)}<p>${book.descriptionHtml}</p></div>
+        <div class="catalog-card-copy"><p class="catalog-collection">${book.collection}</p><h2><a href="${book.href}">${book.titleHtml}</a></h2><p class="catalog-author">${book.authorHtml}</p>${formatLine(book)}${studyMeta(book)}<p class="catalog-description">${book.descriptionHtml}</p></div>
       </article>`).join('');
 
 const html = `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All Books | Astor Library</title><meta name="description" content="Browse every Astor Library book across classical, Shakespearean, Renaissance, Restoration, Romantic, Victorian, American and modern literature."><link rel="stylesheet" href="/assets/styles.css"><script src="/assets/catalogue.js" defer></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>All Books | Astor Library</title><meta name="description" content="Browse every Astor Library book across classical, Shakespearean, Renaissance, Restoration, Romantic, Victorian, American and modern literature."><link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/catalogue.css"><script src="/assets/catalogue.js" defer></script></head>
 <body>
 <header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
   <nav class="nav" aria-label="Primary navigation">
-    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/subjects/">Subjects</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
+    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
     <details class="browse-menu"><summary>Browse collections</summary><div class="browse-panel">
       <a class="browse-card" href="/ancient-epic/" style="--browse-image:url('/Ancient%20and%20Epic.png')"><span>Ancient &amp; Epic</span></a><a class="browse-card" href="/renaissance-early-modern/" style="--browse-image:url('/Renaissance%20and%20Early%20Modern.png')"><span>Renaissance &amp; Early Modern</span></a><a class="browse-card" href="/shakespeare/" style="--browse-image:url('/Shakespeare.png')"><span>Shakespeare</span></a><a class="browse-card" href="/restoration-enlightenment/" style="--browse-image:url('/Restoration%20and%20Enlightenment.png')"><span>Restoration &amp; Enlightenment</span></a><a class="browse-card" href="/romantic-regency/" style="--browse-image:url('/Romantic%20and%20Regency.png')"><span>Romantic &amp; Regency</span></a><a class="browse-card" href="/victorian/" style="--browse-image:url('/Victorian.png')"><span>Victorian</span></a><a class="browse-card" href="/american/" style="--browse-image:url('/American%20Classics.png')"><span>American Classics</span></a><a class="browse-card" href="/modern/" style="--browse-image:url('/Modern%20Classics.png')"><span>Modern Classics</span></a><a class="browse-card" href="/study/" style="--browse-image:url('/Study%20Resources.png')"><span>Study Editions</span></a>
     </div></details>
-    <a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a>
+    <a class="nav-link" href="/study/">Study editions</a>
   </nav>
 </header>
 <main class="page-wrap catalog-page">
-  <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century. Search by title, author or subject, or choose a collection.</p></div></section>
-  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title, author or subject</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div></section>
-  <section class="catalog-grid" aria-label="Astor Library books">${cards}
+  <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century.</p></div></section>
+  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title or author</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
+  <section class="catalog-grid" data-view="covers" aria-label="Astor Library books">${cards}
   </section>
   <p id="catalog-empty" class="catalog-empty" hidden>No books match that search. Try a different title or author, or <a href="/explore/">search the whole catalogue</a>, which also covers guides, writers and subjects.</p>
 </main>
-<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and free literature resources.</p></div><div class="footer-links"><a href="/">Home</a><a href="/subjects/">Subjects</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a><a href="/resources/">Free resources</a></div></footer>
+<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/">Home</a><a href="/authors/">Writers</a><a href="/study/">Study editions</a></div></footer>
 </body></html>`;
 
 fs.writeFileSync(path.join(root, 'library/index.html'), html);
 
 console.log(`Rebuilt the library with ${sorted.length} books.`);
-require('./rebuild-subjects');
 require('./rebuild-discovery');
 require('./rebuild-passage-hub');
 

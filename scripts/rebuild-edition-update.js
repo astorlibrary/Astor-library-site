@@ -147,10 +147,10 @@ function header() {
   return `<header class="site-header">
   <a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt="Astor Library torch"><span class="word">LIBRARY</span></a>
   <nav class="nav" aria-label="Primary navigation">
-    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/subjects/">Subjects</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
+    <a class="nav-link" href="/">Home</a><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/passage-room/">Passages</a><a class="nav-link" href="/authors/">Writers</a><a class="nav-link" href="/library/">All books</a>
     <details class="browse-menu"><summary>Browse collections</summary><div class="browse-panel">
       <a class="browse-card" href="/ancient-epic/" style="--browse-image:url('/Ancient%20and%20Epic.png')"><span>Ancient &amp; Epic</span></a><a class="browse-card" href="/renaissance-early-modern/" style="--browse-image:url('/Renaissance%20and%20Early%20Modern.png')"><span>Renaissance &amp; Early Modern</span></a><a class="browse-card" href="/shakespeare/" style="--browse-image:url('/Shakespeare.png')"><span>Shakespeare</span></a><a class="browse-card" href="/restoration-enlightenment/" style="--browse-image:url('/Restoration%20and%20Enlightenment.png')"><span>Restoration &amp; Enlightenment</span></a><a class="browse-card" href="/romantic-regency/" style="--browse-image:url('/Romantic%20and%20Regency.png')"><span>Romantic &amp; Regency</span></a><a class="browse-card" href="/victorian/" style="--browse-image:url('/Victorian.png')"><span>Victorian</span></a><a class="browse-card" href="/american/" style="--browse-image:url('/American%20Classics.png')"><span>American Classics</span></a><a class="browse-card" href="/modern/" style="--browse-image:url('/Modern%20Classics.png')"><span>Modern Classics</span></a><a class="browse-card" href="/study/" style="--browse-image:url('/Study%20Resources.png')"><span>Study Editions</span></a>
-    </div></details><a class="nav-link" href="/study/">Study editions</a><a class="nav-link" href="/resources/">Free resources</a>
+    </div></details><a class="nav-link" href="/study/">Study editions</a>
   </nav>
 </header>`;
 }
@@ -229,7 +229,7 @@ function bookPage(book) {
 ${afterQuestions}
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="${escapeHtml(book.collectionHref)}">More in ${escapeHtml(book.collection)}</a>${book.range === 'apocrypha' ? '<a href="/shakespeare/apocrypha/">All eight Apocrypha volumes</a>' : ''}${book.range === 'expanded' ? '<a href="/shakespeare/expanded-scholarly-editions/">All Expanded Scholarly Editions</a>' : ''}<a href="/explore/">Search the library <span aria-hidden="true">&rarr;</span></a></nav>
 </main>
-<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and free literature resources.</p></div><div class="footer-links"><a href="${escapeHtml(book.collectionHref)}">${escapeHtml(book.collection)}</a><a href="/library/">All books</a><a href="/study/">Study editions</a><a href="/resources/">Free resources</a></div></footer>
+<footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="${escapeHtml(book.collectionHref)}">${escapeHtml(book.collection)}</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer>
 </body></html>`;
 }
 
@@ -335,7 +335,7 @@ function collectionPage(range) {
   <section class="section-title" id="complete-range"><p class="kicker">Complete collection</p><h2>${apocrypha ? 'Eight volumes in numerical order.' : 'Five scholarly editions.'}</h2><p>${apocrypha ? 'Every volume has its own book page and remains searchable in the complete Astor catalogue.' : 'Use the standard-edition links to compare the two levels of reading support.'}</p></section>
   <section class="specialist-volume-grid">${rangeBooks.map(specialistCard).join('\n')}</section>
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="/shakespeare/">Standard Shakespeare editions</a><a href="/library/">All books</a><a href="/explore/">Search Astor Library <span aria-hidden="true">&rarr;</span></a></nav></main>
-  <footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and free literature resources.</p></div><div class="footer-links"><a href="/shakespeare/">Shakespeare</a><a href="/library/">All books</a><a href="/study/">Study editions</a><a href="/resources/">Free resources</a></div></footer></body></html>`;
+  <footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/shakespeare/">Shakespeare</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer></body></html>`;
 }
 
 function addChoiceToStandard(book) {

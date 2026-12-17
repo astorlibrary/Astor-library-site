@@ -126,9 +126,9 @@ function passageRoutes(html, context) {
       items.push(item(studyHref, 'Study Edition', 'Printed for students: the complete text with closer analysis, key quotations and context.'));
     }
 
-    // Other pages the reading pointed to: a subject, a writer, a collection,
-    // another close reading not already next door.
-    const kinds = [discovery.subjects, discovery.authors, discovery.collections, discovery.passages];
+    // Other pages the reading pointed to: a writer, a collection, another
+    // close reading not already next door.
+    const kinds = [discovery.authors, discovery.collections, discovery.passages];
     for (const link of links) {
       if (link.href === bookHref || link.href === studyHref || /^\/(?:books|study|resources)\//.test(link.href)) continue;
       if (/^\/passage-room\/./.test(link.href) && endNav.includes('href="' + link.href + '"')) continue;

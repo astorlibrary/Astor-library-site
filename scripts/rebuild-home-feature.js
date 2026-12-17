@@ -170,12 +170,15 @@ function feature(slug) {
     ? '<a class="home-feature-book" href="' + escapeHtml(bookHref) + '"><img src="' + escapeHtml(cover) + '" alt="' + escapeHtml(bookTitle) + ', Astor Library edition" width="120" height="180" loading="lazy" decoding="async"></a>'
     : '';
 
+  // Set as a page of an annotated edition: a running head, then the heading
+  // and its ways on, the passage, and its notes in the outer margin.
   return '<section class="home-feature" data-home-feature="' + escapeHtml(slug) + '" aria-labelledby="home-feature-title">' +
-    '<div class="home-wrap home-feature-grid">' +
+    '<div class="home-wrap">' +
+    '<p class="home-feature-running"><span class="home-feature-kicker">A close reading for the week</span>' +
+    (where ? '<span class="home-feature-where">' + escapeHtml(where) + '</span>' : '') + '</p>' +
+    '<div class="home-feature-grid">' +
     '<header class="home-feature-head">' +
-    '<p class="home-feature-kicker">A close reading for the week</p>' +
     '<h2 id="home-feature-title"><a href="' + href + '">' + title + '</a></h2>' +
-    (where ? '<p class="home-feature-where">' + escapeHtml(where) + '</p>' : '') +
     (deck ? '<p class="home-feature-deck">' + deck + '</p>' : '') +
     '</header>' +
     '<div class="home-feature-page">' +
@@ -187,7 +190,7 @@ function feature(slug) {
     '<p class="home-feature-actions"><a class="home-button" href="' + href + '">Read all ' + (words[total] || total) + ' notes</a></p>' +
     (routes.length ? '<div class="home-feature-book-row">' + coverLink + '<p class="home-feature-routes">' + routes.join('') + '</p></div>' : '') +
     '</div>' +
-    '</div></section>';
+    '</div></div></section>';
 }
 
 function slugsInPlan() {

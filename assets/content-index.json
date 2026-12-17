@@ -2,13 +2,11 @@
   "counts": {
     "books": 161,
     "authors": 107,
-    "subjects": 12,
-    "resources": 86,
     "studyEditions": 41,
     "collections": 12,
     "passages": 90,
     "seasons": 9,
-    "entries": 518
+    "entries": 420
   },
   "books": [
     {
@@ -39,16 +37,13 @@
       "authorHref": "/authors/mark-twain/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         },
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         },
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         }
       ]
     },
@@ -66,8 +61,7 @@
       "authorHref": "/authors/henrik-ibsen/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -85,8 +79,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -132,8 +125,7 @@
       "authorHref": "/authors/#james-orchard-halliwell-douglas-jerrold-and-others",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -151,8 +143,7 @@
       "authorHref": "/authors/#astor-library",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -184,16 +175,13 @@
       "authorHref": "/authors/mark-twain/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         },
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         },
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -211,8 +199,7 @@
       "authorHref": "/authors/#lewis-carroll",
       "subjects": [
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -230,8 +217,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -249,8 +235,7 @@
       "authorHref": "/authors/#all-writers",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -268,8 +253,7 @@
       "authorHref": "/authors/#all-writers",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -287,8 +271,7 @@
       "authorHref": "/authors/george-orwell/",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -306,8 +289,7 @@
       "authorHref": "/authors/l-m-montgomery/",
       "subjects": [
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -325,8 +307,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -358,8 +339,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -405,12 +385,10 @@
       "authorHref": "/authors/william-hope-hodgson/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         }
       ]
     },
@@ -456,8 +434,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -489,8 +466,7 @@
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -508,8 +484,7 @@
       "authorHref": "/authors/christopher-marlowe/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -527,16 +502,13 @@
       "authorHref": "/authors/bram-stoker/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -582,16 +554,13 @@
       "authorHref": "/authors/edgar-allan-poe/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -637,8 +606,7 @@
       "authorHref": "/authors/mary-shelley/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -656,12 +624,10 @@
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         },
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -679,8 +645,7 @@
       "authorHref": "/authors/#jonathan-swift",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -698,8 +663,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -745,8 +709,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -764,8 +727,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -797,8 +759,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -816,8 +777,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -835,8 +795,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -854,8 +813,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -887,8 +845,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -934,12 +891,10 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         },
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -957,8 +912,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -976,12 +930,10 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         },
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -1027,8 +979,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -1060,8 +1011,7 @@
       "authorHref": "/authors/m-r-james/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -1079,12 +1029,10 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         },
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -1116,8 +1064,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -1149,12 +1096,10 @@
       "authorHref": "/authors/herman-melville/",
       "subjects": [
         {
-          "title": "Epic poetry",
-          "href": "/subjects/epic-poetry/"
+          "title": "Epic poetry"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -1186,8 +1131,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -1205,12 +1149,10 @@
       "authorHref": "/authors/frederick-douglass/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         },
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         }
       ]
     },
@@ -1242,8 +1184,7 @@
       "authorHref": "/authors/#aphra-behn",
       "subjects": [
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         }
       ]
     },
@@ -1261,8 +1202,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -1294,8 +1234,7 @@
       "authorHref": "/authors/#samuel-richardson",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -1313,8 +1252,7 @@
       "authorHref": "/authors/john-milton/",
       "subjects": [
         {
-          "title": "Epic poetry",
-          "href": "/subjects/epic-poetry/"
+          "title": "Epic poetry"
         }
       ]
     },
@@ -1332,8 +1270,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -1379,8 +1316,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -1398,8 +1334,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "History plays",
-          "href": "/subjects/history-plays/"
+          "title": "History plays"
         }
       ]
     },
@@ -1431,8 +1366,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -1478,8 +1412,7 @@
       "authorHref": "/authors/samuel-taylor-coleridge/",
       "subjects": [
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -1525,16 +1458,13 @@
       "authorHref": "/authors/t-e-lawrence/",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -1580,12 +1510,10 @@
       "authorHref": "/authors/#all-writers",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -1617,12 +1545,10 @@
       "authorHref": "/authors/robert-louis-stevenson/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         }
       ]
     },
@@ -1654,8 +1580,7 @@
       "authorHref": "/authors/arthur-conan-doyle/",
       "subjects": [
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         }
       ]
     },
@@ -1673,12 +1598,10 @@
       "authorHref": "/authors/mark-twain/",
       "subjects": [
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         },
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -1696,8 +1619,7 @@
       "authorHref": "/authors/#virgil",
       "subjects": [
         {
-          "title": "Epic poetry",
-          "href": "/subjects/epic-poetry/"
+          "title": "Epic poetry"
         }
       ]
     },
@@ -1715,8 +1637,7 @@
       "authorHref": "/authors/kate-chopin/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -1734,12 +1655,10 @@
       "authorHref": "/authors/l-m-montgomery/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -1771,8 +1690,7 @@
       "authorHref": "/authors/jack-london/",
       "subjects": [
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -1790,12 +1708,10 @@
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         },
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -1813,8 +1729,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -1832,8 +1747,7 @@
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -1865,12 +1779,10 @@
       "authorHref": "/authors/#all-writers",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -1902,8 +1814,7 @@
       "authorHref": "/authors/john-webster/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -1935,8 +1846,7 @@
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
-          "title": "Seasonal writing and customs",
-          "href": "/subjects/seasonal-writing/"
+          "title": "Seasonal writing and customs"
         }
       ]
     },
@@ -1968,12 +1878,10 @@
       "authorHref": "/authors/william-hope-hodgson/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -1991,8 +1899,7 @@
       "authorHref": "/authors/#homer",
       "subjects": [
         {
-          "title": "Epic poetry",
-          "href": "/subjects/epic-poetry/"
+          "title": "Epic poetry"
         }
       ]
     },
@@ -2010,8 +1917,7 @@
       "authorHref": "/authors/oscar-wilde/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2043,8 +1949,7 @@
       "authorHref": "/authors/#g-k-chesterton",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -2062,8 +1967,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2081,8 +1985,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2114,8 +2017,7 @@
       "authorHref": "/authors/wilkie-collins/",
       "subjects": [
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         }
       ]
     },
@@ -2133,12 +2035,10 @@
       "authorHref": "/authors/#homer",
       "subjects": [
         {
-          "title": "Epic poetry",
-          "href": "/subjects/epic-poetry/"
+          "title": "Epic poetry"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2156,8 +2056,7 @@
       "authorHref": "/authors/stephen-crane/",
       "subjects": [
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2189,8 +2088,7 @@
       "authorHref": "/authors/oscar-wilde/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -2208,8 +2106,7 @@
       "authorHref": "/authors/#niccolo-machiavelli",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -2241,8 +2138,7 @@
       "authorHref": "/authors/e-nesbit/",
       "subjects": [
         {
-          "title": "Childhood and education",
-          "href": "/subjects/childhood-and-education/"
+          "title": "Childhood and education"
         }
       ]
     },
@@ -2274,8 +2170,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -2307,8 +2202,7 @@
       "authorHref": "/authors/stephen-crane/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -2326,12 +2220,10 @@
       "authorHref": "/authors/samuel-taylor-coleridge/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2349,8 +2241,7 @@
       "authorHref": "/authors/nathaniel-hawthorne/",
       "subjects": [
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -2368,8 +2259,7 @@
       "authorHref": "/authors/arthur-conan-doyle/",
       "subjects": [
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         }
       ]
     },
@@ -2401,8 +2291,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2420,8 +2309,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2453,16 +2341,13 @@
       "authorHref": "/authors/mark-twain/",
       "subjects": [
         {
-          "title": "Detective fiction",
-          "href": "/subjects/detective-fiction/"
+          "title": "Detective fiction"
         },
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         },
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         }
       ]
     },
@@ -2480,12 +2365,10 @@
       "authorHref": "/authors/henry-james/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     },
@@ -2503,8 +2386,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2522,8 +2404,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2541,8 +2422,7 @@
       "authorHref": "/authors/h-g-wells/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -2560,12 +2440,10 @@
       "authorHref": "/authors/algernon-blackwood/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2583,12 +2461,10 @@
       "authorHref": "/authors/algernon-blackwood/",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2620,8 +2496,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2653,8 +2528,7 @@
       "authorHref": "/authors/#charlotte-perkins-gilman",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -2686,12 +2560,10 @@
       "authorHref": "/authors/jerome-k-jerome/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         },
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2709,8 +2581,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -2728,8 +2599,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -2761,8 +2631,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Tragedy",
-          "href": "/subjects/tragedy/"
+          "title": "Tragedy"
         }
       ]
     },
@@ -2780,8 +2649,7 @@
       "authorHref": "/shakespeare/",
       "subjects": [
         {
-          "title": "Comedy and comic form",
-          "href": "/subjects/comedy/"
+          "title": "Comedy and comic form"
         }
       ]
     },
@@ -2799,8 +2667,7 @@
       "authorHref": "/authors/harriet-beecher-stowe/",
       "subjects": [
         {
-          "title": "Slavery, freedom and abolition",
-          "href": "/subjects/slavery-freedom-abolition/"
+          "title": "Slavery, freedom and abolition"
         }
       ]
     },
@@ -2818,8 +2685,7 @@
       "authorHref": "/authors/#thomas-more",
       "subjects": [
         {
-          "title": "Satire and political writing",
-          "href": "/subjects/satire-political-writing/"
+          "title": "Satire and political writing"
         }
       ]
     },
@@ -2851,8 +2717,7 @@
       "authorHref": "/authors/#all-writers",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         }
       ]
     },
@@ -2870,8 +2735,7 @@
       "authorHref": "/authors/jack-london/",
       "subjects": [
         {
-          "title": "Travel and landscape",
-          "href": "/subjects/travel-and-landscape/"
+          "title": "Travel and landscape"
         }
       ]
     },
@@ -2903,12 +2767,10 @@
       "authorHref": "/authors/#emily-bronte",
       "subjects": [
         {
-          "title": "Gothic literature",
-          "href": "/subjects/gothic-literature/"
+          "title": "Gothic literature"
         },
         {
-          "title": "Narration and testimony",
-          "href": "/subjects/narration-testimony/"
+          "title": "Narration and testimony"
         }
       ]
     }
@@ -5874,2181 +5736,6 @@
       "search": "William Wordsworth Lyrical Ballads Romantic & Regency"
     }
   ],
-  "subjects": [
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Gothic literature",
-      "description": "Eighteen books, from Shelley’s Frankenstein and Stoker’s Dracula to M. R. James and Algernon Blackwood, with a short history of the Gothic since The Castle of Otranto and the terms used to discuss it.",
-      "href": "/subjects/gothic-literature/",
-      "image": "/Frankenstein.png",
-      "imageAlt": "Gothic literature books in Astor Library",
-      "bookCount": 18,
-      "relatedBooks": [
-        "/books/frankenstein/",
-        "/books/sleepy-hollow-and-other-stories/",
-        "/books/wuthering-heights/",
-        "/books/victorian-ghost-stories/",
-        "/books/jekyll-and-hyde/",
-        "/books/dorian-gray/",
-        "/books/the-yellow-wallpaper-and-the-giant-wistaria/",
-        "/books/dracula/",
-        "/books/the-turn-of-the-screw/",
-        "/books/american-ghost-stories/",
-        "/books/carnacki-the-ghost-finder/",
-        "/books/m-r-james-collected-ghost-stories/",
-        "/books/edgar-allan-poe-selected-tales/",
-        "/books/the-house-on-the-borderland/",
-        "/books/the-wendigo/",
-        "/books/the-willows/",
-        "/books/the-rime-of-the-ancient-mariner/",
-        "/books/war-of-the-worlds/"
-      ],
-      "relatedResources": [
-        "/resources/frankenstein/study-guide/",
-        "/resources/dracula/complete-overview/",
-        "/resources/dracula/gender-roles/",
-        "/resources/dorian-gray/introduction/"
-      ],
-      "search": "Gothic literature Fear, knowledge and the hidden life Eighteen books, from Shelley’s Frankenstein and Stoker’s Dracula to M. R. James and Algernon Blackwood, with a short history of the Gothic since The Castle of Otranto and the terms used to discuss it. Gothic literature Gothic novel horror supernatural uncanny double monstrosity science modernity secrecy transgression vampire ghost castle Victorian ghost stories Sleepy Hollow Yellow Wallpaper Frankenstein Mary Shelley Sleepy Hollow and Other American Halloween Stories Washington Irving, Edgar Allan Poe and others Wuthering Heights Emily Brontë Victorian Ghost Stories Elizabeth Gaskell, Charles Dickens and others Jekyll and Hyde Robert Louis Stevenson The Picture of Dorian Gray Oscar Wilde The Yellow Wallpaper and the Giant Wistaria Charlotte Perkins Gilman Dracula Bram Stoker The Turn of the Screw Henry James American Ghost Stories F. Marion Crawford, Ambrose Bierce, Ellen Glasgow and others Carnacki, the Ghost-Finder William Hope Hodgson M. R. James: Collected Ghost Stories M. R. James Edgar Allan Poe: Selected Tales Edgar Allan Poe The House on the Borderland William Hope Hodgson The Wendigo Algernon Blackwood The Willows Algernon Blackwood The Rime of the Ancient Mariner Samuel Taylor Coleridge The War of the Worlds H. G. Wells The uncanny Something frightens us because it is strange and also uncomfortably familiar. The double A second figure carries the desires, guilt or violence that the first will not admit to. Frame narrative A story told inside another story, so that it reaches the reader through somebody else’s account. The sublime The awe, close to fear, that vast, dangerous or powerful things produce: mountains, storms, the sea."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Comedy and comic form",
-      "description": "Sixteen Shakespeare comedies and romances, from The Comedy of Errors to The Tempest, beside Wilde, Jerome, the Grossmiths, Twain and Montgomery.",
-      "href": "/subjects/comedy/",
-      "image": "/Comedy%20of%20Errors%20%28Main%20Page%29.png",
-      "imageAlt": "Comedy and comic form books in Astor Library",
-      "bookCount": 21,
-      "relatedBooks": [
-        "/books/comedy-of-errors/",
-        "/books/taming-of-the-shrew/",
-        "/books/the-two-gentlemen-of-verona/",
-        "/books/a-midsummer-nights-dream/",
-        "/books/loves-labours-lost/",
-        "/books/the-merchant-of-venice/",
-        "/books/much-ado-about-nothing/",
-        "/books/as-you-like-it/",
-        "/books/twelfth-night/",
-        "/books/merry-wives-of-windsor/",
-        "/books/measure-for-measure/",
-        "/books/alls-well-that-ends-well/",
-        "/books/pericles-prince-of-tyre/",
-        "/books/the-winters-tale/",
-        "/books/the-two-noble-kinsmen/",
-        "/books/the-tempest/",
-        "/books/the-importance-of-being-earnest/",
-        "/books/the-diary-of-a-nobody/",
-        "/books/three-men-in-a-boat/",
-        "/books/a-connecticut-yankee-in-king-arthurs-court/",
-        "/books/the-blue-castle/"
-      ],
-      "relatedResources": [
-        "/resources/midsummer-nights-dream/study-guide/",
-        "/resources/shakespeare/gender-power-omkara-maqbool/"
-      ],
-      "search": "Comedy and comic form Mistakes, performances and the difficult work of ending well Sixteen Shakespeare comedies and romances, from The Comedy of Errors to The Tempest, beside Wilde, Jerome, the Grossmiths, Twain and Montgomery. comedy comic form Shakespeare laughter farce festive comedy disguise mistaken identity recognition marriage courtship performance audience ending romance problem play The Comedy of Errors William Shakespeare The Taming of the Shrew William Shakespeare The Two Gentlemen of Verona William Shakespeare A Midsummer Night’s Dream William Shakespeare Love’s Labour’s Lost William Shakespeare The Merchant of Venice William Shakespeare Much Ado About Nothing William Shakespeare As You Like It William Shakespeare Twelfth Night William Shakespeare The Merry Wives of Windsor William Shakespeare Measure for Measure William Shakespeare All’s Well That Ends Well William Shakespeare Pericles, Prince of Tyre William Shakespeare The Winter’s Tale William Shakespeare The Two Noble Kinsmen William Shakespeare The Tempest William Shakespeare The Importance of Being Earnest Oscar Wilde The Diary of a Nobody George and Weedon Grossmith Three Men in a Boat Jerome K. Jerome A Connecticut Yankee in King Arthur’s Court Mark Twain The Blue Castle L. M. Montgomery Comic error A mistake about who someone is or what they mean, which the plot keeps going until it is cleared up. Disguise A character taking on another identity, so that some people in the story know more than others. Recognition The moment a character’s real identity or history becomes known, which lets the play move to its ending. Festive comedy Comedy in which the usual rules are relaxed for a holiday, a night or a stay in the forest, and then return, a little changed."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "History plays",
-      "description": "Shakespeare’s ten English history plays, from King John to Henry VIII, with Macbeth and King Lear for comparison, and how Holinshed and the order of writing shaped them.",
-      "href": "/subjects/history-plays/",
-      "image": "/King%20John%20Main%20Cover.jpg",
-      "imageAlt": "History plays books in Astor Library",
-      "bookCount": 12,
-      "relatedBooks": [
-        "/books/king-john/",
-        "/books/richard-ii/",
-        "/books/henry-iv-part-1/",
-        "/books/henry-iv-part-2/",
-        "/books/henry-v/",
-        "/books/henry-vi-part-1/",
-        "/books/henry-vi-part-2/",
-        "/books/henry-vi-part-3/",
-        "/books/richard-iii/",
-        "/books/henry-viii/",
-        "/books/macbeth/",
-        "/books/king-lear/"
-      ],
-      "relatedResources": [
-        "/resources/richard-ii/study-guide/",
-        "/resources/macbeth/quick-guide/",
-        "/resources/king-lear/summary-guide/"
-      ],
-      "search": "History plays Crowns, claims and the making of public memory Shakespeare’s ten English history plays, from King John to Henry VIII, with Macbeth and King Lear for comparison, and how Holinshed and the order of writing shaped them. Shakespeare history plays histories kingship succession crown monarchy nation civil war Wars of the Roses Richard II Henry IV Henry V Henry VI Richard III Henry VIII King John chronicle Holinshed tetralogy legitimacy deposition First Folio King John William Shakespeare Richard II William Shakespeare Henry IV, Part 1 William Shakespeare Henry IV, Part 2 William Shakespeare Henry V William Shakespeare Henry VI, Part 1 William Shakespeare and collaborators Henry VI, Part 2 William Shakespeare Henry VI, Part 3 William Shakespeare Richard III William Shakespeare Henry VIII William Shakespeare, probably with John Fletcher Macbeth William Shakespeare King Lear William Shakespeare Chronicle history A prose account of rulers and events in order of time. Shakespeare used the chronicles as sources, and they too are one writer’s version of the past. Tetralogy A sequence of four plays: Henry VI Parts 1–3 and Richard III form the earlier-written first tetralogy; Richard II, Henry IV Parts 1–2 and Henry V form the second. Succession The passing of the crown from one ruler to the next, and the rules, rival claims and public acceptance that decide who gets it. Deposition The removal of a reigning monarch. It raises the question of who has the right to judge a king."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Tragedy",
-      "description": "Fourteen tragedies, eleven of them Shakespeare’s, with Marlowe’s Doctor Faustus, Webster’s Duchess of Malfi and Ibsen’s A Doll’s House.",
-      "href": "/subjects/tragedy/",
-      "image": "/Doctor%20Faustus%20Cover.png",
-      "imageAlt": "Tragedy books in Astor Library",
-      "bookCount": 14,
-      "relatedBooks": [
-        "/books/doctor-faustus/",
-        "/books/romeo-and-juliet/",
-        "/books/hamlet/",
-        "/books/troilus-and-cressida/",
-        "/books/othello/",
-        "/books/king-lear/",
-        "/books/timon-of-athens/",
-        "/books/macbeth/",
-        "/books/antony-and-cleopatra/",
-        "/books/coriolanus/",
-        "/books/the-duchess-of-malfi/",
-        "/books/titus-andronicus/",
-        "/books/julius-caesar/",
-        "/books/a-dolls-house/"
-      ],
-      "relatedResources": [
-        "/resources/shakespeare/tragedies-overview/",
-        "/resources/macbeth/summary-analysis/",
-        "/resources/macbeth/quick-guide/",
-        "/resources/antony-and-cleopatra/themes-critical-contexts/",
-        "/resources/shakespeare/gender-power-omkara-maqbool/",
-        "/resources/king-lear/summary-guide/"
-      ],
-      "search": "Tragedy Choice, consequence and the watching audience Fourteen tragedies, eleven of them Shakespeare’s, with Marlowe’s Doctor Faustus, Webster’s Duchess of Malfi and Ibsen’s A Doll’s House. tragedy Shakespeare Marlowe Webster Doctor Faustus Duchess of Malfi tragic hero catastrophe revenge tragedy hamartia recognition reversal audience stage death choice consequence power family Doctor Faustus Christopher Marlowe Romeo and Juliet William Shakespeare Hamlet William Shakespeare Troilus and Cressida William Shakespeare Othello William Shakespeare King Lear William Shakespeare Timon of Athens William Shakespeare Macbeth William Shakespeare Antony and Cleopatra William Shakespeare Coriolanus William Shakespeare The Duchess of Malfi John Webster Titus Andronicus William Shakespeare Julius Caesar William Shakespeare A Doll’s House Henrik Ibsen Reversal A sudden change of fortune, usually from good to bad, brought about by an action or a discovery. Recognition A character comes to understand an identity, relationship or truth that changes the action. Dramatic irony The audience knows something a character on stage does not. Catastrophe The last part of a tragedy, in which the deaths or the ruin the play has been heading towards take place."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Detective fiction",
-      "description": "How detectives work and how their cases are written down, from Poe and The Moonstone to Sherlock Holmes, with Dracula and Jekyll and Hyde as investigations of another kind.",
-      "href": "/subjects/detective-fiction/",
-      "image": "/The%20Moonstone%20Main%20Cover.png",
-      "imageAlt": "Detective fiction books in Astor Library",
-      "bookCount": 8,
-      "relatedBooks": [
-        "/books/the-moonstone/",
-        "/books/sign-of-four/",
-        "/books/adventures-of-sherlock-holmes/",
-        "/books/jekyll-and-hyde/",
-        "/books/dracula/",
-        "/books/carnacki-the-ghost-finder/",
-        "/books/edgar-allan-poe-selected-tales/",
-        "/books/puddnhead-wilson/"
-      ],
-      "relatedResources": [
-        "/resources/dracula/complete-overview/"
-      ],
-      "search": "Detective fiction Clues, records and the authority to explain How detectives work and how their cases are written down, from Poe and The Moonstone to Sherlock Holmes, with Dracula and Jekyll and Hyde as investigations of another kind. detective fiction crime mystery Wilkie Collins Moonstone Sherlock Holmes Watson clue deduction evidence investigation case record police Victorian London locked room The Moonstone Wilkie Collins The Sign of Four Arthur Conan Doyle The Adventures of Sherlock Holmes Arthur Conan Doyle Jekyll and Hyde Robert Louis Stevenson Dracula Bram Stoker Carnacki, the Ghost-Finder William Hope Hodgson Edgar Allan Poe: Selected Tales Edgar Allan Poe The Tragedy of Pudd’nhead Wilson Mark Twain Clue An object or a remark that turns out to matter more than it first seemed to. Red herring A detail or a suspect that draws attention away from the real explanation. Fair play The principle that a reader should receive the evidence needed to understand the solution. Case narrative The written account of an investigation, as Watson’s are of Holmes’s cases."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Epic poetry",
-      "description": "The Iliad, the Odyssey, the Aeneid, Paradise Lost and Moby-Dick, with notes on oral tradition, translation and why epics come in books.",
-      "href": "/subjects/epic-poetry/",
-      "image": "/The%20Iliad.png",
-      "imageAlt": "Epic poetry books in Astor Library",
-      "bookCount": 5,
-      "relatedBooks": [
-        "/books/the-iliad/",
-        "/books/the-odyssey/",
-        "/books/the-aeneid/",
-        "/books/paradise-lost/",
-        "/books/moby-dick/"
-      ],
-      "relatedResources": [
-        "/resources/moby-dick/study-guide/"
-      ],
-      "search": "Epic poetry Journeys, foundations and inherited song The Iliad, the Odyssey, the Aeneid, Paradise Lost and Moby-Dick, with notes on oral tradition, translation and why epics come in books. epic poetry Homer Iliad Odyssey Virgil Aeneid Milton Paradise Lost oral tradition hero invocation muse in medias res simile blank verse fall rebellion war Achilles homecoming nostos empire translation journey The Iliad Homer, translated by Samuel Butler The Odyssey Homer, translated by Samuel Butler The Aeneid Virgil, translated by John Dryden Paradise Lost John Milton Moby-Dick Herman Melville Invocation An opening address to a muse or god, asking for the song and announcing its subject. In medias res Beginning in the middle of the action, with earlier events supplied later. Epic simile A long comparison that leaves the story for several lines, often to describe a scene from ordinary life. Nostos The Greek word for homecoming: the journey home, and the recovery of one’s household and place there."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Satire and political writing",
-      "description": "Ten books that argue about power, some by making it ridiculous: Machiavelli, More, Swift, Chesterton and Orwell among them.",
-      "href": "/subjects/satire-political-writing/",
-      "image": "/The%20Prince.png",
-      "imageAlt": "Satire and political writing books in Astor Library",
-      "bookCount": 10,
-      "relatedBooks": [
-        "/books/the-prince/",
-        "/books/utopia/",
-        "/books/gullivers-travels/",
-        "/books/the-man-who-was-thursday/",
-        "/books/animal-farm/",
-        "/books/a-connecticut-yankee-in-king-arthurs-court/",
-        "/books/puddnhead-wilson/",
-        "/books/julius-caesar/",
-        "/books/seven-pillars-of-wisdom/",
-        "/books/the-chimes/"
-      ],
-      "relatedResources": [
-        "/resources/shakespeare/tragedies-overview/"
-      ],
-      "search": "Satire and political writing Imagined worlds, ridicule and the language of power Ten books that argue about power, some by making it ridiculous: Machiavelli, More, Swift, Chesterton and Orwell among them. satire political writing allegory fable utopia dystopia irony parody Swift Orwell More Machiavelli Chesterton revolution power language propaganda The Prince Niccolò Machiavelli Utopia Thomas More Gulliver’s Travels Jonathan Swift The Man Who Was Thursday G. K. Chesterton Animal Farm George Orwell A Connecticut Yankee in King Arthur’s Court Mark Twain The Tragedy of Pudd’nhead Wilson Mark Twain Julius Caesar William Shakespeare Seven Pillars of Wisdom T. E. Lawrence The Chimes Charles Dickens Satire Writing that exposes vice, folly or abuse through irony, ridicule, distortion or imitation. Allegory A story in which the characters and events also stand for real people, events or ideas. Utopia An imagined society used to examine how real societies organise property, work, law and belief. Fable A short tale, often about animals, that shows how people behave."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Narration and testimony",
-      "description": "Fifteen books told in letters, diaries, memoirs, framed manuscripts and collected documents, and what each way of telling can and cannot prove.",
-      "href": "/subjects/narration-testimony/",
-      "image": "/Pamela.png",
-      "imageAlt": "Narration and testimony books in Astor Library",
-      "bookCount": 15,
-      "relatedBooks": [
-        "/books/pamela/",
-        "/books/narrative-of-the-life-of-frederick-douglass/",
-        "/books/wuthering-heights/",
-        "/books/the-scarlet-letter/",
-        "/books/great-expectations/",
-        "/books/adventures-of-huckleberry-finn/",
-        "/books/dracula/",
-        "/books/the-turn-of-the-screw/",
-        "/books/the-diary-of-a-nobody/",
-        "/books/seven-pillars-of-wisdom/",
-        "/books/the-house-on-the-borderland/",
-        "/books/edgar-allan-poe-selected-tales/",
-        "/books/the-awakening/",
-        "/books/the-rape-of-lucrece-and-venus-and-adonis/",
-        "/books/red-badge-of-courage/"
-      ],
-      "relatedResources": [
-        "/resources/pamela/psychological-analysis/",
-        "/resources/great-expectations/study-guide/",
-        "/resources/dracula/complete-overview/",
-        "/resources/modern/half-of-a-yellow-sun-diaspora/"
-      ],
-      "search": "Narration and testimony Who speaks, who listens and what a record can prove Fifteen books told in letters, diaries, memoirs, framed manuscripts and collected documents, and what each way of telling can and cannot prove. narration narrator testimony witness first person autobiography memoir frame narrative framed manuscript Custom House Scarlet Letter Hawthorne epistolary letters diary documents retrospective voice reliability evidence perspective archive Pamela; or, Virtue Rewarded Samuel Richardson Narrative of the Life of Frederick Douglass Frederick Douglass Wuthering Heights Emily Brontë The Scarlet Letter Nathaniel Hawthorne Great Expectations Charles Dickens Adventures of Huckleberry Finn Mark Twain Dracula Bram Stoker The Turn of the Screw Henry James The Diary of a Nobody George and Weedon Grossmith Seven Pillars of Wisdom T. E. Lawrence The House on the Borderland William Hope Hodgson Edgar Allan Poe: Selected Tales Edgar Allan Poe The Awakening Kate Chopin Venus and Adonis and The Rape of Lucrece William Shakespeare The Red Badge of Courage Stephen Crane First-person narration A speaker tells the account as “I”, limiting knowledge to what that voice experiences, remembers, learns or chooses to report. Frame narrative A story told inside another story, so that it reaches the reader through somebody else’s account. Epistolary form A narrative made wholly or partly from letters and other documents written by its characters. Retrospective narration A narrator tells of events that are already over, knowing things he or she did not know at the time."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Slavery, freedom and abolition",
-      "description": "Behn’s Oroonoko, Douglass’s Narrative, Uncle Tom’s Cabin and four novels by Mark Twain, with the laws and dates that frame them.",
-      "href": "/subjects/slavery-freedom-abolition/",
-      "image": "/Oroonoko%20Main%20Cover.png",
-      "imageAlt": "Slavery, freedom and abolition books in Astor Library",
-      "bookCount": 7,
-      "relatedBooks": [
-        "/books/oroonoko/",
-        "/books/narrative-of-the-life-of-frederick-douglass/",
-        "/books/uncle-toms-cabin/",
-        "/books/adventures-of-huckleberry-finn/",
-        "/books/a-connecticut-yankee-in-king-arthurs-court/",
-        "/books/puddnhead-wilson/",
-        "/books/the-adventures-of-tom-sawyer/"
-      ],
-      "relatedResources": [],
-      "search": "Slavery, freedom and abolition Law, testimony and the struggle to be recognised as a person Behn’s Oroonoko, Douglass’s Narrative, Uncle Tom’s Cabin and four novels by Mark Twain, with the laws and dates that frame them. slavery freedom abolition abolitionism Aphra Behn Oroonoko Surinam Frederick Douglass Harriet Beecher Stowe Mark Twain Uncle Tom Huckleberry Finn Fugitive Slave Act slave narrative testimony literacy family separation race law Atlantic America Oroonoko Aphra Behn Narrative of the Life of Frederick Douglass Frederick Douglass Uncle Tom’s Cabin Harriet Beecher Stowe Adventures of Huckleberry Finn Mark Twain A Connecticut Yankee in King Arthur’s Court Mark Twain The Tragedy of Pudd’nhead Wilson Mark Twain The Adventures of Tom Sawyer Mark Twain Abolitionism The organised movement to end slavery, pursued through Black activism, testimony, print, political action, resistance and allied work. Slave narrative The historical name for a first-person account of enslavement and freedom; the form joins autobiography to an argument against slavery. Fugitive Slave Act The 1850 federal law that strengthened the recovery of alleged freedom seekers and punished people who helped them. Sentimentalism A literary method that uses feeling, family bonds and scenes of suffering to direct moral judgement and public sympathy."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Childhood and education",
-      "description": "Six novels of childhood, from Alice and Tom Sawyer to Anne of Green Gables and The Railway Children, and how families, schools and the law shape them.",
-      "href": "/subjects/childhood-and-education/",
-      "image": "/Tom%20Sawyer%20Main%20Cover.png",
-      "imageAlt": "Childhood and education books in Astor Library",
-      "bookCount": 6,
-      "relatedBooks": [
-        "/books/the-adventures-of-tom-sawyer/",
-        "/books/the-railway-children/",
-        "/books/anne-of-green-gables/",
-        "/books/alices-adventures-in-wonderland/",
-        "/books/adventures-of-huckleberry-finn/",
-        "/books/great-expectations/"
-      ],
-      "relatedResources": [],
-      "search": "Childhood and education Families, schools and learning Six novels of childhood, from Alice and Tom Sawyer to Anne of Green Gables and The Railway Children, and how families, schools and the law shape them. childhood education school family children Tom Sawyer Railway Children Anne Green Gables Alice Huckleberry Finn Jane Eyre Great Expectations The Adventures of Tom Sawyer Mark Twain The Railway Children E. Nesbit Anne of Green Gables L. M. Montgomery Alice’s Adventures in Wonderland Lewis Carroll Adventures of Huckleberry Finn Mark Twain Great Expectations Charles Dickens Retrospective narration An account told after the events, often from a later stage of life. Guardian A person responsible for the care of a child; the legal and practical duties depend on the setting. Didactic writing Writing intended to teach or instruct, whether or not it takes the form of a school lesson. Coming-of-age narrative A narrative organised around changes in a young person’s knowledge, position or responsibilities."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Travel and landscape",
-      "description": "Journeys on the Thames and the Danube, in the Yukon, across Arabia and at sea, in memoir, fiction and poetry.",
-      "href": "/subjects/travel-and-landscape/",
-      "image": "/Three%20Men%20in%20a%20Boat%20Main%20Cover.png",
-      "imageAlt": "Travel and landscape books in Astor Library",
-      "bookCount": 12,
-      "relatedBooks": [
-        "/books/three-men-in-a-boat/",
-        "/books/seven-pillars-of-wisdom/",
-        "/books/the-open-boat-and-other-stories/",
-        "/books/the-willows/",
-        "/books/the-wendigo/",
-        "/books/white-fang/",
-        "/books/call-of-the-wild/",
-        "/books/the-blue-castle/",
-        "/books/selected-poems-of-samuel-taylor-coleridge/",
-        "/books/the-rime-of-the-ancient-mariner/",
-        "/books/moby-dick/",
-        "/books/the-odyssey/"
-      ],
-      "relatedResources": [],
-      "search": "Travel and landscape Routes, places and the conditions of a journey Journeys on the Thames and the Danube, in the Yukon, across Arabia and at sea, in memoir, fiction and poetry. travel landscape journey memoir poetry river sea voyage Thames Danube Yukon Klondike Lawrence Coleridge Blackwood London Crane Jerome Three Men in a Boat Jerome K. Jerome Seven Pillars of Wisdom T. E. Lawrence The Open Boat and Other Stories Stephen Crane The Willows Algernon Blackwood The Wendigo Algernon Blackwood White Fang Jack London The Call of the Wild Jack London The Blue Castle L. M. Montgomery Selected Poems of Samuel Taylor Coleridge Samuel Taylor Coleridge The Rime of the Ancient Mariner Samuel Taylor Coleridge Moby-Dick Herman Melville The Odyssey Homer, translated by Samuel Butler Itinerary The sequence of places and stages in a journey. Memoir A retrospective account of experiences or events in which the writer took part. Topography The physical features and arrangement of a place. Historical geography The study of places and landscapes in relation to earlier periods."
-    },
-    {
-      "type": "subject",
-      "typeLabel": "Subject guide",
-      "title": "Seasonal writing and customs",
-      "description": "Christmas, Halloween and Bonfire Night: Dickens’s Christmas books, American Christmas and Halloween stories, and the histories of the customs.",
-      "href": "/subjects/seasonal-writing/",
-      "image": "/American%20Christmas%20Stories%20Main%20Cover.png",
-      "imageAlt": "Seasonal writing and customs books in Astor Library",
-      "bookCount": 8,
-      "relatedBooks": [
-        "/books/american-christmas-stories/",
-        "/books/cricket-on-the-hearth/",
-        "/books/the-chimes/",
-        "/books/the-haunted-man-and-the-ghosts-bargain/",
-        "/books/dickens-at-christmas/",
-        "/books/sleepy-hollow-and-other-stories/",
-        "/books/a-victorian-christmas/",
-        "/books/a-victorian-bonfire-night/"
-      ],
-      "relatedResources": [],
-      "search": "Seasonal writing and customs Christmas, Halloween and the Fifth of November Christmas, Halloween and Bonfire Night: Dickens’s Christmas books, American Christmas and Halloween stories, and the histories of the customs. Christmas Halloween Bonfire Night seasonal writing customs anthology Dickens American Victorian ghost stories holiday publishing American Christmas Stories Various authors The Cricket on the Hearth Charles Dickens The Chimes Charles Dickens The Haunted Man and the Ghost’s Bargain Charles Dickens Dickens at Christmas Charles Dickens Sleepy Hollow and Other American Halloween Stories Washington Irving, Edgar Allan Poe and others A Victorian Christmas Astor Library A Victorian Bonfire Night James Orchard Halliwell, Douglas Jerrold and others Anthology A selected collection of separately composed works, sometimes accompanied by new editorial material. Annual A publication issued for a particular year, often prepared and sold before that year began. Primary text A work or document reproduced as material for reading and historical study. Anachronism A detail assigned to a period in which it did not belong."
-    }
-  ],
-  "resources": [
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Iliad in Samuel Butler’s Prose",
-      "description": "Butler’s base text, his plain English, his Roman names, and what the poem leaves out. Thirteen slides.",
-      "tags": [
-        "The Iliad in Samuel Butler’s Prose",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Notice the names",
-        "Locate the poem’s boundaries",
-        "Follow the text’s survival"
-      ],
-      "href": "/resources/ancient-epic/iliad-samuel-butler/",
-      "externalUrl": "/presentations/?presentation=iliad-samuel-butler",
-      "image": "/iliad-samuel-butler-cover.png",
-      "imageAlt": "The Iliad in Samuel Butler’s Prose cover",
-      "relatedBooks": [
-        "/books/the-iliad/"
-      ],
-      "search": "The Iliad in Samuel Butler’s Prose Butler’s base text, his plain English, his Roman names, and what the poem leaves out. Thirteen slides. The Iliad in Samuel Butler’s Prose Text and publication Reading the text and its history. Notice the names Locate the poem’s boundaries Follow the text’s survival"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Troy and the Homeric World",
-      "description": "The mound at Hisarlik, its excavators, the layers linked with Homer’s city, the Hittite records and the oral poetry behind the epics. Nine slides.",
-      "tags": [
-        "Homer",
-        "Archaeology",
-        "Reading the text and its history.",
-        "Which Troy?",
-        "Compare the names",
-        "Listen for the formulas"
-      ],
-      "href": "/resources/ancient-epic/troy-homeric-world/",
-      "externalUrl": "/presentations/?presentation=troy-homeric-world",
-      "image": "/troy-homeric-world-cover.png",
-      "imageAlt": "Troy and the Homeric World cover",
-      "relatedBooks": [
-        "/books/the-iliad/",
-        "/books/the-odyssey/"
-      ],
-      "search": "Troy and the Homeric World The mound at Hisarlik, its excavators, the layers linked with Homer’s city, the Hittite records and the oral poetry behind the epics. Nine slides. Homer Archaeology Reading the text and its history. Which Troy? Compare the names Listen for the formulas"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Epic Tradition: Homer to Milton",
-      "description": "What makes a poem an epic: the conventions, the metres and the major epics in order from Gilgamesh to Paradise Lost, with a note on mock-epic. Eleven slides.",
-      "tags": [
-        "Epic",
-        "Genre",
-        "Reading the text and its history.",
-        "Find the conventions",
-        "Compare the English Homers",
-        "Read the mock-epic"
-      ],
-      "href": "/resources/ancient-epic/epic-tradition-homer-milton/",
-      "externalUrl": "/presentations/?presentation=epic-tradition-homer-milton",
-      "image": "/epic-tradition-homer-milton-cover.png",
-      "imageAlt": "The Epic Tradition: Homer to Milton cover",
-      "relatedBooks": [
-        "/books/the-iliad/",
-        "/books/the-odyssey/",
-        "/books/the-aeneid/",
-        "/books/paradise-lost/"
-      ],
-      "search": "The Epic Tradition: Homer to Milton What makes a poem an epic: the conventions, the metres and the major epics in order from Gilgamesh to Paradise Lost, with a note on mock-epic. Eleven slides. Epic Genre Reading the text and its history. Find the conventions Compare the English Homers Read the mock-epic"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Arden of Faversham (1592)",
-      "description": "A real killing and the play made from it: Holinshed’s account, petty treason, and Alice Arden’s hired men. Fifteen slides.",
-      "tags": [
-        "Arden of Faversham (1592)",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Compare history and drama",
-        "Follow competing interests",
-        "Weigh the evidence"
-      ],
-      "href": "/resources/renaissance-early-modern/arden-of-faversham-1592/",
-      "externalUrl": "/presentations/?presentation=arden-of-faversham-1592",
-      "image": "/arden-of-faversham-1592-cover.png",
-      "imageAlt": "Arden of Faversham (1592) cover",
-      "relatedBooks": [
-        "/books/arden-of-faversham/"
-      ],
-      "search": "Arden of Faversham (1592) A real killing and the play made from it: Holinshed’s account, petty treason, and Alice Arden’s hired men. Fifteen slides. Arden of Faversham (1592) Text and publication Reading the text and its history. Compare history and drama Follow competing interests Weigh the evidence"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Duchess of Malfi (1623): Print and Performance",
-      "description": "Fourteen slides on the 1623 quarto: its title-page claims, the historical Duchess, the cast list, and the indoor stage.",
-      "tags": [
-        "The Duchess of Malfi (1623)",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the title page",
-        "Use the cast list",
-        "Follow the play beyond Act IV"
-      ],
-      "href": "/resources/renaissance-early-modern/duchess-of-malfi-1623/",
-      "externalUrl": "/presentations/?presentation=duchess-of-malfi-1623",
-      "image": "/duchess-of-malfi-1623-cover.png",
-      "imageAlt": "The Duchess of Malfi (1623): Print and Performance cover",
-      "relatedBooks": [
-        "/books/the-duchess-of-malfi/"
-      ],
-      "search": "The Duchess of Malfi (1623): Print and Performance Fourteen slides on the 1623 quarto: its title-page claims, the historical Duchess, the cast list, and the indoor stage. The Duchess of Malfi (1623) Text and publication Reading the text and its history. Read the title page Use the cast list Follow the play beyond Act IV"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Sir Thomas More: The Censored Manuscript",
-      "description": "Thirteen slides on the manuscript as an object: the different hands, the censor’s marks, and the evidence for Hand D.",
-      "tags": [
-        "Sir Thomas More",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Look at the hands",
-        "Read the objections",
-        "Keep the limits visible"
-      ],
-      "href": "/resources/renaissance-early-modern/sir-thomas-more-manuscript/",
-      "externalUrl": "/presentations/?presentation=sir-thomas-more-manuscript",
-      "image": "/sir-thomas-more-manuscript-cover.png",
-      "imageAlt": "Sir Thomas More: The Censored Manuscript cover",
-      "relatedBooks": [
-        "/books/sir-thomas-more/"
-      ],
-      "search": "Sir Thomas More: The Censored Manuscript Thirteen slides on the manuscript as an object: the different hands, the censor’s marks, and the evidence for Hand D. Sir Thomas More Text and publication Reading the text and its history. Look at the hands Read the objections Keep the limits visible"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Domestic Tragedy, 1592–1608",
-      "description": "Plays made from real English murders: the Faversham killing behind Arden of Faversham, the Calverley murders behind A Yorkshire Tragedy, and the law of petty treason. Nine slides.",
-      "tags": [
-        "Domestic tragedy",
-        "Genre",
-        "Reading the text and its history.",
-        "Compare the crime and the play",
-        "Weigh the title pages",
-        "Read the law into the plot"
-      ],
-      "href": "/resources/renaissance-early-modern/domestic-tragedy-1592-1608/",
-      "externalUrl": "/presentations/?presentation=domestic-tragedy-1592-1608",
-      "image": "/domestic-tragedy-1592-1608-cover.png",
-      "imageAlt": "Domestic Tragedy, 1592–1608 cover",
-      "relatedBooks": [
-        "/books/arden-of-faversham/",
-        "/books/a-yorkshire-tragedy/"
-      ],
-      "search": "Domestic Tragedy, 1592–1608 Plays made from real English murders: the Faversham killing behind Arden of Faversham, the Calverley murders behind A Yorkshire Tragedy, and the law of petty treason. Nine slides. Domestic tragedy Genre Reading the text and its history. Compare the crime and the play Weigh the title pages Read the law into the plot"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Revenge Tragedy, 1587–1633",
-      "description": "From Seneca to the 1630s: the conventions of revenge tragedy, The Spanish Tragedy and The Duchess of Malfi, and what law and religion said about private revenge. Nine slides.",
-      "tags": [
-        "Revenge tragedy",
-        "Genre",
-        "Reading the text and its history.",
-        "Check the list against a play",
-        "Compare the Duchess with her source",
-        "Read the revenger against the law"
-      ],
-      "href": "/resources/renaissance-early-modern/revenge-tragedy-1587-1633/",
-      "externalUrl": "/presentations/?presentation=revenge-tragedy-1587-1633",
-      "image": "/revenge-tragedy-1587-1633-cover.png",
-      "imageAlt": "Revenge Tragedy, 1587–1633 cover",
-      "relatedBooks": [
-        "/books/titus-andronicus/",
-        "/books/hamlet/",
-        "/books/the-duchess-of-malfi/"
-      ],
-      "search": "Revenge Tragedy, 1587–1633 From Seneca to the 1630s: the conventions of revenge tragedy, The Spanish Tragedy and The Duchess of Malfi, and what law and religion said about private revenge. Nine slides. Revenge tragedy Genre Reading the text and its history. Check the list against a play Compare the Duchess with her source Read the revenger against the law"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The London Playhouses, 1576–1642",
-      "description": "From the Theatre in Shoreditch to the closure of 1642: the Globe, the Blackfriars, the acting companies and how an open-air playhouse worked. Nine slides.",
-      "tags": [
-        "Playhouses",
-        "Theatre history",
-        "Reading the text and its history.",
-        "Stage the scene",
-        "Follow the company",
-        "Read the closures"
-      ],
-      "href": "/resources/renaissance-early-modern/london-playhouses-1576-1642/",
-      "externalUrl": "/presentations/?presentation=london-playhouses-1576-1642",
-      "image": "/london-playhouses-1576-1642-cover.png",
-      "imageAlt": "The London Playhouses, 1576–1642 cover",
-      "relatedBooks": [
-        "/books/hamlet/",
-        "/books/the-tempest/",
-        "/books/the-duchess-of-malfi/"
-      ],
-      "search": "The London Playhouses, 1576–1642 From the Theatre in Shoreditch to the closure of 1642: the Globe, the Blackfriars, the acting companies and how an open-air playhouse worked. Nine slides. Playhouses Theatre history Reading the text and its history. Stage the scene Follow the company Read the closures"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Antony and Cleopatra: Key Themes & Critical Contexts",
-      "description": "Thirteen slides on the play’s politics: Rome against Egypt, what Shakespeare took from North’s Plutarch, and how the criticism has shifted since.",
-      "tags": [
-        "Antony and Cleopatra",
-        "Critical contexts",
-        "Two worlds, neither simple",
-        "The opposition keeps changing",
-        "History becomes performance",
-        "Defeat does not settle meaning"
-      ],
-      "href": "/resources/antony-and-cleopatra/themes-critical-contexts/",
-      "externalUrl": "/presentations/?presentation=antony-and-cleopatra",
-      "image": "/02_antony_and_cleopatra.png",
-      "imageAlt": "Antony and Cleopatra: Key Themes & Critical Contexts cover",
-      "relatedBooks": [
-        "/books/antony-and-cleopatra/"
-      ],
-      "search": "Antony and Cleopatra: Key Themes & Critical Contexts Thirteen slides on the play’s politics: Rome against Egypt, what Shakespeare took from North’s Plutarch, and how the criticism has shifted since. Antony and Cleopatra Critical contexts Two worlds, neither simple The opposition keeps changing History becomes performance Defeat does not settle meaning"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Gender, Power & Shakespeare",
-      "description": "Twelve slides setting Bhardwaj’s two films beside Othello and Macbeth, from Indu and Emilia to Nimmi’s version of Lady Macbeth.",
-      "tags": [
-        "Omkara and Maqbool",
-        "Film adaptation",
-        "Adaptation changes the question",
-        "Evidence enters another culture",
-        "Desire is politically dangerous",
-        "The camera redistributes knowledge"
-      ],
-      "href": "/resources/shakespeare/gender-power-omkara-maqbool/",
-      "externalUrl": "/presentations/?presentation=gender-power-omkara-maqbool",
-      "image": "/04_gender_power_shakespeare.png",
-      "imageAlt": "Gender, Power & Shakespeare: A Guide to Bhardwaj’s Omkara and Maqbool cover",
-      "relatedBooks": [
-        "/books/othello/",
-        "/books/macbeth/"
-      ],
-      "search": "Gender, Power & Shakespeare Twelve slides setting Bhardwaj’s two films beside Othello and Macbeth, from Indu and Emilia to Nimmi’s version of Lady Macbeth. Omkara and Maqbool Film adaptation Adaptation changes the question Evidence enters another culture Desire is politically dangerous The camera redistributes knowledge"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Macbeth: A Quick Study Guide",
-      "description": "Equivocation in the opening scene, James I and the Gunpowder Plot, ambition before and after the murder, and the sleeplessness that follows. Ten slides.",
-      "tags": [
-        "Macbeth",
-        "Quick guide",
-        "How certainty is manufactured",
-        "A greeting is not an instruction",
-        "Power cannot finish the crime",
-        "Words become traps"
-      ],
-      "href": "/resources/macbeth/quick-guide/",
-      "externalUrl": "/presentations/?presentation=macbeth-quick-guide",
-      "image": "/06_macbeth_study_guide.png",
-      "imageAlt": "Macbeth: A Quick Study Guide cover",
-      "relatedBooks": [
-        "/books/macbeth/"
-      ],
-      "search": "Macbeth: A Quick Study Guide Equivocation in the opening scene, James I and the Gunpowder Plot, ambition before and after the murder, and the sleeplessness that follows. Ten slides. Macbeth Quick guide How certainty is manufactured A greeting is not an instruction Power cannot finish the crime Words become traps"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Richard II: A Student Study Guide",
-      "description": "The reign, and what Shakespeare did to it: divine kingship, inheritance and deposition, with Richard and Bolingbroke as rival performers. Twenty slides.",
-      "tags": [
-        "Richard II",
-        "History play",
-        "Who can make a king?",
-        "Language becomes a kingdom",
-        "Action looks like necessity",
-        "Deposition was a live danger"
-      ],
-      "href": "/resources/richard-ii/study-guide/",
-      "externalUrl": "/presentations/?presentation=richard-ii",
-      "image": "/09_richard_ii_study_guide.png",
-      "imageAlt": "Richard II: A Student Study Guide cover",
-      "relatedBooks": [
-        "/books/richard-ii/"
-      ],
-      "search": "Richard II: A Student Study Guide The reign, and what Shakespeare did to it: divine kingship, inheritance and deposition, with Richard and Bolingbroke as rival performers. Twenty slides. Richard II History play Who can make a king? Language becomes a kingdom Action looks like necessity Deposition was a live danger"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Winter’s Tale: A Complete Study Guide",
-      "description": "Forty-two slides: act-by-act summaries, the principal characters, what Shakespeare changed in Greene’s Pandosto, and the move from Sicilia to Bohemia.",
-      "tags": [
-        "The Winter’s Tale",
-        "Complete guide",
-        "What sixteen years can and cannot repair",
-        "Jealousy becomes government",
-        "Another kind of play begins",
-        "Wonder does not cancel loss"
-      ],
-      "href": "/resources/winters-tale/complete-study-guide/",
-      "externalUrl": "/presentations/?presentation=winters-tale",
-      "image": "/10_winters_tale_study_guide.png",
-      "imageAlt": "The Winter’s Tale: A Complete Study Guide cover",
-      "relatedBooks": [],
-      "search": "The Winter’s Tale: A Complete Study Guide Forty-two slides: act-by-act summaries, the principal characters, what Shakespeare changed in Greene’s Pandosto, and the move from Sicilia to Bohemia. The Winter’s Tale Complete guide What sixteen years can and cannot repair Jealousy becomes government Another kind of play begins Wonder does not cancel loss"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Macbeth: Summary and Analysis",
-      "description": "The plot and characters first, then the themes, context and quotations an essay actually needs. Twenty slides.",
-      "tags": [
-        "Macbeth",
-        "Summary",
-        "Check the language and form",
-        "How far is Macbeth the author of his own destruction?"
-      ],
-      "href": "/resources/macbeth/summary-analysis/",
-      "externalUrl": "/presentations/?presentation=macbeth-summary-analysis",
-      "image": "/Macbeth%20Summary%20and%20Analysis.png",
-      "imageAlt": "Macbeth: Summary and Analysis cover",
-      "relatedBooks": [
-        "/books/macbeth/"
-      ],
-      "search": "Macbeth: Summary and Analysis The plot and characters first, then the themes, context and quotations an essay actually needs. Twenty slides. Macbeth Summary Check the language and form How far is Macbeth the author of his own destruction?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Romeo and Juliet: Summary Guide",
-      "description": "The plot, the characters, the feud that frames them, and the quotations worth knowing by heart. Twenty slides.",
-      "tags": [
-        "Romeo and Juliet",
-        "Summary",
-        "Check the language and form",
-        "How does Shakespeare make the ending of Romeo and Juliet feel inevitable when the Prologue has already given it away?"
-      ],
-      "href": "/resources/romeo-and-juliet/summary-guide/",
-      "externalUrl": "/presentations/?presentation=romeo-and-juliet",
-      "image": "/Romeo%20and%20Juliet%20plot%2C%20characters%20etc.png",
-      "imageAlt": "Romeo and Juliet: Summary Guide cover",
-      "relatedBooks": [
-        "/books/romeo-and-juliet/"
-      ],
-      "search": "Romeo and Juliet: Summary Guide The plot, the characters, the feud that frames them, and the quotations worth knowing by heart. Twenty slides. Romeo and Juliet Summary Check the language and form How does Shakespeare make the ending of Romeo and Juliet feel inevitable when the Prologue has already given it away?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "King Lear: Summary Guide",
-      "description": "Both plots followed side by side (Lear’s daughters, Gloucester’s sons) through power, sight, madness and judgement. Eighteen slides.",
-      "tags": [
-        "King Lear",
-        "Summary",
-        "Check the language and form",
-        "What does the Gloucester plot add to the tragedy of Lear?"
-      ],
-      "href": "/resources/king-lear/summary-guide/",
-      "externalUrl": "/presentations/?presentation=king-lear-summary-analysis",
-      "image": "/King%20Lear%20Summary.png",
-      "imageAlt": "King Lear: Summary Guide cover",
-      "relatedBooks": [
-        "/books/king-lear/"
-      ],
-      "search": "King Lear: Summary Guide Both plots followed side by side (Lear’s daughters, Gloucester’s sons) through power, sight, madness and judgement. Eighteen slides. King Lear Summary Check the language and form What does the Gloucester plot add to the tragedy of Lear?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Shakespeare’s Tragedies: An Overview",
-      "description": "Twenty-one slides on what the tragedies have in common: the shape of the plots, the recurring roles, and where each play breaks the pattern.",
-      "tags": [
-        "Shakespeare",
-        "Tragedy",
-        "Check the language and form",
-        "What, if anything, do Shakespeare’s tragic protagonists have in common?"
-      ],
-      "href": "/resources/shakespeare/tragedies-overview/",
-      "externalUrl": "/presentations/?presentation=shakespeares-tragedies",
-      "image": "/Shakespeare%27s%20Tragedies-%20An%20overview.png",
-      "imageAlt": "Shakespeare’s Tragedies: An Overview cover",
-      "relatedBooks": [
-        "/books/hamlet/",
-        "/books/king-lear/",
-        "/books/macbeth/",
-        "/books/othello/",
-        "/books/romeo-and-juliet/",
-        "/books/titus-andronicus/"
-      ],
-      "search": "Shakespeare’s Tragedies: An Overview Twenty-one slides on what the tragedies have in common: the shape of the plots, the recurring roles, and where each play breaks the pattern. Shakespeare Tragedy Check the language and form What, if anything, do Shakespeare’s tragic protagonists have in common?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "A Midsummer Night’s Dream: A Study Guide",
-      "description": "Four plots and how they meet: the lovers, the fairies, the mechanicals, and Puck’s epilogue. Twenty-one slides.",
-      "tags": [
-        "Midsummer",
-        "Study guide",
-        "Check the language and form",
-        "Is love in A Midsummer Night’s Dream ever more than enchantment?"
-      ],
-      "href": "/resources/midsummer-nights-dream/study-guide/",
-      "externalUrl": "/presentations/?presentation=midsummer-nights-dream",
-      "image": "/A%20Midsummer%20Night%27s%20Dream%20Study%20Guide.png",
-      "imageAlt": "A Midsummer Night’s Dream: A Study Guide cover",
-      "relatedBooks": [
-        "/books/a-midsummer-nights-dream/"
-      ],
-      "search": "A Midsummer Night’s Dream: A Study Guide Four plots and how they meet: the lovers, the fairies, the mechanicals, and Puck’s epilogue. Twenty-one slides. Midsummer Study guide Check the language and form Is love in A Midsummer Night’s Dream ever more than enchantment?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Hamlet: Three Texts",
-      "description": "Q1, Q2 and the Folio: where they differ, and what an editor has to decide before printing a single line. Eleven slides.",
-      "tags": [
-        "Hamlet",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Compare the speech",
-        "Test the explanations",
-        "Name your version"
-      ],
-      "href": "/resources/shakespeare/hamlet-three-texts/",
-      "externalUrl": "/presentations/?presentation=hamlet-three-texts",
-      "image": "/hamlet-three-texts-cover.png",
-      "imageAlt": "Hamlet: Three Texts cover",
-      "relatedBooks": [
-        "/books/hamlet/",
-        "/books/hamlet-expanded-scholarly-edition/"
-      ],
-      "search": "Hamlet: Three Texts Q1, Q2 and the Folio: where they differ, and what an editor has to decide before printing a single line. Eleven slides. Hamlet Text and publication Reading the text and its history. Compare the speech Test the explanations Name your version"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "King Lear: Two Plays, One Title",
-      "description": "The Quarto and the Folio: what differs, what conflation costs, and the case for printing them separately. Thirteen slides.",
-      "tags": [
-        "King Lear",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Identify the differences",
-        "Examine conflation",
-        "Follow the ending"
-      ],
-      "href": "/resources/shakespeare/king-lear-two-texts/",
-      "externalUrl": "/presentations/?presentation=king-lear-two-texts",
-      "image": "/king-lear-two-texts-cover.png",
-      "imageAlt": "King Lear: Two Plays, One Title cover",
-      "relatedBooks": [
-        "/books/king-lear/",
-        "/books/king-lear-expanded-scholarly-edition/"
-      ],
-      "search": "King Lear: Two Plays, One Title The Quarto and the Folio: what differs, what conflation costs, and the case for printing them separately. Thirteen slides. King Lear Text and publication Reading the text and its history. Identify the differences Examine conflation Follow the ending"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Macbeth: The Folio Text and Middleton’s Hand",
-      "description": "Ten slides on the only surviving text: the evidence for dating, Middleton’s additions, and Simon Forman’s account of a performance.",
-      "tags": [
-        "Macbeth",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Distinguish the witnesses",
-        "Consider the interpolations",
-        "Track the changes"
-      ],
-      "href": "/resources/shakespeare/macbeth-folio-and-middleton/",
-      "externalUrl": "/presentations/?presentation=macbeth-folio-and-middleton",
-      "image": "/macbeth-folio-and-middleton-cover.png",
-      "imageAlt": "Macbeth: The Folio Text and Middleton’s Hand cover",
-      "relatedBooks": [
-        "/books/macbeth/",
-        "/books/macbeth-expanded-scholarly-edition/"
-      ],
-      "search": "Macbeth: The Folio Text and Middleton’s Hand Ten slides on the only surviving text: the evidence for dating, Middleton’s additions, and Simon Forman’s account of a performance. Macbeth Text and publication Reading the text and its history. Distinguish the witnesses Consider the interpolations Track the changes"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Othello: Two Texts and the Words the Law Removed",
-      "description": "Nine slides on the Quarto and Folio Othello: the oaths the 1606 act took out, a disputed reading, and Cinthio’s source.",
-      "tags": [
-        "Othello",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Compare the wording",
-        "Read the oaths",
-        "Return to Cinthio"
-      ],
-      "href": "/resources/shakespeare/othello-two-texts/",
-      "externalUrl": "/presentations/?presentation=othello-two-texts",
-      "image": "/othello-two-texts-cover.png",
-      "imageAlt": "Othello: Two Texts and the Words the Law Removed cover",
-      "relatedBooks": [
-        "/books/othello/",
-        "/books/othello-expanded-scholarly-edition/"
-      ],
-      "search": "Othello: Two Texts and the Words the Law Removed Nine slides on the Quarto and Folio Othello: the oaths the 1606 act took out, a disputed reading, and Cinthio’s source. Othello Text and publication Reading the text and its history. Compare the wording Read the oaths Return to Cinthio"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The First Folio, 1623",
-      "description": "The book that preserved Shakespeare’s plays: who made it, what it contains and leaves out, its front matter, the surviving copies and the later folios. Ten slides.",
-      "tags": [
-        "Shakespeare",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Check what the Folio saved",
-        "Read the prefaces",
-        "Compare quarto and folio"
-      ],
-      "href": "/resources/shakespeare/first-folio-1623/",
-      "externalUrl": "/presentations/?presentation=first-folio-1623",
-      "image": "/first-folio-1623-cover.png",
-      "imageAlt": "The First Folio, 1623 cover",
-      "relatedBooks": [
-        "/books/the-tempest/",
-        "/books/twelfth-night/",
-        "/books/macbeth/",
-        "/books/pericles-prince-of-tyre/",
-        "/books/the-two-noble-kinsmen/"
-      ],
-      "search": "The First Folio, 1623 The book that preserved Shakespeare’s plays: who made it, what it contains and leaves out, its front matter, the surviving copies and the later folios. Ten slides. Shakespeare Text and publication Reading the text and its history. Check what the Folio saved Read the prefaces Compare quarto and folio"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "“By W.S.”: Locrine and The Puritan",
-      "description": "Two plays printed with the initials W.S. and added to Shakespeare’s works in 1664: their texts, stories, companies and authorship. Sixteen slides.",
-      "tags": [
-        "Shakespeare Apocrypha",
-        "Attribution",
-        "Reading the text and its history.",
-        "Weigh the initials",
-        "Compare Locrine with Geoffrey",
-        "Read the Puritans"
-      ],
-      "href": "/resources/shakespeare/locrine-and-the-puritan/",
-      "externalUrl": "/presentations/?presentation=locrine-and-the-puritan",
-      "image": "/locrine-and-the-puritan-cover.png",
-      "imageAlt": "“By W.S.”: Locrine and The Puritan cover",
-      "relatedBooks": [
-        "/books/locrine/",
-        "/books/the-puritan/"
-      ],
-      "search": "“By W.S.”: Locrine and The Puritan Two plays printed with the initials W.S. and added to Shakespeare’s works in 1664: their texts, stories, companies and authorship. Sixteen slides. Shakespeare Apocrypha Attribution Reading the text and its history. Weigh the initials Compare Locrine with Geoffrey Read the Puritans"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Policing and Community in Linton Kwesi Johnson’s Poetry",
-      "description": "Sixteen slides on Johnson’s dub poetry: Jamaican Creole on the page, rhythm written for performance, and the policing his first audience knew at first hand.",
-      "tags": [
-        "Linton Kwesi Johnson",
-        "Poetry and policing",
-        "Voice is part of the argument",
-        "Writing in Creole",
-        "Rhythm gathers an audience",
-        "Power enters ordinary space"
-      ],
-      "href": "/resources/poetry/linton-kwesi-johnson-policing-community/",
-      "externalUrl": "/presentations/?presentation=policing-and-community",
-      "image": "/08_policing_and_community.png",
-      "imageAlt": "Policing and Community in Linton Kwesi Johnson’s Poetry cover",
-      "relatedBooks": [],
-      "search": "Policing and Community in Linton Kwesi Johnson’s Poetry Sixteen slides on Johnson’s dub poetry: Jamaican Creole on the page, rhythm written for performance, and the policing his first audience knew at first hand. Linton Kwesi Johnson Poetry and policing Voice is part of the argument Writing in Creole Rhythm gathers an audience Power enters ordinary space"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Alexander Pope: The Rape of the Lock and An Essay on Criticism",
-      "description": "The structure and reception of An Essay on Criticism, and the real family quarrel behind The Rape of the Lock. Seventeen slides.",
-      "tags": [
-        "Alexander Pope",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Follow the revisions",
-        "Read the dressing table",
-        "A poem about judgement"
-      ],
-      "href": "/resources/poetry/pope-lock-and-criticism/",
-      "externalUrl": "/presentations/?presentation=pope-lock-and-criticism",
-      "image": "/pope-lock-and-criticism-cover.png",
-      "imageAlt": "Alexander Pope: The Rape of the Lock and An Essay on Criticism cover",
-      "relatedBooks": [],
-      "search": "Alexander Pope: The Rape of the Lock and An Essay on Criticism The structure and reception of An Essay on Criticism, and the real family quarrel behind The Rape of the Lock. Seventeen slides. Alexander Pope Text and publication Reading the text and its history. Follow the revisions Read the dressing table A poem about judgement"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Rime of the Ancient Mariner: Versions and Gloss",
-      "description": "Fourteen slides on the poem’s revisions: the 1798 spelling, the marginal gloss added in 1817, and the Burnet epigraph.",
-      "tags": [
-        "The Rime of the Ancient Mariner",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Identify the text",
-        "Read two voices together",
-        "Listen to the turn"
-      ],
-      "href": "/resources/poetry/ancient-mariner-versions-and-gloss/",
-      "externalUrl": "/presentations/?presentation=ancient-mariner-versions-and-gloss",
-      "image": "/ancient-mariner-versions-and-gloss-cover.png",
-      "imageAlt": "The Rime of the Ancient Mariner: Versions and Gloss cover",
-      "relatedBooks": [
-        "/books/the-rime-of-the-ancient-mariner/"
-      ],
-      "search": "The Rime of the Ancient Mariner: Versions and Gloss Fourteen slides on the poem’s revisions: the 1798 spelling, the marginal gloss added in 1817, and the Burnet epigraph. The Rime of the Ancient Mariner Text and publication Reading the text and its history. Identify the text Read two voices together Listen to the turn"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Paradise Lost: Publication and Form",
-      "description": "Milton’s blindness, the surviving manuscript and the publishing contract, and the move from ten books to twelve. Thirteen slides.",
-      "tags": [
-        "Paradise Lost",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the material evidence",
-        "Compare ten and twelve",
-        "Attend to the opening"
-      ],
-      "href": "/resources/poetry/paradise-lost-publication-and-form/",
-      "externalUrl": "/presentations/?presentation=paradise-lost-publication-and-form",
-      "image": "/paradise-lost-publication-and-form-cover.png",
-      "imageAlt": "Paradise Lost: Publication and Form cover",
-      "relatedBooks": [
-        "/books/paradise-lost/"
-      ],
-      "search": "Paradise Lost: Publication and Form Milton’s blindness, the surviving manuscript and the publishing contract, and the move from ten books to twelve. Thirteen slides. Paradise Lost Text and publication Reading the text and its history. Read the material evidence Compare ten and twelve Attend to the opening"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Augustan Age, 1688–1745",
-      "description": "A period guide for readers of Pope: the Glorious Revolution to 1745, Pope’s life, the Scriblerus Club, coffee-house London and the heroic couplet. Ten slides.",
-      "tags": [
-        "Alexander Pope",
-        "Period context",
-        "Reading the text and its history.",
-        "Place the poem in its year",
-        "Read the Scriblerians together",
-        "Scan a couplet"
-      ],
-      "href": "/resources/poetry/augustan-age-1688-1745/",
-      "externalUrl": "/presentations/?presentation=augustan-age-1688-1745",
-      "image": "/augustan-age-1688-1745-cover.png",
-      "imageAlt": "The Augustan Age, 1688–1745 cover",
-      "relatedBooks": [
-        "/books/the-rape-of-the-lock-and-an-essay-on-criticism/",
-        "/books/gullivers-travels/"
-      ],
-      "search": "The Augustan Age, 1688–1745 A period guide for readers of Pope: the Glorious Revolution to 1745, Pope’s life, the Scriblerus Club, coffee-house London and the heroic couplet. Ten slides. Alexander Pope Period context Reading the text and its history. Place the poem in its year Read the Scriblerians together Scan a couplet"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Poets of the First World War, 1914–1918",
-      "description": "The war’s dates, the poems of 1914, the poets from Brooke and McCrae to Sassoon and Graves, where their work first appeared and how it is remembered. Nine slides.",
-      "tags": [
-        "War poetry",
-        "Period context",
-        "Reading the text and its history.",
-        "Date the poem",
-        "Find where it appeared",
-        "Read the memorial"
-      ],
-      "href": "/resources/poetry/first-world-war-poets/",
-      "externalUrl": "/presentations/?presentation=first-world-war-poets",
-      "image": "/first-world-war-poets-cover.png",
-      "imageAlt": "Poets of the First World War, 1914–1918 cover",
-      "relatedBooks": [
-        "/books/selected-war-poems-of-wilfred-owen/"
-      ],
-      "search": "Poets of the First World War, 1914–1918 The war’s dates, the poems of 1914, the poets from Brooke and McCrae to Sassoon and Graves, where their work first appeared and how it is remembered. Nine slides. War poetry Period context Reading the text and its history. Date the poem Find where it appeared Read the memorial"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "John Keats: The 1820 Volume",
-      "description": "A reader’s guide to Lamia, Isabella, The Eve of St. Agnes, and Other Poems: its publication, contents, dates of writing, sources, reception and afterlife. Thirteen slides.",
-      "tags": [
-        "John Keats",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the book as printed",
-        "Date the odes",
-        "Compare Isabella and Boccaccio"
-      ],
-      "href": "/resources/poetry/keats-1820-volume/",
-      "externalUrl": "/presentations/?presentation=keats-1820-volume",
-      "image": "/keats-1820-volume-cover.png",
-      "imageAlt": "John Keats: The 1820 Volume cover",
-      "relatedBooks": [
-        "/books/selected-poems-of-john-keats/"
-      ],
-      "search": "John Keats: The 1820 Volume A reader’s guide to Lamia, Isabella, The Eve of St. Agnes, and Other Poems: its publication, contents, dates of writing, sources, reception and afterlife. Thirteen slides. John Keats Text and publication Reading the text and its history. Read the book as printed Date the odes Compare Isabella and Boccaccio"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wilfred Owen: The War Poems",
-      "description": "The poet, the poems and the first collected volume of 1920: the Preface, the five poems printed in Owen’s lifetime, Craiglockhart and Sassoon, pararhyme and later editions. Fourteen slides.",
-      "tags": [
-        "Wilfred Owen",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the Preface first",
-        "Find the allusions",
-        "Hear the pararhyme"
-      ],
-      "href": "/resources/poetry/wilfred-owen-war-poems/",
-      "externalUrl": "/presentations/?presentation=wilfred-owen-war-poems",
-      "image": "/wilfred-owen-war-poems-cover.png",
-      "imageAlt": "Wilfred Owen: The War Poems cover",
-      "relatedBooks": [
-        "/books/selected-war-poems-of-wilfred-owen/"
-      ],
-      "search": "Wilfred Owen: The War Poems The poet, the poems and the first collected volume of 1920: the Preface, the five poems printed in Owen’s lifetime, Craiglockhart and Sassoon, pararhyme and later editions. Fourteen slides. Wilfred Owen Text and publication Reading the text and its history. Read the Preface first Find the allusions Hear the pararhyme"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Pamela’s Psyche",
-      "description": "Pamela’s letters read as a record of a mind changing: her fear, her resistance, and the power Mr B holds over both. Twenty slides.",
-      "tags": [
-        "Pamela",
-        "Psychological reading",
-        "A mind written in the moment",
-        "Feeling has no safe distance",
-        "Pamelists and Antipamelists",
-        "Contradiction needs context"
-      ],
-      "href": "/resources/pamela/psychological-analysis/",
-      "externalUrl": "/presentations/?presentation=pamelas-psyche",
-      "image": "/07_pamelas_psyche.png",
-      "imageAlt": "Pamela’s Psyche cover",
-      "relatedBooks": [
-        "/books/pamela/"
-      ],
-      "search": "Pamela’s Psyche Pamela’s letters read as a record of a mind changing: her fear, her resistance, and the power Mr B holds over both. Twenty slides. Pamela Psychological reading A mind written in the moment Feeling has no safe distance Pamelists and Antipamelists Contradiction needs context"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Pride & Prejudice: Key Quotes Revision",
-      "description": "Quotations worth learning, each with a short route into character, class or judgement. Ten slides.",
-      "tags": [
-        "Pride and Prejudice",
-        "Key quotations",
-        "Check the language and form",
-        "How does Austen use the gap between speech and narration to direct our judgement of her characters?"
-      ],
-      "href": "/resources/regency/pride-prejudice-key-quotes-revision/",
-      "externalUrl": "/presentations/?presentation=pride-prejudice-key-quotes",
-      "image": "/Pride%20%26%20Prejudice%3A%20Key%20Quotes%20Revision.png",
-      "imageAlt": "Pride & Prejudice: Key Quotes Revision cover",
-      "relatedBooks": [
-        "/books/pride-and-prejudice/"
-      ],
-      "search": "Pride & Prejudice: Key Quotes Revision Quotations worth learning, each with a short route into character, class or judgement. Ten slides. Pride and Prejudice Key quotations Check the language and form How does Austen use the gap between speech and narration to direct our judgement of her characters?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Romantic Poets, 1789–1834",
-      "description": "A period guide for readers of Coleridge and Keats: two generations of poets, the events from the Bastille to the Reform Act, Lyrical Ballads, the reviewers, the places and the forms. Eleven slides.",
-      "tags": [
-        "Romantic poetry",
-        "Period context",
-        "Reading the text and its history.",
-        "Place the poet",
-        "Read the attacks",
-        "Name the form"
-      ],
-      "href": "/resources/regency/romantic-poets-1789-1834/",
-      "externalUrl": "/presentations/?presentation=romantic-poets-1789-1834",
-      "image": "/romantic-poets-1789-1834-cover.png",
-      "imageAlt": "The Romantic Poets, 1789–1834 cover",
-      "relatedBooks": [
-        "/books/lyrical-ballads/",
-        "/books/the-rime-of-the-ancient-mariner/",
-        "/books/selected-poems-of-samuel-taylor-coleridge/",
-        "/books/selected-poems-of-john-keats/",
-        "/books/songs-of-innocence-and-of-experience/"
-      ],
-      "search": "The Romantic Poets, 1789–1834 A period guide for readers of Coleridge and Keats: two generations of poets, the events from the Bastille to the Reform Act, Lyrical Ballads, the reviewers, the places and the forms. Eleven slides. Romantic poetry Period context Reading the text and its history. Place the poet Read the attacks Name the form"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Picture of Dorian Gray: An Introduction",
-      "description": "Eighteen slides: Wilde’s career and downfall, a route through the plot, and the shifting triangle of Dorian, Basil and Lord Henry.",
-      "tags": [
-        "Oscar Wilde",
-        "Introduction",
-        "The portrait keeps the history.",
-        "Language acts upon a life",
-        "The surface does not stay innocent",
-        "Biography matters, and has limits"
-      ],
-      "href": "/resources/dorian-gray/introduction/",
-      "externalUrl": "/presentations/?presentation=dorian-gray",
-      "image": "/05_picture_of_dorian_gray.png",
-      "imageAlt": "The Picture of Dorian Gray: An Introduction cover",
-      "relatedBooks": [
-        "/books/dorian-gray/"
-      ],
-      "search": "The Picture of Dorian Gray: An Introduction Eighteen slides: Wilde’s career and downfall, a route through the plot, and the shifting triangle of Dorian, Basil and Lord Henry. Oscar Wilde Introduction The portrait keeps the history. Language acts upon a life The surface does not stay innocent Biography matters, and has limits"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Frankenstein: Study Guide",
-      "description": "Three narrators, a creature who educates himself, and the responsibility Victor never takes. Twenty-two slides.",
-      "tags": [
-        "Frankenstein",
-        "Study guide",
-        "Check the language and form",
-        "Who bears the greater responsibility for the creature’s crimes: Victor, or the society that rejects his creation?"
-      ],
-      "href": "/resources/frankenstein/study-guide/",
-      "externalUrl": "/presentations/?presentation=frankenstein",
-      "image": "/Frankenstein%20Revision%20Guide.png",
-      "imageAlt": "Frankenstein: Study Guide cover",
-      "relatedBooks": [
-        "/books/frankenstein/"
-      ],
-      "search": "Frankenstein: Study Guide Three narrators, a creature who educates himself, and the responsibility Victor never takes. Twenty-two slides. Frankenstein Study guide Check the language and form Who bears the greater responsibility for the creature’s crimes: Victor, or the society that rejects his creation?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "A Guide to Great Expectations by Charles Dickens",
-      "description": "Pip from the forge to London: the money, the convict, Miss Havisham, and what gentility costs him. Twenty-one slides.",
-      "tags": [
-        "Great Expectations",
-        "Study guide",
-        "Check the language and form",
-        "How does the older Pip’s narration judge the expectations of his younger self?"
-      ],
-      "href": "/resources/great-expectations/study-guide/",
-      "externalUrl": "/presentations/?presentation=great-expectations",
-      "image": "/Guide%20to%20Great%20Expectations.png",
-      "imageAlt": "A Guide to Great Expectations by Charles Dickens cover",
-      "relatedBooks": [
-        "/books/great-expectations/"
-      ],
-      "search": "A Guide to Great Expectations by Charles Dickens Pip from the forge to London: the money, the convict, Miss Havisham, and what gentility costs him. Twenty-one slides. Great Expectations Study guide Check the language and form How does the older Pip’s narration judge the expectations of his younger self?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Dracula by Bram Stoker: A Complete Overview",
-      "description": "The novel’s documents and the people assembling them, from Transylvania to Whitby to the pursuit home. Eighteen slides.",
-      "tags": [
-        "Dracula",
-        "Complete overview",
-        "Check the language and form",
-        "Why does Stoker tell the story through a collection of documents, with no single narrator?"
-      ],
-      "href": "/resources/dracula/complete-overview/",
-      "externalUrl": "/presentations/?presentation=dracula-overview",
-      "image": "/Dracula%20Overview.png",
-      "imageAlt": "Dracula by Bram Stoker: A Complete Overview cover",
-      "relatedBooks": [
-        "/books/dracula/"
-      ],
-      "search": "Dracula by Bram Stoker: A Complete Overview The novel’s documents and the people assembling them, from Transylvania to Whitby to the pursuit home. Eighteen slides. Dracula Complete overview Check the language and form Why does Stoker tell the story through a collection of documents, with no single narrator?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Dracula: Gender Roles",
-      "description": "Lucy, Mina and the New Woman: conduct, desire, and what late-Victorian readers were anxious about. Sixteen slides.",
-      "tags": [
-        "Dracula",
-        "Gender",
-        "Check the language and form",
-        "How does Stoker use Lucy and Mina to show late-Victorian worries about the New Woman?"
-      ],
-      "href": "/resources/dracula/gender-roles/",
-      "externalUrl": "/presentations/?presentation=dracula-gender-roles",
-      "image": "/Dracula-%20Gender%20Roles.png",
-      "imageAlt": "Dracula: Gender Roles cover",
-      "relatedBooks": [
-        "/books/dracula/"
-      ],
-      "search": "Dracula: Gender Roles Lucy, Mina and the New Woman: conduct, desire, and what late-Victorian readers were anxious about. Sixteen slides. Dracula Gender Check the language and form How does Stoker use Lucy and Mina to show late-Victorian worries about the New Woman?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "A Charles Dickens Christmas",
-      "description": "How Dickens and A Christmas Carol reshaped the English Christmas: charity, family, and the trade that grew up around the book.",
-      "tags": [
-        "Charles Dickens",
-        "Christmas",
-        "Check the books and the customs",
-        "How far was the Victorian Christmas Dickens’s invention?"
-      ],
-      "href": "/resources/victorian/a-charles-dickens-christmas/",
-      "externalUrl": "/presentations/?presentation=charles-dickens-christmas",
-      "image": "/A%20Dickens%20Christmas.png",
-      "imageAlt": "A Charles Dickens Christmas cover",
-      "relatedBooks": [
-        "/books/a-christmas-carol/",
-        "/books/the-chimes/",
-        "/books/cricket-on-the-hearth/",
-        "/books/the-haunted-man-and-the-ghosts-bargain/",
-        "/books/dickens-at-christmas/"
-      ],
-      "search": "A Charles Dickens Christmas How Dickens and A Christmas Carol reshaped the English Christmas: charity, family, and the trade that grew up around the book. Charles Dickens Christmas Check the books and the customs How far was the Victorian Christmas Dickens’s invention?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Ghost Stories and Belief",
-      "description": "What ghost stories reveal about the people telling them: burial, mourning, the returning dead, and the beliefs under the conventions.",
-      "tags": [
-        "Ghost stories",
-        "Supernatural belief",
-        "Check the tales and their tellers",
-        "Do ghost stories depend on their audiences believing in ghosts?"
-      ],
-      "href": "/resources/victorian/ghost-stories-in-literature-a-window-into-human-belief/",
-      "externalUrl": "/presentations/?presentation=ghost-stories",
-      "image": "/Literature%20and%20Ghost%20Stories.png",
-      "imageAlt": "Ghost Stories and Belief cover",
-      "relatedBooks": [
-        "/books/victorian-ghost-stories/",
-        "/books/the-yellow-wallpaper-and-the-giant-wistaria/",
-        "/books/sleepy-hollow-and-other-stories/",
-        "/books/the-haunted-man-and-the-ghosts-bargain/",
-        "/books/dracula/",
-        "/books/frankenstein/"
-      ],
-      "search": "Ghost Stories and Belief What ghost stories reveal about the people telling them: burial, mourning, the returning dead, and the beliefs under the conventions. Ghost stories Supernatural belief Check the tales and their tellers Do ghost stories depend on their audiences believing in ghosts?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Christmas Traditions",
-      "description": "Where the Victorian Christmas came from: the customs, the household rituals, and the writing that fixed them in place.",
-      "tags": [
-        "Victorian Christmas",
-        "Cultural history",
-        "Check the dated evidence",
-        "Which parts of the modern Christmas really are Victorian inventions?"
-      ],
-      "href": "/resources/victorian/christmas-traditions/",
-      "externalUrl": "/presentations/?presentation=victorian-christmas-traditions",
-      "image": "/A%20Victorian%20Christmas.png",
-      "imageAlt": "Christmas Traditions cover",
-      "relatedBooks": [
-        "/books/a-victorian-christmas/",
-        "/books/a-christmas-carol/",
-        "/books/cricket-on-the-hearth/",
-        "/books/dickens-at-christmas/"
-      ],
-      "search": "Christmas Traditions Where the Victorian Christmas came from: the customs, the household rituals, and the writing that fixed them in place. Victorian Christmas Cultural history Check the dated evidence Which parts of the modern Christmas really are Victorian inventions?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "How Literature Shaped Halloween",
-      "description": "Halloween’s route from Celtic ritual through ghost stories to the modern night, traced through the writing at each stage.",
-      "tags": [
-        "Halloween",
-        "Gothic literature",
-        "Check the festival’s sources",
-        "How much of the modern Halloween did literature invent?"
-      ],
-      "href": "/resources/victorian/how-literature-shaped-halloween/",
-      "externalUrl": "/presentations/?presentation=literature-shaped-halloween",
-      "image": "/How%20Literature%20Shaped%20Halloween.png",
-      "imageAlt": "How Literature Shaped Halloween cover",
-      "relatedBooks": [
-        "/books/sleepy-hollow-and-other-stories/",
-        "/books/victorian-ghost-stories/",
-        "/books/frankenstein/",
-        "/books/dracula/",
-        "/books/jekyll-and-hyde/",
-        "/books/dorian-gray/"
-      ],
-      "search": "How Literature Shaped Halloween Halloween’s route from Celtic ritual through ghost stories to the modern night, traced through the writing at each stage. Halloween Gothic literature Check the festival’s sources How much of the modern Halloween did literature invent?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Bram Stoker: Dracula (1897), Notes and Origins",
-      "description": "Stoker’s working notes: Whitby, his documented reading, the Demeter, and what he did not take from Vlad the Impaler. Thirteen slides.",
-      "tags": [
-        "Bram Stoker",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Start with the notes",
-        "Follow the documents",
-        "Compare the afterlives"
-      ],
-      "href": "/resources/victorian/dracula-1897-origins/",
-      "externalUrl": "/presentations/?presentation=dracula-1897-origins",
-      "image": "/dracula-1897-origins-cover.png",
-      "imageAlt": "Bram Stoker: Dracula (1897), Notes and Origins cover",
-      "relatedBooks": [
-        "/books/dracula/"
-      ],
-      "search": "Bram Stoker: Dracula (1897), Notes and Origins Stoker’s working notes: Whitby, his documented reading, the Demeter, and what he did not take from Vlad the Impaler. Thirteen slides. Bram Stoker Text and publication Reading the text and its history. Start with the notes Follow the documents Compare the afterlives"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Gogol: The Overcoat and The Mantle",
-      "description": "Fifteen slides on Akaky Akakievich: the Table of Ranks, the cost of the coat, the Person of Consequence, and the ending.",
-      "tags": [
-        "Gogol",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the social detail",
-        "Compare the titles",
-        "Reconsider the earlier story"
-      ],
-      "href": "/resources/victorian/gogol-overcoat-the-mantle/",
-      "externalUrl": "/presentations/?presentation=gogol-overcoat-the-mantle",
-      "image": "/gogol-overcoat-the-mantle-cover.png",
-      "imageAlt": "Gogol: The Overcoat and The Mantle cover",
-      "relatedBooks": [],
-      "search": "Gogol: The Overcoat and The Mantle Fifteen slides on Akaky Akakievich: the Table of Ranks, the cost of the coat, the Person of Consequence, and the ending. Gogol Text and publication Reading the text and its history. Read the social detail Compare the titles Reconsider the earlier story"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wilkie Collins: The Moonstone (1868)",
-      "description": "How the novel is built: the narrators, the historical prologue, Sergeant Cuff and the Shivering Sand. Fourteen slides.",
-      "tags": [
-        "Wilkie Collins",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Compare the accounts",
-        "Read the prologue",
-        "Follow Cuff’s reading"
-      ],
-      "href": "/resources/victorian/moonstone-1868/",
-      "externalUrl": "/presentations/?presentation=moonstone-1868",
-      "image": "/moonstone-1868-cover.png",
-      "imageAlt": "Wilkie Collins: The Moonstone (1868) cover",
-      "relatedBooks": [
-        "/books/the-moonstone/"
-      ],
-      "search": "Wilkie Collins: The Moonstone (1868) How the novel is built: the narrators, the historical prologue, Sergeant Cuff and the Shivering Sand. Fourteen slides. Wilkie Collins Text and publication Reading the text and its history. Compare the accounts Read the prologue Follow Cuff’s reading"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Seringapatam, 1799, and the Diamond",
-      "description": "The history behind the prologue of The Moonstone: Tipu Sultan’s Mysore, the storming of 1799, the objects taken from the palace and the real diamonds behind the story. Nine slides.",
-      "tags": [
-        "The Moonstone",
-        "Historical context",
-        "Reading the text and its history.",
-        "Read the prologue as a document",
-        "Follow the plunder",
-        "Separate fact and invention"
-      ],
-      "href": "/resources/victorian/seringapatam-1799-diamond/",
-      "externalUrl": "/presentations/?presentation=seringapatam-1799-diamond",
-      "image": "/seringapatam-1799-diamond-cover.png",
-      "imageAlt": "Seringapatam, 1799, and the Diamond cover",
-      "relatedBooks": [
-        "/books/the-moonstone/"
-      ],
-      "search": "Seringapatam, 1799, and the Diamond The history behind the prologue of The Moonstone: Tipu Sultan’s Mysore, the storming of 1799, the objects taken from the palace and the real diamonds behind the story. Nine slides. The Moonstone Historical context Reading the text and its history. Read the prologue as a document Follow the plunder Separate fact and invention"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Vampire Before Dracula, 1725–1897",
-      "description": "The folk and literary background of Stoker’s novel: the Serbian vampire cases, the German poems, Polidori’s Vampyre, Varney, Carmilla and Dracula itself. Ten slides.",
-      "tags": [
-        "Dracula",
-        "Literary history",
-        "Reading the text and its history.",
-        "Read the case reports",
-        "Trace the aristocrat",
-        "Compare the formats"
-      ],
-      "href": "/resources/victorian/vampire-before-dracula/",
-      "externalUrl": "/presentations/?presentation=vampire-before-dracula",
-      "image": "/vampire-before-dracula-cover.png",
-      "imageAlt": "The Vampire Before Dracula, 1725–1897 cover",
-      "relatedBooks": [
-        "/books/dracula/",
-        "/books/carmilla/"
-      ],
-      "search": "The Vampire Before Dracula, 1725–1897 The folk and literary background of Stoker’s novel: the Serbian vampire cases, the German poems, Polidori’s Vampyre, Varney, Carmilla and Dracula itself. Ten slides. Dracula Literary history Reading the text and its history. Read the case reports Trace the aristocrat Compare the formats"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Gogol’s St Petersburg",
-      "description": "A period guide for readers of “The Overcoat” and the Petersburg stories: the city, Russia under Nicholas I, the Table of Ranks and Gogol’s years in the capital. Nine slides.",
-      "tags": [
-        "Gogol",
-        "Period context",
-        "Reading the text and its history.",
-        "Place Akaky in the Table",
-        "Walk Nevsky Prospect",
-        "Date the stories"
-      ],
-      "href": "/resources/victorian/gogol-st-petersburg/",
-      "externalUrl": "/presentations/?presentation=gogol-st-petersburg",
-      "image": "/gogol-st-petersburg-cover.png",
-      "imageAlt": "Gogol’s St Petersburg cover",
-      "relatedBooks": [
-        "/books/the-overcoat/"
-      ],
-      "search": "Gogol’s St Petersburg A period guide for readers of “The Overcoat” and the Petersburg stories: the city, Russia under Nicholas I, the Table of Ranks and Gogol’s years in the capital. Nine slides. Gogol Period context Reading the text and its history. Place Akaky in the Table Walk Nevsky Prospect Date the stories"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Sensation Novel, 1860–1880",
-      "description": "The genre of The Woman in White, Lady Audley’s Secret and The Moonstone: its ancestors, its writers, the law and detectives behind its plots and its critics. Eleven slides.",
-      "tags": [
-        "Sensation fiction",
-        "Genre",
-        "Reading the text and its history.",
-        "Find the law in the plot",
-        "Compare Whicher and Cuff",
-        "Answer the critics"
-      ],
-      "href": "/resources/victorian/sensation-novel-1860-1880/",
-      "externalUrl": "/presentations/?presentation=sensation-novel-1860-1880",
-      "image": "/sensation-novel-1860-1880-cover.png",
-      "imageAlt": "The Sensation Novel, 1860–1880 cover",
-      "relatedBooks": [
-        "/books/the-woman-in-white/",
-        "/books/the-moonstone/"
-      ],
-      "search": "The Sensation Novel, 1860–1880 The genre of The Woman in White, Lady Audley’s Secret and The Moonstone: its ancestors, its writers, the law and detectives behind its plots and its critics. Eleven slides. Sensation fiction Genre Reading the text and its history. Find the law in the plot Compare Whicher and Cuff Answer the critics"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Kite Runner: Walkthrough",
-      "description": "Amir and Hassan, the betrayal in the alley, the years in America, and what the return costs. Fifty-eight slides across the whole novel.",
-      "tags": [
-        "The Kite Runner",
-        "Walkthrough",
-        "Check the language and form",
-        "Does The Kite Runner allow Amir a genuine atonement for his betrayal of Hassan?"
-      ],
-      "href": "/resources/modern/kite-runner-walkthrough/",
-      "externalUrl": "/presentations/?presentation=kite-runner",
-      "image": "/The%20Kite%20Runner%20Overview.png",
-      "imageAlt": "The Kite Runner: Walkthrough cover",
-      "relatedBooks": [],
-      "search": "The Kite Runner: Walkthrough Amir and Hassan, the betrayal in the alley, the years in America, and what the return costs. Fifty-eight slides across the whole novel. The Kite Runner Walkthrough Check the language and form Does The Kite Runner allow Amir a genuine atonement for his betrayal of Hassan?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Handmaid’s Tale: Complete Guide",
-      "description": "How Gilead uses language and religion, what Offred can and cannot tell you, and where resistance shows. Eighteen slides.",
-      "tags": [
-        "The Handmaid’s Tale",
-        "Dystopia",
-        "Check the language and form",
-        "How does Gilead use language to control women in The Handmaid’s Tale?"
-      ],
-      "href": "/resources/modern/handmaids-tale-guide/",
-      "externalUrl": "/presentations/?presentation=handmaids-tale",
-      "image": "/Handmaid%27s%20Tale%20-%20Complete%20Guide.png",
-      "imageAlt": "The Handmaid’s Tale: Complete Guide cover",
-      "relatedBooks": [],
-      "search": "The Handmaid’s Tale: Complete Guide How Gilead uses language and religion, what Offred can and cannot tell you, and where resistance shows. Eighteen slides. The Handmaid’s Tale Dystopia Check the language and form How does Gilead use language to control women in The Handmaid’s Tale?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Half of a Yellow Sun: Diaspora, Nation and Exile",
-      "description": "Fourteen slides on Biafra and the three witnesses (Richard, Olanna and Ugwu) and the limits of what each of them can see.",
-      "tags": [
-        "Half of a Yellow Sun",
-        "Diaspora",
-        "Check the language and form",
-        "Who earns the right to tell Biafra’s story in Half of a Yellow Sun?"
-      ],
-      "href": "/resources/modern/half-of-a-yellow-sun-diaspora/",
-      "externalUrl": "/presentations/?presentation=half-of-a-yellow-sun",
-      "image": "/Half%20A%20Yellow%20Sun-%20Diaspora.png",
-      "imageAlt": "Half of a Yellow Sun: Diaspora, Nation and Exile cover",
-      "relatedBooks": [],
-      "search": "Half of a Yellow Sun: Diaspora, Nation and Exile Fourteen slides on Biafra and the three witnesses (Richard, Olanna and Ugwu) and the limits of what each of them can see. Half of a Yellow Sun Diaspora Check the language and form Who earns the right to tell Biafra’s story in Half of a Yellow Sun?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wide Sargasso Sea: A Study Guide",
-      "description": "The novel’s three parts, the voices in each, the settings, and the marriage at the centre of it. Twenty-one slides.",
-      "tags": [
-        "Wide Sargasso Sea",
-        "Study guide",
-        "Check the language and form",
-        "How does the divided narration of Wide Sargasso Sea answer the story told in Jane Eyre?"
-      ],
-      "href": "/resources/modern/wide-sargasso-sea-a-study-guide/",
-      "externalUrl": "/presentations/?presentation=wide-sargasso-sea-study-guide",
-      "image": "/Wide-Sargasso-Sea-A-Study-Guide.png",
-      "imageAlt": "Wide Sargasso Sea: A Study Guide cover",
-      "relatedBooks": [],
-      "search": "Wide Sargasso Sea: A Study Guide The novel’s three parts, the voices in each, the settings, and the marriage at the centre of it. Twenty-one slides. Wide Sargasso Sea Study guide Check the language and form How does the divided narration of Wide Sargasso Sea answer the story told in Jane Eyre?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wide Sargasso Sea & Post-Colonialism",
-      "description": "Eight slides on Rhys’s answer to Jane Eyre: the years after emancipation, the sea between two worlds, and the fragmented voices that tell Antoinette’s story.",
-      "tags": [
-        "Wide Sargasso Sea",
-        "Post-colonialism",
-        "Check the language and form",
-        "How does Rhys use divided narration to contest whose version of Antoinette’s story we believe?"
-      ],
-      "href": "/resources/modern/wide-sargasso-sea-post-colonialism/",
-      "externalUrl": "/presentations/?presentation=wide-sargasso-sea-post-colonialism",
-      "image": "/Wide-Sargasso-Sea-and-Post-Colonialism.png",
-      "imageAlt": "Wide Sargasso Sea & Post-Colonialism cover",
-      "relatedBooks": [],
-      "search": "Wide Sargasso Sea & Post-Colonialism Eight slides on Rhys’s answer to Jane Eyre: the years after emancipation, the sea between two worlds, and the fragmented voices that tell Antoinette’s story. Wide Sargasso Sea Post-colonialism Check the language and form How does Rhys use divided narration to contest whose version of Antoinette’s story we believe?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wide Sargasso Sea — Part 2",
-      "description": "Thirteen slides on the second part alone: the narration changing hands, and the mistrust that takes the marriage apart.",
-      "tags": [
-        "Wide Sargasso Sea",
-        "Part 2",
-        "Check the language and form",
-        "How far is the husband responsible for the collapse of the marriage in Part 2 of Wide Sargasso Sea?"
-      ],
-      "href": "/resources/modern/wide-sargasso-sea-part-2-rochester-antoinette-and-the-unravelling-of-a-marriage/",
-      "externalUrl": "/presentations/?presentation=wide-sargasso-sea-part-2",
-      "image": "/Wide-Sargasso-Sea-Part-2-Rochester-Antoinette-and-the-Unraveling-of-a-Marriage.png",
-      "imageAlt": "Wide Sargasso Sea — Part 2: Rochester, Antoinette, and the Unravelling of a Marriage cover",
-      "relatedBooks": [],
-      "search": "Wide Sargasso Sea — Part 2 Thirteen slides on the second part alone: the narration changing hands, and the mistrust that takes the marriage apart. Wide Sargasso Sea Part 2 Check the language and form How far is the husband responsible for the collapse of the marriage in Part 2 of Wide Sargasso Sea?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Wide Sargasso Sea — Part 3 Summary & Analysis",
-      "description": "The attic, the dream, the fire, and the return to Jane Eyre: the final part in fourteen slides.",
-      "tags": [
-        "Wide Sargasso Sea",
-        "Part 3",
-        "Check the language and form",
-        "Is the ending of Wide Sargasso Sea a defeat or an act of self-assertion?"
-      ],
-      "href": "/resources/modern/wide-sargasso-sea-part-3-summary-analysis/",
-      "externalUrl": "/presentations/?presentation=wide-sargasso-sea-part-3",
-      "image": "/Wide-Sargasso-Sea-Part-3-Summary-and-Analysis.png",
-      "imageAlt": "Wide Sargasso Sea — Part 3 Summary & Analysis cover",
-      "relatedBooks": [],
-      "search": "Wide Sargasso Sea — Part 3 Summary & Analysis The attic, the dream, the fire, and the return to Jane Eyre: the final part in fourteen slides. Wide Sargasso Sea Part 3 Check the language and form Is the ending of Wide Sargasso Sea a defeat or an act of self-assertion?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Algernon Blackwood: The Willows (1907)",
-      "description": "The Danube setting, the story’s narrative method, and Blackwood’s place in weird fiction. Eleven slides.",
-      "tags": [
-        "Algernon Blackwood",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Attend to the surroundings",
-        "Measure the uncertainty",
-        "Consider the weird"
-      ],
-      "href": "/resources/modern/blackwood-the-willows/",
-      "externalUrl": "/presentations/?presentation=blackwood-the-willows",
-      "image": "/blackwood-the-willows-cover.png",
-      "imageAlt": "Algernon Blackwood: The Willows (1907) cover",
-      "relatedBooks": [],
-      "search": "Algernon Blackwood: The Willows (1907) The Danube setting, the story’s narrative method, and Blackwood’s place in weird fiction. Eleven slides. Algernon Blackwood Text and publication Reading the text and its history. Attend to the surroundings Measure the uncertainty Consider the weird"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Weird Fiction and Algernon Blackwood",
-      "description": "A guide for readers of “The Willows”: what weird fiction is, Lovecraft’s definition, Blackwood’s life, the Danube setting, “The Wendigo” and Weird Tales. Ten slides.",
-      "tags": [
-        "Algernon Blackwood",
-        "Genre",
-        "Reading the text and its history.",
-        "Apply the definition",
-        "Map the river",
-        "Read the two stories together"
-      ],
-      "href": "/resources/modern/weird-fiction-blackwood/",
-      "externalUrl": "/presentations/?presentation=weird-fiction-blackwood",
-      "image": "/weird-fiction-blackwood-cover.png",
-      "imageAlt": "Weird Fiction and Algernon Blackwood cover",
-      "relatedBooks": [
-        "/books/the-willows/",
-        "/books/the-wendigo/"
-      ],
-      "search": "Weird Fiction and Algernon Blackwood A guide for readers of “The Willows”: what weird fiction is, Lovecraft’s definition, Blackwood’s life, the Danube setting, “The Wendigo” and Weird Tales. Ten slides. Algernon Blackwood Genre Reading the text and its history. Apply the definition Map the river Read the two stories together"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "A Lost Voice Recovered",
-      "description": "Nine slides on a Hughes foreword that vanished from English print: the prisoner’s testimony behind it, and its rediscovery in an archive.",
-      "tags": [
-        "Langston Hughes",
-        "Archival recovery",
-        "A story with two recoveries",
-        "A meeting on the road",
-        "A foreword crosses languages",
-        "The archive speaks again"
-      ],
-      "href": "/resources/american/langston-hughes-chain-gang-essay/",
-      "externalUrl": "/presentations/?presentation=lost-voice-recovered",
-      "image": "/01_a_lost_voice_recovered.png",
-      "imageAlt": "A Lost Voice Recovered: Langston Hughes and the Chain Gang cover",
-      "relatedBooks": [],
-      "search": "A Lost Voice Recovered Nine slides on a Hughes foreword that vanished from English print: the prisoner’s testimony behind it, and its rediscovery in an archive. Langston Hughes Archival recovery A story with two recoveries A meeting on the road A foreword crosses languages The archive speaks again"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "“Don’t Turn Back”",
-      "description": "Sixteen slides tracing “Mother to Son” into King’s public language (more than a dozen uses, including “I Have a Dream”) and on into Obama’s.",
-      "tags": [
-        "Langston Hughes",
-        "Political speech",
-        "A poem inside public speech",
-        "The staircase carries a voice",
-        "Echo becomes shared language",
-        "The image travels again"
-      ],
-      "href": "/resources/american/langston-hughes-dont-turn-back/",
-      "externalUrl": "/presentations/?presentation=dont-turn-back",
-      "image": "/03_dont_turn_back.png",
-      "imageAlt": "“Don’t Turn Back”: Langston Hughes, MLK, and Barack Obama cover",
-      "relatedBooks": [],
-      "search": "“Don’t Turn Back” Sixteen slides tracing “Mother to Son” into King’s public language (more than a dozen uses, including “I Have a Dream”) and on into Obama’s. Langston Hughes Political speech A poem inside public speech The staircase carries a voice Echo becomes shared language The image travels again"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Moby-Dick: Study Guide",
-      "description": "Ahab, Ishmael, and the whaling business that pays for the voyage, with the book’s changes of form set out. Sixteen slides.",
-      "tags": [
-        "Moby-Dick",
-        "Study guide",
-        "Check the language and form",
-        "Why does Melville give the telling of Moby-Dick to Ishmael, and not to Ahab?"
-      ],
-      "href": "/resources/moby-dick/study-guide/",
-      "externalUrl": "/presentations/?presentation=moby-dick",
-      "image": "/moby%20dick%20study%20guide.png",
-      "imageAlt": "Moby-Dick: Study Guide cover",
-      "relatedBooks": [
-        "/books/moby-dick/"
-      ],
-      "search": "Moby-Dick: Study Guide Ahab, Ishmael, and the whaling business that pays for the voyage, with the book’s changes of form set out. Sixteen slides. Moby-Dick Study guide Check the language and form Why does Melville give the telling of Moby-Dick to Ishmael, and not to Ahab?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Biography of Harper Lee (1926–2016)",
-      "description": "Monroeville, the years with Capote, the writing of Mockingbird, and the long silence afterwards. Ten slides.",
-      "tags": [
-        "Harper Lee",
-        "Biography",
-        "Check the dates and places",
-        "How far does To Kill a Mockingbird grow out of Harper Lee’s own Alabama childhood?"
-      ],
-      "href": "/resources/american/biography-of-harper-lee-1926-2016/",
-      "externalUrl": "/presentations/?presentation=biography-harper-lee",
-      "image": "/Biography%20of%20Harper%20Lee.png",
-      "imageAlt": "Biography of Harper Lee (1926–2016) cover",
-      "relatedBooks": [],
-      "search": "Biography of Harper Lee (1926–2016) Monroeville, the years with Capote, the writing of Mockingbird, and the long silence afterwards. Ten slides. Harper Lee Biography Check the dates and places How far does To Kill a Mockingbird grow out of Harper Lee’s own Alabama childhood?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "To Kill a Mockingbird: Character List & Major Themes",
-      "description": "Who everybody is in Maycomb, and the themes the trial brings to the surface. Twenty-one slides.",
-      "tags": [
-        "To Kill a Mockingbird",
-        "Characters and themes",
-        "Check the language and form",
-        "How does Scout’s childhood perspective shape the novel’s treatment of prejudice?"
-      ],
-      "href": "/resources/american/to-kill-a-mockingbird-character-list-major-themes/",
-      "externalUrl": "/presentations/?presentation=to-kill-a-mockingbird-characters",
-      "image": "/To%20Kill%20a%20Mockingbird%20Character%20List%20%26%20Major%20Themes.png",
-      "imageAlt": "To Kill a Mockingbird: Character List & Major Themes cover",
-      "relatedBooks": [],
-      "search": "To Kill a Mockingbird: Character List & Major Themes Who everybody is in Maycomb, and the themes the trial brings to the surface. Twenty-one slides. To Kill a Mockingbird Characters and themes Check the language and form How does Scout’s childhood perspective shape the novel’s treatment of prejudice?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Turning Point in The Great Gatsby",
-      "description": "The Plaza Hotel scene and what it settles: the confrontation, the drive home, and everything that follows. Nine slides.",
-      "tags": [
-        "The Great Gatsby",
-        "Turning point",
-        "Check the language and form",
-        "At what moment does Gatsby’s dream become unrecoverable, and how does Fitzgerald mark it?"
-      ],
-      "href": "/resources/american/turning-point-in-the-great-gatsby/",
-      "externalUrl": "/presentations/?presentation=turning-point-great-gatsby",
-      "image": "/Turning-Point-in-The-Great-Gatsby.png",
-      "imageAlt": "Turning Point in The Great Gatsby cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Turning Point in The Great Gatsby The Plaza Hotel scene and what it settles: the confrontation, the drive home, and everything that follows. Nine slides. The Great Gatsby Turning point Check the language and form At what moment does Gatsby’s dream become unrecoverable, and how does Fitzgerald mark it?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Biography of F. Scott Fitzgerald",
-      "description": "Princeton, Zelda, the money, and the decade that produced Gatsby. Sixteen slides.",
-      "tags": [
-        "F. Scott Fitzgerald",
-        "Biography",
-        "Check the records and dates",
-        "How did Fitzgerald’s Jazz Age career shape The Great Gatsby, and where does the novel resist a biographical reading?"
-      ],
-      "href": "/resources/american/biography-of-f-scott-fitzgerald/",
-      "externalUrl": "/presentations/?presentation=biography-f-scott-fitzgerald",
-      "image": "/Biography-of-F-Scott-Fitzgerald.png",
-      "imageAlt": "Biography of F. Scott Fitzgerald cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Biography of F. Scott Fitzgerald Princeton, Zelda, the money, and the decade that produced Gatsby. Sixteen slides. F. Scott Fitzgerald Biography Check the records and dates How did Fitzgerald’s Jazz Age career shape The Great Gatsby, and where does the novel resist a biographical reading?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Corruption, the American Dream, Symbolism, and Illusion in The Great Gatsby",
-      "description": "Eight slides on the novel’s symbols (the green light, the eyes, the valley of ashes) and the dream they undercut.",
-      "tags": [
-        "The Great Gatsby",
-        "Themes and symbols",
-        "Check the language and form",
-        "How does Fitzgerald use recurring symbols to expose the corruption beneath the novel’s versions of success?"
-      ],
-      "href": "/resources/american/corruption-the-american-dream-symbolism-and-illusion-in-the-great-gatsby/",
-      "externalUrl": "/presentations/?presentation=gatsby-corruption-symbolism-illusion",
-      "image": "/Corruption-the-American-Dream-Symbolism-and-Illusion-in-The-Great-Gatsby.png",
-      "imageAlt": "Corruption, the American Dream, Symbolism, and Illusion in The Great Gatsby cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Corruption, the American Dream, Symbolism, and Illusion in The Great Gatsby Eight slides on the novel’s symbols (the green light, the eyes, the valley of ashes) and the dream they undercut. The Great Gatsby Themes and symbols Check the language and form How does Fitzgerald use recurring symbols to expose the corruption beneath the novel’s versions of success?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Death of a Character & Important Relationships in The Great Gatsby",
-      "description": "Nine slides on the deaths in the novel and the relationships they expose, from Myrtle’s to Gatsby’s own.",
-      "tags": [
-        "The Great Gatsby",
-        "Relationships",
-        "Check the language and form",
-        "Whose failures weigh most in the death at the centre of The Great Gatsby?"
-      ],
-      "href": "/resources/american/death-of-a-character-important-relationships-in-the-great-gatsby/",
-      "externalUrl": "/presentations/?presentation=gatsby-death-relationships",
-      "image": "/Death-of-a-Character-and-Important-Relationships-in-The-Great-Gatsby.png",
-      "imageAlt": "Death of a Character & Important Relationships in The Great Gatsby cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Death of a Character & Important Relationships in The Great Gatsby Nine slides on the deaths in the novel and the relationships they expose, from Myrtle’s to Gatsby’s own. The Great Gatsby Relationships Check the language and form Whose failures weigh most in the death at the centre of The Great Gatsby?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Great Gatsby Essay Plan",
-      "description": "Eight slides building a single essay on setting, symbolism and the American Dream, with the structure and the evidence to use.",
-      "tags": [
-        "The Great Gatsby",
-        "Essay plan",
-        "Check the language and form",
-        "How does Fitzgerald use setting and symbol to question the American Dream in The Great Gatsby?"
-      ],
-      "href": "/resources/american/great-gatsby-essay-plan-setting-symbolism-the-american-dream/",
-      "externalUrl": "/presentations/?presentation=gatsby-essay-plan",
-      "image": "/Great-Gatsby-Essay-Plan-Setting-Symbolism-and-the-American-Dream.png",
-      "imageAlt": "Great Gatsby Essay Plan: Setting, Symbolism & the American Dream cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "The Great Gatsby Essay Plan Eight slides building a single essay on setting, symbolism and the American Dream, with the structure and the evidence to use. The Great Gatsby Essay plan Check the language and form How does Fitzgerald use setting and symbol to question the American Dream in The Great Gatsby?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Admiration for Gatsby in The Great Gatsby",
-      "description": "Nine slides on what Nick admires in Gatsby, and why he tells you so before he has told you anything else.",
-      "tags": [
-        "The Great Gatsby",
-        "Gatsby",
-        "Check the language and form",
-        "How far does Nick’s admiration for Gatsby survive what he learns about him?"
-      ],
-      "href": "/resources/american/admiration-for-gatsby-in-the-great-gatsby/",
-      "externalUrl": "/presentations/?presentation=admiration-for-gatsby",
-      "image": "/Admiration-for-Gatsby-in-The-Great-Gatsby.png",
-      "imageAlt": "Admiration for Gatsby in The Great Gatsby cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Admiration for Gatsby in The Great Gatsby Nine slides on what Nick admires in Gatsby, and why he tells you so before he has told you anything else. The Great Gatsby Gatsby Check the language and form How far does Nick’s admiration for Gatsby survive what he learns about him?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Things We Admire About Gatsby",
-      "description": "Eleven slides on Gatsby’s hope, his invention of himself and his generosity, and what the novel does with each of them.",
-      "tags": [
-        "The Great Gatsby",
-        "Character",
-        "Check the language and form",
-        "How far does the novel want us to admire Gatsby, and how far to judge him?"
-      ],
-      "href": "/resources/american/things-we-admire-about-gatsby/",
-      "externalUrl": "/presentations/?presentation=things-we-admire-gatsby",
-      "image": "/THINGS-WE-ADMIRE-ABOUT-GATSBY.png",
-      "imageAlt": "Things We Admire About Gatsby cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "Things We Admire About Gatsby Eleven slides on Gatsby’s hope, his invention of himself and his generosity, and what the novel does with each of them. The Great Gatsby Character Check the language and form How far does the novel want us to admire Gatsby, and how far to judge him?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Great Gatsby: Character Study Guide",
-      "description": "Nick as narrator, Daisy, Tom, Jordan and Gatsby, and what each of them is protecting. Fourteen slides.",
-      "tags": [
-        "The Great Gatsby",
-        "Characters",
-        "Check the language and form",
-        "How does Fitzgerald use the contrast between Gatsby and Tom Buchanan to weigh the values of their world?"
-      ],
-      "href": "/resources/american/the-great-gatsby-character-study-guide/",
-      "externalUrl": "/presentations/?presentation=great-gatsby-character-study",
-      "image": "/The-Great-Gatsby-Character-Study-Guide.png",
-      "imageAlt": "The Great Gatsby: Character Study Guide cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "The Great Gatsby: Character Study Guide Nick as narrator, Daisy, Tom, Jordan and Gatsby, and what each of them is protecting. Fourteen slides. The Great Gatsby Characters Check the language and form How does Fitzgerald use the contrast between Gatsby and Tom Buchanan to weigh the values of their world?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Great Gatsby: Corruption, Illusion & the American Dream",
-      "description": "Nine slides on money, class and illusion in the novel, and the question of who pays for that summer.",
-      "tags": [
-        "The Great Gatsby",
-        "American Dream",
-        "Check the language and form",
-        "Does The Great Gatsby condemn the American Dream itself, or only its corruption?"
-      ],
-      "href": "/resources/american/the-great-gatsby-corruption-illusion-the-american-dream/",
-      "externalUrl": "/presentations/?presentation=great-gatsby-corruption-illusion-v2",
-      "image": "/The-Great-Gatsby-Corruption-Illusion-and-the-American-Dream.png",
-      "imageAlt": "The Great Gatsby: Corruption, Illusion & the American Dream cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "The Great Gatsby: Corruption, Illusion & the American Dream Nine slides on money, class and illusion in the novel, and the question of who pays for that summer. The Great Gatsby American Dream Check the language and form Does The Great Gatsby condemn the American Dream itself, or only its corruption?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Great Gatsby: Notes & Critical Reading",
-      "description": "Sixteen slides of notes and criticism: how the novel has been read since 1925, and where the readings disagree.",
-      "tags": [
-        "The Great Gatsby",
-        "Critical reading",
-        "Check the language and form",
-        "How far does Nick’s narration control the reader’s judgement in The Great Gatsby?"
-      ],
-      "href": "/resources/american/the-great-gatsby-notes-critical-reading/",
-      "externalUrl": "/presentations/?presentation=great-gatsby-notes-critical-reading",
-      "image": "/The-Great-Gatsby-Notes-and-Critical-Reading.png",
-      "imageAlt": "The Great Gatsby: Notes & Critical Reading cover",
-      "relatedBooks": [
-        "/books/the-great-gatsby/"
-      ],
-      "search": "The Great Gatsby: Notes & Critical Reading Sixteen slides of notes and criticism: how the novel has been read since 1925, and where the readings disagree. The Great Gatsby Critical reading Check the language and form How far does Nick’s narration control the reader’s judgement in The Great Gatsby?"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Moby-Dick (1851): Publication and Revival",
-      "description": "Thirteen slides on the two first editions, the missing epilogue, the hyphen in the title, and the reviews that followed.",
-      "tags": [
-        "Moby-Dick (1851)",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Read the ending in context",
-        "Distinguish life and reading",
-        "Follow changing judgements"
-      ],
-      "href": "/resources/american/moby-dick-1851-publication/",
-      "externalUrl": "/presentations/?presentation=moby-dick-1851-publication",
-      "image": "/moby-dick-1851-publication-cover.png",
-      "imageAlt": "Moby-Dick (1851): Publication and Revival cover",
-      "relatedBooks": [
-        "/books/moby-dick/"
-      ],
-      "search": "Moby-Dick (1851): Publication and Revival Thirteen slides on the two first editions, the missing epilogue, the hyphen in the title, and the reviews that followed. Moby-Dick (1851) Text and publication Reading the text and its history. Read the ending in context Distinguish life and reading Follow changing judgements"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Jack London: White Fang (1906)",
-      "description": "Ten slides on London’s North, on writing from inside an animal’s head, and on the nature-fakers row that followed.",
-      "tags": [
-        "Jack London",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Examine the mirror",
-        "Read from inside the animal",
-        "Read the reply"
-      ],
-      "href": "/resources/american/white-fang-1906/",
-      "externalUrl": "/presentations/?presentation=white-fang-1906",
-      "image": "/white-fang-1906-cover.png",
-      "imageAlt": "Jack London: White Fang (1906) cover",
-      "relatedBooks": [],
-      "search": "Jack London: White Fang (1906) Ten slides on London’s North, on writing from inside an animal’s head, and on the nature-fakers row that followed. Jack London Text and publication Reading the text and its history. Examine the mirror Read from inside the animal Read the reply"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Mark Twain: Pudd’nhead Wilson (1894)",
-      "description": "The novel’s origins, Roxy and the arithmetic of racial fractions, and the fingerprints that settle the case. Thirteen slides.",
-      "tags": [
-        "Mark Twain",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Follow the separation",
-        "Attend to the fractions",
-        "Question the verdict"
-      ],
-      "href": "/resources/american/puddnhead-wilson-1894/",
-      "externalUrl": "/presentations/?presentation=puddnhead-wilson-1894",
-      "image": "/puddnhead-wilson-1894-cover.png",
-      "imageAlt": "Mark Twain: Pudd’nhead Wilson (1894) cover",
-      "relatedBooks": [],
-      "search": "Mark Twain: Pudd’nhead Wilson (1894) The novel’s origins, Roxy and the arithmetic of racial fractions, and the fingerprints that settle the case. Thirteen slides. Mark Twain Text and publication Reading the text and its history. Follow the separation Attend to the fractions Question the verdict"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Fingerprints and the Law, 1823–1902",
-      "description": "A context guide for Pudd’nhead Wilson: Purkyně and Herschel, Galton’s Finger Prints, the first criminal cases and Twain’s sources. Eight slides.",
-      "tags": [
-        "Pudd’nhead Wilson",
-        "Historical context",
-        "Reading the text and its history.",
-        "Date Wilson’s method",
-        "Trace the thumbprint",
-        "Find the twins"
-      ],
-      "href": "/resources/american/fingerprints-and-the-law/",
-      "externalUrl": "/presentations/?presentation=fingerprints-and-the-law",
-      "image": "/fingerprints-and-the-law-cover.png",
-      "imageAlt": "Fingerprints and the Law, 1823–1902 cover",
-      "relatedBooks": [
-        "/books/puddnhead-wilson/"
-      ],
-      "search": "Fingerprints and the Law, 1823–1902 A context guide for Pudd’nhead Wilson: Purkyně and Herschel, Galton’s Finger Prints, the first criminal cases and Twain’s sources. Eight slides. Pudd’nhead Wilson Historical context Reading the text and its history. Date Wilson’s method Trace the thumbprint Find the twins"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Two American Ghost Stories by Women",
-      "description": "Madeline Yale Wynne’s “The Little Room” and Olivia Howard Dunbar’s “The Shell of Sense”: the stories, their authors, the magazines and Dunbar’s essay on the ghost story. Nine slides.",
-      "tags": [
-        "Ghost stories",
-        "American literature",
-        "Reading the text and its history.",
-        "Who is telling it?",
-        "Read the magazine context",
-        "Set the essay beside the story"
-      ],
-      "href": "/resources/american/american-ghost-stories-women/",
-      "externalUrl": "/presentations/?presentation=american-ghost-stories-women",
-      "image": "/american-ghost-stories-women-cover.png",
-      "imageAlt": "Two American Ghost Stories by Women cover",
-      "relatedBooks": [
-        "/books/american-ghost-stories/"
-      ],
-      "search": "Two American Ghost Stories by Women Madeline Yale Wynne’s “The Little Room” and Olivia Howard Dunbar’s “The Shell of Sense”: the stories, their authors, the magazines and Dunbar’s essay on the ghost story. Nine slides. Ghost stories American literature Reading the text and its history. Who is telling it? Read the magazine context Set the essay beside the story"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "American Whaling, 1820–1860",
-      "description": "A period guide for Moby-Dick: the fleet at its height, the ports and the whales, the lay, the Essex, Melville’s own voyage and the industry’s decline. Twelve slides.",
-      "tags": [
-        "Moby-Dick",
-        "Period context",
-        "Reading the text and its history.",
-        "Work out the lay",
-        "Read the Essex beside the ending",
-        "Learn the trade’s words"
-      ],
-      "href": "/resources/american/american-whaling-1820-1860/",
-      "externalUrl": "/presentations/?presentation=american-whaling-1820-1860",
-      "image": "/american-whaling-1820-1860-cover.png",
-      "imageAlt": "American Whaling, 1820–1860 cover",
-      "relatedBooks": [
-        "/books/moby-dick/"
-      ],
-      "search": "American Whaling, 1820–1860 A period guide for Moby-Dick: the fleet at its height, the ports and the whales, the lay, the Essex, Melville’s own voyage and the industry’s decline. Twelve slides. Moby-Dick Period context Reading the text and its history. Work out the lay Read the Essex beside the ending Learn the trade’s words"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "The Klondike Gold Rush, 1896–1899",
-      "description": "A period guide for readers of Jack London: the strike on Rabbit Creek, the stampede over the passes, Dawson City, London’s own winter in the Yukon and the fiction he wrote from it. Thirteen slides.",
-      "tags": [
-        "Jack London",
-        "Period context",
-        "Reading the text and its history.",
-        "Follow London’s route",
-        "Read the figures",
-        "Learn the trail’s words"
-      ],
-      "href": "/resources/american/klondike-gold-rush-1896-1899/",
-      "externalUrl": "/presentations/?presentation=klondike-gold-rush-1896-1899",
-      "image": "/klondike-gold-rush-1896-1899-cover.png",
-      "imageAlt": "The Klondike Gold Rush, 1896–1899 cover",
-      "relatedBooks": [
-        "/books/call-of-the-wild/",
-        "/books/white-fang/"
-      ],
-      "search": "The Klondike Gold Rush, 1896–1899 A period guide for readers of Jack London: the strike on Rabbit Creek, the stampede over the passes, Dawson City, London’s own winter in the Yukon and the fiction he wrote from it. Thirteen slides. Jack London Period context Reading the text and its history. Follow London’s route Read the figures Learn the trail’s words"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Old New York, 1840–1880",
-      "description": "The city of Melville’s “Bartleby” and Wharton’s The Age of Innocence: Wall Street, the Court of Chancery, the Tombs, the Astors, riots, building and society. Thirteen slides.",
-      "tags": [
-        "New York",
-        "Period context",
-        "Reading the text and its history.",
-        "Map the two stories",
-        "Read the law and the prison",
-        "Old families and new money"
-      ],
-      "href": "/resources/american/old-new-york-1840-1880/",
-      "externalUrl": "/presentations/?presentation=old-new-york-1840-1880",
-      "image": "/old-new-york-1840-1880-cover.png",
-      "imageAlt": "Old New York, 1840–1880 cover",
-      "relatedBooks": [
-        "/books/bartleby-the-scrivener/"
-      ],
-      "search": "Old New York, 1840–1880 The city of Melville’s “Bartleby” and Wharton’s The Age of Innocence: Wall Street, the Court of Chancery, the Tombs, the Astors, riots, building and society. Thirteen slides. New York Period context Reading the text and its history. Map the two stories Read the law and the prison Old families and new money"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Edith Wharton: The Age of Innocence",
-      "description": "A reader’s guide to the 1920 novel and its New York: publication, the Pulitzer Prize, the setting, the story and characters, the title, Wharton’s life and the adaptations. Twelve slides.",
-      "tags": [
-        "Edith Wharton",
-        "Introduction",
-        "Reading the text and its history.",
-        "Read the opening night",
-        "Follow Archer’s choice",
-        "Read across fifty years"
-      ],
-      "href": "/resources/american/age-of-innocence/",
-      "externalUrl": "/presentations/?presentation=age-of-innocence",
-      "image": "/age-of-innocence-cover.png",
-      "imageAlt": "Edith Wharton: The Age of Innocence cover",
-      "relatedBooks": [],
-      "search": "Edith Wharton: The Age of Innocence A reader’s guide to the 1920 novel and its New York: publication, the Pulitzer Prize, the setting, the story and characters, the title, Wharton’s life and the adaptations. Twelve slides. Edith Wharton Introduction Reading the text and its history. Read the opening night Follow Archer’s choice Read across fifty years"
-    },
-    {
-      "type": "resource",
-      "typeLabel": "Slide guide",
-      "title": "Herman Melville: “Bartleby, the Scrivener”",
-      "description": "Melville’s Wall Street story: its publication in 1853 and 1856, a likely source, the people in the office, scriveners and copying, the story’s references and its afterlife. Fourteen slides.",
-      "tags": [
-        "Herman Melville",
-        "Text and publication",
-        "Reading the text and its history.",
-        "Find the first refusal",
-        "Read the lawyer",
-        "Follow the references"
-      ],
-      "href": "/resources/american/bartleby-the-scrivener/",
-      "externalUrl": "/presentations/?presentation=bartleby-the-scrivener",
-      "image": "/bartleby-the-scrivener-cover.png",
-      "imageAlt": "Herman Melville: Bartleby, the Scrivener cover",
-      "relatedBooks": [
-        "/books/bartleby-the-scrivener/",
-        "/books/moby-dick/"
-      ],
-      "search": "Herman Melville: “Bartleby, the Scrivener” Melville’s Wall Street story: its publication in 1853 and 1856, a likely source, the people in the office, scriveners and copying, the story’s references and its afterlife. Fourteen slides. Herman Melville Text and publication Reading the text and its history. Find the first refusal Read the lawyer Follow the references"
-    }
-  ],
   "studyEditions": [
     {
       "type": "study",
@@ -8669,7 +6356,7 @@
       "title": "Ancient & Epic",
       "description": "Homer’s Iliad and Odyssey in Samuel Butler’s prose, and Virgil’s Aeneid in John Dryden’s verse.",
       "href": "/ancient-epic/",
-      "image": "/assets/home/ancient-epic.jpg",
+      "image": "/The%20Odyssey.png",
       "imageAlt": "Ancient & Epic illustrated banner",
       "relatedBooks": [],
       "search": "Ancient & Epic Homer’s Iliad and Odyssey in Samuel Butler’s prose, and Virgil’s Aeneid in John Dryden’s verse. The Iliad covers a few weeks of the Trojan War and the anger of Achilles; the Odyssey is the long way home; the Aeneid follows Aeneas from burning Troy to Italy."
@@ -8680,7 +6367,7 @@
       "title": "Renaissance & Early Modern",
       "description": "Tudor verse, political thought, tragedy and epic: Skelton’s poems, More’s Utopia, Machiavelli’s The Prince, Marlowe’s Doctor Faustus, Webster’s The Duchess of Malfi, Milton’s Paradise Lost and the writings of Charles I. Most of them are about who holds power, and how.",
       "href": "/renaissance-early-modern/",
-      "image": "/assets/home/renaissance-early-modern.jpg",
+      "image": "/Paradise%20Lost%20Main%20Cover.png",
       "imageAlt": "Renaissance & Early Modern illustrated banner",
       "relatedBooks": [],
       "search": "Renaissance & Early Modern Tudor verse, political thought, tragedy and epic: Skelton’s poems, More’s Utopia, Machiavelli’s The Prince, Marlowe’s Doctor Faustus, Webster’s The Duchess of Malfi, Milton’s Paradise Lost and the writings of Charles I. Most of them are about who holds power, and how."
@@ -8691,7 +6378,7 @@
       "title": "Shakespeare",
       "description": "All thirty-seven plays and the poems in the standard Astor editions.",
       "href": "/shakespeare/",
-      "image": "/assets/home/shakespeare.jpg",
+      "image": "/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png",
       "imageAlt": "Shakespeare illustrated banner",
       "relatedBooks": [],
       "search": "Shakespeare All thirty-seven plays and the poems in the standard Astor editions. The longer scholarly editions, and the plays once printed under Shakespeare’s name (the Apocrypha), have shelves of their own."
@@ -8737,7 +6424,7 @@
       "type": "collection",
       "typeLabel": "Collection",
       "title": "Hardback Editions",
-      "description": "21 Astor books are also published in hardback, shown here in their hardback covers.",
+      "description": "21 Astor books in hardback.",
       "href": "/hardbacks/",
       "image": "/Great%20Gatsby%20Hardcover.png",
       "imageAlt": "Hardback Editions illustrated banner",
@@ -8764,7 +6451,7 @@
         "/books/american-christmas-stories/",
         "/books/american-ghost-stories/"
       ],
-      "search": "Hardback Editions 21 Astor books are also published in hardback, shown here in their hardback covers."
+      "search": "Hardback Editions 21 Astor books in hardback."
     },
     {
       "type": "collection",
@@ -8772,7 +6459,7 @@
       "title": "Restoration & Enlightenment",
       "description": "Behn’s Oroonoko, Defoe’s Robinson Crusoe, Swift’s Gulliver’s Travels and Richardson’s Pamela: an enslaved prince, a castaway, a satire dressed as a travel book, and a servant’s letters.",
       "href": "/restoration-enlightenment/",
-      "image": "/assets/home/restoration-enlightenment.jpg",
+      "image": "/Robinson%20Crusoe.png",
       "imageAlt": "Restoration & Enlightenment illustrated banner",
       "relatedBooks": [],
       "search": "Restoration & Enlightenment Behn’s Oroonoko, Defoe’s Robinson Crusoe, Swift’s Gulliver’s Travels and Richardson’s Pamela: an enslaved prince, a castaway, a satire dressed as a travel book, and a servant’s letters. Between them they show the English novel taking shape."
@@ -8783,7 +6470,7 @@
       "title": "Romantic & Regency",
       "description": "Goethe’s Werther, Wordsworth and Coleridge’s Lyrical Ballads, Coleridge’s poems and Ancient Mariner, the last book of poems Keats published, two of Austen’s novels and Mary Shelley’s Frankenstein.",
       "href": "/romantic-regency/",
-      "image": "/assets/home/romantic-regency.jpg",
+      "image": "/Pride%20and%20Prejudice.png",
       "imageAlt": "Romantic & Regency illustrated banner",
       "relatedBooks": [],
       "search": "Romantic & Regency Goethe’s Werther, Wordsworth and Coleridge’s Lyrical Ballads, Coleridge’s poems and Ancient Mariner, the last book of poems Keats published, two of Austen’s novels and Mary Shelley’s Frankenstein. Austen’s courtships answer to money and inheritance; Shelley’s creature learns to speak, and accuses the man who made him."
@@ -8794,7 +6481,7 @@
       "title": "Victorian",
       "description": "Dickens’s Christmas books and Great Expectations, Charlotte Brontë’s Jane Eyre and Emily Brontë’s Wuthering Heights, Hardy’s Tess of the d’Urbervilles, Wilkie Collins’s The Woman in White and The Moonstone, Stevenson’s Jekyll and Hyde, Stoker’s Dracula, Wilde’s Dorian Gray and The Importance of Being Earnest, Conan Doyle’s Sherlock Holmes, Wells’s The War of the Worlds, Henry James’s The Turn of the Screw and Ibsen’s A Doll’s House, with Victorian ghost stories and the comedy of Three Men in a Boat and The Diary of a Nobody.",
       "href": "/victorian/",
-      "image": "/assets/home/victorian.jpg",
+      "image": "/Jane%20Eyre%20Main%20Cover.png",
       "imageAlt": "Victorian illustrated banner",
       "relatedBooks": [],
       "search": "Victorian Dickens’s Christmas books and Great Expectations, Charlotte Brontë’s Jane Eyre and Emily Brontë’s Wuthering Heights, Hardy’s Tess of the d’Urbervilles, Wilkie Collins’s The Woman in White and The Moonstone, Stevenson’s Jekyll and Hyde, Stoker’s Dracula, Wilde’s Dorian Gray and The Importance of Being Earnest, Conan Doyle’s Sherlock Holmes, Wells’s The War of the Worlds, Henry James’s The Turn of the Screw and Ibsen’s A Doll’s House, with Victorian ghost stories and the comedy of Three Men in a Boat and The Diary of a Nobody."
@@ -8805,7 +6492,7 @@
       "title": "American Classics",
       "description": "American books from Hawthorne and Poe to Fitzgerald and Claude McKay: slavery and freedom in Douglass, Stowe and Twain, the sea in Moby-Dick and a Wall Street office in Bartleby, the Civil War in The Red Badge of Courage, the Klondike in Jack London, Harlem after the First World War in Home to Harlem, and ghost stories and Christmas stories from American magazines.",
       "href": "/american/",
-      "image": "/assets/home/american-classics.jpg",
+      "image": "/Moby%20Dick.png",
       "imageAlt": "American Classics illustrated banner",
       "relatedBooks": [],
       "search": "American Classics American books from Hawthorne and Poe to Fitzgerald and Claude McKay: slavery and freedom in Douglass, Stowe and Twain, the sea in Moby-Dick and a Wall Street office in Bartleby, the Civil War in The Red Badge of Courage, the Klondike in Jack London, Harlem after the First World War in Home to Harlem, and ghost stories and Christmas stories from American magazines."
@@ -8816,7 +6503,7 @@
       "title": "Modern Classics",
       "description": "Books from the turn of the twentieth century onwards: Kafka’s The Metamorphosis, Joyce’s Dubliners, Shaw’s Pygmalion, Woolf’s Mrs Dalloway, To the Lighthouse and A Room of One’s Own, Yeats’s The Tower, Wilfred Owen’s war poems, Chesterton, Mansfield and Orwell’s Animal Farm, with ghost stories by M. R. James and Algernon Blackwood and children’s classics from The Railway Children to The Wind in the Willows.",
       "href": "/modern/",
-      "image": "/assets/home/modern-classics.jpg",
+      "image": "/Mrs%20Dalloway%20Main%20Cover.png",
       "imageAlt": "Modern Classics illustrated banner",
       "relatedBooks": [],
       "search": "Modern Classics Books from the turn of the twentieth century onwards: Kafka’s The Metamorphosis, Joyce’s Dubliners, Shaw’s Pygmalion, Woolf’s Mrs Dalloway, To the Lighthouse and A Room of One’s Own, Yeats’s The Tower, Wilfred Owen’s war poems, Chesterton, Mansfield and Orwell’s Animal Farm, with ghost stories by M. R. James and Algernon Blackwood and children’s classics from The Railway Children to The Wind in the Willows."

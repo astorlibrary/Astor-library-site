@@ -10,8 +10,9 @@ const hrefs = (query, limit = 12) => shortlist(entries, query, limit).map(entry 
 
 test('every entry in the search index is a kind the search knows how to label', () => {
   for (const entry of entries) assert.ok(KINDS[entry.k], 'unknown kind ' + entry.k + ' on ' + entry.t);
-  assert.equal(kindInfo('Slide guide').access, 'Free account after 3 slides');
-  assert.equal(kindInfo('Study guide').access, 'Free on the web');
+  assert.ok(!entries.some(entry => entry.k === 'Slide guide' || /^\/(?:resources|presentations)\//.test(entry.h)), 'the retired slide guides are out of the search');
+  assert.equal(kindInfo('Study guide').access, undefined);
+  assert.ok(!entries.some(entry => /^\/(?:subjects|reading-routes|editorial|site-index)\//.test(entry.h)), 'the withdrawn pages are out of the search');
   assert.equal(kindInfo('Study Edition').access, 'Printed book');
 });
 
@@ -25,15 +26,14 @@ test('a line, and a book’s quotes, are found from the main search', () => {
   assert.equal(first('quotes from macbeth').h, '/guides/macbeth/quotations/');
 });
 
-test('a title lists the book, the web guide, its quotations and quizzes before the printed and slide guides', () => {
+test('a title lists the book, the web guide, its quotations and quizzes before the printed edition', () => {
   const list = shortlist(entries, 'Macbeth');
   assert.deepEqual(list.slice(0, 5).map(entry => entry.k), ['Book', 'Study guide', 'Key quotations', 'Revise', 'Study Edition']);
   assert.equal(list[1].h, '/guides/macbeth/');
   assert.ok(list.some(entry => entry.k === 'Close reading'), 'no close reading in the short list');
-  assert.ok(list.some(entry => entry.k === 'Slide guide'), 'no slide guide in the short list');
   const groups = grouped(entries, 'Macbeth').groups.map(group => group.name);
   assert.deepEqual(groups.slice(0, 2), ['Books', 'Study guides']);
-  assert.ok(groups.indexOf('Study guides') < groups.indexOf('Slide guides'));
+  assert.ok(!groups.includes('Slide guides'));
 });
 
 test('a character’s or a theme’s quotes are quotations, not a page with the word on it', () => {

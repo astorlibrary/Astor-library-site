@@ -1,0 +1,526 @@
+/* The catalogue: every Astor book, cover first.
+
+   Two views of the same list (assets/catalogue.js switches between them):
+   the covers, six to a row on a wide screen, with the title and author under
+   each; and a bibliographic list, one line to a book, giving the title and
+   author, the collection, the formats it is sold in and whether it has a
+   study guide. Search and the collection filters work on both. The older
+   catalogue rules in styles.css are undone here rather than edited there,
+   because other pages still share them. */
+
+.catalog-page.page-wrap {
+  max-width: 1280px;
+  padding: 40px 40px 88px;
+  font-family: var(--h-serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+/* The heading. */
+.catalog-page .catalog-hero {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--h-ink);
+}
+
+.catalog-page .catalog-hero::before {
+  display: none;
+}
+
+.catalog-page .catalog-hero h1 {
+  max-width: none;
+  margin: 0 0 10px;
+  color: var(--h-ink);
+  font-size: clamp(30px, 2.8vw, 38px);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: 0;
+}
+
+.catalog-page .catalog-hero .deck {
+  max-width: 36em;
+  margin: 0;
+  color: var(--h-ink-soft);
+  font-family: var(--h-serif);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* Search, the collections and the choice of view. */
+.catalog-page .catalog-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "label label"
+    "search search"
+    "filters view";
+  gap: 0 32px;
+  align-items: end;
+  margin: 30px 0 34px;
+  padding: 0 0 14px;
+  border: 0;
+  border-bottom: 1px solid var(--h-rule);
+  background: none;
+  box-shadow: none;
+}
+
+.catalog-page .catalog-tools label {
+  grid-area: label;
+  margin: 0 0 6px;
+  color: var(--h-ink-muted);
+  font-family: var(--h-serif);
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.catalog-page .catalog-search-row {
+  grid-area: search;
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  max-width: 40rem;
+  border-bottom: 2px solid var(--h-ink);
+}
+
+.catalog-page .catalog-search-row input {
+  flex: 1;
+  min-height: 48px;
+  padding: 0 2px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font-family: var(--h-serif);
+  font-size: 22px;
+}
+
+.catalog-page .catalog-search-row input::placeholder {
+  color: var(--h-ink-faint);
+  font-style: italic;
+}
+
+.catalog-page .catalog-search-row input:focus {
+  border: 0;
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 6px;
+}
+
+.catalog-page #catalog-count {
+  min-width: 0;
+  margin: 0;
+  color: var(--h-ink-muted);
+  font-family: var(--h-serif);
+  font-size: 17px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.catalog-page .catalog-filters {
+  grid-area: filters;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 18px 0 0;
+}
+
+.catalog-page .catalog-filter,
+.catalog-page .catalog-view button {
+  min-height: 0;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--h-ink-soft);
+  font-family: var(--h-serif);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.catalog-page .catalog-filter:hover,
+.catalog-page .catalog-view button:hover {
+  border: 0;
+  background: none;
+  color: var(--h-rubric);
+}
+
+.catalog-page .catalog-filter.is-active,
+.catalog-page .catalog-view button[aria-pressed="true"] {
+  border: 0;
+  background: none;
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.catalog-page .catalog-filter-toolkit {
+  margin-left: 0;
+  border-style: none;
+}
+
+.catalog-page .catalog-filter:focus-visible,
+.catalog-page .catalog-view button:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 3px;
+}
+
+.catalog-page .catalog-view {
+  grid-area: view;
+  display: flex;
+  gap: 18px;
+  padding-left: 22px;
+  border-left: 1px solid var(--h-rule);
+}
+
+.catalog-page .catalog-view[hidden] {
+  display: none;
+}
+
+/* Every card, either view. */
+.catalog-page .catalog-card {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+
+.catalog-page .catalog-card:hover {
+  border: 0;
+  box-shadow: none;
+  transform: none;
+}
+
+.catalog-page .catalog-card[hidden] {
+  display: none;
+}
+
+.catalog-page .catalog-cover img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: var(--h-paper-sunk);
+  box-shadow: none;
+  transition: none;
+  transform: none;
+}
+
+.catalog-page .catalog-card:hover img {
+  transform: none;
+}
+
+.catalog-page .catalog-cover:hover img,
+.catalog-page .catalog-cover:focus-visible img {
+  outline: 1px solid var(--h-rubric);
+  outline-offset: 3px;
+}
+
+.catalog-page .catalog-card-copy {
+  display: block;
+}
+
+.catalog-page .catalog-card-copy > p,
+.catalog-page .catalog-collection,
+.catalog-page .catalog-author {
+  font-family: var(--h-serif);
+}
+
+.catalog-page .catalog-card h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+}
+
+.catalog-page .catalog-card h2 a {
+  text-decoration: none;
+}
+
+.catalog-page .catalog-card h2 a:hover {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.catalog-page .catalog-collection {
+  margin: 0 0 2px;
+  color: var(--h-rubric);
+  font-size: 14px;
+  font-weight: 400;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.06em;
+  text-transform: none;
+}
+
+.catalog-page .catalog-author {
+  margin: 5px 0 0 !important;
+  color: var(--h-ink-soft);
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+/* With the 1px padding the link is a 24px target, clear of the title's. */
+.catalog-page .catalog-author a {
+  padding-block: 1px;
+  text-decoration: none;
+}
+
+.catalog-page .catalog-author a:hover {
+  color: var(--h-rubric);
+  text-decoration: underline;
+}
+
+.catalog-page .catalog-formats,
+.catalog-page .catalog-meta {
+  margin: 0 !important;
+  color: var(--h-ink-muted) !important;
+  font-size: 15px !important;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.4 !important;
+  text-transform: none;
+}
+
+.catalog-page .catalog-card .catalog-meta,
+.catalog-page .catalog-card .catalog-meta a {
+  font-variant-caps: normal;
+  letter-spacing: 0;
+}
+
+.catalog-page .catalog-meta a {
+  color: var(--h-ink-soft);
+  text-decoration-color: var(--h-rule-strong);
+  text-underline-offset: 3px;
+}
+
+.catalog-page .catalog-meta a:hover {
+  color: var(--h-rubric);
+}
+
+.catalog-page .catalog-card-copy > p.catalog-description {
+  display: none;
+}
+
+/* The covers. */
+.catalog-page .catalog-grid[data-view="covers"] {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 44px 28px;
+}
+
+.catalog-grid[data-view="covers"] .catalog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.catalog-grid[data-view="covers"] .catalog-cover {
+  display: block;
+  align-self: stretch;
+  margin-bottom: 12px;
+}
+
+.catalog-grid[data-view="covers"] .catalog-formats {
+  display: none;
+}
+
+.catalog-grid[data-view="covers"] .catalog-meta {
+  margin-top: 4px !important;
+}
+
+/* The list: one line to a book, ruled between. */
+.catalog-page .catalog-grid[data-view="list"] {
+  display: block;
+  border-top: 1px solid var(--h-rule);
+}
+
+.catalog-grid[data-view="list"] .catalog-card {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+.catalog-grid[data-view="list"] .catalog-cover {
+  align-self: center;
+}
+
+.catalog-grid[data-view="list"] .catalog-card:hover {
+  border-bottom: 1px solid var(--h-rule);
+}
+
+.catalog-grid[data-view="list"] .catalog-card-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2.2fr) minmax(0, 3fr) minmax(0, 1.4fr);
+  grid-template-areas: "title collection formats guide" "author collection formats guide";
+  gap: 0 24px;
+  align-items: baseline;
+}
+
+.catalog-grid[data-view="list"] h2 { grid-area: title; }
+.catalog-grid[data-view="list"] .catalog-author { grid-area: author; }
+.catalog-grid[data-view="list"] .catalog-collection { grid-area: collection; margin: 0; font-size: 15px; }
+.catalog-grid[data-view="list"] .catalog-formats { grid-area: formats; }
+.catalog-grid[data-view="list"] .catalog-meta { grid-area: guide; }
+
+.catalog-grid[data-view="list"] .catalog-author {
+  margin: 0 !important;
+  font-size: 15px;
+}
+
+.catalog-page .catalog-empty {
+  margin: 28px 0 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--h-ink-soft);
+  font-family: var(--h-serif);
+  font-size: 18px;
+}
+
+.catalog-page .catalog-empty a {
+  color: var(--h-rubric);
+  font-weight: 400;
+}
+
+@media (max-width: 1100px) {
+  .catalog-page .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 40px 24px;
+  }
+}
+
+@media (max-width: 999px) {
+  .catalog-page.page-wrap {
+    padding: 32px 28px 72px;
+  }
+
+  .catalog-page .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .catalog-page .catalog-tools {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "label" "search" "filters" "view";
+  }
+
+  .catalog-page .catalog-view {
+    margin-top: 12px;
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .catalog-grid[data-view="list"] .catalog-card-copy {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    grid-template-areas: "title collection" "author formats" "guide guide";
+  }
+}
+
+@media (max-width: 700px) {
+  .catalog-page.page-wrap {
+    padding: 26px 20px 60px;
+  }
+
+  .catalog-page .catalog-hero .deck {
+    font-size: 18px;
+  }
+
+  .catalog-page .catalog-search-row input {
+    font-size: 20px;
+  }
+
+  /* The collections scroll sideways on a phone, as before. */
+  .catalog-page .catalog-filters {
+    flex-wrap: nowrap;
+    margin-right: -20px;
+    margin-left: -20px;
+    padding: 0 20px 6px;
+    overflow-x: auto;
+    /* styles.css snaps the row with 15px of scroll padding, which left it
+       sitting 5px off the page margin. */
+    scroll-padding-inline: 20px;
+  }
+
+  .catalog-page .catalog-filter {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+
+  .catalog-page .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px 16px;
+  }
+}
+
+/* Two to a row on a phone, so the longer titles have room. */
+@media (max-width: 560px) {
+  .catalog-page .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+}
+
+@media (max-width: 700px) {
+
+  .catalog-page .catalog-card h2 {
+    font-size: 17px;
+  }
+
+  .catalog-page .catalog-author {
+    font-size: 15px;
+  }
+
+  .catalog-grid[data-view="covers"] .catalog-collection {
+    font-size: 13px;
+    letter-spacing: 0.03em;
+  }
+
+  .catalog-grid[data-view="list"] .catalog-card-copy {
+    display: block;
+  }
+
+  /* styles.css hides every other line of a card on a phone. */
+  .catalog-grid[data-view="list"] .catalog-card-copy > p.catalog-formats {
+    display: block;
+  }
+
+  .catalog-grid[data-view="list"] .catalog-collection {
+    margin-top: 4px;
+  }
+}
+
+@media (max-width: 374px) {
+  .catalog-page.page-wrap {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .catalog-page .catalog-filters {
+    margin-right: -16px;
+    margin-left: -16px;
+    padding-right: 16px;
+    padding-left: 16px;
+    scroll-padding-inline: 16px;
+  }
+
+  .catalog-page .catalog-grid[data-view="covers"] {
+    gap: 28px 14px;
+  }
+}

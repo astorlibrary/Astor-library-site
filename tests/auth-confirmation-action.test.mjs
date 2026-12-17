@@ -15,7 +15,7 @@ import {
 
 const projectOrigin = 'https://mxhptvdxouvfvfyhlhpy.supabase.co';
 const token = 'a'.repeat(64);
-const callback = 'https://astorlibrary.com/account/callback/?next=%2Fresources%2F';
+const callback = 'https://astorlibrary.com/account/callback/?next=%2Fguides%2F';
 const confirmationUrl = `${projectOrigin}/auth/v1/verify?token=${token}&type=signup&redirect_to=${encodeURIComponent(callback)}`;
 
 test('token-hash actions stay in the fragment and accept only published action types', () => {
@@ -29,9 +29,9 @@ test('token-hash actions stay in the fragment and accept only published action t
   assert.deepEqual(confirmationAction(`#token_hash=${tokenHash}&type=email_change`), {
     mode: 'token', tokenHash, type: 'email_change', next: null
   });
-  const resourceCallback = encodeURIComponent('https://astorlibrary.com/account/callback/?next=%2Fresources%2Fmacbeth%2F');
+  const resourceCallback = encodeURIComponent('https://astorlibrary.com/account/callback/?next=%2Fguides%2Fmacbeth%2F');
   assert.deepEqual(confirmationAction(`#token_hash=${tokenHash}&type=email&next=${resourceCallback}`), {
-    mode: 'token', tokenHash, type: 'email', next: '/resources/macbeth/'
+    mode: 'token', tokenHash, type: 'email', next: '/guides/macbeth/'
   });
   for (const invalid of [
     `#token_hash=${tokenHash}`,
@@ -40,7 +40,7 @@ test('token-hash actions stay in the fragment and accept only published action t
     `#token_hash=${tokenHash}&type=email&type=recovery`,
     `#token_hash=${tokenHash}&type=email&next=https%3A%2F%2Fevil.example%2F`,
     `#token_hash=${tokenHash}&type=email&next=%2F%2Fevil.example%2F`,
-    `#token_hash=${tokenHash}&type=email&next=${encodeURIComponent('https://astorlibrary.com/account/?next=%2Fresources%2F')}`,
+    `#token_hash=${tokenHash}&type=email&next=${encodeURIComponent('https://astorlibrary.com/account/?next=%2Fguides%2F')}`,
     `#token_hash=${tokenHash}&type=recovery&next=${resourceCallback}`,
     `#token_hash=${tokenHash}&type=email_change&next=${resourceCallback}`,
     `#token_hash=${tokenHash}%2F&type=email`
@@ -174,7 +174,7 @@ test('a token hash is verified only on submit and the secret is cleared before r
   await submitHandler({ preventDefault() {} });
   assert.deepEqual(verified, [{ tokenHash, type: 'email' }]);
   assert.equal(clearCount, 1);
-  assert.deepEqual(navigations, [['/resources/', true]]);
+  assert.deepEqual(navigations, [['/account/', true]]);
 });
 
 test('the first secure-email-change confirmation reports success without staying busy', async () => {

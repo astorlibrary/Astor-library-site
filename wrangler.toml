@@ -16,4 +16,5 @@ directory = "./dist"
 binding = "ASSETS"
 html_handling = "force-trailing-slash"
 not_found_handling = "404-page"
-run_worker_first = ["/go/*", "/api/*", "/assets/presentations/*"]
+# The retired slide-guide addresses are answered by the Worker (301 or 410).
+run_worker_first = ["/go/*", "/api/*", "/resources", "/resources/*", "/presentations", "/presentations/*", "/assets/presentations/*", "/assets/presentation-backdrops/*"]

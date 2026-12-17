@@ -304,7 +304,7 @@ function renderGraph(mount, book, state, onToggle) {
   const inner = (mount.clientWidth || 640) - parseFloat(style.paddingLeft || 0) - parseFloat(style.paddingRight || 0);
   const width = Math.max(260, Math.floor(inner));
   const narrow = width < 560;
-  const fontSize = narrow ? 12 : 13;
+  const fontSize = narrow ? 13 : 15;
   const lineHeight = Math.round(fontSize * 1.22);
   const measure = textMeasurer(mount, fontSize);
   const lineLimit = narrow ? Math.min(84, width * 0.24) : 170;
@@ -403,6 +403,13 @@ function renderGraph(mount, book, state, onToggle) {
     const textX = item.anchor === 'middle' ? point.x : item.anchor === 'start' ? item.box.left + shiftX : item.box.right + shiftX;
     const text = svgEl('text', { class: 'astor-node-label', 'text-anchor': item.anchor, 'font-size': fontSize });
     item.lines.forEach((line, index) => {
+      // A name set on two lines keeps the space between its words in the
+      // text a screen reader takes from it, in a tspan with no width.
+      if (index > 0) {
+        const gap = svgEl('tspan', { 'font-size': 0 });
+        gap.textContent = ' ';
+        text.append(gap);
+      }
       const span = svgEl('tspan', { x: Math.round(textX * 10) / 10, y: Math.round((item.box.top + shiftY + index * lineHeight + fontSize * 0.86) * 10) / 10 });
       span.textContent = line;
       text.append(span);

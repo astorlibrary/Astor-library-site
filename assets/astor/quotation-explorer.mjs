@@ -258,17 +258,16 @@ function activeChips() {
     if (!state[key]) continue;
     chips.push(el('button', {
       class: 'astor-chip', type: 'button', 'aria-label': 'Remove the filter ' + nameOf(key, state[key]),
-      text: nameOf(key, state[key]) + ' ×',
       onclick: () => {
         state[key] = '';
         if (key === 'book') state.character = '';
         changed();
       }
-    }));
+    }, [key === 'book' ? el('i', { text: nameOf(key, state[key]) }) : nameOf(key, state[key]), ' ×']));
   }
   if (state.query.trim()) {
     chips.push(el('button', {
-      class: 'astor-chip', type: 'button', 'aria-label': 'Clear the search',
+      class: 'astor-chip', type: 'button', 'aria-label': 'Clear the search “' + state.query.trim() + '”',
       text: '“' + state.query.trim() + '” ×',
       onclick: () => { state.query = ''; searchInput.value = ''; changed(); }
     }));
@@ -328,15 +327,21 @@ function card(quotation) {
     links.append(save);
   }
 
+  // The line with its source, then the note on it, as a guide sets its key
+  // quotations: on a wide screen the note stands in the margin beside the line.
   return el('article', { class: 'astor-qx-card' }, [
-    el('blockquote', {}, [el('p', { text: quotation.text })]),
-    el('p', { class: 'astor-qx-source', text: source }),
-    quotation.context ? el('p', { class: 'astor-qx-context', text: quotation.context }) : null,
-    quotation.analysis ? el('p', { class: 'astor-qx-analysis', text: quotation.analysis }) : null,
-    themes.length || techniques.length ? el('div', { class: 'astor-qx-tags' }, [
-      themes.length ? el('p', {}, [el('span', { text: 'Themes' }), ...themes]) : null,
-      techniques.length ? el('p', {}, [el('span', { text: 'Techniques' }), ...techniques]) : null
-    ]) : null,
-    links
+    el('div', { class: 'astor-qx-line' }, [
+      el('blockquote', {}, [el('p', { text: quotation.text })]),
+      el('p', { class: 'astor-qx-source', text: source })
+    ]),
+    el('div', { class: 'astor-qx-note' }, [
+      quotation.context ? el('p', { class: 'astor-qx-context', text: quotation.context }) : null,
+      quotation.analysis ? el('p', { class: 'astor-qx-analysis', text: quotation.analysis }) : null,
+      themes.length || techniques.length ? el('div', { class: 'astor-qx-tags' }, [
+        themes.length ? el('p', {}, [el('span', { text: 'Themes' }), ...themes]) : null,
+        techniques.length ? el('p', {}, [el('span', { text: 'Techniques' }), ...techniques]) : null
+      ]) : null,
+      links
+    ])
   ]);
 }

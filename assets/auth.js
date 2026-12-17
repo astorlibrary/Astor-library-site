@@ -93,28 +93,6 @@
     return api('config');
   }
 
-  function library(cursor = '') {
-    const query = new URLSearchParams();
-    if (typeof cursor === 'string' && /^[A-Za-z0-9_-]{1,512}$/.test(cursor)) query.set('cursor', cursor);
-    const suffix = query.toString();
-    return sameOriginApi(`/api/account/library${suffix ? `?${suffix}` : ''}`);
-  }
-
-  function resourceAction(action, resourceId, lastSlide) {
-    if (!['view', 'save', 'unsave'].includes(action)) {
-      return Promise.reject(new TypeError('Unknown resource action.'));
-    }
-    const id = typeof resourceId === 'string' ? resourceId.trim() : '';
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)) {
-      return Promise.reject(new TypeError('A valid Astor resource ID is required.'));
-    }
-
-    const body = { action, resourceId: id };
-    const slide = Number(lastSlide);
-    if (Number.isSafeInteger(slide) && slide > 0) body.lastSlide = slide;
-    return sameOriginApi('/api/account/resource', { method: 'POST', body });
-  }
-
   async function deleteAccount(confirmation, password) {
     const result = await sameOriginApi('/api/account/delete', {
       method: 'POST',
@@ -135,8 +113,6 @@
     signOut,
     accountHref,
     configuration,
-    library,
-    resourceAction,
     deleteAccount
   };
 

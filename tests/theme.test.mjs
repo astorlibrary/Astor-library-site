@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const theme = read('assets/theme.css');
-const sheets = ['styles', 'astor-study', 'navigation', 'home', 'account', 'seasons', 'presentation-viewer', 'seasonal-theme']
+const sheets = ['styles', 'astor-study', 'navigation', 'editorial', 'home', 'account', 'seasons', 'seasonal-theme', 'catalogue']
   .map(name => ({ name, css: read(`assets/${name}.css`) }));
 
 const declared = css => new Set([...css.matchAll(/(--[\w-]+)\s*:/g)].map(match => match[1]));
@@ -28,7 +28,7 @@ test('every dark-only token read by a stylesheet has a light fallback', () => {
 
 test('every theme token the stylesheets reach for is defined for dark mode', () => {
   const family = /^--(surface|surface-paper|surface-sand|surface-rgb|tint-amount|tint-ground|text|text-soft|text-muted|text-faint|line-rgb|wine-text|wine-rgb|gold-text|green-text|green-rgb|red-text|red-rgb|navy-rule|map-[a-z-]+|[a-z-]+-ink)$/;
-  const inline = [...['about', 'editorial', 'presentations', 'reading-routes', 'resources', 'site-index', 'study']
+  const inline = [...['about', 'study', 'gone']
     .map(page => ({ name: `${page}/index.html`, css: read(`${page}/index.html`) }))];
   for (const { name, css } of [...sheets, ...inline]) {
     for (const [, token] of css.matchAll(/var\((--[\w-]+)\s*,/g)) {
@@ -62,7 +62,7 @@ function resolveTheme({ saved, system, storageThrows = false }) {
   const script = html.match(/<script data-theme-init>([\s\S]*?)<\/script>/)[1];
   const attributes = {};
   const style = {};
-  const meta = { content: '#fffaf4', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
+  const meta = { content: '#f9f4ed', setAttribute(name, content) { if (name === 'content') meta.content = content; } };
   const root = {
     setAttribute: (name, content) => { attributes[name] = content; },
     style,
@@ -77,8 +77,8 @@ function resolveTheme({ saved, system, storageThrows = false }) {
 }
 
 test('first paint uses the saved choice, else the system setting, else light', () => {
-  assert.deepEqual(resolveTheme({ saved: 'dark', system: 'light' }), { theme: 'dark', scheme: 'dark', chrome: '#1b1714' });
-  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#fffaf4' });
+  assert.deepEqual(resolveTheme({ saved: 'dark', system: 'light' }), { theme: 'dark', scheme: 'dark', chrome: '#141518' });
+  assert.deepEqual(resolveTheme({ saved: 'light', system: 'dark' }), { theme: 'light', scheme: 'light', chrome: '#f9f4ed' });
   assert.equal(resolveTheme({ system: 'dark' }).theme, 'dark');
   assert.equal(resolveTheme({ system: 'light' }).theme, 'light');
   assert.equal(resolveTheme({ saved: 'sepia', system: 'dark' }).theme, 'dark', 'an unknown stored value is ignored');

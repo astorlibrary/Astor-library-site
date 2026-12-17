@@ -384,7 +384,8 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 }
 
 .guide-entry .guide-entry-lines a {
-  color: var(--wine-text, var(--ed-wine));
+  color: var(--h-ink-soft, var(--ed-soft));
+  text-decoration-color: var(--h-rule-strong, var(--ed-rule-strong));
   font-family: var(--serif);
   font-size: 16px;
   text-underline-offset: 3px;
@@ -409,7 +410,8 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 }
 
 .guide-scenes .guide-scene-lines a {
-  color: var(--wine-text, var(--ed-wine));
+  color: var(--h-ink-soft, var(--ed-soft));
+  text-decoration-color: var(--h-rule-strong, var(--ed-rule-strong));
   font-family: var(--serif);
   font-size: 16px;
   text-underline-offset: 3px;
@@ -441,6 +443,13 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
 .guide-read[aria-pressed="true"]::before {
   content: "\2713\00a0";
+}
+
+/* Key lines named under a character or a scene are cross-references, set in
+   the softer ink like the themes under a quotation. */
+.guide-entry .guide-entry-lines a:hover,
+.guide-scenes .guide-scene-lines a:hover {
+  color: var(--h-rubric, var(--ed-wine));
 }
 
 /* Characters, themes, form and language. */
@@ -626,10 +635,21 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   text-decoration: none;
 }
 
-/* The line a reader was sent to: a rule in the margin, no wash of colour. */
-.guide-quote.is-target,
-.guide-quote:target {
-  box-shadow: -14px 0 0 var(--surface-paper, var(--ed-paper)), -18px 0 0 var(--wine-text, var(--ed-wine));
+/* The line a reader was sent to: a rule in the margin, no wash of colour.
+   (It was drawn as a shadow, which the house sheet removes.) */
+.guide-quote {
+  position: relative;
+}
+
+.guide-quote.is-target::before,
+.guide-quote:target::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  bottom: 22px;
+  left: -14px;
+  width: 2px;
+  background: var(--h-rubric, var(--ed-wine));
 }
 
 .guide-quote[hidden],
@@ -955,15 +975,16 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
 .guide-links .guide-link-main {
   padding: 11px 20px;
-  background: var(--ed-wine);
-  color: #fffaf4;
-  font-weight: 600;
+  background: var(--h-action);
+  color: var(--h-action-ink);
+  font-weight: 500;
   text-decoration: none;
 }
 
 .guide-links .guide-link-main:hover,
 .guide-links .guide-link-main:focus-visible {
-  background: #14233a;
+  background: var(--h-action-deep);
+  color: var(--h-action-ink);
 }
 
 /* Context. */
@@ -993,21 +1014,28 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
   border-top: 1px solid var(--line, rgba(31, 27, 24, 0.08));
 }
 
+/* A chronology as a printed edition sets one: the year in roman figures, the
+   event in roman on its own line in the ink, and its account beneath in the
+   softer ink, as the places and the critics below are set. No bold. */
 .guide-dates dt {
   color: var(--text, var(--ed-ink));
-  font: 600 17px/1.5 var(--serif);
+  font: 400 19px/1.4 var(--serif);
   font-variant-numeric: lining-nums tabular-nums;
 }
 
 .guide-dates dd {
   margin: 0;
   color: var(--text-soft, var(--ed-soft));
-  font: 400 18px/1.5 var(--serif);
+  font: 400 17px/1.5 var(--serif);
 }
 
 .guide-dates dd strong {
+  display: block;
+  margin-bottom: 2px;
   color: var(--text, var(--ed-ink));
-  font-weight: 600;
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.4;
 }
 
 .guide-place-list > div {
@@ -1016,7 +1044,8 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 }
 
 .guide-place-list dt {
-  font: 600 18px/1.4 var(--serif);
+  color: var(--text, var(--ed-ink));
+  font: 400 19px/1.4 var(--serif);
 }
 
 .guide-place-list dd {
@@ -1364,6 +1393,394 @@ html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
   .guide-quote {
     break-inside: avoid;
+  }
+}
+
+/* --- Margin notes ------------------------------------------------------------
+
+   On a wide screen a part of a guide is set like a page of an annotated
+   edition: the text block, and the notes beside it in the outer margin. The
+   article keeps to the text block; what carries a note reaches across into
+   the margin and sets the note there, level with what it is a note on:
+
+   - key quotations: the line and where it comes in the text block, the
+     analysis and its themes in the margin;
+   - themes: each line of evidence in the text block, what it shows beside it;
+   - characters: who they are in the text block, their key lines beside it;
+   - what happens: each scene in the text block, its key line beside it;
+   - form and language: how the book uses each term in the text block, what
+     the term means beside it, as a glossary sets its definitions;
+   - context: the chronology in the text block; the map in the text block
+     with its key beside it, as an atlas sets one; each critic's account in
+     the text block and the work it comes from beside the name.
+
+   Below this width the notes follow what they belong to, as before. */
+
+@media (min-width: 1180px) {
+  .guide-part {
+    --guide-margin: 17.5rem;
+    --guide-gutter: 44px;
+    --guide-reach: calc(var(--guide-margin) + var(--guide-gutter));
+    max-width: 1320px;
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  .guide-part .guide-layout {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .guide-part .guide-article {
+    max-width: none;
+    padding-right: var(--guide-reach);
+  }
+
+  .guide-body-quotations > .guide-jump,
+  .guide-body-quotations > .guide-line-index,
+  .guide-body-quotations .guide-quote-group,
+  .guide-body-themes > .guide-jump,
+  .guide-body-themes .guide-entry,
+  .guide-body-characters > .guide-jump,
+  .guide-body-characters .guide-entry,
+  .guide-body-form-and-language > .guide-jump,
+  .guide-body-form-and-language .guide-entry,
+  .guide-body-what-happens > .guide-jump,
+  .guide-body-what-happens .guide-stage {
+    margin-right: calc(-1 * var(--guide-reach));
+  }
+
+  .guide-body-themes .guide-entry > :not(.guide-evidence),
+  .guide-body-what-happens .guide-stage > :not(.guide-scenes) {
+    margin-right: var(--guide-reach);
+  }
+
+  .guide-body .guide-quote-note .guide-label {
+    margin-bottom: 6px;
+  }
+
+  /* The note itself: smaller than the text, roman, in the softer ink. */
+  .guide-body .guide-quote-note p:not(.guide-label),
+  .guide-body .guide-evidence-note {
+    color: var(--h-ink-soft, var(--ed-soft));
+    font-size: 16.5px;
+    line-height: 1.55;
+  }
+
+  /* Key quotations. The spare last row takes up a long note, so the line and
+     where it comes stay together at the top. */
+  .guide-quote {
+    grid-template-columns: 6.5rem 28px minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: auto auto 1fr auto;
+    gap: 0;
+  }
+
+  .guide-quote-ref {
+    grid-column: 1;
+    grid-row: 1 / 5;
+  }
+
+  .guide-quote-main {
+    display: contents;
+  }
+
+  .guide-quote blockquote {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .guide-body .guide-quote-moment {
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .guide-quote-note {
+    grid-column: 5;
+    grid-row: 1 / 4;
+    margin-top: 4px;
+  }
+
+  .guide-body .guide-quote-tags {
+    grid-column: 5;
+    grid-row: 4;
+    margin-top: 10px;
+  }
+
+  /* Themes. */
+  .guide-evidence-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    align-items: start;
+  }
+
+  .guide-evidence-item .guide-example {
+    grid-column: 1;
+    margin: 0;
+  }
+
+  .guide-body .guide-evidence-note {
+    grid-column: 3;
+    padding: 3px 0 0;
+  }
+
+  /* Characters. The rows past the last paragraph are spare, for the same
+     reason as above. */
+  .guide-body-characters .guide-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: repeat(8, auto) 1fr;
+    align-items: start;
+  }
+
+  .guide-body-characters .guide-entry > * {
+    grid-column: 1;
+  }
+
+  .guide-body-characters .guide-entry > .guide-entry-lines {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    margin: 4px 0 0;
+  }
+
+  .guide-body-characters .guide-entry-lines .guide-label {
+    display: block;
+    margin: 0 0 4px;
+  }
+
+  /* Form and language. The definition stands in the margin level with the
+     term, in the margin's smaller size; the text block keeps the term, how
+     the book uses it and the example. */
+  .guide-body-form-and-language .guide-entry {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: repeat(6, auto) 1fr;
+    align-items: start;
+  }
+
+  .guide-body-form-and-language .guide-entry > * {
+    grid-column: 1;
+  }
+
+  .guide-body-form-and-language .guide-entry > .guide-definition {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    margin: 6px 0 0 !important;
+    color: var(--h-ink-soft, var(--ed-soft)) !important;
+    font-size: 16.5px !important;
+    line-height: 1.55;
+  }
+
+  /* Context. The sections reach across so their rules run the width of the
+     page, as the other parts' do; what is not a note stays in the text
+     block. */
+  .guide-body-context > .guide-jump,
+  .guide-body-context > section {
+    margin-right: calc(-1 * var(--guide-reach));
+  }
+
+  .guide-body-context .guide-dates > *,
+  .guide-body-context .guide-criticism > :not(.guide-critic) {
+    margin-right: var(--guide-reach);
+  }
+
+  .guide-body-context .guide-places {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+
+  .guide-body-context .guide-places > * {
+    grid-column: 1;
+  }
+
+  .guide-body-context .guide-places > .guide-place-list {
+    grid-column: 3;
+    grid-row: 2 / -1;
+    margin: 14px 0 0;
+  }
+
+  .guide-body-context .guide-place-list > div {
+    padding: 8px 0 9px;
+  }
+
+  .guide-body-context .guide-place-list > div:first-child {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .guide-body-context .guide-place-list dt {
+    font-size: 17.5px;
+  }
+
+  .guide-body-context .guide-place-list dd {
+    color: var(--h-ink-soft, var(--ed-soft));
+    font-size: 16.5px;
+    line-height: 1.55;
+  }
+
+  .guide-body-context .guide-critic {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    grid-template-rows: auto auto 1fr;
+    align-items: start;
+  }
+
+  .guide-body-context .guide-critic > * {
+    grid-column: 1;
+  }
+
+  .guide-body-context .guide-critic > .guide-critic-work {
+    grid-column: 3;
+    grid-row: 1 / -1;
+    margin: 5px 0 0 !important;
+    color: var(--h-ink-soft, var(--ed-soft)) !important;
+    font-size: 16.5px !important;
+    line-height: 1.55;
+  }
+
+  /* What happens. */
+  .guide-body-what-happens .guide-scenes > div {
+    grid-template-columns: 5.5rem 16px minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    gap: 0;
+  }
+
+  .guide-body-what-happens .guide-scenes dt {
+    grid-column: 1;
+  }
+
+  .guide-body-what-happens .guide-scenes dd {
+    grid-column: 3 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--guide-gutter) var(--guide-margin);
+    align-items: start;
+  }
+
+  .guide-body-what-happens .guide-scenes .guide-scene-lines {
+    grid-column: 3;
+    grid-row: 1;
+    margin: 2px 0 0;
+  }
+
+  .guide-body-what-happens .guide-scene-lines .guide-label {
+    display: block;
+    margin: 0 0 2px;
+  }
+
+  /* The line a reader was sent to is marked in the inner margin. */
+  .guide-quote.is-target::before,
+  .guide-quote:target::before {
+    left: -18px;
+  }
+}
+
+/* --- Finding one's way through the notes on a phone ----------------------
+
+   Without a margin the notes follow their text, so the page grows long. The
+   line of links under the heading stays at the top of the screen, under the
+   masthead, and marks the act, theme or person being read; two steps at its
+   end go to the previous and the next note. assets/astor/guide.mjs adds the
+   steps and the marking, and measures the masthead. */
+
+.guide-steps {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .guide-part .guide-body > .guide-jump {
+    position: sticky;
+    top: var(--guide-sticky-top, 0px);
+    z-index: 4;
+    margin: 0 -24px 26px;
+    padding: 0 0 0 24px;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0;
+    background: var(--h-paper, var(--ed-paper));
+  }
+
+  .guide-part .guide-body > .guide-jump > .guide-label {
+    display: none;
+  }
+
+  .guide-part .guide-body > .guide-jump ul {
+    flex: 1 1 auto;
+    flex-wrap: nowrap;
+    gap: 0 20px;
+    padding-right: 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .guide-part .guide-body > .guide-jump ul::-webkit-scrollbar {
+    display: none;
+  }
+
+  .guide-part .guide-body > .guide-jump a {
+    padding: 11px 0 10px;
+    border-bottom-width: 2px;
+    white-space: nowrap;
+  }
+
+  .guide-part .guide-body > .guide-jump a[aria-current="true"] {
+    color: var(--h-rubric, var(--ed-wine));
+    border-bottom-color: currentColor;
+  }
+
+  .guide-steps {
+    flex: none;
+    display: flex;
+    border-left: 1px solid var(--h-rule, var(--ed-rule));
+  }
+
+  .guide-step {
+    width: 46px;
+    min-height: 44px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: none;
+    color: var(--h-ink, var(--ed-ink));
+    cursor: pointer;
+  }
+
+  .guide-step + .guide-step {
+    border-left: 1px solid var(--h-rule, var(--ed-rule));
+  }
+
+  .guide-step:hover,
+  .guide-step:focus-visible {
+    color: var(--h-rubric, var(--ed-wine));
+  }
+
+  .guide-step:disabled {
+    color: var(--h-ink-faint, var(--ed-muted));
+    cursor: default;
+  }
+
+  .guide-step svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  /* A note arrived at by a step, or a link, clears the masthead and the line. */
+  .guide-part :is(.guide-quote, .guide-quote-group, .guide-entry, .guide-stage, .guide-evidence-item, .guide-scenes > div, .guide-critic, .guide-dates, .guide-places, .guide-criticism, .guide-dates h2, .guide-places h2, .guide-criticism h2) {
+    scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 14px);
+  }
+}
+
+@media (max-width: 560px) {
+  .guide-part .guide-body > .guide-jump {
+    margin-right: -18px;
+    margin-left: -18px;
+    padding-left: 18px;
+  }
+}
+
+@media print {
+  .guide-steps {
+    display: none !important;
   }
 }
 
@@ -1868,6 +2285,48 @@ main.book-page .study-edition-top .book-edition-list {
   color: var(--text-soft, var(--ed-soft));
   font-size: 18px;
   line-height: 1.6;
+}
+
+/* Its contents are a ruled list, the buying line beneath them set as the
+   formats are on a standard edition's page, then the two ways on. */
+main.book-page .study-edition-buy {
+  margin: 36px 0 0;
+  padding: 26px 0 0;
+  border-top: 1px solid var(--h-rule-strong);
+}
+main.book-page .study-edition-buy .book-contents-title {
+  margin: 0 0 14px;
+  font: 400 clamp(26px, 2.2vw, 30px)/1.15 var(--h-serif);
+}
+main.book-page .study-edition-top .book-edition-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 36rem;
+}
+main.book-page .study-edition-top .book-edition-list li {
+  margin: 0;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--h-rule);
+  color: var(--h-ink);
+}
+main.book-page .study-edition-top .book-edition-list li + li { margin-top: 0; }
+main.book-page .study-edition-buy .book-formats { margin-top: 28px; }
+main.book-page .study-edition-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 22px 0 0;
+}
+main.book-page .study-edition-links a {
+  font: 500 18px/1.4 var(--h-serif);
+  color: var(--h-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+main.book-page .study-edition-links a::after {
+  content: ' \2192';
+  color: var(--h-rubric);
 }
 
 /* The book's history: plain sections, one after another. */
@@ -2472,6 +2931,589 @@ main .book-end-nav a:hover {
   }
 }
 
+/* --- Book pages: the catalogue entry ---------------------------------------
+
+   Each book's page opens as an entry in a printed publisher's catalogue: the
+   cover reproduced as a plate, on a ground drawn from the cover's own
+   colours (data-cover and --cover come from scripts/book-page.js), facing the
+   author, the title, one introduction and the editions with the links to buy
+   them. The particulars of the work follow in a ruled band; then the book's
+   history is set as a chronicle, its dates in the left margin and its
+   pictures in the right. A Study Edition page opens the same way, its
+   photographic cover on a plain plate. */
+
+main.book-page {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.book-page .book-top {
+  --plate: color-mix(in srgb, var(--cover, var(--h-paper-sunk)) 84%, #000);
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0;
+  align-items: stretch;
+  margin: 20px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+/* A Study Edition's cover is a painting, not a flat ground, so its page is
+   not printed in the cover's colour: the cover stands on one deep plate, as
+   a picture is set in a catalogue. */
+main.book-page .study-edition-top {
+  --plate: #24201e;
+}
+html[data-theme="dark"] main.book-page .study-edition-top {
+  --plate: #0d0d0e;
+}
+
+main.book-page .book-top[data-cover="mid"] {
+  --plate: color-mix(in srgb, var(--cover) 88%, #000);
+}
+
+/* A pale cover is printed on a ground tinted with the hue of its drawings. */
+main.book-page .book-top[data-cover="pale"] {
+  --plate: color-mix(in srgb, var(--cover-accent, var(--cover-line)) 24%, var(--cover));
+}
+
+main.book-page .book-top .book-plate {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  min-height: 100%;
+  padding: clamp(40px, 5vw, 76px) clamp(32px, 4vw, 64px);
+  background: var(--h-paper-sunk);
+  background: var(--plate);
+}
+
+main.book-page .book-top .book-cover {
+  width: min(100%, 360px);
+  margin: 0;
+}
+
+/* Beside a long entry the cover stays in view while the editions go by. */
+@media (min-width: 981px) and (min-height: 760px) {
+  main.book-page .book-top .book-cover {
+    position: sticky;
+    top: clamp(40px, 5vw, 76px);
+  }
+}
+
+main.book-page .book-top .book-cover img {
+  width: 100%;
+  outline: 1px solid color-mix(in srgb, var(--cover-line, #000) 55%, transparent);
+  outline-offset: 0;
+}
+
+main.book-page .book-top .book-top-text {
+  min-width: 0;
+  padding: 6px 0 0 clamp(36px, 5vw, 80px);
+}
+
+html body main.book-page .book-top .book-author {
+  margin: 0 0 10px;
+  color: var(--h-ink-soft) !important;
+  font-size: 22px !important;
+  font-style: italic !important;
+  line-height: 1.3;
+}
+
+html body main.book-page .book-top .book-author a {
+  color: inherit;
+  text-decoration: none;
+  background-image: linear-gradient(var(--h-rule-strong), var(--h-rule-strong));
+  background-size: 100% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+}
+
+html body main.book-page .book-top .book-author a:hover {
+  color: var(--h-rubric) !important;
+}
+
+main.book-page .book-top h1 {
+  max-width: 11em;
+  font-size: clamp(54px, 6.2vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+
+main.book-page .book-top h1.is-long {
+  font-size: clamp(42px, 4.4vw, 64px);
+  line-height: 1.04;
+  letter-spacing: -0.014em;
+}
+
+main.book-page .book-top .deck {
+  max-width: 33em;
+  margin: 26px 0 0;
+  color: var(--h-ink-soft);
+  font-size: 21px;
+  line-height: 1.55;
+}
+
+main.book-page .book-top .deck + .deck {
+  margin-top: 12px;
+  font-size: 19px;
+}
+
+/* The editions: a ruled specification, as the foot of a catalogue entry. */
+main.book-page .book-top .book-edition {
+  max-width: none;
+  margin: 38px 0 0;
+  padding: 18px 0 0;
+  border: 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+main.book-page .book-top .book-edition > h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+main.book-page .book-top .book-edition-note :is(p, li) {
+  color: var(--h-ink-soft);
+  font-size: 17.5px;
+  line-height: 1.55;
+}
+
+main.book-page .book-top .book-formats {
+  margin: 18px 0 0;
+  border-top: 1px solid var(--h-rule);
+}
+
+main.book-page .book-top .book-format {
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-top .book-format-name {
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+main.book-page .book-top .book-format-note {
+  margin-top: 4px;
+  color: var(--h-ink-soft);
+  font-size: 16.5px;
+  line-height: 1.45;
+}
+
+main.book-page .book-format-details {
+  margin-top: 4px;
+  color: var(--h-ink-muted);
+  font: 400 15.5px/1.45 var(--h-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+main.book-page .book-format-more {
+  font: italic 400 16px/1.4 var(--h-serif);
+}
+
+main.book-page .book-format .astor-buy-button {
+  padding: 10px 18px 11px;
+  border-radius: 0;
+  font-family: var(--h-serif);
+}
+
+main.book-page .book-top .book-other-edition {
+  margin: 16px 0 0;
+  font-size: 17px;
+}
+
+/* The particulars of the work: how it begins under the plate, the rest in
+   two columns under the entry. */
+main.book-page .book-particulars {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  margin: 0;
+  padding: 34px 0 40px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-particulars-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main.book-page .book-opening {
+  grid-column: 1;
+  margin: 0;
+  padding: 0 clamp(24px, 3vw, 48px) 0 0;
+}
+
+main.book-page .book-opening blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.book-page .book-opening blockquote p {
+  margin: 0;
+  color: var(--h-ink);
+  font-size: clamp(24px, 2.1vw, 29px);
+  line-height: 1.32;
+  text-indent: -0.42em;
+  text-wrap: pretty;
+}
+
+main.book-page .book-opening blockquote p::before { content: "\201C"; }
+main.book-page .book-opening blockquote p::after { content: "\201D"; }
+
+main.book-page .book-opening figcaption {
+  margin-top: 12px;
+  color: var(--h-ink-muted);
+  font-size: 17px;
+  font-style: italic;
+}
+
+main.book-page .book-particulars dl {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 32px;
+  margin: 0;
+}
+
+main.book-page .book-particulars:is(.has-opening, .is-brief) dl {
+  grid-column: 2;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-left: clamp(36px, 5vw, 80px);
+}
+
+main.book-page .book-particulars dl > div {
+  min-width: 0;
+}
+
+main.book-page .book-particulars dt {
+  margin: 0 0 3px;
+  color: var(--h-ink-muted);
+  font-size: 16.5px;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+main.book-page .book-particulars dd {
+  margin: 0;
+  color: var(--h-ink);
+  font-size: 18px;
+  line-height: 1.45;
+  font-variant-numeric: oldstyle-nums;
+}
+
+main.book-page .book-particulars dd a {
+  color: var(--h-rubric);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* The two free things for the book, each with what it is. */
+main.book-page .book-free {
+  padding: 0;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+main.book-page .book-free .book-study {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 0;
+  margin: 0;
+  border: 0;
+}
+
+main.book-page .book-free .book-study li {
+  padding: 22px 0 24px;
+}
+
+main.book-page .book-free .book-study li + li {
+  padding-left: clamp(36px, 5vw, 80px);
+}
+
+main.book-page .book-free .book-study a {
+  font-size: 26px;
+}
+
+main.book-page .book-free .book-study span {
+  max-width: 30em;
+  margin-top: 4px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif);
+}
+
+main.book-page .book-free .book-pro {
+  margin: 0;
+  padding: 18px 0 22px;
+}
+
+/* The book's history, set as a chronicle: the date in the left margin, the
+   account in a reading measure, the picture (where there is one) in the
+   right margin at a size it can be seen at. */
+main.book-page {
+  --chron-date: 160px;
+  --chron-gap: clamp(28px, 3vw, 48px);
+}
+
+main.book-page .book-body {
+  max-width: none;
+}
+
+main.book-page .book-body > :not(.section-title, .timeline, .book-contents),
+main.book-page .book-sources > :not(.section-title) {
+  max-width: 40em;
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+main.book-page .book-body > :is(.book-document-gallery, .book-source-grid) {
+  max-width: none;
+}
+
+main.book-page .book-contents {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px var(--chron-gap);
+  margin: 40px 0 0;
+}
+
+main.book-page .book-contents h2 {
+  flex: 0 0 var(--chron-date);
+  margin: 0;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+}
+
+main.book-page .book-body .book-contents ul {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  columns: auto;
+}
+
+main.book-page .book-body .section-title,
+main.book-page .book-sources .section-title {
+  margin: 72px 0 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+main.book-page .book-body .section-title h2,
+main.book-page .book-sources .section-title h2 {
+  font-size: clamp(32px, 3vw, 42px);
+  line-height: 1.1;
+}
+
+main.book-page .book-body .timeline > .prod-card {
+  display: grid;
+  grid-template-columns: var(--chron-date) minmax(0, 40em) minmax(0, 1fr);
+  column-gap: var(--chron-gap);
+  row-gap: 0;
+  align-items: start;
+  margin: 30px 0 0;
+}
+
+main.book-page .book-body .timeline > .prod-card + .prod-card {
+  padding-top: 30px;
+}
+
+main.book-page .book-body .timeline > .prod-card > *,
+main.book-page .book-body .timeline > .prod-card.has-image > div > * {
+  grid-column: 2;
+}
+
+main.book-page .book-body .timeline > .prod-card.has-image > div {
+  display: contents;
+}
+
+main.book-page .book-body .timeline > .prod-card p.year,
+main.book-page .book-body .timeline > .prod-card.has-image > div > p.year {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 2px 0 0;
+  color: var(--h-rubric);
+  font: 400 24px/1.15 var(--h-serif) !important;
+  font-style: normal !important;
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  overflow-wrap: anywhere;
+}
+
+main.book-page .book-body .timeline > .prod-card.has-image > figure {
+  grid-column: 3;
+  grid-row: 1 / span 40;
+  justify-self: start;
+  width: min(100%, 300px);
+  margin: 6px 0 0;
+}
+
+main.book-page .book-body figcaption {
+  margin-top: 10px;
+  font: italic 400 15.5px/1.45 var(--h-serif);
+}
+
+main.book-page .book-body .timeline > .prod-card h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+main.book-page .book-body :is(p:not(.year), li) {
+  font-size: 18.5px;
+}
+
+main.book-page .book-credit {
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+main.book-page .book-also {
+  margin-left: calc(var(--chron-date) + var(--chron-gap));
+}
+
+/* A tablet: the plate goes above the entry, the cover at a reading size. */
+@media (max-width: 980px) {
+  main.book-page {
+    padding: 24px 28px 80px;
+    --chron-date: 110px;
+  }
+
+  main.book-page .book-top,
+  main.book-page .book-particulars,
+  main.book-page .book-free .book-study {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.book-page .book-top .book-plate {
+    padding: 40px 28px;
+  }
+
+  main.book-page .book-top .book-cover {
+    width: min(62%, 300px);
+  }
+
+  main.book-page .book-top .book-top-text {
+    padding: 30px 0 0;
+  }
+
+  main.book-page .book-opening {
+    padding: 0 0 26px;
+  }
+
+  main.book-page .book-particulars:is(.has-opening, .is-brief) dl {
+    grid-column: 1;
+    padding-left: 0;
+  }
+
+  main.book-page .book-particulars dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main.book-page .book-free .book-study li + li {
+    padding-left: 0;
+    border-top: 1px solid var(--h-rule);
+  }
+
+  main.book-page .book-body .timeline > .prod-card {
+    grid-template-columns: var(--chron-date) minmax(0, 1fr);
+  }
+
+  main.book-page .book-body .timeline > .prod-card.has-image > figure {
+    grid-column: 2;
+    grid-row: auto;
+    order: 10;
+    width: min(100%, 320px);
+    margin: 8px 0 6px;
+  }
+}
+
+/* A phone: one column throughout; the date stands over its heading. */
+@media (max-width: 620px) {
+  main.book-page {
+    padding: 16px 16px 72px;
+  }
+
+  main.book-page .book-top {
+    margin-top: 14px;
+  }
+
+  main.book-page .book-top .book-plate {
+    padding: 30px 20px;
+  }
+
+  main.book-page .book-top .book-cover {
+    width: min(64%, 240px);
+  }
+
+  main.book-page .book-top .book-top-text {
+    padding-top: 24px;
+  }
+
+  html body main.book-page .book-top .book-author {
+    font-size: 20px !important;
+  }
+
+  main.book-page .book-top h1 {
+    font-size: 46px;
+  }
+
+  main.book-page .book-top h1.is-long {
+    font-size: 36px;
+  }
+
+  main.book-page .book-top .deck {
+    font-size: 19px;
+  }
+
+  main.book-page .book-particulars dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  main.book-page .book-free .book-study a {
+    font-size: 24px;
+  }
+
+  main.book-page .book-body > :not(.section-title, .timeline, .book-contents),
+  main.book-page .book-sources > :not(.section-title),
+  main.book-page :is(.book-credit, .book-also) {
+    margin-left: 0;
+  }
+
+  main.book-page .book-contents h2 {
+    flex-basis: 100%;
+  }
+
+  main.book-page .book-body .timeline > .prod-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.book-page .book-body .timeline > .prod-card > *,
+  main.book-page .book-body .timeline > .prod-card.has-image > div > *,
+  main.book-page .book-body .timeline > .prod-card p.year,
+  main.book-page .book-body .timeline > .prod-card.has-image > div > p.year,
+  main.book-page .book-body .timeline > .prod-card.has-image > figure {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  main.book-page .book-body .timeline > .prod-card p.year {
+    margin-bottom: 4px;
+    font-size: 21px !important;
+  }
+}
+
+/* On the dark page a pale cover's plate is a lamplit grey, not a white. */
+@media screen {
+  html[data-theme="dark"] main.book-page .book-top[data-cover="pale"] {
+    --plate: color-mix(in srgb, var(--cover) 16%, var(--h-paper-sunk));
+  }
+}
+
 /* --- Collection pages: the books of a period, one under another ------------ */
 
 main.collection-page {
@@ -2536,19 +3578,19 @@ main.collection-page .collection-entry-cover img {
   box-shadow: 0 1px 2px rgba(31, 27, 24, 0.12), 0 6px 16px rgba(31, 27, 24, 0.12);
 }
 
-main.collection-page .collection-entry h2 {
+main.collection-page .collection-entry :is(h2, h3) {
   margin: 0;
   font: 400 28px/1.2 var(--serif);
   letter-spacing: 0;
 }
 
-main.collection-page .collection-entry h2 a {
+main.collection-page .collection-entry :is(h2, h3) a {
   color: var(--text, var(--ed-ink));
   text-decoration: none;
 }
 
-main.collection-page .collection-entry h2 a:hover,
-main.collection-page .collection-entry h2 a:focus-visible {
+main.collection-page .collection-entry :is(h2, h3) a:hover,
+main.collection-page .collection-entry :is(h2, h3) a:focus-visible {
   color: var(--wine-text, var(--ed-wine));
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -2592,12 +3634,115 @@ main.collection-page .collection-entry-links a {
     padding: 22px 0;
   }
 
-  main.collection-page .collection-entry h2 {
+  main.collection-page .collection-entry :is(h2, h3) {
     font-size: 23px;
   }
 
   main.collection-page .collection-entry p {
     font-size: 16px;
+  }
+}
+
+/* A collection is a section of the catalogue: its name set large opposite
+   the account of what it holds, then its books in two columns of entries,
+   as a printed catalogue sets a section's titles. */
+main.collection-page {
+  max-width: 1280px;
+  padding: 36px 40px 96px;
+}
+
+main.collection-page > .page-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  padding: 18px 0 36px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+main.collection-page > .page-intro > div {
+  display: contents;
+}
+
+html body main.collection-page > .page-intro h1 {
+  grid-column: 1;
+  margin: 0;
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+  text-wrap: balance;
+}
+
+main.collection-page > .page-intro .deck {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 0.5em 0 0;
+  font-size: 19.5px;
+  line-height: 1.6;
+}
+
+main.collection-page > .timeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+}
+
+main.collection-page > .timeline > .collection-entry {
+  max-width: none;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 24px;
+  height: 100%;
+  padding: 30px 0 32px;
+}
+
+main.collection-page .collection-entry-cover img {
+  outline: 1px solid rgba(31, 27, 24, 0.08);
+}
+
+main.collection-page .collection-entry :is(h2, h3) {
+  font-size: 27px;
+  line-height: 1.15;
+}
+
+main.collection-page .collection-entry .collection-entry-author {
+  font-style: italic;
+}
+
+main.collection-page .collection-entry-links a {
+  font: 500 16.5px/1.4 var(--h-serif);
+}
+
+@media (max-width: 900px) {
+  main.collection-page {
+    padding: 24px 28px 80px;
+  }
+
+  main.collection-page > .page-intro,
+  main.collection-page > .timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.collection-page > .page-intro .deck {
+    grid-column: 1;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  main.collection-page {
+    padding: 20px 16px 72px;
+  }
+
+  html body main.collection-page > .page-intro h1 {
+    font-size: 46px !important;
+  }
+
+  main.collection-page > .timeline > .collection-entry {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 18px;
+    padding: 22px 0;
   }
 }
 
@@ -2742,201 +3887,194 @@ main.collection-page .shakespeare-reading-room .button-row {
   }
 }
 
-/* --- All books -------------------------------------------------------------- */
-
-main.catalog-page {
-  max-width: 1120px;
-  padding: 40px 24px 96px;
-  color: var(--text, var(--ed-ink));
+/* The panel's five genres run across the full measure, as the shelf below
+   does, rather than four with the poems turned under the histories. */
+main.collection-page .shakespeare-reading-room {
+  max-width: none;
 }
 
-main.catalog-page .catalog-hero {
-  display: block;
-  min-height: 0;
-  margin: 0;
-  padding: 0 0 28px;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
-  color: var(--text, var(--ed-ink));
+main.collection-page .shakespeare-reading-table {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
-main.catalog-page .catalog-hero::before,
-main.catalog-page .catalog-hero::after {
-  content: none;
-}
-
-main.catalog-page .catalog-hero h1 {
-  color: var(--text, var(--ed-ink));
-}
-
-main.catalog-page .catalog-hero .deck {
-  max-width: var(--ed-measure);
-  margin: 18px 0 0;
-  color: var(--text-soft, var(--ed-soft));
-  font: 400 20px/1.55 var(--serif);
-}
-
-main.catalog-page .catalog-tools {
-  margin: 0;
-  padding: 20px 0 24px;
-  border: 0;
-  border-top: 1px solid var(--line, var(--ed-rule));
-  border-bottom: 1px solid var(--line, var(--ed-rule));
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
-}
-
-main.catalog-page .catalog-tools label {
-  display: block;
-  margin: 0 0 8px;
-  color: var(--text-muted, var(--ed-muted));
-  font: 400 15px/1.3 var(--sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-main.catalog-page .catalog-search-row input {
-  border-radius: 2px;
-  font: 400 18px/1.3 var(--serif);
-}
-
-main.catalog-page #catalog-count {
-  color: var(--text-muted, var(--ed-muted));
-  font: 400 15px/1.3 var(--sans);
-}
-
-main.catalog-page .catalog-filters {
-  gap: 6px 18px;
-  margin-top: 14px;
-}
-
-main.catalog-page .catalog-filter {
-  min-height: 0;
-  padding: 4px 0;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  background: none;
-  color: var(--text-soft, var(--ed-soft));
-  font: 400 15px/1.3 var(--sans);
-  letter-spacing: 0;
-  text-transform: none;
-  box-shadow: none;
-}
-
-main.catalog-page .catalog-filter.is-active,
-main.catalog-page .catalog-filter[aria-pressed="true"] {
-  border-bottom-color: var(--wine-text, var(--ed-wine));
-  background: none;
-  color: var(--text, var(--ed-ink));
-}
-
-main.catalog-page .catalog-filter:hover {
-  color: var(--wine-text, var(--ed-wine));
-}
-
-main.catalog-page .catalog-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 48px;
-  margin-top: 8px;
-}
-
-main.catalog-page .catalog-card {
-  display: grid;
-  grid-template-columns: 88px minmax(0, 1fr);
-  gap: 20px;
-  align-items: start;
-  min-height: 0;
-  padding: 24px 0;
-  border: 0;
-  border-bottom: 1px solid var(--line, var(--ed-rule));
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
-}
-
-main.catalog-page .catalog-cover img {
-  display: block;
-  width: 88px;
-  height: auto;
-  box-shadow: 0 1px 2px rgba(31, 27, 24, 0.12), 0 6px 14px rgba(31, 27, 24, 0.12);
-}
-
-main.catalog-page .catalog-card-copy .catalog-collection {
-  margin: 0 0 2px;
-  color: var(--text-muted, var(--ed-muted));
-  font: 400 13px/1.3 var(--sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-main.catalog-page .catalog-card h2 {
-  margin: 0;
-  font: 400 22px/1.25 var(--serif);
-  letter-spacing: 0;
-}
-
-main.catalog-page .catalog-card h2 a {
-  color: var(--text, var(--ed-ink));
-  text-decoration: none;
-}
-
-main.catalog-page .catalog-card h2 a:hover {
-  color: var(--wine-text, var(--ed-wine));
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-main.catalog-page .catalog-author,
-main.catalog-page .catalog-author a {
-  margin: 2px 0 0;
-  color: var(--text-muted, var(--ed-muted));
-  font: 400 16px/1.4 var(--serif);
-}
-
-main.catalog-page .catalog-card .catalog-meta {
-  margin: 6px 0 0;
-}
-
-main.catalog-page .catalog-card .catalog-meta a {
-  color: var(--wine-text, var(--ed-wine));
-  font: 400 14px/1.3 var(--sans);
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-main.catalog-page .catalog-card-copy > p:not([class]) {
-  margin: 8px 0 0;
-  color: var(--text-soft, var(--ed-soft));
-  font: 400 16px/1.55 var(--serif);
-}
-
-main.catalog-page .catalog-card .home-text-link {
-  display: none;
+@media (max-width: 1100px) {
+  main.collection-page .shakespeare-reading-table {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 760px) {
-  main.catalog-page {
-    padding: 24px 16px 72px;
+  main.collection-page .shakespeare-reading-table {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 20px;
   }
+}
 
-  main.catalog-page .catalog-grid {
+/* The panel's genre names lead down to their sections of the shelf. */
+main.collection-page .shakespeare-reading-table h3 a {
+  display: inline;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+
+main.collection-page .shakespeare-reading-table h3 a::after {
+  content: "\2193" / "";
+  margin-left: 0.3em;
+  color: var(--h-rubric);
+  font-size: 0.8em;
+}
+
+main.collection-page .shakespeare-reading-table h3 a:hover,
+main.collection-page .shakespeare-reading-table h3 a:focus-visible {
+  text-decoration: underline;
+  text-decoration-color: var(--h-rubric);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* The shelf by genre: each genre opens on an ink rule with its name set
+   large and its count beneath, as a printed catalogue opens a section, and
+   its entries follow in the collection's two columns. */
+main.collection-page > .shakespeare-shelf {
+  display: block;
+}
+
+main.collection-page .shakespeare-genre {
+  margin: 80px 0 0;
+  scroll-margin-top: 80px;
+}
+
+main.collection-page .shakespeare-genre:first-child {
+  margin-top: 56px;
+}
+
+main.collection-page .shakespeare-genre-head {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  padding: 22px 0 4px;
+  border-top: 1px solid var(--h-ink);
+}
+
+html body main.collection-page .shakespeare-genre-head h2 {
+  grid-column: 1;
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 clamp(40px, 4.4vw, 60px)/1 var(--h-serif) !important;
+  letter-spacing: -0.018em !important;
+}
+
+main.collection-page .shakespeare-genre-head .shakespeare-genre-count {
+  grid-column: 1;
+  margin: 10px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 19px/1.4 var(--h-serif);
+}
+
+main.collection-page .shakespeare-genre-head .shakespeare-genre-note {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  max-width: 34em;
+  margin: 0;
+  color: var(--h-ink-soft);
+  font: 400 18px/1.6 var(--h-serif);
+}
+
+main.collection-page .shakespeare-genre-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+}
+
+main.collection-page .shakespeare-genre-entries > .collection-entry {
+  max-width: none;
+  grid-template-columns: 104px minmax(0, 1fr);
+  gap: 24px;
+  height: 100%;
+  padding: 30px 0 32px;
+}
+
+@media (max-width: 900px) {
+  main.collection-page .shakespeare-genre-head,
+  main.collection-page .shakespeare-genre-entries {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  main.catalog-page .catalog-card {
-    grid-template-columns: 72px minmax(0, 1fr);
-    gap: 16px;
-  }
-
-  main.catalog-page .catalog-cover img {
-    width: 72px;
+  main.collection-page .shakespeare-genre-head .shakespeare-genre-note {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 14px;
   }
 }
+
+@media (max-width: 640px) {
+  main.collection-page .shakespeare-genre {
+    margin-top: 56px;
+  }
+
+  html body main.collection-page .shakespeare-genre-head h2 {
+    font-size: 38px !important;
+  }
+
+  main.collection-page .shakespeare-genre-entries > .collection-entry {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 18px;
+    padding: 22px 0;
+  }
+}
+
+/* The scholarly editions and the Apocrypha: set as the main Shakespeare
+   page is. A series title stands as an italic line over the name; an
+   Apocrypha volume's number stands over its title in the rubric. */
+html body main.collection-page > .page-intro h1 .collection-series {
+  display: block;
+  margin: 0 0 0.35em;
+  color: var(--h-ink-muted);
+  font: italic 400 clamp(22px, 2.2vw, 28px)/1.2 var(--h-serif);
+  letter-spacing: 0;
+}
+
+main.collection-page .collection-series-colon {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+main.collection-page .collection-entry .collection-entry-volume {
+  margin: 0 0 4px;
+  color: var(--h-rubric);
+  font: italic 400 18px/1.3 var(--h-serif);
+  font-variant-numeric: lining-nums;
+}
+
+main.specialist-shelf-page .collection-entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 28px;
+}
+
+main.specialist-shelf-page .collection-entry-links a {
+  padding: 3px 0;
+}
+
+main.specialist-shelf-page > .book-breadcrumb {
+  margin-bottom: 4px;
+}
+
+main.collection-page > .specialist-shelf {
+  margin-top: 44px;
+  border-top: 1px solid var(--h-ink);
+}
+
+/* --- All books: styled in catalogue.css ------------------------------------- */
 
 /* --- Search the catalogue (/explore/) ------------------------------------------ */
 
@@ -4128,6 +5266,870 @@ main.passage-room-page .passage-card + .passage-card {
   border-top: 1px solid var(--line, var(--ed-rule)) !important;
 }
 
+/* --- The two indexes: study guides and close readings ---------------------
+   Each is set as the kind of page it is rather than as one more column of
+   links. The guides are a reference index: the set texts on a tinted band,
+   then every collection's guides in columns with the collection's name in
+   the margin. The close readings are an anthology's contents: a centred
+   title page, the rooms as a line of contents, and each room's name held in
+   the margin while its quotations run beside it in two columns. */
+
+main.guides-home {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.guides-home .guides-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: end;
+  max-width: none;
+  padding: 22px 0 40px;
+}
+
+html body main.guides-home .guides-intro h1 {
+  grid-column: 1;
+  margin: 0;
+  font-size: clamp(56px, 7vw, 104px) !important;
+  line-height: 0.94 !important;
+  letter-spacing: -0.026em !important;
+}
+
+main.guides-home .guides-intro > p {
+  grid-column: 1;
+  max-width: 34em;
+  margin: 24px 0 0;
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+main.guides-home .guides-find {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  max-width: none;
+  margin: 0;
+}
+
+main.guides-home .guides-find label {
+  margin: 0 0 4px;
+}
+
+main.guides-home .guides-find input {
+  min-height: 58px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 2px solid var(--h-ink);
+  background: transparent;
+  font-size: 26px;
+}
+
+main.guides-home .guides-find input::placeholder {
+  color: var(--h-ink-faint);
+  font-style: italic;
+}
+
+main.guides-home .guides-intro .guides-find-status {
+  position: static;
+  min-height: 0;
+  margin: 6px 0 0;
+}
+
+main.guides-home .guides-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  padding: 26px 0 22px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main.guides-home .guides-group[hidden] {
+  display: none;
+}
+
+main.guides-home .guides-group > h2 {
+  grid-column: 1;
+  margin: 6px 0 0;
+}
+
+html body main.guides-home .guides-group:not(.guides-set) > h2 {
+  color: var(--h-ink);
+  font-variant-caps: all-small-caps !important;
+  font-size: 21px !important;
+  font-weight: 500 !important;
+  line-height: 1.25;
+  letter-spacing: 0.07em !important;
+}
+
+main.guides-home .guides-list {
+  grid-column: 2;
+  columns: 3 14rem;
+  column-gap: 36px;
+}
+
+main.guides-home .guides-list a {
+  padding: 7px 0;
+}
+
+main.guides-home .guides-author {
+  margin-top: 1px;
+  font: italic 400 16px/1.35 var(--serif);
+}
+
+/* The set texts: a tinted band ahead of the index. */
+main.guides-home .guides-set {
+  margin: 0 -40px 10px;
+  padding: 40px 40px 42px;
+  grid-template-rows: auto 1fr;
+  border-top: 1px solid var(--h-ink);
+  background: var(--h-paper-sunk);
+}
+
+html body main.guides-home .guides-set > h2 {
+  font-size: clamp(30px, 2.6vw, 38px) !important;
+  line-height: 1.06;
+}
+
+main.guides-home .guides-set .guides-set-note {
+  grid-column: 1;
+  max-width: 20em;
+  margin: 14px 0 0;
+  color: var(--h-ink-soft);
+  font: italic 400 17.5px/1.5 var(--serif);
+}
+
+main.guides-home .guides-set-list {
+  grid-row: 1 / span 2;
+  align-self: start;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 32px;
+  columns: auto;
+}
+
+main.guides-home .guides-set-list li {
+  padding: 12px 0 16px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main.guides-home .guides-set-list .guides-title {
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+main.guides-home .guides-set-list .guides-set-links {
+  gap: 0 20px;
+  margin-top: 2px;
+  font: 500 16px/1.5 var(--serif);
+}
+
+main.guides-home .guides-set-list .guides-set-links a {
+  color: var(--h-rubric);
+}
+
+/* Close readings: the anthology's contents. */
+main.passage-room-page {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.passage-room-page .hub-intro {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 34px 0 30px;
+  border-bottom: 0;
+  text-align: center;
+}
+
+html body main.passage-room-page .hub-intro h1 {
+  font-size: clamp(46px, 5.4vw, 80px) !important;
+  line-height: 1 !important;
+  letter-spacing: -0.02em !important;
+  text-wrap: balance;
+}
+
+main.passage-room-page .hub-intro .deck {
+  max-width: 36em;
+  margin: 24px auto 0;
+  font-size: 21px;
+}
+
+main.passage-room-page .hub-intro .hub-lead {
+  max-width: 38em;
+  margin: 12px auto 0;
+  font-style: italic;
+}
+
+main.passage-room-page .passage-library {
+  max-width: none;
+  margin: 0;
+}
+
+main.passage-room-page .passage-hub-nav {
+  justify-content: center;
+  gap: 6px 36px;
+  margin: 0;
+  padding: 16px 0 15px;
+  border-top: 1px solid var(--h-ink);
+  border-bottom: 3px double var(--h-ink);
+}
+
+main.passage-room-page .passage-hub-nav a {
+  color: var(--h-ink);
+  font: italic 400 22px/1.4 var(--serif);
+  text-decoration: none;
+}
+
+main.passage-room-page .passage-hub-nav a:hover,
+main.passage-room-page .passage-hub-nav a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+main.passage-room-page .passage-hub-nav small {
+  color: var(--h-ink-muted);
+  font: 400 15px/1 var(--serif);
+  font-variant-numeric: lining-nums;
+}
+
+main.passage-room-page .passage-filter {
+  max-width: 30rem;
+  margin: 26px auto 0;
+  text-align: center;
+}
+
+main.passage-room-page .passage-room {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  margin: 64px 0 0;
+}
+
+main.passage-room-page .passage-room-head {
+  position: sticky;
+  top: 24px;
+  padding: 16px 0 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+html body main.passage-room-page .passage-room-head h2 {
+  margin: 0 0 14px;
+  font-size: clamp(34px, 3.2vw, 46px);
+  line-height: 1.02;
+  letter-spacing: -0.012em !important;
+}
+
+main.passage-room-page .passage-room-head p {
+  max-width: 24em;
+  font-size: 17.5px;
+}
+
+main.passage-room-page .passage-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main.passage-room-page .passage-card {
+  padding: 16px 0 22px;
+}
+
+main.passage-room-page .passage-card blockquote {
+  font-size: clamp(22px, 1.9vw, 26px);
+  line-height: 1.22;
+}
+
+@media (max-width: 980px) {
+  main.guides-home .guides-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.guides-home .guides-find {
+    grid-column: 1;
+    grid-row: auto;
+    margin-top: 28px;
+  }
+
+  main.guides-home .guides-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.guides-home .guides-group > h2,
+  main.guides-home .guides-list,
+  main.guides-home .guides-set .guides-set-note {
+    grid-column: 1;
+  }
+
+  main.guides-home .guides-group > h2 {
+    margin: 0 0 8px;
+  }
+
+  main.guides-home .guides-set-list {
+    grid-row: auto;
+    margin-top: 18px;
+  }
+
+  main.passage-room-page .passage-room {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.passage-room-page .passage-room-head {
+    position: static;
+    margin-bottom: 8px;
+  }
+}
+
+@media (max-width: 760px) {
+  main.guides-home .guides-set-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  main.guides-home,
+  main.passage-room-page {
+    padding: 22px 18px 72px;
+  }
+
+  main.guides-home .guides-set {
+    margin: 0 -18px 10px;
+    padding: 30px 18px 32px;
+  }
+
+  html body main.guides-home .guides-intro h1 {
+    font-size: 54px !important;
+  }
+
+  main.guides-home .guides-intro > p {
+    font-size: 18.5px;
+  }
+
+  main.guides-home .guides-find input {
+    font-size: 22px;
+  }
+
+  main.guides-home .guides-set-list {
+    column-gap: 20px;
+  }
+
+  main.guides-home .guides-set-list .guides-title {
+    font-size: 20px;
+  }
+
+  main.guides-home .guides-set-list .guides-set-links {
+    gap: 0 14px;
+    font-size: 15.5px;
+  }
+
+  html body main.passage-room-page .hub-intro h1 {
+    font-size: 40px !important;
+  }
+
+  main.passage-room-page .hub-intro .deck {
+    font-size: 19px;
+  }
+
+  main.passage-room-page .passage-hub-nav {
+    gap: 4px 22px;
+  }
+
+  main.passage-room-page .passage-hub-nav a {
+    font-size: 19px;
+  }
+
+  main.passage-room-page .passage-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Writers and subjects: a biographical dictionary and its companion. The
+   section's name stands in the margin; the biographies and the subject
+   guides run in two columns and the full list of writers in three, across
+   the whole page rather than down one side of it. */
+:is(main.authors-page, main.subjects-page) {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+:is(main.authors-page, main.subjects-page) .hub-intro {
+  max-width: none;
+  padding: 22px 0 34px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+:is(main.authors-page, main.subjects-page) .hub-intro .deck {
+  max-width: 34em;
+}
+
+main.authors-page > section.featured-authors,
+main.authors-page > section.author-directory,
+main.subjects-page > section.subject-directory {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 30px 0 40px;
+}
+
+main.authors-page > section.author-directory {
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main.authors-page > section.featured-authors > h2,
+main.subjects-page > section.subject-directory > h2,
+main.authors-page .author-directory-head {
+  grid-column: 1;
+}
+
+html body main.authors-page > section.featured-authors > h2,
+html body main.subjects-page > section.subject-directory > h2,
+html body main.authors-page .author-directory-head h2 {
+  margin: 0 0 12px;
+  font-size: clamp(30px, 2.6vw, 38px);
+  line-height: 1.06;
+}
+
+main.authors-page .author-directory-head p {
+  margin: 0;
+  font-style: italic;
+}
+
+:is(main.authors-page, main.subjects-page) .hub-entries {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 44px;
+  max-width: none;
+}
+
+:is(main.authors-page, main.subjects-page) .hub-entry {
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 20px;
+  padding: 22px 0 24px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+:is(main.authors-page, main.subjects-page) .hub-entry-covers {
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+:is(main.authors-page, main.subjects-page) .hub-entry-covers img {
+  width: 34px;
+}
+
+html body :is(main.authors-page, main.subjects-page) .hub-entry h3 {
+  font-size: 25px;
+}
+
+html body :is(main.authors-page, main.subjects-page) .hub-entry p.hub-book-meta {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif) !important;
+}
+
+main.authors-page .author-book-links {
+  line-height: 1.8;
+}
+
+main.authors-page .author-book-links a {
+  padding: 2px 0;
+  font-size: 15.5px;
+  line-height: 1.8;
+}
+
+main.authors-page .author-directory-grid {
+  grid-column: 2;
+  columns: 3 15rem;
+  column-gap: 40px;
+  max-width: none;
+}
+
+@media (max-width: 980px) {
+  main.authors-page > section.featured-authors,
+  main.authors-page > section.author-directory,
+  main.subjects-page > section.subject-directory {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.authors-page, main.subjects-page) .hub-entries,
+  main.authors-page .author-directory-grid {
+    grid-column: 1;
+  }
+
+  main.authors-page .author-directory-head {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 760px) {
+  :is(main.authors-page, main.subjects-page) .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  :is(main.authors-page, main.subjects-page) {
+    padding: 22px 18px 72px;
+  }
+
+  :is(main.authors-page, main.subjects-page) .hub-entry {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  :is(main.authors-page, main.subjects-page) .hub-entry-covers img {
+    width: 24px;
+  }
+}
+
+/* Writers and subjects: a monograph with side heads. The name runs large
+   with the chronology beside it; below, each section's heading stands in
+   the margin, held in view while its prose, points, books and passages run
+   across the rest of the page. The three columns of the page are shared by
+   every section (subgrid), so the margin is one line from top to foot. */
+:is(main.author-profile-page, main.subject-guide-page) {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 4fr) minmax(0, 5fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro {
+  max-width: none;
+  padding: 18px 0 40px;
+  border-bottom: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro:has(+ .hub-dates) {
+  grid-column: 1 / span 2;
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) > .hub-intro h1 {
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+  text-wrap: balance;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-intro .deck {
+  max-width: 34em;
+  margin-top: 24px;
+  font-size: 20.5px;
+}
+
+/* The chronology, beside the name. */
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+  grid-column: 3;
+  align-self: end;
+  max-width: none;
+  margin: 0 0 40px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates > div {
+  grid-template-columns: 4.2em minmax(0, 1fr);
+  gap: 14px;
+  padding: 9px 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates dt {
+  color: var(--h-rubric);
+  font-size: 19px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .hub-dates dd {
+  font-size: 17px;
+}
+
+/* Every section: the head in the margin, the matter across. */
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-template-rows: auto 1fr;
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 30px 0 40px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > :is(.hub-intro, .hub-dates) + section {
+  border-top-color: var(--h-ink);
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > * {
+  grid-column: 2 / -1;
+  min-width: 0;
+  max-width: none;
+  margin-top: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div {
+  display: contents;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child {
+  grid-column: 1;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) > section h2 {
+  margin: 0;
+  font-size: clamp(26px, 2.3vw, 32px);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) p {
+  max-width: 38em;
+  font-size: 18.5px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p {
+  grid-column: 2 / -1;
+  max-width: 38em;
+  margin: 0 0 14px;
+  color: var(--h-ink-soft);
+  font-size: 19.5px;
+  line-height: 1.62;
+}
+
+/* The ways of writing and of reading: three columns of points. */
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 32px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+  padding-top: 12px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) h3 {
+  margin: 0 0 8px;
+  font-size: 23px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) p {
+  font-size: 17px;
+}
+
+/* The books, in two columns of entries. */
+:is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+  grid-column: 1;
+  margin: 10px 0 0;
+  font-style: italic;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-books {
+  grid-row: 1 / span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-book {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 0 22px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .hub-book-cover img {
+  box-shadow: none;
+  outline: 1px solid var(--h-rule);
+}
+
+html body :is(main.author-profile-page, main.subject-guide-page) .hub-book p.hub-book-meta {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif) !important;
+}
+
+/* A writer's close readings, two to a row. */
+main.author-profile-page .book-passage-shelf-head p {
+  margin: 10px 0 0;
+  font-size: 16.5px;
+  font-style: italic;
+}
+
+main.author-profile-page .book-passage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main.author-profile-page .book-passage-grid > a {
+  padding: 14px 0 20px;
+}
+
+main.author-profile-page .book-passage-grid blockquote {
+  font-size: clamp(22px, 1.9vw, 26px);
+}
+
+main.author-profile-page .book-passage-grid span {
+  font: italic 400 16px/1.4 var(--serif);
+}
+
+/* Terms, two to a row; sources and links as plain lists. */
+main.subject-guide-page .hub-terms {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main.subject-guide-page .hub-terms > div {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 12px 0 14px;
+}
+
+main.subject-guide-page .hub-terms dt {
+  font-size: 21px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .source-list {
+  display: block;
+  columns: 2 18rem;
+  column-gap: 40px;
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .source-list a {
+  display: block;
+  break-inside: avoid;
+  padding: 5px 0;
+  font-size: 17px;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .context-image-shelf {
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) .context-image-shelf header {
+  margin: 0;
+}
+
+:is(main.author-profile-page, main.subject-guide-page) > .book-end-nav {
+  margin-top: 0;
+}
+
+@media (max-width: 1180px) {
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+    padding: 12px 0 8px;
+  }
+}
+
+@media (max-width: 980px) {
+  :is(main.author-profile-page, main.subject-guide-page) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro:has(+ .hub-dates),
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+    grid-column: 1;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro {
+    padding-bottom: 24px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-dates {
+    max-width: 36rem;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    padding: 26px 0 32px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > *,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p,
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+    grid-column: 1;
+    grid-row: auto;
+    position: static;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > section:not(.hub-intro) > :is(h2, .section-title, header, .book-passage-shelf-head),
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > h2,
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-reading-path, .author-sources) > div:first-child {
+    margin-bottom: 14px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-shelf, .subject-shelf) > .hub-lead {
+    margin: -6px 0 10px;
+  }
+}
+
+@media (max-width: 760px) {
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points),
+  :is(main.author-profile-page, main.subject-guide-page) .hub-books,
+  main.author-profile-page .book-passage-grid,
+  main.subject-guide-page .hub-terms {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-method-grid, .hub-points) > article {
+    padding: 12px 0 8px;
+  }
+}
+
+@media (max-width: 640px) {
+  :is(main.author-profile-page, main.subject-guide-page) {
+    padding: 22px 18px 72px;
+  }
+
+  html body :is(main.author-profile-page, main.subject-guide-page) > .hub-intro h1 {
+    font-size: 44px !important;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) > .hub-intro .deck {
+    font-size: 18.5px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) :is(.author-opening, .subject-opening) > div > p {
+    font-size: 18.5px;
+  }
+
+  :is(main.author-profile-page, main.subject-guide-page) .hub-book {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 16px;
+  }
+}
+
 /* Hardbacks: one list per collection, with a buying link under each. */
 main[data-hub="hardbacks"] {
   max-width: 1120px;
@@ -4599,6 +6601,37 @@ main[data-hub="passage"] .passage-related-grid em {
   font: italic 400 15px/1.4 var(--serif);
 }
 
+/* The editions a close reading comes from stand in the same column as the
+   page's other closing sections, under a heading of the same size, and
+   before the way on to the next passage rather than after it. */
+main[data-hub="passage"] .context-image-shelf {
+  max-width: 46rem;
+  margin: 64px 0 0;
+  padding: 0;
+  border-top: 0;
+}
+
+html body main[data-hub="passage"] .context-image-shelf > header h2 {
+  max-width: none;
+  margin: 0 0 14px;
+  font: 400 32px/1.15 var(--serif);
+  letter-spacing: -0.005em;
+}
+
+main[data-hub="passage"] .context-image-shelf > div {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  padding-top: 16px;
+  border-top: 1px solid var(--line, var(--ed-rule));
+}
+
+main[data-hub="passage"] .context-image-shelf > div > a {
+  min-height: 0;
+}
+
+main[data-hub="passage"] .context-image-shelf + .passage-end-nav {
+  margin-top: 56px;
+}
+
 @media (max-width: 760px) {
   main[data-hub="passage"] .passage-reading-hero {
     grid-template-columns: 1fr;
@@ -4695,6 +6728,201 @@ main[data-hub="classic"] .hub-links li {
   font: 400 18px/1.6 var(--serif);
 }
 
+/* The classic literature page is a guide to the catalogue, and was one
+   narrow column down the left of the page. It is now set as the other
+   reference pages are: the title large opposite its account, then each
+   section's heading in the margin with its matter beside it, the nine
+   collections in two columns. */
+main[data-hub="classic"] {
+  max-width: 1280px;
+  padding: 36px 40px 96px;
+}
+
+main[data-hub="classic"] .hub-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  padding: 18px 0 0;
+  border-bottom: 0;
+}
+
+html body main[data-hub="classic"] .hub-intro h1 {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+  text-wrap: balance;
+}
+
+main[data-hub="classic"] .hub-intro .deck {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 0.5em 0 0;
+  font-size: 19.5px;
+  line-height: 1.6;
+}
+
+/* How to search the books continues the deck, in the same column, and the
+   introduction's rule falls beneath it. */
+main[data-hub="classic"] .hub-intro {
+  grid-template-rows: auto auto 1fr;
+  row-gap: 0;
+  padding-bottom: 36px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+html body main[data-hub="classic"] .hub-intro h1 {
+  grid-row: 1 / span 3;
+}
+
+main[data-hub="classic"] .hub-intro .classic-search-note {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 16px 0 0;
+  color: var(--h-ink-soft);
+  font: 400 18px/1.65 var(--h-serif);
+}
+
+main[data-hub="classic"] .hub-intro .classic-search-note a {
+  color: var(--h-rubric);
+  text-underline-offset: 3px;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(32px, 4vw, 64px);
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 36px 0 40px;
+  border-top: 1px solid var(--h-rule);
+}
+
+main[data-hub="classic"] .classic-periods {
+  border-top: 0 !important;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) > h2 {
+  grid-column: 1;
+  grid-row: 1 / span 9;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+main[data-hub="classic"] .hub-section:not(.classic-intro) > :not(h2) {
+  grid-column: 2;
+  max-width: 40em;
+}
+
+main[data-hub="classic"] .hub-section.classic-periods > .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(32px, 4vw, 56px);
+  max-width: none;
+  margin: 0;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry {
+  display: block;
+  margin: 0;
+  padding: 4px 0 26px;
+  border: 0;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry + .hub-entry:not(:nth-child(2)) {
+  padding-top: 22px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body main[data-hub="classic"] .classic-periods .hub-entry h3 {
+  margin: 0;
+  font: 400 26px/1.2 var(--h-serif) !important;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry h3 a {
+  color: var(--h-ink);
+  text-decoration: none;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry h3 a:hover,
+main[data-hub="classic"] .classic-periods .hub-entry h3 a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry p.hub-book-meta {
+  margin: 4px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main[data-hub="classic"] .classic-periods .hub-entry p:not(.hub-book-meta) {
+  margin: 8px 0 0;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.6 var(--h-serif);
+}
+
+@media (max-width: 900px) {
+  main[data-hub="classic"] {
+    padding: 24px 28px 80px;
+  }
+
+  main[data-hub="classic"] .hub-intro,
+  main[data-hub="classic"] .hub-section:not(.classic-intro) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="classic"] .hub-intro .deck,
+  main[data-hub="classic"] .hub-intro .classic-search-note,
+  main[data-hub="classic"] .hub-section:not(.classic-intro) > :not(h2) {
+    grid-column: 1;
+  }
+
+  html body main[data-hub="classic"] .hub-intro h1 {
+    grid-row: auto;
+  }
+
+  main[data-hub="classic"] .hub-intro .deck {
+    margin-top: 20px;
+  }
+
+  main[data-hub="classic"] .hub-section:not(.classic-intro) > h2 {
+    grid-row: auto;
+    position: static;
+    margin-bottom: 18px;
+  }
+}
+
+@media (max-width: 640px) {
+  main[data-hub="classic"] {
+    padding: 20px 16px 72px;
+  }
+
+  html body main[data-hub="classic"] .hub-intro h1 {
+    font-size: 46px !important;
+  }
+
+  main[data-hub="classic"] .hub-section.classic-periods > .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="classic"] .classic-periods .hub-entry:nth-child(2) {
+    padding-top: 22px;
+    border-top: 1px solid var(--h-rule);
+  }
+}
+
 /* The annotated passage on a phone: at 24px a line held about 28 characters,
    so nearly every line of verse broke and stranded its last word. */
 @media (max-width: 560px) {
@@ -4705,10 +6933,80 @@ main[data-hub="classic"] .hub-links li {
   }
 }
 
-/* The Passage Room's closing panel is burgundy; its heading keeps the panel's
-   light ink rather than the dark ink of the page's other headings. */
-main.passage-room-page .passage-next h2 {
-  color: #fffaf4;
+/* The note on how the passages are chosen closes the page in the rooms' own
+   columns: its heading beside, the note and its three ways on in the wider
+   column, on the page's paper. It was the last burgundy panel on the site,
+   and burgundy is kept for buying and the main action on a page. */
+html body main.passage-room-page .passage-next {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  margin: 96px 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--h-ink);
+  background: none;
+  color: var(--h-ink);
+}
+
+html body main.passage-room-page .passage-next h2 {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 32px/1.1 var(--h-serif);
+  letter-spacing: -0.005em !important;
+}
+
+html body main.passage-room-page .passage-next > p {
+  grid-column: 2;
+  max-width: 38em;
+  margin: 0;
+  color: var(--h-ink-soft);
+  font: 400 19px/1.6 var(--h-serif);
+}
+
+html body main.passage-room-page .passage-next nav {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+  margin: 20px 0 0;
+}
+
+html body main.passage-room-page .passage-next nav a {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--h-rubric);
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 980px) {
+  html body main.passage-room-page .passage-next {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 72px;
+  }
+
+  html body main.passage-room-page .passage-next h2,
+  html body main.passage-room-page .passage-next > p,
+  html body main.passage-room-page .passage-next nav {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  html body main.passage-room-page .passage-next h2 {
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 760px), (pointer: coarse) {
+  html body main.passage-room-page .passage-next nav a {
+    padding-block: 3px;
+  }
 }
 
 /* A list whose first row draws its own rule (a writer's dates, the Shakespeare
@@ -4772,15 +7070,16 @@ main .page-intro:has(+ :is(.hub-dates, .shakespeare-collection-routes)) {
   padding: 0 26px;
   border: 0;
   border-radius: 0;
-  background: var(--ed-wine);
-  color: #fffaf4;
-  font: 600 16px/1 var(--sans);
+  background: var(--h-action, var(--ed-wine));
+  color: var(--h-action-ink, #fffaf4);
+  font: 500 19px/1 var(--h-serif, var(--serif));
+  letter-spacing: 0.005em;
   cursor: pointer;
 }
 
 .search-form button:hover,
 .search-form button:focus-visible {
-  background: #14233a;
+  background: var(--h-action-deep, var(--ed-wine));
 }
 
 .search-page #explore-count {
@@ -4888,12 +7187,13 @@ main .page-intro:has(+ :is(.hub-dates, .shakespeare-collection-routes)) {
 }
 
 .search-more {
-  margin: 6px 0 12px;
+  min-height: 30px;
+  margin: 4px 0 10px;
   padding: 0;
   border: 0;
   background: none;
   color: var(--wine-text, var(--ed-wine));
-  font: 400 15px/1.5 var(--sans);
+  font: 400 16px/1.5 var(--serif);
   text-decoration: underline;
   text-underline-offset: 3px;
   cursor: pointer;
@@ -5147,7 +7447,13 @@ main[data-hub="passage"] .passage-routes span a {
   }
 }
 
-/* The page for an address that is not on the site. */
+/* The page for an address that is not on the site, and the one for a page
+   that has been withdrawn: one column at the measure (the intro is no longer
+   squeezed into the first of the two columns other intros use). */
+.not-found-page .page-intro {
+  display: block;
+}
+
 .not-found-page .page-intro,
 .not-found-page .page-intro > div {
   width: 100%;
@@ -5202,4 +7508,2300 @@ main[data-hub="passage"] .passage-routes span a {
 .astor-dash-welcome-links a {
   color: var(--wine-text, var(--ed-wine));
   text-underline-offset: 3px;
+}
+
+/* --- Close readings: the annotated page ------------------------------------
+
+   A close reading is set as a page of an edition: a running head, the passage
+   in the text block and its numbered notes in the outer margin, as on the
+   homepage. The marked phrases are ruled beneath in red with a plain note
+   number; the reader's current note carries a red rule in the margin. The
+   older treatment (a tinted sheet with a shadow, highlighter marks, numbers
+   in red discs and each note boxed in a grey panel) is set aside here. */
+
+html body main[data-hub="passage"] .passage-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 19rem);
+  gap: 0 56px;
+  align-items: start;
+  margin: 44px 0 64px;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+html body main[data-hub="passage"] .passage-paper,
+html body main[data-hub="passage"] .passage-paper:is(.paper-journal, .paper-verse, .paper-wallpaper, .paper-script, .paper-opening, .paper-closing, .paper-aphorism) {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+html body main[data-hub="passage"] .passage-running-head {
+  margin: 0 0 30px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--h-rule);
+  color: var(--h-ink-muted);
+}
+
+html body main[data-hub="passage"] .passage-paper.paper-script .passage-running-head {
+  border-bottom: 3px double var(--h-rule-strong);
+}
+
+html body main[data-hub="passage"] .passage-text,
+html body main[data-hub="passage"] .passage-paper.paper-verse .passage-text {
+  margin: 0;
+  color: var(--h-ink);
+  font-size: clamp(21px, 1.8vw, 25px);
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
+html body main[data-hub="passage"] .passage-text.passage-prose {
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.6;
+}
+
+/* Verse keeps a margin to its left for the line numbers. */
+html body main[data-hub="passage"] .passage-paper.paper-verse,
+html body main[data-hub="passage"] .passage-paper:has(.ln) {
+  padding-left: 3.2rem;
+}
+
+html body main[data-hub="passage"] .passage-text .ln {
+  left: -3.2rem;
+  width: 2.4rem;
+  padding-top: 0.5em;
+  color: var(--h-ink-faint);
+  font: 400 14px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums;
+  letter-spacing: 0;
+}
+
+/* A journal or letter is marked only by its dateline, not a ruled sheet. */
+html body main[data-hub="passage"] .passage-paper.paper-journal .passage-text::before {
+  content: none;
+}
+
+html body main[data-hub="passage"] .passage-text .cue {
+  margin: 0.5em 0 2px;
+  color: var(--h-ink-muted);
+  font: 400 0.62em/1.3 var(--h-serif);
+  font-variant: all-small-caps;
+  letter-spacing: 0.08em;
+  text-transform: none;
+}
+
+/* styles.css hid the break after a speaker's name, but in these passages the
+   name is followed by the first line itself, so that rule hid the end of the
+   first line and ran it into the second. Every break is kept. */
+html body main[data-hub="passage"] .passage-text .cue + br {
+  display: inline;
+}
+
+html body main[data-hub="passage"] .passage-text :is(.stage, .gloss) {
+  color: var(--h-ink-muted);
+  font: italic 400 0.72em/1.5 var(--h-serif);
+}
+
+html body main[data-hub="passage"] .passage-paper.paper-opening .passage-text p:first-of-type::first-letter {
+  color: var(--h-rubric);
+}
+
+html body main[data-hub="passage"] .passage-paper.paper-closing .passage-text::after,
+html body main[data-hub="passage"] .passage-paper.paper-aphorism .passage-text p + p::before {
+  color: var(--h-ink-faint);
+}
+
+html body main[data-hub="passage"] .passage-paper.paper-closing .passage-text p:last-of-type {
+  border-top-color: var(--h-rule);
+}
+
+/* Verse lines (set by site.js): a turned-over line is indented. */
+html body main[data-hub="passage"] .passage-text .verse-line {
+  display: block;
+  padding-left: 1.4em;
+  text-indent: -1.4em;
+}
+
+/* A marked phrase: ruled beneath in red, with its note number. */
+html body main[data-hub="passage"] .passage-text mark {
+  padding: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--h-rubric);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+html body main[data-hub="passage"] .passage-text mark:hover,
+html body main[data-hub="passage"] .passage-text mark.is-active {
+  background: none;
+  text-decoration-thickness: 2px;
+}
+
+html body main[data-hub="passage"] .passage-text mark:focus-visible {
+  background: none;
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 3px;
+}
+
+/* An inline block, so the rule under the phrase stops before the number. */
+html body main[data-hub="passage"] .passage-text sup {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  margin-left: 0.08em;
+  border-radius: 0;
+  background: none;
+  color: var(--h-rubric);
+  font: 400 0.6em/0 var(--h-serif);
+  font-variant-numeric: lining-nums;
+  text-indent: 0;
+  vertical-align: 0.6em;
+}
+
+html body main[data-hub="passage"] .passage-source-line {
+  margin: 32px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--h-rule);
+  color: var(--h-ink-muted);
+  font: 400 15px/1.45 var(--h-serif);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* The notes, in the margin. */
+html body main[data-hub="passage"] .passage-margin {
+  display: block;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+html body main[data-hub="passage"] .passage-margin article {
+  position: relative;
+  margin: 0 0 24px;
+  padding: 0 0 0 28px;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  transition: none;
+}
+
+html body main[data-hub="passage"] .passage-margin article::before {
+  content: "";
+  position: absolute;
+  top: 0.15em;
+  bottom: 0.15em;
+  left: -14px;
+  width: 2px;
+  background: transparent;
+}
+
+html body main[data-hub="passage"] .passage-margin article.is-active {
+  background: none;
+  box-shadow: none;
+  transform: none;
+}
+
+html body main[data-hub="passage"] .passage-margin article.is-active::before {
+  background: var(--h-rubric);
+}
+
+html body main[data-hub="passage"] .passage-margin article > span {
+  position: absolute;
+  top: 0.1em;
+  left: 0;
+  width: auto;
+  height: auto;
+  display: block;
+  border-radius: 0;
+  background: none;
+  color: var(--h-rubric);
+  font: 400 17px/1.3 var(--h-serif);
+  font-variant-numeric: lining-nums;
+}
+
+html body main[data-hub="passage"] .passage-margin h2 {
+  margin: 0 0 6px;
+  color: var(--h-ink);
+  font: 500 19px/1.3 var(--h-serif);
+  letter-spacing: 0;
+}
+
+html body main[data-hub="passage"] .passage-margin p {
+  margin: 0;
+  color: var(--h-ink-soft);
+  font: 400 16.5px/1.5 var(--h-serif);
+}
+
+/* After the passage: what the wording changes, in the house sizes. */
+html body main[data-hub="passage"] .passage-after {
+  grid-template-columns: minmax(220px, 0.6fr) minmax(0, 1.4fr);
+  gap: 56px;
+  padding: 0 0 64px;
+}
+
+html body main[data-hub="passage"] .passage-after h2 {
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+html body main[data-hub="passage"] .passage-after > div:last-child {
+  border-top-color: var(--h-rule);
+}
+
+html body main[data-hub="passage"] .passage-after > div:last-child p {
+  color: var(--h-ink-soft);
+  font: 400 19px/1.6 var(--h-serif);
+}
+
+/* Below a wide screen the notes follow the passage, still numbered. */
+@media (max-width: 899px) {
+  html body main[data-hub="passage"] .passage-spread {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 32px 0 52px;
+  }
+
+  html body main[data-hub="passage"] .passage-margin {
+    margin-top: 34px;
+    padding-top: 22px;
+    border-top: 1px solid var(--h-rule);
+  }
+
+  html body main[data-hub="passage"] .passage-margin article {
+    margin-left: 0;
+    scroll-margin-top: calc(var(--guide-sticky-top, 64px) + 16px);
+  }
+
+  html body main[data-hub="passage"] .passage-margin article::before {
+    left: -10px;
+  }
+
+  html body main[data-hub="passage"] .passage-after {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 0 0 52px;
+  }
+
+  html body main[data-hub="passage"] .passage-after > div:last-child {
+    padding-top: 18px;
+  }
+}
+
+/* The line numbers are not shown on a narrow screen (styles.css). */
+@media (max-width: 820px) {
+  html body main[data-hub="passage"] .passage-paper.paper-verse,
+  html body main[data-hub="passage"] .passage-paper:has(.ln) {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  html body main[data-hub="passage"] .passage-text,
+  html body main[data-hub="passage"] .passage-paper.paper-verse .passage-text,
+  html body main[data-hub="passage"] .passage-text.passage-prose {
+    font-size: 19px;
+  }
+}
+
+/* Verse on a phone: a pentameter line runs to about 48 characters, so the
+   type is set a little smaller to keep most lines whole rather than turning
+   them over to look like new lines. */
+@media (max-width: 440px) {
+  html body main[data-hub="passage"] .passage-text:not(.passage-prose),
+  html body main[data-hub="passage"] .passage-paper.paper-verse .passage-text:not(.passage-prose) {
+    font-size: 17.5px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 380px) {
+  html body main[data-hub="passage"] .passage-text:not(.passage-prose),
+  html body main[data-hub="passage"] .passage-paper.paper-verse .passage-text:not(.passage-prose) {
+    font-size: 17px;
+  }
+}
+
+/* --- Hardbacks and reading lists: the catalogue's side heads --------------
+   Hardbacks is a section of the catalogue arranged by collection: each
+   collection's name in small capitals in the margin with a line on what it
+   holds, and its hardbacks in two columns. The reading lists are a short
+   book of questions: a numbered contents, then each question with its
+   account in the margin and its four books across the page. */
+
+main[data-hub="hardbacks"],
+main[data-hub="routes"] {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main[data-hub="hardbacks"] > .hub-intro,
+main[data-hub="routes"] > .hub-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  max-width: none;
+  padding: 18px 0 36px;
+  border-bottom: 1px solid var(--h-ink);
+}
+
+main[data-hub="hardbacks"] > .hub-intro .deck,
+main[data-hub="routes"] > .hub-intro .deck {
+  grid-column: 2;
+  max-width: 36em;
+  margin: 0.6em 0 0;
+  font-size: 19.5px;
+  line-height: 1.6;
+}
+
+html body main[data-hub="routes"] > .hub-intro h1 {
+  grid-column: 1;
+  margin: 0;
+  font-size: clamp(42px, 4.3vw, 62px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.018em !important;
+  text-wrap: balance;
+}
+
+main[data-hub="hardbacks"] .hardback-collection {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(36px, 5vw, 80px);
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 28px 0 34px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="hardbacks"] > .hub-intro + .hardback-collection {
+  border-top: 0;
+}
+
+html body main[data-hub="hardbacks"] .hardback-collection > h2 {
+  grid-column: 1;
+  position: sticky;
+  top: 24px;
+  margin: 6px 0 0;
+  color: var(--h-ink);
+  font-variant-caps: all-small-caps !important;
+  font-size: 21px !important;
+  font-weight: 500 !important;
+  line-height: 1.25;
+  letter-spacing: 0.07em !important;
+}
+
+main[data-hub="hardbacks"] .hardback-collection > .hub-lead {
+  grid-column: 1;
+  max-width: 20em;
+  margin: 10px 0 0;
+  font-size: 17px;
+  font-style: italic;
+}
+
+main[data-hub="hardbacks"] .hub-books {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 0;
+}
+
+main[data-hub="hardbacks"] .hub-book {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 0 22px;
+  border-top: 1px solid var(--h-rule);
+  border-bottom: 0;
+}
+
+/* --- One rule over a side-headed section --------------------------------------
+   Where a section's side head sits beside its entries, the section's own rule
+   heads the first row, and the entries' rules begin with the second. Each
+   first-row rule lies along the top edge of its list, so a strip of the page's
+   colour one pixel high covers them, however many columns there are; a focus
+   ring, which is drawn outside the entry, is left whole. When the side head
+   stacks above its list (980px and below), the first rule stays, between the
+   heading and the entries. */
+@media (min-width: 981px) {
+  :is(.featured-authors, .subject-directory) > .hub-entries,
+  .author-directory-grid,
+  .author-method-grid,
+  .author-shelf > .hub-books,
+  .author-passage-shelf > .book-passage-grid,
+  .subject-method-grid,
+  .subject-book-grid,
+  .subject-terms > .hub-terms,
+  .subject-sources > .source-list,
+  .index-group > .index-links {
+    position: relative;
+  }
+
+  :is(.featured-authors, .subject-directory) > .hub-entries::before,
+  .author-directory-grid::before,
+  .author-method-grid::before,
+  .author-shelf > .hub-books::before,
+  .author-passage-shelf > .book-passage-grid::before,
+  .subject-method-grid::before,
+  .subject-book-grid::before,
+  .subject-terms > .hub-terms::before,
+  .subject-sources > .source-list::before,
+  .index-group > .index-links::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--h-paper);
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 761px) {
+  #astor-offline-list .offline-list {
+    position: relative;
+  }
+
+  #astor-offline-list .offline-list::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 1px;
+    background: var(--h-paper);
+    pointer-events: none;
+  }
+}
+
+/* Beside the side head, the collection's own rule heads its first row of
+   books; a second rule a line below it read as a stutter. */
+@media (min-width: 981px) {
+  main[data-hub="hardbacks"] .hub-book:nth-child(-n + 2) {
+    padding-top: 6px;
+    border-top: 0;
+  }
+}
+
+main[data-hub="hardbacks"] .hub-book-cover img,
+main[data-hub="routes"] .route-book img {
+  box-shadow: none;
+  outline: 1px solid var(--h-rule);
+}
+
+html body main[data-hub="hardbacks"] .hub-book p.hub-book-meta {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif) !important;
+}
+
+main[data-hub="hardbacks"] .hub-book .hub-book-links a {
+  font: 500 16.5px/1.4 var(--serif);
+}
+
+/* The reading lists: a numbered contents. */
+main[data-hub="routes"] .route-index {
+  counter-reset: route;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 32px;
+  max-width: none;
+  margin: 0;
+  padding: 18px 0 20px;
+  columns: auto;
+  border-bottom: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="routes"] .route-index a {
+  counter-increment: route;
+  display: grid;
+  grid-template-columns: 1.6em minmax(0, 1fr);
+  padding: 7px 0;
+  color: var(--h-ink);
+  font: italic 400 20px/1.3 var(--serif);
+  text-decoration: none;
+}
+
+main[data-hub="routes"] .route-index a::before {
+  content: counter(route);
+  color: var(--h-rubric);
+  font-style: normal;
+  font-variant-numeric: lining-nums;
+}
+
+main[data-hub="routes"] .route-index a:hover,
+main[data-hub="routes"] .route-index a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+main[data-hub="routes"] > section.route-block {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(36px, 5vw, 80px);
+  row-gap: 0;
+  align-items: start;
+  max-width: none;
+  margin: 0;
+  padding: 34px 0 40px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+main[data-hub="routes"] > .route-index + section.route-block {
+  border-top: 0;
+}
+
+main[data-hub="routes"] .route-head {
+  grid-column: 1;
+}
+
+html body main[data-hub="routes"] .route-head h2 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 2.5vw, 36px);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+main[data-hub="routes"] .route-head p {
+  max-width: 26em;
+  font-size: 17.5px;
+  line-height: 1.6;
+}
+
+main[data-hub="routes"] .route-books {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  gap: 24px;
+  margin: 0;
+}
+
+main[data-hub="routes"] .route-book b {
+  font-size: 19px;
+}
+
+main[data-hub="routes"] .route-book small {
+  font: italic 400 16px/1.35 var(--serif);
+}
+
+main[data-hub="routes"] .route-tools {
+  grid-column: 1;
+  margin: 16px 0 0;
+}
+
+main[data-hub="routes"] .route-tools span {
+  display: block;
+  margin-bottom: 2px;
+  font-style: italic;
+}
+
+main[data-hub="routes"] .route-tools a {
+  display: inline-block;
+  margin: 0 16px 0 0;
+  padding: 3px 0;
+}
+
+@media (max-width: 980px) {
+  main[data-hub="hardbacks"] > .hub-intro,
+  main[data-hub="routes"] > .hub-intro,
+  main[data-hub="hardbacks"] .hardback-collection,
+  main[data-hub="routes"] > section.route-block {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+  }
+
+  main[data-hub="hardbacks"] > .hub-intro .deck,
+  main[data-hub="routes"] > .hub-intro .deck,
+  main[data-hub="hardbacks"] .hardback-collection > *,
+  main[data-hub="routes"] > section.route-block > * {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  html body main[data-hub="hardbacks"] .hardback-collection > h2 {
+    position: static;
+  }
+
+  main[data-hub="hardbacks"] .hub-books,
+  main[data-hub="routes"] .route-books {
+    margin-top: 18px;
+  }
+
+  main[data-hub="routes"] .route-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  main[data-hub="routes"] .route-tools {
+    order: 3;
+  }
+}
+
+@media (max-width: 760px) {
+  main[data-hub="hardbacks"] .hub-books {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  main[data-hub="hardbacks"],
+  main[data-hub="routes"] {
+    padding: 22px 18px 72px;
+  }
+
+  html body main[data-hub="routes"] > .hub-intro h1 {
+    font-size: 38px !important;
+  }
+
+  main[data-hub="routes"] .route-index {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main[data-hub="routes"] .route-index a {
+    font-size: 19px;
+  }
+}
+
+/* --- The site index: a contents line, then side heads ---------------------
+   The index's own inline styles drew every entry as a bold tile; here the
+   sections are named in a contents line and each section's name stands in
+   the margin, with its entries in three ruled columns. */
+
+html body main:has(> .site-index-quick) {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+html body main:has(> .site-index-quick) > .page-intro {
+  margin-bottom: 0;
+  padding-bottom: 28px;
+  border-bottom: 0;
+}
+
+/* The index's title is set as large as the other reference pages', and its
+   account of what it holds reads as a margin note: the figures in roman ink
+   rather than bold. */
+html body main:has(> .site-index-quick) > .page-intro h1 {
+  font-size: clamp(52px, 6vw, 88px) !important;
+  line-height: 0.98 !important;
+  letter-spacing: -0.022em !important;
+}
+
+html body main:has(> .site-index-quick) > .page-intro .source-note strong {
+  color: var(--h-ink);
+  font-weight: 400;
+}
+
+html body main .site-index-quick {
+  gap: 4px 30px;
+  margin: 8px 0 0;
+  padding: 16px 0 17px;
+  border-top: 1px solid var(--h-ink);
+  border-bottom: 1px solid var(--h-rule-strong);
+}
+
+html body main .site-index-quick a {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: var(--h-ink);
+  font: italic 400 20px/1.35 var(--serif);
+  text-decoration: none;
+}
+
+html body main .site-index-quick a:hover,
+html body main .site-index-quick a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+html body main .index-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(36px, 5vw, 80px);
+  align-items: start;
+  padding: 30px 0 36px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+html body main .site-index-quick + .index-group {
+  border-top: 0;
+}
+
+html body main .index-group h2 {
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  font-size: clamp(26px, 2.3vw, 32px);
+  line-height: 1.1;
+}
+
+html body main .index-group h2 a {
+  color: var(--h-ink);
+}
+
+html body main .index-group h2 a:hover {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+html body main .index-links {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+}
+
+html body main .index-links > a {
+  gap: 2px;
+  min-height: 0;
+  padding: 11px 0 13px;
+  border: 0;
+  border-top: 1px solid var(--h-rule);
+  background: none;
+}
+
+html body main .index-links span {
+  color: var(--h-ink);
+  font: 400 19.5px/1.25 var(--serif);
+}
+
+html body main .index-links > a:hover span,
+html body main .index-links > a:focus-visible span {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+html body main .index-links small {
+  color: var(--h-ink-muted);
+  font: italic 400 16px/1.4 var(--serif);
+}
+
+@media (max-width: 980px) {
+  html body main .index-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html body main .index-group h2 {
+    position: static;
+    margin-bottom: 14px;
+  }
+
+  html body main .index-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  html body main:has(> .site-index-quick) {
+    padding: 22px 18px 72px;
+  }
+
+  html body main .index-links {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* --- The offline page ---------------------------------------------------------
+   What this device keeps, each page named by its own title, under side heads
+   as the other reference pages are, in place of the book page's boxed notes
+   and a list of bare addresses. */
+
+#astor-offline-list .offline-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: clamp(32px, 4vw, 64px);
+  align-items: start;
+  padding: 28px 0 34px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-offline-list .offline-group:first-child {
+  border-top: 0;
+}
+
+html body #astor-offline-list .offline-group h2 {
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 28px/1.15 var(--h-serif) !important;
+}
+
+#astor-offline-list .offline-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2;
+  column-gap: clamp(32px, 4vw, 56px);
+}
+
+#astor-offline-list .offline-list li {
+  break-inside: avoid;
+  margin: 0;
+  padding: 9px 0 10px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-offline-list .offline-list a {
+  color: var(--h-ink);
+  font: 400 19px/1.35 var(--h-serif);
+  text-decoration: none;
+}
+
+#astor-offline-list .offline-list a:hover,
+#astor-offline-list .offline-list a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+/* Before anything is kept: one quiet sentence, not a dashed box. */
+#astor-offline-list .astor-empty {
+  padding: 28px 0 8px;
+}
+
+@media (max-width: 760px) {
+  #astor-offline-list .offline-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html body #astor-offline-list .offline-group h2 {
+    margin-bottom: 12px;
+  }
+
+  #astor-offline-list .offline-list {
+    columns: 1;
+  }
+}
+
+/* --- A guide's opening page: title page and contents -----------------------
+   The guide's title is set as large as its book's, with the author and "A
+   study guide" in italic. Its cover stands on a plate of the cover's own
+   colour, as on the book's page, so the guide and the edition read as one.
+   The six parts are a contents page across the full width: large numerals,
+   the part's name, and in italic what it holds. */
+
+main.guide-home {
+  max-width: 1280px;
+  padding: 30px 40px 96px;
+}
+
+main.guide-home .guide-intro {
+  --plate: color-mix(in srgb, var(--cover, var(--h-paper-sunk)) 84%, #000);
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: clamp(36px, 5vw, 80px);
+  align-items: stretch;
+  padding: 14px 0 44px;
+  border-bottom: 0;
+}
+
+main.guide-home .guide-intro[data-cover="mid"] {
+  --plate: color-mix(in srgb, var(--cover) 88%, #000);
+}
+
+main.guide-home .guide-intro[data-cover="pale"] {
+  --plate: color-mix(in srgb, var(--cover-accent, var(--cover-line)) 24%, var(--cover));
+}
+
+main.guide-home .guide-intro-text {
+  align-self: center;
+}
+
+html body main.guide-home .guide-author {
+  margin: 0 0 8px;
+  color: var(--h-ink-soft);
+  font: italic 400 22px/1.3 var(--serif) !important;
+}
+
+html body main.guide-home .guide-intro h1 {
+  max-width: 11em;
+  margin: 0;
+  font-size: clamp(54px, 6.2vw, 92px) !important;
+  line-height: 0.96 !important;
+  letter-spacing: -0.024em !important;
+  text-wrap: balance;
+}
+
+main.guide-home .guide-kind {
+  margin: 14px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 23px/1.3 var(--serif);
+}
+
+main.guide-home .guide-summary {
+  max-width: 34em;
+  margin-top: 26px;
+  font-size: 20.5px;
+}
+
+main.guide-home .guide-cover {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: clamp(28px, 3.4vw, 52px);
+  background: var(--h-paper-sunk);
+  background: var(--plate);
+  box-shadow: none;
+}
+
+main.guide-home .guide-cover img {
+  width: min(100%, 240px);
+  outline: 1px solid color-mix(in srgb, var(--cover-line, var(--h-ink)) 30%, transparent);
+}
+
+/* The contents, across the page. */
+main.guide-home .guide-contents-block {
+  max-width: none;
+  padding: 34px 0 0;
+  border-top: 1px solid var(--h-ink);
+}
+
+html body main.guide-home .guide-contents-block h2 {
+  margin: 0 0 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 20px/1.3 var(--serif);
+}
+
+main.guide-home .guide-contents {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 40px;
+  border-top: 0;
+}
+
+main.guide-home .guide-contents li {
+  border-top: 1px solid var(--h-rule-strong);
+  border-bottom: 0;
+}
+
+main.guide-home .guide-contents a {
+  display: grid;
+  grid-template-columns: 1.15em minmax(0, 1fr);
+  align-items: baseline;
+  gap: 14px;
+  padding: 18px 0 24px;
+  font-size: clamp(25px, 2.2vw, 30px);
+  line-height: 1.12;
+}
+
+main.guide-home .guide-toc-number {
+  min-width: 0;
+  color: var(--h-rubric);
+  font: 400 1.5em/1 var(--serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+main.guide-home .guide-contents-name small {
+  margin-top: 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.4 var(--serif);
+}
+
+main.guide-home .guide-contents a:hover .guide-contents-name,
+main.guide-home .guide-contents a:focus-visible .guide-contents-name {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+main.guide-home .guide-links {
+  max-width: none;
+  margin-top: 26px;
+}
+
+/* The quieter links beside the burgundy button are plain text; padding gives
+   them a target a thumb can find without making them look like buttons. */
+.guide-links a:not(.guide-link-main),
+.guide-links .guide-save {
+  padding-block: 10px;
+}
+
+main.guide-home .guide-source {
+  max-width: 46em;
+}
+
+@media screen {
+  html[data-theme="dark"] main.guide-home .guide-intro[data-cover="pale"] {
+    --plate: color-mix(in srgb, var(--cover) 16%, var(--h-paper-sunk));
+  }
+}
+
+@media (max-width: 980px) {
+  main.guide-home .guide-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 220px);
+    gap: 32px;
+  }
+
+  main.guide-home .guide-contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  main.guide-home {
+    padding: 22px 18px 72px;
+  }
+
+  main.guide-home .guide-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding-bottom: 34px;
+  }
+
+  main.guide-home .guide-cover {
+    order: -1;
+    width: auto;
+    padding: 26px;
+  }
+
+  main.guide-home .guide-cover img {
+    width: min(46%, 180px);
+  }
+
+  html body main.guide-home .guide-intro h1 {
+    font-size: 48px !important;
+  }
+
+  main.guide-home .guide-summary {
+    font-size: 19px;
+  }
+
+  main.guide-home .guide-contents {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.guide-home .guide-contents a {
+    padding: 14px 0 18px;
+    font-size: 24px;
+  }
+}
+
+/* Search results: an index with side heads.
+
+   The head (title, field, count) keeps its place whether or not there are
+   results, because the search runs as you type and the field must not move
+   under the cursor. Below it each kind of result takes the margin for its
+   name and the reason to open it, and its rows run in two columns, as in the
+   index of a printed catalogue. Rows read across, then down, so the order of
+   relevance survives. */
+.search-page #explore-count {
+  margin-top: 14px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 17px/1.5 var(--h-serif, var(--serif));
+}
+
+.search-results {
+  max-width: none;
+  margin-top: 26px;
+}
+
+.search-results .search-none {
+  max-width: 38em;
+  font-size: 21px;
+}
+
+.search-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+  padding: 26px 0 30px;
+  border-top: 1px solid var(--h-rule-strong, var(--ed-rule-strong));
+}
+
+.search-group h2 {
+  grid-row: 1 / span 2;
+  align-self: start;
+  position: sticky;
+  top: 24px;
+  margin: 0;
+  display: block;
+  font: 400 clamp(26px, 2.4vw, 32px)/1.1 var(--h-serif, var(--serif));
+  letter-spacing: -0.005em;
+}
+
+.search-group h2 small {
+  display: block;
+  max-width: 15em;
+  margin-top: 10px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+.search-list {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  align-content: start;
+}
+
+.search-list li,
+.search-list li + li {
+  border-top: 1px solid var(--h-rule, var(--line));
+}
+
+.search-list li:nth-child(-n + 2) {
+  border-top: 0;
+}
+
+.search-list a {
+  height: 100%;
+  padding: 13px 0 14px;
+}
+
+.search-list a.has-cover {
+  grid-template-columns: 58px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.search-list img {
+  width: 58px;
+}
+
+.search-row-title {
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.search-row-note {
+  margin-top: 4px;
+  color: var(--h-ink-muted, var(--ed-muted));
+  font: italic 400 16px/1.4 var(--h-serif, var(--serif));
+}
+
+.search-more {
+  grid-column: 2;
+  justify-self: start;
+  margin: 10px 0 0;
+  font-size: 17px;
+}
+
+@media (max-width: 900px) {
+  .search-group {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    padding-top: 22px;
+  }
+
+  .search-group h2 {
+    grid-row: auto;
+    position: static;
+    margin-bottom: 10px;
+  }
+
+  .search-group h2 small {
+    max-width: none;
+    margin-top: 4px;
+  }
+
+  .search-list,
+  .search-more {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .search-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .search-list li:nth-child(2) {
+    border-top: 1px solid var(--h-rule, var(--line));
+  }
+
+  .search-list a.has-cover {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .search-list img {
+    width: 48px;
+  }
+
+  .search-row-title {
+    font-size: 19.5px;
+  }
+}
+
+/* An anthology's note can name ten writers; three lines is enough to know the
+   book, and its page lists them all. */
+.search-row-note {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+/* A guide's chapter pages keep their contents in the margin. It is set like
+   the contents on the guide's opening page, with old-style figures in
+   burgundy, so that every page of a guide reads as part of the same book. */
+.guide-toc-title {
+  font-size: 21px;
+}
+
+.guide-toc li a {
+  gap: 12px;
+  padding: 10px 0;
+  font: 400 17px/1.3 var(--h-serif, var(--serif));
+}
+
+.guide-toc li a .guide-toc-number {
+  min-width: 1.1em;
+  color: var(--h-rubric, var(--ed-wine));
+  font: 400 19px/1.1 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+.guide-toc li a[aria-current="page"] {
+  font-weight: 500;
+}
+
+/* Literary terms: a glossary.
+
+   Set as a printed glossary is: the alphabet as a thumb index across the
+   page, then each letter large in the margin, held in view while its terms
+   run beside it. The search is a ruled line. Only this page is touched; the
+   writers' alphabet and the themes page share some of these classes. */
+main:has(#astor-technique-list) {
+  max-width: 1280px;
+}
+
+#astor-technique-search {
+  display: block;
+  margin-top: 0;
+  padding: 0;
+  border-top: 0;
+}
+
+#astor-technique-search .astor-chooser-grow {
+  max-width: 34rem;
+}
+
+#astor-technique-search label {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+#astor-technique-search input {
+  width: 100%;
+  min-height: 48px;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif, var(--serif));
+}
+
+#astor-technique-search input:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 4px;
+}
+
+#astor-technique-search .astor-alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 6px;
+  margin: 30px 0 0;
+  padding: 6px 0;
+  border-top: 1px solid var(--h-ink);
+  border-bottom: 3px double var(--h-ink);
+}
+
+#astor-technique-search .astor-alphabet a {
+  min-width: 30px;
+  min-height: 40px;
+  border: 0;
+  color: var(--h-rubric);
+  font: 400 22px/1 var(--h-serif, var(--serif));
+  font-variant-caps: normal;
+}
+
+#astor-technique-search .astor-alphabet a:hover,
+#astor-technique-search .astor-alphabet a:focus-visible {
+  background: none;
+  color: var(--h-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  outline: 2px solid transparent;
+}
+
+#astor-technique-search .astor-alphabet a:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 2px;
+}
+
+#astor-technique-list .astor-explorer-count {
+  margin: 14px 0 22px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.astor-letter-group {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: 40px;
+  padding: 10px 0 34px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+
+html body #astor-technique-list .astor-letter {
+  grid-column: 1;
+  align-self: start;
+  position: sticky;
+  top: 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--h-rubric);
+  font: 400 clamp(64px, 7vw, 104px)/0.9 var(--h-serif, var(--serif)) !important;
+  font-variant-caps: normal !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  scroll-margin-top: 20px;
+}
+
+.astor-letter-terms {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 52rem;
+}
+
+#astor-technique-list .astor-term {
+  border-bottom: 1px solid var(--h-rule);
+}
+
+#astor-technique-list .astor-letter-terms > .astor-term:last-child {
+  border-bottom: 0;
+}
+
+#astor-technique-list .astor-term summary {
+  padding: 15px 0 16px;
+  column-gap: 24px;
+}
+
+#astor-technique-list .astor-term-name {
+  font: 400 23px/1.2 var(--h-serif, var(--serif));
+  letter-spacing: -0.005em;
+}
+
+#astor-technique-list .astor-term-definition {
+  margin-top: 5px;
+  color: var(--h-ink-soft);
+  font: 400 17.5px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-technique-list .astor-term summary small {
+  align-self: start;
+  padding-top: 5px;
+}
+
+#astor-technique-list .astor-term-body {
+  padding: 0 0 26px;
+}
+
+@media screen {
+  html[data-theme="dark"] #astor-technique-search input {
+    border-bottom-color: var(--h-ink-soft);
+  }
+}
+
+@media (max-width: 760px) {
+  .astor-letter-group {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 14px;
+  }
+
+  html body #astor-technique-list .astor-letter {
+    position: static;
+    margin-bottom: 2px;
+    font-size: 52px !important;
+  }
+
+  .astor-letter-terms {
+    grid-column: 1;
+  }
+
+  #astor-technique-search .astor-alphabet {
+    justify-content: flex-start;
+    gap: 0 2px;
+  }
+
+  #astor-technique-search .astor-alphabet a {
+    min-width: 34px;
+    min-height: 40px;
+    font-size: 20px;
+  }
+
+  #astor-technique-list .astor-term-name {
+    font-size: 20px;
+  }
+
+  #astor-technique-list .astor-term-definition {
+    font-size: 16px;
+  }
+}
+
+/* The timeline: a chronology.
+
+   Each century takes the margin and stays in view while its years run
+   beside it, the year in burgundy old-style figures, then the book with its
+   writer and form in italic and its own dates folded beneath. Both views,
+   the books and every date, share the layout. */
+main:has(#astor-timeline) {
+  max-width: 1280px;
+}
+
+#astor-timeline .astor-tl-summary,
+main:has(#astor-timeline) .astor-tl-summary {
+  margin: 16px 0 22px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-century {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 9fr);
+  column-gap: 40px;
+  padding: 18px 0 30px;
+  border-top: 1px solid var(--h-rule-strong);
+  scroll-margin-top: 20px;
+}
+
+#astor-timeline .astor-tl-century h2 {
+  grid-column: 1;
+  align-self: start;
+  position: sticky;
+  top: 20px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 400 clamp(34px, 3.4vw, 48px)/1.02 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+  letter-spacing: -0.01em;
+}
+
+#astor-timeline .astor-tl-years {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 54rem;
+}
+
+#astor-timeline .astor-tl-year {
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 0 24px;
+  padding: 14px 0 15px;
+  border-bottom: 1px solid var(--h-rule);
+}
+
+#astor-timeline .astor-tl-years > .astor-tl-year:first-child {
+  padding-top: 6px;
+}
+
+#astor-timeline .astor-tl-years > .astor-tl-year:last-child {
+  border-bottom: 0;
+}
+
+#astor-timeline .astor-tl-year > .astor-tl-date {
+  color: var(--h-rubric);
+  font: 400 25px/1.1 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+#astor-timeline .astor-tl-entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#astor-timeline .astor-tl-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 18px;
+}
+
+#astor-timeline .astor-tl-book + .astor-tl-book,
+#astor-timeline .astor-tl-event + .astor-tl-event {
+  margin-top: 14px;
+}
+
+#astor-timeline .astor-tl-title {
+  flex: 1 0 100%;
+  font: 400 23px/1.2 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-meta {
+  margin: 4px 0 0;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-toggle {
+  margin: 4px 0 0;
+  padding: 3px 0;
+  color: var(--h-rubric);
+}
+
+#astor-timeline .astor-tl-dates {
+  flex: 1 0 100%;
+  margin-top: 12px;
+}
+
+#astor-timeline .astor-tl-label {
+  font: 400 19px/1.35 var(--h-serif, var(--serif));
+}
+
+/* The book a date belongs to is a link within the line, so it is underlined
+   as well as coloured: in dark mode the colour alone is too close to the
+   words beside it. */
+#astor-timeline .astor-tl-event .astor-tl-meta a {
+  font-weight: 400;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 3px;
+}
+
+#astor-timeline .astor-tl-event .astor-tl-meta a:hover {
+  text-decoration-color: currentColor;
+}
+
+#astor-timeline .astor-tl-detail {
+  color: var(--h-ink-soft);
+  font: 400 16.5px/1.5 var(--h-serif, var(--serif));
+}
+
+@media (max-width: 760px) {
+  #astor-timeline .astor-tl-century {
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: 16px;
+  }
+
+  #astor-timeline .astor-tl-century h2 {
+    position: static;
+    margin-bottom: 8px;
+    font-size: 34px;
+  }
+
+  #astor-timeline .astor-tl-years {
+    grid-column: 1;
+  }
+
+  #astor-timeline .astor-tl-year {
+    grid-template-columns: 4.2rem minmax(0, 1fr);
+    gap: 0 14px;
+  }
+
+  #astor-timeline .astor-tl-year > .astor-tl-date {
+    font-size: 21px;
+  }
+
+  #astor-timeline .astor-tl-title {
+    font-size: 20px;
+  }
+}
+
+/* A book's own dates, opened in the timeline: the years in old-style
+   figures and the notes in the book face, not small bold sans. */
+#astor-timeline .astor-tl-written {
+  color: var(--h-ink-soft);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-written span {
+  font-weight: 400;
+}
+
+/* On a phone a book's opened dates run back under its year, across the
+   whole column, rather than three indents deep. */
+@media (max-width: 560px) {
+  #astor-timeline .astor-tl-dates {
+    flex: 1 0 100%;
+    margin-left: calc(-4.2rem - 14px);
+  }
+}
+
+/* Wide enough for a date before Christ ("1184 BC") to stay on one line. */
+#astor-timeline .astor-tl-own li {
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+}
+
+#astor-timeline .astor-tl-own .astor-tl-date {
+  white-space: nowrap;
+  color: var(--h-ink-muted);
+  font: 400 19px/1.3 var(--h-serif, var(--serif));
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+
+#astor-timeline .astor-tl-more {
+  margin-top: 16px;
+  font: 400 16.5px/1.4 var(--h-serif, var(--serif));
+}
+
+#astor-timeline .astor-tl-more a {
+  color: var(--h-rubric);
+  text-underline-offset: 3px;
+}
+
+/* The dot that marks a context date is navy; on the dark page it takes the
+   lighter navy the dark theme already uses for rules. */
+@media screen {
+  html[data-theme="dark"] [data-kind="context"] {
+    --kind: var(--navy-rule, #7d9cc0);
+  }
+}
+
+/* Every quotation: set as a guide sets its key quotations. The line runs
+   large with its source beneath, and the note on it (where it comes, what
+   it does, its themes and techniques) stands in the margin beside it. The
+   search is a ruled line, as in the glossary. */
+main:has(#astor-quote-results) {
+  max-width: 1280px;
+}
+
+main:has(#astor-quote-results) .astor-qx-search input {
+  min-height: 48px;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif, var(--serif));
+}
+
+main:has(#astor-quote-results) .astor-qx-search input:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 4px;
+}
+
+main:has(#astor-quote-results) #astor-quote-count {
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.45 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+#astor-quote-results .astor-qx-card {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  column-gap: 56px;
+  padding: 30px 0 32px;
+  border-top: 1px solid var(--h-rule);
+}
+
+#astor-quote-results .astor-qx-card:first-child {
+  padding-top: 8px;
+  border-top: 0;
+}
+
+#astor-quote-results .astor-qx-card blockquote {
+  margin: 0 0 12px;
+}
+
+#astor-quote-results .astor-qx-card blockquote p {
+  max-width: none;
+  font: 400 clamp(22px, 1.9vw, 26px)/1.4 var(--h-serif, var(--serif));
+  color: var(--h-ink);
+}
+
+#astor-quote-results .astor-qx-source {
+  margin: 0;
+}
+
+#astor-quote-results .astor-qx-note {
+  padding-top: 5px;
+}
+
+#astor-quote-results .astor-qx-context {
+  margin: 0 0 8px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.45 var(--h-serif, var(--serif));
+}
+
+#astor-quote-results .astor-qx-analysis {
+  margin: 0 0 14px;
+  color: var(--h-ink-soft);
+  font: 400 17px/1.55 var(--h-serif, var(--serif));
+}
+
+#astor-quote-results .astor-qx-links {
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  #astor-quote-results .astor-qx-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #astor-quote-results .astor-qx-note {
+    padding-top: 14px;
+  }
+
+  #astor-quote-results .astor-qx-card blockquote p {
+    font-size: 21px;
+  }
+}
+
+/* Themes across the library: the same type as the glossary. Each theme's
+   books are a run of titles, so they are set in italic, as titles are, at
+   a reading size and measure. */
+main:has(#astor-theme-list) {
+  max-width: 1280px;
+}
+
+main:has(#astor-theme-list) #astor-theme-query {
+  min-height: 48px;
+  padding: 4px 0 6px;
+  border: 0;
+  border-bottom: 1px solid var(--h-ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--h-ink);
+  font: 400 24px/1.3 var(--h-serif, var(--serif));
+}
+
+main:has(#astor-theme-list) #astor-theme-query:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 4px;
+}
+
+#astor-theme-list .astor-explorer-count {
+  margin: 14px 0 18px;
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+#astor-theme-list > .astor-term {
+  border-bottom: 1px solid var(--h-rule);
+}
+
+#astor-theme-list > .astor-term summary {
+  padding: 16px 0 17px;
+  column-gap: 32px;
+}
+
+#astor-theme-list .astor-term-name {
+  font: 400 23px/1.2 var(--h-serif, var(--serif));
+  letter-spacing: -0.005em;
+}
+
+#astor-theme-list .astor-term-definition {
+  max-width: 62rem;
+  margin-top: 6px;
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.55 var(--h-serif, var(--serif));
+}
+
+#astor-theme-list .astor-term summary small {
+  align-self: start;
+  padding-top: 5px;
+}
+
+@media (max-width: 760px) {
+  #astor-theme-list .astor-term-name {
+    font-size: 20px;
+  }
+
+  #astor-theme-list .astor-term-definition {
+    font-size: 15.5px;
+  }
+}
+
+/* --- An opened theme or literary term -----------------------------------------
+   Each book's note is an entry, not a card: a hairline above it rather than a
+   burgundy bar, its title in ink, underlined only when pointed at, the account
+   at reading size, the quotation under the thin rubric rule a quotation has in
+   the revision rounds, and its source in italic. Three notes to a row at most,
+   so the account keeps a reading measure. */
+#astor-theme-list .astor-term-body {
+  padding: 0 0 26px;
+}
+
+html body .astor-term-body .astor-note-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 10px 44px;
+}
+
+html body .astor-term-body .astor-note {
+  padding-top: 18px;
+  border-top: 1px solid var(--h-rule);
+}
+
+html body .astor-term-body .astor-note-title {
+  margin: 0 0 6px;
+  font: 400 23px/1.2 var(--h-serif) !important;
+  letter-spacing: 0 !important;
+}
+
+html body .astor-term-body .astor-note-title a {
+  color: var(--h-ink);
+  text-decoration: none;
+}
+
+html body .astor-term-body .astor-note-title a:hover,
+html body .astor-term-body .astor-note-title a:focus-visible {
+  color: var(--h-rubric);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+html body .astor-term-body .astor-note p {
+  margin: 0 0 12px;
+  color: var(--h-ink-soft);
+  font: 400 17.5px/1.55 var(--h-serif);
+}
+
+html body .astor-term-body .astor-note p.astor-quote-attribution {
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.45 var(--h-serif);
+}
+
+html body .astor-term-body .astor-note .astor-note-aside {
+  padding-left: 14px;
+  border-left: 1px solid var(--h-rule-strong);
+  color: var(--h-ink-muted);
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+
+html body .astor-term-body .astor-game-quote {
+  margin: 16px 0 8px;
+  padding: 2px 0 2px 16px;
+  border-left: 2px solid var(--h-rubric);
+}
+
+html body .astor-term-body .astor-game-quote p {
+  margin: 0;
+  color: var(--h-ink);
+  font: 400 19px/1.45 var(--h-serif);
+}
+
+#astor-theme-search label {
+  color: var(--h-ink-muted);
+  font: italic 400 17px/1.4 var(--h-serif, var(--serif)) !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+/* --- The map of settings: each book's count of places sits at the right,
+   beside the sign that opens it, so the counts read down one column. ------ */
+.astor-place-book summary small { margin-left: auto; }
+
+/* --- Two books side by side: facing pages ----------------------------------
+   The comparison is set as the facing pages of a parallel text. The two
+   choosers stand over their columns with the swap between them; the pair's
+   title is centred between a rule and a double rule; each section is named
+   in italic between two short rules; and the two books run in columns either
+   side of one centre rule, each headed by its own title and author, its facts
+   a ruled list of terms. No boxes. On a phone the columns stack and the
+   centre rule becomes a rule between them. */
+main:has(#astor-compare) {
+  max-width: 1280px;
+}
+
+#astor-compare-chooser {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: end;
+  gap: 14px clamp(20px, 3vw, 40px);
+  margin: 8px 0 0;
+}
+#astor-compare-chooser > div:nth-of-type(2) { grid-column: 3; grid-row: 1; }
+#astor-compare-chooser > button { grid-column: 2; grid-row: 1; }
+#astor-compare-chooser select { width: 100%; }
+
+#astor-compare .astor-toolkit {
+  margin: clamp(36px, 5vw, 56px) 0 0;
+  border: 0;
+  background: none;
+}
+#astor-compare .astor-toolkit-head {
+  display: block;
+  padding: clamp(32px, 4vw, 48px) 0 clamp(28px, 3.4vw, 40px);
+  border-top: 1px solid var(--h-rule-strong);
+  border-bottom: 3px double var(--h-rule-strong);
+  text-align: center;
+}
+#astor-compare .astor-toolkit-head .kicker {
+  max-width: none;
+  margin: 0;
+}
+#astor-compare .astor-toolkit-head h2 {
+  max-width: 24ch;
+  margin: 6px auto 0;
+  font-size: clamp(34px, 3.8vw, 54px);
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+#astor-compare .astor-compare-and {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--h-rubric);
+}
+#astor-compare .astor-toolkit-head p:not(.kicker) {
+  max-width: 44rem;
+  margin: 16px auto 0;
+  font: italic 400 18px/1.55 var(--h-serif);
+  color: var(--h-ink-soft);
+}
+
+#astor-compare .astor-compare-row {
+  padding: clamp(36px, 4vw, 52px) 0 0;
+  border-bottom: 0;
+}
+html body #astor-compare .astor-compare-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 0 0 clamp(22px, 2.6vw, 32px);
+  padding: 0;
+  font-size: 22px !important;
+  color: var(--h-rubric);
+  text-align: center;
+}
+#astor-compare .astor-compare-heading::before,
+#astor-compare .astor-compare-heading::after {
+  content: '';
+  flex: 0 1 72px;
+  border-top: 1px solid var(--h-rule-strong);
+}
+#astor-compare > .astor-toolkit > .astor-compare-heading { margin: clamp(44px, 5vw, 64px) 0 0; }
+/* Under that heading, each theme the two guides share is named in roman,
+   a step below the section's italic. */
+html body #astor-compare .astor-compare-row.is-shared .astor-compare-heading {
+  font-style: normal !important;
+  font-size: clamp(24px, 2.2vw, 28px) !important;
+  color: var(--h-ink);
+}
+#astor-compare .astor-compare-row.is-shared .astor-compare-heading::before,
+#astor-compare .astor-compare-row.is-shared .astor-compare-heading::after { flex-basis: 32px; }
+
+#astor-compare .astor-compare-grid {
+  gap: 0;
+  border: 0;
+}
+#astor-compare .astor-compare-grid > div {
+  min-width: 0;
+  padding: 0 0 0 clamp(24px, 3.6vw, 56px);
+  border: 0;
+}
+#astor-compare .astor-compare-grid > div:first-child {
+  padding: 0 clamp(24px, 3.6vw, 56px) 0 0;
+  border-right: 1px solid var(--h-rule);
+}
+
+#astor-compare .astor-compare-title {
+  margin: 0;
+  font-size: clamp(30px, 2.8vw, 40px);
+  font-weight: 400;
+  line-height: 1.08;
+  text-wrap: balance;
+}
+#astor-compare .astor-compare-title a {
+  color: inherit;
+  text-decoration: none;
+}
+#astor-compare .astor-compare-title a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+#astor-compare .astor-compare-author {
+  margin: 6px 0 22px;
+  font: italic 400 19px/1.4 var(--h-serif);
+  color: var(--h-ink-muted);
+}
+#astor-compare .astor-compare-grid .astor-analysis {
+  margin: 0 0 24px;
+  max-width: 36rem;
+  font: 400 18px/1.62 var(--h-serif);
+  color: var(--h-ink-soft);
+}
+
+#astor-compare .astor-compare-facts {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, auto) minmax(0, 1fr);
+  margin: 0;
+  border-top: 1px solid var(--h-rule);
+}
+#astor-compare .astor-compare-facts dt,
+#astor-compare .astor-compare-facts dd {
+  margin: 0;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--h-rule);
+  font: 400 17px/1.45 var(--h-serif);
+}
+#astor-compare .astor-compare-facts dt {
+  padding-right: 18px;
+  font-style: italic;
+  color: var(--h-ink-muted);
+}
+#astor-compare .astor-compare-facts dd { color: var(--h-ink); }
+
+#astor-compare .astor-question-list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#astor-compare .astor-question-list li {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 400 17px/1.58 var(--h-serif);
+  color: var(--h-ink-soft);
+}
+#astor-compare .astor-question-list li::before { content: none; }
+#astor-compare .astor-question-list a {
+  font-weight: 500;
+  color: var(--h-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+#astor-compare .astor-quote-attribution {
+  margin: 0 0 8px;
+  font: italic 400 17px/1.4 var(--h-serif);
+  color: var(--h-ink-muted);
+}
+#astor-compare .astor-game-quote {
+  margin: 18px 0 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+#astor-compare .astor-game-quote p {
+  margin: 0;
+  font: 400 clamp(21px, 1.8vw, 24px)/1.4 var(--h-serif);
+  color: var(--h-ink);
+  text-wrap: pretty;
+}
+#astor-compare .astor-context {
+  margin: 0;
+  font: italic 400 16.5px/1.45 var(--h-serif);
+  color: var(--h-ink-muted);
+}
+
+#astor-compare .astor-compare-onward {
+  display: inline-block;
+  padding: 4px 0;
+  font: 500 18px/1.35 var(--h-serif);
+  color: var(--h-action);
+  text-decoration: none;
+}
+#astor-compare .astor-compare-onward:hover { text-decoration: underline; text-underline-offset: 4px; }
+html[data-theme="dark"] #astor-compare .astor-compare-onward { color: var(--h-rubric); }
+
+@media (max-width: 760px) {
+  #astor-compare-chooser { grid-template-columns: minmax(0, 1fr); }
+  #astor-compare-chooser > div:nth-of-type(2),
+  #astor-compare-chooser > button { grid-column: auto; grid-row: auto; }
+  #astor-compare-chooser > button { justify-self: start; }
+  #astor-compare .astor-compare-heading::before,
+  #astor-compare .astor-compare-heading::after { flex-basis: 24px; }
+  #astor-compare .astor-compare-grid { grid-template-columns: minmax(0, 1fr); }
+  #astor-compare .astor-compare-grid > div,
+  #astor-compare .astor-compare-grid > div:first-child { padding: 0; border: 0; }
+  #astor-compare .astor-compare-grid > div + div {
+    margin-top: 28px;
+    padding-top: 28px;
+    border-top: 1px solid var(--h-rule);
+  }
+}
+
+/* --- Search before a search: the notes at reading size, and the folded
+   lists of everything by name opened with a burgundy sign at the right, as
+   the map of settings opens its books, in place of the browser's triangle. */
+.search-also span {
+  font: italic 400 16px/1.45 var(--h-serif);
+}
+.search-reference {
+  font-size: 16.5px;
+}
+.search-browse-group summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 12px 0;
+  list-style: none;
+}
+.search-browse-group summary::-webkit-details-marker { display: none; }
+.search-browse-group summary::after {
+  content: '+';
+  margin-left: auto;
+  color: var(--h-rubric);
+  font: 400 22px/1 var(--h-serif);
+}
+.search-browse-group[open] summary::after { content: '\2212'; }
+.search-browse-group summary span {
+  font: italic 400 16.5px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums;
+}
+.search-browse-group summary:focus-visible {
+  outline: 2px solid var(--h-rubric);
+  outline-offset: 2px;
+}
+.search-browse-group li {
+  font: 400 16.5px/1.45 var(--h-serif);
+}
+.search-browse-group li span {
+  font-style: italic;
+  font-size: 15px;
+}
+
+/* --- A guide's chapter pages: the small type ----------------------------
+   The margin of each key quotation (its line reference, speaker and Keep),
+   the ways about the page, the themes to filter by, the folded list of
+   every line, the edition and Revise under the contents, and Previous and
+   Next were still in 13–15px, some of it bold. They take the house's voices
+   at reading size: references in burgundy old-style figures, speakers and
+   labels in italic, controls in roman. The themes to filter by lose their
+   boxes and read as a line of links, the chosen one in burgundy. */
+.guide-ref-place {
+  color: var(--h-rubric);
+  font: 500 17px/1.3 var(--h-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0;
+}
+.guide-ref-speaker {
+  font: italic 400 16.5px/1.35 var(--h-serif);
+}
+.guide-keep {
+  font: 400 16px/1.4 var(--h-serif);
+}
+.guide-jump a {
+  font: 400 17px/1.4 var(--h-serif);
+}
+.guide-jump-count {
+  font: italic 400 15.5px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+.guide-find-themes {
+  gap: 4px 22px;
+}
+.guide-find-themes a {
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 1px solid var(--h-rule-strong);
+  color: var(--h-ink);
+  font: 400 16.5px/1.35 var(--h-serif);
+}
+.guide-find-themes a:hover,
+.guide-find-themes a:focus-visible {
+  color: var(--h-rubric);
+  border-bottom-color: currentColor;
+}
+.guide-find-themes a[aria-current="true"] {
+  background: none;
+  color: var(--h-rubric);
+  border-bottom: 2px solid currentColor;
+  font-weight: 500;
+}
+.guide-body .guide-find-status {
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+.guide-line-index summary {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 4px 0;
+  list-style: none;
+  color: var(--h-ink);
+  font: 500 17px/1.4 var(--h-serif);
+}
+.guide-line-index summary::-webkit-details-marker { display: none; }
+.guide-line-index summary::before {
+  content: '+';
+  width: 0.8em;
+  color: var(--h-rubric);
+  font: 400 21px/1 var(--h-serif);
+}
+.guide-line-index[open] summary::before { content: '\2212'; }
+.guide-line-index .guide-ref-place { font-size: 16px; }
+.guide-line-words { font-size: 17px; }
+.guide-toc-book b {
+  font: 500 16.5px/1.3 var(--h-serif);
+}
+.guide-toc-book small {
+  font: italic 400 15.5px/1.35 var(--h-serif);
+}
+.guide-toc-revise {
+  font: 500 16.5px/1.3 var(--h-serif);
+}
+.guide-pager small {
+  font: italic 400 16.5px/1.3 var(--h-serif);
+}
+.guide-body .guide-quote-moment {
+  font: italic 400 16.5px/1.5 var(--h-serif);
+}
+.guide-body .guide-quote-tags {
+  font: 400 16px/1.5 var(--h-serif);
+}
+.guide-read {
+  font: 400 16px/1.4 var(--h-serif);
+}
+/* The line a theme cites: its speaker and reference in burgundy roman, as
+   the key quotations give them, not small and bold. */
+.guide-example footer,
+.guide-example footer a {
+  font: 500 16px/1.4 var(--h-serif) !important;
+  letter-spacing: 0 !important;
+}
+.study-index .study-card p + p {
+  font-size: 15.5px;
+}
+
+/* --- The last small notes elsewhere: a close reading's "Before reading",
+   the themes index's asides, the timeline's counts beside each century and
+   the flashcard's reminder of the line: italic at reading size. */
+main[data-hub="passage"] .passage-classroom .passage-classroom-label {
+  font: italic 400 16.5px/1.4 var(--h-serif);
+}
+.astor-note .astor-note-aside {
+  font-style: italic;
+  font-size: 16px;
+}
+#astor-timeline small,
+.astor-tl-jump small {
+  font: italic 400 15px/1 var(--h-serif);
+  font-variant-numeric: oldstyle-nums proportional-nums;
+}
+.rx-flip-small {
+  font-size: 16px;
 }

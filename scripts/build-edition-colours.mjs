@@ -1,5 +1,6 @@
 // Reads the two colours that make each Astor cover what it is: the ground the
-// cover is printed on and the ink its title and drawings are set in.
+// cover is printed on and the ink its title and drawings are set in. Revise
+// dresses its editions in them, and each book's own page is printed on them.
 //
 //   node scripts/build-edition-colours.mjs
 //
@@ -27,7 +28,16 @@ async function loadPlaywright() {
   return createRequire(path.join(globalRoot, 'noop.js'))('playwright');
 }
 
+// The books on the Revise shelf, then every other book in the catalogue by
+// its cover thumbnail: each book's own page is printed in its cover's colours.
 const shelf = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'revise-index.json'), 'utf8')).books;
+const thumbnails = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'book-thumbnails.json'), 'utf8'));
+const catalogue = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'content-index.json'), 'utf8')).books;
+for (const book of catalogue) {
+  const slug = book.href.split('/')[2];
+  const cover = thumbnails[book.image];
+  if (slug && cover && !shelf.some(item => item.slug === slug)) shelf.push({ slug, cover });
+}
 const { chromium } = await loadPlaywright();
 const browser = await chromium.launch(process.env.PLAYWRIGHT_BROWSERS_PATH ? {} : { executablePath: '/opt/pw-browsers/chromium' });
 const page = await browser.newPage();

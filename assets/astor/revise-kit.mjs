@@ -79,7 +79,7 @@ export function drawing(paths, size = 24, className = '') {
 }
 
 export function setAccent(node, meta) {
-  if (node && meta?.accent) node.style.setProperty('--book-accent', meta.accent);
+  if (DRESS_EDITIONS && node && meta?.accent) node.style.setProperty('--book-accent', meta.accent);
   applyEdition(meta);
 }
 
@@ -91,6 +91,15 @@ export function setAccent(node, meta) {
 // properties and the register as data attributes on <html>; the "rx:
 // editions" block of astor-study.css does the rest. Nothing about how a game
 // is played changes from book to book.
+
+// The house sets every book's revision in its own paper, inks and red, with
+// the book's cover at the head of the page, and the site's Dark mode switch
+// as the only light and dark choice. Each book's own dress (its palette, the
+// band of drawings from its cover, its emblems and textures, and a light and
+// dark switch of its own) is kept in scripts/editions.js and the code below,
+// and comes back if this is set to true. A colour chosen for a book under the
+// old switch stays in the browser, unread, and wins again if it does.
+const DRESS_EDITIONS = false;
 
 const MODE_KEY = 'astor-revise-mode';
 const TOKENS = {
@@ -109,14 +118,16 @@ export function modeOverride() {
   } catch { return ''; }
 }
 
-// The reader's own choice wins; then a site-wide dark theme they chose; then
-// the edition's own mode.
+// The reader's own choice wins; then the site's dark page, whether they chose
+// it or their device asks for it (data-theme on <html> holds either); then the
+// edition's own mode.
 export function editionMode(edition) {
-  const chosen = modeOverride();
+  const chosen = DRESS_EDITIONS ? modeOverride() : '';
   if (chosen) return chosen;
   let site = '';
   try { site = window.localStorage.getItem('astor-theme') || ''; } catch { /* optional */ }
   if (site === 'dark') return 'dark';
+  if (typeof document !== 'undefined' && document.documentElement.getAttribute('data-theme') === 'dark') return 'dark';
   return edition?.mode === 'dark' ? 'dark' : 'light';
 }
 
@@ -127,7 +138,7 @@ export function applyEdition(meta) {
   const html = document.documentElement;
   const edition = meta?.edition;
   currentMeta = meta || null;
-  if (!edition) {
+  if (!edition || !DRESS_EDITIONS) {
     for (const token of [...Object.values(TOKENS), ...ART]) html.style.removeProperty(token);
     for (const key of ['edition', 'edMode', 'edLayout', 'edVoice', 'edTexture', 'edArt']) delete html.dataset[key];
     return;
@@ -169,7 +180,7 @@ export function motif(index = 0, className = '') {
 }
 
 export function hasMotifs() {
-  return Boolean(currentMeta?.edition?.motifs);
+  return DRESS_EDITIONS && Boolean(currentMeta?.edition?.motifs);
 }
 export function currentBook() {
   return currentMeta;
@@ -184,7 +195,7 @@ let bandNode = null;
 let bandWatch = null;
 
 export function coverBand(main = document.querySelector('main')) {
-  if (typeof document === 'undefined' || !main) return;
+  if (!DRESS_EDITIONS || typeof document === 'undefined' || !main) return;
   if (!bandNode || !bandNode.isConnected) {
     bandNode = el('div', { class: 'rx-band', 'aria-hidden': 'true' }, [el('div', { class: 'rx-band-art' })]);
     main.prepend(bandNode);
@@ -214,6 +225,7 @@ export function coverBand(main = document.querySelector('main')) {
 // One button: it switches to the other palette. Switching back to the
 // edition's own mode clears the choice, so each book wears its own again.
 export function modeToggle(className = 'rx-mode-toggle') {
+  if (!DRESS_EDITIONS) return null;
   const button = el('button', { type: 'button', class: className, onclick: () => {
     const edition = currentMeta?.edition;
     if (!edition) return;

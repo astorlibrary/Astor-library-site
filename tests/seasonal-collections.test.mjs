@@ -10,7 +10,7 @@ const books = new Map(index.books.map(b => [b.href, b]));
 const root = path.resolve('dist');
 const htmlAt = href => fs.readFileSync(path.join(root, href, 'index.html'), 'utf8');
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
-test('seasonal shelves retain their complete catalogue and resource membership', () => {
+test('seasonal shelves retain their complete catalogue and reading membership', () => {
   for (const s of helpers.seasons) {
     const hrefs = helpers.booksFor(s);
     assert.equal(new Set(hrefs).size, hrefs.length, `${s.slug}: duplicate book`);
@@ -41,7 +41,6 @@ test('seasonal pages are discoverable, canonical and accurately described for se
     assert.equal(seo.metadata(html).noindex,false);
     assert.ok(sitemap.includes('https://astorlibrary.com'+href));
     assert.ok(search.includes(`href="${href}"`));
-    assert.ok(htmlAt('/site-index/').includes(`href="${href}"`));
     const schemas=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
     const collection=schemas.filter(s=>s['@type']==='CollectionPage');
     assert.equal(collection.length,1);

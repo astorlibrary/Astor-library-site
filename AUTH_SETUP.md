@@ -1,6 +1,8 @@
-# Astor Library accounts and resource access
+# Astor Library accounts
 
-The site uses Supabase Auth for email/password accounts and a Cloudflare Worker for same-origin session cookies and presentation access. The first three slides of each deck are public. At normal website URLs, slide 4 onward is served only after the Worker validates a Supabase session.
+The site uses Supabase Auth for email/password accounts and a Cloudflare Worker for same-origin session cookies. Nothing on the site needs an account; an account holds the sign-in email and the marketing choice.
+
+The slide guides that accounts once unlocked were retired in December 2026. Their files are in `archive/slide-guides/` (outside the build), the Worker answers their old addresses from `worker/retired-guides.mjs` (301 to a written equivalent or 410), and `/api/account/library` and `/api/account/resource` now return 410. The `resource_library_items` table and its rows are left exactly as they were: no table is dropped and no migration has been added. Account deletion still removes them through the existing cascade.
 
 ## 1. Create and configure Supabase
 
@@ -35,9 +37,9 @@ Use `https://astorlibrary.com` for `SITE_URL`. Generate `RECOVERY_COOKIE_SECRET`
 
 The Supabase publishable key is designed for application use, but keeping deployment configuration outside the static bundle prevents accidental coupling. Never put a Supabase secret/service-role key in the Worker or client code for this feature.
 
-### Presentation storage
+### Retired slide guides
 
-All slides are intentionally publishable and ship in Cloudflare Workers Static Assets. No R2 subscription, bucket or object-staging step is required. `wrangler.toml` runs the Worker first only for `/api/*` and `/assets/presentations/*`; ordinary pages, books, styles and images remain direct static responses. The Worker validates the signed-in user before returning slide 4 onward through either the viewer API or a direct presentation-asset path.
+No slides are published any more. `wrangler.toml` runs the Worker first for `/go/*`, `/api/*` and the retired addresses (`/resources`, `/presentations`, `/assets/presentations/*`, `/assets/presentation-backdrops/*`); ordinary pages, books, styles and images remain direct static responses.
 
 ## 3. Build and test
 
@@ -53,22 +55,17 @@ Test email confirmation and recovery in the initiating browser, a different brow
 Before production release, verify:
 
 - `/books/macbeth/` and other book pages remain public.
-- `/resources/` and each resource landing page remain public.
-- slides 1–3 load while signed out.
-- slide 4 returns a sign-in gate while signed out.
-- slide 4 loads after email confirmation and sign-in.
-- sign-out blocks slide 4 again.
+- every old `/resources/…` address answers 301 or 410 (see `worker/retired-guides.mjs`), never the homepage.
 - password recovery returns to `/account/reset/`, accepts only a recent recovery-authenticated session, updates the password and revokes sessions.
-- the marketing box is unticked by default and does not affect resource access.
+- the marketing box is unticked by default and does not affect the account.
 - an unconfirmed signup never appears in the marketing export.
-- opening a resource while signed in updates one recent record rather than appending an event for every visit.
-- saving and unsaving a resource is reflected on its landing page, in the presentation viewer and on another signed-in device.
-- a dashboard continue link returns to the last successfully viewed slide.
 - saved and recent records from one account cannot be queried by another account or anonymously.
-- account deletion requires the current password and explicit confirmation control, removes the account relationships and leaves the public resource library unaffected.
+- account deletion requires the current password and explicit confirmation control, and removes the account relationships.
 - changing the sign-in email requires the current password and the configured secure-email-change confirmations before the profile address changes.
 
-### Private resource shelf
+### Retired resource shelf
+
+The account page no longer shows saved guides, and the Worker no longer reads or writes them. The notes below describe how the stored rows were shaped, for anyone who needs to answer a reader's data request.
 
 The account dashboard resolves resource titles, images and links from the public static catalogue. User relationship rows store only the authenticated user ID, stable presentation/resource ID, timestamps and the last slide reached. A separate private integrity catalogue stores only each valid resource ID and slide count so the database function cannot accept retired IDs or impossible progress; a test keeps it aligned with `presentation-data.js`. Saved resources are paged in groups of 50; the dashboard returns the latest 20 viewed resources, and each mutation prunes unsaved history beyond the latest 50 resource rows. Saved rows are retained until the user removes them. The `(user_id, resource_id)` keys prevent duplicate saved or recent rows.
 
@@ -103,9 +100,7 @@ Do not automatically add every account. Do not use Supabase authentication email
 
 ## Website access boundary and repository visibility
 
-`wrangler.toml` makes the Worker run before presentation assets and API requests. Direct website requests for slide 4 onward and every `.part-NNN` chunk therefore require a session. The viewer uses one authenticated slide endpoint, and the Worker reconstructs split slides from its internal Static Assets binding.
-
-The GitHub repository and deployed asset bundle contain the complete slide files. The owner has confirmed that the educational content itself is publishable. The website account boundary is therefore an access and personal-library feature, not a confidentiality or DRM claim. The Worker still prevents ordinary deployed-site URLs from bypassing the intended sign-in experience.
+The deployed site contains no slide files. The GitHub repository still holds them in `archive/slide-guides/`, because the repository is public; move that folder to private storage if the decks should not be visible there.
 
 ## Owner checks before launch
 
