@@ -3321,16 +3321,18 @@ main.book-page .book-body .timeline > .prod-card + .prod-card {
 }
 
 main.book-page .book-body .timeline > .prod-card > *,
-main.book-page .book-body .timeline > .prod-card.has-image > div > * {
+main.book-page .book-body .timeline > .prod-card > div > * {
   grid-column: 2;
 }
 
-main.book-page .book-body .timeline > .prod-card.has-image > div {
+/* The text of an entry with a picture sits in a div; it joins the entry's
+   grid whether or not the picture loads (a picture that fails is removed). */
+main.book-page .book-body .timeline > .prod-card > div {
   display: contents;
 }
 
 main.book-page .book-body .timeline > .prod-card p.year,
-main.book-page .book-body .timeline > .prod-card.has-image > div > p.year {
+main.book-page .book-body .timeline > .prod-card > div > p.year {
   grid-column: 1;
   grid-row: 1 / span 2;
   margin: 2px 0 0;
@@ -3489,9 +3491,9 @@ main.book-page .book-also {
   }
 
   main.book-page .book-body .timeline > .prod-card > *,
-  main.book-page .book-body .timeline > .prod-card.has-image > div > *,
+  main.book-page .book-body .timeline > .prod-card > div > *,
   main.book-page .book-body .timeline > .prod-card p.year,
-  main.book-page .book-body .timeline > .prod-card.has-image > div > p.year,
+  main.book-page .book-body .timeline > .prod-card > div > p.year,
   main.book-page .book-body .timeline > .prod-card.has-image > figure {
     grid-column: 1;
     grid-row: auto;

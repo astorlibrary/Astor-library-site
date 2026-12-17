@@ -178,7 +178,11 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
         (p.note ? '<p class="credits-note">' + e(p.note) + '</p>' : '') + '</div></li>';
     }).join('') + '</ol></section>';
   }).join('');
-  if (used.size !== design.inventory.length) throw new Error('A picture in the inventory is not used by any collection');
+  // Every picture in the inventory is shown somewhere, except one the inventory
+  // itself marks as not shown (its record and licence are kept all the same).
+  const shown = design.inventory.filter(item => item.shown !== false);
+  if (shown.some(item => !used.has(item.id))) throw new Error('A picture in the inventory is not used by any collection');
+  if (design.inventory.some(item => item.shown === false && used.has(item.id))) throw new Error('A picture the inventory marks as not shown is in use');
   const page = head('Picture credits', 'The historical engravings, drawings and printed pages used in the Astor Seasonal Library, with their artists, sources and licences.') +
     '<main class="season-page credits-page" id="main-content"><header class="season-index-head"><div class="season-wrap"><h1>Picture credits</h1>' +
     '<p class="season-deck">The pictures in the Seasonal Library are historical prints, drawings and printed pages, reproduced from public collections.</p></div></header>' +
@@ -245,7 +249,7 @@ function homeHero(theme) {
   if (h.shelf.length !== 6) throw new Error('Calendar theme ' + theme.slug + ' needs a shelf of six');
   const d = h.collection ? design.collections[h.collection] : null;
   const lead = d ? design.picture(d.home) : null;
-  const shelf = h.shelf.map(item => '<a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<strong>' + item.title + '</strong><small>' + e(item.label) + '</small></a>').join('');
+  const shelf = h.shelf.map(item => '<a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<strong>' + item.title + '</strong>' + (item.label ? '<small>' + e(item.label) + '</small>' : '') + '</a>').join('');
   const links = [];
   if (h.cta) links.push('<a href="' + e(h.cta.href) + '">' + e(h.cta.text) + '</a>');
   links.push('<a href="/seasons/">The Seasonal Library</a>');
@@ -291,9 +295,9 @@ const calendarScript = '<script data-home-calendar>(function(){var s=document.cu
   'var C=' + JSON.stringify(windows) + ',V=' + JSON.stringify(versions) + ',' +
   'q=/[?&]date=(\\d{4})-(\\d{2})-(\\d{2})/.exec(location.search),r=astorHomeCalendar(q?new Date(+q[1],q[2]-1,+q[3]):new Date(),C);' +
   'var notes=function(x){var p=x.querySelector("[data-home-occasion]");if(!p||!r.notes.length)return;' +
-  'r.notes.forEach(function(o){var l=document.createElement("span"),t=o.text,k=t.indexOf("{link}"),a=null,m;l.className="home-occasion-line";' +
+  'r.notes.forEach(function(o){var l=document.createElement("span"),t=o.text,k=t.indexOf("{link}"),a=null;l.className="home-occasion-line";' +
   'if(o.href){a=document.createElement("a");a.href=o.href;a.textContent=o.link}' +
-  'if(k<0){l.appendChild(document.createTextNode(t));if(a){m=document.createElement("span");m.setAttribute("aria-hidden","true");m.textContent=" \u2192";a.appendChild(m);l.appendChild(document.createTextNode(" "));l.appendChild(a)}}' +
+  'if(k<0){l.appendChild(document.createTextNode(t));if(a){l.appendChild(document.createTextNode(" "));l.appendChild(a)}}' +
   'else{l.appendChild(document.createTextNode(t.slice(0,k)));l.appendChild(a||document.createTextNode(o.link));l.appendChild(document.createTextNode(t.slice(k+6)))}p.appendChild(l)});' +
   'p.hidden=false};' +
   'if(!r.theme||r.theme===h.getAttribute("data-home-theme")||!V[r.theme]){notes(h);return}' +

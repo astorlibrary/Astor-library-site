@@ -643,3 +643,10 @@ html body main[data-hub="passage"] .passage-margin article.is-active h2 {
   clip-path: inset(50%) !important;
   white-space: nowrap !important;
 }
+
+/* Lines quoted in the study guides are set in roman, as they are in the
+   text; the rule beside them already marks them as quotation. */
+html body .guide-quote blockquote p,
+html body .guide-example p {
+  font-style: normal !important;
+}

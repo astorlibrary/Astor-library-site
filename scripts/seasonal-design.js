@@ -58,7 +58,7 @@ const collections = {
   'fourth-of-july': { home: 'homer-fireworks-1868', plates: ['homer-tompkins-square-1868'], months: [[7, 7]], day: [7, 4], ground: 'night' },
   'autumn': { home: 'palmer-rising-moon', plates: ['palmer-weary-ploughman'], months: [[9, 11]], ground: 'paper' },
   'halloween': { home: 'stothard-halloween-1835', plates: ['palmer-lonely-tower-1879'], months: [[10, 10]], day: [10, 31], ground: 'night' },
-  'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841', 'rowlandson-bonfire-1813-sheet'], months: [[11, 11]], day: [11, 5], ground: 'night' },
+  'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841'], months: [[11, 11]], day: [11, 5], ground: 'night' },
   'christmas': { home: 'leech-fezziwig-1843', plates: ['leech-third-visitor-1843', 'maclise-chimes-frontispiece-1845', 'leech-marleys-ghost-1843', 'stanfield-chimes-old-church-1845', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845'], months: [[12, 1]], day: [12, 25], ground: 'night' }
 };
 // The collections in the order of the year, from January.

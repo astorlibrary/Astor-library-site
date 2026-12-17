@@ -335,7 +335,7 @@
   .season-hero-plate,
   .home-season-plate { margin-top: 32px; }
   .season-hero-plate.season-plate-portrait img,
-  .home-season-plate.season-plate-portrait img { max-height: 70vh; }
+  .home-season-plate.season-plate-portrait img { max-height: min(70vh, 520px); }
   .season-introduction,
   .season-books,
   .season-resources,
@@ -392,19 +392,17 @@
   .home-season { padding: 36px 0 36px; }
   .home-season .home-season-title { font-size: clamp(32px, 9vw, 42px); }
   .home-season .season-deck { font-size: 18px; }
-  /* On a phone the shelf scrolls sideways rather than doubling the band. */
-  .season-shelf-books { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; }
-  .season-shelf-books a { flex: 0 0 116px; scroll-snap-align: start; }
+  /* On a phone the six stand three across, all in view. */
+  .season-shelf-books { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 14px; }
+  .season-shelf-books img { max-width: none; }
+  .season-shelf-books strong { font-size: 16px; }
+  .season-shelf-books small { font-size: 14px; }
 }
 
 @media (max-width: 374px) {
   .season-wrap { padding: 0 16px; }
   .season-book { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; }
   .season-book-image img { width: 72px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .season-shelf-books { scroll-snap-type: none; }
 }
 
 /* --- Dark ------------------------------------------------------------------

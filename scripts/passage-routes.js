@@ -77,11 +77,6 @@ function item(href, label, note) {
   return '<li><a href="' + escapeHtml(href) + '">' + label + '</a>' + (note ? '<span>' + note + '</span>' : '') + '</li>';
 }
 
-const EDITION_NOTE = {
-  play: 'The complete play with scene summaries, line numbers and notes on the same page, in every format, with where to buy it.',
-  default: 'The complete text with notes and context, in every format, with where to buy it.'
-};
-
 // html: the built page. context: { book (study record or null), bookHref, studyHref, discovery }.
 function passageRoutes(html, context) {
   return html.replace(/<section class="passage-context">([\s\S]*?)(<aside>[\s\S]*?<\/aside>)?\s*<\/section>/, (whole, content, consulted) => {
@@ -112,18 +107,18 @@ function passageRoutes(html, context) {
       if (scene && scene.id) {
         items.push(item(guideHref(book.slug, 'what-happens') + '#' + scene.id, 'What happens in ' + escapeHtml(scene.label), escapeHtml(scene.scene.summary || '')));
       }
-      items.push(item(guideHref(book.slug), 'Study guide', 'What happens, the characters, the themes and the key quotations.'));
-      items.push(item('/play/?book=' + book.slug, 'Revise', 'Ten questions on the book, then quizzes and flashcards on its key lines.'));
+      items.push(item(guideHref(book.slug), 'Study guide'));
+      items.push(item('/play/?book=' + book.slug, 'Revise'));
     }
 
     if (bookHref) {
       const own = /^(?:The full (?:Astor|reading) page|Read the full Astor page)/.test(paragraph)
         ? paragraph.replace(/^Read the full Astor page for (\S)/, (match, letter) => letter.toUpperCase())
         : '';
-      items.push(item(bookHref, 'The Astor edition', own || EDITION_NOTE[book && book.form === 'play' ? 'play' : 'default']));
+      items.push(item(bookHref, 'The Astor edition', own));
     }
     if (studyHref) {
-      items.push(item(studyHref, 'Study Edition', 'Printed for students: the complete text with closer analysis, key quotations and context.'));
+      items.push(item(studyHref, 'Study Edition'));
     }
 
     // Other pages the reading pointed to: a writer, a collection, another
