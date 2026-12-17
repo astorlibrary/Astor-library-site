@@ -501,7 +501,11 @@ export class QuizRound {
       else if (kindOf(question) === 'context' && !gaveUp) {
         const gap = Math.abs(yearValue(question.options[this.selection]) - yearValue(answer));
         line = [el('b', { text: answer }), ' — you were ' + gap + (gap === 1 ? ' year' : ' years') + ' out.'];
-      } else line = ['It’s ', el('b', { text: answer }), '.'];
+      } else {
+        // A book's title is set as titles are; any other answer in the ink.
+        const titled = kindOf(question) === 'book' || kindOf(question) === 'opening';
+        line = ['It’s ', el(titled ? 'em' : 'b', { text: answer }), '.'];
+      }
     } else if (question.kind === 'cloze') {
       if (!gaveUp && this.blanks.includes(null)) { announce(this.live, 'Place a word in every gap first.'); this.shake(this.container.querySelector('.rx-cloze-line')); return; }
       correct = !gaveUp && this.blanks.every((word, position) => word.toLowerCase() === question.answer[position].toLowerCase());
@@ -635,13 +639,11 @@ export class QuizRound {
   }
 
   // A short note on any answer, from the book's own record: who that
-  // character is, what that theme or technique means, who wrote that book.
+  // character is, what that theme or technique means. A cover already names
+  // its author under the title, so a book's answer adds nothing.
   gloss(question, chosen) {
     const kind = kindOf(question);
-    if (kind === 'book' || kind === 'opening') {
-      const meta = this.options.catalogue?.get(chosen);
-      return meta?.author ? meta.author : '';
-    }
+    if (kind === 'book' || kind === 'opening') return '';
     const book = this.options.book;
     if (!book) return '';
     if (kind === 'who' || kind === 'character') {

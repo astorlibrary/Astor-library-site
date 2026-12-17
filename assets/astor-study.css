@@ -3750,7 +3750,6 @@ html[data-edition] .rx-after a:is(:hover, :focus-visible) { color: var(--ed-acce
 .today-count { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; }
 .today-kind { color: var(--wine-text, var(--burgundy, #6e1f2b)); font: 600 12px/1.4 var(--astor-sans, system-ui, sans-serif); letter-spacing: .08em; text-transform: uppercase; }
 .today-deck.is-occasion { color: var(--text, #201c1a); font-style: italic; }
-.today-more a { font-weight: 600; }
 .today-book { margin: 26px 0 6px; padding: 18px 0; border-top: 1px solid var(--line, rgba(32, 28, 26, .3)); border-bottom: 1px solid var(--line, rgba(32, 28, 26, .3)); }
 .today-book-label { margin: 0 0 4px; color: var(--text-muted, #6a6058); font: 600 12px/1.4 var(--astor-sans, system-ui, sans-serif); letter-spacing: .08em; text-transform: uppercase; }
 .today-book-title { margin: 0; font: 400 clamp(28px, 4vw, 38px)/1.1 var(--serif, Georgia, serif); }
@@ -3992,3 +3991,15 @@ html body .astor-graph-wrap { border-top: 0; }
 /* The key to the lines is a plain legend, not a row of boxed tags. */
 html body .astor-graph-key { gap: 6px 22px; }
 html body .astor-graph-key .astor-tag { min-height: 0; padding: 0; border: 0; background: none; color: var(--h-ink-muted); }
+
+/* Answers in the house's voices. The answer named after a question ("It's
+   Ambition.") is in the ink rather than in bold, a book's title in italic;
+   the titles under the covers in Which book? and Opening lines are italic,
+   as they are in the catalogue; the note on a theme or a technique is at
+   the size of the analysis above it, its name run in in italic; Today's
+   verdict is in italic in its own colour, as the rounds' verdicts are. */
+html body .rx-verdict-line :is(b, em) { font-weight: 400; color: var(--h-ink); }
+html body .rx-options.is-covers .rx-option-text { font-style: italic; }
+html body .rx-aside { max-width: 70ch; font: 400 16px/1.6 var(--h-serif); color: var(--h-ink-soft); }
+html body .rx-aside b { font-style: italic; font-weight: 400; color: var(--h-ink); }
+html body .today-verdict b { font-style: italic; font-weight: 400; }

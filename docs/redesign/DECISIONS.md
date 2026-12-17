@@ -712,6 +712,19 @@ the full width of the page while the book and its questions sat in a
 narrower column. They now start where the column starts, as they do on
 Today.
 
+What a round says after an answer was still partly in bold, because it only
+appears once a question is answered and the page sweeps had not reached it:
+the answer named in "It's Ambition.", the theme or technique leading its
+note at 14px, and Today's "Not quite." with its link onward in semibold. The
+answer is now in the ink, a book's title in italic ("It's *The Odyssey*.");
+the note is at the size of the analysis above it with its name run in in
+italic; Today's verdict is in italic in its own colour, as the rounds' are.
+The titles under the covers in Which book? and Opening lines are in italic,
+as in the catalogue, and the author under a cover is no longer printed a
+second time once the question is answered. Today's links onward ("*Hamlet*:
+context", "*Coriolanus* study guide") now mark their titles as the
+questions do, so they are set in italic too.
+
 ## My Library
 
 Restyled only. The five figures (saved books, sections read, quotations kept,
