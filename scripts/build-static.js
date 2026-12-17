@@ -1712,7 +1712,9 @@ const TITLE_PHRASES = [
   'in {Blackwood’s}', 'in {The Strand} in August 1901', 'in {The Gift}, an annual',
   'follows {Tales} of 1845', '{John Silence} published', 'the film {Scrooge}',
   'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw',
-  'out of Gogol’s {Overcoat}'
+  'out of Gogol’s {Overcoat}',
+  // Carnacki's first stories appeared in a magazine whose name is also a word.
+  'for {The Idler} and', 'published in {The Idler} in 1910'
 ];
 // Timeline labels whose titles none of the lists above can catch: the name
 // is also a character, a role or a common word, or the title is a rare one.
@@ -1871,6 +1873,10 @@ const PROSE_BLOCKS = new Set(['p', 'li', 'dd', 'td', 'figcaption']);
 const PROSE_SKIP_ANYWHERE = new Set(['nav', 'header', 'footer', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'blockquote', 'select', 'button', 'label', 'summary', 'title']);
 const PROSE_SKIP_INSIDE = new Set(['a', 'em', 'i', 'cite', 'strong', 'b', 'q', 'code', 'small', 'time', 'abbr', 'mark', 'sup', 'option']);
 const VOID_ELEMENTS = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr']);
+// Two lines that sit in a page's header are prose rather than labels: a
+// guide's "Written ..." line and a collection's opening sentence. Their
+// titles are set like any other prose's.
+const PROSE_LINE_IN_HEADER = /\bclass="[^"]*\b(?:guide-dates-line|season-deck)\b/;
 const titleReport = process.env.ASTOR_TITLE_REPORT ? [] : null;
 
 function italiciseProseTitles(html, source) {
@@ -1882,16 +1888,18 @@ function italiciseProseTitles(html, source) {
   // A passage's running head names the book in plain type, as a printed
   // page's running head does, so it is left as it is.
   const runningHeads = [];
+  const proseLines = [];
   const body = html.slice(start, end).replace(/<!--[\s\S]*?-->|<(script|style|svg|textarea|pre)\b[\s\S]*?<\/\1>|<(\/?)([a-zA-Z][\w-]*)\b[^>]*>|[^<]+/g, (token, rawElement, closing, name) => {
     if (rawElement || token.startsWith('<!--')) return token;
     if (name) {
       const tag = name.toLowerCase();
       if (closing) {
         const at = stack.lastIndexOf(tag);
-        if (at >= 0) { stack.length = at; runningHeads.length = at; }
+        if (at >= 0) { stack.length = at; runningHeads.length = at; proseLines.length = at; }
       } else if (!VOID_ELEMENTS.has(tag) && !token.endsWith('/>')) {
         stack.push(tag);
         runningHeads.push(/\bclass="[^"]*\bpassage-running-head\b/.test(token));
+        proseLines.push(PROSE_LINE_IN_HEADER.test(token));
       }
       return token;
     }
@@ -1903,7 +1911,8 @@ function italiciseProseTitles(html, source) {
     // ("Carmilla appears in In a Glass Darkly"), so its titles are set too.
     const inside = stack.slice(block + 1);
     const timelineLabel = stack[block] === 'dd' && inside.length === 1 && inside[0] === 'strong';
-    if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag)) || (!timelineLabel && inside.some(tag => PROSE_SKIP_INSIDE.has(tag)))) return token;
+    const proseLine = proseLines.includes(true);
+    if (block < 0 || runningHeads.includes(true) || stack.some(tag => PROSE_SKIP_ANYWHERE.has(tag) && !(proseLine && tag === 'header')) || (!timelineLabel && inside.some(tag => PROSE_SKIP_INSIDE.has(tag)))) return token;
     if (timelineLabel) {
       const marked = timelineLabels.get(token.replace(/&rsquo;|&#8217;/g, '’').replace(/&amp;/g, '&'));
       if (marked) {

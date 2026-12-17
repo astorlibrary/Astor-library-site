@@ -524,6 +524,17 @@ heads were headers. They are now plain blocks, so their titles are set like
 the rest of the page's prose (23 titles on four collection pages). Halloween
 keeps its own exclusion from that pass.
 
+A search of every page for catalogue titles left in roman inside a header
+found three more, in two kinds of line that are prose though they sit in a
+page's header: a guide's "Written ..." line (*The Call of the Wild* on
+*White Fang*'s guide, *The Willows* on *The Wendigo*'s) and a collection's
+opening sentence (*Love's Labour's Lost* on Spring). The title pass now
+reads those two lines and no other part of a header, so labels such as
+"Twelfth Night" the festival in the Christmas kicker stay as they are. Two
+phrases add *The Idler*, a magazine whose name is also a word, where
+Carnacki's stories first appeared; the guide's line had set *The New
+Magazine* in italic beside it in roman.
+
 **Picture credits.** A new page, `/picture-credits/`, lists every picture
 with its medium, catalogue record, licence and the basis for the attribution,
 and is linked from each collection and from the colophon.
