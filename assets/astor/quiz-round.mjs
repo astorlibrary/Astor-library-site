@@ -761,18 +761,24 @@ export class QuizRound {
     const book = this.options.book;
     const quotation = quotationFor(book, question);
     const isClue = kindOf(question) === 'character';
+    // Order the plot asks a question rather than quoting a line, so its
+    // question is not set in quotation marks.
+    const plain = isClue || question.kind === 'order';
     const shown = (quotation?.text || question.quote || question.stem).replace(/———/g, '▬▬');
     const item = el('li', { class: 'rx-review-item' });
-    item.append(el('p', { class: 'rx-review-line' + (isClue ? ' is-clue' : ''), text: isClue ? shown : quoted(shown) }));
+    item.append(el('p', { class: 'rx-review-line' + (plain ? ' is-clue' : ''), text: plain ? shown : quoted(shown) }));
     if (question.kind === 'choice') {
+      // A book's title is set as titles are, as it is after an answer.
+      const titled = kindOf(question) === 'book' || kindOf(question) === 'opening';
+      const named = text => el(titled ? 'em' : 'b', { text });
       item.append(el('p', { class: 'rx-review-answer' }, [
-        el('b', { text: question.options[question.answer] }),
-        pickedIndex !== null && pickedIndex !== undefined ? el('s', { text: question.options[pickedIndex] }) : null
+        named(question.options[question.answer]),
+        ...(pickedIndex !== null && pickedIndex !== undefined ? [' (you\u00a0chose ', named(question.options[pickedIndex]), ')'] : [])
       ]));
     }
     const reason = firstSentence(quotation?.analysis || question.explain || '');
     if (reason && !isClue) item.append(el('p', { class: 'rx-review-reason', text: reason }));
-    return el('li', {}, [item]);
+    return item;
   }
 
   // One true sentence about the misses, when there is one to say.

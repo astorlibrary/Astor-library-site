@@ -747,6 +747,22 @@ second time once the question is answered. Today's links onward ("*Hamlet*:
 context", "*Coriolanus* study guide") now mark their titles as the
 questions do, so they are set in italic too.
 
+The closing screen of a round had been missed for the same reason. Its
+verdict ("Three right, seven missed.") was in the masthead's small capitals,
+which are for the house's own headings, not for a sentence; it is now in
+roman at the size of a heading. The line under it is at reading size, and
+"New round" and "See the 7 you missed" are quiet controls in roman in the
+rubric, where they were 14px bold sans. The misses are ruled entries rather
+than tinted boxes: the line in italic, then the answer in the ink with the
+reader's choice after it, "Hamlet (you chose Laertes)", as Today gives it,
+where the choice used to be struck through in red; a book's title is in
+italic there too. Order the plot's question ("Put Act III back in order.")
+is no longer printed in quotation marks as if it were a line from the play.
+Each miss was also a list item inside another list item, which is not a
+valid list; it is now one item. The flashcards' "Still learning" fold and
+their second buttons follow, and Today's "Right" and "Missed" are in italic
+at reading size.
+
 ## My Library
 
 Restyled only. The five figures (saved books, sections read, quotations kept,

@@ -388,8 +388,7 @@ html body :is(.book-breadcrumb, .season-breadcrumb) {
 html body :is(
   .catalog-collection, .astor-letter, .astor-map-svg .astor-map-name, .astor-map-svg .astor-map-reference,
   .home-passage-folio-top, .passage-running-head, .passage-text .cue,
-  .rx-hero-title, .rx-hero.is-cover .rx-hero-title, .rx-results-title,
-  .rx-results-hero.is-cover .rx-results-title
+  .rx-hero-title, .rx-hero.is-cover .rx-hero-title
 ),
 html[data-ed-voice="caps"] :is(.rx-head h1, html[data-edition] .rx-card-kind.is-practice, html[data-edition] main.has-band .rx-head h1) {
   text-transform: none !important;
