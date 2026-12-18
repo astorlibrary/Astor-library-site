@@ -36,6 +36,7 @@ const CRUMBS = {
 // Two decks written for the old showcase pages, said more shortly in the
 // band. The pages' meta descriptions are unchanged.
 const DECKS = {
+  '/classic-literature/': 'Every Astor edition, arranged by period, from Homer to Orwell.',
   '/shakespeare/apocrypha/': 'Plays once attributed to Shakespeare, numbered as a series of volumes.',
   '/shakespeare/expanded-scholarly-editions/': 'Editions with longer introductions, textual discussion, criticism and stage history. Each links to the standard edition of the same play.'
 };
