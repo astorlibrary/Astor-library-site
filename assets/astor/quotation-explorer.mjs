@@ -218,7 +218,7 @@ function render() {
   const narrowed = Boolean(state.query) || KEYS.some(key => state[key]);
   clear(countNode);
   countNode.append(!shown.length ? 'No quotations match'
-    : !narrowed ? 'Every quotation in the library. Choose a book, theme or technique to narrow the list.'
+    : !narrowed ? ''
     : shown.length + (shown.length === 1 ? ' quotation' : ' quotations') + ' from ' + titles.size + (titles.size === 1 ? ' book' : ' books'));
 
   clear(results);

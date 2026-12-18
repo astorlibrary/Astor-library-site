@@ -11,29 +11,25 @@ const collectionCopy = {
     title: 'Renaissance and Early Modern Literature | Astor Library',
     description: 'Astor editions of Webster, Marlowe, More, Machiavelli and Milton, with material on early modern theatre, tragedy, humanism, epic, political prose, print and power.',
     kicker: 'Period',
-    heading: 'Renaissance &amp; Early Modern.',
-    deck: 'Tudor verse, political thought, tragedy and epic: Skelton&rsquo;s poems, More&rsquo;s <em>Utopia</em>, Machiavelli&rsquo;s <em>The Prince</em>, Marlowe&rsquo;s <em>Doctor Faustus</em>, Webster&rsquo;s <em>The Duchess of Malfi</em>, Milton&rsquo;s <em>Paradise Lost</em> and the writings of Charles I. Most of them are about who holds power, and how.'
+    heading: 'Renaissance &amp; Early Modern.'
   },
   'shakespeare/index.html': {
     title: 'Shakespeare Plays, Poems, Editions and Study Guides | Astor Library',
     description: 'Fifty-six Astor Shakespeare editions: all 37 plays, poetry, eight Shakespeare Apocrypha volumes and five Expanded Scholarly Editions, with notes, context and performance history.',
     kicker: 'Shakespeare',
-    heading: 'Complete Shakespeare editions.',
-    deck: 'All thirty-seven plays, the poetry, eight Shakespeare Apocrypha volumes and five Expanded Scholarly Editions. Standard and specialist editions remain clearly distinguished throughout the catalogue.'
+    heading: 'Complete Shakespeare editions.'
   },
   'restoration-enlightenment/index.html': {
     title: 'Restoration and Enlightenment Literature | Astor Library',
     description: 'Astor editions of Defoe, Swift and Richardson, with material on travel, survival, satire, letters, print culture, commerce and the developing English novel.',
     kicker: 'Period',
-    heading: 'Restoration &amp; Enlightenment.',
-    deck: 'Behn&rsquo;s <em>Oroonoko</em>, Defoe&rsquo;s <em>Robinson Crusoe</em>, Swift&rsquo;s <em>Gulliver&rsquo;s Travels</em> and Richardson&rsquo;s <em>Pamela</em>: an enslaved prince, a castaway, a satire dressed as a travel book, and a servant&rsquo;s letters. Between them they show the English novel taking shape.'
+    heading: 'Restoration &amp; Enlightenment.'
   },
   'american/index.html': {
     title: 'American Classic Literature | Astor Library',
     description: 'Astor editions of American classics by Hawthorne, Stowe, Douglass, Melville, Twain, Crane, London, Fitzgerald and McKay, with notes, context and study material.',
     kicker: 'Period',
-    heading: 'American.',
-    deck: 'American books from Hawthorne and Poe to Fitzgerald and Claude McKay: slavery and freedom in Douglass, Stowe and Twain, the sea in <em>Moby-Dick</em> and a Wall Street office in <em>Bartleby</em>, the Civil War in <em>The Red Badge of Courage</em>, the Klondike in Jack London, Harlem after the First World War in <em>Home to Harlem</em>, and ghost stories and Christmas stories from American magazines.'
+    heading: 'American.'
   }
 };
 
@@ -157,7 +153,7 @@ function updateCollection(relative, books) {
     html = html
       .replace(/<title>[\s\S]*?<\/title>/, '<title>' + copy.title + '</title>')
       .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + copy.description + '">')
-      .replace(/<section class="page-intro">[\s\S]*?<\/section>/, '<section class="page-intro"><div><p class="kicker">' + copy.kicker + '</p><h1>' + copy.heading + '</h1><p class="deck">' + copy.deck + '</p></div></section>');
+      .replace(/<section class="page-intro">[\s\S]*?<\/section>/, '<section class="page-intro"><div><p class="kicker">' + copy.kicker + '</p><h1>' + copy.heading + '</h1></div></section>');
   }
 
   if (relative === 'shakespeare/index.html') {

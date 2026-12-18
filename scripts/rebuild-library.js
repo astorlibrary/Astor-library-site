@@ -191,7 +191,7 @@ function formatLine(book) {
 const filterButtons = ['All books', ...collections.map(([, label]) => label)]
   .map((label, index) => `<button type="button" class="catalog-filter${index === 0 ? ' is-active' : ''}" data-filter="${index === 0 ? 'all' : label}" aria-pressed="${index === 0 ? 'true' : 'false'}">${label}</button>`)
   .join('') +
-  `<button type="button" class="catalog-filter catalog-filter-toolkit" data-toolkit-filter aria-pressed="false">With a study guide (${[...books.values()].filter(book => studyRecords.has(book.href)).length})</button>`;
+  `<button type="button" class="catalog-filter catalog-filter-toolkit" data-toolkit-filter aria-pressed="false">With a study guide</button>`;
 
 const cards = sorted.map(book => `
       <article class="catalog-card" data-collection="${book.collection}" data-toolkit="${studyRecords.has(book.href) ? 'yes' : 'no'}" data-search="${escapeHtml([book.titleText, book.authorText, book.collection, ...book.subjects, textOnly(book.descriptionHtml)].join(' '))}">
@@ -214,8 +214,8 @@ const html = `<!doctype html>
   </nav>
 </header>
 <main class="page-wrap catalog-page">
-  <section class="catalog-hero"><div><h1>All books</h1><p class="deck">${sorted.length} Astor editions in nine collections, from Homer to the twentieth century.</p></div></section>
-  <section class="catalog-tools" aria-label="Filter the catalogue"><label for="catalog-search">Search by title or author</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
+  <section class="catalog-hero"><div><h1>All books</h1></div></section>
+  <section class="catalog-tools" aria-label="Filter the catalogue"><label class="astor-visually-hidden" for="catalog-search">Search by title or author</label><div class="catalog-search-row"><input id="catalog-search" type="search" autocomplete="off" placeholder="Hamlet, Dickens or Gothic"><p id="catalog-count" aria-live="polite">${sorted.length} books</p></div><div class="catalog-filters">${filterButtons}</div><div class="catalog-view" role="group" aria-label="Show the books as" hidden><button type="button" data-view="covers" aria-pressed="true">Covers</button><button type="button" data-view="list" aria-pressed="false">List</button></div></section>
   <section class="catalog-grid" data-view="covers" aria-label="Astor Library books">${cards}
   </section>
   <p id="catalog-empty" class="catalog-empty" hidden>No books match that search. Try a different title or author, or <a href="/explore/">search the whole catalogue</a>, which also covers guides, writers and subjects.</p>

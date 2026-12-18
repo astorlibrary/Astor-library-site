@@ -7,10 +7,7 @@
     "deck": "Sleepy Hollow, ghost-story collections and the history of Bonfire Night: reading for the weeks when the evenings draw in.",
     "period": "September–November",
     "theme": "autumn",
-    "intro": [
-      "Autumn’s shelf begins with stories that suit an evening’s reading: Irving’s Headless Horseman, American and Victorian ghost fiction, and the investigations of Carnacki. Longer supernatural tales take the reader from the Danube to a remote Irish house.",
-      "The books come from the American, Victorian and Modern Classics collections. The Halloween collection explains how older stories came to be linked with October, and A Victorian Bonfire Night follows the changing customs of the Fifth of November. Both draw on historical sources."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/sleepy-hollow-and-other-stories/",
       "/books/the-willows/",
@@ -19,7 +16,7 @@
     "sections": [
       {
         "title": "Ghost stories for an autumn evening",
-        "description": "Pick a single story from a collection, or read one writer through a whole volume. There are American stories, Victorian ghosts, M. R. James’s antiquarian tales and Carnacki’s investigations.",
+        "description": "",
         "books": [
           "/books/sleepy-hollow-and-other-stories/",
           "/books/american-ghost-stories/",
@@ -31,7 +28,7 @@
       },
       {
         "title": "Strange places and uncertain witnesses",
-        "description": "Rivers, forests, country houses and isolated rooms give these stories their settings.",
+        "description": "",
         "books": [
           "/books/the-willows/",
           "/books/the-wendigo/",
@@ -42,7 +39,7 @@
       },
       {
         "title": "October into November",
-        "description": "Read about the Fifth of November through Victorian fiction, folklore and contemporary reporting, then continue with longer Gothic fiction for the dark evenings.",
+        "description": "",
         "books": [
           "/books/a-victorian-bonfire-night/",
           "/books/dracula/",
@@ -83,17 +80,17 @@
         },
         {
           "href": "/books/american-ghost-stories/",
-          "label": "American ghosts",
+          "label": "",
           "title": "American Ghost Stories"
         },
         {
           "href": "/books/m-r-james-collected-ghost-stories/",
-          "label": "Modern ghost stories",
+          "label": "",
           "title": "M. R. James: Ghost Stories"
         },
         {
           "href": "/books/victorian-ghost-stories/",
-          "label": "Victorian ghosts",
+          "label": "",
           "title": "Victorian Ghost Stories"
         },
         {
@@ -107,7 +104,8 @@
           "title": "The Willows"
         }
       ]
-    }
+    },
+    "heading": "Autumn at Astor"
   },
   {
     "slug": "halloween",
@@ -117,10 +115,7 @@
     "deck": "Headless horsemen, haunted houses, vampires and uncanny landscapes, with the books and guides that explain their literary history.",
     "period": "31 October",
     "theme": "halloween",
-    "intro": [
-      "Start with Sleepy Hollow and Other American Halloween Stories: twelve complete stories whose later seasonal associations are explained alongside their original publication histories. Add Victorian and American anthologies, the ghost stories of M. R. James and E. F. Benson, Poe’s tales and Hodgson’s Carnacki investigations.",
-      "The longer-reading shelves include Dracula, Carmilla, Frankenstein and works in which the evidence of a haunting remains contested. Close readings offer shorter starting points for a class, reading group or evening at home."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/sleepy-hollow-and-other-stories/",
       "/books/dracula/",
@@ -151,12 +146,12 @@
         },
         {
           "href": "/books/e-f-benson-ghost-stories/",
-          "label": "English ghosts",
+          "label": "",
           "title": "E. F. Benson: Ghost Stories"
         },
         {
           "href": "/books/american-ghost-stories/",
-          "label": "American ghosts",
+          "label": "",
           "title": "American Ghost Stories"
         }
       ]
@@ -172,7 +167,7 @@
     "sections": [
       {
         "title": "The Halloween story shelf",
-        "description": "Anthologies and author collections make it possible to choose one complete story for a reading session. The dedicated Halloween anthology also traces how familiar October imagery became attached to earlier literature.",
+        "description": "",
         "books": [
           "/books/sleepy-hollow-and-other-stories/",
           "/books/american-ghost-stories/",
@@ -185,7 +180,7 @@
       },
       {
         "title": "Haunted rooms, rivers and forests",
-        "description": "Novellas and short fiction with close attention to place, testimony and the limits of explanation. The Blackwood and Hodgson editions include publication history and researched context.",
+        "description": "",
         "books": [
           "/books/the-turn-of-the-screw/",
           "/books/the-willows/",
@@ -196,7 +191,7 @@
       },
       {
         "title": "Gothic novels and transformations",
-        "description": "Two vampire stories, a scientific creation, a divided identity and a supernatural portrait give five ways into Gothic fiction. Wuthering Heights adds a ghost bound up with family history and with competing narrators.",
+        "description": "",
         "books": [
           "/books/dracula/",
           "/books/carmilla/",
@@ -208,7 +203,7 @@
       },
       {
         "title": "Supernatural drama and verse",
-        "description": "For a change of form, read Marlowe’s drama of a pact with the devil or Coleridge’s narrative poem of an extraordinary voyage. These are selections for supernatural reading, each with its own literary and religious context.",
+        "description": "",
         "books": [
           "/books/doctor-faustus/",
           "/books/the-rime-of-the-ancient-mariner/"
@@ -243,7 +238,8 @@
         "The twelve works in Sleepy Hollow and Other American Halloween Stories were not originally written for Halloween. Their later association with the festival grew through the repeated use of ghosts, witches, black cats, haunted houses and other supernatural figures in American October culture.",
         "Keeping those two histories separate makes the reading more useful. First ask when and where a story appeared, who narrates it and what evidence it gives. Then consider the customs, adaptations and later publications through which it became familiar seasonal reading."
       ]
-    }
+    },
+    "heading": "Halloween at Astor"
   },
   {
     "slug": "bonfire-night",
@@ -254,7 +250,6 @@
     "period": "5 November",
     "theme": "bonfire-night",
     "intro": [
-      "This short collection is built round A Victorian Bonfire Night, which prints nineteenth-century fiction, essays, folklore and reporting with new historical chapters on the Plot, its commemoration, bonfire societies, food, fireworks and policing.",
       "Macbeth is here because it was written soon after the Gunpowder Plot and shares its concerns with kingship, treason and equivocation, although the play is set in medieval Scotland."
     ],
     "heroBooks": [
@@ -264,14 +259,14 @@
     "sections": [
       {
         "title": "The history of the Fifth",
-        "description": "The dedicated anthology follows the festival through Victorian writing and documented local customs.",
+        "description": "",
         "books": [
           "/books/a-victorian-bonfire-night/"
         ]
       },
       {
         "title": "Shakespeare and the early Stuart context",
-        "description": "Macbeth has a royal murder, a disputed succession and a porter who jokes about an equivocator. Choose the annotated play or the expanded scholarly edition; the guides below cover its text and history.",
+        "description": "",
         "books": [
           "/books/macbeth/",
           "/books/macbeth-expanded-scholarly-edition/"
@@ -339,7 +334,8 @@
           "title": "The Prince"
         }
       ]
-    }
+    },
+    "heading": "Bonfire Night"
   },
   {
     "slug": "christmas",
@@ -349,10 +345,7 @@
     "deck": "Dickens, American Christmas stories, the history of familiar traditions and ghost stories for the fireside.",
     "period": "December–early January",
     "theme": "christmas",
-    "intro": [
-      "The Christmas collection brings together the dedicated seasonal books in the Astor catalogue: four individual Dickens Christmas books, their collected edition, American Christmas Stories and the cultural history A Victorian Christmas.",
-      "Two older Christmas entertainments, the ghost story told by the fire and the festive comedy, have shelves of their own. There are also close readings and the study edition of A Christmas Carol."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/a-christmas-carol/",
       "/books/american-christmas-stories/",
@@ -361,7 +354,7 @@
     "sections": [
       {
         "title": "Christmas collections and customs",
-        "description": "Dickens at Christmas has four of his Christmas books in one volume. American Christmas Stories has eight stories and a poem, and A Victorian Christmas is a history of trees, cards, crackers, food, work, charity and Christmas publishing.",
+        "description": "",
         "books": [
           "/books/dickens-at-christmas/",
           "/books/american-christmas-stories/",
@@ -370,7 +363,7 @@
       },
       {
         "title": "Dickens’s Christmas books",
-        "description": "Each is published in its own volume, with its own notes. The Chimes is set on New Year’s Eve, and in The Haunted Man a chemist is offered the power to forget his sorrows.",
+        "description": "The Chimes is set on New Year’s Eve, and in The Haunted Man a chemist is offered the power to forget his sorrows.",
         "books": [
           "/books/a-christmas-carol/",
           "/books/the-chimes/",
@@ -440,7 +433,7 @@
         },
         {
           "href": "/books/american-christmas-stories/",
-          "label": "American Christmas",
+          "label": "",
           "title": "American Christmas Stories"
         },
         {
@@ -459,7 +452,8 @@
           "title": "Twelfth Night"
         }
       ]
-    }
+    },
+    "heading": "Christmas at Astor"
   },
   {
     "slug": "winter",
@@ -469,10 +463,7 @@
     "deck": "New England snow, the Klondike, the Wild Wood and Shakespeare’s winter storytelling, with reading for the long evenings.",
     "period": "December–February",
     "theme": "winter",
-    "intro": [
-      "These books make winter weather, northern travel or the winter household part of their subject. Wharton’s Ethan Frome places its central story in snowbound New England; Jack London’s novels follow working animals through the northern gold-rush world; Shelley’s Frankenstein begins and ends within an Arctic expedition.",
-      "A second shelf has shorter readings about rooms, firesides and remembered homes, among them Grahame’s Wild Wood and Mole’s return, Coleridge’s ‘Frost at Midnight’ and the winter’s tale Mamillius begins to tell in Shakespeare’s late play."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/ethan-frome/",
       "/books/call-of-the-wild/",
@@ -559,7 +550,8 @@
           "title": "The Winter’s Tale"
         }
       ]
-    }
+    },
+    "heading": "Winter at Astor"
   },
   {
     "slug": "spring",
@@ -581,7 +573,7 @@
     "sections": [
       {
         "title": "The season in the novels",
-        "description": "Grahame opens with the Mole’s spring-cleaning, Montgomery gives a chapter to the Canadian spring, Hardy sends Tess to the dairy in May and Austen brings Darcy to Rosings for Easter. Werther’s first letter is dated 4 May.",
+        "description": "",
         "books": [
           "/books/the-wind-in-the-willows/",
           "/books/anne-of-green-gables/",
@@ -667,7 +659,8 @@
           "title": "Love’s Labour’s Lost"
         }
       ]
-    }
+    },
+    "heading": "Spring at Astor"
   },
   {
     "slug": "summer",
@@ -677,10 +670,7 @@
     "deck": "Boats on the Thames, the riverbank, summer resorts and outdoor Shakespeare: a shelf for long days and holiday reading.",
     "period": "June–August",
     "theme": "summer",
-    "intro": [
-      "These books are set in summer places: a Thames boating holiday, the riverbank in The Wind in the Willows, children out of doors, lakes and gardens. Several novels follow the social life of a summer visit or a resort.",
-      "The Shakespeare shelf has a wood near Athens, the Forest of Arden and Prospero’s island, for theatre companies and reading groups."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/three-men-in-a-boat/",
       "/books/the-wind-in-the-willows/",
@@ -689,7 +679,7 @@
     "sections": [
       {
         "title": "Rivers, railways and childhood adventures",
-        "description": "Start with Jerome’s comic Thames journey, Grahame’s riverbank, the children beside Nesbit’s railway or Twain’s Mississippi town.",
+        "description": "",
         "books": [
           "/books/three-men-in-a-boat/",
           "/books/the-wind-in-the-willows/",
@@ -700,7 +690,7 @@
       },
       {
         "title": "Summer places and social lives",
-        "description": "The shelf runs from Montgomery’s Canadian landscapes to the summer resort of The Awakening, the Long Island summer of The Great Gatsby and the June day of Woolf’s Mrs Dalloway. In all of them, leisure also involves work, money, family and social rules.",
+        "description": "",
         "books": [
           "/books/anne-of-green-gables/",
           "/books/the-blue-castle/",
@@ -711,7 +701,7 @@
       },
       {
         "title": "Shakespeare outdoors",
-        "description": "A Midsummer Night’s Dream sends its lovers into a wood, As You Like It sends its exiles to the Forest of Arden, and The Tempest is set on Prospero’s island. The expanded Midsummer edition adds scholarly material on the same play.",
+        "description": "A Midsummer Night’s Dream sends its lovers into a wood, As You Like It sends its exiles to the Forest of Arden, and The Tempest is set on Prospero’s island.",
         "books": [
           "/books/a-midsummer-nights-dream/",
           "/books/a-midsummer-nights-dream-expanded-scholarly-edition/",
@@ -777,7 +767,8 @@
           "title": "A Midsummer Night’s Dream"
         }
       ]
-    }
+    },
+    "heading": "Summer Reading"
   },
   {
     "slug": "valentines-day",
@@ -787,10 +778,7 @@
     "deck": "Sonnets, Shakespearean comedy and novels of courtship, with room for difficult choices as well as happy endings.",
     "period": "14 February · reading throughout the year",
     "theme": "valentines-day",
-    "intro": [
-      "These are poems, plays and novels about courtship and love. Each of Shakespeare’s sonnets can be read on its own; the comedies have mistaken identities, overheard conversations and quarrels about what lovers expect; the novels show how money and family shape a marriage.",
-      "Not every book here ends happily. The comedies and courtship novels come first; the last group is for love that ends in loss, coercion or disappointment."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/shakespeares-sonnets/",
       "/books/pride-and-prejudice/",
@@ -799,7 +787,7 @@
     "sections": [
       {
         "title": "Poems and comic courtship",
-        "description": "Read a single sonnet, a comedy of overhearing and self-correction, or a play where disguise confuses who is pursuing whom.",
+        "description": "",
         "books": [
           "/books/shakespeares-sonnets/",
           "/books/much-ado-about-nothing/",
@@ -811,7 +799,7 @@
       },
       {
         "title": "Courtship, families and social rules",
-        "description": "Austen’s marriages involve family income, inheritance and judgement. Montgomery and Brontë give their heroines different circumstances in which to make a choice; Wilde makes a comedy of eligibility and engagements.",
+        "description": "",
         "books": [
           "/books/pride-and-prejudice/",
           "/books/sense-and-sensibility/",
@@ -897,7 +885,8 @@
           "title": "Romeo and Juliet"
         }
       ]
-    }
+    },
+    "heading": "For Valentine’s Day"
   },
   {
     "slug": "fourth-of-july",
@@ -907,10 +896,7 @@
     "deck": "American novels, testimony and guides on liberty, slavery, community and national ambition, for reading around Independence Day.",
     "period": "4 July",
     "theme": "fourth-of-july",
-    "intro": [
-      "This list is for the Fourth of July and for the American writers who asked what freedom meant and who was left out of it. It starts with Frederick Douglass’s Narrative, then nineteenth-century abolitionist fiction and Twain’s novels about slavery, identity and moral judgement.",
-      "The wider shelf takes in American communities, the Civil War, work at sea and the later pursuit of wealth."
-    ],
+    "intro": [],
     "heroBooks": [
       "/books/narrative-of-the-life-of-frederick-douglass/",
       "/books/adventures-of-huckleberry-finn/",
@@ -919,7 +905,7 @@
     "sections": [
       {
         "title": "Liberty, slavery and testimony",
-        "description": "Read Douglass’s first autobiography with Stowe’s abolitionist novel and Twain’s later fiction about slavery, racial classification and individual judgement. They were written decades apart, in different forms and for different purposes.",
+        "description": "",
         "books": [
           "/books/narrative-of-the-life-of-frederick-douglass/",
           "/books/uncle-toms-cabin/",
@@ -929,7 +915,7 @@
       },
       {
         "title": "Communities, reform and independence",
-        "description": "These novels are about a Puritan colony, a Mississippi childhood, a Yankee who takes nineteenth-century technology to King Arthur’s court, and a woman’s claims within marriage and social convention.",
+        "description": "",
         "books": [
           "/books/the-scarlet-letter/",
           "/books/the-adventures-of-tom-sawyer/",
@@ -939,7 +925,7 @@
       },
       {
         "title": "War, work and national ambition",
-        "description": "Crane’s Civil War novel, Melville’s whaling voyage and Fitzgerald’s Long Island society are about war, work, wealth and the promises made about America’s future.",
+        "description": "",
         "books": [
           "/books/red-badge-of-courage/",
           "/books/moby-dick/",
@@ -1008,6 +994,7 @@
           "title": "The Great Gatsby"
         }
       ]
-    }
+    },
+    "heading": "The Fourth of July"
   }
 ]

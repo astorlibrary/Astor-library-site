@@ -802,14 +802,11 @@ function shakespeareByGenre(html) {
       (index >= 0 ? shelves[index][1] : unplaced).push([title, card[0]]);
     }
     if (unplaced.length) shelves.push(['More editions', unplaced]);
-    const numbers = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen'];
     const sections = shelves.filter(([, cards]) => cards.length).map(([name, cards]) => {
       cards.sort((a, b) => sortKey(a[0]).localeCompare(sortKey(b[0]), 'en'));
-      const count = (numbers[cards.length] || String(cards.length)) + (cards.length === 1 ? ' edition' : ' editions');
       const id = genreId(name);
       return '<section class="shakespeare-genre" id="' + id + '" aria-labelledby="' + id + '-title">' +
         '<header class="shakespeare-genre-head"><h2 id="' + id + '-title">' + name + '</h2>' +
-        '<p class="shakespeare-genre-count">' + count.charAt(0).toUpperCase() + count.slice(1) + '</p>' +
         (name === 'Poems' && poemNote ? poemNote.replace('<p>', '<p class="shakespeare-genre-note">') : '') +
         '</header><div class="shakespeare-genre-entries">' + cards.map(card => card[1]).join('') + '</div></section>';
     }).join('');
@@ -1212,19 +1209,18 @@ function addGlobalNavigation(html, source) {
   </nav>
 </header>`;
 
-  // The colophon: the house device, the line from the About page, the contents
-  // in three groups and the imprint.
+  // The colophon: the house device, the contents in three groups and the
+  // address for corrections. The masthead already says what Astor publishes.
   const footer = `<footer class="site-footer astor-global-footer">
   <div class="astor-colophon-head">
     <p class="footer-brand"><a href="/" aria-label="Astor Library home"><span class="astor-device" aria-hidden="true"></span></a></p>
-    <p class="astor-colophon-line">Annotated editions of classic novels, plays and poems.</p>
   </div>
   <nav class="astor-footer-groups" aria-label="Site contents">
-    <div class="astor-footer-group"><h2>The books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The Seasonal Library</a><a href="/authors/">Writers</a></div>
+    <div class="astor-footer-group"><h2>Books</h2><a href="/library/">All books</a><a href="/shakespeare/">Shakespeare</a><a href="/study/">Study Editions</a><a href="/hardbacks/">Hardbacks</a><a href="/seasons/">The Seasonal Library</a><a href="/authors/">Writers</a></div>
     <div class="astor-footer-group"><h2>Study</h2><a href="/guides/">Study guides</a><a href="/passage-room/">Close readings</a><a href="/play/">Revision</a><a href="/today/">Today’s five questions</a><a href="/explore/quotations/">Quotations</a><a href="/explore/techniques/">Literary terms</a>${proFooterLink}<a href="/my-library/">My Library</a></div>
-    <div class="astor-footer-group"><h2>The house</h2><a href="/about/">About Astor Library</a><a href="/picture-credits/">Picture credits</a><a href="/privacy/">Privacy</a><a href="mailto:support@astorlibrary.com">Write to us</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a></div>
+    <div class="astor-footer-group"><h2>Astor Library</h2><a href="/about/">About</a><a href="/picture-credits/">Picture credits</a><a href="/privacy/">Privacy</a><a href="https://ko-fi.com/astorlibrary">Support Astor Library</a></div>
   </nav>
-  <p class="astor-colophon-imprint">Set in EB Garamond. Corrections and questions to <a href="mailto:support@astorlibrary.com">support@astorlibrary.com</a>.</p>
+  <p class="astor-colophon-imprint">Corrections and questions to <a href="mailto:support@astorlibrary.com">support@astorlibrary.com</a></p>
 </footer>`;
 
   html = html.replace(/<header\b[^>]*\bclass=(?:"[^"]*\b(?:site-header|home-masthead)\b[^"]*"|'[^']*\b(?:site-header|home-masthead)\b[^']*')[^>]*>[\s\S]*?<\/header>/i, header);

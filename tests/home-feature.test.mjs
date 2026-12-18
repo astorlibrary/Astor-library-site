@@ -29,13 +29,13 @@ test('every reading in the plan exists and gives the homepage two marked phrases
   for (const slug of slugs) {
     assert.ok(fs.existsSync(new URL('../passage-room/' + slug + '/index.html', import.meta.url)), slug + ' is not a close reading');
     const html = fragment(slug);
-    assert.equal((html.match(/<mark>/g) || []).length, 2, slug + ' marks');
+    assert.equal((html.match(/<mark data-note="[12]">/g) || []).length, 2, slug + ' marks');
     assert.equal((html.match(/class="home-feature-number"/g) || []).length, 2, slug + ' notes');
     // Each number printed in the passage is the number on a note beneath it.
     const inText = [...html.matchAll(/<sup>(\d+)<\/sup>/g)].map(match => match[1]);
     const onNotes = [...html.matchAll(/class="home-feature-number" aria-hidden="true">(\d+)</g)].map(match => match[1]);
     assert.deepEqual(inText, onNotes, slug + ' numbers its notes differently from its phrases');
-    assert.match(html, /<a class="home-button" href="\/passage-room\/[a-z0-9-]+\/">Read all /, slug + ' has no way to the whole reading');
+    assert.match(html, /<a class="home-feature-more" href="\/passage-room\/[a-z0-9-]+\/">Read all /, slug + ' has no way to the whole reading');
     assert.doesNotMatch(html, /tabindex|data-passage-mark|class="ln"/, slug + ' carries markup that belongs to the close reading page');
   }
 });

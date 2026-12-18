@@ -3,6 +3,123 @@
 Private working notes (excluded from the public build). Updated as the work
 goes; the draft pull request carries the summary.
 
+## The editorial pass
+
+Haydn's brief for the second editorial and design pass asked for less: fewer
+rules, almost no small capitals, italics only for titles and emphasis, no
+introductions that describe what is beneath them, no counts, no labels that
+repeat a heading, and a homepage that reaches the books at once. The
+literary writing was not to be rewritten without review; `EDITORIAL-REPORT.md`
+lists what was removed from the interface, with the originals, and flags the
+close-reading prose that reads as generated, with proposals. Haydn asked for
+all of them to be applied, and they were. `removed-copy.json` holds the removed seasonal, collection
+and instruction copy, so it can be restored.
+
+**What other publishers do.** Eleven publishers' and journals' homepages were
+measured at 1440px. The table gives, for each homepage, the number of rules,
+the number of runs of spaced capitals, and the number of italic runs:
+
+| Site | Rules | Spaced capitals | Italic runs |
+|---|---|---|---|
+| Persephone | 18 | 4 | 3 |
+| Slightly Foxed | 26 | 0 | 3 |
+| Fitzcarraldo | 24 | 0 | 27 |
+| Faber | 0 | 0 | 28 |
+| Folio | 5 | 42 | 51 |
+| NYRB | 12 | 4 | 2 |
+| LRB | 69 | 14 | 2 |
+| Paris Review | 13 | 41 | 8 |
+| Public Domain Review | 8 | 0 | 12 |
+| McNally | 8 | 0 | 15 |
+| Pushkin | 9 | 16 | 18 |
+
+What they share is not a look but a habit. The book's cover and its title
+do the work. Copy says what a book is and stops. Rules appear where they
+separate things a reader must tell apart, such as price rows and tables,
+and nowhere else. Nothing was copied from them.
+
+**Measures**, totalled across the same 36 pages at 1440px:
+
+| | Original | First redesign (live) | This pass |
+|---|---|---|---|
+| Rules | 2234 | 1294 | 283 |
+| Runs of spaced capitals | 368 | 314 | 4 |
+| Italic runs | 130 | 1783 | 244 |
+| Distinct type treatments | 728 | 687 | 546 |
+| Distinct colours | 256 | 226 | 187 |
+| Total page height (px) | 233,688 | 223,319 | 202,976 |
+| Words before the first h2 | 5163 | 4540 | 4080 |
+
+The underlined runs that remain are links.
+
+The changes below are grouped by area.
+
+**Rules and type**
+
+- The double rule under the contents line stays.
+- The rules that remain mark purchase rows, tables, forms and the
+  quotation rule beside quoted lines.
+- Author names, breadcrumbs and labels are set in roman.
+- Italic is kept for titles, emphasis and a few editorial details, such as
+  a character's role in a guide.
+- Lines quoted in the study guides are now in roman, as in the text.
+
+**The homepage**
+
+- The headline is gone, and the visible page begins with one sentence and
+  the search box.
+- The `h1` is now "Astor Library", visually hidden. This is the one heading
+  change on the site that affects search engines; titles, descriptions,
+  canonicals and structured data are unchanged on every page (compared
+  page by page against the live build).
+- The first cover now sits 327px down at 1440px, against 488px on the live
+  site.
+
+**The Seasonal Library**
+
+- The almanac chart is removed. The index lists the collections in the
+  order the homepage calendar uses (`astorSeasonNow`), so the season in
+  force comes first. Before, Bonfire Night came first while Christmas was
+  showing.
+- The collections are titled as before the first redesign, such as
+  "Christmas at Astor" and "For Valentine's Day". Their `h1`s change with
+  them.
+- Each collection's homepage picture and its own plates are now distinct.
+  Leech's *Mr Fezziwig's Ball* is on the homepage only; the Christmas page
+  leads with *Scrooge's Third Visitor*.
+- Rowlandson's whole sheet of the 1813 Bonfire print is no longer shown,
+  because the homepage shows a detail of it. The inventory marks it
+  `"shown": false` with the reason. `rebuild-seasons.js` now requires every
+  other inventory picture to be used, and this one not to be.
+- The arrows on the calendar's occasion links are gone.
+- On phones the homepage's six-book shelf is a three-column grid instead
+  of a sideways scroller, so all six books are visible.
+- Shelf captions that only repeated the title are removed. The template
+  now omits an empty caption.
+
+**Close readings**
+
+- At rest the passage reads as a printed page, with discreet superscripts
+  and no underlining.
+- A mark and its note light together on hover, keyboard focus or tap.
+- On a phone, a tap scrolls to the note and moves focus to it.
+- The rooms are called Plays, Poems, In the first person, Openings,
+  Endings and Prose.
+
+**Book pages**
+
+- The dates in the timeline keep their column when a picture fails to
+  load. The card's inner wrapper is `display: contents` for every card,
+  not only those with pictures.
+- The study links carry no descriptions.
+
+**Left alone**
+
+- The study guides' prose, apart from one *Doctor Faustus* line that repeated a superlative cut from its close reading. The close-reading prose was flagged in the report, and on Haydn's instruction every proposal was applied (see the report's *What was applied*).
+- The seasonal collection descriptions, which double as meta descriptions.
+- The wording in Revise and My Library, beside Astor Pro work.
+- "Free study guides" and "Open all year", at Haydn's request.
+
 ## The second pass
 
 Haydn's review of the first pass kept the centred masthead, the double rule

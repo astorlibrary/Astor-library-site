@@ -97,10 +97,10 @@ function contentsNav(book, current, bookInfo) {
     '<a class="guide-toc-book" href="' + escapeHtml(book.href) + '#buy">' + cover + '<span><b>The Astor edition</b><small>The complete text in print, annotated</small></span></a>' +
     '<a class="guide-toc-revise" href="/play/?book=' + escapeHtml(book.slug) + '">Revise ' + escapeHtml(shortTitle(book)) + '</a>' +
     '</div>';
-  const items = SECTIONS.map((section, index) => {
+  const items = SECTIONS.map(section => {
     const here = section.slug === current;
     return '<li><a href="' + guideHref(book.slug, section.slug) + '"' + (here ? ' aria-current="page"' : '') + '>' +
-      '<span class="guide-toc-number">' + (index + 1) + '</span>' + escapeHtml(section.title) + '</a></li>';
+      escapeHtml(section.title) + '</a></li>';
   }).join('');
   return '<nav class="guide-toc" aria-label="' + escapeHtml(shortTitle(book)) + ' study guide">' +
     '<p class="guide-toc-title"><a href="' + guideHref(book.slug) + '">' + escapeHtml(shortTitle(book)) + '</a></p>' +
@@ -137,7 +137,7 @@ function quoteBlock(book, quotation, { explain = true, id = true } = {}) {
     .map(theme => '<a href="' + guideHref(book.slug, 'themes') + '#astor-theme-' + escapeHtml(theme.id) + '">' + escapeHtml(theme.name) + '</a>');
   const moment = quotation.context ? '<p class="guide-quote-moment">' + escapeHtml(quotation.context) + '</p>' : '';
   const analysis = explain && quotation.analysis
-    ? '<div class="guide-quote-note"><p class="guide-label">Analysis</p><p>' + escapeHtml(quotation.analysis) + '</p></div>'
+    ? '<div class="guide-quote-note"><p>' + escapeHtml(quotation.analysis) + '</p></div>'
     : '';
   const tags = themeLinks.length ? '<p class="guide-quote-tags"><span class="guide-label">Themes</span> ' + themeLinks.join('<span aria-hidden="true"> · </span>') + '</p>' : '';
   return '<figure class="guide-quote"' + (id ? ' id="astor-quote-' + escapeHtml(quotation.id) + '" data-quote-id="' + escapeHtml(quotation.id) + '"' : '') +
@@ -160,7 +160,7 @@ function shortQuote(book, quotation) {
 function jumpNav(items, label = 'On this page') {
   if (items.length < 2) return '';
   return '<nav class="guide-jump" aria-label="' + escapeHtml(label) + '"><p class="guide-label">' + escapeHtml(label) + '</p><ul>' +
-    items.map(item => '<li><a href="#' + escapeHtml(item.id) + '">' + escapeHtml(item.label) + (item.count ? ' <span class="guide-jump-count">' + item.count + '</span>' : '') + '</a></li>').join('') +
+    items.map(item => '<li><a href="#' + escapeHtml(item.id) + '">' + escapeHtml(item.label) + '</a></li>').join('') +
     '</ul></nav>';
 }
 
@@ -480,7 +480,7 @@ function quotations(book) {
     '<input id="guide-find-input" type="search" autocomplete="off" spellcheck="false" placeholder="A word, a speaker or a reference">' +
     themeRow(book) +
     '<p class="guide-find-status" data-guide-find-status role="status"></p></div>';
-  const jump = single ? '' : jumpNav(groups.map(group => ({ id: groupId(group), label: group.label, count: group.items.length })));
+  const jump = single ? '' : jumpNav(groups.map(group => ({ id: groupId(group), label: group.label })));
   const index = '<details class="guide-line-index"><summary>All ' + book.quotations.length + ' lines in order</summary><ol>' +
     groups.flatMap(group => group.items).map(quotation =>
       '<li><a href="#astor-quote-' + escapeHtml(quotation.id) + '"><span class="guide-ref-place">' + escapeHtml(quotation.reference) + '</span>' +
@@ -649,8 +649,9 @@ function writtenLine(book) {
   return line ? '<p class="guide-dates-line">' + escapeHtml(line.replace(/^./, c => c.toUpperCase())) + '.</p>' : '';
 }
 
-// One line under each entry in a guide's contents, saying what this book's
-// page holds: the acts, the people, the themes by name.
+// One line under some entries in a guide's contents, naming what this book's
+// page holds: the people, the themes, the techniques. What happens and the
+// key quotations need no gloss.
 function listNames(names, limit = 3) {
   const few = names.slice(0, limit);
   return few.join(', ') + (names.length > limit ? ' and ' + (names.length - limit) + ' more' : '');
@@ -660,23 +661,11 @@ function numberWord(n) {
   return ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'][n] || String(n);
 }
 
-function stageNoun(book, count) {
-  const label = (book.structure[0]?.label || '').split(/\s+/)[0].toLowerCase();
-  const known = { act: 'acts', stave: 'staves', chapter: 'parts', chapters: 'parts', book: 'books', books: 'parts', part: 'parts', volume: 'volumes', letter: 'parts', letters: 'parts', canto: 'cantos', phase: 'phases' };
-  const plural = known[label] || 'parts';
-  return count === 1 ? plural.replace(/s$/, '') : plural;
-}
-
 const CONTENTS_NOTE = {
-  'what-happens': book => {
-    const count = book.structure.length;
-    const scenes = book.structure.reduce((sum, stage) => sum + (stage.scenes || []).length, 0);
-    const words = numberWord(count) + ' ' + stageNoun(book, count);
-    return words.charAt(0).toUpperCase() + words.slice(1) + (scenes ? (book.form === 'play' ? ', scene by scene' : ', step by step') : '');
-  },
+  'what-happens': () => '',
   characters: book => listNames(book.characters.map(character => character.shortName || character.name)),
   themes: book => listNames(book.themes.map(theme => theme.name), 2),
-  quotations: book => book.quotations.length + ' lines, each with its reference and analysis',
+  quotations: () => '',
   'form-and-language': book => (book.techniques.length ? listNames(book.techniques.map(technique => technique.name), 2) : ''),
   context: book => {
     const parts = [];
@@ -692,9 +681,9 @@ function guideIndex(book, bookInfo) {
   const cover = bookInfo?.image
     ? '<a class="guide-cover" href="' + escapeHtml(book.href) + '"><img src="' + escapeHtml(bookInfo.image) + '" alt="' + escapeHtml(shortTitle(book)) + ', Astor Library edition" width="360" height="540"></a>'
     : '';
-  const contents = '<ol class="guide-contents">' + SECTIONS.map((section, index) => {
+  const contents = '<ol class="guide-contents">' + SECTIONS.map(section => {
     const note = CONTENTS_NOTE[section.slug](book);
-    return '<li><a href="' + guideHref(book.slug, section.slug) + '"><span class="guide-toc-number">' + (index + 1) + '</span>' +
+    return '<li><a href="' + guideHref(book.slug, section.slug) + '">' +
       '<span class="guide-contents-name">' + escapeHtml(section.title) + (note ? '<small>' + escapeHtml(note) + '</small>' : '') + '</span></a></li>';
   }).join('') + '</ol>';
   const body = `<main class="page-wrap guide guide-home" data-guide="${escapeHtml(book.slug)}" data-guide-title="${escapeHtml(shortTitle(book))}" data-guide-href="${escapeHtml(book.href)}">
@@ -794,9 +783,8 @@ function guidesHome(books, discovery) {
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
   <header class="guides-intro">
     <h1>Study guides</h1>
-    <p>Guides to <span data-astor-count="guides">${books.length}</span> books in the Astor catalogue.</p>
     <form class="guides-find" action="/explore/" role="search" data-guides-find>
-      <label for="guides-find-input">Find a guide</label>
+      <label class="astor-visually-hidden" for="guides-find-input">Find a guide</label>
       <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
       <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
     </form>

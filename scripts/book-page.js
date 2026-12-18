@@ -515,11 +515,11 @@ function restructureBookPage(html, ctx) {
 
   // --- the new opening --------------------------------------------------------------
   // Under the printed formats: the two free things this site has for the
-  // book, each with a line saying what it is.
+  // book, by name.
   const linkLine = guideSlug
     ? '<ul class="book-study">' +
-      '<li><a href="/guides/' + escapeHtml(guideSlug) + '/">Study guide</a><span>What happens, the characters, the themes and the key quotations.</span></li>' +
-      '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a><span>Ten questions on the book, then quizzes and flashcards on its key lines.</span></li>' +
+      '<li><a href="/guides/' + escapeHtml(guideSlug) + '/">Study guide</a></li>' +
+      '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a></li>' +
       '</ul>'
     : '';
   // Astor Pro, the complete text to read on screen with its annotations:
