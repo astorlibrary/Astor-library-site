@@ -13,6 +13,7 @@ const { accentFor, motifSvg, motifSvgByName, motifName, identityFor } = require(
 const { restructureBookPage, plateAttributes, ASTOR_PRO } = require('./book-page');
 const { plainHubPage } = require('./hub-pages');
 const { useHubDesign } = require('./hub-design');
+const { usePassageDesign } = require('./passage-design');
 const { passageRoutes } = require('./passage-routes');
 const { searchDescription } = require('./text-excerpt');
 const { astorHomeCalendar } = require('./home-calendar-rules');
@@ -1871,6 +1872,7 @@ function prepareHtml(html, source) {
     html = addPassageRoutes(html, source);
     html = plainHubPage(html, pageHref(source), discovery);
     html = useHubDesign(html, pageHref(source), discovery);
+    html = usePassageDesign(html, pageHref(source));
   }
   html = addReviseShelf(html);
   html = plainHeadingStops(html, source);

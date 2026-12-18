@@ -22,7 +22,8 @@ const PAGES = {
   '/study/': 'study',
   '/hardbacks/': 'hardbacks',
   '/authors/': 'authors',
-  '/classic-literature/': 'classic'
+  '/classic-literature/': 'classic',
+  '/passage-room/': 'passages'
 };
 
 const ALL_BOOKS = ['/library/', 'All books'];
@@ -142,6 +143,8 @@ function useHubDesign(html, href, discovery) {
     number = count((main.match(/<article class="hub-book\b/g) || []).length, 'book', 'books');
   } else if (kind === 'study') {
     number = count((main.match(/<a class="study-card\b/g) || []).length, 'edition', 'editions');
+  } else if (kind === 'passages') {
+    number = count((main.match(/<a class="passage-card\b/g) || []).length, 'close reading', 'close readings');
   } else if (kind === 'authors') {
     number = count((main.match(/<article class="author-directory-card\b/g) || []).length, 'writer', 'writers');
   }

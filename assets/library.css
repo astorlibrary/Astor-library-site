@@ -5590,3 +5590,995 @@ main[data-design="library"] .al-guides-writer-list ul a:hover {
     padding: 56px 0 72px;
   }
 }
+
+/* --- Close readings ----------------------------------------------------------------------
+   scripts/passage-design.js. The band in the colour of the book's cover, the
+   passage as a page of type with its notes beside it, then the discussion.
+   site.js sets verse in lines (.verse-line) and lights a phrase and its note
+   together (.is-active). */
+
+main.al-passage {
+  padding-bottom: 104px;
+}
+
+main.al-passage > :not(.al-passage-band) {
+  width: min(100% - 48px, var(--al-wide));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.al-passage-band {
+  --hero-ground: var(--al-navy);
+  background: var(--hero-ground);
+  color: #ffffff;
+}
+
+.al-passage-band.has-cover {
+  --hero-ground: color-mix(in srgb, var(--cover, #16171a) 78%, #000000);
+}
+
+.al-passage-band.has-cover[data-cover="mid"] {
+  --hero-ground: color-mix(in srgb, var(--cover) 50%, #000000);
+}
+
+.al-passage-band.has-cover[data-cover="pale"] {
+  --hero-ground: #16171a;
+}
+
+.al-passage-band-grid {
+  padding-top: 40px;
+  padding-bottom: 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 240px);
+  gap: 64px;
+  align-items: end;
+}
+
+.al-passage-band .book-breadcrumb {
+  margin: 0 0 40px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  border: 0;
+  background: none;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-passage-band .book-breadcrumb a {
+  color: #dfe2e8;
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-passage-band .book-breadcrumb a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.al-passage-kicker {
+  color: #dfe2e8;
+  font: 600 20px/1.35 var(--al-sans);
+}
+
+main[data-design="library"] .al-passage-kicker a {
+  color: #ffffff;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+}
+
+/* The title is the passage's own words: set in the reading face. */
+main[data-design="library"] .al-passage-band h1 {
+  max-width: 16em;
+  margin-top: 14px;
+  color: #ffffff;
+  font-family: var(--al-serif);
+  font-size: clamp(44px, 5.6vw, 84px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.al-passage-deck {
+  max-width: 34em;
+  margin-top: 26px !important;
+  color: #dfe2e8;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.al-passage-facts {
+  margin-top: 22px !important;
+  color: #b9bdc6;
+  font: 500 18px/1.4 var(--al-sans);
+}
+
+.al-passage-cover {
+  margin: 0;
+}
+
+.al-passage-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.6);
+}
+
+main.al-passage .al-passage-textnote {
+  max-width: 40em;
+  margin-bottom: 36px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.5 var(--al-sans);
+}
+
+main.al-passage .al-passage-instructions {
+  max-width: 34em;
+  margin: -16px 0 36px !important;
+  color: var(--al-ink);
+  font: italic 400 20px/1.5 var(--al-serif);
+}
+
+/* The passage and its notes. */
+main.al-passage .passage-spread {
+  margin-top: 64px;
+  margin-bottom: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  gap: 72px;
+  align-items: start;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-passage .passage-paper {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-passage .passage-paper::before,
+main.al-passage .passage-paper::after {
+  content: none;
+}
+
+main.al-passage .passage-running-head {
+  margin-bottom: 28px !important;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-dateline {
+  margin: 0 0 24px !important;
+  color: var(--al-ink-2);
+  font: italic 400 19px/1.4 var(--al-serif);
+}
+
+main.al-passage .passage-text {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  font: 400 22px/1.7 var(--al-serif);
+  quotes: none;
+}
+
+main.al-passage .passage-text::before,
+main.al-passage .passage-text::after {
+  content: none;
+}
+
+main.al-passage .passage-paper:has(.ln) .passage-text,
+main.al-passage .paper-verse .passage-text:not(.passage-prose) {
+  margin-left: 56px;
+}
+
+main.al-passage .passage-text p {
+  margin: 0 0 1.05em;
+}
+
+main.al-passage .passage-text p:last-child {
+  margin-bottom: 0;
+}
+
+main.al-passage .passage-text .verse-line {
+  display: block;
+  padding-left: 1.4em;
+  text-indent: -1.4em;
+}
+
+main.al-passage .passage-text .ln {
+  position: absolute;
+  left: -56px;
+  width: 36px;
+  padding-top: 0.45em;
+  color: var(--al-ink-3);
+  font: 500 14px/1 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  text-indent: 0;
+  user-select: none;
+}
+
+main.al-passage .passage-text .cue {
+  display: block;
+  margin: 0.6em 0 2px;
+  color: var(--al-ink-2);
+  font: 700 0.72em/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-indent: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-text .cue + br {
+  display: inline;
+}
+
+main.al-passage .passage-text :is(.stage, .gloss) {
+  display: block;
+  margin: 0.2em 0 0.4em;
+  color: var(--al-ink-2);
+  font: italic 400 0.82em/1.5 var(--al-serif);
+  text-indent: 0;
+}
+
+main.al-passage .paper-aphorism .passage-text p {
+  max-width: 30ch;
+}
+
+main.al-passage .paper-aphorism .passage-text p + p::before {
+  content: none;
+}
+
+main.al-passage .paper-closing .passage-text::after {
+  content: none;
+}
+
+main.al-passage .paper-closing .passage-text p:last-of-type {
+  border: 0;
+  padding: 0;
+}
+
+main.al-passage .paper-opening .passage-text p:first-of-type::first-letter {
+  color: inherit;
+  float: none;
+  font: inherit;
+}
+
+/* A marked phrase: underlined in the house blue, its note number beside it.
+   Lit, with its note, when the reader points at either. */
+main.al-passage .passage-text mark {
+  padding: 0 1px;
+  border-radius: 2px;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--al-accent) 35%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.24em;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+main.al-passage .passage-text mark:hover,
+main.al-passage .passage-text mark.is-active {
+  background: var(--al-accent-tint);
+  text-decoration-color: var(--al-accent);
+  text-decoration-thickness: 2px;
+}
+
+main.al-passage .passage-text mark:focus-visible {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+main.al-passage .passage-tie {
+  white-space: nowrap;
+}
+
+main.al-passage .passage-text sup {
+  width: auto;
+  height: auto;
+  margin-left: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--al-accent);
+  font: 700 0.56em/1 var(--al-sans);
+  vertical-align: super;
+}
+
+main.al-passage .passage-source-line {
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font: 500 15px/1.5 var(--al-sans);
+}
+
+main.al-passage .passage-margin {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-margin article {
+  position: relative;
+  margin: 0;
+  padding: 16px 18px 18px 54px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: none;
+  box-shadow: none;
+  transform: none;
+  transition: background-color 0.15s ease;
+  scroll-margin-top: 24px;
+}
+
+main.al-passage .passage-margin article.is-active {
+  background: var(--al-accent-tint);
+}
+
+main.al-passage .passage-margin article > span {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  color: var(--al-accent);
+  font: 700 17px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-margin h2 {
+  color: var(--al-ink);
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+main.al-passage .passage-margin p {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+/* The discussion. */
+main.al-passage .passage-after {
+  margin-top: 104px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 32px 72px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-after h2,
+main.al-passage :is(.passage-classroom, .passage-context, .passage-related, .context-image-shelf) h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-passage .passage-after > div:last-child {
+  padding: 0;
+  border: 0;
+}
+
+main.al-passage .passage-after p {
+  max-width: 36em;
+  margin-bottom: 1.1em !important;
+  color: var(--al-ink);
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+/* The question to take away. */
+main.al-passage .passage-question {
+  margin-top: 88px;
+  padding: 56px 64px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+main.al-passage .passage-question > span {
+  display: none;
+}
+
+main.al-passage .passage-question h2 {
+  color: var(--al-on-dark-2);
+  font: 600 19px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-question p {
+  max-width: 28em;
+  margin-top: 14px !important;
+  color: #ffffff;
+  font: 500 clamp(24px, 2.4vw, 32px)/1.35 var(--al-serif);
+}
+
+/* Before, during and after reading. */
+main.al-passage .passage-classroom {
+  margin-top: 104px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 32px 72px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-classroom > h2 {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+}
+
+main.al-passage .passage-classroom article {
+  grid-column: 2;
+  max-width: 40em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-classroom article > span {
+  display: none;
+}
+
+main.al-passage .passage-classroom h3 {
+  font-size: 23px;
+  line-height: 1.25;
+}
+
+main.al-passage .passage-classroom-label {
+  margin-top: 4px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.4 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-classroom p:not(.passage-classroom-label),
+main.al-passage .passage-classroom li {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main.al-passage .passage-classroom ol {
+  margin: 10px 0 0;
+  padding-left: 1.3em;
+}
+
+main.al-passage .passage-classroom li {
+  margin-top: 6px !important;
+}
+
+/* Where next, and the texts consulted. */
+main.al-passage .passage-context {
+  margin-top: 104px;
+  padding: 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 40px 64px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+main.al-passage .passage-routes {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 40px;
+}
+
+main.al-passage .passage-routes li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+}
+
+main[data-design="library"].al-passage .passage-routes li > a {
+  font: 700 19px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-passage .passage-routes li > a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-passage .passage-routes li > a:hover {
+  text-decoration: underline;
+}
+
+main.al-passage .passage-routes li > span {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+main.al-passage .passage-context aside {
+  padding: 0;
+  border: 0;
+  color: var(--al-ink-2);
+  font: 500 16px/1.5 var(--al-sans);
+}
+
+main.al-passage .passage-context aside :is(h2, h3, strong, b) {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--al-ink);
+  font: 700 19px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-context aside a {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* More close readings. */
+main.al-passage .passage-related {
+  margin-top: 104px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-related-head {
+  margin-bottom: 32px;
+}
+
+main.al-passage .passage-related-head span {
+  display: none;
+}
+
+main.al-passage .passage-related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px 40px;
+}
+
+main[data-design="library"].al-passage .passage-related-grid a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-passage .passage-related-grid small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-related-grid strong {
+  font: 500 26px/1.25 var(--al-serif);
+}
+
+main[data-design="library"].al-passage .passage-related-grid a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+main.al-passage .passage-related-grid em {
+  color: var(--al-ink-2);
+  font: italic 400 17px/1.4 var(--al-serif);
+}
+
+/* The books and guides. */
+main.al-passage .context-image-shelf {
+  margin-top: 96px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .context-image-shelf header {
+  margin-bottom: 28px;
+}
+
+main.al-passage .context-image-shelf header .kicker {
+  display: none;
+}
+
+main.al-passage .context-image-shelf > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 48px;
+}
+
+main[data-design="library"].al-passage .context-image-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-passage .context-image-cover {
+  width: 84px;
+  flex: none;
+}
+
+main.al-passage .context-image-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 12px 22px -14px rgba(14, 26, 60, 0.45);
+}
+
+main.al-passage .context-image-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+main.al-passage .context-image-copy small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .context-image-copy strong {
+  font: 700 21px/1.25 var(--al-sans);
+}
+
+main.al-passage .context-image-link {
+  margin-top: 4px;
+  color: var(--al-accent);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-passage .context-image-card:hover strong {
+  text-decoration: underline;
+}
+
+main.al-passage .passage-end-nav {
+  margin-top: 88px;
+  padding-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  border-top: 1px solid var(--al-line);
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-passage .passage-end-nav a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-passage .passage-end-nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- The Passage Room: the list of close readings ------------------------------------- */
+
+main.al-hub-passages .passage-library {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-passages [hidden] {
+  display: none !important;
+}
+
+/* The search site.js adds comes before the kinds of passage. */
+main.al-hub-passages .passage-filter {
+  order: -1;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+main.al-hub-passages #passage-filter-input {
+  width: min(100%, 560px);
+  min-height: 56px;
+  padding: 12px 18px;
+  border: 2px solid var(--al-line-2);
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+  color: var(--al-ink);
+  font: 500 19px/1.3 var(--al-sans);
+}
+
+main.al-hub-passages #passage-filter-input:focus {
+  border-color: var(--al-ink);
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+main.al-hub-passages .passage-filter-count {
+  color: var(--al-ink-2);
+  font: 600 17px/1.3 var(--al-sans);
+}
+
+main.al-hub-passages .passage-hub-nav {
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main[data-design="library"].al-hub-passages .passage-hub-nav a {
+  min-height: 44px;
+  padding: 9px 18px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-line-2);
+  border-radius: 999px;
+  color: var(--al-ink);
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub-passages .passage-hub-nav a:hover {
+  border-color: var(--al-ink);
+}
+
+main.al-hub-passages .passage-room {
+  padding-top: 72px;
+  scroll-margin-top: 16px;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-passages .passage-room-head {
+  margin-bottom: 32px;
+}
+
+main.al-hub-passages .passage-room-head h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-hub-passages .passage-room-head :is(p, span):not(:first-child) {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+}
+
+main.al-hub-passages .passage-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+main[data-design="library"].al-hub-passages .passage-card {
+  min-height: 0;
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  box-shadow: none;
+  color: var(--al-ink);
+  text-decoration: none;
+  transform: none;
+  transition: background-color 0.15s ease;
+}
+
+main[data-design="library"].al-hub-passages .passage-card:hover {
+  background: var(--al-tint-2);
+}
+
+main.al-hub-passages .passage-card::before,
+main.al-hub-passages .passage-card::after {
+  content: none;
+}
+
+main.al-hub-passages .passage-card small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.35 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-hub-passages .passage-card blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--al-ink);
+  font: 500 24px/1.3 var(--al-serif);
+  quotes: none;
+}
+
+main.al-hub-passages .passage-card blockquote::before,
+main.al-hub-passages .passage-card blockquote::after {
+  content: none;
+}
+
+main[data-design="library"].al-hub-passages .passage-card:hover blockquote {
+  color: var(--al-accent);
+}
+
+main.al-hub-passages .passage-card p {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* --- Close readings: narrower screens ------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  main.al-passage .passage-spread {
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+    gap: 48px;
+  }
+
+  main.al-passage :is(.passage-after, .passage-classroom, .passage-context) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-passage .passage-classroom > h2,
+  main.al-passage .passage-classroom article {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+/* site.js moves to a reader's note below this width. */
+@media (max-width: 899px) {
+  main.al-passage .passage-spread {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-passage-band-grid {
+    grid-template-columns: minmax(0, 1fr) 150px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  main.al-passage > :not(.al-passage-band) {
+    width: min(100% - 40px, var(--al-wide));
+  }
+
+  .al-passage-band-grid {
+    padding-top: 24px;
+    padding-bottom: 44px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-passage-band .book-breadcrumb {
+    margin-bottom: 28px;
+  }
+
+  .al-passage-cover {
+    display: none;
+  }
+
+  main[data-design="library"] .al-passage-band h1 {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .al-passage-deck {
+    font-size: 19px;
+  }
+
+  main.al-passage .passage-text {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  main.al-passage .passage-text .verse-line {
+    padding-left: 1.1em;
+    text-indent: -1.1em;
+  }
+
+  main.al-passage .passage-paper:has(.ln) .passage-text,
+  main.al-passage .paper-verse .passage-text:not(.passage-prose) {
+    margin-left: 0;
+  }
+
+  main.al-passage .passage-text .ln {
+    display: none;
+  }
+
+  main.al-passage .passage-margin article {
+    padding: 14px 14px 16px 44px;
+  }
+
+  main.al-passage .passage-margin article > span {
+    left: 14px;
+    top: 15px;
+  }
+
+  main.al-passage .passage-after,
+  main.al-passage .passage-classroom,
+  main.al-passage .passage-related,
+  main.al-passage .context-image-shelf {
+    margin-top: 72px;
+  }
+
+  main.al-passage .passage-question {
+    margin-top: 64px;
+    padding: 36px 24px;
+  }
+
+  main.al-passage .passage-context {
+    margin-top: 72px;
+    padding: 32px 22px;
+  }
+
+  main.al-passage .passage-routes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-hub-passages .passage-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .al-passage-band {
+    background: none !important;
+    color: #000000;
+  }
+
+  main[data-design="library"] .al-passage-band h1,
+  .al-passage-kicker,
+  .al-passage-deck,
+  .al-passage-facts {
+    color: #000000 !important;
+  }
+
+  .al-passage-band .book-breadcrumb,
+  .al-passage-cover,
+  main.al-passage :is(.passage-context, .passage-related, .context-image-shelf, .passage-end-nav) {
+    display: none !important;
+  }
+
+  main.al-passage .passage-spread {
+    display: block;
+  }
+
+  main.al-passage .passage-question {
+    background: none;
+    color: #000000;
+  }
+
+  main.al-passage .passage-question :is(h2, p) {
+    color: #000000;
+  }
+}
