@@ -3798,6 +3798,18 @@ main[data-design="library"] .al-season-hero h1 {
     font-size: 20px;
   }
 
+  .al-season-contents {
+    display: none;
+  }
+
+  .al-season-hero-picture {
+    padding-top: 28px;
+  }
+
+  .al-season-hero-picture img {
+    max-height: 62vh;
+  }
+
   .al-season-shelf {
     padding: 56px 0;
   }
