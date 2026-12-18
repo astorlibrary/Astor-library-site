@@ -4201,3 +4201,1392 @@ main[data-design="library"] .al-season-index-head h1 {
     padding: 24px;
   }
 }
+
+/* --- The browsing pages ---------------------------------------------------------------
+
+   The catalogue, its collections, the Shakespeare shelves, Hardbacks, Study
+   Editions, Writers and Classic literature (scripts/hub-design.js). Each opens
+   on a band in its collection's colour, or the house navy, with the title,
+   the number of books and a few covers; the books follow as a grid of
+   covers. Buying is a bordered button; reading on is a plain link. */
+
+.astor-visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
+main.al-hub {
+  padding-bottom: 104px;
+}
+
+main.al-hub > :not(.al-hub-head) {
+  width: min(100% - 48px, var(--al-wide));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.al-hub-head {
+  --band: var(--al-navy);
+  --band-ink: #ffffff;
+  --band-ink-2: rgba(255, 255, 255, 0.8);
+  margin: 0 0 88px;
+  background: var(--band);
+  color: var(--band-ink);
+}
+
+.al-hub-head[style*="--swatch"] {
+  --band: var(--swatch);
+}
+
+.al-hub-head[data-ground="light"] {
+  --band-ink: #16171a;
+  --band-ink-2: rgba(22, 23, 26, 0.78);
+}
+
+.al-hub-head-inner {
+  width: min(100% - 48px, var(--al-wide));
+  margin: 0 auto;
+  padding: 40px 0 72px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 40px 64px;
+  align-items: end;
+}
+
+.al-hub-head .book-breadcrumb {
+  margin: 0 0 44px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  border: 0;
+  background: none;
+  color: var(--band-ink-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-hub-head .book-breadcrumb a {
+  color: var(--band-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-hub-head .book-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"] .al-hub-head h1 {
+  max-width: 12em;
+  color: var(--band-ink);
+  font-size: clamp(50px, 5.8vw, 88px);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+
+.al-hub-head h1 .collection-series {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.36em;
+  letter-spacing: -0.01em;
+}
+
+.al-hub-head h1 .collection-series-colon {
+  display: none;
+}
+
+.al-hub-deck {
+  max-width: 36em;
+  margin-top: 26px !important;
+  color: var(--band-ink-2);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.al-hub-count {
+  margin-top: 22px !important;
+  color: var(--band-ink-2);
+  font: 600 20px/1.3 var(--al-sans);
+}
+
+/* A few of the covers stand on the foot of the band. */
+.al-hub-head.has-covers {
+  margin-bottom: 136px;
+}
+
+.al-hub-head.has-covers .al-hub-head-inner {
+  padding-bottom: 0;
+}
+
+.al-hub-head.has-covers .al-hub-head-text {
+  padding-bottom: 72px;
+}
+
+.al-hub-covers {
+  margin-bottom: -64px;
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.al-hub-cover {
+  width: 150px;
+  flex: none;
+}
+
+.al-hub-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12), 0 26px 44px -22px rgba(0, 0, 0, 0.6);
+}
+
+/* Section headings on the browsing pages. */
+main.al-hub :is(.shakespeare-genre-head h2, .hardback-collection > h2, .study-shelf > h2, .featured-authors > h2, .author-directory-head h2, .hub-section > h2) {
+  margin-bottom: 32px;
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+/* --- The grid of covers ---------------------------------------------------------------- */
+
+main.al-hub .timeline:not(.shakespeare-shelf),
+main.al-hub .shakespeare-genre-entries,
+main.al-hub .hub-books,
+main.al-hub .study-grid {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(216px, 1fr));
+  gap: 64px 32px;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .timeline::before,
+main.al-hub .timeline::after {
+  content: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book) {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book) > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover) {
+  margin: 0 0 22px;
+  display: block;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover, .study-card, .catalog-cover) img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 16px 30px -18px rgba(14, 26, 60, 0.45);
+  transition: transform 0.2s ease;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover, .catalog-cover):hover img,
+main.al-hub .study-card:hover img {
+  transform: translateY(-4px);
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3),
+main.al-hub .study-card h3 {
+  font-size: 23px;
+  line-height: 1.18;
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3) a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3) a:hover {
+  text-decoration: underline;
+}
+
+/* A title standing alone as a heading is set upright. */
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card, .study-card) :is(h2, h3) em {
+  font-style: normal;
+}
+
+main.al-hub :is(.collection-entry-author, .hub-book-meta, .study-card-author, .catalog-author) {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-author, .catalog-author) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-author, .catalog-author) a:hover {
+  text-decoration: underline;
+}
+
+.collection-entry-volume {
+  margin-bottom: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]),
+main.al-hub .study-card p:not([class]) {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+/* The first lines of each description; the rest is on the book's page. */
+main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+}
+
+main.al-hub :is(.collection-entry-links, .hub-book-links) {
+  margin-top: auto !important;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+/* Where to buy. */
+main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"] {
+  min-height: 44px;
+  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  color: var(--al-accent);
+  font: 700 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"]:hover {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+/* --- Shakespeare -------------------------------------------------------------------------- */
+
+main.al-hub .shakespeare-collection-routes {
+  margin-bottom: 72px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border: 0;
+  background: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route {
+  min-height: 48px;
+  padding: 11px 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--al-line-2);
+  border-radius: 999px;
+  background: none;
+  color: var(--al-ink);
+  font: 600 17px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main.al-hub .shakespeare-collection-route strong {
+  font-weight: inherit;
+}
+
+main.al-hub .shakespeare-collection-route :is(span, small):not(:first-child) {
+  display: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route:hover {
+  border-color: var(--al-ink);
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route.is-current {
+  border-color: var(--al-ink);
+  background: var(--al-ink);
+  color: var(--al-page);
+}
+
+main.al-hub .shakespeare-reading-room {
+  margin-bottom: 24px;
+  padding: 48px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+main.al-hub .shakespeare-reading-room-head {
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 40px;
+}
+
+main.al-hub .shakespeare-reading-room-head .kicker {
+  margin-bottom: 8px !important;
+  color: var(--al-ink-2);
+  font: 600 18px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-hub .shakespeare-reading-room-head h2 {
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.1;
+}
+
+main.al-hub .shakespeare-reading-room-head > div:last-child {
+  display: flex;
+  flex-direction: column;
+  color: var(--al-ink-2);
+  font: 500 17px/1.4 var(--al-sans);
+  text-align: right;
+}
+
+main.al-hub .shakespeare-reading-room-head > div:last-child strong {
+  color: var(--al-ink);
+  font-weight: 700;
+}
+
+main.al-hub .shakespeare-reading-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px 40px;
+}
+
+main.al-hub .shakespeare-reading-table article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+
+main.al-hub .shakespeare-reading-table h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table h3 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table h3 a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table article > a {
+  font-size: 18px;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table article > a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .button-row {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+}
+
+main[data-design="library"].al-hub .button {
+  min-height: 52px;
+  padding: 13px 24px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+  font: 700 18px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .button:hover {
+  border-color: var(--al-accent-deep);
+  background: var(--al-accent-deep);
+}
+
+main[data-design="library"].al-hub .button.secondary {
+  background: transparent;
+  color: var(--al-accent);
+}
+
+main[data-design="library"].al-hub .button.secondary:hover {
+  background: var(--al-accent-tint);
+}
+
+main.al-hub .shakespeare-shelf {
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .shakespeare-genre {
+  padding-top: 88px;
+  scroll-margin-top: 24px;
+}
+
+main.al-hub .shakespeare-genre-head {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub .shakespeare-genre-note {
+  grid-column: 1 / -1;
+  max-width: 38em;
+  color: var(--al-ink-2);
+  font-size: 18px;
+}
+
+/* --- Hardbacks and Study Editions -------------------------------------------------------- */
+
+main.al-hub .hardback-collection,
+main.al-hub .study-shelf {
+  padding-top: 88px;
+}
+
+main.al-hub .al-hub-head + :is(.hardback-collection, .study-shelf, .featured-authors, .classic-periods) {
+  padding-top: 0;
+}
+
+main.al-hub .hardback-collection > p,
+main.al-hub .study-shelf-note {
+  max-width: 38em;
+  margin: -12px 0 36px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+}
+
+main[data-design="library"].al-hub .study-card {
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-hub .study-card img {
+  margin-bottom: 22px;
+}
+
+main[data-design="library"].al-hub .study-card:hover h3 {
+  text-decoration: underline;
+}
+
+main.al-hub .book-end-nav {
+  margin-top: 96px;
+  padding-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  border-top: 1px solid var(--al-line);
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-hub .book-end-nav a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .book-end-nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- Writers ---------------------------------------------------------------------------- */
+
+main.al-hub .featured-authors .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 56px;
+}
+
+main.al-hub .featured-authors .hub-entry {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 172px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .hub-entry-covers {
+  position: relative;
+  height: 172px;
+  display: block;
+}
+
+main.al-hub .hub-entry-covers img {
+  position: absolute;
+  bottom: 0;
+  width: 96px;
+  height: auto;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 14px 24px -14px rgba(14, 26, 60, 0.5);
+}
+
+main.al-hub .hub-entry-covers img:nth-child(1) { left: 0; z-index: 3; }
+main.al-hub .hub-entry-covers img:nth-child(2) { left: 38px; z-index: 2; bottom: 10px; }
+main.al-hub .hub-entry-covers img:nth-child(3) { left: 76px; z-index: 1; bottom: 20px; }
+main.al-hub .hub-entry-covers img:nth-child(n + 4) { display: none; }
+
+main.al-hub .featured-authors .hub-entry h3 {
+  font-size: 26px;
+  line-height: 1.15;
+}
+
+main[data-design="library"].al-hub .featured-authors .hub-entry h3 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .featured-authors .hub-entry h3 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .featured-authors .hub-entry p {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+main.al-hub .author-directory {
+  margin-top: 96px;
+  padding: 56px 0 0;
+  border: 0;
+  border-top: 1px solid var(--al-line);
+  background: none;
+}
+
+main.al-hub .author-directory-head {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub .author-directory-grid {
+  columns: 3 280px;
+  column-gap: 48px;
+}
+
+main.al-hub .author-directory-card {
+  margin: 0 0 28px;
+  padding: 0;
+  display: block;
+  break-inside: avoid;
+  border: 0;
+  background: none;
+  scroll-margin-top: 24px;
+}
+
+main.al-hub .author-directory-card h2 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+main[data-design="library"].al-hub .author-directory-card h2 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .author-directory-card h2 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .author-book-links {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+main[data-design="library"].al-hub .author-book-links a {
+  font-style: italic;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .author-book-links a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .author-book-links span {
+  color: var(--al-ink-3);
+  font-size: 15px;
+}
+
+/* --- Classic literature ------------------------------------------------------------------- */
+
+main.al-hub .hub-section {
+  padding-top: 88px;
+}
+
+main.al-hub .classic-periods .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+main.al-hub .classic-periods .hub-entry {
+  --band: var(--swatch, var(--al-navy));
+  --band-ink: #ffffff;
+  --band-ink-2: rgba(255, 255, 255, 0.82);
+  margin: 0;
+  padding: 32px 32px 36px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--band);
+  color: var(--band-ink);
+}
+
+main.al-hub .classic-periods .hub-entry[data-ground="light"] {
+  --band-ink: #16171a;
+  --band-ink-2: rgba(22, 23, 26, 0.78);
+}
+
+main.al-hub .classic-periods .hub-entry h3 {
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+main[data-design="library"].al-hub .classic-periods .hub-entry h3 a {
+  color: var(--band-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .classic-periods .hub-entry h3 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .classic-periods .hub-entry .hub-book-meta {
+  margin-top: 8px !important;
+  color: var(--band-ink-2);
+}
+
+main.al-hub .classic-periods .hub-entry p:not([class]) {
+  margin-top: 14px !important;
+  color: var(--band-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+main.al-hub .classic-reading p {
+  max-width: 38em;
+  font-size: 20px;
+}
+
+main.al-hub .hub-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+}
+
+main[data-design="library"].al-hub .hub-links a {
+  font: 700 19px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .hub-links a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-hub .hub-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- The catalogue ------------------------------------------------------------------------ */
+
+.al-hub-catalogue .al-hub-head-inner {
+  padding-bottom: 32px;
+}
+
+.al-hub-catalogue .catalog-tools {
+  width: min(100% - 48px, var(--al-wide));
+  margin: 0 auto;
+  padding: 0 0 48px;
+  border: 0;
+  background: none;
+}
+
+.al-hub-catalogue .catalog-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.al-hub-catalogue #catalog-search {
+  width: min(100%, 640px);
+  min-height: 60px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 500 20px/1.3 var(--al-sans);
+}
+
+.al-hub-catalogue #catalog-search::placeholder {
+  color: #6a6e78;
+}
+
+.al-hub-catalogue #catalog-search:focus {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-hub-catalogue #catalog-count {
+  color: var(--band-ink-2);
+  font: 600 19px/1.3 var(--al-sans);
+}
+
+.al-hub-catalogue .catalog-filters {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.al-hub-catalogue .catalog-filter,
+.al-hub-catalogue .catalog-view button {
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 2px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: transparent;
+  color: #ffffff;
+  font: 600 16px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-hub-catalogue .catalog-filter:hover,
+.al-hub-catalogue .catalog-view button:hover {
+  border-color: #ffffff;
+}
+
+.al-hub-catalogue .catalog-filter:focus-visible,
+.al-hub-catalogue .catalog-view button:focus-visible {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-hub-catalogue .catalog-filter[aria-pressed="true"],
+.al-hub-catalogue .catalog-view button[aria-pressed="true"] {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy);
+}
+
+.al-hub-catalogue .catalog-view {
+  margin-top: 24px;
+  display: flex;
+  gap: 10px;
+}
+
+.al-hub-catalogue .catalog-view[hidden] {
+  display: none;
+}
+
+main.al-hub .catalog-grid {
+  padding-top: 0;
+}
+
+main.al-hub .catalog-card[hidden] {
+  display: none !important;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  gap: 56px 28px;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] .catalog-card {
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] .catalog-cover {
+  margin-bottom: 18px;
+  display: block;
+}
+
+main.al-hub .catalog-collection {
+  margin-bottom: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+main.al-hub .catalog-card :is(h2, h3) {
+  font-size: 20px;
+}
+
+main.al-hub .catalog-author {
+  font-size: 16px;
+}
+
+main.al-hub .catalog-formats {
+  margin-top: 6px !important;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+main.al-hub .catalog-meta {
+  margin-top: 8px !important;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-hub .catalog-meta a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .catalog-meta a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-hub .catalog-meta a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .catalog-description,
+main.al-hub .catalog-grid[data-view="covers"] .catalog-formats {
+  display: none;
+}
+
+main.al-hub .catalog-grid[data-view="list"] {
+  display: block;
+  border-top: 1px solid var(--al-line);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-card {
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  border-bottom: 1px solid var(--al-line);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-cover img {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-card-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2.4fr) minmax(0, 2.6fr) minmax(0, 1.4fr);
+  grid-template-areas: "title collection formats guide" "author collection formats guide";
+  gap: 0 24px;
+  align-items: baseline;
+}
+
+main.al-hub .catalog-grid[data-view="list"] :is(h2, h3) { grid-area: title; font-size: 19px; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-author { grid-area: author; margin: 2px 0 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-collection { grid-area: collection; margin: 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-formats { grid-area: formats; margin: 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-meta { grid-area: guide; margin: 0 !important; }
+
+main.al-hub .catalog-empty {
+  margin-top: 40px;
+  color: var(--al-ink-2);
+  font-size: 20px;
+}
+
+/* --- The browsing pages: narrower screens ---------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .al-hub-cover {
+    width: 120px;
+  }
+
+  .al-hub-covers .al-hub-cover:nth-child(n + 4) {
+    display: none;
+  }
+
+  main.al-hub .featured-authors .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .al-hub-head-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-hub-head.has-covers {
+    margin-bottom: 112px;
+  }
+
+  .al-hub-head.has-covers .al-hub-head-text {
+    padding-bottom: 0;
+  }
+
+  .al-hub-covers {
+    margin-bottom: -56px;
+  }
+
+  .al-hub-cover {
+    width: 112px;
+  }
+
+  main.al-hub .classic-periods .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-hub .catalog-grid[data-view="list"] .catalog-card-copy {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "author" "collection" "guide";
+  }
+
+  main.al-hub .catalog-grid[data-view="list"] .catalog-formats {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  main.al-hub > :not(.al-hub-head),
+  .al-hub-head-inner,
+  .al-hub-catalogue .catalog-tools {
+    width: min(100% - 40px, var(--al-wide));
+  }
+
+  .al-hub-head-inner {
+    padding: 24px 0 44px;
+  }
+
+  .al-hub-head .book-breadcrumb {
+    margin-bottom: 28px;
+  }
+
+  main[data-design="library"] .al-hub-head h1 {
+    font-size: clamp(44px, 12vw, 56px);
+  }
+
+  .al-hub-deck {
+    font-size: 19px;
+  }
+
+  .al-hub-cover {
+    width: 84px;
+  }
+
+  .al-hub-covers {
+    gap: 12px;
+  }
+
+  main.al-hub .timeline:not(.shakespeare-shelf),
+  main.al-hub .shakespeare-genre-entries,
+  main.al-hub .hub-books,
+  main.al-hub .study-grid,
+  main.al-hub .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px 20px;
+  }
+
+  main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3),
+  main.al-hub .study-card h3 {
+    font-size: 19px;
+  }
+
+  main.al-hub :is(.collection-entry-author, .hub-book-meta, .study-card-author, .catalog-author) {
+    font-size: 15px;
+  }
+
+  main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]),
+  main.al-hub .study-card p:not([class]) {
+    font-size: 16px;
+  }
+
+  main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"] {
+    padding: 8px 12px;
+    font-size: 15px;
+  }
+
+  main.al-hub .shakespeare-reading-room {
+    padding: 28px 22px;
+  }
+
+  main[data-design="library"].al-hub .shakespeare-collection-route {
+    min-height: 44px;
+    padding: 9px 16px;
+    font-size: 16px;
+  }
+
+  main.al-hub .shakespeare-reading-room-head > div:last-child {
+    text-align: left;
+  }
+
+  main.al-hub .featured-authors .hub-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  main.al-hub .hub-entry-covers {
+    height: 140px;
+  }
+
+  main.al-hub .hub-entry-covers img {
+    width: 80px;
+  }
+
+  .al-hub-catalogue #catalog-search {
+    min-height: 54px;
+    font-size: 18px;
+  }
+
+  .al-hub-catalogue .catalog-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-right: -20px;
+    padding-right: 20px;
+    scrollbar-width: none;
+  }
+
+  .al-hub-catalogue .catalog-filter {
+    flex: none;
+  }
+}
+
+/* --- The list of study guides ---------------------------------------------------------
+   The band, then three ways in: the set texts with their covers, every guide
+   by title within its collection, and every writer by surname. */
+
+main.al-guides-home [hidden] {
+  display: none !important;
+}
+
+.al-guides-count {
+  margin-top: 18px !important;
+  color: #dfe2e8;
+  font: 600 20px/1.3 var(--al-sans);
+}
+
+.al-guides-band .guides-find {
+  max-width: 640px;
+  margin-top: 36px;
+}
+
+.al-guides-band #guides-find-input {
+  width: 100%;
+  min-height: 60px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 500 20px/1.3 var(--al-sans);
+}
+
+.al-guides-band #guides-find-input::placeholder {
+  color: #6a6e78;
+}
+
+.al-guides-band #guides-find-input:focus {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-guides-band .guides-find-status {
+  min-height: 1.4em;
+  margin-top: 12px !important;
+  color: #dfe2e8;
+  font: 500 17px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-guides-band .guides-find-status a {
+  color: #ffffff;
+}
+
+.al-guides-ways {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main[data-design="library"] .al-guides-ways a {
+  min-height: 44px;
+  padding: 9px 18px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  color: #ffffff;
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-guides-ways a:hover {
+  border-color: #ffffff;
+}
+
+main.al-guides-home .guides-set {
+  padding: 88px 0;
+  background: var(--al-tint);
+}
+
+.al-guides-head {
+  margin-bottom: 40px;
+}
+
+main.al-guides-home .al-guides-head h2,
+main.al-guides-home .al-guides-heading {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-guides-home .guides-set-note {
+  max-width: 36em;
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 20px;
+}
+
+main.al-guides-home .guides-set-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 48px 28px;
+}
+
+main.al-guides-home .guides-set-list > li {
+  display: flex;
+  flex-direction: column;
+}
+
+main[data-design="library"].al-guides-home .guides-set-list > li > a {
+  display: flex;
+  flex-direction: column;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-guides-home .guides-set-cover {
+  width: 100%;
+  margin-bottom: 18px;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 16px 30px -18px rgba(14, 26, 60, 0.45);
+  transition: transform 0.2s ease;
+}
+
+main.al-guides-home .guides-set-list > li > a:hover .guides-set-cover {
+  transform: translateY(-4px);
+}
+
+main.al-guides-home .guides-set-list .guides-title {
+  font: 700 21px/1.2 var(--al-sans);
+}
+
+main[data-design="library"].al-guides-home .guides-set-list > li > a:hover .guides-title {
+  text-decoration: underline;
+}
+
+main.al-guides-home .guides-set-list .guides-author {
+  margin-top: 4px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main.al-guides-home .guides-set-links {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-guides-home .guides-set-links a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-guides-home .guides-set-links a:hover {
+  text-decoration: underline;
+}
+
+main.al-guides-home .al-guides-titles {
+  padding-top: 88px;
+}
+
+main.al-guides-home .al-guides-titles .al-guides-heading {
+  margin-bottom: 8px;
+}
+
+main.al-guides-home .al-guides-titles .guides-group {
+  padding-top: 40px;
+}
+
+main.al-guides-home .al-guides-titles .guides-group h2 {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--al-line);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 3 260px;
+  column-gap: 48px;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) li {
+  padding: 5px 0;
+  break-inside: avoid;
+}
+
+main[data-design="library"].al-guides-home .guides-list:not(.guides-set-list) a {
+  display: inline;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) .guides-title {
+  color: var(--al-accent);
+  font-size: 19px;
+}
+
+main[data-design="library"].al-guides-home .guides-list:not(.guides-set-list) a:hover .guides-title {
+  text-decoration: underline;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) .guides-author {
+  margin-left: 8px;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+main.al-guides-home .al-guides-writers {
+  margin-top: 96px;
+  padding: 88px 0 104px;
+  background: var(--al-tint);
+}
+
+main.al-guides-home .al-guides-writers .al-guides-heading {
+  margin-bottom: 40px;
+}
+
+.al-guides-writer-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 4 240px;
+  column-gap: 44px;
+}
+
+.al-guides-writer-list > li {
+  margin-bottom: 22px;
+  break-inside: avoid;
+}
+
+main[data-design="library"] .al-guides-writer {
+  display: block;
+  color: var(--al-ink);
+  font: 700 18px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"] a.al-guides-writer:hover {
+  text-decoration: underline;
+}
+
+.al-guides-writer-list ul {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.al-guides-writer-list ul li {
+  padding: 2px 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+main[data-design="library"] .al-guides-writer-list ul a {
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-guides-writer-list ul a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .al-guides-band #guides-find-input {
+    min-height: 54px;
+    font-size: 18px;
+  }
+
+  main.al-guides-home .guides-set {
+    padding: 56px 0;
+  }
+
+  main.al-guides-home .guides-set-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 20px;
+  }
+
+  main.al-guides-home .guides-set-list .guides-title {
+    font-size: 18px;
+  }
+
+  main.al-guides-home .al-guides-titles {
+    padding-top: 56px;
+  }
+
+  main.al-guides-home .al-guides-writers {
+    margin-top: 64px;
+    padding: 56px 0 72px;
+  }
+}

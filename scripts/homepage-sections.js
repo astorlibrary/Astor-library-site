@@ -119,4 +119,4 @@ function browseHtml() {
     '</div></div></section>';
 }
 
-module.exports = { recentHtml, picksHtml, studyHtml, browseHtml };
+module.exports = { recentHtml, picksHtml, studyHtml, browseHtml, COLLECTIONS };

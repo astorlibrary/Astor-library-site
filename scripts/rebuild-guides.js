@@ -773,6 +773,20 @@ function guideSection(book, section, index, bookInfo) {
   });
 }
 
+// Writers are listed by surname, a particle going with it ("Le Fanu"). A
+// book by several is listed under the first named ("Washington Irving, Edgar
+// Allan Poe and others"), and brothers under their shared name ("George and
+// Weedon Grossmith").
+function surnameKey(name) {
+  const parts = String(name || '').trim().split(/,\s*|\s+and\s+/);
+  const first = parts.length > 1 && !/\s/.test(parts[0]) ? parts[0] + ' ' + parts[1].split(/\s+/).pop() : parts[0];
+  const words = first.split(/\s+/);
+  const at = words.length > 2 && /^(?:le|la|de|du|von|van|der)$/i.test(words[words.length - 2]) ? words.length - 2 : words.length - 1;
+  return words.slice(at).join(' ') + ' ' + words.slice(0, at).join(' ');
+}
+
+// The list of study guides: by the exam a book is set for, by title within
+// its collection, and by writer. The find box narrows the titles.
 function guidesHome(books, discovery) {
   const byCollection = new Map();
   for (const book of books) {
@@ -797,26 +811,52 @@ function guidesHome(books, discovery) {
   // likely to have come for, each with a way straight to the two pages an
   // essay draws on. The order is AQA's, plays then novels.
   const setTexts = SET_TEXTS.map(slug => books.find(book => book.slug === slug)).filter(Boolean);
+  const coverOf = book => (discovery.books.find(item => item.href === book.href) || {}).image;
   const setGroup = setTexts.length
-    ? '<section class="guides-group guides-set" aria-labelledby="guides-set-title" data-guides-set><h2 id="guides-set-title">Set for GCSE</h2>' +
-      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p>' +
+    ? '<section class="guides-group guides-set" id="set-texts" aria-labelledby="guides-set-title" data-guides-set><div class="al-wrap"><div class="al-guides-head"><h2 id="guides-set-title">Set for GCSE</h2>' +
+      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p></div>' +
       '<ul class="guides-list guides-set-list">' + setTexts.map(book =>
-        '<li><a href="' + guideHref(book.slug) + '"><span class="guides-title">' + escapeHtml(shortTitle(book)) + '</span><span class="guides-author">' + escapeHtml(book.author) + '</span></a>' +
+        '<li><a href="' + guideHref(book.slug) + '">' +
+        (coverOf(book) ? '<img class="guides-set-cover" src="' + escapeHtml(coverOf(book)) + '" alt="" width="360" height="540" loading="lazy" decoding="async">' : '') +
+        '<span class="guides-title">' + escapeHtml(shortTitle(book)) + '</span><span class="guides-author">' + escapeHtml(book.author) + '</span></a>' +
         '<span class="guides-set-links"><a href="' + guideHref(book.slug, 'quotations') + '">Key quotations</a><a href="' + guideHref(book.slug, 'themes') + '">Themes</a></span></li>').join('') +
-      '</ul></section>'
+      '</ul></div></section>'
     : '';
-  const body = `<main class="page-wrap guides-home">
-  <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
-  <header class="guides-intro">
-    <h1>Study guides</h1>
-    <form class="guides-find" action="/explore/" role="search" data-guides-find>
-      <label class="astor-visually-hidden" for="guides-find-input">Find a guide</label>
-      <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
-      <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
-    </form>
+  // Each writer once, by surname, with the guides to their books.
+  const writers = new Map();
+  for (const book of books) {
+    if (!writers.has(book.author)) writers.set(book.author, []);
+    writers.get(book.author).push(book);
+  }
+  const writerList = [...writers.keys()].sort((a, b) => surnameKey(a).localeCompare(surnameKey(b))).map(name => {
+    const page = (discovery.authors || []).find(author => author.title === name);
+    const heading = page ? '<a class="al-guides-writer" href="' + escapeHtml(page.href) + '">' + escapeHtml(name) + '</a>' : '<span class="al-guides-writer">' + escapeHtml(name) + '</span>';
+    const titles = writers.get(name).sort((a, b) => shortTitle(a).localeCompare(shortTitle(b)));
+    return '<li>' + heading + '<ul>' + titles.map(book => '<li><a href="' + guideHref(book.slug) + '">' + escapeHtml(shortTitle(book)) + '</a></li>').join('') + '</ul></li>';
+  }).join('');
+  const body = `<main class="page-wrap guides-home al-guides-home" data-design="library">
+  <header class="al-guide-band is-home al-guides-band">
+    <div class="al-wrap al-guide-band-inner"><div class="al-guide-band-text">
+      <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
+      <h1>Study guides</h1>
+      <p class="al-guides-count">${books.length} books</p>
+      <form class="guides-find" action="/explore/" role="search" data-guides-find>
+        <label class="astor-visually-hidden" for="guides-find-input">Find a guide</label>
+        <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
+        <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
+      </form>
+      <nav class="al-guides-ways" aria-label="Ways to browse"><a href="#set-texts">Set for GCSE</a><a href="#by-title">By title</a><a href="#by-writer">By writer</a></nav>
+    </div></div>
   </header>
   ${setGroup}
-  ${sections}
+  <div class="al-wrap al-guides-titles" id="by-title">
+    <h2 class="al-guides-heading">By title</h2>
+    ${sections}
+  </div>
+  <section class="al-guides-writers" id="by-writer" aria-labelledby="by-writer-title" data-guides-writers>
+    <div class="al-wrap"><h2 class="al-guides-heading" id="by-writer-title">By writer</h2>
+    <ul class="al-guides-writer-list">${writerList}</ul></div>
+  </section>
 </main>`;
   return shell({
     title: 'Study Guides | Astor Library',

@@ -12,6 +12,7 @@ const { loadBooks } = require('./book-data');
 const { accentFor, motifSvg, motifSvgByName, motifName, identityFor } = require('./book-motifs');
 const { restructureBookPage, plateAttributes, ASTOR_PRO } = require('./book-page');
 const { plainHubPage } = require('./hub-pages');
+const { useHubDesign } = require('./hub-design');
 const { passageRoutes } = require('./passage-routes');
 const { searchDescription } = require('./text-excerpt');
 const { astorHomeCalendar } = require('./home-calendar-rules');
@@ -138,13 +139,15 @@ function promoteFirstMainImage(html) {
 // measured across the site. Without them a phone took the 640px file for a
 // 72px cover (sizes was the declared width, or there was no srcset at all).
 const LIST_COVER_SIZES = {
-  'catalog-cover': '(max-width: 560px) 72px, 88px',
-  'collection-entry-cover': '(max-width: 560px) 76px, 112px',
-  'hub-book-cover': '(max-width: 560px) 68px, 88px',
+  'catalog-cover': '(max-width: 560px) 44vw, 200px',
+  'collection-entry-cover': '(max-width: 560px) 44vw, 260px',
+  'hub-book-cover': '(max-width: 560px) 44vw, 260px',
+  'al-hub-cover': '(max-width: 1100px) 120px, 150px',
+  'guides-set-cover': '(max-width: 560px) 40vw, 180px',
   'explore-card-image': '64px',
   'context-image-cover': '52px',
   'resource-thumb': '52px',
-  'hub-entry-covers': '46px',
+  'hub-entry-covers': '(max-width: 560px) 64px, 96px',
   'book-format-cover': '48px'
 };
 
@@ -1867,6 +1870,7 @@ function prepareHtml(html, source) {
     html = addGuidePlate(html);
     html = addPassageRoutes(html, source);
     html = plainHubPage(html, pageHref(source), discovery);
+    html = useHubDesign(html, pageHref(source), discovery);
   }
   html = addReviseShelf(html);
   html = plainHeadingStops(html, source);
