@@ -79,17 +79,17 @@ function crumbsHtml(trail, current) {
 // Four covers from the page's own entries, the collection's chosen book
 // first. They repeat covers shown below, so they are hidden from assistive
 // technology and carry no alt text.
-function bandCovers(main, firstSlug, entryCover) {
+function bandCovers(main, firstSlug, entryCover, fewest = 8, most = 4) {
   const pattern = new RegExp('<a class="' + entryCover + '" href="([^"]+)"[^>]*>(<img\\b[^>]*>)', 'g');
   const found = [...main.matchAll(pattern)].map(match => ({ slug: slugOf(match[1].replace(/#.*$/, '')), img: match[2] }));
   // A shelf of a few books shows them all just below; the band stays plain.
-  if (found.length < 8) return '';
+  if (found.length < fewest) return '';
   const first = Math.max(0, found.findIndex(item => item.slug === firstSlug));
   const lead = found.splice(first, 1);
   // The others are taken from across the shelf, not its first few, which on
   // the Shakespeare page are the two parts of Henry IV and the two together.
-  const step = found.length / 3;
-  const others = found.length <= 3 ? found : [0, 1, 2].map(i => found[Math.floor(i * step + step / 2)]);
+  const step = found.length / (most - 1);
+  const others = found.length <= most - 1 ? found : [...Array(most - 1).keys()].map(i => found[Math.floor(i * step + step / 2)]);
   const covers = lead.concat(others).map(item => item.img
     .replace(/\s(?:alt|loading|fetchpriority|decoding|srcset|sizes)="[^"]*"/g, '')
     .replace('<img', '<img alt=""'));
@@ -98,6 +98,7 @@ function bandCovers(main, firstSlug, entryCover) {
 
 function hubKind(href, discovery) {
   if (PAGES[href]) return PAGES[href];
+  if (/^\/authors\/[^/]+\/$/.test(href)) return 'author';
   return (discovery.collections || []).some(item => item.href === href) ? 'collection' : '';
 }
 
@@ -113,7 +114,7 @@ function useHubDesign(html, href, discovery) {
 
   // The page's own breadcrumb, if it has one, moves into the band.
   let crumbs = '';
-  main = main.replace(/^\s*<nav class="book-breadcrumb"[\s\S]*?<\/nav>\s*/, whole => { crumbs = whole.trim(); return ''; });
+  main = main.replace(/^\s*<nav class="book-breadcrumb[^"]*"[\s\S]*?<\/nav>\s*/, whole => { crumbs = whole.trim(); return ''; });
 
   const intro = main.match(/<(section|header)\b[^>]*\bclass="(?:page-intro|catalog-hero|editorial-intro)\b[^"]*"[^>]*>[\s\S]*?<\/\1>/);
   if (!intro) return html;
@@ -130,16 +131,17 @@ function useHubDesign(html, href, discovery) {
   }
 
   const collection = COLLECTIONS.find(([route]) => route === href);
-  const entryCover = kind === 'hardbacks' ? 'hub-book-cover' : 'collection-entry-cover';
+  const entryCover = kind === 'hardbacks' || kind === 'author' ? 'hub-book-cover' : 'collection-entry-cover';
   const firstEntry = (main.match(new RegExp('<a class="' + entryCover + '" href="([^"]+)"')) || [])[1] || '';
-  const chosen = collection ? collection[2] : kind === 'collection' ? slugOf(firstEntry) : '';
+  // A writer's page takes the colour of the first of their books.
+  const chosen = collection ? collection[2] : (kind === 'collection' || kind === 'author') ? slugOf(firstEntry) : '';
   const ground = chosen ? swatch(chosen) : '';
 
   let number = '';
   if (kind === 'collection') {
     const books = (main.match(/<article class="[^"]*\bcollection-entry\b/g) || []).length;
     if (books) number = count(books, 'book', 'books');
-  } else if (kind === 'hardbacks') {
+  } else if (kind === 'hardbacks' || kind === 'author') {
     number = count((main.match(/<article class="hub-book\b/g) || []).length, 'book', 'books');
   } else if (kind === 'study') {
     number = count((main.match(/<a class="study-card\b/g) || []).length, 'edition', 'editions');
@@ -149,7 +151,9 @@ function useHubDesign(html, href, discovery) {
     number = count((main.match(/<article class="author-directory-card\b/g) || []).length, 'writer', 'writers');
   }
 
-  const covers = (kind === 'collection' || kind === 'hardbacks') ? bandCovers(main, chosen, entryCover) : '';
+  const covers = kind === 'author'
+    ? bandCovers(main, chosen, entryCover, 1, 3)
+    : (kind === 'collection' || kind === 'hardbacks') ? bandCovers(main, chosen, entryCover) : '';
   const tag = intro[1];
   const introClass = (intro[0].match(/class="([^"]*)"/) || [])[1] || '';
   let band = '<' + tag + ' class="' + introClass + ' al-hub-head' + (covers ? ' has-covers' : '') + '"' + ground + '>' +
