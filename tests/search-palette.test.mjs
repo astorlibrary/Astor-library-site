@@ -110,15 +110,15 @@ test('generated pages version search styles and script together to bypass stale 
   }
 });
 
-test('on a phone, search is one tap from any page: a button beside Dark mode opens the same search', () => {
+test('on a phone, search is one tap from any page: a button beside Menu opens the same search', () => {
   const root = new URL('../', import.meta.url);
   for (const page of ['index.html', 'books/macbeth/index.html', 'guides/macbeth/quotations/index.html', 'play/index.html']) {
     const html = fs.readFileSync(new URL('dist/' + page, root), 'utf8');
-    const identity = html.match(/<div class="astor-header-identity">[\s\S]*?<\/div>/)[0];
+    const bar = html.match(/<div class="al-masthead-inner">[\s\S]*?<nav /)[0];
     // A link to the Search page when scripts do not run; the search box when they do.
-    assert.match(identity, /<a class="astor-search-compact" href="\/explore\/" data-astor-palette aria-label="Search">/, page);
-    assert.ok(identity.indexOf('astor-search-compact') < identity.indexOf('astor-theme-toggle-compact'), page);
+    assert.match(bar, /<a class="al-masthead-search" href="\/explore\/" data-astor-palette>/, page);
+    assert.ok(bar.indexOf('al-masthead-search') < bar.indexOf('data-masthead-toggle'), page);
   }
   const css = fs.readFileSync(new URL('assets/navigation.css', root), 'utf8');
-  assert.match(css, /@media \(max-width: 1040px\)[\s\S]*?\.astor-search-compact[,\s][^}]*\{[^}]*display: inline-flex;/);
+  assert.match(css, /@media \(max-width: 1120px\)[\s\S]*?\.al-masthead-toggle \{[^}]*display: inline-flex;/);
 });

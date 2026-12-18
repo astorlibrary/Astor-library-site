@@ -1,5 +1,5 @@
 // Which seasonal hero the homepage shows on a given day, and which one-line
-// notes go with it. The windows live in home-calendar.json.
+// notes go with it. The windows live in the features of homepage.json.
 //
 // rebuild-seasons.js calls this to choose the hero built into index.html,
 // and inlines the same function into the homepage so a reader's browser
@@ -7,7 +7,8 @@
 // before any other script on the page, so it stays plain ES5.
 //
 // A window is one of
-//   { "from": "MM-DD", "to": "MM-DD" }      fixed dates, may run over New Year
+//   { "from": "MM-DD", "to": "MM-DD" }      fixed dates every year, may run over New Year
+//   { "from": "YYYY-MM-DD", "to": "YYYY-MM-DD" }  one occasion only; it lapses afterwards
 //   { "easter": 0, "span": [-7, 1] }        days relative to Easter Sunday
 //   { "nth": [month, weekday, n] }          e.g. [11, 4, 4], the fourth Thursday of November
 //   { "solar": "jun" }                      the solstice or equinox in mar, jun, sep or dec
@@ -54,7 +55,14 @@ function astorHomeCalendar(date, calendar) {
   // The window's dates in the year before and this year, so that a window
   // running over New Year still contains early January.
   function spans(window) {
-    var out = [], y, start, end, base, span;
+    var out = [], y, start, end, base, span, a, b;
+    if (window.from && window.from.length > 5) {
+      a = window.from.split('-');
+      b = (window.to || window.from).split('-');
+      start = new Date(+a[0], +a[1] - 1, +a[2]);
+      end = new Date(+b[0], +b[1] - 1, +b[2]);
+      return [[stamp(start), stamp(end), Math.round((end - start) / DAY) + 1]];
+    }
     for (y = year - 1; y <= year; y++) {
       if (window.from) {
         start = monthDay(y, window.from);

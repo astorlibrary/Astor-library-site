@@ -31,7 +31,14 @@ var moment = new Date((jde - 2440587.5) * DAY);
 return new Date(moment.getFullYear(), moment.getMonth(), moment.getDate());
 }
 function spans(window) {
-var out = [], y, start, end, base, span;
+var out = [], y, start, end, base, span, a, b;
+if (window.from && window.from.length > 5) {
+a = window.from.split('-');
+b = (window.to || window.from).split('-');
+start = new Date(+a[0], +a[1] - 1, +a[2]);
+end = new Date(+b[0], +b[1] - 1, +b[2]);
+return [[stamp(start), stamp(end), Math.round((end - start) / DAY) + 1]];
+}
 for (y = year - 1; y <= year; y++) {
 if (window.from) {
 start = monthDay(y, window.from);

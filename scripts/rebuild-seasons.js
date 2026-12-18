@@ -34,7 +34,7 @@ const footer = '<footer class="site-footer"></footer></body></html>';
 const headingOf = s => s.heading || s.title;
 
 // Which collection is in season on a date: the same windows and the same
-// rule for overlaps as the homepage (home-calendar.json), counting only the
+// rule for overlaps as the homepage (the features in homepage.json), counting only the
 // windows that belong to a collection. Between two windows (the last days of
 // December, after Christmas and before the winter collection begins) the
 // collection whose window ended most recently is still the one in season.
@@ -124,7 +124,7 @@ for (const s of seasons) {
 // follow in the order of the year from it. The page is built for the build
 // date, and a small script puts the reader's own season first when the date
 // has moved on since.
-const calendar = JSON.parse(fs.readFileSync(path.join(__dirname, 'home-calendar.json'), 'utf8'));
+const { calendar } = require('./homepage-data');
 const { astorHomeCalendar } = require('./home-calendar-rules');
 const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_DATE + 'T12:00:00') : new Date();
 {
@@ -195,7 +195,7 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
   fs.writeFileSync('picture-credits/index.html', page);
 }
 
-// The homepage hero follows the calendar in home-calendar.json: a season's
+// The homepage hero follows the features in homepage.json: a season's
 // own collection for most of the year, with features for the occasions in
 // between (Easter, Shakespeare's birthday, Remembrance Day and the rest).
 // Every hero is built here. The one for the build date goes into index.html,
@@ -213,9 +213,10 @@ function cover(b, extra = '') {
   const srcset = src.startsWith('/assets/book-thumbs/') && fs.existsSync(small.slice(1)) ? ' srcset="' + e(small) + ' 360w, ' + e(src) + ' 720w" sizes="240px"' : '';
   return '<img' + srcset + ' src="' + e(src) + '" alt="' + e(b.imageAlt) + '" width="240" height="360" loading="lazy"' + extra + '>';
 }
-// The title as the calendar gives it, without the old emphasis markers.
+// The title as the calendar gives it, without the old emphasis markers, and
+// with the house named in full: "Christmas at Astor Library".
 function headline(text) {
-  return e(text.replace(/\*/g, '').replace(/ at Astor$/, ''));
+  return e(text.replace(/\*/g, '').replace(/ at Astor$/, ' at Astor Library'));
 }
 // "Explore the Shakespeare collection" becomes "The Shakespeare collection":
 // a link is named for where it goes.
@@ -228,42 +229,47 @@ function heroData(theme) {
     const s = seasons.find(x => x.slug === theme.season);
     if (!s || !s.home) throw new Error('Calendar theme ' + theme.slug + ' needs a season with a home block');
     return {
-      visual: s.theme, collection: s.slug, headline: shortName(s),
-      deck: s.deck, period: datesOf(s), openAllYear: true,
-      cta: { href: hrefFor(s), text: headingOf(s) },
-      shelf: s.home.shelf, label: s.title, varied: s.home.varied !== false
+      collection: s.slug, headline: shortName(s) + ' at Astor', kicker: 'The Seasonal Library',
+      deck: s.deck, period: datesOf(s),
+      cta: { href: hrefFor(s), text: 'The ' + shortName(s) + ' collection' },
+      shelf: s.home.shelf, shelfTitle: s.home.shelfTitle, label: s.title, varied: s.home.varied !== false
     };
   }
   const f = theme.feature;
   if (!f) throw new Error('Calendar theme ' + theme.slug + ' has neither a season nor a feature');
   const target = f.cta && seasons.find(x => hrefFor(x) === f.cta.href);
-  return { ...f, cta: f.cta && { href: f.cta.href, text: target ? headingOf(target) : linkText(f.cta.text) }, openAllYear: false, label: f.headline.replace(/\*/g, ''), varied: f.varied !== false };
+  return {
+    ...f, cta: f.cta && { href: f.cta.href, text: target ? 'The ' + shortName(target) + ' collection' : linkText(f.cta.text) },
+    label: f.headline.replace(/\*/g, ''), varied: f.varied !== false
+  };
 }
-// A season's band prints the picture kept for the homepage (never the one
-// that heads the collection's own page) beside the copy, with six books under
-// the copy; the occasions in between (Easter, Shakespeare's birthday and the
-// rest) are set as type alone, with the six books where a season prints its
-// picture.
+// The feature that opens the homepage. A season prints the picture kept for
+// the homepage (never the one that heads the collection's own page) at full
+// height beside the copy, with its six books in a band beneath; an occasion
+// between seasons (Easter, Shakespeare's birthday and the rest) has no
+// picture of its own, so its six covers stand beside the copy instead.
 function homeHero(theme) {
   const h = heroData(theme);
   if (h.shelf.length !== 6) throw new Error('Calendar theme ' + theme.slug + ' needs a shelf of six');
   const d = h.collection ? design.collections[h.collection] : null;
-  const lead = d ? design.picture(d.home) : null;
-  const shelf = h.shelf.map(item => '<a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<strong>' + item.title + '</strong>' + (item.label ? '<small>' + e(item.label) + '</small>' : '') + '</a>').join('');
-  const links = [];
-  if (h.cta) links.push('<a href="' + e(h.cta.href) + '">' + e(h.cta.text) + '</a>');
-  links.push('<a href="/seasons/">The Seasonal Library</a>');
-  const kind = lead ? 'home-season-' + design.orientation(lead) : 'home-season-occasion';
-  return '<section class="home-season theme-' + e(h.visual) + ' season-ground-' + (d ? d.ground : 'paper') + ' ' + kind + '" data-home-theme="' + e(theme.slug) + '"' + (h.varied ? '' : ' data-home-single-collection') + ' aria-labelledby="home-season-title">' +
-    '<div class="season-wrap"><div class="home-season-grid"><div class="home-season-copy">' +
-    '<p class="home-occasion" data-home-occasion hidden></p>' +
-    '<h2 class="home-season-title" id="home-season-title">' + headline(h.headline) + '</h2>' +
-    '<p class="season-deck">' + e(h.deck) + '</p>' +
-    '<p class="season-period">' + e(h.period) + (h.openAllYear ? '. Open all year' : '') + '</p>' +
-    '<p class="season-hero-actions">' + links.join('') + '</p>' +
-    '</div>' + (lead ? design.plate(d.home, { sizes: '(min-width: 1000px) 50vw, 100vw', className: 'home-season-plate' }) : '') +
-    '<nav class="season-shelf" aria-label="' + e(h.label) + ': six books"><div class="season-shelf-books">' + shelf + '</div></nav>' +
-    '</div></div></section>';
+  const p = d ? design.picture(d.home) : h.image ? design.picture(h.image) : null;
+  const books = '<ul class="al-feature-books">' + h.shelf.map(item => '<li><a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<strong>' + item.title + '</strong>' + (item.label ? '<small>' + e(item.label) + '</small>' : '') + '</a></li>').join('') + '</ul>';
+  const shelf = '<nav class="al-feature-shelf" aria-labelledby="home-season-shelf"><div class="al-feature-shelf-inner"><h3 id="home-season-shelf">' + e(h.shelfTitle || 'Six books') + '</h3>' + books + '</div></nav>';
+  const actions = '<p class="al-feature-actions">' + (h.cta ? '<a class="al-button" href="' + e(h.cta.href) + '">' + e(h.cta.text) + '</a>' : '') + '<a class="al-arrow" href="/seasons/">All ' + seasonCount + ' collections</a></p>';
+  const copy = '<div class="al-feature-copy">' +
+    '<p class="al-feature-kicker">' + e(h.kicker) + '</p>' +
+    '<h2 class="al-feature-title" id="home-season-title">' + headline(h.headline) + '</h2>' +
+    '<p class="al-feature-text">' + e(h.deck) + '</p>' +
+    '<p class="al-feature-when">' + e(h.period) + '</p>' +
+    '<p class="al-feature-occasion" data-home-occasion hidden></p>' +
+    actions + '</div>';
+  const picture = p ? '<figure class="al-feature-picture">' +
+    '<img src="' + e(p.large.path) + '" srcset="' + e(p.small.path) + ' ' + p.small.width + 'w, ' + e(p.large.path) + ' ' + p.large.width + 'w" sizes="(min-width: 1120px) 46vw, 100vw" width="' + p.large.width + '" height="' + p.large.height + '" alt="' + e(p.alt) + '" fetchpriority="high" decoding="async">' +
+    '<figcaption><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + e(p.artist) + ', ' + e(p.date) + '</figcaption></figure>' : '';
+  const shape = p ? ' is-' + design.orientation(p) : ' is-type';
+  return '<section class="al-feature al-theme-' + e(theme.slug) + shape + '" data-home-theme="' + e(theme.slug) + '"' + (h.varied ? '' : ' data-home-single-collection') + ' aria-labelledby="home-season-title">' +
+    '<div class="al-feature-grid">' + copy + (p ? picture : '<div class="al-feature-beside">' + shelf + '</div>') + '</div>' +
+    (p ? shelf : '') + '</section>';
 }
 
 const heroes = new Map(calendar.themes.map(theme => [theme.slug, homeHero(theme)]));
