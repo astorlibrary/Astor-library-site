@@ -24,6 +24,7 @@ const CORE = [
   '/assets/house.css',
   '/assets/theme.css',
   '/assets/library.css',
+  '/assets/library-app.css',
   '/assets/fonts/eb-garamond-latin.woff2',
   '/assets/fonts/source-serif-4-latin-opsz-normal.woff2',
   '/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2',

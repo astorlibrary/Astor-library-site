@@ -41,7 +41,8 @@ function versionOf(assetPath) {
 const VERSIONED_ASSETS = [
   '/assets/styles.css', '/assets/astor-study.css', '/assets/home.css', '/assets/seasons.css',
   '/assets/account.css', '/assets/site.js', '/assets/catalogue.js', '/assets/seasonal-theme.css',
-  '/assets/theme.css', '/assets/editorial.css', '/assets/house.css', '/assets/library.css'
+  '/assets/theme.css', '/assets/editorial.css', '/assets/house.css', '/assets/library.css',
+  '/assets/library-app.css'
 ];
 
 function versionAssets(html) {
@@ -1217,7 +1218,8 @@ function addStudyEditionPage(html, source) {
   const start = mainOpen.index + mainOpen[0].length;
   const end = html.lastIndexOf('</main>');
   const record = [...studyData.values()].find(book => book.studyHref === href || book.href === copy.book);
-  const guide = record ? '/guides/' + record.slug + '/' : '';
+  // Only a guide that exists is offered.
+  const guide = record && fs.existsSync(path.join(root, 'guides', record.slug, 'index.html')) ? '/guides/' + record.slug + '/' : '';
   // The list below names the contents, so the sentence that names them
   // again ("It contains the full text…") is left out of the introduction.
   const description = (copy.contents || []).length
@@ -1225,8 +1227,8 @@ function addStudyEditionPage(html, source) {
     : copy.description;
   const paragraphs = description
     .map(text => text.replace('Study Edition of ' + copy.title + ' ', 'Study Edition of <em>' + copy.title + '</em> '))
-    .map(text => '<p class="deck">' + text + '</p>').join('');
-  const contents = (copy.contents || []).length ? '<ul class="book-edition-list">' + copy.contents.map(item => '<li>' + escapeHtml(item) + '</li>').join('') + '</ul>' : '';
+    .map(text => '<p>' + text + '</p>').join('');
+  const contents = (copy.contents || []).length ? '<ul class="al-study-contents">' + copy.contents.map(item => '<li>' + escapeHtml(item) + '</li>').join('') + '</ul>' : '';
   // The edition's own record in book-formats.json, found by its buying link,
   // gives the same pages, date and ISBN its standard edition's page shows.
   const format = Object.values(bookFormats).flat().find(entry => entry && entry.url === copy.buy) || {};
@@ -1235,27 +1237,35 @@ function addStudyEditionPage(html, source) {
     format.published ? 'Published ' + format.published : '',
     format.isbn ? 'ISBN ' + format.isbn : ''
   ].filter(Boolean).map(text => '<span>' + escapeHtml(text) + '</span>').join('&nbsp;· ');
-  const buy = '<ul class="book-formats astor-buy-list"><li class="book-format astor-buy-item"><div class="book-format-text"><p class="book-format-name">Astor Study Edition</p>' +
+  const buy = '<ul class="al-work-formats astor-buy-list"><li class="book-format astor-buy-item"><div class="book-format-text"><p class="book-format-name">Astor Study Edition</p>' +
     (details ? '<p class="book-format-details">' + details + '</p>' : '') +
     '</div><p class="astor-buy-actions"><a class="book-format-buy astor-buy-button" href="' + escapeHtml(copy.buy) + '" rel="noopener">Buy on Amazon</a></p></li></ul>';
-  const links = [
-    copy.book ? '<a href="' + escapeHtml(copy.book) + '">The standard Astor edition</a>' : '',
-    guide ? '<a href="' + guide + '">The study guide</a>' : ''
+  const actions = [
+    guide ? '<a class="al-button" href="' + guide + '">The study guide</a>' : '',
+    copy.book ? '<a class="al-arrow" href="' + escapeHtml(copy.book) + '">The standard Astor edition</a>' : ''
   ].filter(Boolean).join('');
-  const main = '\n<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="/study/">Study Editions</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(copy.title) + '</span></nav>' +
-    '<section class="book-top page-intro study-edition-top"><div class="book-plate"><figure class="book-cover"><img src="' + escapeHtml(copy.cover) + '" alt="' + escapeHtml(copy.title) + ', Astor Study Edition cover" width="400" height="600"></figure></div><div class="book-top-text">' +
-    '<p class="book-author kicker">' + escapeHtml(copy.author) + '</p>' +
+  // The writer's name links to their page when the library has one.
+  const authorSlug = String(copy.author || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const author = authorSlug && fs.existsSync(path.join(root, 'authors', authorSlug, 'index.html'))
+    ? '<a href="/authors/' + authorSlug + '/">' + escapeHtml(copy.author) + '</a>'
+    : escapeHtml(copy.author);
+  const main = '\n<header class="al-work-hero has-cover al-study-hero"><div class="al-wrap al-work-hero-text">' +
+    '<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">Books</a><span aria-hidden="true">/</span><a href="/study/">Study Editions</a></nav>' +
+    '<div class="al-work-hero-grid"><div class="al-work-hero-title">' +
+    '<p class="al-work-author">' + author + '</p>' +
     '<h1>' + escapeHtml(copy.title) + '</h1>' +
-    '<p class="book-subtitle">Astor Study Edition</p>' +
-    paragraphs +
-    '<section class="book-edition study-edition-buy" id="buy" aria-labelledby="study-edition-title">' +
-    '<h2 class="book-contents-title" id="study-edition-title">In this edition</h2>' + contents + buy +
-    '</section>' +
-    (links ? '<p class="book-links study-edition-links">' + links + '</p>' : '') +
-    '</div></section>' +
-    '<nav class="book-end-nav" aria-label="End of page"><a href="/study/">All Study Editions</a>' + (copy.book ? '<a href="' + escapeHtml(copy.book) + '">' + escapeHtml(copy.title) + '</a>' : '') + '<a href="/guides/">Study guides</a></nav>\n';
+    '<p class="al-work-facts">Astor Study Edition</p>' +
+    '</div><figure class="book-cover al-work-hero-cover"><img src="' + escapeHtml(copy.cover) + '" alt="' + escapeHtml(copy.title) + ', Astor Study Edition cover" width="400" height="600"></figure></div></div></header>' +
+    '<section class="al-section al-work-intro" id="introduction" aria-labelledby="introduction-title"><div class="al-wrap al-work-intro-grid is-single"><div class="al-work-intro-text">' +
+    '<h2 id="introduction-title">This edition</h2><div class="al-work-deck">' + paragraphs + '</div>' +
+    (actions ? '<p class="al-work-actions">' + actions + '</p>' : '') +
+    '</div></div></section>' +
+    '<section class="al-section is-tint al-work-edition" id="buy" aria-labelledby="buy-title"><div class="al-wrap"><div class="al-work-edition-grid"><div class="al-work-edition-text">' +
+    '<h2 id="buy-title">Contents</h2>' + (contents ? '<div class="al-work-edition-note">' + contents + '</div>' : '') +
+    '</div>' + buy + '</div></div></section>' +
+    '<footer class="al-wrap al-work-foot"><nav class="book-end-nav" aria-label="End of page"><a href="/study/">All Study Editions</a>' + (copy.book ? '<a href="' + escapeHtml(copy.book) + '">' + escapeHtml(copy.title) + '</a>' : '') + '<a href="/guides/">Study guides</a></nav></footer>\n';
   html = html.slice(0, start) + main + html.slice(end);
-  html = html.replace(/<main\b([^>]*)>/, (whole, attributes) => /class="/.test(attributes) ? '<main' + attributes.replace(/class="([^"]*)"/, 'class="$1 book-page study-edition-page"') + '>' : '<main' + attributes + ' class="page-wrap book-page study-edition-page">');
+  html = html.replace(/<main\b([^>]*)>/, (whole, attributes) => '<main' + attributes.replace(/\sclass="[^"]*"/, '').replace(/\sdata-design="[^"]*"/, '') + ' class="book-page al-work al-study-edition" data-design="library">');
   return html.replace(/<style>[\s\S]*?<\/style>/g, '');
 }
 
@@ -1906,9 +1916,32 @@ function prepareHtml(html, source) {
   html = curlApostrophes(html);
   html = italiciseProseTitles(html, source);
   html = useLibraryDesign(html);
+  html = useAppType(html, pageHref(source));
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
   return versionAssets(html);
+}
+
+// The working pages (Revise, Explore, Today, My Library) keep the older
+// stylesheets their quizzes, timeline, map and search are laid out with, and
+// take the current type from library-app.css, loaded after the house rules and
+// before the dark palette. Their <main> is marked al-app.
+// The account pages, About, Privacy, Picture credits and the pages for a
+// missing or retired address are treated the same way; on the last four
+// (al-app-prose) the running text stays in the serif.
+const APP_PAGES = /^\/(?:play|explore|today|my-library|account|offline)\//;
+const PROSE_PAGES = /^\/(?:about|privacy|picture-credits|gone)\/$|^\/404\.html$/;
+function useAppType(html, href) {
+  const prose = PROSE_PAGES.test(href);
+  if (!prose && !APP_PAGES.test(href)) return html;
+  const open = html.match(/<main\b[^>]*>/);
+  if (!open || /data-design=/.test(open[0]) || !/assets\/theme\.css/.test(html)) return html;
+  const classes = prose ? 'al-app al-app-prose' : 'al-app';
+  const newOpen = /\bclass="/.test(open[0])
+    ? open[0].replace(/\bclass="([^"]*)"/, (whole, value) => 'class="' + value + ' ' + classes + '"')
+    : open[0].replace(/>$/, ' class="' + classes + '">');
+  html = html.replace(open[0], newOpen);
+  return html.replace(/<link rel="stylesheet" href="(?:\/|(?:\.\.\/)+)assets\/theme\.css/, match => '<link rel="stylesheet" href="/assets/library-app.css">' + match);
 }
 
 // A page built in the current design (<main data-design="library">) loads

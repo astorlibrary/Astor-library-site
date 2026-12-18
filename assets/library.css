@@ -6583,6 +6583,54 @@ main.al-hub-passages .passage-card p {
   }
 }
 
+/* --- A Study Edition ---------------------------------------------------------------------
+   The printed study book: its cover on the study navy, what it is for, what
+   it contains and where to buy it, with its guide and its standard edition. */
+
+.al-study-hero.has-cover {
+  --hero-ground: var(--al-navy);
+}
+
+.al-study-edition .al-work-intro-text {
+  max-width: 50em;
+}
+
+.al-study-contents {
+  margin: 0;
+  padding: 0 !important;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.al-study-contents li {
+  padding-left: 22px;
+  position: relative;
+  color: var(--al-ink);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.al-study-contents li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  border-radius: 50%;
+  background: var(--al-accent);
+}
+
+.al-study-edition .al-work-formats {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 620px;
+}
+
+.al-study-edition .al-work-foot {
+  padding-top: 56px;
+}
+
 /* --- A writer's page --------------------------------------------------------------------
    The browsing band in the colour of the writer's first book, then the dates,
    the life, how they write, the books, how to read them, the close readings
