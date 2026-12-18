@@ -541,6 +541,25 @@ function restructureBookPage(html, ctx) {
     : authorHtml;
   const detailsHtml = (kept.join('').match(/<dl class="book-details">[\s\S]*?<\/dl>/) || [''])[0];
   const buyRows = formatRows(formats, coverSrc, editionList, titleText, detailsHtml);
+  // A work with its own page in the current design (work-page.js) is
+  // assembled there from the same material.
+  if (ctx.workPage) {
+    const { workPage } = require('./work-page');
+    const keptHtml = kept.map(section => section.replace(/<p class="year">([^<]*)<\/p>/g, (whole, text) => (/\d/.test(text) ? whole : '')));
+    const page = workPage({
+      book, titleHtml, titleText, authorHtml: author, decks, editionHtml, buyRows, otherEdition, coverSrc,
+      kept: keptHtml, sourcesHtml, passages, seasons, record: ctx.record, guideSlug, collectionHref,
+      related: ctx.related || [], proNote, cards: ctx.cards || {},
+      plate: plateAttributes(String(ctx.href || book.href || '').split('/')[2] || '')
+    });
+    let out = html.slice(0, innerStart) + '\n' + page + '\n' + html.slice(innerEnd);
+    out = out.replace(/<main\b([^>]*)>/, (whole, attributes) => {
+      const cleaned = attributes.replace(/\sclass="[^"]*"/, '').replace(/\sdata-design="[^"]*"/, '');
+      return '<main' + cleaned + ' class="book-page al-work" data-design="library"' + (guideSlug ? ' data-guide="' + escapeHtml(guideSlug) + '"' : '') + '>';
+    });
+    return out.replace(/<style>[\s\S]*?<\/style>/g, '');
+  }
+
   // The plate and the entry face each other; the editions and the links to
   // buy them close the entry, as the prices close one in a printed catalogue.
   const slugOf = String(ctx.href || book.href || '').split('/')[2] || '';

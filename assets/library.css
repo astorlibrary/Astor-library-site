@@ -1,0 +1,6891 @@
+/* Astor Library: pages in the current design.
+
+   A page built in this design marks its <main data-design="library">; the
+   build then loads navigation.css (type, colour, masthead, footer) and this
+   file, and none of the older page stylesheets. Everything a page in this
+   design shows is styled here.
+
+   One serif for reading (Source Serif 4), one sans for structure (Schibsted
+   Grotesk). Headings are large and bold, in sentence case; labels are set at
+   the size of the text around them. Colour comes from the house blue, the
+   navy and warm grey bands, the collections' own colours and the pictures. */
+
+:root {
+  --theme-aware: 1;
+  /* Parts shared with the older pages (the character maps, the quotation
+     tools) read these; here they follow the current palette, light or dark. */
+  --text: var(--al-ink);
+  --text-soft: var(--al-ink-2);
+  --text-muted: var(--al-ink-3);
+}
+
+body {
+  margin: 0;
+  background: var(--al-page);
+  color: var(--al-ink);
+  font: 400 19px/1.6 var(--al-serif);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+main[data-design="library"] {
+  display: block;
+}
+
+main[data-design="library"] :is(h1, h2, h3, h4) {
+  margin: 0;
+  font-family: var(--al-sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+main[data-design="library"] p {
+  margin: 0;
+}
+
+main[data-design="library"] a {
+  color: var(--al-accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+main[data-design="library"] a:hover {
+  text-decoration-thickness: 2px;
+}
+
+main[data-design="library"] :focus-visible {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+main[data-design="library"] cite,
+main[data-design="library"] i,
+main[data-design="library"] em {
+  font-style: italic;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--al-accent) 22%, transparent);
+}
+
+/* --- Layout ------------------------------------------------------------------- */
+
+.al-wrap {
+  max-width: calc(var(--al-wide) + 48px);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.al-measure {
+  max-width: 38em;
+}
+
+.al-section {
+  padding: 88px 0;
+}
+
+.al-section.is-tint {
+  background: var(--al-tint);
+}
+
+.al-section.is-navy {
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+.al-section.is-navy a {
+  color: var(--al-on-dark);
+}
+
+.al-section-head {
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 32px;
+}
+
+.al-section-head h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-section-head p {
+  max-width: 34em;
+  margin-top: 12px;
+  color: var(--al-ink-2);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* --- Links and buttons ------------------------------------------------------------ */
+
+.al-button {
+  min-height: 52px;
+  padding: 13px 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink) !important;
+  font: 700 18px/1.2 var(--al-sans);
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.al-button:hover {
+  border-color: var(--al-accent-deep);
+  background: var(--al-accent-deep);
+}
+
+.al-button.is-quiet {
+  background: transparent;
+  color: var(--al-accent) !important;
+}
+
+.al-button.is-quiet:hover {
+  background: var(--al-accent-tint);
+}
+
+.al-arrow {
+  font: 700 18px/1.3 var(--al-sans);
+  text-decoration: none !important;
+}
+
+.al-arrow::after {
+  content: "\2009→";
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.al-arrow:hover::after {
+  transform: translateX(3px);
+}
+
+.al-arrow:hover {
+  text-decoration: underline !important;
+}
+
+.al-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
+/* --- The principal feature ----------------------------------------------------------
+
+   The homepage opens on one feature at a time: a season of the Seasonal
+   Library, an occasion, a new edition. The feature takes its colours from
+   its collection (.al-theme-*), its picture fills the right of the band,
+   and its books stand under it. */
+
+.al-feature {
+  --x-bg: var(--al-navy);
+  --x-ink: #ffffff;
+  --x-soft: #d6dae6;
+  --x-accent: #ffffff;
+  --x-line: rgba(255, 255, 255, 0.24);
+  position: relative;
+  background: var(--x-bg);
+  color: var(--x-ink);
+}
+
+.al-feature-grid {
+  min-height: min(720px, 82vh);
+  padding: 0 0 0 max(24px, calc((100vw - var(--al-wide)) / 2));
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  align-items: stretch;
+}
+
+.al-feature-copy {
+  padding: 80px 64px 64px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.al-feature-kicker {
+  margin-bottom: 20px !important;
+  color: var(--x-soft);
+  font: 600 18px/1.3 var(--al-sans);
+}
+
+.al-feature-kicker a {
+  color: inherit !important;
+  text-decoration: none;
+}
+
+.al-feature-kicker a:hover {
+  text-decoration: underline;
+}
+
+.al-feature-title {
+  color: var(--x-ink);
+  font-size: clamp(44px, 5.6vw, 80px) !important;
+  line-height: 1.02;
+  letter-spacing: -0.02em !important;
+}
+
+.al-feature-text {
+  max-width: 30em;
+  margin-top: 24px !important;
+  color: var(--x-ink);
+  font-size: clamp(20px, 1.7vw, 23px);
+  line-height: 1.5;
+}
+
+.al-feature-when {
+  margin-top: 18px !important;
+  color: var(--x-soft);
+  font: 600 18px/1.4 var(--al-sans);
+}
+
+.al-feature.is-switching {
+  visibility: hidden;
+}
+
+.al-feature-occasion {
+  max-width: 34em;
+  margin-top: 20px !important;
+  color: var(--x-soft);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.al-feature-occasion span {
+  display: block;
+}
+
+.al-feature-occasion a {
+  color: var(--x-ink) !important;
+}
+
+.al-feature-actions {
+  margin-top: 36px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.al-feature .al-button {
+  border-color: var(--x-ink);
+  background: var(--x-ink);
+  color: var(--x-bg) !important;
+}
+
+.al-feature .al-button:hover {
+  border-color: var(--x-accent);
+  background: var(--x-accent);
+}
+
+.al-feature .al-arrow {
+  color: var(--x-ink);
+}
+
+.al-feature-picture {
+  position: relative;
+  margin: 0;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-feature-picture img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.al-feature-picture figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  max-width: 100%;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.66);
+  color: #f2f2f2;
+  font: 400 14px/1.4 var(--al-sans);
+}
+
+.al-feature-picture figcaption cite {
+  font-style: italic;
+}
+
+/* The six books under a feature. */
+.al-feature-shelf {
+  background: color-mix(in srgb, var(--x-bg) 82%, #000);
+}
+
+.al-feature-shelf-inner {
+  max-width: calc(var(--al-wide) + 48px);
+  margin: 0 auto;
+  padding: 40px 24px 56px;
+}
+
+.al-feature-shelf h3 {
+  margin-bottom: 24px !important;
+  color: var(--x-ink);
+  font-size: 22px;
+}
+
+.al-feature-books {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.al-feature-books a {
+  display: block;
+  color: var(--x-ink) !important;
+  text-decoration: none;
+}
+
+.al-feature-books img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+  transition: transform 0.2s ease;
+}
+
+.al-feature-books a:hover img {
+  transform: translateY(-4px);
+}
+
+.al-feature-books strong {
+  margin-top: 14px;
+  display: block;
+  font: 700 17px/1.3 var(--al-sans);
+}
+
+.al-feature-books small {
+  margin-top: 4px;
+  display: block;
+  color: var(--x-soft);
+  font: 400 16px/1.4 var(--al-serif);
+}
+
+.al-feature-books a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* An occasion without a picture is set as type across the band. */
+.al-feature.is-type .al-feature-grid {
+  min-height: 0;
+  padding-right: max(24px, calc((100vw - var(--al-wide)) / 2));
+}
+
+.al-feature.is-type .al-feature-copy {
+  padding: 96px 0 72px;
+}
+
+.al-feature.is-type .al-feature-title {
+  font-size: clamp(48px, 6vw, 88px) !important;
+}
+
+/* A landscape picture is shown whole, at its own shape, rather than cut to
+   the height of the band. */
+.al-feature.is-landscape .al-feature-grid {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  min-height: 0;
+  padding-right: max(24px, calc((100vw - var(--al-wide)) / 2));
+}
+
+.al-feature.is-landscape .al-feature-picture {
+  min-height: 0;
+  padding: 72px 0;
+  justify-content: center;
+}
+
+.al-feature.is-landscape .al-feature-picture img {
+  height: auto;
+  min-height: 0;
+  flex: none;
+  object-fit: contain;
+}
+
+.al-feature.is-landscape .al-feature-picture figcaption {
+  position: static;
+  padding: 12px 0 0;
+  background: none;
+  color: var(--x-soft);
+}
+
+/* An occasion without a picture: its six covers stand beside the copy. */
+.al-feature.is-type .al-feature-grid {
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 64px;
+}
+
+.al-feature-beside {
+  padding: 80px 0 64px;
+  display: flex;
+  align-items: center;
+}
+
+.al-feature-beside .al-feature-shelf {
+  width: 100%;
+  border: 0;
+}
+
+.al-feature-beside .al-feature-shelf-inner {
+  padding: 0;
+}
+
+.al-feature-beside .al-feature-books {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 28px;
+}
+
+/* The collections' colours, from their own pages. */
+.al-theme-christmas { --x-bg: #14301f; --x-ink: #fbf6ea; --x-soft: #cfd8c9; --x-accent: #f0c55e; --x-line: rgba(251, 246, 234, 0.2); }
+.al-theme-winter { --x-bg: #1d3547; --x-ink: #f4f7f9; --x-soft: #c6d3dc; --x-accent: #a9d1ef; --x-line: rgba(244, 247, 249, 0.2); }
+.al-theme-new-year { --x-bg: #111a33; --x-ink: #f6f3ea; --x-soft: #c9cbd6; --x-accent: #e9c46a; --x-line: rgba(246, 243, 234, 0.2); }
+.al-theme-valentines-day { --x-bg: #6e1d33; --x-ink: #fff5f3; --x-soft: #f0cdd2; --x-accent: #ffd0d8; --x-line: rgba(255, 245, 243, 0.24); }
+.al-theme-spring { --x-bg: #2d4a23; --x-ink: #f7f9ef; --x-soft: #d3dfc6; --x-accent: #d9ec9c; --x-line: rgba(247, 249, 239, 0.22); }
+.al-theme-summer { --x-bg: #0f4c56; --x-ink: #f4fbfb; --x-soft: #c4e0e2; --x-accent: #ffd98a; --x-line: rgba(244, 251, 251, 0.22); }
+.al-theme-autumn { --x-bg: #5a2a12; --x-ink: #fbf3e8; --x-soft: #e8cdb6; --x-accent: #f2b66d; --x-line: rgba(251, 243, 232, 0.22); }
+.al-theme-halloween { --x-bg: #15161c; --x-ink: #f1ece2; --x-soft: #c3bdb0; --x-accent: #f0a646; --x-line: rgba(241, 236, 226, 0.2); }
+.al-theme-bonfire-night { --x-bg: #1a120c; --x-ink: #f6ebd9; --x-soft: #d3c3a9; --x-accent: #f58a45; --x-line: rgba(246, 235, 217, 0.2); }
+.al-theme-remembrance { --x-bg: #2a2522; --x-ink: #f3efe9; --x-soft: #cfc7bd; --x-accent: #e0574a; --x-line: rgba(243, 239, 233, 0.2); }
+.al-theme-fourth-of-july { --x-bg: #14213f; --x-ink: #f5f2ea; --x-soft: #c8cbd8; --x-accent: #f07c6a; --x-line: rgba(245, 242, 234, 0.2); }
+.al-theme-easter { --x-bg: #4b3a6b; --x-ink: #faf7ff; --x-soft: #ddd3ee; --x-accent: #f6d77d; --x-line: rgba(250, 247, 255, 0.22); }
+.al-theme-shakespeare { --x-bg: #1b1b1f; --x-ink: #f5f2ec; --x-soft: #cbc6bd; --x-accent: #e8c26b; --x-line: rgba(245, 242, 236, 0.2); }
+.al-theme-world-book-day { --x-bg: #1f3a8a; --x-ink: #ffffff; --x-soft: #d3dcf6; --x-accent: #ffd166; --x-line: rgba(255, 255, 255, 0.24); }
+.al-theme-world-poetry-day { --x-bg: #2c2350; --x-ink: #faf8ff; --x-soft: #d8d2ec; --x-accent: #f1c27d; --x-line: rgba(250, 248, 255, 0.22); }
+.al-theme-thanksgiving { --x-bg: #5b3416; --x-ink: #fbf3e6; --x-soft: #e6cfb5; --x-accent: #f0b35c; --x-line: rgba(251, 243, 230, 0.22); }
+
+/* --- Recently published ----------------------------------------------------------- */
+
+.al-recent-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 40px 32px;
+}
+
+.al-recent-list a {
+  display: block;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-recent-cover {
+  margin-bottom: 18px;
+  display: block;
+}
+
+.al-recent-cover img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 14px 30px rgba(14, 26, 60, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.al-recent-list a:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 36px rgba(14, 26, 60, 0.24);
+}
+
+.al-recent-list strong {
+  display: block;
+  font: 700 19px/1.25 var(--al-sans);
+}
+
+.al-recent-list a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.al-recent-list .al-recent-author {
+  margin-top: 4px;
+  display: block;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.al-recent-list .al-recent-date {
+  margin-top: 8px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+/* --- The close reading of the week ------------------------------------------------- */
+
+.al-reading {
+  background: var(--al-tint);
+}
+
+.al-reading-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 4fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.al-reading-kicker {
+  margin-bottom: 16px !important;
+  color: var(--al-ink-3);
+  font: 600 17px/1.3 var(--al-sans);
+}
+
+.al-reading-head h2 {
+  font-size: clamp(34px, 3.4vw, 48px);
+  line-height: 1.05;
+}
+
+.al-reading-head h2 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+.al-reading-head h2 a:hover {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.al-reading-where {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font: 600 17px/1.4 var(--al-sans);
+}
+
+.al-reading-deck {
+  margin-top: 18px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.al-reading-text {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(22px, 2vw, 27px);
+  line-height: 1.55;
+}
+
+.al-reading-text.is-verse {
+  font-size: clamp(21px, 1.8vw, 25px);
+}
+
+.al-reading-text mark {
+  background: transparent;
+  color: inherit;
+  box-shadow: inset 0 -0.38em 0 color-mix(in srgb, var(--al-accent) 18%, transparent);
+}
+
+.al-reading-text sup {
+  margin-left: 2px;
+  color: var(--al-accent);
+  font: 700 0.55em/1 var(--al-sans);
+}
+
+.al-reading-notes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 24px;
+}
+
+.al-reading-notes li {
+  padding-left: 40px;
+  position: relative;
+}
+
+.al-reading-notes .al-reading-number {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+  font: 700 14px/1 var(--al-sans);
+}
+
+.al-reading-notes h3 {
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.al-reading-notes p {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-reading-on {
+  margin-top: 48px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 40px;
+}
+
+.al-reading-book {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.al-reading-book {
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-reading-book strong {
+  display: block;
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-reading-book span span {
+  display: block;
+  color: var(--al-ink-2);
+  font-size: 16px;
+}
+
+.al-reading-book:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.al-reading-book img {
+  width: 56px;
+  height: auto;
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 6px 14px rgba(14, 26, 60, 0.18);
+}
+
+.al-reading-routes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  font: 700 17px/1.3 var(--al-sans);
+}
+
+/* --- Study ------------------------------------------------------------------------- */
+
+.al-study {
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+.al-study-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.al-study h2 {
+  color: #ffffff;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.02;
+}
+
+.al-study-lead {
+  margin-top: 20px !important;
+  color: var(--al-on-dark-2);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.al-study-actions {
+  margin-top: 32px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  align-items: center;
+}
+
+.al-study .al-button {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy) !important;
+}
+
+.al-study .al-button:hover {
+  border-color: #dfe5ff;
+  background: #dfe5ff;
+}
+
+.al-study .al-arrow {
+  color: #ffffff !important;
+}
+
+.al-study-guides {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 40px;
+}
+
+.al-study-guides a {
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+.al-study-guides img {
+  width: 48px;
+  flex: none;
+  border-radius: 2px;
+}
+
+.al-study-guides strong {
+  display: block;
+  font: 700 20px/1.25 var(--al-sans);
+}
+
+.al-study-guides span span {
+  margin-top: 2px;
+  display: block;
+  color: var(--al-on-dark-2);
+  font-size: 16px;
+}
+
+.al-study-guides a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* --- The catalogue --------------------------------------------------------------- */
+
+.al-browse-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.al-browse h2 {
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.02;
+}
+
+.al-browse-lead {
+  margin-top: 20px !important;
+  color: var(--al-ink-2);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.al-browse-lead strong {
+  color: var(--al-ink);
+  font-weight: 600;
+}
+
+.al-browse-actions {
+  margin-top: 32px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  align-items: center;
+}
+
+.al-browse-index {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.al-browse-index a {
+  min-height: 148px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  border-radius: var(--al-radius);
+  background: var(--swatch);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  transition: transform 0.2s ease;
+}
+
+.al-browse-index .is-light a {
+  color: #16171a !important;
+  box-shadow: inset 0 0 0 1px rgba(22, 23, 26, 0.12);
+}
+
+.al-browse-index strong {
+  display: block;
+  font: 700 22px/1.15 var(--al-sans);
+  letter-spacing: -0.01em;
+}
+
+.al-browse-index span {
+  display: block;
+  font: 500 16px/1.3 var(--al-sans);
+  opacity: 0.85;
+}
+
+.al-browse-index a:hover {
+  transform: translateY(-3px);
+}
+
+.al-browse-index a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+/* --- A recommendation ----------------------------------------------------------- */
+
+.al-pick {
+  background: var(--al-accent-tint);
+}
+
+.al-pick-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.al-pick h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-pick-copy p {
+  margin-top: 16px !important;
+  color: var(--al-ink-2);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.al-pick-books {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.al-pick-books a {
+  display: block;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-pick-books img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 14px 30px rgba(14, 26, 60, 0.18);
+}
+
+.al-pick-books strong {
+  margin-top: 14px;
+  display: block;
+  font: 700 18px/1.25 var(--al-sans);
+}
+
+.al-pick-books span {
+  margin-top: 2px;
+  display: block;
+  color: var(--al-ink-2);
+  font-size: 16px;
+}
+
+/* --- Narrower screens -------------------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .al-recent-list,
+  .al-feature-books {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .al-reading-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .al-reading-head {
+    grid-column: 1 / -1;
+  }
+
+  .al-study-grid,
+  .al-browse-grid,
+  .al-pick-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .al-feature.is-landscape .al-feature-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .al-feature.is-type .al-feature-grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 860px) {
+  .al-feature-grid {
+    min-height: 0;
+    padding: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-feature-copy {
+    order: 2;
+    padding: 40px 20px 48px;
+  }
+
+  .al-feature-picture {
+    order: 1;
+  }
+
+
+  .al-feature.is-type .al-feature-copy {
+    padding: 64px 20px 8px;
+  }
+
+  .al-feature.is-type .al-feature-grid,
+  .al-feature.is-landscape .al-feature-grid {
+    padding: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .al-feature.is-landscape .al-feature-picture {
+    padding: 0;
+  }
+
+  .al-feature.is-landscape .al-feature-picture figcaption {
+    padding: 8px 20px 0;
+  }
+
+  .al-feature-beside {
+    padding: 32px 20px 56px;
+  }
+
+  /* On one column every picture is shown whole. */
+  .al-feature-picture img {
+    width: auto;
+    height: auto;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 78vh;
+    margin: 0 auto;
+    flex: none;
+    object-fit: contain;
+  }
+
+  .al-feature-picture figcaption {
+    position: static;
+    padding: 8px 20px 0;
+    background: none;
+    color: var(--x-soft);
+    text-align: center;
+  }
+
+  .al-section {
+    padding: 64px 0;
+  }
+
+  .al-wrap,
+  .al-feature-shelf-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .al-reading-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .al-browse-index {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-pick-books {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  body {
+    font-size: 18px;
+  }
+
+  .al-recent-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 20px;
+  }
+
+  .al-feature-books {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .al-feature-books strong {
+    font-size: 15px;
+  }
+
+  .al-feature-books small {
+    display: none;
+  }
+
+  .al-study-guides {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-browse-index {
+    gap: 8px;
+  }
+
+  .al-browse-index a {
+    min-height: 116px;
+    padding: 16px;
+  }
+
+  .al-browse-index strong {
+    font-size: 18px;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .al-feature-actions .al-button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  main[data-design="library"] *,
+  main[data-design="library"] *::before,
+  main[data-design="library"] *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media print {
+  .al-feature,
+  .al-study {
+    background: none;
+    color: #000;
+  }
+}
+
+/* --- A work's own page --------------------------------------------------------------
+
+   The book, its edition and its study guide together: the title over a
+   historical picture of the work, a bar of contents that stays at the top of
+   the screen, and the parts below it. */
+
+.al-work [id] {
+  scroll-margin-top: 76px;
+}
+
+.al-work-hero {
+  background: #0f1013;
+  color: #ffffff;
+}
+
+.al-work-hero-text {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.al-work-hero .book-breadcrumb {
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-work-hero .book-breadcrumb a {
+  color: #dfe2e8 !important;
+  text-decoration: none;
+}
+
+.al-work-hero .book-breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.al-work-author {
+  color: #dfe2e8;
+  font: 600 22px/1.3 var(--al-sans);
+}
+
+.al-work-author a {
+  color: inherit !important;
+  text-decoration: none;
+}
+
+.al-work-author a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"] .al-work-hero h1 {
+  margin-top: 8px;
+  color: #ffffff;
+  font-size: clamp(60px, 9vw, 136px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.al-work-facts {
+  margin-top: 22px !important;
+  color: #b9bdc6;
+  font: 500 18px/1.4 var(--al-sans);
+}
+
+.al-work-picture {
+  margin: 0;
+  position: relative;
+}
+
+.al-work-picture img {
+  width: 100%;
+  height: clamp(300px, 44vw, 660px);
+  display: block;
+  object-fit: cover;
+}
+
+.al-work-picture figcaption {
+  padding: 10px max(24px, calc((100vw - var(--al-wide)) / 2));
+  color: #a9adb6;
+  font: 400 15px/1.45 var(--al-sans);
+  text-align: right;
+}
+
+.al-work-picture figcaption a {
+  color: #dfe2e8 !important;
+}
+
+/* A book without a picture of its own opens on its cover, on a darker
+   ground of the cover's own colour (data-cover and --cover from
+   plateAttributes in book-page.js). A pale cover stands on near-black. */
+.al-work-hero.has-cover {
+  --hero-ground: color-mix(in srgb, var(--cover, #16171a) 78%, #000000);
+  background: var(--hero-ground);
+}
+
+.al-work-hero.has-cover[data-cover="mid"] {
+  --hero-ground: color-mix(in srgb, var(--cover) 50%, #000000);
+}
+
+.al-work-hero.has-cover[data-cover="pale"] {
+  --hero-ground: #16171a;
+}
+
+.al-work-hero.has-cover .al-work-hero-text {
+  padding-bottom: 56px;
+}
+
+.al-work-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 340px);
+  gap: 64px;
+  align-items: end;
+}
+
+.al-work-hero-title {
+  padding-bottom: 8px;
+}
+
+.al-work-hero-cover {
+  margin: 0;
+}
+
+.al-work-hero-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.6);
+}
+
+.al-work-intro-grid.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* The bar of contents. */
+.al-work-nav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--al-page);
+  box-shadow: 0 1px 0 var(--al-line), 0 6px 18px rgba(14, 26, 60, 0.06);
+}
+
+.al-work-nav-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main[data-design="library"] .al-work-nav-title {
+  flex: none;
+  color: var(--al-ink);
+  font: 800 20px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-work-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 4px 26px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.al-work-nav ul::-webkit-scrollbar {
+  display: none;
+}
+
+.al-work-nav li a {
+  padding: 20px 0 18px;
+  display: block;
+  color: var(--al-ink-2) !important;
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: inset 0 -3px 0 transparent;
+}
+
+.al-work-nav li a:hover,
+.al-work-nav li a[aria-current="true"] {
+  color: var(--al-ink) !important;
+  box-shadow: inset 0 -3px 0 var(--al-accent);
+}
+
+/* Introduction and the edition. */
+.al-work-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: 80px;
+  align-items: start;
+}
+
+.al-work-intro h2,
+.al-work-edition h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-work-deck {
+  margin-top: 24px;
+}
+
+.al-work-deck p {
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.55;
+}
+
+.al-work-deck p + p {
+  margin-top: 16px !important;
+}
+
+.al-work-actions {
+  margin-top: 32px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+
+.al-work-cover {
+  max-width: 340px;
+  margin: 0 0 0 auto;
+}
+
+.al-work-cover img {
+  width: 100%;
+  display: block;
+  border-radius: 3px;
+  box-shadow: 0 24px 48px rgba(14, 26, 60, 0.22), 0 4px 10px rgba(14, 26, 60, 0.12);
+}
+
+.al-work-edition-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.al-work-edition-note {
+  margin-top: 18px;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-work-edition-note ul {
+  margin: 0;
+  padding-left: 1.1em;
+}
+
+.al-work-edition .book-other-edition {
+  margin-top: 18px !important;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.al-work-formats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-work-formats .book-format {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-work-formats .book-format.has-cover {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  column-gap: 18px;
+}
+
+.al-work-formats .book-format-cover {
+  width: 56px;
+  border-radius: 2px;
+  box-shadow: 0 6px 14px rgba(14, 26, 60, 0.16);
+}
+
+.al-work-formats .book-format.has-cover .astor-buy-actions {
+  grid-column: 1 / -1;
+}
+
+.al-work-formats .book-format-text {
+  display: grid;
+  gap: 6px;
+}
+
+.al-work-formats .book-format-name {
+  font: 700 21px/1.2 var(--al-sans);
+}
+
+.al-work-formats .book-format-edition {
+  display: block;
+  margin-top: 2px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.3 var(--al-sans);
+}
+
+.al-work-formats .book-format-note {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.al-work-formats .book-format-details {
+  color: var(--al-ink-3);
+  font: 500 15px/1.5 var(--al-sans);
+}
+
+.al-work-formats .book-format-more {
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+.al-work-formats .astor-buy-actions {
+  margin-top: auto !important;
+}
+
+main[data-design="library"] .astor-buy-button {
+  min-height: 48px;
+  padding: 12px 22px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink) !important;
+  font: 700 17px/1.2 var(--al-sans);
+  text-decoration: none !important;
+}
+
+main[data-design="library"] .astor-buy-button:hover {
+  background: var(--al-accent-deep);
+}
+
+main[data-design="library"] .astor-buy-button.is-unavailable {
+  background: var(--al-tint-2);
+  color: var(--al-ink-2) !important;
+}
+
+/* What happens. */
+.al-work-summary {
+  max-width: 38em;
+  margin-bottom: 40px !important;
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.55;
+}
+
+.al-acts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.al-act {
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 32px;
+  box-shadow: inset 0 1px 0 var(--al-line);
+}
+
+.al-act-label {
+  color: var(--al-accent);
+  font: 800 26px/1.1 var(--al-sans);
+}
+
+.al-act h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.al-act p {
+  max-width: 40em;
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.al-act .al-arrow {
+  margin-top: 14px;
+  display: inline-block;
+}
+
+/* Characters and themes. */
+.al-people,
+.al-themes,
+.al-readings {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.al-people a,
+.al-themes a,
+.al-readings a {
+  height: 100%;
+  padding: 24px;
+  display: block;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+
+.al-people a:hover,
+.al-themes a:hover,
+.al-readings a:hover {
+  background: var(--al-accent-tint);
+}
+
+.al-people h3,
+.al-themes h3,
+.al-readings h3 {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.al-people a:hover h3,
+.al-themes a:hover h3,
+.al-readings a:hover h3 {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+.al-person-role {
+  margin-top: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+.al-people p:not(.al-person-role),
+.al-themes p {
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-readings span {
+  margin-top: 10px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+/* Key quotations. */
+.al-work-quotes.has-plate {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.al-quotes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 20px;
+}
+
+.al-quote {
+  margin: 0;
+  padding: 32px 32px 28px 84px;
+  position: relative;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-quote::before {
+  content: "“";
+  position: absolute;
+  top: 16px;
+  left: 26px;
+  color: var(--al-accent);
+  font: 700 84px/1 var(--al-serif);
+}
+
+.al-quote blockquote {
+  margin: 0;
+}
+
+.al-quote blockquote p {
+  font-size: clamp(21px, 1.8vw, 25px);
+  line-height: 1.45;
+}
+
+.al-quote figcaption {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+.al-quote-speaker {
+  color: var(--al-ink-2);
+}
+
+.al-work-plate {
+  margin: 0;
+}
+
+.al-work-plate img {
+  width: 100%;
+  display: block;
+  border-radius: 2px;
+}
+
+.al-work-plate figcaption {
+  margin-top: 10px;
+  color: var(--al-ink-3);
+  font: 400 15px/1.45 var(--al-sans);
+}
+
+/* Context. */
+.al-work-context {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.al-facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 32px;
+}
+
+.al-facts dt {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+.al-facts dd {
+  margin: 6px 0 0;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.al-critics h3 {
+  margin-bottom: 14px !important;
+  font-size: 22px;
+}
+
+.al-critics ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+}
+
+.al-critics a {
+  padding: 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-critics strong {
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-critics span {
+  color: var(--al-ink-3);
+  font-size: 16px;
+}
+
+.al-critics a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-work-routes {
+  margin-top: 40px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+
+/* History: the book's own record of its text, stage and screen. */
+.al-work-history {
+  background: var(--al-tint);
+}
+
+.al-history-title {
+  margin: 56px 0 24px !important;
+  font-size: clamp(26px, 2.4vw, 32px);
+}
+
+.al-history-title:first-child {
+  margin-top: 0 !important;
+}
+
+.al-history .timeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.al-history .prod-card {
+  padding: 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-history .prod-card.has-image {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.al-history .prod-card figure {
+  margin: 0;
+}
+
+.al-history .prod-card img {
+  width: 100%;
+  max-height: 360px;
+  display: block;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.al-history .prod-card figcaption {
+  margin-top: 8px;
+  color: var(--al-ink-3);
+  font: 400 14px/1.4 var(--al-sans);
+}
+
+.al-history .year {
+  color: var(--al-accent);
+  font: 700 16px/1.3 var(--al-sans);
+}
+
+.al-history .prod-card h3 {
+  margin-top: 6px !important;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.al-history .prod-card p:not(.year),
+.al-history .prod-card li {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-history .prod-card p:not(.year) {
+  margin-top: 10px !important;
+}
+
+.al-history .prod-card ul {
+  margin: 12px 0 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+}
+
+.al-history .book-details {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+}
+
+/* The other shapes a book's own history sections take: grids of short
+   essays, records and documents. Each grid sets its pieces two to a row,
+   each piece a white card; prose on its own reads at a comfortable measure. */
+.al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .book-document-gallery, .record-list) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .record-list) > *,
+.al-history > :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article),
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method) {
+  padding: 26px 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-history :is(.wide-card, .edition-method, .book-chronology, .image-led),
+.al-history > :is(.prose-card, .catalogue-essay, article) {
+  grid-column: 1 / -1;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article) :is(h3, h4) {
+  margin: 0 0 4px !important;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article, li) p:not(.year) {
+  max-width: 42em;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article, li) * + p:not(.year) {
+  margin-top: 10px !important;
+}
+
+.al-history :is(article, .prose-card, .catalogue-essay) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.al-history :is(article, .prose-card, .catalogue-essay) a[href] {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-history .book-document-figure,
+.al-history figure {
+  margin: 0;
+}
+
+.al-history .book-document-figure img,
+.al-history .book-document-gallery img {
+  width: 100%;
+  max-height: 420px;
+  display: block;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.al-history .book-document-figure figcaption,
+.al-history .book-document-gallery figcaption {
+  margin-top: 8px;
+  color: var(--al-ink-3);
+  font: 400 14px/1.45 var(--al-sans);
+}
+
+.al-history > p,
+.al-history > ul,
+.al-history > ol {
+  max-width: 42em;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-history > p + p {
+  margin-top: 12px !important;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, article) :is(ul, ol) {
+  margin: 10px 0 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+  color: var(--al-ink-2);
+  font-size: 17px;
+}
+
+.al-history .book-details dt {
+  font: 700 16px/1.3 var(--al-sans);
+}
+
+.al-history .book-details dd {
+  margin: 4px 0 0;
+  color: var(--al-ink-2);
+  font-size: 17px;
+}
+
+/* Revision. */
+.al-work-revise-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.al-work-revise h2 {
+  color: #ffffff;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.02;
+}
+
+.al-work-revise-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.al-work-revise .al-button {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy) !important;
+}
+
+.al-work-revise .al-button:hover {
+  border-color: #dfe5ff;
+  background: #dfe5ff;
+}
+
+.al-work-revise .al-arrow {
+  color: #ffffff !important;
+}
+
+/* Related editions. */
+.al-related {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.al-related a {
+  display: block;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-related img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 14px 30px rgba(14, 26, 60, 0.18);
+}
+
+.al-related strong {
+  margin-top: 14px;
+  display: block;
+  font: 700 18px/1.25 var(--al-sans);
+}
+
+.al-related span {
+  margin-top: 4px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+.al-related a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+/* Sources and the foot. */
+.al-work-sources {
+  max-width: 52em;
+  color: var(--al-ink-2);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.al-work-sources h2 {
+  margin-bottom: 16px !important;
+  font-size: 24px;
+}
+
+.al-work-sources h3 {
+  margin: 24px 0 8px !important;
+  font-size: 18px;
+}
+
+.al-work-sources ul {
+  margin: 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+}
+
+.al-work-sources .source-list {
+  display: grid;
+  gap: 8px;
+}
+
+.al-work-sources .source-list a {
+  width: fit-content;
+}
+
+.al-work-foot {
+  padding-top: 8px;
+  padding-bottom: 72px;
+  display: grid;
+  gap: 14px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.5 var(--al-sans);
+}
+
+.al-work-foot .book-end-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .al-work-intro-grid,
+  .al-work-edition-grid,
+  .al-work-context,
+  .al-work-quotes.has-plate,
+  .al-work-revise-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .al-work-cover {
+    max-width: 260px;
+    margin: 0;
+  }
+
+  .al-work-intro-grid {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    align-items: start;
+  }
+
+  .al-work-intro-grid.is-single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-hero-grid {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 40px;
+  }
+
+  .al-people,
+  .al-themes,
+  .al-readings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-related {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .al-history .timeline,
+  .al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .book-document-gallery, .record-list, .book-details) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .al-work-nav-title {
+    display: none;
+  }
+
+  .al-work-nav-inner {
+    min-height: 56px;
+  }
+
+  .al-work-nav li a {
+    padding: 18px 0 16px;
+  }
+
+  .al-act {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .al-work-formats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .al-people,
+  .al-themes,
+  .al-readings,
+  .al-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-quote {
+    padding: 64px 22px 22px;
+  }
+
+  .al-quote::before {
+    top: 10px;
+    left: 18px;
+  }
+
+  .al-history .prod-card.has-image {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-picture figcaption {
+    text-align: left;
+  }
+
+  .al-work-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-cover {
+    max-width: 200px;
+  }
+
+  .al-work-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .al-work-hero-title {
+    padding-bottom: 32px;
+  }
+
+  .al-work-hero.has-cover .al-work-hero-text {
+    padding-bottom: 40px;
+  }
+
+  .al-work-hero-cover {
+    width: 62%;
+    max-width: 240px;
+  }
+}
+
+/* --- A study guide ------------------------------------------------------------------
+
+   Every page of a guide opens on a dark band with the book's title and the
+   page's, over the picture that opens the book's own page where it has one.
+   Below it, the guide's contents stand in a column at the left and the page
+   reads at the right. On a phone the contents become one line that scrolls
+   sideways, and the line of links under it stays at the top of the screen
+   (guide.mjs). */
+
+main.al-guide {
+  max-width: none;
+  padding: 0;
+  color: var(--al-ink);
+}
+
+main.al-guide {
+  --astor-panel: var(--al-tint);
+  --astor-panel-sunk: var(--al-tint-2);
+  --astor-line: var(--al-line);
+  --astor-line-strong: var(--al-line-2);
+  --astor-sans: var(--al-sans);
+}
+
+.al-guide-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: #0f1013;
+  color: #ffffff;
+}
+
+.al-guide-band-inner {
+  width: 100%;
+}
+
+.al-guide-band-text {
+  padding: 36px 0 52px;
+}
+
+.al-guide-band.is-home .al-guide-band-text {
+  padding-bottom: 72px;
+}
+
+.al-guide-band .book-breadcrumb {
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-guide-band .book-breadcrumb a {
+  color: #dfe2e8 !important;
+  text-decoration: none;
+}
+
+.al-guide-band .book-breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.al-guide-kicker {
+  color: #dfe2e8;
+  font: 600 20px/1.35 var(--al-sans);
+}
+
+.al-guide-kicker a {
+  color: #ffffff !important;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+}
+
+main[data-design="library"] .al-guide-band h1 {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: clamp(48px, 6.4vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+main[data-design="library"] .al-guide-band.is-home h1 {
+  font-size: clamp(60px, 9vw, 128px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+/* With a picture, the title takes the left half and the picture fills the
+   right to the edge of the screen. */
+.al-guide-band.has-picture {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.al-guide-band.has-picture .al-guide-band-inner {
+  max-width: none;
+  margin: 0;
+  padding-right: 48px;
+  padding-left: max(24px, calc((100vw - var(--al-wide)) / 2));
+}
+
+.al-guide-band.has-picture .al-guide-band-text {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.al-guide-band.has-picture .book-breadcrumb {
+  margin-bottom: auto;
+  padding-bottom: 40px;
+}
+
+.al-guide-picture {
+  margin: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-guide-picture img {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  max-height: 520px;
+  flex: 1;
+  display: block;
+  object-fit: cover;
+}
+
+.al-guide-band:not(.is-home) .al-guide-picture img {
+  min-height: 280px;
+  max-height: 380px;
+}
+
+.al-guide-band.is-home .al-guide-picture img {
+  min-height: 440px;
+  max-height: 600px;
+}
+
+.al-guide-picture figcaption {
+  padding: 10px 24px 12px 0;
+  color: #a9adb6;
+  font: 400 14px/1.45 var(--al-sans);
+}
+
+.al-guide-picture figcaption a {
+  color: #dfe2e8 !important;
+}
+
+/* The guide's opening page. */
+.al-guide .guide-intro {
+  padding: 72px 0 80px;
+}
+
+.guide-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 72px;
+  align-items: start;
+}
+
+.al-guide .guide-summary {
+  max-width: 34em;
+  font-size: 23px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-dates-line {
+  margin-top: 18px !important;
+  color: var(--al-ink-3);
+  font: 500 17px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-links {
+  margin-top: 36px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 32px;
+}
+
+.al-guide .guide-save {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink-2);
+  font: 600 17px/1.3 var(--al-sans);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.al-guide .guide-save[aria-pressed="true"] {
+  color: var(--al-accent);
+}
+
+.al-guide .guide-cover {
+  display: block;
+}
+
+.al-guide .guide-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 18px 40px -18px rgba(14, 26, 60, 0.45);
+}
+
+.al-guide .guide-contents-block h2 {
+  margin-bottom: 32px;
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-guide .guide-contents {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-guide .guide-contents a {
+  min-height: 168px;
+  height: 100%;
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+  color: var(--al-ink);
+  text-decoration: none;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.al-guide .guide-contents a::after {
+  content: "→";
+  margin-top: 20px;
+  color: var(--al-accent);
+  font: 700 24px/1 var(--al-sans);
+}
+
+.al-guide .guide-contents a:hover {
+  box-shadow: 0 14px 30px -18px rgba(14, 26, 60, 0.4);
+  transform: translateY(-2px);
+}
+
+.al-guide .guide-contents-name {
+  display: block;
+  font: 700 28px/1.15 var(--al-sans);
+  letter-spacing: -0.01em;
+}
+
+.al-guide .guide-contents-name small {
+  margin-top: 10px;
+  display: block;
+  color: var(--al-ink-2);
+  font: 400 17px/1.45 var(--al-serif);
+  letter-spacing: 0;
+}
+
+.al-guide .guide-contents a:hover .guide-contents-name {
+  color: var(--al-accent);
+}
+
+.al-guide .guide-source {
+  max-width: 44em;
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font: 400 16px/1.5 var(--al-serif);
+}
+
+/* A part of a guide: the contents at the left, the page at the right. */
+.al-guide .guide-layout {
+  padding-top: 56px;
+  padding-bottom: 96px;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.al-guide .guide-toc {
+  position: sticky;
+  top: 24px;
+  font-family: var(--al-sans);
+}
+
+.al-guide .guide-toc-title {
+  margin-bottom: 12px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+
+.al-guide .guide-toc ol a {
+  padding: 9px 12px;
+  display: block;
+  border-left: 3px solid transparent;
+  color: var(--al-ink);
+  font: 500 18px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-toc ol a:hover {
+  background: var(--al-tint);
+}
+
+.al-guide .guide-toc ol a[aria-current="page"] {
+  border-left-color: var(--al-accent);
+  background: var(--al-accent-tint);
+  color: var(--al-accent-deep);
+  font-weight: 700;
+}
+
+.al-guide .guide-toc-edition {
+  margin-top: 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-toc-book {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+.al-guide .guide-toc-book img {
+  width: 52px;
+  display: block;
+  box-shadow: 0 6px 14px -8px rgba(14, 26, 60, 0.5);
+}
+
+.al-guide .guide-toc-book b {
+  display: block;
+  font: 700 17px/1.25 var(--al-sans);
+}
+
+.al-guide .guide-toc-book small {
+  margin-top: 3px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 400 15px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-toc-book:hover b {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-guide .guide-toc-revise {
+  min-height: 48px;
+  padding: 11px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink) !important;
+  font: 700 17px/1.2 var(--al-sans);
+  text-decoration: none !important;
+}
+
+.al-guide .guide-toc-revise:hover {
+  background: var(--al-accent-deep);
+}
+
+.al-guide .guide-article {
+  min-width: 0;
+  max-width: 880px;
+}
+
+.al-guide .guide-body > p,
+.al-guide .guide-body section > p {
+  max-width: 38em;
+}
+
+.al-guide .guide-label {
+  color: var(--al-ink-3);
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+/* The line of links to the parts of a page. */
+.al-guide .guide-jump {
+  margin-bottom: 48px;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-jump ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+
+.al-guide .guide-jump a {
+  color: var(--al-ink);
+  font: 600 17px/1.4 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-jump a:hover,
+.al-guide .guide-jump a.is-current {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.al-guide .guide-steps {
+  display: none;
+}
+
+/* What happens. */
+.al-guide .guide-stage {
+  margin-bottom: 64px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-stage h2 {
+  margin-bottom: 18px;
+  color: var(--al-ink-3);
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.al-guide .guide-stage-title {
+  margin-top: 6px;
+  display: block;
+  color: var(--al-ink);
+  font-size: clamp(28px, 2.8vw, 36px);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.al-guide .guide-stage > p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-scenes {
+  margin: 28px 0 0;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--al-line);
+}
+
+.al-guide .guide-scenes > div {
+  padding: 16px 0;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  border-bottom: 1px solid var(--al-line);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-scenes dt {
+  color: var(--al-accent);
+  font: 700 17px/1.6 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-scenes dd {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-scene-lines {
+  margin-top: 6px;
+  display: block;
+  font-size: 16px;
+}
+
+.al-guide .guide-scene-lines .guide-label {
+  margin-right: 6px;
+}
+
+.al-guide .guide-read {
+  margin-top: 20px;
+  padding: 8px 16px;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: var(--al-accent);
+  font: 700 16px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-read[aria-pressed="true"] {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+/* Characters, themes and terms. */
+.al-guide .guide-entry {
+  margin-bottom: 20px;
+  padding: 32px 36px 34px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-entry h2 {
+  font-size: clamp(26px, 2.4vw, 32px);
+  line-height: 1.15;
+}
+
+.al-guide .guide-entry-role,
+.al-guide .guide-definition {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-entry > p:not([class]) {
+  margin-top: 16px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-entry-lines,
+.al-guide .guide-development,
+.al-guide .guide-more {
+  margin-top: 18px !important;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-entry-lines .guide-label,
+.al-guide .guide-development .guide-label {
+  margin-right: 8px;
+}
+
+.al-guide .guide-entry-all,
+.al-guide .guide-more a {
+  font: 700 16px/1.4 var(--al-sans);
+  white-space: nowrap;
+}
+
+.al-guide .guide-more a::after {
+  content: "\2009→";
+}
+
+.al-guide .guide-evidence {
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-evidence-item {
+  padding: 22px 24px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-guide .guide-example {
+  margin: 18px 0 0;
+  padding: 0 0 0 20px;
+  border-left: 4px solid var(--al-accent);
+}
+
+.al-guide .guide-evidence-item .guide-example {
+  margin-top: 0;
+}
+
+.al-guide .guide-example p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.al-guide .guide-example footer {
+  margin-top: 8px;
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+.al-guide .guide-example footer a {
+  color: var(--al-ink-3);
+}
+
+.al-guide .guide-evidence-note {
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-map {
+  margin-top: 48px;
+}
+
+.al-guide .guide-map h2,
+.al-guide .guide-quote-group > h2,
+.al-guide :is(.guide-dates, .guide-places, .guide-criticism) > h2 {
+  margin-bottom: 24px;
+  font-size: clamp(28px, 2.8vw, 36px);
+  line-height: 1.12;
+}
+
+.al-guide .guide-map-box {
+  min-height: 120px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  overflow: hidden;
+}
+
+.al-guide .guide-map-box > p {
+  padding: 24px;
+  font: 600 17px/1.4 var(--al-sans);
+}
+
+/* Key quotations. */
+.al-guide .guide-find {
+  margin-bottom: 28px;
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+  border-radius: var(--al-radius);
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+.al-guide .guide-find[hidden] {
+  display: none;
+}
+
+.al-guide .guide-find label {
+  font: 700 20px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-find input {
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 400 19px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-find-themes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.al-guide .guide-find-themes .guide-label {
+  margin-right: 6px;
+  color: var(--al-on-dark-2);
+}
+
+.al-guide .guide-find-themes a {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  color: #ffffff;
+  font: 600 15px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-find-themes a:hover,
+.al-guide .guide-find-themes a[aria-current],
+.al-guide .guide-find-themes a[aria-pressed="true"],
+.al-guide .guide-find-themes a.is-current {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy);
+}
+
+.al-guide .guide-find-status {
+  color: var(--al-on-dark-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-guide .guide-find-status:empty {
+  display: none;
+}
+
+.al-guide .guide-find-status button {
+  margin-left: 6px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: #ffffff;
+  font: 600 15px/1.3 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-line-index {
+  margin-bottom: 48px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-line-index summary {
+  padding: 16px 20px;
+  font: 700 17px/1.3 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-line-index ol {
+  margin: 0;
+  padding: 0 20px 18px;
+  list-style: none;
+  columns: 2;
+  column-gap: 32px;
+}
+
+.al-guide .guide-line-index li {
+  break-inside: avoid;
+}
+
+.al-guide .guide-line-index a {
+  padding: 5px 0;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 8px;
+  color: var(--al-ink);
+  font-size: 16px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.al-guide .guide-line-index a:hover .guide-line-words {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-guide .guide-ref-place {
+  color: var(--al-accent);
+  font: 700 15px/1.6 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-quote-group {
+  margin-bottom: 56px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-quote {
+  margin: 0 0 20px;
+  padding: 30px 32px 30px;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-quote:target {
+  box-shadow: inset 4px 0 0 var(--al-accent);
+}
+
+.al-guide .guide-quote-ref {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.al-guide .guide-quote-ref .guide-ref-place {
+  font-size: 18px;
+}
+
+.al-guide .guide-ref-speaker {
+  font: 600 16px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-keep {
+  margin-top: 12px;
+  padding: 6px 14px;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: var(--al-accent);
+  font: 700 15px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-keep[aria-pressed="true"] {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+.al-guide .guide-quote blockquote {
+  margin: 0;
+}
+
+.al-guide .guide-quote blockquote p {
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.42;
+}
+
+.al-guide .guide-quote-moment {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-quote-note {
+  margin-top: 14px;
+}
+
+.al-guide .guide-quote-note p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-quote-note p + p {
+  margin-top: 10px;
+}
+
+.al-guide .guide-quote-tags {
+  margin-top: 14px !important;
+  font-size: 16px;
+}
+
+.al-guide .guide-quote-tags .guide-label {
+  margin-right: 8px;
+}
+
+.al-guide .guide-quote-tags a + a {
+  margin-left: 12px;
+}
+
+/* Context. */
+.al-guide :is(.guide-dates, .guide-places, .guide-criticism) {
+  margin-bottom: 64px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-dates dl {
+  margin: 0;
+  border-top: 1px solid var(--al-line);
+}
+
+.al-guide .guide-dates dl > div {
+  padding: 18px 0;
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 20px;
+  border-bottom: 1px solid var(--al-line);
+}
+
+.al-guide .guide-dates dt {
+  color: var(--al-accent);
+  font: 700 22px/1.3 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-dates dd {
+  margin: 0;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-dates dd strong {
+  margin-bottom: 4px;
+  display: block;
+  color: var(--al-ink);
+  font: 700 19px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-place-list {
+  margin: 20px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.al-guide .guide-place-list > div {
+  padding: 18px 20px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-place-list dt {
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-place-list dd {
+  margin: 6px 0 0;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.al-guide .guide-criticism {
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-criticism > h2 {
+  margin-bottom: 8px;
+}
+
+.al-guide .guide-critic {
+  padding: 26px 30px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-critic h3 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.al-guide .guide-critic-work {
+  margin-top: 4px !important;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-critic > p:not([class]) {
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-small {
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Previous and next. */
+.al-guide .guide-pager {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-guide .guide-pager a {
+  padding: 22px 24px;
+  display: block;
+  border: 2px solid var(--al-line);
+  border-radius: var(--al-radius);
+  color: var(--al-ink);
+  font: 700 22px/1.25 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-pager a:hover {
+  border-color: var(--al-accent);
+  color: var(--al-accent);
+}
+
+.al-guide .guide-pager small {
+  margin-bottom: 4px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-pager-next {
+  grid-column: 2;
+  text-align: right;
+}
+
+.al-guide .guide-pager-next small::after {
+  content: "\2009→";
+}
+
+.al-guide .guide-pager-prev small::before {
+  content: "←\2009";
+}
+
+@media (max-width: 1100px) {
+  .al-guide .guide-contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-guide .guide-layout {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .al-guide .guide-quote {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .al-guide .guide-quote-ref {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+  }
+
+  .al-guide .guide-keep {
+    margin: 0 0 0 auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .al-guide-band.has-picture {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide-band.has-picture .al-guide-band-inner {
+    padding-right: 24px;
+  }
+
+  .al-guide-band.has-picture .book-breadcrumb {
+    padding-bottom: 0;
+    margin-bottom: 32px;
+  }
+
+  .al-guide-band.has-picture .al-guide-band-text {
+    padding-bottom: 36px;
+  }
+
+  .al-guide-band:not(.is-home) .al-guide-picture img,
+  .al-guide-band.is-home .al-guide-picture img {
+    min-height: 0;
+    height: clamp(200px, 42vw, 340px);
+    flex: none;
+  }
+
+  .al-guide-picture figcaption {
+    padding-left: 24px;
+  }
+
+  .guide-intro-grid {
+    grid-template-columns: minmax(0, 1fr) 180px;
+    gap: 40px;
+  }
+
+  /* The contents become one line that scrolls sideways; the line of links
+     to the parts of the page stays at the top of the screen. */
+  .al-guide .guide-layout {
+    padding-top: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .al-guide .guide-toc {
+    position: static;
+    margin: 0 -24px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  .al-guide .guide-toc-title,
+  .al-guide .guide-toc-edition {
+    display: none;
+  }
+
+  .al-guide .guide-toc ol {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .al-guide .guide-toc ol::-webkit-scrollbar {
+    display: none;
+  }
+
+  .al-guide .guide-toc li {
+    flex: none;
+  }
+
+  .al-guide .guide-toc ol a {
+    padding: 16px 10px 13px;
+    border-left: 0;
+    border-bottom: 3px solid transparent;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+
+  .al-guide .guide-toc ol a[aria-current="page"] {
+    border-bottom-color: var(--al-accent);
+    background: none;
+  }
+
+  .al-guide .guide-part .guide-body > .guide-jump,
+  .al-guide.guide-part .guide-body > .guide-jump {
+    position: sticky;
+    top: var(--guide-sticky-top, 0px);
+    z-index: 20;
+    margin: 0 -24px 36px;
+    padding: 10px 24px;
+    flex-wrap: nowrap;
+    border-radius: 0;
+    background: var(--al-page);
+    box-shadow: 0 1px 0 var(--al-line), 0 6px 14px rgba(14, 26, 60, 0.06);
+  }
+
+  .al-guide.guide-part .guide-jump .guide-label {
+    display: none;
+  }
+
+  .al-guide.guide-part .guide-jump ul {
+    flex: 1;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .al-guide.guide-part .guide-jump li {
+    flex: none;
+  }
+
+  .al-guide .guide-steps {
+    display: flex;
+    gap: 6px;
+  }
+
+  .al-guide .guide-step {
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--al-line-2);
+    border-radius: var(--al-radius);
+    background: var(--al-page);
+    color: var(--al-ink);
+    cursor: pointer;
+  }
+
+  .al-guide .guide-step svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .al-guide .guide-intro {
+    padding: 48px 0 56px;
+  }
+
+  .guide-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-cover {
+    max-width: 180px;
+    order: -1;
+  }
+
+  .al-guide .guide-summary {
+    font-size: 20px;
+  }
+
+  .al-guide .guide-contents {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .al-guide .guide-contents a {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .al-guide .guide-contents-name {
+    font-size: 24px;
+  }
+
+  .al-guide :is(.guide-entry, .guide-quote, .guide-critic) {
+    margin-left: -8px;
+    margin-right: -8px;
+    padding: 24px 20px;
+  }
+
+  .al-guide .guide-scenes > div {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .al-guide .guide-dates dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .al-guide .guide-place-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-line-index ol {
+    columns: 1;
+  }
+
+  .al-guide .guide-pager {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-pager-next {
+    grid-column: auto;
+  }
+}
+
+@media print {
+  .guide-toc,
+  .al-guide-band .book-breadcrumb,
+  .al-guide-picture,
+  .guide-find input,
+  .guide-find-themes,
+  .guide-find-status button,
+  .guide-line-index,
+  .guide-jump,
+  .guide-pager,
+  .guide-keep,
+  .guide-read {
+    display: none !important;
+  }
+
+  .al-guide-band {
+    background: none;
+    color: #000000;
+  }
+
+  main[data-design="library"] .al-guide-band h1 {
+    color: #000000;
+    font-size: 36px;
+  }
+
+  .al-guide .guide-layout {
+    display: block;
+    padding: 0;
+  }
+
+  .guide-quote {
+    break-inside: avoid;
+  }
+
+  .al-guide .guide-quote,
+  .al-guide .guide-entry {
+    background: none;
+    padding: 12px 0;
+  }
+}
+
+/* --- A collection of the Seasonal Library ------------------------------------------
+
+   Each collection is hung as an exhibition in its own colours (.al-theme-*):
+   it opens on its picture shown whole on the collection's ground, the title
+   and dates beside it; its other pictures hang large between the shelves or
+   stand beside a shelf's books; the covers carry the shelves. */
+
+main.al-season {
+  --x-bg: var(--al-navy);
+  --x-ink: #ffffff;
+  --x-soft: #d6dae6;
+  --x-accent: #ffffff;
+  --x-line: rgba(255, 255, 255, 0.24);
+  max-width: none;
+  padding: 0;
+}
+
+main.al-season.al-theme-christmas { --x-bg: #14301f; --x-ink: #fbf6ea; --x-soft: #cfd8c9; --x-accent: #f0c55e; }
+main.al-season.al-theme-winter { --x-bg: #1d3547; --x-ink: #f4f7f9; --x-soft: #c6d3dc; --x-accent: #a9d1ef; }
+main.al-season.al-theme-valentines-day { --x-bg: #6e1d33; --x-ink: #fff5f3; --x-soft: #f0cdd2; --x-accent: #ffd0d8; }
+main.al-season.al-theme-spring { --x-bg: #2d4a23; --x-ink: #f7f9ef; --x-soft: #d3dfc6; --x-accent: #d9ec9c; }
+main.al-season.al-theme-summer { --x-bg: #0f4c56; --x-ink: #f4fbfb; --x-soft: #c4e0e2; --x-accent: #ffd98a; }
+main.al-season.al-theme-autumn { --x-bg: #5a2a12; --x-ink: #fbf3e8; --x-soft: #e8cdb6; --x-accent: #f2b66d; }
+main.al-season.al-theme-halloween { --x-bg: #15161c; --x-ink: #f1ece2; --x-soft: #c3bdb0; --x-accent: #f0a646; }
+main.al-season.al-theme-bonfire-night { --x-bg: #1a120c; --x-ink: #f6ebd9; --x-soft: #d3c3a9; --x-accent: #f58a45; }
+main.al-season.al-theme-fourth-of-july { --x-bg: #14213f; --x-ink: #f5f2ea; --x-soft: #c8cbd8; --x-accent: #f07c6a; }
+
+.al-season-hero {
+  background: var(--x-bg);
+  color: var(--x-ink);
+}
+
+.al-season-hero-grid {
+  max-width: calc(var(--al-wide) + 48px);
+  min-height: min(780px, 88vh);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 64px;
+}
+
+.al-season-hero.is-landscape .al-season-hero-grid {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.al-season-hero-copy {
+  padding: 36px 0 72px;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-season-hero .book-breadcrumb {
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-season-hero .book-breadcrumb a {
+  color: var(--x-soft) !important;
+  text-decoration: none;
+}
+
+.al-season-hero .book-breadcrumb a:hover {
+  color: var(--x-ink) !important;
+  text-decoration: underline;
+}
+
+.al-season-hero-text {
+  margin-top: auto;
+  padding-top: 48px;
+}
+
+main[data-design="library"] .al-season-hero h1 {
+  color: var(--x-ink);
+  font-size: clamp(52px, 6.2vw, 96px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+.al-season-hero .season-period {
+  margin-top: 18px !important;
+  color: var(--x-accent);
+  font: 700 22px/1.3 var(--al-sans);
+}
+
+.al-season-deck {
+  max-width: 30em;
+  margin-top: 22px !important;
+  color: var(--x-ink);
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.al-season-contents {
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: shelf;
+  display: grid;
+  gap: 10px;
+}
+
+.al-season-contents li {
+  counter-increment: shelf;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  font: 600 18px/1.35 var(--al-sans);
+}
+
+.al-season-contents li::before {
+  content: counter(shelf);
+  color: var(--x-accent);
+}
+
+.al-season-contents a {
+  color: var(--x-ink) !important;
+  text-decoration-color: var(--x-line);
+}
+
+.al-season-contents a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* A picture on the collection's ground: whole, never cropped, with its label. */
+.al-season .season-plate {
+  margin: 0;
+}
+
+.al-season-hero-picture {
+  padding: 56px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.al-season-hero-picture img,
+.al-season-hung img {
+  width: auto;
+  max-width: 100%;
+  display: block;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.7);
+}
+
+.al-season-hero-picture img {
+  max-height: min(680px, 76vh);
+}
+
+.al-season-hero-picture figcaption,
+.al-season-hung figcaption,
+.al-season-gathered figcaption {
+  max-width: 36em;
+  margin-top: 16px;
+  color: var(--x-soft);
+  font: 400 15px/1.45 var(--al-sans);
+  text-align: center;
+}
+
+.al-season-hang {
+  padding: 96px 24px;
+  background: var(--x-bg);
+}
+
+.al-season-hung {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.al-season-hung img {
+  max-height: 86vh;
+}
+
+.al-season-gathered {
+  max-width: var(--al-wide);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 48px;
+}
+
+.al-season-gathered .season-plate {
+  flex: 1 1 280px;
+  max-width: 400px;
+}
+
+.al-season-gathered img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 24px 48px -28px rgba(0, 0, 0, 0.7);
+}
+
+/* The shelves. */
+.al-season-shelf {
+  padding: 80px 0;
+}
+
+.al-season-shelf + .al-season-shelf {
+  padding-top: 0;
+}
+
+.al-season-shelf-head {
+  max-width: 44em;
+  margin-bottom: 40px;
+}
+
+.al-season-shelf-head h2 {
+  font-size: clamp(30px, 3.2vw, 42px);
+  line-height: 1.1;
+}
+
+.al-season-shelf-head p {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+.al-season .season-book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 56px 36px;
+}
+
+.al-season .season-book {
+  display: flex;
+  flex-direction: column;
+}
+
+.al-season .season-book-image {
+  max-width: 240px;
+  display: block;
+}
+
+.al-season .season-book-image img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 18px 36px -20px rgba(14, 26, 60, 0.55);
+  transition: transform 0.15s ease;
+}
+
+.al-season .season-book-image:hover img {
+  transform: translateY(-3px);
+}
+
+.al-season .season-book-copy {
+  margin-top: 20px;
+}
+
+.al-season .season-book h3 {
+  font-size: 21px;
+  line-height: 1.2;
+}
+
+.al-season .season-book h3 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+.al-season .season-book h3 a:hover {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-season .season-book-author {
+  margin-top: 4px !important;
+  color: var(--al-ink-3);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-season .season-book-text {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.al-season .season-book-meta {
+  margin-top: 10px !important;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+.al-season-shelf-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.al-season-beside {
+  position: sticky;
+  top: 24px;
+}
+
+.al-season-beside img {
+  width: 100%;
+  display: block;
+}
+
+.al-season-beside figcaption {
+  margin-top: 12px;
+  color: var(--al-ink-3);
+  font: 400 15px/1.45 var(--al-sans);
+}
+
+.al-season-shelf.has-picture .season-book-grid {
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.al-season-intro {
+  padding-bottom: 0;
+}
+
+.al-season-intro-text {
+  max-width: 38em;
+  display: grid;
+  gap: 18px;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+/* Close readings and study editions. */
+.al-season .season-resource-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-season .season-resource {
+  height: 100%;
+  padding: 26px 26px 28px;
+  display: block;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+  color: var(--al-ink);
+  text-decoration: none;
+  transition: box-shadow 0.15s ease;
+}
+
+.al-season-resources.is-study .season-resource {
+  background: var(--al-tint);
+}
+
+.al-season .season-resource:hover {
+  box-shadow: 0 14px 30px -18px rgba(14, 26, 60, 0.4);
+}
+
+.al-season .season-resource-title {
+  display: block;
+  font: 700 21px/1.25 var(--al-sans);
+}
+
+.al-season .season-resource:hover .season-resource-title {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-season .season-resource-text {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* The note on the season's history. */
+.al-season-note-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 64px;
+}
+
+.al-season-note h2 {
+  color: var(--al-on-dark);
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.1;
+}
+
+.al-season-note-text {
+  display: grid;
+  gap: 18px;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.al-season-note-text h3 {
+  margin-top: 12px !important;
+  font-size: 18px;
+}
+
+.al-season-note-text ol {
+  margin: 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 6px;
+  font-size: 16px;
+}
+
+/* The rest of the year. */
+.al-season-others ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-season-others li a {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--al-radius);
+  overflow: hidden;
+  background: var(--x-bg);
+  color: var(--x-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-season-others img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.al-season-others span {
+  padding: 16px 18px 18px;
+  display: grid;
+  gap: 4px;
+}
+
+.al-season-others strong {
+  font: 700 21px/1.2 var(--al-sans);
+}
+
+.al-season-others small {
+  color: var(--x-soft);
+  font: 500 15px/1.35 var(--al-sans);
+}
+
+.al-season-others li a:hover strong {
+  text-decoration: underline;
+}
+
+.al-season-others .al-theme-christmas a { --x-bg: #14301f; --x-ink: #fbf6ea; --x-soft: #cfd8c9; }
+.al-season-others .al-theme-winter a { --x-bg: #1d3547; --x-ink: #f4f7f9; --x-soft: #c6d3dc; }
+.al-season-others .al-theme-valentines-day a { --x-bg: #6e1d33; --x-ink: #fff5f3; --x-soft: #f0cdd2; }
+.al-season-others .al-theme-spring a { --x-bg: #2d4a23; --x-ink: #f7f9ef; --x-soft: #d3dfc6; }
+.al-season-others .al-theme-summer a { --x-bg: #0f4c56; --x-ink: #f4fbfb; --x-soft: #c4e0e2; }
+.al-season-others .al-theme-autumn a { --x-bg: #5a2a12; --x-ink: #fbf3e8; --x-soft: #e8cdb6; }
+.al-season-others .al-theme-halloween a { --x-bg: #15161c; --x-ink: #f1ece2; --x-soft: #c3bdb0; }
+.al-season-others .al-theme-bonfire-night a { --x-bg: #1a120c; --x-ink: #f6ebd9; --x-soft: #d3c3a9; }
+.al-season-others .al-theme-fourth-of-july a { --x-bg: #14213f; --x-ink: #f5f2ea; --x-soft: #c8cbd8; }
+
+.al-season-credits {
+  padding: 0 0 80px;
+  color: var(--al-ink-3);
+  font: 400 15px/1.5 var(--al-sans);
+}
+
+.al-season-credits h2 {
+  margin-bottom: 10px;
+  color: var(--al-ink-2);
+  font-size: 18px;
+}
+
+.al-season-credits ol {
+  max-width: 60em;
+  margin: 0 0 10px;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 4px;
+}
+
+.al-season-credits a {
+  color: var(--al-ink-2) !important;
+}
+
+@media (max-width: 1100px) {
+  .al-season .season-resource-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-season-others ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .al-season-shelf-grid {
+    gap: 48px;
+  }
+}
+
+@media (max-width: 860px) {
+  .al-season-hero-grid,
+  .al-season-hero.is-landscape .al-season-hero-grid {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .al-season-hero-copy {
+    padding-bottom: 8px;
+  }
+
+  .al-season-hero-text {
+    padding-top: 40px;
+  }
+
+  .al-season-hero-picture {
+    padding: 40px 0 48px;
+  }
+
+  .al-season-hero-picture img {
+    max-height: 72vh;
+  }
+
+  .al-season-shelf-grid,
+  .al-season-note-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .al-season-beside {
+    position: static;
+    max-width: 420px;
+  }
+
+  .al-season-hang {
+    padding: 64px 24px;
+  }
+}
+
+@media (max-width: 560px) {
+  .al-season-deck {
+    font-size: 20px;
+  }
+
+  .al-season-contents {
+    display: none;
+  }
+
+  .al-season-hero-picture {
+    padding-top: 28px;
+  }
+
+  .al-season-hero-picture img {
+    max-height: 62vh;
+  }
+
+  .al-season-shelf {
+    padding: 56px 0;
+  }
+
+  .al-season .season-book-grid,
+  .al-season-shelf.has-picture .season-book-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 20px;
+  }
+
+  .al-season .season-book h3 {
+    font-size: 18px;
+  }
+
+  .al-season .season-book-text {
+    font-size: 15px;
+  }
+
+  .al-season .season-resource-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-season-others ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .al-season-others strong {
+    font-size: 18px;
+  }
+
+  .al-season-others li span {
+    padding: 12px 14px 14px;
+  }
+
+  .al-season-hang {
+    padding: 48px 16px;
+  }
+
+  .al-season-hung img {
+    max-height: none;
+  }
+}
+
+/* --- The Seasonal Library ----------------------------------------------------------
+
+   The collection in season first, across the page in its own colours; the
+   rest of the year after it, two to a row. A small script in the page puts
+   the reader's own season first (.is-now). */
+
+main.al-season-index {
+  max-width: none;
+  padding: 0;
+}
+
+.al-season-index-head {
+  padding: 56px 0 40px;
+}
+
+main[data-design="library"] .al-season-index-head h1 {
+  font-size: clamp(48px, 6vw, 88px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.al-season-index-body {
+  padding-bottom: 96px;
+}
+
+.al-season-index .season-entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.al-season-index .season-entry {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--al-radius);
+  overflow: hidden;
+  background: var(--x-bg);
+  color: var(--x-ink);
+}
+
+.al-season-index .season-entry-picture {
+  margin: 0;
+}
+
+.al-season-index .season-entry-picture a,
+.al-season-index .season-entry-picture img {
+  display: block;
+}
+
+.al-season-index .season-entry-picture img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+
+.al-season-index .season-entry-copy {
+  padding: 28px 32px 32px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.al-season-index .season-entry h2 {
+  font-size: clamp(28px, 2.6vw, 36px);
+  line-height: 1.1;
+}
+
+.al-season-index .season-entry h2 a {
+  color: var(--x-ink) !important;
+  text-decoration: none;
+}
+
+.al-season-index .season-entry h2 a:hover {
+  text-decoration: underline;
+}
+
+.al-season-index .season-entry-when {
+  margin-top: 8px !important;
+  color: var(--x-accent);
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-season-index .season-entry-deck {
+  margin-top: 14px !important;
+  color: var(--x-ink);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-season-index .season-entry-credit {
+  margin-top: auto !important;
+  padding-top: 20px;
+  color: var(--x-soft);
+  font: 400 14px/1.45 var(--al-sans);
+}
+
+/* The collection in season. */
+.al-season-index .season-entry.is-now {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+
+.al-season-index .season-entry.is-now .season-entry-picture {
+  order: 2;
+}
+
+.al-season-index .season-entry.is-now .season-entry-picture img {
+  height: 100%;
+  min-height: 460px;
+  aspect-ratio: auto;
+}
+
+.al-season-index .season-entry.is-now .season-entry-copy {
+  padding: 56px 56px 40px;
+  justify-content: center;
+}
+
+.al-season-index .season-entry.is-now h2 {
+  font-size: clamp(40px, 4.6vw, 68px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.al-season-index .season-entry.is-now .season-entry-deck {
+  max-width: 28em;
+  font-size: 21px;
+}
+
+.al-season-index .season-entry.is-now .season-entry-credit {
+  margin-top: 0 !important;
+  padding-top: 40px;
+}
+
+.al-season-index .season-index-credits {
+  margin-top: 40px !important;
+  font: 600 17px/1.4 var(--al-sans);
+}
+
+@media (max-width: 860px) {
+  .al-season-index .season-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-season-index .season-entry.is-now {
+    display: flex;
+  }
+
+  .al-season-index .season-entry.is-now .season-entry-picture {
+    order: 0;
+  }
+
+  .al-season-index .season-entry.is-now .season-entry-picture img {
+    min-height: 0;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .al-season-index .season-entry.is-now .season-entry-copy {
+    padding: 28px 24px 28px;
+  }
+
+  .al-season-index .season-entry-copy {
+    padding: 24px;
+  }
+}
+
+/* --- The browsing pages ---------------------------------------------------------------
+
+   The catalogue, its collections, the Shakespeare shelves, Hardbacks, Study
+   Editions, Writers and Classic literature (scripts/hub-design.js). Each opens
+   on a band in its collection's colour, or the house navy, with the title,
+   the number of books and a few covers; the books follow as a grid of
+   covers. Buying is a bordered button; reading on is a plain link. */
+
+.astor-visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
+main.al-hub {
+  padding-bottom: 104px;
+}
+
+main.al-hub > :not(.al-hub-head) {
+  width: min(100% - 48px, var(--al-wide));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.al-hub-head {
+  --band: var(--al-navy);
+  --band-ink: #ffffff;
+  --band-ink-2: rgba(255, 255, 255, 0.8);
+  margin: 0 0 88px;
+  background: var(--band);
+  color: var(--band-ink);
+}
+
+.al-hub-head[style*="--swatch"] {
+  --band: var(--swatch);
+}
+
+.al-hub-head[data-ground="light"] {
+  --band-ink: #16171a;
+  --band-ink-2: rgba(22, 23, 26, 0.78);
+}
+
+.al-hub-head-inner {
+  width: min(100% - 48px, var(--al-wide));
+  margin: 0 auto;
+  padding: 40px 0 72px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 40px 64px;
+  align-items: end;
+}
+
+.al-hub-head .book-breadcrumb {
+  margin: 0 0 44px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  border: 0;
+  background: none;
+  color: var(--band-ink-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-hub-head .book-breadcrumb a {
+  color: var(--band-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-hub-head .book-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"] .al-hub-head h1 {
+  max-width: 12em;
+  color: var(--band-ink);
+  font-size: clamp(50px, 5.8vw, 88px);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+
+.al-hub-head h1 .collection-series {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.36em;
+  letter-spacing: -0.01em;
+}
+
+.al-hub-head h1 .collection-series-colon {
+  display: none;
+}
+
+.al-hub-deck {
+  max-width: 36em;
+  margin-top: 26px !important;
+  color: var(--band-ink-2);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.al-hub-count {
+  margin-top: 22px !important;
+  color: var(--band-ink-2);
+  font: 600 20px/1.3 var(--al-sans);
+}
+
+/* A few of the covers stand on the foot of the band. */
+.al-hub-head.has-covers {
+  margin-bottom: 136px;
+}
+
+.al-hub-head.has-covers .al-hub-head-inner {
+  padding-bottom: 0;
+}
+
+.al-hub-head.has-covers .al-hub-head-text {
+  padding-bottom: 72px;
+}
+
+.al-hub-covers {
+  margin-bottom: -64px;
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.al-hub-cover {
+  width: 150px;
+  flex: none;
+}
+
+.al-hub-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12), 0 26px 44px -22px rgba(0, 0, 0, 0.6);
+}
+
+/* Section headings on the browsing pages. */
+main.al-hub :is(.shakespeare-genre-head h2, .hardback-collection > h2, .study-shelf > h2, .featured-authors > h2, .author-directory-head h2, .hub-section > h2) {
+  margin-bottom: 32px;
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+/* --- The grid of covers ---------------------------------------------------------------- */
+
+main.al-hub .timeline:not(.shakespeare-shelf),
+main.al-hub .shakespeare-genre-entries,
+main.al-hub .hub-books,
+main.al-hub .study-grid {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(216px, 1fr));
+  gap: 64px 32px;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .timeline::before,
+main.al-hub .timeline::after {
+  content: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book) {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book) > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover) {
+  margin: 0 0 22px;
+  display: block;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover, .study-card, .catalog-cover) img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 16px 30px -18px rgba(14, 26, 60, 0.45);
+  transition: transform 0.2s ease;
+}
+
+main.al-hub :is(.collection-entry-cover, .hub-book-cover, .catalog-cover):hover img,
+main.al-hub .study-card:hover img {
+  transform: translateY(-4px);
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3),
+main.al-hub .study-card h3 {
+  font-size: 23px;
+  line-height: 1.18;
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3) a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3) a:hover {
+  text-decoration: underline;
+}
+
+/* A title standing alone as a heading is set upright. */
+main.al-hub :is(.collection-entry, .hub-book, .catalog-card, .study-card) :is(h2, h3) em {
+  font-style: normal;
+}
+
+main.al-hub :is(.collection-entry-author, .hub-book-meta, .study-card-author, .catalog-author) {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-author, .catalog-author) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-author, .catalog-author) a:hover {
+  text-decoration: underline;
+}
+
+.collection-entry-volume {
+  margin-bottom: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]),
+main.al-hub .study-card p:not([class]) {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+/* The first lines of each description; the rest is on the book's page. */
+main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+}
+
+main.al-hub :is(.collection-entry-links, .hub-book-links) {
+  margin-top: auto !important;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+/* Where to buy. */
+main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"] {
+  min-height: 44px;
+  padding: 9px 16px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  color: var(--al-accent);
+  font: 700 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"]:hover {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+/* --- Shakespeare -------------------------------------------------------------------------- */
+
+main.al-hub .shakespeare-collection-routes {
+  margin-bottom: 72px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border: 0;
+  background: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route {
+  min-height: 48px;
+  padding: 11px 22px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 2px solid var(--al-line-2);
+  border-radius: 999px;
+  background: none;
+  color: var(--al-ink);
+  font: 600 17px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main.al-hub .shakespeare-collection-route strong {
+  font-weight: inherit;
+}
+
+main.al-hub .shakespeare-collection-route :is(span, small):not(:first-child) {
+  display: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route:hover {
+  border-color: var(--al-ink);
+}
+
+main[data-design="library"].al-hub .shakespeare-collection-route.is-current {
+  border-color: var(--al-ink);
+  background: var(--al-ink);
+  color: var(--al-page);
+}
+
+main.al-hub .shakespeare-reading-room {
+  margin-bottom: 24px;
+  padding: 48px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+main.al-hub .shakespeare-reading-room-head {
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px 40px;
+}
+
+main.al-hub .shakespeare-reading-room-head .kicker {
+  margin-bottom: 8px !important;
+  color: var(--al-ink-2);
+  font: 600 18px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-hub .shakespeare-reading-room-head h2 {
+  font-size: clamp(30px, 3vw, 40px);
+  line-height: 1.1;
+}
+
+main.al-hub .shakespeare-reading-room-head > div:last-child {
+  display: flex;
+  flex-direction: column;
+  color: var(--al-ink-2);
+  font: 500 17px/1.4 var(--al-sans);
+  text-align: right;
+}
+
+main.al-hub .shakespeare-reading-room-head > div:last-child strong {
+  color: var(--al-ink);
+  font-weight: 700;
+}
+
+main.al-hub .shakespeare-reading-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px 40px;
+}
+
+main.al-hub .shakespeare-reading-table article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  border: 0;
+  padding: 0;
+  background: none;
+}
+
+main.al-hub .shakespeare-reading-table h3 {
+  margin-bottom: 8px;
+  font-size: 22px;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table h3 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table h3 a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table article > a {
+  font-size: 18px;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .shakespeare-reading-table article > a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .button-row {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  align-items: center;
+}
+
+main[data-design="library"].al-hub .button {
+  min-height: 52px;
+  padding: 13px 24px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+  font: 700 18px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .button:hover {
+  border-color: var(--al-accent-deep);
+  background: var(--al-accent-deep);
+}
+
+main[data-design="library"].al-hub .button.secondary {
+  background: transparent;
+  color: var(--al-accent);
+}
+
+main[data-design="library"].al-hub .button.secondary:hover {
+  background: var(--al-accent-tint);
+}
+
+main.al-hub .shakespeare-shelf {
+  margin-top: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .shakespeare-genre {
+  padding-top: 88px;
+  scroll-margin-top: 24px;
+}
+
+main.al-hub .shakespeare-genre-head {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub .shakespeare-genre-note {
+  grid-column: 1 / -1;
+  max-width: 38em;
+  color: var(--al-ink-2);
+  font-size: 18px;
+}
+
+/* --- Hardbacks and Study Editions -------------------------------------------------------- */
+
+main.al-hub .hardback-collection,
+main.al-hub .study-shelf {
+  padding-top: 88px;
+}
+
+main.al-hub .al-hub-head + :is(.hardback-collection, .study-shelf, .featured-authors, .classic-periods) {
+  padding-top: 0;
+}
+
+main.al-hub .hardback-collection > p,
+main.al-hub .study-shelf-note {
+  max-width: 38em;
+  margin: -12px 0 36px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+}
+
+main[data-design="library"].al-hub .study-card {
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-hub .study-card img {
+  margin-bottom: 22px;
+}
+
+main[data-design="library"].al-hub .study-card:hover h3 {
+  text-decoration: underline;
+}
+
+main.al-hub .book-end-nav {
+  margin-top: 96px;
+  padding-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  border-top: 1px solid var(--al-line);
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-hub .book-end-nav a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .book-end-nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- Writers ---------------------------------------------------------------------------- */
+
+main.al-hub .featured-authors .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 48px 56px;
+}
+
+main.al-hub .featured-authors .hub-entry {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 172px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .hub-entry-covers {
+  position: relative;
+  height: 172px;
+  display: block;
+}
+
+main.al-hub .hub-entry-covers img {
+  position: absolute;
+  bottom: 0;
+  width: 96px;
+  height: auto;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 14px 24px -14px rgba(14, 26, 60, 0.5);
+}
+
+main.al-hub .hub-entry-covers img:nth-child(1) { left: 0; z-index: 3; }
+main.al-hub .hub-entry-covers img:nth-child(2) { left: 38px; z-index: 2; bottom: 10px; }
+main.al-hub .hub-entry-covers img:nth-child(3) { left: 76px; z-index: 1; bottom: 20px; }
+main.al-hub .hub-entry-covers img:nth-child(n + 4) { display: none; }
+
+main.al-hub .featured-authors .hub-entry h3 {
+  font-size: 26px;
+  line-height: 1.15;
+}
+
+main[data-design="library"].al-hub .featured-authors .hub-entry h3 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .featured-authors .hub-entry h3 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .featured-authors .hub-entry p {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+main.al-hub .author-directory {
+  margin-top: 96px;
+  padding: 56px 0 0;
+  border: 0;
+  border-top: 1px solid var(--al-line);
+  background: none;
+}
+
+main.al-hub .author-directory-head {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub .author-directory-grid {
+  columns: 3 280px;
+  column-gap: 48px;
+}
+
+main.al-hub .author-directory-card {
+  margin: 0 0 28px;
+  padding: 0;
+  display: block;
+  break-inside: avoid;
+  border: 0;
+  background: none;
+  scroll-margin-top: 24px;
+}
+
+main.al-hub .author-directory-card h2 {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+main[data-design="library"].al-hub .author-directory-card h2 a {
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .author-directory-card h2 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .author-book-links {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+main[data-design="library"].al-hub .author-book-links a {
+  font-style: italic;
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .author-book-links a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .author-book-links span {
+  color: var(--al-ink-3);
+  font-size: 15px;
+}
+
+/* --- Classic literature ------------------------------------------------------------------- */
+
+main.al-hub .hub-section {
+  padding-top: 88px;
+}
+
+main.al-hub .classic-periods .hub-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+main.al-hub .classic-periods .hub-entry {
+  --band: var(--swatch, var(--al-navy));
+  --band-ink: #ffffff;
+  --band-ink-2: rgba(255, 255, 255, 0.82);
+  margin: 0;
+  padding: 32px 32px 36px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--band);
+  color: var(--band-ink);
+}
+
+main.al-hub .classic-periods .hub-entry[data-ground="light"] {
+  --band-ink: #16171a;
+  --band-ink-2: rgba(22, 23, 26, 0.78);
+}
+
+main.al-hub .classic-periods .hub-entry h3 {
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+main[data-design="library"].al-hub .classic-periods .hub-entry h3 a {
+  color: var(--band-ink);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .classic-periods .hub-entry h3 a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .classic-periods .hub-entry .hub-book-meta {
+  margin-top: 8px !important;
+  color: var(--band-ink-2);
+}
+
+main.al-hub .classic-periods .hub-entry p:not([class]) {
+  margin-top: 14px !important;
+  color: var(--band-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+main.al-hub .classic-reading p {
+  max-width: 38em;
+  font-size: 20px;
+}
+
+main.al-hub .hub-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 36px;
+}
+
+main[data-design="library"].al-hub .hub-links a {
+  font: 700 19px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .hub-links a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-hub .hub-links a:hover {
+  text-decoration: underline;
+}
+
+/* --- The catalogue ------------------------------------------------------------------------ */
+
+.al-hub-catalogue .al-hub-head-inner {
+  padding-bottom: 32px;
+}
+
+.al-hub-catalogue .catalog-tools {
+  width: min(100% - 48px, var(--al-wide));
+  margin: 0 auto;
+  padding: 0 0 48px;
+  border: 0;
+  background: none;
+}
+
+.al-hub-catalogue .catalog-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.al-hub-catalogue #catalog-search {
+  width: min(100%, 640px);
+  min-height: 60px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 500 20px/1.3 var(--al-sans);
+}
+
+.al-hub-catalogue #catalog-search::placeholder {
+  color: #6a6e78;
+}
+
+.al-hub-catalogue #catalog-search:focus {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-hub-catalogue #catalog-count {
+  color: var(--band-ink-2);
+  font: 600 19px/1.3 var(--al-sans);
+}
+
+.al-hub-catalogue .catalog-filters {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.al-hub-catalogue .catalog-filter,
+.al-hub-catalogue .catalog-view button {
+  min-height: 44px;
+  padding: 9px 18px;
+  border: 2px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  background: transparent;
+  color: #ffffff;
+  font: 600 16px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-hub-catalogue .catalog-filter:hover,
+.al-hub-catalogue .catalog-view button:hover {
+  border-color: #ffffff;
+}
+
+.al-hub-catalogue .catalog-filter:focus-visible,
+.al-hub-catalogue .catalog-view button:focus-visible {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-hub-catalogue .catalog-filter[aria-pressed="true"],
+.al-hub-catalogue .catalog-view button[aria-pressed="true"] {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy);
+}
+
+.al-hub-catalogue .catalog-view {
+  margin-top: 24px;
+  display: flex;
+  gap: 10px;
+}
+
+.al-hub-catalogue .catalog-view[hidden] {
+  display: none;
+}
+
+main.al-hub .catalog-grid {
+  padding-top: 0;
+}
+
+main.al-hub .catalog-card[hidden] {
+  display: none !important;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  gap: 56px 28px;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] .catalog-card {
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+}
+
+main.al-hub .catalog-grid[data-view="covers"] .catalog-cover {
+  margin-bottom: 18px;
+  display: block;
+}
+
+main.al-hub .catalog-collection {
+  margin-bottom: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+main.al-hub .catalog-card :is(h2, h3) {
+  font-size: 20px;
+}
+
+main.al-hub .catalog-author {
+  font-size: 16px;
+}
+
+main.al-hub .catalog-formats {
+  margin-top: 6px !important;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+main.al-hub .catalog-meta {
+  margin-top: 8px !important;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-hub .catalog-meta a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub .catalog-meta a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-hub .catalog-meta a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub .catalog-description,
+main.al-hub .catalog-grid[data-view="covers"] .catalog-formats {
+  display: none;
+}
+
+main.al-hub .catalog-grid[data-view="list"] {
+  display: block;
+  border-top: 1px solid var(--al-line);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-card {
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  border-bottom: 1px solid var(--al-line);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-cover img {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+main.al-hub .catalog-grid[data-view="list"] .catalog-card-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 2.4fr) minmax(0, 2.6fr) minmax(0, 1.4fr);
+  grid-template-areas: "title collection formats guide" "author collection formats guide";
+  gap: 0 24px;
+  align-items: baseline;
+}
+
+main.al-hub .catalog-grid[data-view="list"] :is(h2, h3) { grid-area: title; font-size: 19px; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-author { grid-area: author; margin: 2px 0 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-collection { grid-area: collection; margin: 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-formats { grid-area: formats; margin: 0 !important; }
+main.al-hub .catalog-grid[data-view="list"] .catalog-meta { grid-area: guide; margin: 0 !important; }
+
+main.al-hub .catalog-empty {
+  margin-top: 40px;
+  color: var(--al-ink-2);
+  font-size: 20px;
+}
+
+/* --- The browsing pages: narrower screens ---------------------------------------------- */
+
+@media (max-width: 1100px) {
+  .al-hub-cover {
+    width: 120px;
+  }
+
+  .al-hub-covers .al-hub-cover:nth-child(n + 4) {
+    display: none;
+  }
+
+  main.al-hub .featured-authors .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .al-hub-head-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-hub-head.has-covers {
+    margin-bottom: 112px;
+  }
+
+  .al-hub-head.has-covers .al-hub-head-text {
+    padding-bottom: 0;
+  }
+
+  .al-hub-covers {
+    margin-bottom: -56px;
+  }
+
+  .al-hub-cover {
+    width: 112px;
+  }
+
+  main.al-hub .classic-periods .hub-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-hub .catalog-grid[data-view="list"] .catalog-card-copy {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "author" "collection" "guide";
+  }
+
+  main.al-hub .catalog-grid[data-view="list"] .catalog-formats {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  main.al-hub > :not(.al-hub-head),
+  .al-hub-head-inner,
+  .al-hub-catalogue .catalog-tools {
+    width: min(100% - 40px, var(--al-wide));
+  }
+
+  .al-hub-head-inner {
+    padding: 24px 0 44px;
+  }
+
+  .al-hub-head .book-breadcrumb {
+    margin-bottom: 28px;
+  }
+
+  main[data-design="library"] .al-hub-head h1 {
+    font-size: clamp(44px, 12vw, 56px);
+  }
+
+  .al-hub-deck {
+    font-size: 19px;
+  }
+
+  .al-hub-cover {
+    width: 84px;
+  }
+
+  .al-hub-covers {
+    gap: 12px;
+  }
+
+  main.al-hub .timeline:not(.shakespeare-shelf),
+  main.al-hub .shakespeare-genre-entries,
+  main.al-hub .hub-books,
+  main.al-hub .study-grid,
+  main.al-hub .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 44px 20px;
+  }
+
+  main.al-hub :is(.collection-entry, .hub-book, .catalog-card) :is(h2, h3),
+  main.al-hub .study-card h3 {
+    font-size: 19px;
+  }
+
+  main.al-hub :is(.collection-entry-author, .hub-book-meta, .study-card-author, .catalog-author) {
+    font-size: 15px;
+  }
+
+  main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]),
+  main.al-hub .study-card p:not([class]) {
+    font-size: 16px;
+  }
+
+  main[data-design="library"].al-hub :is(.collection-entry-links, .hub-book-links) a[href*="/go/"] {
+    padding: 8px 12px;
+    font-size: 15px;
+  }
+
+  main.al-hub .shakespeare-reading-room {
+    padding: 28px 22px;
+  }
+
+  main[data-design="library"].al-hub .shakespeare-collection-route {
+    min-height: 44px;
+    padding: 9px 16px;
+    font-size: 16px;
+  }
+
+  main.al-hub .shakespeare-reading-room-head > div:last-child {
+    text-align: left;
+  }
+
+  main.al-hub .featured-authors .hub-entry {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  main.al-hub .hub-entry-covers {
+    height: 140px;
+  }
+
+  main.al-hub .hub-entry-covers img {
+    width: 80px;
+  }
+
+  .al-hub-catalogue #catalog-search {
+    min-height: 54px;
+    font-size: 18px;
+  }
+
+  .al-hub-catalogue .catalog-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-right: -20px;
+    padding-right: 20px;
+    scrollbar-width: none;
+  }
+
+  .al-hub-catalogue .catalog-filter {
+    flex: none;
+  }
+}
+
+/* --- The list of study guides ---------------------------------------------------------
+   The band, then three ways in: the set texts with their covers, every guide
+   by title within its collection, and every writer by surname. */
+
+main.al-guides-home [hidden] {
+  display: none !important;
+}
+
+.al-guides-count {
+  margin-top: 18px !important;
+  color: #dfe2e8;
+  font: 600 20px/1.3 var(--al-sans);
+}
+
+.al-guides-band .guides-find {
+  max-width: 640px;
+  margin-top: 36px;
+}
+
+.al-guides-band #guides-find-input {
+  width: 100%;
+  min-height: 60px;
+  padding: 14px 20px;
+  border: 2px solid transparent;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 500 20px/1.3 var(--al-sans);
+}
+
+.al-guides-band #guides-find-input::placeholder {
+  color: #6a6e78;
+}
+
+.al-guides-band #guides-find-input:focus {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+.al-guides-band .guides-find-status {
+  min-height: 1.4em;
+  margin-top: 12px !important;
+  color: #dfe2e8;
+  font: 500 17px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-guides-band .guides-find-status a {
+  color: #ffffff;
+}
+
+.al-guides-ways {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main[data-design="library"] .al-guides-ways a {
+  min-height: 44px;
+  padding: 9px 18px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid rgba(255, 255, 255, 0.34);
+  border-radius: 999px;
+  color: #ffffff;
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-guides-ways a:hover {
+  border-color: #ffffff;
+}
+
+main.al-guides-home .guides-set {
+  padding: 88px 0;
+  background: var(--al-tint);
+}
+
+.al-guides-head {
+  margin-bottom: 40px;
+}
+
+main.al-guides-home .al-guides-head h2,
+main.al-guides-home .al-guides-heading {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-guides-home .guides-set-note {
+  max-width: 36em;
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 20px;
+}
+
+main.al-guides-home .guides-set-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 48px 28px;
+}
+
+main.al-guides-home .guides-set-list > li {
+  display: flex;
+  flex-direction: column;
+}
+
+main[data-design="library"].al-guides-home .guides-set-list > li > a {
+  display: flex;
+  flex-direction: column;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-guides-home .guides-set-cover {
+  width: 100%;
+  margin-bottom: 18px;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 16px 30px -18px rgba(14, 26, 60, 0.45);
+  transition: transform 0.2s ease;
+}
+
+main.al-guides-home .guides-set-list > li > a:hover .guides-set-cover {
+  transform: translateY(-4px);
+}
+
+main.al-guides-home .guides-set-list .guides-title {
+  font: 700 21px/1.2 var(--al-sans);
+}
+
+main[data-design="library"].al-guides-home .guides-set-list > li > a:hover .guides-title {
+  text-decoration: underline;
+}
+
+main.al-guides-home .guides-set-list .guides-author {
+  margin-top: 4px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main.al-guides-home .guides-set-links {
+  margin-top: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"].al-guides-home .guides-set-links a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-guides-home .guides-set-links a:hover {
+  text-decoration: underline;
+}
+
+main.al-guides-home .al-guides-titles {
+  padding-top: 88px;
+}
+
+main.al-guides-home .al-guides-titles .al-guides-heading {
+  margin-bottom: 8px;
+}
+
+main.al-guides-home .al-guides-titles .guides-group {
+  padding-top: 40px;
+}
+
+main.al-guides-home .al-guides-titles .guides-group h2 {
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--al-line);
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 3 260px;
+  column-gap: 48px;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) li {
+  padding: 5px 0;
+  break-inside: avoid;
+}
+
+main[data-design="library"].al-guides-home .guides-list:not(.guides-set-list) a {
+  display: inline;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) .guides-title {
+  color: var(--al-accent);
+  font-size: 19px;
+}
+
+main[data-design="library"].al-guides-home .guides-list:not(.guides-set-list) a:hover .guides-title {
+  text-decoration: underline;
+}
+
+main.al-guides-home .guides-list:not(.guides-set-list) .guides-author {
+  margin-left: 8px;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+main.al-guides-home .al-guides-writers {
+  margin-top: 96px;
+  padding: 88px 0 104px;
+  background: var(--al-tint);
+}
+
+main.al-guides-home .al-guides-writers .al-guides-heading {
+  margin-bottom: 40px;
+}
+
+.al-guides-writer-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 4 240px;
+  column-gap: 44px;
+}
+
+.al-guides-writer-list > li {
+  margin-bottom: 22px;
+  break-inside: avoid;
+}
+
+main[data-design="library"] .al-guides-writer {
+  display: block;
+  color: var(--al-ink);
+  font: 700 18px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"] a.al-guides-writer:hover {
+  text-decoration: underline;
+}
+
+.al-guides-writer-list ul {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.al-guides-writer-list ul li {
+  padding: 2px 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+main[data-design="library"] .al-guides-writer-list ul a {
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-guides-writer-list ul a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .al-guides-band #guides-find-input {
+    min-height: 54px;
+    font-size: 18px;
+  }
+
+  main.al-guides-home .guides-set {
+    padding: 56px 0;
+  }
+
+  main.al-guides-home .guides-set-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 20px;
+  }
+
+  main.al-guides-home .guides-set-list .guides-title {
+    font-size: 18px;
+  }
+
+  main.al-guides-home .al-guides-titles {
+    padding-top: 56px;
+  }
+
+  main.al-guides-home .al-guides-writers {
+    margin-top: 64px;
+    padding: 56px 0 72px;
+  }
+}
+
+/* --- Close readings ----------------------------------------------------------------------
+   scripts/passage-design.js. The band in the colour of the book's cover, the
+   passage as a page of type with its notes beside it, then the discussion.
+   site.js sets verse in lines (.verse-line) and lights a phrase and its note
+   together (.is-active). */
+
+main.al-passage {
+  padding-bottom: 104px;
+}
+
+main.al-passage > :not(.al-passage-band) {
+  width: min(100% - 48px, var(--al-wide));
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.al-passage-band {
+  --hero-ground: var(--al-navy);
+  background: var(--hero-ground);
+  color: #ffffff;
+}
+
+.al-passage-band.has-cover {
+  --hero-ground: color-mix(in srgb, var(--cover, #16171a) 78%, #000000);
+}
+
+.al-passage-band.has-cover[data-cover="mid"] {
+  --hero-ground: color-mix(in srgb, var(--cover) 50%, #000000);
+}
+
+.al-passage-band.has-cover[data-cover="pale"] {
+  --hero-ground: #16171a;
+}
+
+.al-passage-band-grid {
+  padding-top: 40px;
+  padding-bottom: 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 240px);
+  gap: 64px;
+  align-items: end;
+}
+
+.al-passage-band .book-breadcrumb {
+  margin: 0 0 40px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  border: 0;
+  background: none;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+main[data-design="library"] .al-passage-band .book-breadcrumb a {
+  color: #dfe2e8;
+  text-decoration: none;
+}
+
+main[data-design="library"] .al-passage-band .book-breadcrumb a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.al-passage-kicker {
+  color: #dfe2e8;
+  font: 600 20px/1.35 var(--al-sans);
+}
+
+main[data-design="library"] .al-passage-kicker a {
+  color: #ffffff;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+}
+
+/* The title is the passage's own words: set in the reading face. */
+main[data-design="library"] .al-passage-band h1 {
+  max-width: 16em;
+  margin-top: 14px;
+  color: #ffffff;
+  font-family: var(--al-serif);
+  font-size: clamp(44px, 5.6vw, 84px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.al-passage-deck {
+  max-width: 34em;
+  margin-top: 26px !important;
+  color: #dfe2e8;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.al-passage-facts {
+  margin-top: 22px !important;
+  color: #b9bdc6;
+  font: 500 18px/1.4 var(--al-sans);
+}
+
+.al-passage-cover {
+  margin: 0;
+}
+
+.al-passage-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.6);
+}
+
+main.al-passage .al-passage-textnote {
+  max-width: 40em;
+  margin-bottom: 36px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.5 var(--al-sans);
+}
+
+main.al-passage .al-passage-instructions {
+  max-width: 34em;
+  margin: -16px 0 36px !important;
+  color: var(--al-ink);
+  font: italic 400 20px/1.5 var(--al-serif);
+}
+
+/* The passage and its notes. */
+main.al-passage .passage-spread {
+  margin-top: 64px;
+  margin-bottom: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 400px);
+  gap: 72px;
+  align-items: start;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-passage .passage-paper {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+
+main.al-passage .passage-paper::before,
+main.al-passage .passage-paper::after {
+  content: none;
+}
+
+main.al-passage .passage-running-head {
+  margin-bottom: 28px !important;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-dateline {
+  margin: 0 0 24px !important;
+  color: var(--al-ink-2);
+  font: italic 400 19px/1.4 var(--al-serif);
+}
+
+main.al-passage .passage-text {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  font: 400 22px/1.7 var(--al-serif);
+  quotes: none;
+}
+
+main.al-passage .passage-text::before,
+main.al-passage .passage-text::after {
+  content: none;
+}
+
+main.al-passage .passage-paper:has(.ln) .passage-text,
+main.al-passage .paper-verse .passage-text:not(.passage-prose) {
+  margin-left: 56px;
+}
+
+main.al-passage .passage-text p {
+  margin: 0 0 1.05em;
+}
+
+main.al-passage .passage-text p:last-child {
+  margin-bottom: 0;
+}
+
+main.al-passage .passage-text .verse-line {
+  display: block;
+  padding-left: 1.4em;
+  text-indent: -1.4em;
+}
+
+main.al-passage .passage-text .ln {
+  position: absolute;
+  left: -56px;
+  width: 36px;
+  padding-top: 0.45em;
+  color: var(--al-ink-3);
+  font: 500 14px/1 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  text-indent: 0;
+  user-select: none;
+}
+
+main.al-passage .passage-text .cue {
+  display: block;
+  margin: 0.6em 0 2px;
+  color: var(--al-ink-2);
+  font: 700 0.72em/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-indent: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-text .cue + br {
+  display: inline;
+}
+
+main.al-passage .passage-text :is(.stage, .gloss) {
+  display: block;
+  margin: 0.2em 0 0.4em;
+  color: var(--al-ink-2);
+  font: italic 400 0.82em/1.5 var(--al-serif);
+  text-indent: 0;
+}
+
+main.al-passage .paper-aphorism .passage-text p {
+  max-width: 30ch;
+}
+
+main.al-passage .paper-aphorism .passage-text p + p::before {
+  content: none;
+}
+
+main.al-passage .paper-closing .passage-text::after {
+  content: none;
+}
+
+main.al-passage .paper-closing .passage-text p:last-of-type {
+  border: 0;
+  padding: 0;
+}
+
+main.al-passage .paper-opening .passage-text p:first-of-type::first-letter {
+  color: inherit;
+  float: none;
+  font: inherit;
+}
+
+/* A marked phrase: underlined in the house blue, its note number beside it.
+   Lit, with its note, when the reader points at either. */
+main.al-passage .passage-text mark {
+  padding: 0 1px;
+  border-radius: 2px;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--al-accent) 35%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.24em;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+main.al-passage .passage-text mark:hover,
+main.al-passage .passage-text mark.is-active {
+  background: var(--al-accent-tint);
+  text-decoration-color: var(--al-accent);
+  text-decoration-thickness: 2px;
+}
+
+main.al-passage .passage-text mark:focus-visible {
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+main.al-passage .passage-tie {
+  white-space: nowrap;
+}
+
+main.al-passage .passage-text sup {
+  width: auto;
+  height: auto;
+  margin-left: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--al-accent);
+  font: 700 0.56em/1 var(--al-sans);
+  vertical-align: super;
+}
+
+main.al-passage .passage-source-line {
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font: 500 15px/1.5 var(--al-sans);
+}
+
+main.al-passage .passage-margin {
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-margin article {
+  position: relative;
+  margin: 0;
+  padding: 16px 18px 18px 54px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: none;
+  box-shadow: none;
+  transform: none;
+  transition: background-color 0.15s ease;
+  scroll-margin-top: 24px;
+}
+
+main.al-passage .passage-margin article.is-active {
+  background: var(--al-accent-tint);
+}
+
+main.al-passage .passage-margin article > span {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  color: var(--al-accent);
+  font: 700 17px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-margin h2 {
+  color: var(--al-ink);
+  font-size: 19px;
+  line-height: 1.3;
+}
+
+main.al-passage .passage-margin p {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+/* The discussion. */
+main.al-passage .passage-after {
+  margin-top: 104px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 32px 72px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-after h2,
+main.al-passage :is(.passage-classroom, .passage-context, .passage-related, .context-image-shelf) h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-passage .passage-after > div:last-child {
+  padding: 0;
+  border: 0;
+}
+
+main.al-passage .passage-after p {
+  max-width: 36em;
+  margin-bottom: 1.1em !important;
+  color: var(--al-ink);
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+/* The question to take away. */
+main.al-passage .passage-question {
+  margin-top: 88px;
+  padding: 56px 64px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+main.al-passage .passage-question > span {
+  display: none;
+}
+
+main.al-passage .passage-question h2 {
+  color: var(--al-on-dark-2);
+  font: 600 19px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-question p {
+  max-width: 28em;
+  margin-top: 14px !important;
+  color: #ffffff;
+  font: 500 clamp(24px, 2.4vw, 32px)/1.35 var(--al-serif);
+}
+
+/* Before, during and after reading. */
+main.al-passage .passage-classroom {
+  margin-top: 104px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 0 72px;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-classroom > h2 {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+}
+
+main.al-passage .passage-classroom article {
+  grid-column: 2;
+  max-width: 40em;
+  margin: 0 0 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-classroom article > span {
+  display: none;
+}
+
+main.al-passage .passage-classroom h3 {
+  font-size: 23px;
+  line-height: 1.25;
+}
+
+main.al-passage .passage-classroom-label {
+  margin-top: 4px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.4 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-classroom p:not(.passage-classroom-label),
+main.al-passage .passage-classroom li {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main.al-passage .passage-classroom ol {
+  margin: 10px 0 0;
+  padding-left: 1.3em;
+}
+
+main.al-passage .passage-classroom li {
+  margin-top: 6px !important;
+}
+
+/* Where next, and the texts consulted. */
+main.al-passage .passage-context {
+  margin-top: 104px;
+  padding: 56px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 40px 64px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+main.al-passage .passage-routes {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 40px;
+}
+
+main.al-passage .passage-routes li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+}
+
+main[data-design="library"].al-passage .passage-routes li > a {
+  font: 700 19px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-passage .passage-routes li > a::after {
+  content: "\2009→";
+}
+
+main[data-design="library"].al-passage .passage-routes li > a:hover {
+  text-decoration: underline;
+}
+
+main.al-passage .passage-routes li > span {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+main.al-passage .passage-context aside {
+  padding: 0;
+  border: 0;
+  color: var(--al-ink-2);
+  font: 500 16px/1.5 var(--al-sans);
+}
+
+main.al-passage .passage-context aside :is(h2, h3, strong, b) {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--al-ink);
+  font: 700 19px/1.3 var(--al-sans);
+}
+
+main.al-passage .passage-context aside a {
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* More close readings. */
+main.al-passage .passage-related {
+  margin-top: 104px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .passage-related-head {
+  margin-bottom: 32px;
+}
+
+main.al-passage .passage-related-head span {
+  display: none;
+}
+
+main.al-passage .passage-related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 32px 40px;
+}
+
+main[data-design="library"].al-passage .passage-related-grid a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-passage .passage-related-grid small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .passage-related-grid strong {
+  font: 500 26px/1.25 var(--al-serif);
+}
+
+main[data-design="library"].al-passage .passage-related-grid a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+main.al-passage .passage-related-grid em {
+  color: var(--al-ink-2);
+  font: italic 400 17px/1.4 var(--al-serif);
+}
+
+/* The books and guides. */
+main.al-passage .context-image-shelf {
+  margin-top: 96px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-passage .context-image-shelf header {
+  margin-bottom: 28px;
+}
+
+main.al-passage .context-image-shelf header .kicker {
+  display: none;
+}
+
+main.al-passage .context-image-shelf > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px 48px;
+}
+
+main[data-design="library"].al-passage .context-image-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+main.al-passage .context-image-cover {
+  width: 84px;
+  flex: none;
+}
+
+main.al-passage .context-image-cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14), 0 12px 22px -14px rgba(14, 26, 60, 0.45);
+}
+
+main.al-passage .context-image-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+main.al-passage .context-image-copy small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-passage .context-image-copy strong {
+  font: 700 21px/1.25 var(--al-sans);
+}
+
+main.al-passage .context-image-link {
+  margin-top: 4px;
+  color: var(--al-accent);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-passage .context-image-card:hover strong {
+  text-decoration: underline;
+}
+
+main.al-passage .passage-end-nav {
+  margin-top: 88px;
+  padding-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px 32px;
+  border-top: 1px solid var(--al-line);
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+main[data-design="library"].al-passage .passage-end-nav a {
+  text-decoration: none;
+}
+
+main[data-design="library"].al-passage .passage-end-nav a:hover {
+  text-decoration: underline;
+}
+
+/* --- The Passage Room: the list of close readings ------------------------------------- */
+
+main.al-hub-passages .passage-library {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-passages [hidden] {
+  display: none !important;
+}
+
+/* The search site.js adds comes before the kinds of passage. */
+main.al-hub-passages .passage-filter {
+  order: -1;
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+main.al-hub-passages #passage-filter-input {
+  width: min(100%, 560px);
+  min-height: 56px;
+  padding: 12px 18px;
+  border: 2px solid var(--al-line-2);
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+  color: var(--al-ink);
+  font: 500 19px/1.3 var(--al-sans);
+}
+
+main.al-hub-passages #passage-filter-input:focus {
+  border-color: var(--al-ink);
+  outline: 3px solid var(--al-focus);
+  outline-offset: 2px;
+}
+
+main.al-hub-passages .passage-filter-count {
+  color: var(--al-ink-2);
+  font: 600 17px/1.3 var(--al-sans);
+}
+
+main.al-hub-passages .passage-hub-nav {
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+main[data-design="library"].al-hub-passages .passage-hub-nav a {
+  min-height: 44px;
+  padding: 9px 18px;
+  display: inline-flex;
+  align-items: center;
+  border: 2px solid var(--al-line-2);
+  border-radius: 999px;
+  color: var(--al-ink);
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub-passages .passage-hub-nav a:hover {
+  border-color: var(--al-ink);
+}
+
+main.al-hub-passages .passage-room {
+  padding-top: 72px;
+  scroll-margin-top: 16px;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-passages .passage-room-head {
+  margin-bottom: 32px;
+}
+
+main.al-hub-passages .passage-room-head h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+main.al-hub-passages .passage-room-head :is(p, span):not(:first-child) {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+}
+
+main.al-hub-passages .passage-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+main[data-design="library"].al-hub-passages .passage-card {
+  min-height: 0;
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  box-shadow: none;
+  color: var(--al-ink);
+  text-decoration: none;
+  transform: none;
+  transition: background-color 0.15s ease;
+}
+
+main[data-design="library"].al-hub-passages .passage-card:hover {
+  background: var(--al-tint-2);
+}
+
+main.al-hub-passages .passage-card::before,
+main.al-hub-passages .passage-card::after {
+  content: none;
+}
+
+main.al-hub-passages .passage-card small {
+  color: var(--al-ink-3);
+  font: 600 15px/1.35 var(--al-sans);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+main.al-hub-passages .passage-card blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--al-ink);
+  font: 500 24px/1.3 var(--al-serif);
+  quotes: none;
+}
+
+main.al-hub-passages .passage-card blockquote::before,
+main.al-hub-passages .passage-card blockquote::after {
+  content: none;
+}
+
+main[data-design="library"].al-hub-passages .passage-card:hover blockquote {
+  color: var(--al-accent);
+}
+
+main.al-hub-passages .passage-card p {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* --- Close readings: narrower screens ------------------------------------------------- */
+
+@media (max-width: 1100px) {
+  main.al-passage .passage-spread {
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+    gap: 48px;
+  }
+
+  main.al-passage :is(.passage-after, .passage-classroom, .passage-context) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-passage .passage-classroom > h2,
+  main.al-passage .passage-classroom article {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+/* site.js moves to a reader's note below this width. */
+@media (max-width: 899px) {
+  main.al-passage .passage-spread {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-passage-band-grid {
+    grid-template-columns: minmax(0, 1fr) 150px;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  main.al-passage > :not(.al-passage-band) {
+    width: min(100% - 40px, var(--al-wide));
+  }
+
+  .al-passage-band-grid {
+    padding-top: 24px;
+    padding-bottom: 44px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-passage-band .book-breadcrumb {
+    margin-bottom: 28px;
+  }
+
+  .al-passage-cover {
+    display: none;
+  }
+
+  main[data-design="library"] .al-passage-band h1 {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  .al-passage-deck {
+    font-size: 19px;
+  }
+
+  main.al-passage .passage-text {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  main.al-passage .passage-text .verse-line {
+    padding-left: 1.1em;
+    text-indent: -1.1em;
+  }
+
+  main.al-passage .passage-paper:has(.ln) .passage-text,
+  main.al-passage .paper-verse .passage-text:not(.passage-prose) {
+    margin-left: 0;
+  }
+
+  main.al-passage .passage-text .ln {
+    display: none;
+  }
+
+  main.al-passage .passage-margin article {
+    padding: 14px 14px 16px 44px;
+  }
+
+  main.al-passage .passage-margin article > span {
+    left: 14px;
+    top: 15px;
+  }
+
+  main.al-passage .passage-after,
+  main.al-passage .passage-classroom,
+  main.al-passage .passage-related,
+  main.al-passage .context-image-shelf {
+    margin-top: 72px;
+  }
+
+  main.al-passage .passage-question {
+    margin-top: 64px;
+    padding: 36px 24px;
+  }
+
+  main.al-passage .passage-context {
+    margin-top: 72px;
+    padding: 32px 22px;
+  }
+
+  main.al-passage .passage-routes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-hub-passages .passage-card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .al-passage-band {
+    background: none !important;
+    color: #000000;
+  }
+
+  main[data-design="library"] .al-passage-band h1,
+  .al-passage-kicker,
+  .al-passage-deck,
+  .al-passage-facts {
+    color: #000000 !important;
+  }
+
+  .al-passage-band .book-breadcrumb,
+  .al-passage-cover,
+  main.al-passage :is(.passage-context, .passage-related, .context-image-shelf, .passage-end-nav) {
+    display: none !important;
+  }
+
+  main.al-passage .passage-spread {
+    display: block;
+  }
+
+  main.al-passage .passage-question {
+    background: none;
+    color: #000000;
+  }
+
+  main.al-passage .passage-question :is(h2, p) {
+    color: #000000;
+  }
+}
+
+/* --- A Study Edition ---------------------------------------------------------------------
+   The printed study book: its cover on the study navy, what it is for, what
+   it contains and where to buy it, with its guide and its standard edition. */
+
+.al-study-hero.has-cover {
+  --hero-ground: var(--al-navy);
+}
+
+.al-study-edition .al-work-intro-text {
+  max-width: 50em;
+}
+
+.al-study-contents {
+  margin: 0;
+  padding: 0 !important;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.al-study-contents li {
+  padding-left: 22px;
+  position: relative;
+  color: var(--al-ink);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.al-study-contents li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  position: absolute;
+  top: 0.55em;
+  left: 0;
+  border-radius: 50%;
+  background: var(--al-accent);
+}
+
+.al-study-edition .al-work-formats {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 620px;
+}
+
+.al-study-edition .al-work-foot {
+  padding-top: 56px;
+}
+
+/* --- A writer's page --------------------------------------------------------------------
+   The browsing band in the colour of the writer's first book, then the dates,
+   the life, how they write, the books, how to read them, the close readings
+   and the sources. */
+
+main.al-hub-author .hub-dates {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px 40px;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-author .hub-dates > div {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub-author .hub-dates dt {
+  color: var(--al-ink);
+  font: 800 36px/1.05 var(--al-sans);
+  letter-spacing: -0.02em;
+}
+
+main.al-hub-author .hub-dates dd {
+  margin: 8px 0 0;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+main.al-hub-author :is(.author-opening, .author-method, .author-shelf, .author-reading-path, .book-passage-shelf, .author-sources) {
+  margin-top: 104px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-author .al-hub-head + .author-opening {
+  margin-top: 0;
+}
+
+main.al-hub-author :is(.author-opening, .author-method, .author-shelf, .author-reading-path, .book-passage-shelf, .author-sources) h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+/* The life: the heading beside the text. */
+main.al-hub-author .author-opening > div,
+main.al-hub-author .author-reading-path,
+main.al-hub-author .author-sources {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 0 72px;
+  align-items: start;
+}
+
+main.al-hub-author .author-sources > p {
+  margin-bottom: 20px !important;
+}
+
+main.al-hub-author .author-opening > div > h2 {
+  grid-column: 1;
+  grid-row: 1 / span 30;
+}
+
+main.al-hub-author .author-opening > div > :not(h2) {
+  grid-column: 2;
+  max-width: 36em;
+}
+
+main.al-hub-author .author-opening p {
+  margin-bottom: 1.1em !important;
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+main.al-hub-author .author-method .section-title {
+  margin: 0 0 36px;
+  padding: 0;
+  border: 0;
+}
+
+main.al-hub-author .author-method-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 64px;
+}
+
+main.al-hub-author .author-method-grid article {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+main.al-hub-author .author-method-grid h3 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+main.al-hub-author .author-method-grid p {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main.al-hub-author .author-shelf > h2 {
+  margin-bottom: 40px;
+}
+
+main.al-hub-author .author-reading-path {
+  padding: 56px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+main.al-hub-author .author-reading-path p {
+  margin-bottom: 1em !important;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+main[data-design="library"].al-hub-author .author-reading-path a {
+  font: 700 18px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+main[data-design="library"].al-hub-author .author-reading-path a:hover {
+  text-decoration: underline;
+}
+
+main.al-hub-author .book-passage-shelf-head {
+  margin-bottom: 32px;
+}
+
+main.al-hub-author .book-passage-shelf-head p {
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+}
+
+main.al-hub-author .book-passage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+main[data-design="library"].al-hub-author .book-passage-grid a {
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  color: var(--al-ink);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+
+main[data-design="library"].al-hub-author .book-passage-grid a:hover {
+  background: var(--al-tint-2);
+}
+
+main.al-hub-author .book-passage-grid span {
+  color: var(--al-ink-3);
+  font: 600 15px/1.35 var(--al-sans);
+}
+
+main.al-hub-author .book-passage-grid blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: 500 24px/1.3 var(--al-serif);
+  quotes: none;
+}
+
+main[data-design="library"].al-hub-author .book-passage-grid a:hover blockquote {
+  color: var(--al-accent);
+}
+
+main.al-hub-author .book-passage-grid p {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+main.al-hub-author .author-sources > div {
+  grid-row: 1 / span 2;
+}
+
+main.al-hub-author .author-sources > p {
+  max-width: 36em;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main.al-hub-author .author-sources .source-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  font: 500 17px/1.45 var(--al-sans);
+}
+
+@media (max-width: 900px) {
+  main.al-hub-author .author-opening > div,
+  main.al-hub-author .author-reading-path,
+  main.al-hub-author .author-sources,
+  main.al-hub-author .author-method-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  main.al-hub-author .author-opening > div > h2,
+  main.al-hub-author .author-opening > div > :not(h2),
+  main.al-hub-author .author-sources > div {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  main.al-hub-author :is(.author-opening > div, .author-reading-path, .author-sources) > :is(h2, div) {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 560px) {
+  main.al-hub-author :is(.author-opening, .author-method, .author-shelf, .author-reading-path, .book-passage-shelf, .author-sources) {
+    margin-top: 72px;
+  }
+
+  main.al-hub-author .author-reading-path {
+    padding: 32px 22px;
+  }
+
+  main.al-hub-author .hub-dates dt {
+    font-size: 30px;
+  }
+
+  main.al-hub-author .author-opening p {
+    font-size: 18px;
+  }
+
+  main.al-hub-author .book-passage-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

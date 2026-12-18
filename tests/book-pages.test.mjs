@@ -11,8 +11,9 @@ test('a book page introduces the book once and shows its cover', { skip: !haveDi
   for (const slug of ['macbeth', 'hamlet', 'jane-eyre', 'the-odyssey', 'the-overcoat', 'selected-poems-of-john-skelton', 'a-victorian-christmas']) {
     const page = main(built(slug));
     assert.equal((page.match(/<h1\b/g) || []).length, 1, slug);
-    assert.equal((page.match(/class="book-top /g) || []).length, 1, slug + ' has more than one opening');
-    assert.match(page, /<figure class="book-cover"><img [^>]*src="[^"]+"/, slug + ' has no cover');
+    const opening = page.includes('class="book-page al-work"') ? /class="al-work-hero[ "]/g : /class="book-top /g;
+    assert.equal((page.match(opening) || []).length, 1, slug + ' has more than one opening');
+    assert.match(page, /<figure class="book-cover(?: [^"]*)?"><img [^>]*src="[^"]+"/, slug + ' has no cover');
     assert.doesNotMatch(page, /edition-sample|astor-toolkit|class="quick-facts|class="edition-card|Standard or expanded scholarship/, slug + ' still has a retired panel');
     assert.doesNotMatch(page, /\/assets\/samples\//, slug + ' still shows inside pages');
   }

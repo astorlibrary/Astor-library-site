@@ -93,7 +93,7 @@ html body {
 
 /* One family for everything but code. Typed email addresses and passwords
    keep the system face, where a 1 and an l must not be confused. */
-html body :not(code, pre, kbd, samp, var, tt) {
+html body :not(code, pre, kbd, samp, var, tt, .al-masthead, .al-masthead *, .al-colophon, .al-colophon *, .astor-palette, .astor-palette *) {
   font-family: var(--h-serif) !important;
 }
 
@@ -120,7 +120,7 @@ html body :is(table, .tnum, .isbn, [data-isbn], .rx-score, .rx-results-score, .a
    book's own page, the collections, the indexes of guides and close readings,
    and the writers' and subjects' pages set theirs larger still (see
    editorial.css). */
-html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *, main.book-page .book-top *, main.collection-page > .page-intro *, main.guides-home .guides-intro *, main.passage-room-page .hub-intro *, main.author-profile-page > .hub-intro *, main.subject-guide-page > .hub-intro *, main[data-hub="routes"] > .hub-intro *, main[data-hub="classic"] > .hub-intro *, main:has(> .site-index-quick) > .page-intro *, main.guide-home .guide-intro *) {
+html body h1:not(.al-masthead *, .al-colophon *, .home *, .season-page *, .rx-hero *, .rx-results *, .home-season *, main.book-page .book-top *, main.collection-page > .page-intro *, main.guides-home .guides-intro *, main.passage-room-page .hub-intro *, main.author-profile-page > .hub-intro *, main.subject-guide-page > .hub-intro *, main[data-hub="routes"] > .hub-intro *, main[data-hub="classic"] > .hub-intro *, main:has(> .site-index-quick) > .page-intro *, main.guide-home .guide-intro *) {
   font-weight: 400 !important;
   font-size: clamp(38px, 4.5vw, 60px) !important;
   line-height: 1.04 !important;
@@ -131,16 +131,16 @@ html body :is(h1, h2, h3, h4) em {
   font-style: italic;
 }
 
-html body :is(h2, h3, h4):not(.home *, .season-page *, .rx-hero *, .rx-results *, .home-season *) {
+html body :is(h2, h3, h4):not(.al-masthead *, .al-colophon *, .home *, .season-page *, .rx-hero *, .rx-results *, .home-season *) {
   font-weight: 500;
   letter-spacing: 0 !important;
 }
 
 /* --- No shadows, glows or rounded boxes ------------------------------------- */
 
-html body *,
-html body *::before,
-html body *::after {
+html body :not(.al-masthead, .al-masthead *, .al-colophon, .al-colophon *, .astor-palette, .astor-palette *),
+html body :not(.al-masthead, .al-masthead *, .al-colophon, .al-colophon *, .astor-palette, .astor-palette *)::before,
+html body :not(.al-masthead, .al-masthead *, .al-colophon, .al-colophon *, .astor-palette, .astor-palette *)::after {
   box-shadow: none !important;
   text-shadow: none !important;
   border-radius: 0 !important;

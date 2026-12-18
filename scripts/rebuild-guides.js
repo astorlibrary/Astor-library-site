@@ -11,8 +11,10 @@
 
 const fs = require('fs');
 const path = require('path');
+const { writtenPhrase } = require('./written-phrase');
 const { loadBooks, SET_TEXTS } = require('./book-data');
 const { inScene, quoteOpening } = require('./book-places');
+const { workArt } = require('./work-art');
 
 const root = process.cwd();
 const guidesRoot = path.join(root, 'guides');
@@ -97,14 +99,32 @@ function contentsNav(book, current, bookInfo) {
     '<a class="guide-toc-book" href="' + escapeHtml(book.href) + '#buy">' + cover + '<span><b>The Astor edition</b><small>The complete text in print, annotated</small></span></a>' +
     '<a class="guide-toc-revise" href="/play/?book=' + escapeHtml(book.slug) + '">Revise ' + escapeHtml(shortTitle(book)) + '</a>' +
     '</div>';
-  const items = SECTIONS.map(section => {
+  const items = [{ slug: '', title: 'Overview' }, ...SECTIONS].map(section => {
     const here = section.slug === current;
-    return '<li><a href="' + guideHref(book.slug, section.slug) + '"' + (here ? ' aria-current="page"' : '') + '>' +
+    return '<li><a href="' + guideHref(book.slug, section.slug || undefined) + '"' + (here ? ' aria-current="page"' : '') + '>' +
       escapeHtml(section.title) + '</a></li>';
   }).join('');
   return '<nav class="guide-toc" aria-label="' + escapeHtml(shortTitle(book)) + ' study guide">' +
-    '<p class="guide-toc-title"><a href="' + guideHref(book.slug) + '">' + escapeHtml(shortTitle(book)) + '</a></p>' +
+    '<p class="guide-toc-title">Study guide</p>' +
     '<ol>' + items + '</ol>' + edition + '</nav>';
+}
+
+// The band that opens every page of a guide: the book's title and the page's,
+// over the picture that opens the book's own page, where it has one.
+function guideBand(book, { crumbs, kicker, heading, home }) {
+  const art = workArt(book.slug);
+  const opening = art && art.opening;
+  const picture = opening
+    ? '<figure class="al-guide-picture"><img src="' + escapeHtml(opening.files['1600'].path) + '" srcset="' +
+      Object.values(opening.files).map(file => escapeHtml(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="(min-width: 900px) 50vw, 100vw"' +
+      ' width="' + opening.files['1600'].width + '" height="' + opening.files['1600'].height + '" alt="' + escapeHtml(opening.alt) + '" style="object-position: ' + escapeHtml(art.focus) + '"' +
+      (home ? ' fetchpriority="high"' : '') + ' decoding="async">' +
+      '<figcaption><cite>' + escapeHtml(opening.title) + '</cite> (detail). ' + escapeHtml(opening.artist) + ', ' + escapeHtml(opening.date) + '. <a href="/picture-credits/#work-' + escapeHtml(book.slug) + '">Credits</a></figcaption></figure>'
+    : '';
+  return '<header class="al-guide-band' + (opening ? ' has-picture' : '') + (home ? ' is-home' : '') + '">' +
+    '<div class="al-wrap al-guide-band-inner"><div class="al-guide-band-text">' + crumbs +
+    '<p class="al-guide-kicker">' + kicker + '</p>' +
+    '<h1>' + escapeHtml(heading) + '</h1></div></div>' + picture + '</header>';
 }
 
 // Verse quotations mark their line ends with " / "; in a play or a poem the
@@ -622,24 +642,7 @@ function sourceNote(book) {
   return '<p class="guide-small guide-source">Quotations are from ' + sourceLabelHtml(named) + (book.referenceStyle ? '. References give the ' + escapeHtml(book.referenceStyle) : '') + '.</p>';
 }
 
-// "Written 1843", but not "Written Drafted 1796–97": a record's note on when
-// a book was written is sometimes a date and sometimes a phrase with its own
-// verb, and each needs a different way in.
-function writtenPhrase(written) {
-  const text = String(written || '').trim();
-  if (!text) return '';
-  // Already has its verb: "Drafted…", "Begun…", "Composed…", "Planned…".
-  if (/^(Drafted|Begun|Composed|Researched|Planned|Dictated|Revised|Finished|Started)\b/.test(text)) return text;
-  // "Early 1590s", "Mid-1890s, largely at Woking".
-  if (/^(Early|Mid|Late)[ -]/.test(text)) return 'Written in the ' + text.charAt(0).toLowerCase() + text.slice(1);
-  // "Out of a canoe journey…", "Between 1893 and 1936…", "In the 1720s", "About 1905–1923", "Mostly between…".
-  if (/^(Out of|Between|In the|About|Mostly|Probably|Over|During|After|Before|From)\b/.test(text)) return 'Written ' + text.charAt(0).toLowerCase() + text.slice(1);
-  // A date: "1843", "c. 1606", "1846–47".
-  if (/^(c\. ?)?\d/.test(text)) return 'Written ' + text;
-  // Anything else is a note in its own words ("The Yellow Wall-Paper in two days…").
-  return 'Written: ' + text;
-}
-
+// "Written 1843", but not "Written Drafted 1796–97": see written-phrase.js.
 function writtenLine(book) {
   const parts = [];
   const written = writtenPhrase(book.written);
@@ -662,10 +665,17 @@ function numberWord(n) {
 }
 
 const CONTENTS_NOTE = {
-  'what-happens': () => '',
+  'what-happens': book => {
+    const stages = book.structure || [];
+    if (stages.length < 2) return '';
+    const acts = stages.every(stage => /^Act\b/.test(stage.label));
+    const scenes = stages.every(stage => (stage.scenes || []).length);
+    const line = numberWord(stages.length) + (acts ? ' acts' : ' parts') + (acts && scenes ? ', scene by scene' : '');
+    return line.charAt(0).toUpperCase() + line.slice(1);
+  },
   characters: book => listNames(book.characters.map(character => character.shortName || character.name)),
   themes: book => listNames(book.themes.map(theme => theme.name), 2),
-  quotations: () => '',
+  quotations: book => book.quotations.length > 1 ? book.quotations.length + ' lines' : '',
   'form-and-language': book => (book.techniques.length ? listNames(book.techniques.map(technique => technique.name), 2) : ''),
   context: book => {
     const parts = [];
@@ -686,24 +696,26 @@ function guideIndex(book, bookInfo) {
     return '<li><a href="' + guideHref(book.slug, section.slug) + '">' +
       '<span class="guide-contents-name">' + escapeHtml(section.title) + (note ? '<small>' + escapeHtml(note) + '</small>' : '') + '</span></a></li>';
   }).join('') + '</ol>';
-  const body = `<main class="page-wrap guide guide-home" data-guide="${escapeHtml(book.slug)}" data-guide-title="${escapeHtml(shortTitle(book))}" data-guide-href="${escapeHtml(book.href)}">
-  <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/guides/">Study guides</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(shortTitle(book))}</span></nav>
-  <header class="guide-intro">
-    <div class="guide-intro-text">
-      <p class="guide-author">${escapeHtml(book.author)}</p>
-      <h1>${escapeHtml(shortTitle(book))}</h1>
-      <p class="guide-kind">A study guide</p>
-      <p class="guide-summary">${escapeHtml(book.summary)}</p>
-      ${writtenLine(book)}
+  const crumbs = '<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/guides/">Study guides</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(shortTitle(book)) + '</span></nav>';
+  const body = `<main class="page-wrap guide guide-home al-guide" data-design="library" data-guide="${escapeHtml(book.slug)}" data-guide-title="${escapeHtml(shortTitle(book))}" data-guide-href="${escapeHtml(book.href)}">
+  ${guideBand(book, { crumbs, kicker: 'Study guide · ' + escapeHtml(book.author), heading: shortTitle(book), home: true })}
+  <section class="al-section guide-intro" aria-label="Introduction">
+    <div class="al-wrap guide-intro-grid">
+      <div class="guide-intro-text">
+        <p class="guide-summary">${escapeHtml(book.summary)}</p>
+        ${writtenLine(book)}
+        <p class="guide-links"><a class="al-button guide-link-main" href="/play/?book=${escapeHtml(book.slug)}">Revise ${escapeHtml(shortTitle(book))}</a><a class="al-arrow" href="${escapeHtml(book.href)}">The Astor edition</a><button class="guide-save" type="button" data-guide-save hidden>Save to My Library</button></p>
+      </div>
+      ${cover}
     </div>
-    ${cover}
-  </header>
-  <section class="guide-contents-block" aria-labelledby="guide-contents-title">
-    <h2 id="guide-contents-title">Contents</h2>
-    ${contents}
   </section>
-  <p class="guide-links"><a class="guide-link-main" href="/play/?book=${escapeHtml(book.slug)}">Revise ${escapeHtml(shortTitle(book))}</a><a href="${escapeHtml(book.href)}#buy">The Astor edition in print</a><button class="guide-save" type="button" data-guide-save hidden>Save to My Library</button></p>
-  ${sourceNote(book)}
+  <section class="al-section is-tint guide-contents-block" aria-labelledby="guide-contents-title">
+    <div class="al-wrap">
+      <h2 id="guide-contents-title">Contents</h2>
+      ${contents}
+      ${sourceNote(book)}
+    </div>
+  </section>
 </main>`;
   return shell({
     title: shortTitle(book) + ' Study Guide | Astor Library',
@@ -717,19 +729,17 @@ function guideSection(book, section, index, bookInfo) {
   const next = SECTIONS[index + 1];
   const previous = SECTIONS[index - 1];
   const pager = '<nav class="guide-pager" aria-label="Next and previous">' +
-    (previous ? '<a class="guide-pager-prev" href="' + guideHref(book.slug, previous.slug) + '"><small>Previous</small>' + escapeHtml(previous.title) + '</a>' : '<a class="guide-pager-prev" href="' + guideHref(book.slug) + '"><small>Back to</small>Contents</a>') +
+    (previous ? '<a class="guide-pager-prev" href="' + guideHref(book.slug, previous.slug) + '"><small>Previous</small>' + escapeHtml(previous.title) + '</a>' : '<a class="guide-pager-prev" href="' + guideHref(book.slug) + '"><small>Back to</small>Overview</a>') +
     (next ? '<a class="guide-pager-next" href="' + guideHref(book.slug, next.slug) + '"><small>Next</small>' + escapeHtml(next.title) + '</a>' : '<a class="guide-pager-next" href="/play/?book=' + escapeHtml(book.slug) + '"><small>Next</small>Revise ' + escapeHtml(shortTitle(book)) + '</a>') +
     '</nav>';
   const extra = section.slug === 'quotations' ? sourceNote(book) : '';
-  const body = `<main class="page-wrap guide guide-part" data-guide="${escapeHtml(book.slug)}" data-guide-title="${escapeHtml(shortTitle(book))}" data-guide-href="${escapeHtml(book.href)}" data-guide-section="${section.slug}">
-  <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/guides/">Study guides</a><span aria-hidden="true">/</span><a href="${guideHref(book.slug)}">${escapeHtml(shortTitle(book))}</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(section.title)}</span></nav>
-  <div class="guide-layout">
+  const crumbs = '<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/guides/">Study guides</a><span aria-hidden="true">/</span><a href="' + guideHref(book.slug) + '">' + escapeHtml(shortTitle(book)) + '</a><span aria-hidden="true">/</span><span aria-current="page">' + escapeHtml(section.title) + '</span></nav>';
+  const kicker = '<a href="' + escapeHtml(book.href) + '">' + escapeHtml(shortTitle(book)) + '</a> · ' + escapeHtml(book.author);
+  const body = `<main class="page-wrap guide guide-part al-guide" data-design="library" data-guide="${escapeHtml(book.slug)}" data-guide-title="${escapeHtml(shortTitle(book))}" data-guide-href="${escapeHtml(book.href)}" data-guide-section="${section.slug}">
+  ${guideBand(book, { crumbs, kicker, heading: section.title })}
+  <div class="al-wrap guide-layout">
     ${contentsNav(book, section.slug, bookInfo)}
-    <article class="guide-article">
-      <header class="guide-head">
-        <p class="guide-author"><a href="${guideHref(book.slug)}">${escapeHtml(shortTitle(book))}</a> · ${escapeHtml(book.author)}</p>
-        <h1>${escapeHtml(section.title)}</h1>
-      </header>
+    <article class="guide-article" aria-label="${escapeHtml(section.title)}">
       <div class="guide-body guide-body-${section.slug}">
         ${RENDER[section.slug](book)}
         ${extra}
@@ -747,6 +757,20 @@ function guideSection(book, section, index, bookInfo) {
   });
 }
 
+// Writers are listed by surname, a particle going with it ("Le Fanu"). A
+// book by several is listed under the first named ("Washington Irving, Edgar
+// Allan Poe and others"), and brothers under their shared name ("George and
+// Weedon Grossmith").
+function surnameKey(name) {
+  const parts = String(name || '').trim().split(/,\s*|\s+and\s+/);
+  const first = parts.length > 1 && !/\s/.test(parts[0]) ? parts[0] + ' ' + parts[1].split(/\s+/).pop() : parts[0];
+  const words = first.split(/\s+/);
+  const at = words.length > 2 && /^(?:le|la|de|du|von|van|der)$/i.test(words[words.length - 2]) ? words.length - 2 : words.length - 1;
+  return words.slice(at).join(' ') + ' ' + words.slice(0, at).join(' ');
+}
+
+// The list of study guides: by the exam a book is set for, by title within
+// its collection, and by writer. The find box narrows the titles.
 function guidesHome(books, discovery) {
   const byCollection = new Map();
   for (const book of books) {
@@ -771,26 +795,52 @@ function guidesHome(books, discovery) {
   // likely to have come for, each with a way straight to the two pages an
   // essay draws on. The order is AQA's, plays then novels.
   const setTexts = SET_TEXTS.map(slug => books.find(book => book.slug === slug)).filter(Boolean);
+  const coverOf = book => (discovery.books.find(item => item.href === book.href) || {}).image;
   const setGroup = setTexts.length
-    ? '<section class="guides-group guides-set" aria-labelledby="guides-set-title" data-guides-set><h2 id="guides-set-title">Set for GCSE</h2>' +
-      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p>' +
+    ? '<section class="guides-group guides-set" id="set-texts" aria-labelledby="guides-set-title" data-guides-set><div class="al-wrap"><div class="al-guides-head"><h2 id="guides-set-title">Set for GCSE</h2>' +
+      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p></div>' +
       '<ul class="guides-list guides-set-list">' + setTexts.map(book =>
-        '<li><a href="' + guideHref(book.slug) + '"><span class="guides-title">' + escapeHtml(shortTitle(book)) + '</span><span class="guides-author">' + escapeHtml(book.author) + '</span></a>' +
+        '<li><a href="' + guideHref(book.slug) + '">' +
+        (coverOf(book) ? '<img class="guides-set-cover" src="' + escapeHtml(coverOf(book)) + '" alt="" width="360" height="540" loading="lazy" decoding="async">' : '') +
+        '<span class="guides-title">' + escapeHtml(shortTitle(book)) + '</span><span class="guides-author">' + escapeHtml(book.author) + '</span></a>' +
         '<span class="guides-set-links"><a href="' + guideHref(book.slug, 'quotations') + '">Key quotations</a><a href="' + guideHref(book.slug, 'themes') + '">Themes</a></span></li>').join('') +
-      '</ul></section>'
+      '</ul></div></section>'
     : '';
-  const body = `<main class="page-wrap guides-home">
-  <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
-  <header class="guides-intro">
-    <h1>Study guides</h1>
-    <form class="guides-find" action="/explore/" role="search" data-guides-find>
-      <label class="astor-visually-hidden" for="guides-find-input">Find a guide</label>
-      <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
-      <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
-    </form>
+  // Each writer once, by surname, with the guides to their books.
+  const writers = new Map();
+  for (const book of books) {
+    if (!writers.has(book.author)) writers.set(book.author, []);
+    writers.get(book.author).push(book);
+  }
+  const writerList = [...writers.keys()].sort((a, b) => surnameKey(a).localeCompare(surnameKey(b))).map(name => {
+    const page = (discovery.authors || []).find(author => author.title === name);
+    const heading = page ? '<a class="al-guides-writer" href="' + escapeHtml(page.href) + '">' + escapeHtml(name) + '</a>' : '<span class="al-guides-writer">' + escapeHtml(name) + '</span>';
+    const titles = writers.get(name).sort((a, b) => shortTitle(a).localeCompare(shortTitle(b)));
+    return '<li>' + heading + '<ul>' + titles.map(book => '<li><a href="' + guideHref(book.slug) + '">' + escapeHtml(shortTitle(book)) + '</a></li>').join('') + '</ul></li>';
+  }).join('');
+  const body = `<main class="page-wrap guides-home al-guides-home" data-design="library">
+  <header class="al-guide-band is-home al-guides-band">
+    <div class="al-wrap al-guide-band-inner"><div class="al-guide-band-text">
+      <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Astor Library</a><span aria-hidden="true">/</span><span aria-current="page">Study guides</span></nav>
+      <h1>Study guides</h1>
+      <p class="al-guides-count">${books.length} books</p>
+      <form class="guides-find" action="/explore/" role="search" data-guides-find>
+        <label class="astor-visually-hidden" for="guides-find-input">Find a guide</label>
+        <input id="guides-find-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="A title or a writer">
+        <p class="guides-find-status" data-guides-find-status aria-live="polite"></p>
+      </form>
+      <nav class="al-guides-ways" aria-label="Ways to browse"><a href="#set-texts">Set for GCSE</a><a href="#by-title">By title</a><a href="#by-writer">By writer</a></nav>
+    </div></div>
   </header>
   ${setGroup}
-  ${sections}
+  <div class="al-wrap al-guides-titles" id="by-title">
+    <h2 class="al-guides-heading">By title</h2>
+    ${sections}
+  </div>
+  <section class="al-guides-writers" id="by-writer" aria-labelledby="by-writer-title" data-guides-writers>
+    <div class="al-wrap"><h2 class="al-guides-heading" id="by-writer-title">By writer</h2>
+    <ul class="al-guides-writer-list">${writerList}</ul></div>
+  </section>
 </main>`;
   return shell({
     title: 'Study Guides | Astor Library',

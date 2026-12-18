@@ -23,7 +23,11 @@ const CORE = [
   '/assets/editorial.css',
   '/assets/house.css',
   '/assets/theme.css',
+  '/assets/library.css',
+  '/assets/library-app.css',
   '/assets/fonts/eb-garamond-latin.woff2',
+  '/assets/fonts/source-serif-4-latin-opsz-normal.woff2',
+  '/assets/fonts/schibsted-grotesk-latin-wght-normal.woff2',
   '/assets/astor-study.css',
   '/assets/revise-index.json'
 ].concat(MODULES);

@@ -1,7 +1,7 @@
 // Development only: every homepage seasonal variant on one page.
 //
 // The homepage shows one seasonal supplement at a time, chosen by date from
-// scripts/home-calendar.json. This page prints all sixteen in calendar order
+// the features in scripts/homepage.json. This page prints all sixteen in calendar order
 // (the nine collections and the seven features between them), each with the
 // dates it runs, so they can be reviewed together in light and dark. It lives
 // under docs/, which the build leaves out, so it is never published.
@@ -20,7 +20,7 @@ const path = require('path');
 
 const root = path.resolve(__dirname, '../../..');
 const up = '../../../';
-const calendar = JSON.parse(fs.readFileSync(path.join(root, 'scripts', 'home-calendar.json'), 'utf8'));
+const { calendar } = require(path.join(root, 'scripts', 'homepage-data'));
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const day = md => { const [m, d] = md.split('-').map(Number); return d + ' ' + MONTHS[m - 1]; };
 const when = theme => theme.when.map(w => {

@@ -7,9 +7,9 @@
    scripts/seasonal-data.json. The dress comes off by itself when the dates
    pass; ?season=halloween previews it out of season.
 
-   The dress is set in the house manner, in the colours of the collection's
-   own pages (seasons.css): no drawn ornament, and nothing laid over a
-   cover. */
+   The dress is set in the current type (the sans of the masthead), in the
+   colours of the collection's own pages: no drawn ornament, and nothing
+   laid over a cover. */
 
 .astor-season-ribbon,
 .astor-season-badge {
@@ -42,12 +42,11 @@ html[data-season="halloween"] .astor-season-ribbon[data-season-ribbon="halloween
   align-items: baseline;
   justify-content: center;
   gap: 2px 16px;
-  padding: 7px 20px 8px;
-  border-bottom: 1px solid rgba(227, 165, 82, 0.35);
+  padding: 10px 20px 11px;
   background: var(--season-night);
   color: var(--season-night-ink);
-  font-family: var(--h-serif, "EB Garamond", Georgia, serif);
-  font-size: 17px;
+  font-family: var(--al-sans, "Helvetica Neue", Arial, sans-serif);
+  font-size: 16px;
   line-height: 1.35;
   text-align: center;
   text-decoration: none;
@@ -55,21 +54,17 @@ html[data-season="halloween"] .astor-season-ribbon[data-season-ribbon="halloween
 
 html[data-season="halloween"] .astor-season-ribbon strong {
   color: var(--season-night-accent);
-  font-weight: 400;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.08em;
+  font-weight: 700;
   white-space: nowrap;
 }
 
 html[data-season="halloween"] .astor-season-ribbon-note {
   color: var(--season-night-soft);
-  font-style: italic;
 }
 
 html[data-season="halloween"] .astor-season-ribbon-link {
   color: var(--season-night-ink);
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.07em;
+  font-weight: 600;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
@@ -94,11 +89,15 @@ html[data-season="halloween"] .astor-season-badge[data-season-badge="halloween"]
 
 html[data-season="halloween"] .astor-season-badge a {
   color: var(--season-accent);
-  font-family: var(--h-serif, "EB Garamond", Georgia, serif);
-  font-size: 17px;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.07em;
+  font-family: var(--al-sans, "Helvetica Neue", Arial, sans-serif);
+  font-size: 16px;
+  font-weight: 600;
   text-decoration: none;
+}
+
+/* On a book's dark opening band it takes the lamp colour of the ribbon. */
+html[data-season="halloween"] .al-work-hero .astor-season-badge a {
+  color: var(--season-night-accent);
 }
 
 html[data-season="halloween"] .astor-season-badge a:hover,

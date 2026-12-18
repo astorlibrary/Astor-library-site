@@ -1,0 +1,117 @@
+/* Astor Library: the working pages in the current type.
+
+   Revise, Explore, Today and My Library are built from interactive parts
+   (quizzes, flashcards, the timeline, the map, search) whose layout lives in
+   astor-study.css and the older stylesheets. Their colours already come from
+   the current palette through the house tokens in navigation.css. This file
+   loads after all of them on those pages (the build marks their <main> with
+   al-app) and gives them the current type: the sans for headings, controls
+   and labels, the serif for the lines of the books themselves, large bold
+   headings and no small capitals or tracked letters.
+
+   Every rule is anchored on #main-content.al-app, so it outranks the older
+   house rules without touching the header, the footer or any other page. */
+
+html body #main-content.al-app *:not(:where(code, pre, kbd, samp, svg, svg *)) {
+  font-family: var(--al-sans) !important;
+  font-variant-caps: normal !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+/* The words of the books, and the notes on them, stay in the reading serif. */
+html body #main-content.al-app :is(
+  blockquote, blockquote *, q, cite,
+  .rx-quote, .rx-quote *, .rx-flip-line, .rx-flip-line *, .rx-cloze-line, .rx-cloze-line *,
+  .rx-fullline, .rx-story-card-text, .rx-story-text, .rx-review-line, .rx-review-line *,
+  .rx-analysis, .rx-flip-analysis, .rx-flip-context, .rx-verdict-line,
+  .astor-quote, .astor-quote *, .astor-quote-text, .astor-quote-text *,
+  .astor-tl-text, .astor-explain, .astor-explain *
+) {
+  font-family: var(--al-serif) !important;
+}
+
+html body #main-content.al-app h1 {
+  font-weight: 800 !important;
+  font-size: clamp(44px, 5.2vw, 76px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -0.03em !important;
+  text-wrap: balance;
+}
+
+html body #main-content.al-app :is(h2, h3, h4) {
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  text-wrap: balance;
+}
+
+html body #main-content.al-app :is(button, .button, [class*="-button"], [role="tab"], summary, label, legend, select) {
+  font-weight: 600 !important;
+}
+
+html body #main-content.al-app :is(input, select, textarea) {
+  font-size: max(16px, 1em);
+}
+
+html body #main-content.al-app :is(h1, h2, h3, h4) em {
+  font-family: var(--al-sans) !important;
+  font-style: italic;
+}
+
+html body #main-content.al-app .book-breadcrumb {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+/* Names and titles set large are set bold, as headings are. */
+html body #main-content.al-app :is(b, strong, .rx-hub-today-name, .astor-tl-date, .astor-tl-title, .rx-shelf-title, .rx-results-title, .rx-library-title, .rx-acts-title, .rx-story-title) {
+  font-weight: 700 !important;
+}
+
+/* Labels are upright: italic is for the titles of books. */
+html body #main-content.al-app :is(label, legend, [class*="-label"]) {
+  font-style: normal !important;
+}
+
+/* --- About, Privacy, Picture credits and the missing-page notices -------------
+   The running text is the reading serif at the size of the rest of the
+   site; headings, labels, forms and links in rows are the sans. */
+
+html body #main-content.al-app-prose :is(
+  .about-text, .about-lede, .privacy-notice, .account-intro, .credits-rights, .season-introduction,
+  .season-deck, .page-intro .deck, .credits-list
+) :is(p, li, dd):not(.kicker, .about-role),
+html body #main-content.al-app-prose :is(
+  .about-text, .about-lede, .privacy-notice, .account-intro, .credits-rights, .season-introduction,
+  .season-deck, .page-intro .deck, .credits-list
+) :is(p, li, dd):not(.kicker, .about-role) *,
+html body #main-content.al-app-prose :is(.about-lede, .season-deck, .deck, .account-intro > p:not(.kicker)),
+html body #main-content.al-app-prose :is(.about-lede, .season-deck, .deck, .account-intro > p:not(.kicker)) * {
+  font-family: var(--al-serif) !important;
+}
+
+html body #main-content.al-app-prose :is(.about-text, .privacy-notice, .credits-rights, .season-introduction) :is(p, li) {
+  font-size: 19px !important;
+  line-height: 1.6 !important;
+  color: var(--al-ink-2);
+}
+
+html body #main-content.al-app-prose :is(.about-lede, .season-deck, .page-intro .deck, .account-intro > p:not(.kicker)) {
+  font-size: clamp(20px, 1.7vw, 24px) !important;
+  line-height: 1.5 !important;
+  color: var(--al-ink-2);
+}
+
+html body #main-content.al-app-prose :is(.about-section, .privacy-notice > section, .credits-rights, .credits-group) > h2,
+html body #main-content.al-app-prose .about-text > h2 {
+  font-size: clamp(26px, 2.4vw, 34px) !important;
+  line-height: 1.12 !important;
+}
+
+html body #main-content.al-app :is(.kicker, .about-role) {
+  font-family: var(--al-sans) !important;
+  color: var(--al-ink-3) !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  font-style: normal !important;
+}
