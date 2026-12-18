@@ -1055,7 +1055,7 @@ function addSeasonalTheme(html, source) {
     const shelf = new Set(booksFor(season));
     if (shelf.has(href) && !html.includes('data-season-badge="' + season.slug + '"')) {
       const badge = '<p class="astor-season-badge" data-season-badge="' + season.slug + '"><a href="' + seasonHref + '">' + escapeHtml(theme.badge) + ' <span aria-hidden="true">&rarr;</span></a></p>';
-      html = html.replace(/(<section class="page-intro[^"]*">\s*<div>|<div class="book-top-text">)/, '$1' + badge);
+      html = html.replace(/(<section class="page-intro[^"]*">\s*<div>|<div class="book-top-text">|<div class="al-work-hero-title">)/, '$1' + badge);
     }
     if (href === '/library/') {
       html = html.replace(/<article class="catalog-card"([^>]*)>(\s*<a class="catalog-cover" href="([^"]+)")/g, (match, attributes, rest, cardHref) =>

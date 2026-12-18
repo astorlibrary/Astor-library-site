@@ -11,6 +11,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { writtenPhrase } = require('./written-phrase');
 const { loadBooks, SET_TEXTS } = require('./book-data');
 const { inScene, quoteOpening } = require('./book-places');
 const { workArt } = require('./work-art');
@@ -641,24 +642,7 @@ function sourceNote(book) {
   return '<p class="guide-small guide-source">Quotations are from ' + sourceLabelHtml(named) + (book.referenceStyle ? '. References give the ' + escapeHtml(book.referenceStyle) : '') + '.</p>';
 }
 
-// "Written 1843", but not "Written Drafted 1796–97": a record's note on when
-// a book was written is sometimes a date and sometimes a phrase with its own
-// verb, and each needs a different way in.
-function writtenPhrase(written) {
-  const text = String(written || '').trim();
-  if (!text) return '';
-  // Already has its verb: "Drafted…", "Begun…", "Composed…", "Planned…".
-  if (/^(Drafted|Begun|Composed|Researched|Planned|Dictated|Revised|Finished|Started)\b/.test(text)) return text;
-  // "Early 1590s", "Mid-1890s, largely at Woking".
-  if (/^(Early|Mid|Late)[ -]/.test(text)) return 'Written in the ' + text.charAt(0).toLowerCase() + text.slice(1);
-  // "Out of a canoe journey…", "Between 1893 and 1936…", "In the 1720s", "About 1905–1923", "Mostly between…".
-  if (/^(Out of|Between|In the|About|Mostly|Probably|Over|During|After|Before|From)\b/.test(text)) return 'Written ' + text.charAt(0).toLowerCase() + text.slice(1);
-  // A date: "1843", "c. 1606", "1846–47".
-  if (/^(c\. ?)?\d/.test(text)) return 'Written ' + text;
-  // Anything else is a note in its own words ("The Yellow Wall-Paper in two days…").
-  return 'Written: ' + text;
-}
-
+// "Written 1843", but not "Written Drafted 1796–97": see written-phrase.js.
 function writtenLine(book) {
   const parts = [];
   const written = writtenPhrase(book.written);

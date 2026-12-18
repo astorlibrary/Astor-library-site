@@ -16,6 +16,7 @@
 
 const { firstSentence } = require('./text-excerpt');
 const { workArt } = require('./work-art');
+const { shortWrittenPhrase } = require('./written-phrase');
 
 const esc = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const plain = html => String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -23,13 +24,31 @@ const guide = (slug, part, hash) => '/guides/' + slug + '/' + (part ? part + '/'
 const words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
 const count = (n, one, many) => (words[n] || n) + ' ' + (n === 1 ? one : many);
 
+// The kind of work in a few words, from the record's genre and form, without
+// saying the same thing twice: "Ghost story collection", not "Ghost story
+// story collection"; "Sonnet sequence", not "Sonnet sequence poetry
+// collection"; "Tragic novel", not "Tragedy novel".
+const NAMES_ITS_KIND = /\b(story|tale|narrative|fable|romance|thriller|book|bildungsroman|sequence|poems|lyrics|ballad|essay|treatise|pamphlets|commonwealth|manners|memoir)$/i;
+const AS_ADJECTIVE = { satire: 'Satirical', tragedy: 'Tragic' };
+function kindOfWork(genre, form) {
+  if (!genre || !form) return genre || form;
+  if (form === 'play' || genre.toLowerCase().includes(form.toLowerCase())) return genre;
+  const last = genre.split(/\s+/).pop().toLowerCase();
+  const first = form.split(/\s+/)[0].toLowerCase();
+  if (last === first) return genre + form.slice(first.length);
+  if (/ fiction$/i.test(genre)) return genre.replace(/ fiction$/i, '') + ' ' + form;
+  if (AS_ADJECTIVE[genre.toLowerCase()]) return AS_ADJECTIVE[genre.toLowerCase()] + ' ' + form;
+  if (form === 'non-fiction' || (NAMES_ITS_KIND.test(genre) && (/\s/.test(genre) || genre === 'Romance' || genre === 'Bildungsroman'))) return genre;
+  return genre + ' ' + form;
+}
+
 function formLine(record) {
   if (!record) return '';
   const genre = String(record.genre || '').trim();
   const form = String(record.form || '').trim();
-  const kind = genre && !genre.toLowerCase().includes(form.toLowerCase()) && form ? genre + (form === 'play' ? '' : ' ' + form) : genre || form;
+  const kind = kindOfWork(genre, form);
   const parts = [kind ? kind.charAt(0).toUpperCase() + kind.slice(1) : ''];
-  if (record.written) parts.push('Written ' + String(record.written).trim().replace(/^([A-Z])/, m => m.toLowerCase()).replace(/^written /i, ''));
+  if (record.written) parts.push(shortWrittenPhrase(record.written));
   if (record.firstPublished) parts.push((Number(record.firstPublished) < 1700 ? 'First printed ' : 'First published ') + record.firstPublished);
   return parts.filter(Boolean).join(' · ');
 }
