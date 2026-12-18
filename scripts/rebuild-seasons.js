@@ -4,6 +4,7 @@ const { seasons, e, hrefFor, booksFor, resourcesFor } = require('./seasonal-help
 const design = require('./seasonal-design');
 const index = JSON.parse(fs.readFileSync('assets/content-index.json', 'utf8'));
 const bookMap = new Map(index.books.map(b => [b.href, b]));
+const thumbnails = JSON.parse(fs.readFileSync('assets/book-thumbnails.json', 'utf8'));
 function book(href) { const b = bookMap.get(href); if (!b) throw new Error('Unknown seasonal book ' + href); return b; }
 const seasonCount = ['none','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][seasons.length] || String(seasons.length);
 const SeasonCount = seasonCount.charAt(0).toUpperCase() + seasonCount.slice(1);
@@ -57,14 +58,13 @@ function yearFrom(slug) {
   return [...inCalendarOrder.slice(at + 1), ...inCalendarOrder.slice(0, at)];
 }
 
-function coverImg(b, { width = 240, eager = false } = {}) {
-  return '<img src="' + e(b.image) + '" alt="' + e(b.imageAlt) + '" width="' + width + '" height="' + Math.round(width * 1.5) + '"' + (eager ? '' : ' loading="lazy"') + '>';
-}
+// A book on a collection's shelf: the cover first and large, then the title,
+// the author, a sentence and the formats.
 function bookEntry(href) {
   const b = book(href);
-  return '<article class="season-book"><a class="season-book-image" href="' + e(href) + '">' + coverImg(b, { width: 200 }) + '</a>' +
+  return '<article class="season-book"><a class="season-book-image" href="' + e(href) + '" tabindex="-1" aria-hidden="true">' + cover(b, ' decoding="async"').replace(/ alt="[^"]*"/, ' alt=""') + '</a>' +
     '<div class="season-book-copy"><h3><a href="' + e(href) + '">' + e(b.title) + '</a></h3>' +
-    '<p class="season-book-author">' + e(authorLine(b)) + '</p><p>' + e(b.description) + '</p>' +
+    '<p class="season-book-author">' + e(authorLine(b)) + '</p><p class="season-book-text">' + e(b.description) + '</p>' +
     '<p class="season-book-meta">' + formatsOf(href) + '</p></div></article>';
 }
 // The description is a paragraph, not a span, so that the site's pass that
@@ -74,47 +74,63 @@ function resourceList(items) {
     '<span class="season-resource-title">' + e(r.title) + '</span><p class="season-resource-text">' + e(r.description) + '</p></a></li>').join('') + '</ul>';
 }
 
+// A picture hung on its own, as an exhibition hangs one: whole, large, on the
+// collection's colour, with its label beneath.
+function hung(id) {
+  return '<section class="al-season-hang" aria-label="Picture">' + design.plate(id, { sizes: '(min-width: 1000px) 60vw, 100vw', className: 'al-season-hung' }) + '</section>';
+}
+
+// Each collection is an exhibition: it opens on its picture in its own
+// colours, and its other pictures hang between the shelves. A picture either
+// hangs alone across the page before a shelf or stands beside a shelf's
+// books, in turn, so that no two are hung alike; any left over hang together
+// after the books.
 for (const s of seasons) {
   const d = design.collections[s.slug];
   const hrefs = booksFor(s); if (new Set(hrefs).size !== hrefs.length) throw new Error('Repeated seasonal book: ' + s.slug);
   const resources = resourcesFor(s, index); const free = resources.filter(r => r.type !== 'study'); const studies = resources.filter(r => r.type === 'study');
   const lead = design.picture(d.plates[0]);
-  // The other pictures go with the shelves after the first, in turn: one
-  // across the text column before a shelf, the next small in the margin under
-  // a shelf's heading, so that no two are hung alike. Any left over close the
-  // books.
   const later = d.plates.slice(1);
   const placed = s.sections.map((section, i) => i === 0 || !later.length ? null
-    : i % 2 ? { where: 'before', id: later.shift() } : { where: 'margin', id: later.shift() });
+    : i % 2 ? { where: 'before', id: later.shift() } : { where: 'beside', id: later.shift() });
   const sections = s.sections.map((section, i) => {
     const pic = placed[i];
-    const before = pic && pic.where === 'before' ? design.plate(pic.id, { sizes: '(min-width: 1000px) 720px, 100vw', className: 'season-plate-inset' }) : '';
-    const margin = pic && pic.where === 'margin' ? design.plate(pic.id, { sizes: '(min-width: 1000px) 280px, 60vw', className: 'season-plate-margin' }) : '';
-    return before + '<section class="season-books" id="shelf-' + (i + 1) + '"><div class="season-section-head"><h2>' + e(section.title) + '</h2>' +
-      (section.description ? '<p>' + e(section.description) + '</p>' : '') + margin + '</div>' +
-      '<div class="season-book-grid">' + section.books.map(bookEntry).join('') + '</div></section>';
+    const before = pic && pic.where === 'before' ? hung(pic.id) : '';
+    const beside = pic && pic.where === 'beside' ? design.plate(pic.id, { sizes: '(min-width: 1000px) 36vw, 100vw', className: 'al-season-beside' }) : '';
+    return before + '<section class="al-section season-books al-season-shelf' + (beside ? ' has-picture' : '') + '" id="shelf-' + (i + 1) + '" aria-labelledby="shelf-' + (i + 1) + '-title"><div class="al-wrap">' +
+      (beside ? '<div class="al-season-shelf-grid">' + beside + '<div>' : '') +
+      '<div class="al-season-shelf-head"><h2 id="shelf-' + (i + 1) + '-title">' + e(section.title) + '</h2>' +
+      (section.description ? '<p>' + e(section.description) + '</p>' : '') + '</div>' +
+      '<div class="season-book-grid">' + section.books.map(bookEntry).join('') + '</div>' +
+      (beside ? '</div></div>' : '') + '</div></section>';
   }).join('');
-  const gathered = later.length ? '<section class="season-plates" aria-label="More pictures">' + later.splice(0).map((id, i, all) => design.plate(id, { sizes: all.length > 1 ? '(min-width: 1000px) 560px, 100vw' : '(min-width: 1000px) 720px, 100vw' })).join('') + '</section>' : '';
-  const others = yearFrom(s.slug).map(x => '<li><a href="' + hrefFor(x) + '">' + e(headingOf(x)) + '</a> <span>' + e(datesOf(x)) + '</span></li>').join('');
+  const gathered = later.length ? '<section class="al-season-hang is-gathered" aria-label="More pictures"><div class="al-season-gathered">' + later.splice(0).map(id => design.plate(id, { sizes: '(min-width: 1000px) 30vw, 100vw' })).join('') + '</div></section>' : '';
+  const others = yearFrom(s.slug).map(x => {
+    const p = design.picture(design.collections[x.slug].plates[0]);
+    return '<li class="al-theme-' + e(x.theme) + '"><a href="' + hrefFor(x) + '"><img src="' + e(p.small.path) + '" width="' + p.small.width + '" height="' + p.small.height + '" alt="" loading="lazy" decoding="async"><span><strong>' + e(shortName(x)) + '</strong><small>' + e(datesOf(x)) + '</small></span></a></li>';
+  }).join('');
+  const shelves = s.sections.map((section, i) => '<li><a href="#shelf-' + (i + 1) + '">' + e(section.title) + '</a></li>').join('');
   const schema = {'@context':'https://schema.org','@type':'CollectionPage','@id':'https://astorlibrary.com'+hrefFor(s)+'#collection',url:'https://astorlibrary.com'+hrefFor(s),name:s.title,description:s.deck,inLanguage:'en-GB',isPartOf:{'@type':'CollectionPage',url:'https://astorlibrary.com/seasons/',name:'The Seasonal Library'},breadcrumb:{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'The Seasonal Library',item:'https://astorlibrary.com/seasons/'},{'@type':'ListItem',position:2,name:s.title,item:'https://astorlibrary.com'+hrefFor(s)}]},mainEntity:{'@type':'ItemList',itemListElement:hrefs.map((href,i)=>({'@type':'ListItem',position:i+1,url:'https://astorlibrary.com'+href,name:book(href).title}))}};
   const html = head(s.title, s.deck) +
-    '<main class="season-page theme-' + e(s.theme) + ' season-ground-' + d.ground + '" id="main-content">' +
-    '<header class="season-hero"><div class="season-wrap">' +
-    '<nav class="season-breadcrumb" aria-label="Breadcrumb"><a href="/seasons/">The Seasonal Library</a></nav>' +
-    '<div class="season-hero-grid season-hero-' + design.orientation(lead) + '"><div class="season-hero-copy">' +
-    '<h1>' + e(headingOf(s)) + '</h1><p class="season-period">' + e(datesOf(s)) + '</p></div>' +
-    design.plate(d.plates[0], { eager: true, sizes: '(min-width: 1000px) 55vw, 100vw', className: 'season-hero-plate' }) +
-    '</div></div></header>' +
-    '<div class="season-wrap season-content" id="books">' +
-    (s.intro.length ? '<div class="season-introduction">' + s.intro.map(p => '<p>' + e(p) + '</p>').join('') + '</div>' : '') +
+    '<main class="season-page al-season al-theme-' + e(s.theme) + ' theme-' + e(s.theme) + ' season-ground-' + d.ground + '" id="main-content" data-design="library">' +
+    '<header class="al-season-hero al-theme-' + e(s.theme) + ' is-' + design.orientation(lead) + '"><div class="al-season-hero-grid">' +
+    '<div class="al-season-hero-copy">' +
+    '<nav class="book-breadcrumb season-breadcrumb" aria-label="Breadcrumb"><a href="/seasons/">The Seasonal Library</a></nav>' +
+    '<div class="al-season-hero-text"><h1>' + headline(headingOf(s)) + '</h1><p class="season-period">' + e(datesOf(s)) + '</p>' +
+    '<p class="al-season-deck">' + e(s.deck) + '</p>' +
+    (s.sections.length > 1 ? '<ol class="al-season-contents" aria-label="The shelves">' + shelves + '</ol>' : '') + '</div></div>' +
+    design.plate(d.plates[0], { eager: true, sizes: '(min-width: 1000px) 50vw, 100vw', className: 'al-season-hero-picture' }) +
+    '</div></header>' +
+    '<div class="al-season-body" id="books">' +
+    (s.intro.length ? '<section class="al-section al-season-intro"><div class="al-wrap"><div class="al-season-intro-text">' + s.intro.map(p => '<p>' + e(p) + '</p>').join('') + '</div></div></section>' : '') +
     sections + gathered +
-    (free.length ? '<section class="season-resources" id="resources"><div class="season-section-head"><h2>Close readings</h2></div>' + resourceList(free) + '</section>' : '') +
-    (studies.length ? '<section class="season-resources" id="study-editions"><div class="season-section-head"><h2>Study editions</h2></div>' + resourceList(studies) + '</section>' : '') +
-    '<aside class="season-note" id="reading-note"><div class="season-section-head"><h2>' + e(s.readingNote.title) + '</h2></div><div class="season-note-text">' + s.readingNote.paragraphs.map(p => '<p>' + e(p) + '</p>').join('') +
-    (s.readingNote.sources?.length ? '<h3>Sources</h3><ol class="season-sources">' + s.readingNote.sources.map(r => '<li><a href="' + e(r.href) + '">' + e(r.label) + '</a></li>').join('') + '</ol>' : '') + '</div></aside>' +
-    '<section class="season-credits" id="pictures"><div class="season-section-head"><h2>Pictures</h2></div><div><ol>' + design.credits(d.plates) + '</ol>' +
-    '<p><a href="/picture-credits/">All picture credits</a></p></div></section>' +
-    '<nav class="season-others" aria-labelledby="season-others-title"><div class="season-section-head"><h2 id="season-others-title">The rest of the year</h2></div><ul>' + others + '</ul></nav>' +
+    (free.length ? '<section class="al-section is-tint al-season-resources" id="resources" aria-labelledby="resources-title"><div class="al-wrap"><div class="al-section-head"><h2 id="resources-title">Close readings</h2><a class="al-arrow" href="/passage-room/">All close readings</a></div>' + resourceList(free) + '</div></section>' : '') +
+    (studies.length ? '<section class="al-section al-season-resources is-study" id="study-editions" aria-labelledby="study-editions-title"><div class="al-wrap"><div class="al-section-head"><h2 id="study-editions-title">Study editions</h2></div>' + resourceList(studies) + '</div></section>' : '') +
+    '<aside class="al-section is-navy al-season-note" id="reading-note" aria-labelledby="reading-note-title"><div class="al-wrap al-season-note-grid"><h2 id="reading-note-title">' + e(s.readingNote.title) + '</h2><div class="al-season-note-text">' + s.readingNote.paragraphs.map(p => '<p>' + e(p) + '</p>').join('') +
+    (s.readingNote.sources?.length ? '<h3>Sources</h3><ol class="season-sources">' + s.readingNote.sources.map(r => '<li><a href="' + e(r.href) + '">' + e(r.label) + '</a></li>').join('') + '</ol>' : '') + '</div></div></aside>' +
+    '<nav class="al-section al-season-others" aria-labelledby="season-others-title"><div class="al-wrap"><div class="al-section-head"><h2 id="season-others-title">The rest of the year</h2><a class="al-arrow" href="/seasons/">The Seasonal Library</a></div><ul>' + others + '</ul></div></nav>' +
+    '<section class="al-season-credits" id="pictures" aria-labelledby="pictures-title"><div class="al-wrap"><h2 id="pictures-title">Pictures</h2><ol>' + design.credits(d.plates) + '</ol>' +
+    '<p><a href="/picture-credits/#' + e(s.slug) + '">All picture credits</a></p></div></section>' +
     '</div></main><script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, '\\u003c') + '</script>' + footer;
   const dir = path.join('seasons', s.slug); fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(path.join(dir, 'index.html'), html);
 }
@@ -131,11 +147,11 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
   const entry = s => {
     const d = design.collections[s.slug];
     const p = design.picture(d.plates[0]);
-    return '<li class="season-entry theme-' + e(s.theme) + ' season-ground-' + d.ground + '" data-season="' + e(s.slug) + '">' +
+    return '<li class="season-entry al-theme-' + e(s.theme) + ' theme-' + e(s.theme) + ' season-ground-' + d.ground + '" data-season="' + e(s.slug) + '">' +
       '<figure class="season-entry-picture"><a href="' + hrefFor(s) + '" tabindex="-1" aria-hidden="true"><img src="' + e(p.small.path) + '" srcset="' + e(p.small.path) + ' ' + p.small.width + 'w, ' + e(p.large.path) + ' ' + p.large.width + 'w" sizes="(min-width: 1000px) 640px, 100vw" width="' + p.large.width + '" height="' + p.large.height + '" alt="" loading="lazy" decoding="async"></a>' +
       '</figure>' +
-      '<div class="season-entry-copy"><h2><a href="' + hrefFor(s) + '">' + e(headingOf(s)) + '</a></h2><p class="season-entry-when">' + e(datesOf(s)) + '</p><p>' + e(s.deck) + '</p>' +
-      '<p class="season-entry-credit">' + e(p.artist) + ', <cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + ', ' + e(p.date) + '</p></div></li>';
+      '<div class="season-entry-copy"><h2><a href="' + hrefFor(s) + '">' + e(shortName(s)) + '</a></h2><p class="season-entry-when">' + e(datesOf(s)) + '</p><p class="season-entry-deck">' + e(s.deck) + '</p>' +
+      '<p class="season-entry-credit"><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + e(p.artist) + ', ' + e(p.date) + '</p></div></li>';
   };
   const now = astorSeasonNow(buildDate, calendar, astorHomeCalendar) || inCalendarOrder[0].slug;
   const order = [bySlug.get(now), ...yearFrom(now)];
@@ -151,9 +167,9 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
     'var k=Y.indexOf(n),i,x,o=Y.slice(k).concat(Y.slice(0,k));for(i=0;i<o.length;i++){x=l.querySelector("[data-season=\\""+o[i]+"\\"]");if(x){x.classList.toggle("is-now",i===0);l.appendChild(x)}}' +
     '}catch(e){}})()</script>';
   const home = head('The Seasonal Library', 'Books for Halloween, Christmas, Bonfire Night and the changing seasons, with close readings and study editions.') +
-    '<main class="season-page season-index" id="main-content">' +
-    '<header class="season-index-head"><div class="season-wrap"><h1>The Seasonal Library</h1></div></header>' +
-    '<div class="season-wrap season-content">' +
+    '<main class="season-page season-index al-season-index" id="main-content" data-design="library">' +
+    '<header class="al-season-index-head"><div class="al-wrap"><h1>The Seasonal Library</h1></div></header>' +
+    '<div class="al-wrap al-season-index-body">' +
     '<ol class="season-entries">' + order.map((s, i) => entry(s).replace('class="season-entry ', 'class="season-entry' + (i === 0 ? ' is-now' : '') + ' ')).join('') + '</ol>' + orderScript +
     '<p class="season-index-credits"><a href="/picture-credits/">Picture credits</a></p>' +
     '</div></main>' + footer;
@@ -217,7 +233,6 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
 // the calendar script in the page can swap in the right one when a date
 // passes before the next deploy. ASTOR_HOME_DATE=YYYY-MM-DD builds the page
 // as of another day, and ASTOR_HOME_SEASON=<theme> forces a theme.
-const thumbnails = JSON.parse(fs.readFileSync('assets/book-thumbnails.json', 'utf8'));
 
 // Covers go out as the catalogue thumbnails, as build-static would make
 // them, because the fragments never pass through build-static.
