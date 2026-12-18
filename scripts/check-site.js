@@ -1331,7 +1331,7 @@ if (fs.existsSync(distDir)) {
       }
       const bookHref = '/' + fileName.replace(/index\.html$/, '');
       const relatedPassages = (discoveryIndex?.passages || []).filter(passage => passage.relatedBooks?.includes(bookHref));
-      if (relatedPassages.length && !html.includes('class="book-also"')) {
+      if (relatedPassages.length && !/class="(?:[^"]* )?book-also[ "]/.test(html)) {
         failures.push('dist/' + fileName + ' is missing its route into the Passage Room');
       }
       for (const passage of relatedPassages) {

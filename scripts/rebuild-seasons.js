@@ -163,7 +163,9 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
 // Picture credits: every picture on the site, with its source and licence,
 // read from the same inventory the pages print their captions from.
 {
+  const { usedByWorks, picture: workPicture } = require('./work-art');
   const used = new Set(Object.values(design.collections).flatMap(c => [c.home, ...c.plates]));
+  for (const work of usedByWorks()) for (const id of work.ids) used.add(id);
   const groups = inCalendarOrder.map(s => {
     const c = design.collections[s.slug];
     const ids = [...c.plates, c.home];
@@ -178,19 +180,31 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
         (p.note ? '<p class="credits-note">' + e(p.note) + '</p>' : '') + '</div></li>';
     }).join('') + '</ol></section>';
   }).join('');
+  // The pictures on the works' own pages, after the collections.
+  const titles = new Map(index.books.map(b => [b.href.split('/')[2], b.title]));
+  const workGroups = usedByWorks().map(work => '<section class="credits-group" id="work-' + e(work.slug) + '"><h2><a href="/books/' + e(work.slug) + '/">' + e(titles.get(work.slug) || work.slug) + '</a></h2><ol class="credits-list">' + work.ids.map(id => {
+    const p = workPicture(id);
+    const small = p.files['800'];
+    return '<li><img src="' + e(small.path) + '" width="' + small.width + '" height="' + small.height + '" alt="" loading="lazy" decoding="async"><div>' +
+      '<p class="credits-title"><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '</p>' +
+      '<p>' + e(p.artist) + (p.artist_dates ? ' (' + e(p.artist_dates) + ')' : '') + ', ' + e(p.date) + '. ' + e(p.medium) + '.</p>' +
+      '<p>' + e(p.attribution) + ' <a href="' + e(p.object_url) + '">Catalogue record</a>.</p>' +
+      '<p class="credits-licence">' + e(p.licence) + '.' + (p.licence_url ? ' <a href="' + e(p.licence_url) + '">Licence</a>.' : '') + '</p>' +
+      (p.note ? '<p class="credits-note">' + e(p.note) + '</p>' : '') + '</div></li>';
+  }).join('') + '</ol></section>').join('');
   // Every picture in the inventory is shown somewhere, except one the inventory
   // itself marks as not shown (its record and licence are kept all the same).
   const shown = design.inventory.filter(item => item.shown !== false);
   if (shown.some(item => !used.has(item.id))) throw new Error('A picture in the inventory is not used by any collection');
   if (design.inventory.some(item => item.shown === false && used.has(item.id))) throw new Error('A picture the inventory marks as not shown is in use');
-  const page = head('Picture credits', 'The historical engravings, drawings and printed pages used in the Astor Seasonal Library, with their artists, sources and licences.') +
+  const page = head('Picture credits', 'The historical engravings, drawings and printed pages used on Astor Library, with their artists, sources and licences.') +
     '<main class="season-page credits-page" id="main-content"><header class="season-index-head"><div class="season-wrap"><h1>Picture credits</h1>' +
-    '<p class="season-deck">The pictures in the Seasonal Library are historical prints, drawings and printed pages, reproduced from public collections.</p></div></header>' +
+    '<p class="season-deck">The pictures in the Seasonal Library and on the books’ own pages are historical prints, drawings and printed pages, reproduced from public collections.</p></div></header>' +
     '<div class="season-wrap season-content"><section class="season-introduction credits-rights"><h2>The rights</h2><div>' +
     '<p>Pictures from The Metropolitan Museum of Art are released by the Museum under Creative Commons Zero, and those from Wellcome Collection carry the Public Domain Mark: both may be used for any purpose. The British Library released its scans of the 1843 <cite>Christmas Carol</cite> plates, and the 1845 <cite>Chimes</cite> pages come from the University of California Libraries’ copy on the Internet Archive, recorded there as not in copyright.</p>' +
     '<p>Every artist here died more than seventy years ago. In the United Kingdom a faithful photograph or scan of a flat work that is out of copyright does not create a new copyright, so the reproductions are as free to use as the originals.</p>' +
     '<p>Pictures are cropped to the printed area and resized, and nothing else is changed: no retouching, recolouring or redrawing. Where a crop leaves out part of a picture, the caption says “detail”. Where an artist did not sign a plate, the credit says how the attribution was made.</p></div></section>' +
-    groups + '</div></main>' + footer;
+    groups + workGroups + '</div></main>' + footer;
   fs.mkdirSync('picture-credits', { recursive: true });
   fs.writeFileSync('picture-credits/index.html', page);
 }

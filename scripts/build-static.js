@@ -1146,6 +1146,28 @@ const specialistShelfBySlug = new Map(require('./edition-update-data')
   .filter(entry => specialistShelves[entry.range])
   .map(entry => [entry.slug, specialistShelves[entry.range]]));
 
+// The books whose pages are built in the current design as a work's own
+// page (work-page.js): the book, its edition and its study guide together.
+const WORK_PAGES = new Set(['macbeth']);
+const passageCards = JSON.parse(fs.readFileSync(path.join(root, 'scripts', 'passage-cards.json'), 'utf8'));
+
+// Beside a work: its other Astor editions (an Expanded Scholarly Edition),
+// then the writer's other books that have a study guide, then the writer's
+// other books; six at most.
+function relatedEditions(slug, book, record) {
+  const out = [];
+  const add = (href, note) => {
+    const item = (discovery.books || []).find(entry => entry.href === href);
+    if (!item || href === book.href || out.some(entry => entry.href === href) || out.length >= 6) return;
+    out.push({ href, title: item.title, image: optimisedImage(item.image), note });
+  };
+  for (const edition of record.editions || []) add('/books/' + edition + '/', 'Expanded Scholarly Edition');
+  const byWriter = (discovery.books || []).filter(entry => entry.author === book.author && entry.href !== book.href);
+  for (const entry of byWriter) if (studyData.has(entry.href.split('/')[2])) add(entry.href, '');
+  for (const entry of byWriter) add(entry.href, '');
+  return out;
+}
+
 function buildBookPage(html, source) {
   const context = bookContext(source);
   if (!context) return html;
@@ -1156,7 +1178,11 @@ function buildBookPage(html, source) {
   const record = studyData.get(slug) || studyEditions.get(slug);
   const passages = (discovery.passages || []).filter(passage => (passage.relatedBooks || []).includes(book.href) || (record && (passage.relatedBooks || []).includes(record.href)));
   const seasonLinks = seasons.filter(season => booksFor(season).includes(book.href)).map(season => ({ href: hrefFor(season), title: season.shortTitle || season.title }));
+  const workPage = WORK_PAGES.has(slug) && !!record;
   html = restructureBookPage(html, {
+    workPage,
+    related: workPage ? relatedEditions(slug, book, record) : [],
+    cards: passageCards,
     book,
     href: book.href,
     collectionHref: collection?.href,
@@ -1883,7 +1909,7 @@ function prepareHtml(html, source) {
 // A page built in the current design (<main data-design="library">) loads
 // navigation.css and library.css and none of the older page stylesheets,
 // whose rules were written for the pages they came with.
-const OLDER_STYLESHEETS = /<link rel="stylesheet" href="\/assets\/(?:styles|editorial|house|home|seasons|theme|astor-study|catalogue|account)\.css(?:\?[^"]*)?">\s*/g;
+const OLDER_STYLESHEETS = /<link rel="stylesheet" href="\/assets\/(?:styles|editorial|house|home|seasons|theme|catalogue|account)\.css(?:\?[^"]*)?">\s*/g;
 function useLibraryDesign(html) {
   if (!/<main\b[^>]*\bdata-design="library"/.test(html)) return html;
   html = html.replace(OLDER_STYLESHEETS, '');

@@ -122,7 +122,7 @@ test('a narrowed list of key quotations prints as a revision sheet', () => {
   const script = read('assets/astor/guide.mjs');
   assert.match(script, /class: 'guide-print', text: shown === 1 \? 'Print this line' : 'Print these ' \+ shown/);
   assert.match(script, /window\.print\(\)/);
-  const css = read('assets/editorial.css');
+  const css = read('assets/library.css');
   const print = css.match(/@media print \{\s*\.guide-toc,[\s\S]*?\n\}/)[0];
   for (const hidden of ['.guide-find input', '.guide-find-themes', '.guide-find-status button', '.guide-line-index']) assert.ok(print.includes(hidden), hidden);
   assert.match(print, /\.guide-quote \{\s*break-inside: avoid;/);

@@ -1123,3 +1123,2134 @@ main[data-design="library"] em {
     color: #000;
   }
 }
+
+/* --- A work's own page --------------------------------------------------------------
+
+   The book, its edition and its study guide together: the title over a
+   historical picture of the work, a bar of contents that stays at the top of
+   the screen, and the parts below it. */
+
+.al-work [id] {
+  scroll-margin-top: 76px;
+}
+
+.al-work-hero {
+  background: #0f1013;
+  color: #ffffff;
+}
+
+.al-work-hero-text {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.al-work-hero .book-breadcrumb {
+  margin-bottom: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-work-hero .book-breadcrumb a {
+  color: #dfe2e8 !important;
+  text-decoration: none;
+}
+
+.al-work-hero .book-breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.al-work-author {
+  color: #dfe2e8;
+  font: 600 22px/1.3 var(--al-sans);
+}
+
+.al-work-author a {
+  color: inherit !important;
+  text-decoration: none;
+}
+
+.al-work-author a:hover {
+  text-decoration: underline;
+}
+
+main[data-design="library"] .al-work-hero h1 {
+  margin-top: 8px;
+  color: #ffffff;
+  font-size: clamp(60px, 9vw, 136px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+.al-work-facts {
+  margin-top: 22px !important;
+  color: #b9bdc6;
+  font: 500 18px/1.4 var(--al-sans);
+}
+
+.al-work-picture {
+  margin: 0;
+  position: relative;
+}
+
+.al-work-picture img {
+  width: 100%;
+  height: clamp(300px, 44vw, 660px);
+  display: block;
+  object-fit: cover;
+}
+
+.al-work-picture figcaption {
+  padding: 10px max(24px, calc((100vw - var(--al-wide)) / 2));
+  color: #a9adb6;
+  font: 400 15px/1.45 var(--al-sans);
+  text-align: right;
+}
+
+.al-work-picture figcaption a {
+  color: #dfe2e8 !important;
+}
+
+/* The bar of contents. */
+.al-work-nav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--al-page);
+  box-shadow: 0 1px 0 var(--al-line), 0 6px 18px rgba(14, 26, 60, 0.06);
+}
+
+.al-work-nav-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+main[data-design="library"] .al-work-nav-title {
+  flex: none;
+  color: var(--al-ink);
+  font: 800 20px/1.2 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-work-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 4px 26px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.al-work-nav ul::-webkit-scrollbar {
+  display: none;
+}
+
+.al-work-nav li a {
+  padding: 20px 0 18px;
+  display: block;
+  color: var(--al-ink-2) !important;
+  font: 600 16px/1.2 var(--al-sans);
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: inset 0 -3px 0 transparent;
+}
+
+.al-work-nav li a:hover,
+.al-work-nav li a[aria-current="true"] {
+  color: var(--al-ink) !important;
+  box-shadow: inset 0 -3px 0 var(--al-accent);
+}
+
+/* Introduction and the edition. */
+.al-work-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+  gap: 80px;
+  align-items: start;
+}
+
+.al-work-intro h2,
+.al-work-edition h2 {
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-work-deck {
+  margin-top: 24px;
+}
+
+.al-work-deck p {
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.55;
+}
+
+.al-work-deck p + p {
+  margin-top: 16px !important;
+}
+
+.al-work-actions {
+  margin-top: 32px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+
+.al-work-cover {
+  max-width: 340px;
+  margin: 0 0 0 auto;
+}
+
+.al-work-cover img {
+  width: 100%;
+  display: block;
+  border-radius: 3px;
+  box-shadow: 0 24px 48px rgba(14, 26, 60, 0.22), 0 4px 10px rgba(14, 26, 60, 0.12);
+}
+
+.al-work-edition-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.al-work-edition-note {
+  margin-top: 18px;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-work-edition-note ul {
+  margin: 0;
+  padding-left: 1.1em;
+}
+
+.al-work-edition .book-other-edition {
+  margin-top: 18px !important;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.al-work-formats {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-work-formats .book-format {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-work-formats .book-format.has-cover {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  column-gap: 18px;
+}
+
+.al-work-formats .book-format-cover {
+  width: 56px;
+  border-radius: 2px;
+  box-shadow: 0 6px 14px rgba(14, 26, 60, 0.16);
+}
+
+.al-work-formats .book-format.has-cover .astor-buy-actions {
+  grid-column: 1 / -1;
+}
+
+.al-work-formats .book-format-text {
+  display: grid;
+  gap: 6px;
+}
+
+.al-work-formats .book-format-name {
+  font: 700 21px/1.2 var(--al-sans);
+}
+
+.al-work-formats .book-format-edition {
+  display: block;
+  margin-top: 2px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.3 var(--al-sans);
+}
+
+.al-work-formats .book-format-note {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.al-work-formats .book-format-details {
+  color: var(--al-ink-3);
+  font: 500 15px/1.5 var(--al-sans);
+}
+
+.al-work-formats .book-format-more {
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+.al-work-formats .astor-buy-actions {
+  margin-top: auto !important;
+}
+
+main[data-design="library"] .astor-buy-button {
+  min-height: 48px;
+  padding: 12px 22px;
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink) !important;
+  font: 700 17px/1.2 var(--al-sans);
+  text-decoration: none !important;
+}
+
+main[data-design="library"] .astor-buy-button:hover {
+  background: var(--al-accent-deep);
+}
+
+main[data-design="library"] .astor-buy-button.is-unavailable {
+  background: var(--al-tint-2);
+  color: var(--al-ink-2) !important;
+}
+
+/* What happens. */
+.al-work-summary {
+  max-width: 38em;
+  margin-bottom: 40px !important;
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.55;
+}
+
+.al-acts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+
+.al-act {
+  padding: 28px 0;
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 32px;
+  box-shadow: inset 0 1px 0 var(--al-line);
+}
+
+.al-act-label {
+  color: var(--al-accent);
+  font: 800 26px/1.1 var(--al-sans);
+}
+
+.al-act h3 {
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.al-act p {
+  max-width: 40em;
+  margin-top: 10px !important;
+  color: var(--al-ink-2);
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.al-act .al-arrow {
+  margin-top: 14px;
+  display: inline-block;
+}
+
+/* Characters and themes. */
+.al-people,
+.al-themes,
+.al-readings {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.al-people a,
+.al-themes a,
+.al-readings a {
+  height: 100%;
+  padding: 24px;
+  display: block;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+  transition: background 0.15s ease;
+}
+
+.al-people a:hover,
+.al-themes a:hover,
+.al-readings a:hover {
+  background: var(--al-accent-tint);
+}
+
+.al-people h3,
+.al-themes h3,
+.al-readings h3 {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.al-people a:hover h3,
+.al-themes a:hover h3,
+.al-readings a:hover h3 {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
+}
+
+.al-person-role {
+  margin-top: 6px !important;
+  color: var(--al-ink-3);
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+.al-people p:not(.al-person-role),
+.al-themes p {
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-readings span {
+  margin-top: 10px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+/* Key quotations. */
+.al-work-quotes.has-plate {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.al-quotes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 20px;
+}
+
+.al-quote {
+  margin: 0;
+  padding: 32px 32px 28px 84px;
+  position: relative;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-quote::before {
+  content: "“";
+  position: absolute;
+  top: 16px;
+  left: 26px;
+  color: var(--al-accent);
+  font: 700 84px/1 var(--al-serif);
+}
+
+.al-quote blockquote {
+  margin: 0;
+}
+
+.al-quote blockquote p {
+  font-size: clamp(21px, 1.8vw, 25px);
+  line-height: 1.45;
+}
+
+.al-quote figcaption {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+.al-quote-speaker {
+  color: var(--al-ink-2);
+}
+
+.al-work-plate {
+  margin: 0;
+}
+
+.al-work-plate img {
+  width: 100%;
+  display: block;
+  border-radius: 2px;
+}
+
+.al-work-plate figcaption {
+  margin-top: 10px;
+  color: var(--al-ink-3);
+  font: 400 15px/1.45 var(--al-sans);
+}
+
+/* Context. */
+.al-work-context {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: 64px;
+  align-items: start;
+}
+
+.al-facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 32px;
+}
+
+.al-facts dt {
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+.al-facts dd {
+  margin: 6px 0 0;
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.al-critics h3 {
+  margin-bottom: 14px !important;
+  font-size: 22px;
+}
+
+.al-critics ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+}
+
+.al-critics a {
+  padding: 10px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-critics strong {
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-critics span {
+  color: var(--al-ink-3);
+  font-size: 16px;
+}
+
+.al-critics a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-work-routes {
+  margin-top: 40px !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+
+/* History: the book's own record of its text, stage and screen. */
+.al-work-history {
+  background: var(--al-tint);
+}
+
+.al-history-title {
+  margin: 56px 0 24px !important;
+  font-size: clamp(26px, 2.4vw, 32px);
+}
+
+.al-history-title:first-child {
+  margin-top: 0 !important;
+}
+
+.al-history .timeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.al-history .prod-card {
+  padding: 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-history .prod-card.has-image {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.al-history .prod-card figure {
+  margin: 0;
+}
+
+.al-history .prod-card img {
+  width: 100%;
+  max-height: 360px;
+  display: block;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.al-history .prod-card figcaption {
+  margin-top: 8px;
+  color: var(--al-ink-3);
+  font: 400 14px/1.4 var(--al-sans);
+}
+
+.al-history .year {
+  color: var(--al-accent);
+  font: 700 16px/1.3 var(--al-sans);
+}
+
+.al-history .prod-card h3 {
+  margin-top: 6px !important;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.al-history .prod-card p:not(.year),
+.al-history .prod-card li {
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-history .prod-card p:not(.year) {
+  margin-top: 10px !important;
+}
+
+.al-history .prod-card ul {
+  margin: 12px 0 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+}
+
+.al-history .book-details {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+}
+
+/* Revision. */
+.al-work-revise-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.al-work-revise h2 {
+  color: #ffffff;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.02;
+}
+
+.al-work-revise-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.al-work-revise .al-button {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy) !important;
+}
+
+.al-work-revise .al-button:hover {
+  border-color: #dfe5ff;
+  background: #dfe5ff;
+}
+
+.al-work-revise .al-arrow {
+  color: #ffffff !important;
+}
+
+/* Related editions. */
+.al-related {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.al-related a {
+  display: block;
+  color: var(--al-ink) !important;
+  text-decoration: none !important;
+}
+
+.al-related img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 2px;
+  box-shadow: 0 14px 30px rgba(14, 26, 60, 0.18);
+}
+
+.al-related strong {
+  margin-top: 14px;
+  display: block;
+  font: 700 18px/1.25 var(--al-sans);
+}
+
+.al-related span {
+  margin-top: 4px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 500 15px/1.4 var(--al-sans);
+}
+
+.al-related a:hover strong {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+/* Sources and the foot. */
+.al-work-sources {
+  max-width: 52em;
+  color: var(--al-ink-2);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.al-work-sources h2 {
+  margin-bottom: 16px !important;
+  font-size: 24px;
+}
+
+.al-work-sources h3 {
+  margin: 24px 0 8px !important;
+  font-size: 18px;
+}
+
+.al-work-sources ul {
+  margin: 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+}
+
+.al-work-sources .source-list {
+  display: grid;
+  gap: 8px;
+}
+
+.al-work-sources .source-list a {
+  width: fit-content;
+}
+
+.al-work-foot {
+  padding-top: 8px;
+  padding-bottom: 72px;
+  display: grid;
+  gap: 14px;
+  color: var(--al-ink-2);
+  font: 500 16px/1.5 var(--al-sans);
+}
+
+.al-work-foot .book-end-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  font-weight: 600;
+}
+
+@media (max-width: 1100px) {
+  .al-work-intro-grid,
+  .al-work-edition-grid,
+  .al-work-context,
+  .al-work-quotes.has-plate,
+  .al-work-revise-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+
+  .al-work-cover {
+    max-width: 260px;
+    margin: 0;
+  }
+
+  .al-work-intro-grid {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    align-items: start;
+  }
+
+  .al-people,
+  .al-themes,
+  .al-readings {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-related {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .al-history .timeline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .al-work-nav-title {
+    display: none;
+  }
+
+  .al-work-nav-inner {
+    min-height: 56px;
+  }
+
+  .al-work-nav li a {
+    padding: 18px 0 16px;
+  }
+
+  .al-act {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .al-work-formats {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .al-people,
+  .al-themes,
+  .al-readings,
+  .al-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-related {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-quote {
+    padding: 64px 22px 22px;
+  }
+
+  .al-quote::before {
+    top: 10px;
+    left: 18px;
+  }
+
+  .al-history .prod-card.has-image {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-picture figcaption {
+    text-align: left;
+  }
+
+  .al-work-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-cover {
+    max-width: 200px;
+  }
+}
+
+/* --- A study guide ------------------------------------------------------------------
+
+   Every page of a guide opens on a dark band with the book's title and the
+   page's, over the picture that opens the book's own page where it has one.
+   Below it, the guide's contents stand in a column at the left and the page
+   reads at the right. On a phone the contents become one line that scrolls
+   sideways, and the line of links under it stays at the top of the screen
+   (guide.mjs). */
+
+main.al-guide {
+  max-width: none;
+  padding: 0;
+  color: var(--al-ink);
+}
+
+main.al-guide {
+  --astor-panel: var(--al-tint);
+  --astor-panel-sunk: var(--al-tint-2);
+  --astor-line: var(--al-line);
+  --astor-line-strong: var(--al-line-2);
+  --astor-sans: var(--al-sans);
+}
+
+.al-guide-band {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: #0f1013;
+  color: #ffffff;
+}
+
+.al-guide-band-inner {
+  width: 100%;
+}
+
+.al-guide-band-text {
+  padding: 36px 0 52px;
+}
+
+.al-guide-band.is-home .al-guide-band-text {
+  padding-bottom: 72px;
+}
+
+.al-guide-band .book-breadcrumb {
+  margin-bottom: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  color: #a9adb6;
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-guide-band .book-breadcrumb a {
+  color: #dfe2e8 !important;
+  text-decoration: none;
+}
+
+.al-guide-band .book-breadcrumb a:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+.al-guide-kicker {
+  color: #dfe2e8;
+  font: 600 20px/1.35 var(--al-sans);
+}
+
+.al-guide-kicker a {
+  color: #ffffff !important;
+  text-decoration-color: rgba(255, 255, 255, 0.5);
+}
+
+main[data-design="library"] .al-guide-band h1 {
+  margin-top: 10px;
+  color: #ffffff;
+  font-size: clamp(48px, 6.4vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+main[data-design="library"] .al-guide-band.is-home h1 {
+  font-size: clamp(60px, 9vw, 128px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+
+/* With a picture, the title takes the left half and the picture fills the
+   right to the edge of the screen. */
+.al-guide-band.has-picture {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.al-guide-band.has-picture .al-guide-band-inner {
+  max-width: none;
+  margin: 0;
+  padding-right: 48px;
+  padding-left: max(24px, calc((100vw - var(--al-wide)) / 2));
+}
+
+.al-guide-band.has-picture .al-guide-band-text {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.al-guide-band.has-picture .book-breadcrumb {
+  margin-bottom: auto;
+  padding-bottom: 40px;
+}
+
+.al-guide-picture {
+  margin: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.al-guide-picture img {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  max-height: 520px;
+  flex: 1;
+  display: block;
+  object-fit: cover;
+}
+
+.al-guide-band:not(.is-home) .al-guide-picture img {
+  min-height: 280px;
+  max-height: 380px;
+}
+
+.al-guide-band.is-home .al-guide-picture img {
+  min-height: 440px;
+  max-height: 600px;
+}
+
+.al-guide-picture figcaption {
+  padding: 10px 24px 12px 0;
+  color: #a9adb6;
+  font: 400 14px/1.45 var(--al-sans);
+}
+
+.al-guide-picture figcaption a {
+  color: #dfe2e8 !important;
+}
+
+/* The guide's opening page. */
+.al-guide .guide-intro {
+  padding: 72px 0 80px;
+}
+
+.guide-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 72px;
+  align-items: start;
+}
+
+.al-guide .guide-summary {
+  max-width: 34em;
+  font-size: 23px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-dates-line {
+  margin-top: 18px !important;
+  color: var(--al-ink-3);
+  font: 500 17px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-links {
+  margin-top: 36px !important;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 32px;
+}
+
+.al-guide .guide-save {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--al-ink-2);
+  font: 600 17px/1.3 var(--al-sans);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.al-guide .guide-save[aria-pressed="true"] {
+  color: var(--al-accent);
+}
+
+.al-guide .guide-cover {
+  display: block;
+}
+
+.al-guide .guide-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 18px 40px -18px rgba(14, 26, 60, 0.45);
+}
+
+.al-guide .guide-contents-block h2 {
+  margin-bottom: 32px;
+  font-size: clamp(32px, 3.4vw, 44px);
+  line-height: 1.08;
+}
+
+.al-guide .guide-contents {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-guide .guide-contents a {
+  min-height: 168px;
+  height: 100%;
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+  color: var(--al-ink);
+  text-decoration: none;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.al-guide .guide-contents a::after {
+  content: "→";
+  margin-top: 20px;
+  color: var(--al-accent);
+  font: 700 24px/1 var(--al-sans);
+}
+
+.al-guide .guide-contents a:hover {
+  box-shadow: 0 14px 30px -18px rgba(14, 26, 60, 0.4);
+  transform: translateY(-2px);
+}
+
+.al-guide .guide-contents-name {
+  display: block;
+  font: 700 28px/1.15 var(--al-sans);
+  letter-spacing: -0.01em;
+}
+
+.al-guide .guide-contents-name small {
+  margin-top: 10px;
+  display: block;
+  color: var(--al-ink-2);
+  font: 400 17px/1.45 var(--al-serif);
+  letter-spacing: 0;
+}
+
+.al-guide .guide-contents a:hover .guide-contents-name {
+  color: var(--al-accent);
+}
+
+.al-guide .guide-source {
+  max-width: 44em;
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font: 400 16px/1.5 var(--al-serif);
+}
+
+/* A part of a guide: the contents at the left, the page at the right. */
+.al-guide .guide-layout {
+  padding-top: 56px;
+  padding-bottom: 96px;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.al-guide .guide-toc {
+  position: sticky;
+  top: 24px;
+  font-family: var(--al-sans);
+}
+
+.al-guide .guide-toc-title {
+  margin-bottom: 12px !important;
+  color: var(--al-ink-3);
+  font: 600 16px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 2px;
+}
+
+.al-guide .guide-toc ol a {
+  padding: 9px 12px;
+  display: block;
+  border-left: 3px solid transparent;
+  color: var(--al-ink);
+  font: 500 18px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-toc ol a:hover {
+  background: var(--al-tint);
+}
+
+.al-guide .guide-toc ol a[aria-current="page"] {
+  border-left-color: var(--al-accent);
+  background: var(--al-accent-tint);
+  color: var(--al-accent-deep);
+  font-weight: 700;
+}
+
+.al-guide .guide-toc-edition {
+  margin-top: 32px;
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-toc-book {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  color: var(--al-ink);
+  text-decoration: none;
+}
+
+.al-guide .guide-toc-book img {
+  width: 52px;
+  display: block;
+  box-shadow: 0 6px 14px -8px rgba(14, 26, 60, 0.5);
+}
+
+.al-guide .guide-toc-book b {
+  display: block;
+  font: 700 17px/1.25 var(--al-sans);
+}
+
+.al-guide .guide-toc-book small {
+  margin-top: 3px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 400 15px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-toc-book:hover b {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-guide .guide-toc-revise {
+  min-height: 48px;
+  padding: 11px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--al-radius);
+  background: var(--al-accent);
+  color: var(--al-accent-ink) !important;
+  font: 700 17px/1.2 var(--al-sans);
+  text-decoration: none !important;
+}
+
+.al-guide .guide-toc-revise:hover {
+  background: var(--al-accent-deep);
+}
+
+.al-guide .guide-article {
+  min-width: 0;
+  max-width: 880px;
+}
+
+.al-guide .guide-body > p,
+.al-guide .guide-body section > p {
+  max-width: 38em;
+}
+
+.al-guide .guide-label {
+  color: var(--al-ink-3);
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+/* The line of links to the parts of a page. */
+.al-guide .guide-jump {
+  margin-bottom: 48px;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-jump ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+
+.al-guide .guide-jump a {
+  color: var(--al-ink);
+  font: 600 17px/1.4 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-jump a:hover,
+.al-guide .guide-jump a.is-current {
+  color: var(--al-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.al-guide .guide-steps {
+  display: none;
+}
+
+/* What happens. */
+.al-guide .guide-stage {
+  margin-bottom: 64px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-stage h2 {
+  margin-bottom: 18px;
+  color: var(--al-ink-3);
+  font-size: 18px;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.al-guide .guide-stage-title {
+  margin-top: 6px;
+  display: block;
+  color: var(--al-ink);
+  font-size: clamp(28px, 2.8vw, 36px);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.al-guide .guide-stage > p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-scenes {
+  margin: 28px 0 0;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--al-line);
+}
+
+.al-guide .guide-scenes > div {
+  padding: 16px 0;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  border-bottom: 1px solid var(--al-line);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-scenes dt {
+  color: var(--al-accent);
+  font: 700 17px/1.6 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-scenes dd {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-scene-lines {
+  margin-top: 6px;
+  display: block;
+  font-size: 16px;
+}
+
+.al-guide .guide-scene-lines .guide-label {
+  margin-right: 6px;
+}
+
+.al-guide .guide-read {
+  margin-top: 20px;
+  padding: 8px 16px;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: var(--al-accent);
+  font: 700 16px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-read[aria-pressed="true"] {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+/* Characters, themes and terms. */
+.al-guide .guide-entry {
+  margin-bottom: 20px;
+  padding: 32px 36px 34px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-entry h2 {
+  font-size: clamp(26px, 2.4vw, 32px);
+  line-height: 1.15;
+}
+
+.al-guide .guide-entry-role,
+.al-guide .guide-definition {
+  margin-top: 6px !important;
+  color: var(--al-ink-2);
+  font: 500 17px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-entry > p:not([class]) {
+  margin-top: 16px;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-entry-lines,
+.al-guide .guide-development,
+.al-guide .guide-more {
+  margin-top: 18px !important;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-entry-lines .guide-label,
+.al-guide .guide-development .guide-label {
+  margin-right: 8px;
+}
+
+.al-guide .guide-entry-all,
+.al-guide .guide-more a {
+  font: 700 16px/1.4 var(--al-sans);
+  white-space: nowrap;
+}
+
+.al-guide .guide-more a::after {
+  content: "\2009→";
+}
+
+.al-guide .guide-evidence {
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-evidence-item {
+  padding: 22px 24px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-guide .guide-example {
+  margin: 18px 0 0;
+  padding: 0 0 0 20px;
+  border-left: 4px solid var(--al-accent);
+}
+
+.al-guide .guide-evidence-item .guide-example {
+  margin-top: 0;
+}
+
+.al-guide .guide-example p {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.al-guide .guide-example footer {
+  margin-top: 8px;
+  font: 600 15px/1.4 var(--al-sans);
+}
+
+.al-guide .guide-example footer a {
+  color: var(--al-ink-3);
+}
+
+.al-guide .guide-evidence-note {
+  margin-top: 12px !important;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-map {
+  margin-top: 48px;
+}
+
+.al-guide .guide-map h2,
+.al-guide .guide-quote-group > h2,
+.al-guide :is(.guide-dates, .guide-places, .guide-criticism) > h2 {
+  margin-bottom: 24px;
+  font-size: clamp(28px, 2.8vw, 36px);
+  line-height: 1.12;
+}
+
+.al-guide .guide-map-box {
+  min-height: 120px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  overflow: hidden;
+}
+
+.al-guide .guide-map-box > p {
+  padding: 24px;
+  font: 600 17px/1.4 var(--al-sans);
+}
+
+/* Key quotations. */
+.al-guide .guide-find {
+  margin-bottom: 28px;
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+  border-radius: var(--al-radius);
+  background: var(--al-navy);
+  color: var(--al-on-dark);
+}
+
+.al-guide .guide-find[hidden] {
+  display: none;
+}
+
+.al-guide .guide-find label {
+  font: 700 20px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-find input {
+  width: 100%;
+  min-height: 54px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: var(--al-radius);
+  background: #ffffff;
+  color: #16171a;
+  font: 400 19px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-find-themes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.al-guide .guide-find-themes .guide-label {
+  margin-right: 6px;
+  color: var(--al-on-dark-2);
+}
+
+.al-guide .guide-find-themes a {
+  padding: 6px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  color: #ffffff;
+  font: 600 15px/1.3 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-find-themes a:hover,
+.al-guide .guide-find-themes a[aria-current],
+.al-guide .guide-find-themes a[aria-pressed="true"],
+.al-guide .guide-find-themes a.is-current {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: var(--al-navy);
+}
+
+.al-guide .guide-find-status {
+  color: var(--al-on-dark-2);
+  font: 500 16px/1.4 var(--al-sans);
+}
+
+.al-guide .guide-find-status:empty {
+  display: none;
+}
+
+.al-guide .guide-find-status button {
+  margin-left: 6px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: #ffffff;
+  font: 600 15px/1.3 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-line-index {
+  margin-bottom: 48px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-line-index summary {
+  padding: 16px 20px;
+  font: 700 17px/1.3 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-line-index ol {
+  margin: 0;
+  padding: 0 20px 18px;
+  list-style: none;
+  columns: 2;
+  column-gap: 32px;
+}
+
+.al-guide .guide-line-index li {
+  break-inside: avoid;
+}
+
+.al-guide .guide-line-index a {
+  padding: 5px 0;
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 8px;
+  color: var(--al-ink);
+  font-size: 16px;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.al-guide .guide-line-index a:hover .guide-line-words {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-guide .guide-ref-place {
+  color: var(--al-accent);
+  font: 700 15px/1.6 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-quote-group {
+  margin-bottom: 56px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-quote {
+  margin: 0 0 20px;
+  padding: 30px 32px 30px;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-quote:target {
+  box-shadow: inset 4px 0 0 var(--al-accent);
+}
+
+.al-guide .guide-quote-ref {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.al-guide .guide-quote-ref .guide-ref-place {
+  font-size: 18px;
+}
+
+.al-guide .guide-ref-speaker {
+  font: 600 16px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-keep {
+  margin-top: 12px;
+  padding: 6px 14px;
+  border: 2px solid var(--al-accent);
+  border-radius: var(--al-radius);
+  background: transparent;
+  color: var(--al-accent);
+  font: 700 15px/1.2 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-guide .guide-keep[aria-pressed="true"] {
+  background: var(--al-accent);
+  color: var(--al-accent-ink);
+}
+
+.al-guide .guide-quote blockquote {
+  margin: 0;
+}
+
+.al-guide .guide-quote blockquote p {
+  font-size: clamp(22px, 2vw, 26px);
+  line-height: 1.42;
+}
+
+.al-guide .guide-quote-moment {
+  margin-top: 14px !important;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-quote-note {
+  margin-top: 14px;
+}
+
+.al-guide .guide-quote-note p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-quote-note p + p {
+  margin-top: 10px;
+}
+
+.al-guide .guide-quote-tags {
+  margin-top: 14px !important;
+  font-size: 16px;
+}
+
+.al-guide .guide-quote-tags .guide-label {
+  margin-right: 8px;
+}
+
+.al-guide .guide-quote-tags a + a {
+  margin-left: 12px;
+}
+
+/* Context. */
+.al-guide :is(.guide-dates, .guide-places, .guide-criticism) {
+  margin-bottom: 64px;
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-dates dl {
+  margin: 0;
+  border-top: 1px solid var(--al-line);
+}
+
+.al-guide .guide-dates dl > div {
+  padding: 18px 0;
+  display: grid;
+  grid-template-columns: 96px minmax(0, 1fr);
+  gap: 20px;
+  border-bottom: 1px solid var(--al-line);
+}
+
+.al-guide .guide-dates dt {
+  color: var(--al-accent);
+  font: 700 22px/1.3 var(--al-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.al-guide .guide-dates dd {
+  margin: 0;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.al-guide .guide-dates dd strong {
+  margin-bottom: 4px;
+  display: block;
+  color: var(--al-ink);
+  font: 700 19px/1.35 var(--al-sans);
+}
+
+.al-guide .guide-place-list {
+  margin: 20px 0 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.al-guide .guide-place-list > div {
+  padding: 18px 20px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+}
+
+.al-guide .guide-place-list dt {
+  font: 700 18px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-place-list dd {
+  margin: 6px 0 0;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.al-guide .guide-criticism {
+  display: grid;
+  gap: 16px;
+}
+
+.al-guide .guide-criticism > h2 {
+  margin-bottom: 8px;
+}
+
+.al-guide .guide-critic {
+  padding: 26px 30px;
+  border-radius: var(--al-radius);
+  background: var(--al-tint);
+  scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+.al-guide .guide-critic h3 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.al-guide .guide-critic-work {
+  margin-top: 4px !important;
+  color: var(--al-ink-2);
+  font: 500 16px/1.45 var(--al-sans);
+}
+
+.al-guide .guide-critic > p:not([class]) {
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-guide .guide-small {
+  margin-top: 32px !important;
+  color: var(--al-ink-3);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Previous and next. */
+.al-guide .guide-pager {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-guide .guide-pager a {
+  padding: 22px 24px;
+  display: block;
+  border: 2px solid var(--al-line);
+  border-radius: var(--al-radius);
+  color: var(--al-ink);
+  font: 700 22px/1.25 var(--al-sans);
+  text-decoration: none;
+}
+
+.al-guide .guide-pager a:hover {
+  border-color: var(--al-accent);
+  color: var(--al-accent);
+}
+
+.al-guide .guide-pager small {
+  margin-bottom: 4px;
+  display: block;
+  color: var(--al-ink-3);
+  font: 600 15px/1.3 var(--al-sans);
+}
+
+.al-guide .guide-pager-next {
+  grid-column: 2;
+  text-align: right;
+}
+
+.al-guide .guide-pager-next small::after {
+  content: "\2009→";
+}
+
+.al-guide .guide-pager-prev small::before {
+  content: "←\2009";
+}
+
+@media (max-width: 1100px) {
+  .al-guide .guide-contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-guide .guide-layout {
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  .al-guide .guide-quote {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .al-guide .guide-quote-ref {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+  }
+
+  .al-guide .guide-keep {
+    margin: 0 0 0 auto;
+  }
+}
+
+@media (max-width: 900px) {
+  .al-guide-band.has-picture {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide-band.has-picture .al-guide-band-inner {
+    padding-right: 24px;
+  }
+
+  .al-guide-band.has-picture .book-breadcrumb {
+    padding-bottom: 0;
+    margin-bottom: 32px;
+  }
+
+  .al-guide-band.has-picture .al-guide-band-text {
+    padding-bottom: 36px;
+  }
+
+  .al-guide-band:not(.is-home) .al-guide-picture img,
+  .al-guide-band.is-home .al-guide-picture img {
+    min-height: 0;
+    height: clamp(200px, 42vw, 340px);
+    flex: none;
+  }
+
+  .al-guide-picture figcaption {
+    padding-left: 24px;
+  }
+
+  .guide-intro-grid {
+    grid-template-columns: minmax(0, 1fr) 180px;
+    gap: 40px;
+  }
+
+  /* The contents become one line that scrolls sideways; the line of links
+     to the parts of the page stays at the top of the screen. */
+  .al-guide .guide-layout {
+    padding-top: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .al-guide .guide-toc {
+    position: static;
+    margin: 0 -24px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  .al-guide .guide-toc-title,
+  .al-guide .guide-toc-edition {
+    display: none;
+  }
+
+  .al-guide .guide-toc ol {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .al-guide .guide-toc ol::-webkit-scrollbar {
+    display: none;
+  }
+
+  .al-guide .guide-toc li {
+    flex: none;
+  }
+
+  .al-guide .guide-toc ol a {
+    padding: 16px 10px 13px;
+    border-left: 0;
+    border-bottom: 3px solid transparent;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+
+  .al-guide .guide-toc ol a[aria-current="page"] {
+    border-bottom-color: var(--al-accent);
+    background: none;
+  }
+
+  .al-guide .guide-part .guide-body > .guide-jump,
+  .al-guide.guide-part .guide-body > .guide-jump {
+    position: sticky;
+    top: var(--guide-sticky-top, 0px);
+    z-index: 20;
+    margin: 0 -24px 36px;
+    padding: 10px 24px;
+    flex-wrap: nowrap;
+    border-radius: 0;
+    background: var(--al-page);
+    box-shadow: 0 1px 0 var(--al-line), 0 6px 14px rgba(14, 26, 60, 0.06);
+  }
+
+  .al-guide.guide-part .guide-jump .guide-label {
+    display: none;
+  }
+
+  .al-guide.guide-part .guide-jump ul {
+    flex: 1;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .al-guide.guide-part .guide-jump li {
+    flex: none;
+  }
+
+  .al-guide .guide-steps {
+    display: flex;
+    gap: 6px;
+  }
+
+  .al-guide .guide-step {
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--al-line-2);
+    border-radius: var(--al-radius);
+    background: var(--al-page);
+    color: var(--al-ink);
+    cursor: pointer;
+  }
+
+  .al-guide .guide-step svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 560px) {
+  .al-guide .guide-intro {
+    padding: 48px 0 56px;
+  }
+
+  .guide-intro-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-cover {
+    max-width: 180px;
+    order: -1;
+  }
+
+  .al-guide .guide-summary {
+    font-size: 20px;
+  }
+
+  .al-guide .guide-contents {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .al-guide .guide-contents a {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .al-guide .guide-contents-name {
+    font-size: 24px;
+  }
+
+  .al-guide :is(.guide-entry, .guide-quote, .guide-critic) {
+    margin-left: -8px;
+    margin-right: -8px;
+    padding: 24px 20px;
+  }
+
+  .al-guide .guide-scenes > div {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .al-guide .guide-dates dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+
+  .al-guide .guide-place-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-line-index ol {
+    columns: 1;
+  }
+
+  .al-guide .guide-pager {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-guide .guide-pager-next {
+    grid-column: auto;
+  }
+}
+
+@media print {
+  .guide-toc,
+  .al-guide-band .book-breadcrumb,
+  .al-guide-picture,
+  .guide-find input,
+  .guide-find-themes,
+  .guide-find-status button,
+  .guide-line-index,
+  .guide-jump,
+  .guide-pager,
+  .guide-keep,
+  .guide-read {
+    display: none !important;
+  }
+
+  .al-guide-band {
+    background: none;
+    color: #000000;
+  }
+
+  main[data-design="library"] .al-guide-band h1 {
+    color: #000000;
+    font-size: 36px;
+  }
+
+  .al-guide .guide-layout {
+    display: block;
+    padding: 0;
+  }
+
+  .guide-quote {
+    break-inside: avoid;
+  }
+
+  .al-guide .guide-quote,
+  .al-guide .guide-entry {
+    background: none;
+    padding: 12px 0;
+  }
+}
