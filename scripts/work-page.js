@@ -48,13 +48,17 @@ function section(id, title, body, { tone = '', head = '', label } = {}) {
 
 function workPage(parts) {
   const { book, titleHtml, titleText, authorHtml, decks, editionHtml, buyRows, otherEdition, coverSrc, kept, sourcesHtml,
-    passages, seasons, record, guideSlug, collectionHref, related, proNote, cards } = parts;
+    passages, seasons, record, guideSlug, collectionHref, related, proNote, cards, plate } = parts;
   const slug = String(book.href || '').split('/')[2] || '';
   const art = workArt(slug);
   const isVerse = record && (record.form === 'play' || record.form === 'poetry' || record.form === 'poem');
   const short = titleText.split(';')[0].trim();
   const nav = [];
   const out = [];
+  // A book's own sections keep their ids, which other pages may link to; a
+  // part of this page whose id one of them already uses takes another.
+  const taken = new Set([...(kept || []).join('\n').matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));
+  const own = id => (taken.has(id) ? id + '-part' : id);
 
   // --- the opening -----------------------------------------------------------
   const opening = art && art.opening;
@@ -66,23 +70,28 @@ function workPage(parts) {
     : '';
   const crumbs = '<nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">Books</a><span aria-hidden="true">/</span>' +
     '<a href="' + esc(collectionHref || '/library/') + '">' + esc(book.collection || 'All books') + '</a></nav>';
-  out.push('<header class="al-work-hero' + (opening ? '' : ' is-plain') + '">' +
-    '<div class="al-wrap al-work-hero-text">' + crumbs +
-    '<p class="al-work-author">' + authorHtml + '</p>' +
-    '<h1>' + titleHtml + '</h1>' +
-    (record ? '<p class="al-work-facts">' + esc(formLine(record)) + '</p>' : '') +
-    '</div>' + picture + '</header>');
+  // A book without a picture of its own opens on its cover, large, on a
+  // darker ground of the cover's own colour.
+  const heroCover = !opening && coverSrc;
+  const facts = record ? '<p class="al-work-facts">' + esc(formLine(record)) + '</p>' : '';
+  const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1>' + titleHtml + '</h1>' + facts;
+  out.push(heroCover
+    ? '<header class="al-work-hero has-cover"' + (plate || '') + '><div class="al-wrap al-work-hero-text">' + crumbs +
+      '<div class="al-work-hero-grid"><div class="al-work-hero-title">' + titleBlock + '</div>' +
+      '<figure class="book-cover al-work-hero-cover"><img src="' + esc(coverSrc) + '" alt="' + esc(short) + ', Astor Library edition" width="400" height="600" fetchpriority="high"></figure></div></div></header>'
+    : '<header class="al-work-hero' + (opening ? '' : ' is-plain') + '">' +
+      '<div class="al-wrap al-work-hero-text">' + crumbs + titleBlock + '</div>' + picture + '</header>');
 
   // --- introduction and the edition ---------------------------------------------
   const intro = decks.map(deck => '<p>' + deck + '</p>').join('');
   const introLinks = [];
   if (record && (record.structure || []).length) introLinks.push('<a class="al-button" href="' + guide(guideSlug, 'what-happens') + '">What happens, scene by scene</a>');
   if (guideSlug) introLinks.push('<a class="al-arrow" href="' + guide(guideSlug) + '">The study guide</a>');
-  const cover = coverSrc
+  const cover = coverSrc && !heroCover
     ? '<figure class="book-cover al-work-cover"><img src="' + esc(coverSrc) + '" alt="' + esc(short) + ', Astor Library edition" width="400" height="600"></figure>'
     : '';
   nav.push(['introduction', 'Introduction']);
-  out.push('<section class="al-section al-work-intro" id="introduction" aria-labelledby="introduction-title"><div class="al-wrap al-work-intro-grid">' +
+  out.push('<section class="al-section al-work-intro" id="introduction" aria-labelledby="introduction-title"><div class="al-wrap al-work-intro-grid' + (cover ? '' : ' is-single') + '">' +
     '<div class="al-work-intro-text"><h2 id="introduction-title">Introduction</h2><div class="al-work-deck">' + intro + '</div>' +
     (introLinks.length ? '<p class="al-work-actions">' + introLinks.join('') + '</p>' : '') + '</div>' +
     cover + '</div></section>');
@@ -165,8 +174,8 @@ function workPage(parts) {
     routes.push('<a class="al-arrow" href="' + guide(guideSlug, 'context') + '">Context in the study guide</a>');
     if ((record.timeline || []).length) routes.push('<a class="al-arrow" href="/explore/timeline/?book=' + esc(guideSlug) + '">On the timeline</a>');
     if ((record.places || []).length) routes.push('<a class="al-arrow" href="/explore/map/?book=' + esc(guideSlug) + '">Map of the settings</a>');
-    nav.push(['context', 'Context']);
-    out.push(section('context', 'Context',
+    nav.push([own('context'), 'Context']);
+    out.push(section(own('context'), 'Context',
       '<div class="al-work-context"><dl class="al-facts">' + facts.map(([term, value]) => '<div><dt>' + term + '</dt><dd>' + value + '</dd></div>').join('') + '</dl>' +
       (critics ? '<div class="al-critics"><h3>Critics on ' + titleHtml + '</h3><ul>' + critics + '</ul></div>' : '') + '</div>' +
       '<p class="al-work-routes">' + routes.join('') + '</p>'));
@@ -177,9 +186,9 @@ function workPage(parts) {
       .replace(/<section class="section-title" id="([^"]+)"><h2>([\s\S]*?)<\/h2>([\s\S]*?)<\/section>/g, '<h3 class="al-history-title" id="$1">$2</h3>$3')
       .replace(/<p class="year">([^<]*)<\/p>/g, (whole, text) => (/\d/.test(text) ? whole : ''))
       .replace(/<nav class="book-contents"[\s\S]*?<\/nav>/, '');
-    nav.push(['history', 'History']);
-    out.push('<section class="al-section al-work-part al-work-history" id="history" aria-labelledby="history-title"><div class="al-wrap">' +
-      '<div class="al-section-head"><h2 id="history-title">History</h2></div><div class="al-history">' + history + '</div></div></section>');
+    nav.push([own('history'), 'History']);
+    out.push('<section class="al-section al-work-part al-work-history" id="' + own('history') + '" aria-labelledby="' + own('history') + '-title"><div class="al-wrap">' +
+      '<div class="al-section-head"><h2 id="' + own('history') + '-title">History</h2></div><div class="al-history">' + history + '</div></div></section>');
   }
 
   if ((passages || []).length) {

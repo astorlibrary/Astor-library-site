@@ -1214,6 +1214,51 @@ main[data-design="library"] .al-work-hero h1 {
   color: #dfe2e8 !important;
 }
 
+/* A book without a picture of its own opens on its cover, on a darker
+   ground of the cover's own colour (data-cover and --cover from
+   plateAttributes in book-page.js). A pale cover stands on near-black. */
+.al-work-hero.has-cover {
+  --hero-ground: color-mix(in srgb, var(--cover, #16171a) 78%, #000000);
+  background: var(--hero-ground);
+}
+
+.al-work-hero.has-cover[data-cover="mid"] {
+  --hero-ground: color-mix(in srgb, var(--cover) 50%, #000000);
+}
+
+.al-work-hero.has-cover[data-cover="pale"] {
+  --hero-ground: #16171a;
+}
+
+.al-work-hero.has-cover .al-work-hero-text {
+  padding-bottom: 56px;
+}
+
+.al-work-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 340px);
+  gap: 64px;
+  align-items: end;
+}
+
+.al-work-hero-title {
+  padding-bottom: 8px;
+}
+
+.al-work-hero-cover {
+  margin: 0;
+}
+
+.al-work-hero-cover img {
+  width: 100%;
+  display: block;
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.6);
+}
+
+.al-work-intro-grid.is-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 /* The bar of contents. */
 .al-work-nav {
   position: sticky;
@@ -1771,6 +1816,110 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   gap: 16px 32px;
 }
 
+/* The other shapes a book's own history sections take: grids of short
+   essays, records and documents. Each grid sets its pieces two to a row,
+   each piece a white card; prose on its own reads at a comfortable measure. */
+.al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .book-document-gallery, .record-list) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .record-list) > *,
+.al-history > :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article),
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method) {
+  padding: 26px 28px;
+  border-radius: var(--al-radius);
+  background: var(--al-page);
+}
+
+.al-history :is(.wide-card, .edition-method, .book-chronology, .image-led),
+.al-history > :is(.prose-card, .catalogue-essay, article) {
+  grid-column: 1 / -1;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article) :is(h3, h4) {
+  margin: 0 0 4px !important;
+  font-size: 21px;
+  line-height: 1.25;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article, li) p:not(.year) {
+  max-width: 42em;
+  color: var(--al-ink-2);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, .book-reading, .book-chronology, article, li) * + p:not(.year) {
+  margin-top: 10px !important;
+}
+
+.al-history :is(article, .prose-card, .catalogue-essay) a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.al-history :is(article, .prose-card, .catalogue-essay) a[href] {
+  color: var(--al-accent);
+  text-decoration: underline;
+}
+
+.al-history .book-document-figure,
+.al-history figure {
+  margin: 0;
+}
+
+.al-history .book-document-figure img,
+.al-history .book-document-gallery img {
+  width: 100%;
+  max-height: 420px;
+  display: block;
+  object-fit: contain;
+  object-position: left top;
+}
+
+.al-history .book-document-figure figcaption,
+.al-history .book-document-gallery figcaption {
+  margin-top: 8px;
+  color: var(--al-ink-3);
+  font: 400 14px/1.45 var(--al-sans);
+}
+
+.al-history > p,
+.al-history > ul,
+.al-history > ol {
+  max-width: 42em;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-history > p + p {
+  margin-top: 12px !important;
+}
+
+.al-history :is(.prose-card, .catalogue-essay, .wide-card, .edition-method, article) :is(ul, ol) {
+  margin: 10px 0 0;
+  padding-left: 1.1em;
+  display: grid;
+  gap: 6px;
+  color: var(--al-ink-2);
+  font-size: 17px;
+}
+
+.al-history .book-details dt {
+  font: 700 16px/1.3 var(--al-sans);
+}
+
+.al-history .book-details dd {
+  margin: 4px 0 0;
+  color: var(--al-ink-2);
+  font-size: 17px;
+}
+
 /* Revision. */
 .al-work-revise-grid {
   display: grid;
@@ -1920,6 +2069,15 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     align-items: start;
   }
 
+  .al-work-intro-grid.is-single {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-hero-grid {
+    grid-template-columns: minmax(0, 1fr) 220px;
+    gap: 40px;
+  }
+
   .al-people,
   .al-themes,
   .al-readings {
@@ -1930,7 +2088,8 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .al-history .timeline {
+  .al-history .timeline,
+  .al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .book-document-gallery, .record-list, .book-details) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -1993,6 +2152,24 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
 
   .al-work-cover {
     max-width: 200px;
+  }
+
+  .al-work-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .al-work-hero-title {
+    padding-bottom: 32px;
+  }
+
+  .al-work-hero.has-cover .al-work-hero-text {
+    padding-bottom: 40px;
+  }
+
+  .al-work-hero-cover {
+    width: 62%;
+    max-width: 240px;
   }
 }
 

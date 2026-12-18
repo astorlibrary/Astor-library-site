@@ -549,7 +549,8 @@ function restructureBookPage(html, ctx) {
     const page = workPage({
       book, titleHtml, titleText, authorHtml: author, decks, editionHtml, buyRows, otherEdition, coverSrc,
       kept: keptHtml, sourcesHtml, passages, seasons, record: ctx.record, guideSlug, collectionHref,
-      related: ctx.related || [], proNote, cards: ctx.cards || {}
+      related: ctx.related || [], proNote, cards: ctx.cards || {},
+      plate: plateAttributes(String(ctx.href || book.href || '').split('/')[2] || '')
     });
     let out = html.slice(0, innerStart) + '\n' + page + '\n' + html.slice(innerEnd);
     out = out.replace(/<main\b([^>]*)>/, (whole, attributes) => {
