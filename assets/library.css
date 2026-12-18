@@ -12,6 +12,11 @@
 
 :root {
   --theme-aware: 1;
+  /* Parts shared with the older pages (the character maps, the quotation
+     tools) read these; here they follow the current palette, light or dark. */
+  --text: var(--al-ink);
+  --text-soft: var(--al-ink-2);
+  --text-muted: var(--al-ink-3);
 }
 
 body {

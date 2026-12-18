@@ -186,7 +186,7 @@ function mastheadHtml(href, pro) {
 
   return '<header class="al-masthead" data-masthead>' +
     '<div class="al-masthead-inner">' +
-    '<a class="al-wordmark" href="/" aria-label="Astor Library home"><span class="word">Astor</span><img class="torch-mark" src="/assets/astor-header-mark.png" alt="" width="30" height="68"><span class="word">Library</span></a>' +
+    '<a class="al-wordmark" href="/" aria-label="Astor Library home"><span class="word">Astor</span> <img class="torch-mark" src="/assets/astor-header-mark.png" alt="" width="30" height="68"> <span class="word">Library</span></a>' +
     '<a class="al-masthead-search" href="/explore/" data-astor-palette>' + searchIcon + '<span>Search</span></a>' +
     '<button class="al-masthead-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" data-masthead-toggle><span class="al-masthead-toggle-mark" aria-hidden="true"></span><span class="al-sr">Menu</span></button>' +
     '<nav class="al-nav" id="site-navigation" aria-label="Main" data-masthead-nav>' +
