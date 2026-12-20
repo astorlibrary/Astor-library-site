@@ -146,7 +146,7 @@ function feature(slug) {
   const notes = used.map(key => {
     const note = spread.match(new RegExp('<article data-passage-note="' + key + '"><span>(\\d+)</span><h2>([\\s\\S]*?)</h2><p>([\\s\\S]*?)</p></article>'));
     if (!note) throw new Error(slug + ' has no note for its marked phrase "' + key + '"');
-    return { number: note[1], heading: note[2], text: note[3] };
+    return { number: note[1], heading: note[2], text: noteOpening(note[3]) };
   });
   const total = marksIn(spread).length;
 
@@ -194,6 +194,37 @@ function feature(slug) {
     (routes.length ? '<p class="al-reading-routes">' + routes.join('') + '</p>' : '') +
     '</div>' +
     '</div></section>';
+}
+
+// The homepage prints the opening of each note, in whole sentences, so that
+// the two notes stand about as long as the passage beside them; the reading's
+// own page prints every note in full. A note is never cut inside a sentence
+// or inside italics, and a short note is printed whole.
+const ABBREVIATIONS = /(?:^|[\s(])(?:Mr|Mrs|Ms|Dr|St|Sr|Jr|cf|vol|ch|no|ll|l|pp|p|ed|eds|trans|c|ca|e\.g|i\.e|viz)\.$/i;
+
+function noteOpening(html, { enough = 150, most = 250 } = {}) {
+  const text = String(html).trim();
+  const plain = value => value.replace(/<[^>]+>/g, '');
+  if (plain(text).length <= most) return text;
+  const ends = [];
+  const boundary = /[.?!][’”]?(?=\s+[‘“"'(A-Z])/g;
+  let match;
+  while ((match = boundary.exec(text))) {
+    const end = match.index + match[0].length;
+    const before = text.slice(0, end);
+    if (ABBREVIATIONS.test(before.replace(/[’”]$/, ''))) continue;
+    const open = (before.match(/<(em|i|cite|b|strong)\b/g) || []).length;
+    const shut = (before.match(/<\/(em|i|cite|b|strong)>/g) || []).length;
+    if (open !== shut) continue;
+    ends.push(end);
+  }
+  let cut = 0;
+  for (const end of ends) {
+    if (plain(text.slice(0, end)).length > most && cut) break;
+    cut = end;
+    if (plain(text.slice(0, end)).length >= enough) break;
+  }
+  return cut ? text.slice(0, cut) : text;
 }
 
 function slugsInPlan() {
