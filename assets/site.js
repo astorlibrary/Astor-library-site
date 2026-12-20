@@ -37,36 +37,25 @@
     if (image.complete && image.naturalWidth === 0) markBroken();
   }
 
-  const siteHeader = document.querySelector('.site-header');
-  const siteNavigation = siteHeader?.querySelector('.nav');
+  // The masthead (scripts/masthead.js). On a wide screen Books, Study,
+  // Explore and the Seasonal Library each open a panel across the page, one at
+  // a time; on a narrow one the Menu button opens the whole navigation and the
+  // same panels open within it.
+  const masthead = document.querySelector('[data-masthead]');
+  const mastheadNav = masthead?.querySelector('[data-masthead-nav]');
+  const menuToggle = masthead?.querySelector('[data-masthead-toggle]');
 
-  if (siteHeader && siteNavigation) {
-    siteNavigation.id = siteNavigation.id || 'site-navigation';
-    const menus = [...siteNavigation.querySelectorAll('.astor-browse-menu')];
-    let toggle = siteHeader.querySelector('.site-nav-toggle');
-    if (!toggle) {
-      toggle = document.createElement('button');
-      toggle.className = 'site-nav-toggle';
-      toggle.type = 'button';
-      toggle.innerHTML = '<span>Menu</span><span class="site-nav-mark" aria-hidden="true"></span>';
-      const identity = siteHeader.querySelector('.astor-header-identity');
-      if (identity) identity.append(toggle);
-      else siteHeader.insertBefore(toggle, siteNavigation);
-    }
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.setAttribute('aria-controls', siteNavigation.id);
-    toggle.setAttribute('aria-label', 'Open navigation menu');
-    siteHeader.classList.add('site-nav-ready');
+  if (masthead && mastheadNav && menuToggle) {
+    const menus = [...mastheadNav.querySelectorAll('details[data-menu]')];
+    const toggleLabel = menuToggle.querySelector('.al-sr');
+    const narrow = window.matchMedia('(max-width: 1120px)');
 
-    const toggleText = toggle.querySelector('span:first-child');
     const setHeaderHeight = () => {
-      document.documentElement.style.setProperty('--astor-header-height', `${siteHeader.getBoundingClientRect().height}px`);
+      document.documentElement.style.setProperty('--astor-header-height', `${masthead.getBoundingClientRect().height}px`);
     };
     setHeaderHeight();
     window.addEventListener('resize', setHeaderHeight, { passive: true });
-    if ('ResizeObserver' in window) new ResizeObserver(setHeaderHeight).observe(siteHeader);
 
-    // Books, Study and Explore are <details> menus; only one is open at a time.
     for (const menu of menus) {
       const summary = menu.querySelector('summary');
       const setState = () => summary?.setAttribute('aria-expanded', String(menu.open));
@@ -77,7 +66,7 @@
       });
       summary?.addEventListener('keydown', event => {
         if (!['ArrowDown', 'ArrowUp'].includes(event.key)) return;
-        const links = [...menu.querySelectorAll('.astor-browse-panel a[href]')];
+        const links = [...menu.querySelectorAll('.al-panel a[href]')];
         if (!links.length) return;
         event.preventDefault();
         menu.open = true;
@@ -85,7 +74,7 @@
       });
     }
 
-    const closeBrowseMenu = returnFocus => {
+    const closePanel = returnFocus => {
       const open = menus.find(menu => menu.open);
       if (!open) return false;
       open.open = false;
@@ -93,46 +82,36 @@
       return true;
     };
 
-    const closeSiteMenu = returnFocus => {
-      siteHeader.classList.remove('is-site-menu-open');
-      document.body.classList.remove('is-site-menu-open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', 'Open navigation menu');
-      if (toggleText) toggleText.textContent = 'Menu';
-      closeBrowseMenu(false);
-      if (returnFocus) toggle.focus();
+    const setMenu = open => {
+      masthead.classList.toggle('is-open', open);
+      document.body.classList.toggle('al-menu-open', open);
+      menuToggle.setAttribute('aria-expanded', String(open));
+      if (toggleLabel) toggleLabel.textContent = open ? 'Close menu' : 'Menu';
+      if (!open) closePanel(false);
     };
 
-    toggle.addEventListener('click', () => {
-      const open = siteHeader.classList.toggle('is-site-menu-open');
-      document.body.classList.toggle('is-site-menu-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
-      if (toggleText) toggleText.textContent = open ? 'Close' : 'Menu';
-      if (!open) closeBrowseMenu(false);
-    });
+    menuToggle.addEventListener('click', () => setMenu(!masthead.classList.contains('is-open')));
 
     document.addEventListener('click', event => {
-      for (const menu of menus) if (menu.open && !menu.contains(event.target)) menu.open = false;
-      if (siteHeader.classList.contains('is-site-menu-open') && !siteHeader.contains(event.target)) {
-        closeSiteMenu(false);
-      }
+      if (!narrow.matches) for (const menu of menus) if (menu.open && !menu.contains(event.target)) menu.open = false;
+      if (masthead.classList.contains('is-open') && !masthead.contains(event.target)) setMenu(false);
     });
 
     document.addEventListener('keydown', event => {
       if (event.key === 'Escape') {
-        if (closeBrowseMenu(true)) {
+        if (!narrow.matches && closePanel(true)) {
           event.preventDefault();
           return;
         }
-        if (siteHeader.classList.contains('is-site-menu-open')) {
+        if (masthead.classList.contains('is-open')) {
           event.preventDefault();
-          closeSiteMenu(true);
+          setMenu(false);
+          menuToggle.focus();
           return;
         }
       }
-      if (event.key === 'Tab' && siteHeader.classList.contains('is-site-menu-open')) {
-        const focusable = [...siteHeader.querySelectorAll('a[href], button:not([disabled]), summary')]
+      if (event.key === 'Tab' && masthead.classList.contains('is-open')) {
+        const focusable = [...masthead.querySelectorAll('a[href], button:not([disabled]), summary')]
           .filter(element => element.offsetParent !== null);
         if (!focusable.length) return;
         const first = focusable[0];
@@ -147,14 +126,11 @@
       }
     });
 
-    for (const link of siteNavigation.querySelectorAll('a')) {
-      link.addEventListener('click', () => closeSiteMenu(false));
+    for (const link of mastheadNav.querySelectorAll('a')) {
+      link.addEventListener('click', () => setMenu(false));
     }
 
-    const desktopNavigation = window.matchMedia?.('(min-width: 1041px)');
-    desktopNavigation?.addEventListener('change', event => {
-      if (event.matches) closeSiteMenu(false);
-    });
+    narrow.addEventListener?.('change', () => setMenu(false));
   }
 
   const editionNotes = document.querySelector('[data-edition-notes]');

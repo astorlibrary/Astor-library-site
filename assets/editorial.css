@@ -64,7 +64,7 @@
    tracked display titles that older rules set are replaced everywhere except
    the homepage, the seasonal pages and the Revise covers, which have their
    own designs. */
-html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *) {
+html body h1:not(.al-masthead *, .al-colophon *, .home *, .season-page *, .rx-hero *, .rx-results *) {
   max-width: none;
   font-family: var(--serif);
   font-weight: 400;
@@ -75,7 +75,7 @@ html body h1:not(.home *, .season-page *, .rx-hero *, .rx-results *) {
 
 /* Section headings elsewhere: the same serif at its ordinary weight, without
    the tight tracking older rules gave them. Sizes stay as each page set them. */
-html body :is(h2, h3):not(.home *, .season-page *, .rx-hero *, .rx-results *) {
+html body :is(h2, h3):not(.al-masthead *, .al-colophon *, .home *, .season-page *, .rx-hero *, .rx-results *) {
   font-family: var(--serif);
   font-weight: 400;
   letter-spacing: -0.005em;

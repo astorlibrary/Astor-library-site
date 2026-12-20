@@ -5,7 +5,7 @@
 // study guide and its revision questions. Nothing is written for it: the
 // passage, the marked phrases and the notes are read out of the close reading
 // itself, under /passage-room/, so refreshing the homepage is a matter of
-// naming a different reading in scripts/home-features.json.
+// naming a different reading under closeReadings in scripts/homepage.json.
 //
 // Every reading in the plan is published as a fragment under
 // /assets/home-features/, and one of them is built into index.html. The
@@ -21,7 +21,7 @@ const { astorHomeFeature } = require('./home-feature-rules');
 const { loadBooks } = require('./book-data');
 
 const root = process.cwd();
-const plan = JSON.parse(fs.readFileSync(path.join(__dirname, 'home-features.json'), 'utf8'));
+const { closeReadingPlan: plan } = require('./homepage-data');
 const cards = JSON.parse(fs.readFileSync(path.join(__dirname, 'passage-cards.json'), 'utf8'));
 const discovery = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'content-index.json'), 'utf8'));
 const thumbnails = fs.existsSync(path.join(root, 'assets', 'book-thumbnails.json'))
@@ -111,7 +111,7 @@ function excerpt(passageHtml, isVerse) {
 
 function feature(slug) {
   const file = path.join(root, 'passage-room', slug, 'index.html');
-  if (!fs.existsSync(file)) throw new Error('scripts/home-features.json names a close reading that does not exist: ' + slug);
+  if (!fs.existsSync(file)) throw new Error('scripts/homepage.json names a close reading that does not exist: ' + slug);
   const html = fs.readFileSync(file, 'utf8');
   const entry = (discovery.passages || []).find(item => item.href === '/passage-room/' + slug + '/');
   if (!entry) throw new Error(slug + ' is not in the discovery index');
@@ -162,36 +162,38 @@ function feature(slug) {
   const words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight'];
 
   const routes = [];
-  if (guide) routes.push('<a href="/guides/' + escapeHtml(guide.slug) + '/">' + escapeHtml(bookTitle) + ' study guide</a>');
-  if (guide) routes.push('<a href="/play/?book=' + escapeHtml(guide.slug) + '">Revise ' + escapeHtml(bookTitle) + '</a>');
-  if (book) routes.push('<a href="' + escapeHtml(bookHref) + '">The Astor edition</a>');
+  if (guide) routes.push('<a href="/guides/' + escapeHtml(guide.slug) + '/">Study guide</a>');
+  if (guide) routes.push('<a href="/play/?book=' + escapeHtml(guide.slug) + '">Revision</a>');
+  if (book) routes.push('<a href="' + escapeHtml(bookHref) + '">The edition</a>');
 
-  const coverLink = cover
-    ? '<a class="home-feature-book" href="' + escapeHtml(bookHref) + '"><img src="' + escapeHtml(cover) + '" alt="' + escapeHtml(bookTitle) + ', Astor Library edition" width="120" height="180" loading="lazy" decoding="async"></a>'
+  const bookLink = book
+    ? '<a class="al-reading-book" href="' + escapeHtml(bookHref) + '">' +
+      (cover ? '<img src="' + escapeHtml(cover) + '" alt="" width="120" height="180" loading="lazy" decoding="async">' : '') +
+      '<span><strong>' + escapeHtml(bookTitle) + '</strong>' + (book.author ? '<span>' + escapeHtml(book.author) + '</span>' : '') + '</span></a>'
     : '';
 
-  // Set as a page of an annotated edition: the heading and where the passage
-  // comes from, the passage, and its notes in the outer margin. The phrases
-  // are not ruled: each carries its note's number, and is lit when its note
-  // is pointed at.
-  return '<section class="home-feature" data-home-feature="' + escapeHtml(slug) + '" aria-labelledby="home-feature-title">' +
-    '<div class="home-wrap">' +
-    '<div class="home-feature-grid">' +
-    '<header class="home-feature-head">' +
+  // The heading and where the passage comes from, the passage itself at
+  // reading size, and its two notes beside it, as in the margin of an
+  // annotated edition. Each marked phrase carries its note's number.
+  return '<section class="al-section al-reading" data-home-feature="' + escapeHtml(slug) + '" aria-labelledby="home-feature-title">' +
+    '<div class="al-wrap">' +
+    '<div class="al-reading-grid">' +
+    '<header class="al-reading-head">' +
+    '<p class="al-reading-kicker">This week’s close reading</p>' +
     '<h2 id="home-feature-title"><a href="' + href + '">' + title + '</a></h2>' +
-    (where ? '<p class="home-feature-where">' + escapeHtml(where) + '</p>' : '') +
-    (deck ? '<p class="home-feature-deck">' + deck + '</p>' : '') +
+    (where ? '<p class="al-reading-where">' + escapeHtml(where) + '</p>' : '') +
+    (deck ? '<p class="al-reading-deck">' + deck + '</p>' : '') +
     '</header>' +
-    '<div class="home-feature-page">' +
-    '<blockquote class="home-feature-text' + (isVerse ? ' is-verse' : ' is-prose') + '">' + body + '</blockquote>' +
-    '<ol class="home-feature-notes">' + notes.map((note, i) =>
-      '<li data-note="' + (i + 1) + '"><span class="home-feature-number" aria-hidden="true">' + note.number + '</span><h3>' + note.heading + '</h3><p>' + note.text + '</p></li>').join('') + '</ol>' +
+    '<blockquote class="al-reading-text' + (isVerse ? ' is-verse' : ' is-prose') + '">' + body + '</blockquote>' +
+    '<ol class="al-reading-notes">' + notes.map((note, i) =>
+      '<li data-note="' + (i + 1) + '"><span class="al-reading-number" aria-hidden="true">' + note.number + '</span><h3>' + note.heading + '</h3><p>' + note.text + '</p></li>').join('') + '</ol>' +
     '</div>' +
-    '<div class="home-feature-on">' +
-    '<p class="home-feature-actions"><a class="home-feature-more" href="' + href + '">Read all ' + (words[total] || total) + ' notes</a></p>' +
-    (routes.length ? '<div class="home-feature-book-row">' + coverLink + '<p class="home-feature-routes">' + routes.join('') + '</p></div>' : '') +
+    '<div class="al-reading-on">' +
+    '<a class="al-button" href="' + href + '">Read all ' + (words[total] || total) + ' notes</a>' +
+    bookLink +
+    (routes.length ? '<p class="al-reading-routes">' + routes.join('') + '</p>' : '') +
     '</div>' +
-    '</div></div></section>';
+    '</div></section>';
 }
 
 function slugsInPlan() {

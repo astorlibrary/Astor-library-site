@@ -79,7 +79,7 @@ html[data-theme="light"] {
     color-scheme: dark;
 
     /* Surfaces, from the page itself up to raised panels. */
-    --surface-paper: #141518;
+    --surface-paper: #121316;
     --surface: #1c1e22;
     --surface-sand: #23262b;
     --surface-rgb: 28, 30, 34;
@@ -88,15 +88,17 @@ html[data-theme="light"] {
     --tint-ground: #181a1d;
 
     /* Text: all above 4.5:1 on every surface above. */
-    --text: #ebe5d9;
-    --text-soft: #cfc7b8;
-    --text-muted: #a8a194;
+    --text: #eeece8;
+    --text-soft: #c9c6c0;
+    --text-muted: #a9a6a0;
     --text-faint: #9a9386;
     --line-rgb: 235, 229, 217;
 
-    /* The red, green and gold, lightened to read on the dark page. */
-    --wine-text: #e8a6b0;
-    --wine-rgb: 232, 166, 176;
+    /* The blue of links, and the green and gold, lightened to read on the dark
+       page. Text, paper and the blue are the current palette's dark values
+       (navigation.css), written out so the contrast test can read them. */
+    --wine-text: #9db0ff;
+    --wine-rgb: 157, 176, 255;
     --gold-text: #dcc07e;
     --green-text: #93c9a5;
     --green-rgb: 120, 190, 150;
@@ -105,19 +107,21 @@ html[data-theme="light"] {
     --navy-rule: #7d9cc0;
 
     /* The house tokens. */
-    --h-paper: #141518;
+    --h-paper: #121316;
     --h-paper-sunk: #1c1e22;
     --h-paper-raised: #23262b;
-    --h-ink: #ebe5d9;
-    --h-ink-soft: #cfc7b8;
-    --h-ink-muted: #a8a194;
+    --h-ink: #eeece8;
+    --h-ink-soft: #c9c6c0;
+    --h-ink-muted: #a9a6a0;
     --h-ink-faint: #9a9386;
-    --h-rule: rgba(235, 229, 217, 0.16);
-    --h-rule-strong: rgba(235, 229, 217, 0.4);
-    --h-rubric: #e8a6b0;
-    --h-action: #7d2a37;
-    --h-action-deep: #93394a;
-    --h-action-ink: #f6efe6;
+    --h-rule: rgba(238, 236, 232, 0.16);
+    --h-rule-strong: rgba(238, 236, 232, 0.34);
+    --h-rubric: #9db0ff;
+    /* Filled buttons keep white lettering, so they take a deeper blue than
+       the links. */
+    --h-action: #2f4bd0;
+    --h-action-deep: #4060e6;
+    --h-action-ink: #ffffff;
     --h-green: #93c9a5;
     --h-gold: #dcc07e;
 

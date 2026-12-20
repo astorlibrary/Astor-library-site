@@ -103,10 +103,12 @@ test('every built page picks its theme before any stylesheet and offers the togg
     assert.ok(init > -1, `${page} has no theme script`);
     assert.ok(firstSheet === -1 || init < firstSheet, `${page} loads a stylesheet before choosing its theme`);
     const sheets = [...html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)].map(match => match[1]);
-    assert.match(sheets.at(-1), /^\/assets\/theme\.css\?v=\w+$/, `${page} should load theme.css last`);
+    // Older pages end with the dark palette (theme.css); pages in the current
+    // design load library.css last, which carries its own.
+    assert.match(sheets.at(-1), /^\/assets\/(?:theme|library)\.css\?v=\w+$/, `${page} should load theme.css or library.css last`);
     assert.equal((html.match(/<meta name="theme-color"/g) || []).length, 1, `${page} should have one theme-color`);
-    if (html.includes('astor-global-header')) {
-      assert.equal((html.match(/data-theme-toggle/g) || []).length, 2, `${page} should have the header toggle (desktop and phone)`);
+    if (html.includes('<footer class="al-colophon"')) {
+      assert.equal((html.match(/data-theme-toggle/g) || []).length, 1, `${page} should have the dark mode toggle in its footer`);
     }
   }
 });

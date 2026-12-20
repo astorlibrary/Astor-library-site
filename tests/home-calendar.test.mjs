@@ -8,7 +8,7 @@ process.env.TZ = 'Europe/London';
 
 const require = createRequire(import.meta.url);
 const { astorHomeCalendar } = require('../scripts/home-calendar-rules.js');
-const calendar = JSON.parse(fs.readFileSync(new URL('../scripts/home-calendar.json', import.meta.url), 'utf8'));
+const { calendar } = require('../scripts/homepage-data.js');
 const on = (iso) => { const [y, m, d] = iso.split('-').map(Number); return astorHomeCalendar(new Date(y, m - 1, d), calendar); };
 
 test('the homepage follows the annual calendar', () => {
@@ -86,4 +86,14 @@ test('every calendar entry is well formed', () => {
   for (let day = new Date(2028, 0, 1); day.getFullYear() === 2028; day = new Date(day.getFullYear(), day.getMonth(), day.getDate() + 1)) {
     assert.ok(astorHomeCalendar(day, calendar).theme, day.toDateString());
   }
+});
+
+test('a dated feature runs once and the season returns after it', () => {
+  const plan = JSON.parse(JSON.stringify(calendar));
+  plan.themes.push({ slug: 'one-off', priority: 5, when: [{ from: '2026-12-20', to: '2026-12-22' }] });
+  const at = (iso) => { const [y, m, d] = iso.split('-').map(Number); return astorHomeCalendar(new Date(y, m - 1, d), plan).theme; };
+  assert.equal(at('2026-12-20'), 'one-off');
+  assert.equal(at('2026-12-22'), 'one-off');
+  assert.equal(at('2026-12-23'), 'christmas');
+  assert.equal(at('2027-12-21'), 'christmas');
 });

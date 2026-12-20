@@ -40,7 +40,7 @@ titles, Kindle editions, country fallbacks and the supplied September descriptio
 Under the seasonal hero the homepage prints one short passage with two of its
 notes, and changes it every Monday. Nothing is written for it: the passage, the
 marked phrases and the notes are read out of a close reading under
-`/passage-room/`. `scripts/home-features.json` says which readings suit which
+`/passage-room/`. The `closeReadings` block of `scripts/homepage.json` says which readings suit which
 part of the year (date windows, the shorter one winning where two overlap) and
 the order they take turns in. To feature something else, add its slug to a
 window and run `node scripts/rebuild-library.js`; `ASTOR_HOME_FEATURE=<slug>`

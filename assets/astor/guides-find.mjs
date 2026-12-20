@@ -16,6 +16,7 @@ function start() {
   // The set texts are listed again in their collections; while a search is
   // typed they step aside, so a book is found once.
   const setGroup = document.querySelector('[data-guides-set]');
+  const writers = document.querySelector('[data-guides-writers]');
   const groups = [...document.querySelectorAll('.guides-group')].filter(group => group !== setGroup);
   const text = new Map(items.map(item => [item, ' ' + fold(item.dataset.find) + ' ']));
 
@@ -28,6 +29,8 @@ function start() {
     for (const item of items) item.hidden = !words.every(word => text.get(item).includes(' ' + word) || (word.length > 3 && text.get(item).includes(word)));
     for (const group of groups) group.hidden = !group.querySelector('li[data-find]:not([hidden])');
     if (setGroup) setGroup.hidden = words.length > 0;
+    // The list by writer repeats the titles, so it steps aside too.
+    if (writers) writers.hidden = words.length > 0;
     status.textContent = '';
     if (!words.length) return;
     const count = shown().length;

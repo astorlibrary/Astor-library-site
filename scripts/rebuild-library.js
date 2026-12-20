@@ -229,6 +229,7 @@ console.log(`Rebuilt the library with ${sorted.length} books.`);
 require('./rebuild-discovery');
 require('./rebuild-passage-hub');
 
+require('./rebuild-homepage');
 require('./rebuild-seasons');
 require('./rebuild-home-feature');
 require('./rebuild-study-data');

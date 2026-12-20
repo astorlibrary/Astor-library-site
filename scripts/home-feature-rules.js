@@ -2,7 +2,7 @@
 //
 // Below the seasonal hero the homepage prints one passage with two of its
 // notes, taken from a close reading in the Passage Room. It changes every
-// Monday. scripts/home-features.json holds the plan: date windows, each with
+// Monday. The closeReadings block of scripts/homepage.json holds the plan: date windows, each with
 // the readings that suit that part of the year, and the order they come in.
 //
 // rebuild-home-feature.js calls this to choose the reading built into
