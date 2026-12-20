@@ -80,31 +80,67 @@ function hung(id) {
   return '<section class="al-season-hang" aria-label="Picture">' + design.plate(id, { sizes: '(min-width: 1000px) 60vw, 100vw', className: 'al-season-hung' }) + '</section>';
 }
 
+// Where a collection's later pictures hang. A collection may name the shelf
+// each belongs with (`shelves` in seasonal-design.js). Otherwise they hang in
+// turn from the second shelf: a wide picture alone across the page before a
+// shelf of five or more books, any other beside the shelf's books, so that a
+// tall picture never stands alone in a band of empty colour. Any left over
+// hang together after the books.
+function placePictures(sections, d) {
+  const later = d.plates.slice(1);
+  const places = sections.map(() => ({ before: '', beside: '', set: [] }));
+  if (d.shelves) {
+    for (const [number, shelf] of Object.entries(d.shelves)) {
+      const place = places[Number(number) - 1];
+      if (!place) throw new Error('No shelf ' + number + ' to hang a picture by');
+      if (shelf.beside) place.beside = shelf.beside;
+      if (shelf.set) place.set = shelf.set.slice();
+    }
+  } else {
+    const queue = later.slice();
+    sections.forEach((section, i) => {
+      if (i === 0 || !queue.length) return;
+      const id = queue.shift();
+      const wide = design.orientation(design.picture(id)) === 'landscape';
+      if (wide && section.books.length >= 5) places[i].before = id;
+      else places[i].beside = id;
+    });
+  }
+  const used = new Set(places.flatMap(place => [place.before, place.beside, ...place.set].filter(Boolean)));
+  return { places, left: later.filter(id => !used.has(id)) };
+}
+
+// A shelf of four books or fewer sets each cover beside its text, so that a
+// few books fill the width rather than standing at one end of a row laid out
+// for six.
+function bookGrid(books) {
+  const few = books.length <= 4 ? ' is-few is-n' + books.length : '';
+  return '<div class="season-book-grid' + few + '">' + books.map(bookEntry).join('') + '</div>';
+}
+
 // Each collection is an exhibition: it opens on its picture in its own
-// colours, and its other pictures hang between the shelves. A picture either
-// hangs alone across the page before a shelf or stands beside a shelf's
-// books, in turn, so that no two are hung alike; any left over hang together
-// after the books.
+// colours, and its other pictures hang between the shelves or beside them.
 for (const s of seasons) {
   const d = design.collections[s.slug];
   const hrefs = booksFor(s); if (new Set(hrefs).size !== hrefs.length) throw new Error('Repeated seasonal book: ' + s.slug);
   const resources = resourcesFor(s, index); const free = resources.filter(r => r.type !== 'study'); const studies = resources.filter(r => r.type === 'study');
   const lead = design.picture(d.plates[0]);
-  const later = d.plates.slice(1);
-  const placed = s.sections.map((section, i) => i === 0 || !later.length ? null
-    : i % 2 ? { where: 'before', id: later.shift() } : { where: 'beside', id: later.shift() });
+  const { places, left } = placePictures(s.sections, d);
+  const gather = (ids, label) => '<section class="al-season-hang is-gathered' + (ids.length > 3 ? ' is-set' : '') + '" aria-label="' + label + '"><div class="al-season-gathered">' +
+    ids.map(id => design.plate(id, { sizes: '(min-width: 1000px) ' + (ids.length > 3 ? '24vw' : '30vw') + ', 100vw' })).join('') + '</div></section>';
   const sections = s.sections.map((section, i) => {
-    const pic = placed[i];
-    const before = pic && pic.where === 'before' ? hung(pic.id) : '';
-    const beside = pic && pic.where === 'beside' ? design.plate(pic.id, { sizes: '(min-width: 1000px) 36vw, 100vw', className: 'al-season-beside' }) : '';
-    return before + '<section class="al-section season-books al-season-shelf' + (beside ? ' has-picture' : '') + '" id="shelf-' + (i + 1) + '" aria-labelledby="shelf-' + (i + 1) + '-title"><div class="al-wrap">' +
+    const place = places[i];
+    const before = place.before ? hung(place.before) : '';
+    const beside = place.beside ? design.plate(place.beside, { sizes: '(min-width: 1000px) 36vw, 100vw', className: 'al-season-beside' }) : '';
+    return before + '<section class="al-section season-books al-season-shelf' + (beside ? ' has-picture' : '') + (place.set.length ? ' has-set' : '') + '" id="shelf-' + (i + 1) + '" aria-labelledby="shelf-' + (i + 1) + '-title"><div class="al-wrap">' +
       (beside ? '<div class="al-season-shelf-grid">' + beside + '<div>' : '') +
       '<div class="al-season-shelf-head"><h2 id="shelf-' + (i + 1) + '-title">' + e(section.title) + '</h2>' +
       (section.description ? '<p>' + e(section.description) + '</p>' : '') + '</div>' +
-      '<div class="season-book-grid">' + section.books.map(bookEntry).join('') + '</div>' +
-      (beside ? '</div></div>' : '') + '</div></section>';
+      bookGrid(section.books) +
+      (beside ? '</div></div>' : '') + '</div></section>' +
+      (place.set.length ? gather(place.set, 'Pictures') : '');
   }).join('');
-  const gathered = later.length ? '<section class="al-season-hang is-gathered" aria-label="More pictures"><div class="al-season-gathered">' + later.splice(0).map(id => design.plate(id, { sizes: '(min-width: 1000px) 30vw, 100vw' })).join('') + '</div></section>' : '';
+  const gathered = left.length ? gather(left, 'More pictures') : '';
   const others = yearFrom(s.slug).map(x => {
     const p = design.picture(design.collections[x.slug].plates[0]);
     return '<li class="al-theme-' + e(x.theme) + '"><a href="' + hrefFor(x) + '"><img src="' + e(p.small.path) + '" width="' + p.small.width + '" height="' + p.small.height + '" alt="" loading="lazy" decoding="async"><span><strong>' + e(shortName(x)) + '</strong><small>' + e(datesOf(x)) + '</small></span></a></li>';

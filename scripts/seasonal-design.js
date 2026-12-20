@@ -50,6 +50,10 @@ const alt = {
 // months: the spans the collection belongs to, as [first month, last month];
 // day: the festival's own date, [month, day].
 // ground: 'night' prints the collection's opening on a dark ground.
+// shelves: where the pictures after the first hang, by shelf number (1 is
+// the first shelf): `beside` stands one picture beside the shelf's books,
+// `set` hangs several together on the collection's colour after them. A
+// collection without it hangs them in turn (rebuild-seasons.js).
 const collections = {
   'winter': { home: 'leech-winter-pike', plates: ['palmer-folding-last-sheep-1850'], months: [[12, 2]], ground: 'paper' },
   'valentines-day': { home: 'greenaway-valentine-couple-1876', plates: ['greenaway-valentine-doves-1876', 'lace-valentine-1880'], months: [[2, 2]], day: [2, 14], ground: 'paper' },
@@ -58,14 +62,19 @@ const collections = {
   'fourth-of-july': { home: 'homer-fireworks-1868', plates: ['homer-tompkins-square-1868'], months: [[7, 7]], day: [7, 4], ground: 'night' },
   'autumn': { home: 'palmer-rising-moon', plates: ['palmer-weary-ploughman'], months: [[9, 11]], ground: 'paper' },
   'halloween': { home: 'stothard-halloween-1835', plates: ['palmer-lonely-tower-1879'], months: [[10, 10]], day: [10, 31], ground: 'night' },
-  'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841'], months: [[11, 11]], day: [11, 5], ground: 'night' },
-  'christmas': { home: 'leech-fezziwig-1843', plates: ['leech-third-visitor-1843', 'maclise-chimes-frontispiece-1845', 'leech-marleys-ghost-1843', 'stanfield-chimes-old-church-1845', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845'], months: [[12, 1]], day: [12, 25], ground: 'night' }
+  'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841'], shelves: { 1: { beside: 'cruikshank-dee-guy-fawkes-1841' } }, months: [[11, 11]], day: [11, 5], ground: 'night' },
+  // The four pages from the first edition of The Chimes hang together after
+  // Dickens's Christmas books, where The Chimes is.
+  'christmas': { home: 'leech-fezziwig-1843', plates: ['leech-third-visitor-1843', 'maclise-chimes-frontispiece-1845', 'leech-marleys-ghost-1843', 'stanfield-chimes-old-church-1845', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845'], shelves: { 2: { set: ['maclise-chimes-frontispiece-1845', 'doyle-chimes-first-quarter-1845', 'doyle-chimes-third-quarter-1845', 'stanfield-chimes-old-church-1845'] }, 3: { beside: 'leech-marleys-ghost-1843' } }, months: [[12, 1]], day: [12, 25], ground: 'night' }
 };
 // The collections in the order of the year, from January.
 const calendarOrder = Object.keys(collections);
 
 for (const [slug, c] of Object.entries(collections)) {
   if (c.plates.includes(c.home)) throw new Error(slug + ' prints its homepage picture on its own page as well');
+  const hung = Object.values(c.shelves || {}).flatMap(shelf => [shelf.beside, ...(shelf.set || [])].filter(Boolean));
+  for (const id of hung) if (!c.plates.slice(1).includes(id)) throw new Error(slug + ' hangs a picture by a shelf that is not among its later plates: ' + id);
+  if (new Set(hung).size !== hung.length) throw new Error(slug + ' hangs a picture by two shelves');
   for (const id of [c.home, ...c.plates]) {
     if (!art.has(id)) throw new Error(slug + ' names a picture missing from the inventory: ' + id);
     if (!alt[id]) throw new Error('No description for the picture ' + id);

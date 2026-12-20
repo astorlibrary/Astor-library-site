@@ -3991,6 +3991,84 @@ main[data-design="library"] .al-season-hero h1 {
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
 }
 
+/* A shelf of four books or fewer (is-few, is-n1 to is-n4 from
+   rebuild-seasons.js): each cover stands beside its text, three across, or
+   two for two or four books, or one entry for a single book; beside a
+   picture they stand in one column. */
+.al-season .season-book-grid.is-few {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px 44px;
+}
+
+.al-season .season-book-grid.is-n2,
+.al-season .season-book-grid.is-n4 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.al-season .season-book-grid.is-n1 {
+  grid-template-columns: minmax(0, 860px);
+}
+
+.al-season .season-book-grid.is-few .season-book {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  column-gap: 26px;
+  align-items: start;
+}
+
+.al-season .season-book-grid:is(.is-n1, .is-n2, .is-n4) .season-book {
+  grid-template-columns: 168px minmax(0, 1fr);
+  column-gap: 32px;
+}
+
+.al-season .season-book-grid.is-few .season-book-image {
+  max-width: none;
+}
+
+.al-season .season-book-grid.is-few .season-book-copy {
+  margin-top: 0;
+}
+
+.al-season .season-book-grid.is-few .season-book-text {
+  font-size: 17px;
+}
+
+.al-season-shelf.has-picture .season-book-grid.is-few {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+}
+
+.al-season-shelf.has-picture .season-book-grid.is-few .season-book {
+  grid-template-columns: 140px minmax(0, 1fr);
+}
+
+.al-season-shelf.has-picture .season-book-grid.is-n1 .season-book {
+  grid-template-columns: 200px minmax(0, 1fr);
+}
+
+/* Several pictures from one book hang together after its shelf. */
+.al-season-shelf.has-set {
+  padding-bottom: 72px;
+}
+
+.al-season-hang.is-set {
+  padding: 72px 24px 80px;
+}
+
+.al-season-hang.is-set .al-season-gathered {
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.al-season-hang.is-set .season-plate {
+  flex: 1 1 220px;
+  max-width: 300px;
+}
+
+.al-season-hang.is-set figcaption {
+  text-align: left;
+}
+
 .al-season-intro {
   padding-bottom: 0;
 }
@@ -4176,6 +4254,14 @@ main[data-design="library"] .al-season-hero h1 {
   .al-season-shelf-grid {
     gap: 48px;
   }
+
+  .al-season .season-book-grid.is-few {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .al-season .season-book-grid.is-n1 {
+    grid-template-columns: minmax(0, 720px);
+  }
 }
 
 @media (max-width: 860px) {
@@ -4216,6 +4302,22 @@ main[data-design="library"] .al-season-hero h1 {
   .al-season-hang {
     padding: 64px 24px;
   }
+
+  .al-season .season-book-grid.is-few,
+  .al-season-shelf.has-picture .season-book-grid.is-few {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .al-season-hang.is-set .al-season-gathered {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .al-season-hang.is-set .season-plate {
+    max-width: none;
+  }
 }
 
 @media (max-width: 560px) {
@@ -4224,33 +4326,98 @@ main[data-design="library"] .al-season-hero h1 {
   }
 
   .al-season-contents {
-    display: none;
+    margin-top: 22px;
+    gap: 2px;
+  }
+
+  .al-season-contents li {
+    font-size: 16px;
+  }
+
+  .al-season-contents a {
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
   }
 
   .al-season-hero-picture {
-    padding-top: 28px;
+    padding-top: 24px;
+    padding-bottom: 36px;
   }
 
   .al-season-hero-picture img {
-    max-height: 62vh;
+    max-height: min(50vh, 440px);
+    max-height: min(50svh, 440px);
   }
 
   .al-season-shelf {
-    padding: 56px 0;
+    padding: 48px 0;
   }
 
+  /* On a phone every shelf is a list: the cover beside the title, the
+     sentence and the formats, one book under another. */
   .al-season .season-book-grid,
-  .al-season-shelf.has-picture .season-book-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 40px 20px;
+  .al-season .season-book-grid.is-few,
+  .al-season-shelf.has-picture .season-book-grid,
+  .al-season-shelf.has-picture .season-book-grid.is-few {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .al-season .season-book,
+  .al-season .season-book-grid.is-few .season-book,
+  .al-season .season-book-grid:is(.is-n1, .is-n2, .is-n4) .season-book,
+  .al-season-shelf.has-picture .season-book-grid.is-few .season-book,
+  .al-season-shelf.has-picture .season-book-grid.is-n1 .season-book {
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    column-gap: 18px;
+    align-items: start;
+  }
+
+  .al-season .season-book-image {
+    max-width: none;
+  }
+
+  .al-season .season-book-copy {
+    margin-top: 0;
   }
 
   .al-season .season-book h3 {
+    font-size: 19px;
+  }
+
+  .al-season .season-book-author {
+    font-size: 15px;
+  }
+
+  .al-season .season-book-text,
+  .al-season .season-book-grid.is-few .season-book-text {
+    margin-top: 8px !important;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .al-season .season-book-meta {
+    margin-top: 8px !important;
+    font-size: 14px;
+  }
+
+  .al-season-beside {
+    max-width: 300px;
+  }
+
+  .al-season-shelf-head p {
     font-size: 18px;
   }
 
-  .al-season .season-book-text {
-    font-size: 15px;
+  .al-season-hang.is-set {
+    padding: 36px 20px 40px;
+  }
+
+  .al-season-hang.is-set figcaption {
+    margin-top: 10px;
+    font-size: 13px;
   }
 
   .al-season .season-resource-list {
@@ -7245,6 +7412,9 @@ main.al-hub-author .author-sources .source-list {
   }
 
   .al-arrow {
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
     font-size: 17px;
   }
 }
