@@ -2,11 +2,11 @@
 import json, os
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 inv = json.load(open(os.path.join(root, 'assets/art/inventory.json')))
-order = ['bonfire-night', 'christmas', 'halloween', 'autumn', 'winter', 'spring', 'summer', 'valentines-day', 'fourth-of-july']
+order = ['bonfire-night', 'christmas', 'halloween', 'autumn', 'winter', 'spring', 'summer', 'valentines-day', 'fourth-of-july', 'works']
 names = {'bonfire-night': 'A Victorian Bonfire Night', 'christmas': 'Christmas', 'halloween': 'Halloween', 'autumn': 'Autumn', 'winter': 'Winter',
-         'spring': 'Spring', 'summer': 'Summer', 'valentines-day': "Valentine's Day", 'fourth-of-july': 'Fourth of July'}
+         'spring': 'Spring', 'summer': 'Summer', 'valentines-day': "Valentine's Day", 'fourth-of-july': 'Fourth of July', 'works': 'Individual works: Macbeth'}
 L = ["# Artwork inventory\n",
-"Every picture used in the Seasonal Library and the homepage seasonal supplement. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.\n",
+"Every picture used in the Seasonal Library, the homepage seasonal supplement and the pages of individual works. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.\n",
 "The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows every file at a glance.\n",
 "## How rights were checked\n",
 "- **The Metropolitan Museum of Art (Open Access).** Each object record was read through the Met's collection API and used only where `isPublicDomain` is true. The Met releases these images under CC0, so they may be used commercially without permission or fee.",

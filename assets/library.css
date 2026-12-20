@@ -3977,7 +3977,9 @@ main[data-design="library"] .al-season-hero h1 {
 }
 
 .al-season-beside img {
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: min(78svh, 600px);
   display: block;
 }
 

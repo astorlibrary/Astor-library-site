@@ -1,6 +1,6 @@
 # Artwork inventory
 
-Every picture used in the Seasonal Library and the homepage seasonal supplement. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.
+Every picture used in the Seasonal Library, the homepage seasonal supplement and the pages of individual works. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.
 
 The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows every file at a glance.
 
@@ -265,3 +265,32 @@ Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zer
 Attribution basis: As catalogued by the holding institution.  
 Credit line: Winslow Homer, The Fourth of July in Tompkins Square, New York – ‘The Sogers Are Coming’, 1868. The Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1933 (33.21.6(2)).  
 Files: `/assets/art/fourth-of-july/homer-tompkins-square-1868-800.jpg` (89 KB), `/assets/art/fourth-of-july/homer-tompkins-square-1868-1600.jpg` (1600×1102, 368 KB). Resized; converted to sRGB. Colour and tone unaltered.
+
+### Individual works: Macbeth
+
+**The Weird Sisters** (detail)  
+John Raphael Smith after Henry Fuseli (Smith 1751–1812; Fuseli 1741–1825), 10 March 1785. Mezzotint.  
+Held by: The Metropolitan Museum of Art, New York, 59.570.361. [Record](https://www.metmuseum.org/art/collection/search/395662) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP860122.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: John Raphael Smith after Henry Fuseli, The Weird Sisters (Shakespeare, Macbeth, Act 1, Scene 3), 10 March 1785. The Metropolitan Museum of Art, New York, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959 (59.570.361).  
+Note: Lettered beneath: ‘Painted by H. Fuseli’; ‘Shakespear Macbeth Act 1st’; ‘each at once her choppy finger THE WEIRD SISTERS laying upon her skinny lips’; ‘London Publish’d March 10th 1785 by J. R. Smith No 83 Oxford Street’; ‘Engraved by J. R. Smith Mezzotinto Engraver to his Royal Highness the Prince of Wales’. Shown here: the picture, without the lettering.  
+Files: `/assets/art/works/macbeth/fuseli-smith-weird-sisters-1785-800.jpg` (49 KB), `/assets/art/works/macbeth/fuseli-smith-weird-sisters-1785-1600.jpg` (1600×1268, 223 KB). Cropped to the printed area, without the lettering (detail); resized; converted to sRGB. Colour and tone unaltered.
+
+**Pity**  
+William Blake (1757–1827), c. 1795. Relief etching, printed in colour and finished with pen and ink and watercolour.  
+Held by: The Metropolitan Museum of Art, New York, 58.603. [Record](https://www.metmuseum.org/art/collection/search/347416) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP108219.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: William Blake, Pity, c. 1795. The Metropolitan Museum of Art, New York, Gift of Mrs. Robert W. Goelet, 1958 (58.603).  
+Note: Blake’s picture of Macbeth’s lines in Act 1, Scene 7: ‘And pity, like a naked new-born babe, / Striding the blast, or heaven’s cherubin, hors’d / Upon the sightless couriers of the air’. The Met catalogues Shakespeare as its subject.  
+Files: `/assets/art/works/macbeth/blake-pity-1795-800.jpg` (115 KB), `/assets/art/works/macbeth/blake-pity-1795-1600.jpg` (1600×1276, 418 KB). Trimmed of the dark edge of the photograph; resized; converted to sRGB. Colour and tone unaltered.
+
+**Macbeth**  
+Thomas Goff Lupton after John Martin (Lupton 1791–1873; Martin 1789–1854), 1828. Mezzotint; proof before letters.  
+Held by: The Metropolitan Museum of Art, New York, 67.797.42. [Record](https://www.metmuseum.org/art/collection/search/373639) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP860039.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: Thomas Goff Lupton after John Martin, Macbeth, 1828. Mezzotint; proof before letters. The Metropolitan Museum of Art, New York, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1969 (67.797.42).  
+Note: A proof before letters: printed before the title and credits were engraved beneath. The Museum records John Martin as the designer and Walter Benjamin Tiffin as the publisher.  
+Files: `/assets/art/works/macbeth/martin-lupton-macbeth-1828-800.jpg` (67 KB), `/assets/art/works/macbeth/martin-lupton-macbeth-1828-1600.jpg` (1600×1135, 264 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.

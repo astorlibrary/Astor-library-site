@@ -284,12 +284,11 @@ function setUpNoteNavigation(root) {
     if (next !== current) {
       current?.link.removeAttribute('aria-current');
       current = next;
-      if (current) {
-        current.link.setAttribute('aria-current', 'true');
-        if (phone.matches && list && list.scrollWidth > list.clientWidth) {
-          const item = current.link.closest('li');
-          list.scrollLeft = Math.max(0, item.offsetLeft - list.offsetLeft);
-        }
+      if (current) current.link.setAttribute('aria-current', 'true');
+      // Above the first section the strip goes back to its start, so a
+      // reader who jumps to the top sees the first entry again.
+      if (phone.matches && list && list.scrollWidth > list.clientWidth) {
+        list.scrollLeft = current ? Math.max(0, current.link.closest('li').offsetLeft - list.offsetLeft) : 0;
       }
     }
     const all = notes();
