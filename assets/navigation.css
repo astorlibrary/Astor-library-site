@@ -114,6 +114,10 @@
   --al-on-dark: #ffffff;
   --al-on-dark-2: #c9cedd;
   --al-focus: #2340c8;
+  /* The links to buy an edition, in a deeper ink than the accent. */
+  --al-buy: #1c2a6b;
+  --al-buy-deep: #0e1a3c;
+  --al-buy-ink: #ffffff;
 
   --al-wide: 1320px;
   --al-gutter: max(20px, calc((100% - var(--al-wide)) / 2));
@@ -163,6 +167,9 @@
     --al-navy: #0a1230;
     --al-navy-2: #141f4a;
     --al-focus: #9db0ff;
+    --al-buy: #b8c5ff;
+    --al-buy-deep: #d6deff;
+    --al-buy-ink: #0e1a3c;
   }
 }
 

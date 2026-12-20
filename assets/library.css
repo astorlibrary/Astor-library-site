@@ -1483,47 +1483,53 @@ main[data-design="library"] .al-work-nav-title {
   line-height: 1.5;
 }
 
+.al-work-buy {
+  min-width: 0;
+}
+
+/* The formats of the edition, and the other editions, each as one list:
+   a row for each, its name and details at the left and the link to buy it
+   at the right. The first format's link is filled; the others are drawn in
+   outline, so that the page has one strong button rather than five. */
 .al-work-formats {
   margin: 0;
   padding: 0;
   list-style: none;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.al-work-formats .book-format {
-  padding: 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
   border-radius: var(--al-radius);
   background: var(--al-page);
 }
 
-.al-work-formats .book-format.has-cover {
+.al-work-formats .book-format {
+  padding: 20px 24px;
   display: grid;
-  grid-template-columns: 56px minmax(0, 1fr);
-  column-gap: 18px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px 24px;
+}
+
+.al-work-formats .book-format + .book-format {
+  border-top: 1px solid var(--al-line);
+}
+
+.al-work-formats .book-format.has-cover {
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  column-gap: 20px;
 }
 
 .al-work-formats .book-format-cover {
-  width: 56px;
+  width: 48px;
+  align-self: start;
   border-radius: 2px;
   box-shadow: 0 6px 14px rgba(14, 26, 60, 0.16);
 }
 
-.al-work-formats .book-format.has-cover .astor-buy-actions {
-  grid-column: 1 / -1;
-}
-
 .al-work-formats .book-format-text {
   display: grid;
-  gap: 6px;
+  gap: 4px;
 }
 
 .al-work-formats .book-format-name {
-  font: 700 21px/1.2 var(--al-sans);
+  font: 700 19px/1.25 var(--al-sans);
 }
 
 .al-work-formats .book-format-edition {
@@ -1536,7 +1542,7 @@ main[data-design="library"] .al-work-nav-title {
 .al-work-formats .book-format-note {
   color: var(--al-ink-2);
   font-size: 17px;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .al-work-formats .book-format-details {
@@ -1545,30 +1551,53 @@ main[data-design="library"] .al-work-nav-title {
 }
 
 .al-work-formats .book-format-more {
+  justify-self: start;
   font: 600 16px/1.4 var(--al-sans);
 }
 
 .al-work-formats .astor-buy-actions {
-  margin-top: auto !important;
+  margin: 0 !important;
+}
+
+.al-work-buy-head {
+  margin: 36px 0 14px !important;
+  color: var(--al-ink);
+  font: 700 20px/1.2 var(--al-sans);
 }
 
 main[data-design="library"] .astor-buy-button {
-  min-height: 48px;
-  padding: 12px 22px;
+  min-height: 46px;
+  padding: 11px 20px;
   display: inline-flex;
   align-items: center;
+  border: 1.5px solid var(--al-buy);
   border-radius: var(--al-radius);
-  background: var(--al-accent);
-  color: var(--al-accent-ink) !important;
-  font: 700 17px/1.2 var(--al-sans);
+  background: var(--al-buy);
+  color: var(--al-buy-ink) !important;
+  font: 700 16px/1.2 var(--al-sans);
   text-decoration: none !important;
+  white-space: nowrap;
 }
 
 main[data-design="library"] .astor-buy-button:hover {
-  background: var(--al-accent-deep);
+  border-color: var(--al-buy-deep);
+  background: var(--al-buy-deep);
+}
+
+main[data-design="library"] .al-work-formats .book-format:not(:first-child) .astor-buy-button:not(.is-unavailable),
+main[data-design="library"] .al-work-formats.is-others .astor-buy-button:not(.is-unavailable) {
+  background: transparent;
+  color: var(--al-buy) !important;
+}
+
+main[data-design="library"] .al-work-formats .book-format:not(:first-child) .astor-buy-button:not(.is-unavailable):hover,
+main[data-design="library"] .al-work-formats.is-others .astor-buy-button:not(.is-unavailable):hover {
+  background: var(--al-buy);
+  color: var(--al-buy-ink) !important;
 }
 
 main[data-design="library"] .astor-buy-button.is-unavailable {
+  border-color: var(--al-tint-2);
   background: var(--al-tint-2);
   color: var(--al-ink-2) !important;
 }
@@ -2217,9 +2246,6 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     gap: 8px;
   }
 
-  .al-work-formats {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 
 @media (max-width: 560px) {
@@ -2252,6 +2278,29 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     padding-bottom: 10px;
     font-size: 14px;
     text-align: left;
+  }
+
+  /* Each format's link to buy it goes under its details. */
+  .al-work-formats .book-format {
+    padding: 18px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .al-work-formats .book-format.has-cover {
+    grid-template-columns: 48px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+
+  .al-work-formats .book-format.has-cover .astor-buy-actions {
+    grid-column: 2;
+  }
+
+  .al-work-formats .book-format-name {
+    font-size: 18px;
+  }
+
+  .al-work-formats .book-format-note {
+    font-size: 16px;
   }
 
   /* A phone opens on a short band: the title, then the picture as a strip. */
