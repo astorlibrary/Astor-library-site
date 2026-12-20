@@ -16,15 +16,16 @@ returns to that state. The work is on the branch
      21–24px. Body text stays at 16–18px.
    - Long book titles get a smaller size (`is-long` for more than 16
      characters, `is-longer` for more than 30), so *A Connecticut Yankee in
-     King Arthur's Court* takes 2 lines at 390px instead of 6.
+     King Arthur's Court* takes 2 lines at 390px instead of 6, and its
+     section bar starts at 592px instead of 1,064px.
    - Section padding is 52px on phones instead of the desktop figure.
 2. **Desktop spacing.**
    - The Macbeth edition keeps Fuseli's *Weird Sisters* and its opening, set
      beside the title. The section bar now starts at 772px at 1440×900
-     instead of 1130px, and at 554px instead of 759px on a 390px phone.
+     instead of 1130px, and at 542px instead of 759px on a 390px phone.
    - The Macbeth study guide pages after the first have a short band with no
-     picture, so the guide's own navigation starts at 304px on a phone
-     instead of 625px. Students go straight to the content.
+     picture, so the guide's own navigation starts at 209px on a phone
+     instead of 538px, and at 370px instead of 583px at 1440px. Students go straight to the content.
 3. **Buying.**
    - On each book page, the formats of the Astor edition are grouped as
      ruled rows in one panel. The first row is filled in a deeper ink blue
@@ -45,8 +46,8 @@ returns to that state. The work is on the branch
    - Christmas now carries the four *Chimes* plates after Dickens's
      Christmas books and *Marley's Ghost* beside the ghost stories. Bonfire
      Night has Cruikshank beside "The history of the Fifth".
-   - Christmas is 8,430px long at 1440px instead of 11,963px, and 12,775px
-     at 390px instead of 16,707px.
+   - Christmas is 8,426px long at 1440px instead of 11,963px, and 12,795px
+     at 390px instead of 16,984px.
    - On phones every shelf is a list and the shelf contents stay visible.
 5. **Homepage freshness.**
    - The weekly close reading prints the opening sentences of each note
