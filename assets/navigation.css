@@ -734,6 +734,12 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
     margin: 0 0 8px;
   }
 
+  .al-panel-all {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
   .al-panel-groups {
     margin-top: 8px;
     grid-template-columns: minmax(0, 1fr);
@@ -772,6 +778,29 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
     color: var(--al-ink);
     font-size: 17px;
     font-weight: 600;
+  }
+}
+
+/* On a phone the bar is shorter: the wordmark, search and the menu. */
+@media (max-width: 560px) {
+  .al-masthead-inner {
+    min-height: 56px;
+    padding: 0 10px 0 16px;
+  }
+
+  .al-wordmark {
+    padding: 6px 0;
+  }
+
+  .al-masthead-search,
+  .al-masthead-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px 8px;
+  }
+
+  .al-masthead.is-open .al-nav {
+    max-height: calc(100dvh - 56px);
   }
 }
 

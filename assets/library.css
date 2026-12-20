@@ -1021,13 +1021,15 @@ main[data-design="library"] em {
     padding: 32px 20px 56px;
   }
 
-  /* On one column every picture is shown whole. */
+  /* On one column every picture is shown whole, and small enough that the
+     title is in the first screen. */
   .al-feature-picture img {
     width: auto;
     height: auto;
     min-height: 0;
     max-width: 100%;
-    max-height: 78vh;
+    max-height: min(48vh, 440px);
+    max-height: min(48svh, 440px);
     margin: 0 auto;
     flex: none;
     object-fit: contain;
@@ -1070,9 +1072,29 @@ main[data-design="library"] em {
     font-size: 18px;
   }
 
+  /* Three books across, as on the shelf of the seasonal feature above. */
   .al-recent-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 14px;
+  }
+
+  .al-recent-cover {
+    margin-bottom: 10px;
+  }
+
+  .al-recent-list strong {
+    font-size: 15px;
+    hyphens: auto;
+    overflow-wrap: break-word;
+  }
+
+  .al-recent-list .al-recent-author {
+    font-size: 14px;
+  }
+
+  .al-recent-list .al-recent-date {
+    margin-top: 4px;
+    font-size: 13px;
   }
 
   .al-feature-books {
@@ -1109,6 +1131,12 @@ main[data-design="library"] em {
 
   .al-feature-actions .al-button {
     width: 100%;
+  }
+}
+
+@media (max-width: 359px) {
+  .al-recent-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1190,6 +1218,19 @@ main[data-design="library"] .al-work-hero h1 {
   letter-spacing: -0.035em;
 }
 
+/* A long title is set smaller (is-long, is-longer from work-page.js), so
+   that it reads in two or three lines rather than five or six. */
+main[data-design="library"] .al-work-hero h1.is-long {
+  font-size: clamp(52px, 6.6vw, 100px);
+  line-height: 0.98;
+}
+
+main[data-design="library"] .al-work-hero h1.is-longer {
+  font-size: clamp(44px, 5vw, 76px);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
 .al-work-facts {
   margin-top: 22px !important;
   color: #b9bdc6;
@@ -1217,6 +1258,59 @@ main[data-design="library"] .al-work-hero h1 {
 
 .al-work-picture figcaption a {
   color: #dfe2e8 !important;
+}
+
+/* With a picture, the title stands at the left and the picture fills the
+   right to the edge of the screen, tall enough to show the whole figure
+   group but short enough that the bar of contents is in the first screen. */
+@media (min-width: 901px) {
+  .al-work-hero.has-picture {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+
+  .al-work-hero.has-picture .al-work-hero-text {
+    max-width: none;
+    margin: 0;
+    padding-right: 48px;
+    padding-bottom: 56px;
+    padding-left: max(24px, calc((100vw - var(--al-wide)) / 2));
+    display: flex;
+    flex-direction: column;
+  }
+
+  .al-work-hero.has-picture .book-breadcrumb {
+    margin-bottom: auto;
+    padding-bottom: 40px;
+  }
+
+  main[data-design="library"] .al-work-hero.has-picture h1 {
+    font-size: clamp(64px, 7.2vw, 112px);
+  }
+
+  main[data-design="library"] .al-work-hero.has-picture h1.is-long {
+    font-size: clamp(44px, 4.6vw, 68px);
+  }
+
+  main[data-design="library"] .al-work-hero.has-picture h1.is-longer {
+    font-size: clamp(38px, 3.8vw, 54px);
+  }
+
+  .al-work-hero.has-picture .al-work-picture {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .al-work-hero.has-picture .al-work-picture img {
+    height: clamp(400px, 42vw, 620px);
+    height: clamp(400px, min(42vw, 100svh - 240px), 620px);
+  }
+
+  .al-work-hero.has-picture .al-work-picture figcaption {
+    padding: 10px max(24px, calc((100vw - var(--al-wide)) / 2)) 12px 0;
+    font-size: 14px;
+    text-align: left;
+  }
 }
 
 /* A book without a picture of its own opens on its cover, on a darker
@@ -2099,6 +2193,12 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   }
 }
 
+@media (max-width: 900px) {
+  .al-work-picture img {
+    height: clamp(210px, 52vw, 400px);
+  }
+}
+
 @media (max-width: 860px) {
   .al-work-nav-title {
     display: none;
@@ -2148,7 +2248,48 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   }
 
   .al-work-picture figcaption {
+    padding-top: 8px;
+    padding-bottom: 10px;
+    font-size: 14px;
     text-align: left;
+  }
+
+  /* A phone opens on a short band: the title, then the picture as a strip. */
+  .al-work-hero-text {
+    padding-top: 22px;
+    padding-bottom: 28px;
+  }
+
+  .al-work-hero .book-breadcrumb {
+    margin-bottom: 22px;
+    font-size: 15px;
+  }
+
+  .al-work-author {
+    font-size: 17px;
+  }
+
+  main[data-design="library"] .al-work-hero h1 {
+    margin-top: 6px;
+    font-size: clamp(38px, 11vw, 46px);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  main[data-design="library"] .al-work-hero h1.is-long {
+    font-size: clamp(32px, 9vw, 38px);
+    line-height: 1.04;
+  }
+
+  main[data-design="library"] .al-work-hero h1.is-longer {
+    font-size: clamp(29px, 7.8vw, 34px);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+  }
+
+  .al-work-facts {
+    margin-top: 14px !important;
+    font-size: 16px;
   }
 
   .al-work-intro-grid {
@@ -2165,23 +2306,25 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   }
 
   .al-work-hero-title {
-    padding-bottom: 32px;
+    padding-bottom: 24px;
   }
 
   .al-work-hero.has-cover .al-work-hero-text {
-    padding-bottom: 40px;
+    padding-bottom: 32px;
   }
 
   .al-work-hero-cover {
-    width: 62%;
-    max-width: 240px;
+    width: 46%;
+    max-width: 190px;
   }
 }
 
 /* --- A study guide ------------------------------------------------------------------
 
    Every page of a guide opens on a dark band with the book's title and the
-   page's, over the picture that opens the book's own page where it has one.
+   page's. The guide's first page hangs the guide's picture beside the title
+   where the book has one; its other pages open on a short band, so that a
+   reader moving between sections reaches the text at once.
    Below it, the guide's contents stand in a column at the left and the page
    reads at the right. On a phone the contents become one line that scrolls
    sideways, and the line of links under it stays at the top of the screen
@@ -2264,6 +2407,25 @@ main[data-design="library"] .al-guide-band.is-home h1 {
   letter-spacing: -0.035em;
 }
 
+/* A section of a guide: a short band. */
+.al-guide-band:not(.is-home) .al-guide-band-text {
+  padding: 28px 0 40px;
+}
+
+.al-guide-band:not(.is-home) .book-breadcrumb {
+  margin-bottom: 24px;
+}
+
+.al-guide-band:not(.is-home) .al-guide-kicker {
+  font-size: 18px;
+}
+
+main[data-design="library"] .al-guide-band:not(.is-home) h1 {
+  margin-top: 6px;
+  font-size: clamp(40px, 4.6vw, 64px);
+  line-height: 1;
+}
+
 /* With a picture, the title takes the left half and the picture fills the
    right to the edge of the screen. */
 .al-guide-band.has-picture {
@@ -2304,11 +2466,6 @@ main[data-design="library"] .al-guide-band.is-home h1 {
   flex: 1;
   display: block;
   object-fit: cover;
-}
-
-.al-guide-band:not(.is-home) .al-guide-picture img {
-  min-height: 280px;
-  max-height: 380px;
 }
 
 .al-guide-band.is-home .al-guide-picture img {
@@ -3215,10 +3372,9 @@ main[data-design="library"] .al-guide-band.is-home h1 {
     padding-bottom: 36px;
   }
 
-  .al-guide-band:not(.is-home) .al-guide-picture img,
   .al-guide-band.is-home .al-guide-picture img {
     min-height: 0;
-    height: clamp(200px, 42vw, 340px);
+    height: clamp(210px, 52vw, 400px);
     flex: none;
   }
 
@@ -3332,8 +3488,46 @@ main[data-design="library"] .al-guide-band.is-home h1 {
 }
 
 @media (max-width: 560px) {
+  .al-guide-band-text,
+  .al-guide-band:not(.is-home) .al-guide-band-text {
+    padding: 22px 0 28px;
+  }
+
+  .al-guide-band.has-picture .al-guide-band-text {
+    padding-bottom: 28px;
+  }
+
+  .al-guide-band .book-breadcrumb,
+  .al-guide-band:not(.is-home) .book-breadcrumb,
+  .al-guide-band.has-picture .book-breadcrumb {
+    margin-bottom: 18px;
+    font-size: 15px;
+  }
+
+  .al-guide-kicker,
+  .al-guide-band:not(.is-home) .al-guide-kicker {
+    font-size: 16px;
+  }
+
+  main[data-design="library"] .al-guide-band.is-home h1 {
+    font-size: clamp(38px, 11vw, 46px);
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  main[data-design="library"] .al-guide-band:not(.is-home) h1 {
+    font-size: clamp(30px, 8.6vw, 36px);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+  }
+
+  .al-guide-picture figcaption {
+    padding-top: 8px;
+    padding-bottom: 10px;
+  }
+
   .al-guide .guide-intro {
-    padding: 48px 0 56px;
+    padding: 40px 0 48px;
   }
 
   .guide-intro-grid {
@@ -5213,7 +5407,7 @@ main.al-hub .catalog-empty {
   }
 
   main[data-design="library"] .al-hub-head h1 {
-    font-size: clamp(44px, 12vw, 56px);
+    font-size: clamp(34px, 10vw, 42px);
   }
 
   .al-hub-deck {
@@ -6494,7 +6688,7 @@ main.al-hub-passages .passage-card p {
   }
 
   main[data-design="library"] .al-passage-band h1 {
-    font-size: clamp(36px, 10vw, 48px);
+    font-size: clamp(32px, 9vw, 38px);
   }
 
   .al-passage-deck {
@@ -6887,5 +7081,121 @@ main.al-hub-author .author-sources .source-list {
 
   main.al-hub-author .book-passage-grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* --- The phone scale ---------------------------------------------------------------
+
+   On a phone every heading steps down together, so that a page keeps the
+   same order of sizes as on a large screen without a section title filling
+   the width: a page's title at 34 to 46 pixels, a section's at 26 to 30,
+   the heading of an entry within it at 20 to 23, and reading text at 18.
+   Each rule here answers one on a large screen above, with the same
+   selector, and so has the last word. */
+
+@media (max-width: 560px) {
+  .al-section {
+    padding: 52px 0;
+  }
+
+  .al-section-head {
+    margin-bottom: 28px;
+  }
+
+  .al-section-head h2,
+  .al-work-intro h2,
+  .al-work-edition h2,
+  .al-reading-head h2,
+  .al-pick h2,
+  .al-season-note h2,
+  .al-guide .guide-contents-block h2,
+  main.al-guides-home .al-guides-heading,
+  main.al-guides-home .al-guides-head h2,
+  main.al-passage .passage-after h2,
+  main.al-hub :is(.shakespeare-genre-head h2, .hardback-collection > h2, .study-shelf > h2, .featured-authors > h2, .author-directory-head h2, .hub-section > h2),
+  main.al-hub .shakespeare-reading-room-head h2,
+  main.al-passage :is(.passage-classroom, .passage-context, .passage-related, .context-image-shelf) h2,
+  main.al-hub-passages .passage-room-head h2,
+  main.al-hub-author :is(.author-opening, .author-method, .author-shelf, .author-reading-path, .book-passage-shelf, .author-sources) h2 {
+    font-size: clamp(26px, 7.4vw, 30px);
+    line-height: 1.12;
+  }
+
+  .al-section-head p {
+    font-size: 18px;
+  }
+
+  .al-study h2,
+  .al-browse h2,
+  .al-work-revise h2 {
+    font-size: clamp(28px, 8vw, 32px);
+    line-height: 1.1;
+  }
+
+  .al-feature-title {
+    font-size: clamp(34px, 9.8vw, 40px) !important;
+    line-height: 1.04 !important;
+  }
+
+  .al-feature.is-type .al-feature-title {
+    font-size: clamp(36px, 10.4vw, 42px) !important;
+  }
+
+  .al-feature-text,
+  .al-work-deck p,
+  .al-work-summary {
+    font-size: 18px;
+  }
+
+  .al-reading-text {
+    font-size: 20px;
+  }
+
+  .al-reading-text.is-verse {
+    font-size: 19px;
+  }
+
+  .al-act-label {
+    font-size: 19px;
+  }
+
+  .al-act h3,
+  .al-history-title,
+  .al-guide .guide-entry h2,
+  .al-guide .guide-stage-title,
+  .al-guide :is(.guide-dates, .guide-places, .guide-criticism) > h2,
+  .al-season-shelf-head h2,
+  main.al-hub .featured-authors .hub-entry h3,
+  main.al-hub .classic-periods .hub-entry h3 {
+    font-size: clamp(21px, 5.9vw, 24px);
+    line-height: 1.18;
+  }
+
+  .al-quote blockquote p,
+  .al-guide .guide-quote blockquote p {
+    font-size: 19px;
+  }
+
+  main[data-design="library"] .al-season-hero h1,
+  main[data-design="library"] .al-season-index-head h1 {
+    font-size: clamp(34px, 10vw, 42px);
+    line-height: 1.02;
+  }
+
+  .al-season-index .season-entry h2 {
+    font-size: clamp(22px, 6.2vw, 25px);
+  }
+
+  .al-season-index .season-entry.is-now h2 {
+    font-size: clamp(28px, 8.2vw, 34px);
+  }
+
+  .al-button {
+    min-height: 48px;
+    font-size: 17px;
+  }
+
+  .al-arrow {
+    font-size: 17px;
   }
 }

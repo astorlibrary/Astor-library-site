@@ -109,19 +109,23 @@ function contentsNav(book, current, bookInfo) {
     '<ol>' + items + '</ol>' + edition + '</nav>';
 }
 
-// The band that opens every page of a guide: the book's title and the page's,
-// over the picture that opens the book's own page, where it has one.
+// The band that opens every page of a guide: the book's title and the page's.
+// The guide's own first page hangs its picture beside the title where the
+// book has one, a picture chosen to answer the edition's rather than repeat
+// it; the guide's other pages open on a short band, so that a reader moving
+// between sections reaches the text at once.
 function guideBand(book, { crumbs, kicker, heading, home }) {
-  const art = workArt(book.slug);
-  const opening = art && art.opening;
-  const picture = opening
-    ? '<figure class="al-guide-picture"><img src="' + escapeHtml(opening.files['1600'].path) + '" srcset="' +
-      Object.values(opening.files).map(file => escapeHtml(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="(min-width: 900px) 50vw, 100vw"' +
-      ' width="' + opening.files['1600'].width + '" height="' + opening.files['1600'].height + '" alt="' + escapeHtml(opening.alt) + '" style="object-position: ' + escapeHtml(art.focus) + '"' +
-      (home ? ' fetchpriority="high"' : '') + ' decoding="async">' +
-      '<figcaption><cite>' + escapeHtml(opening.title) + '</cite> (detail). ' + escapeHtml(opening.artist) + ', ' + escapeHtml(opening.date) + '. <a href="/picture-credits/#work-' + escapeHtml(book.slug) + '">Credits</a></figcaption></figure>'
+  const art = home ? workArt(book.slug) : null;
+  const shown = art && (art.guide || art.opening);
+  const focus = art && (art.guide ? art.guideFocus : art.focus);
+  const picture = shown
+    ? '<figure class="al-guide-picture"><img src="' + escapeHtml(shown.files['1600'].path) + '" srcset="' +
+      Object.values(shown.files).map(file => escapeHtml(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="(min-width: 901px) 50vw, 100vw"' +
+      ' width="' + shown.files['1600'].width + '" height="' + shown.files['1600'].height + '" alt="' + escapeHtml(shown.alt) + '" style="object-position: ' + escapeHtml(focus) + '"' +
+      ' fetchpriority="high" decoding="async">' +
+      '<figcaption><cite>' + escapeHtml(shown.title) + '</cite> (detail). ' + escapeHtml(shown.artist) + ', ' + escapeHtml(shown.date) + '. <a href="/picture-credits/#work-' + escapeHtml(book.slug) + '">Credits</a></figcaption></figure>'
     : '';
-  return '<header class="al-guide-band' + (opening ? ' has-picture' : '') + (home ? ' is-home' : '') + '">' +
+  return '<header class="al-guide-band' + (shown ? ' has-picture' : '') + (home ? ' is-home' : '') + '">' +
     '<div class="al-wrap al-guide-band-inner"><div class="al-guide-band-text">' + crumbs +
     '<p class="al-guide-kicker">' + kicker + '</p>' +
     '<h1>' + escapeHtml(heading) + '</h1></div></div>' + picture + '</header>';

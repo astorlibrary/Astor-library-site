@@ -198,11 +198,12 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
   }).join('');
   // The pictures on the works' own pages, after the collections.
   const titles = new Map(index.books.map(b => [b.href.split('/')[2], b.title]));
-  const workGroups = usedByWorks().map(work => '<section class="credits-group" id="work-' + e(work.slug) + '"><h2><a href="/books/' + e(work.slug) + '/">' + e(titles.get(work.slug) || work.slug) + '</a></h2><ol class="credits-list">' + work.ids.map(id => {
+  const workGroups = usedByWorks().map(work => '<section class="credits-group" id="work-' + e(work.slug) + '"><h2><a href="/books/' + e(work.slug) + '/">' + e(titles.get(work.slug) || work.slug) + '</a></h2><ol class="credits-list">' + work.ids.map((id, i) => {
     const p = workPicture(id);
     const small = p.files['800'];
     return '<li><img src="' + e(small.path) + '" width="' + small.width + '" height="' + small.height + '" alt="" loading="lazy" decoding="async"><div>' +
       '<p class="credits-title"><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '</p>' +
+      (work.places[i] ? '<p>' + e(work.places[i]) + '</p>' : '') +
       '<p>' + e(p.artist) + (p.artist_dates ? ' (' + e(p.artist_dates) + ')' : '') + ', ' + e(p.date) + '. ' + e(p.medium) + '.</p>' +
       '<p>' + e(p.attribution) + ' <a href="' + e(p.object_url) + '">Catalogue record</a>.</p>' +
       '<p class="credits-licence">' + e(p.licence) + '.' + (p.licence_url ? ' <a href="' + e(p.licence_url) + '">Licence</a>.' : '') + '</p>' +

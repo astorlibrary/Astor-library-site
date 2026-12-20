@@ -83,7 +83,7 @@ function workPage(parts) {
   const opening = art && art.opening;
   const picture = opening
     ? '<figure class="al-work-picture">' +
-      '<img src="' + esc(opening.files['1600'].path) + '" srcset="' + Object.values(opening.files).map(file => esc(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="100vw"' +
+      '<img src="' + esc(opening.files['1600'].path) + '" srcset="' + Object.values(opening.files).map(file => esc(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="(min-width: 901px) 58vw, 100vw"' +
       ' width="' + opening.files['1600'].width + '" height="' + opening.files['1600'].height + '" alt="' + esc(opening.alt) + '" style="object-position: ' + esc(art.focus) + '" fetchpriority="high" decoding="async">' +
       '<figcaption><cite>' + esc(opening.title) + '</cite> (detail). ' + esc(opening.artist) + ', ' + esc(opening.date) + '. ' + esc(opening.institution.replace(/, New York$|, London$/, '')) + '. <a href="/picture-credits/#work-' + esc(slug) + '">Credits</a></figcaption></figure>'
     : '';
@@ -93,12 +93,14 @@ function workPage(parts) {
   // darker ground of the cover's own colour.
   const heroCover = !opening && coverSrc;
   const facts = record ? '<p class="al-work-facts">' + esc(formLine(record)) + '</p>' : '';
-  const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1>' + titleHtml + '</h1>' + facts;
+  // A long title is set smaller, so that it stays a few lines and not six.
+  const titleSize = titleText.length > 30 ? ' class="is-longer"' : titleText.length > 16 ? ' class="is-long"' : '';
+  const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1' + titleSize + '>' + titleHtml + '</h1>' + facts;
   out.push(heroCover
     ? '<header class="al-work-hero has-cover"' + (plate || '') + '><div class="al-wrap al-work-hero-text">' + crumbs +
       '<div class="al-work-hero-grid"><div class="al-work-hero-title">' + titleBlock + '</div>' +
       '<figure class="book-cover al-work-hero-cover"><img src="' + esc(coverSrc) + '" alt="' + esc(short) + ', Astor Library edition" width="400" height="600" fetchpriority="high"></figure></div></div></header>'
-    : '<header class="al-work-hero' + (opening ? '' : ' is-plain') + '">' +
+    : '<header class="al-work-hero' + (opening ? ' has-picture' : ' is-plain') + '">' +
       '<div class="al-wrap al-work-hero-text">' + crumbs + titleBlock + '</div>' + picture + '</header>');
 
   // --- introduction and the edition ---------------------------------------------
