@@ -63,6 +63,14 @@ returns to that state. The work is on the branch
    - On a phone, the "On this page" strip went back to its first entry only
      when the reader scrolled up gradually. After a jump to the top it stayed
      scrolled and hid Act I. It now resets (`assets/astor/guide.mjs`).
+9. **The working pages on phones.** About, My Library, Today, Revision,
+   Search, Privacy, Picture credits, Account, the missing-page notice,
+   Timeline and Map had a fixed 44px title on every phone.
+   - Their titles now follow the same 34–42px scale as the rest of the site,
+     and the Timeline's century headings are 26–30px instead of 34px.
+   - Their running text and introductions are 18px on phones.
+   - The change is a phone-only block in `assets/library-app.css`. Their
+     layouts and desktop sizes are unchanged.
 
 Left alone on purpose:
 
@@ -70,8 +78,9 @@ Left alone on purpose:
 - the navigation and the homepage composition;
 - the work-page section order;
 - every URL;
-- the older working pages (About, My Library, Search, Today). They still use
-  the earlier styles, with a 44px phone title.
+- the layout of the working pages. They keep the older stylesheets their
+  quizzes, map, timeline, search and forms are laid out with, and only their
+  phone type was brought into line.
 
 ## The homepage schedule, for one editor
 
@@ -259,8 +268,9 @@ changed.
     the missing-page notice.
 - **Accessibility.**
   - axe-core 4 (WCAG 2.0, 2.1 and 2.2 A and AA rules), in light and dark
-    mode. That was 18 pages at 390 and 1440 and 14 more at 390: no
-    violations.
+    mode. That was 18 pages at 390 and 1440 and 14 more at 390, then the
+    11 working pages again at 390 after their phone change (Privacy,
+    Account, Timeline and Map for the first time): 36 pages, no violations.
   - The checker was confirmed to report faults on a deliberately broken
     page.
   - Touch targets were measured on the changed pages. What remains under

@@ -115,3 +115,22 @@ html body #main-content.al-app :is(.kicker, .about-role) {
   font-weight: 600 !important;
   font-style: normal !important;
 }
+
+/* --- Phones ---------------------------------------------------------------
+   The same scale as the pages in library.css: page titles 34–42px, section
+   headings up to 30px, running text and introductions at 18px. */
+
+@media (max-width: 560px) {
+  html body #main-content.al-app h1 {
+    font-size: clamp(34px, 10vw, 42px) !important;
+  }
+
+  html body #main-content.al-app .astor-tl-century > h2 {
+    font-size: clamp(26px, 7.4vw, 30px) !important;
+  }
+
+  html body #main-content.al-app-prose :is(.about-text, .privacy-notice, .credits-rights, .season-introduction) :is(p, li),
+  html body #main-content.al-app-prose :is(.about-lede, .season-deck, .page-intro .deck, .account-intro > p:not(.kicker)) {
+    font-size: 18px !important;
+  }
+}
