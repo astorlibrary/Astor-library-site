@@ -1,13 +1,14 @@
 # Artwork inventory
 
-Every picture used in the Seasonal Library and the homepage seasonal supplement. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.
+Every picture used in the Seasonal Library, the homepage seasonal supplement and the pages of individual works. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.
 
-The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows every file at a glance.
+The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py), and for the four pictures added in December 2026 in [`artwork/add.py`](artwork/add.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows the pictures of the first redesign at a glance.
 
 ## How rights were checked
 
 - **The Metropolitan Museum of Art (Open Access).** Each object record was read through the Met's collection API and used only where `isPublicDomain` is true. The Met releases these images under CC0, so they may be used commercially without permission or fee.
-- **Wellcome Collection.** Each image's licence was read from the Wellcome catalogue API. All three carry the Public Domain Mark, which means no known copyright restrictions and permits commercial use.
+- **Wellcome Collection.** Each image's licence was read from the Wellcome catalogue API. All of them carry the Public Domain Mark, which means no known copyright restrictions and permits commercial use.
+- **Smithsonian (National Portrait Gallery and Smithsonian American Art Museum).** Each record was read through the Smithsonian Open Access API and used only where the record and its image are both marked CC0, which permits commercial use without permission or fee.
 - **British Library.** The scans on Wikimedia Commons are the Library's own releases, of 1843 plates. *Mr Fezziwig's Ball* is marked CC0. *Marley's Ghost* is marked public domain.
 - **University of California Libraries, via the Internet Archive.** The 1845 *Chimes* is recorded by the Archive as `NOT_IN_COPYRIGHT`. Every artist in the book died by 1883.
 - **Other Wikimedia Commons scans** (one Leech plate). The artist died in 1864 and the plate was published in 1843, so copyright has expired. Under UK law a faithful photograph or scan of a two-dimensional public-domain work creates no new copyright (*THJ Systems v Sheridan* [2023] EWCA Civ 1354, and the UK IPO's guidance on digitisation). The reproduction is therefore free to use commercially.
@@ -140,6 +141,15 @@ Credit line: Samuel Palmer, The Lonely Tower, 1879. The Metropolitan Museum of A
 Note: Illustration to Milton's ‘Il Penseroso’: ‘Or let my lamp at midnight hour / Be seen in some high lonely tower’.  
 Files: `/assets/art/halloween/palmer-lonely-tower-1879-800.jpg` (100 KB), `/assets/art/halloween/palmer-lonely-tower-1879-1600.jpg` (1600×1222, 372 KB). Resized; converted to sRGB. Colour and tone unaltered.
 
+**Frankenstein** (detail)  
+William Chevalier after Theodor von Holst (Chevalier active 1831–1851; Holst 1810–1844), 1831. Engraving with etching, the frontispiece to Mary Shelley, Frankenstein (London: H. Colburn and R. Bentley, 1831).  
+Held by: Wellcome Collection, London, 40186i. [Record](https://wellcomecollection.org/works/p67zzz4d) · [Source image](https://iiif.wellcomecollection.org/image/b11980072_L0027125-LH-CS.jp2/full/1042,/0/default.jpg)  
+Licence: Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Commercial use: Yes. Wellcome Collection marks this work as free of known copyright restrictions (Public Domain Mark): free for any use, including commercial.  
+Attribution basis: Signed.  
+Credit line: William Chevalier after Theodor von Holst, Frankenstein, the frontispiece to Mary Shelley’s novel, 1831. Wellcome Collection, London (40186i).  
+Note: Catalogued by Wellcome as ‘Victor Frankenstein observing the first stirrings of his creature’. Lettered beneath: ‘T. Holst del. W. Chevalier sculp.’; ‘Frankenstein’; ‘“By the glimmer of the half-extinguished light, I saw the dull, yellow eye of the creature open; it breathed hard, and a convulsive motion agitated its limbs. … I rushed out of the room.” Page 43’. Shown here: the picture, without the lettering. The source image is 1,042 pixels wide.  
+Files: `/assets/art/halloween/holst-frankenstein-1831-800.jpg` (322 KB), `/assets/art/halloween/holst-frankenstein-1831-1600.jpg` (938×1227, 397 KB). Cropped to the printed area, without the lettering (detail); resized; converted to sRGB. Colour and tone unaltered.
+
 ### Autumn
 
 **The Weary Ploughman, or The Herdsman, or Tardus Bubulcus**  
@@ -157,6 +167,15 @@ Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zer
 Attribution basis: As catalogued by the holding institution.  
 Credit line: Samuel Palmer, The Rising Moon, c. 1855. The Metropolitan Museum of Art, New York, Gift of Margaret Murray and Michael Blodget, 2018 (2018.898.1).  
 Files: `/assets/art/autumn/palmer-rising-moon-800.jpg` (88 KB), `/assets/art/autumn/palmer-rising-moon-1600.jpg` (1600×977, 348 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**The Headless Horseman Pursuing Ichabod Crane**  
+John Quidor (1801–1881), 1858. Oil on canvas.  
+Held by: Smithsonian American Art Museum, Washington, DC, 1994.120. [Record](https://americanart.si.edu/collections/search/artwork/?id=34285) · [Source image](https://ids.si.edu/ids/deliveryService?id=SAAM-1994.120_1)  
+Licence: CC0 1.0 (Smithsonian Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Smithsonian releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: John Quidor, The Headless Horseman Pursuing Ichabod Crane, 1858. Smithsonian American Art Museum, Washington, DC, Museum purchase made possible in part by the Catherine Walden Myer Endowment, the Julia D. Strong Endowment, and the Director's Discretionary Fund (1994.120).  
+Note: From Washington Irving’s ‘The Legend of Sleepy Hollow’.  
+Files: `/assets/art/autumn/quidor-headless-horseman-1858-800.jpg` (85 KB), `/assets/art/autumn/quidor-headless-horseman-1858-1600.jpg` (1600×1263, 265 KB). Resized; converted to sRGB. Colour and tone unaltered.
 
 ### Winter
 
@@ -176,6 +195,15 @@ Attribution basis: As catalogued by the holding institution.
 Credit line: John Leech, The Pike is a voracious fish and bites readily in the Winter months, 1830–64. The Metropolitan Museum of Art, New York, Gift of Mrs. Samuel Scoville Jr., 1951 (51.593.12).  
 Note: Lettered beneath: ‘Old Gentleman is VERY fond of fishing’.  
 Files: `/assets/art/winter/leech-winter-pike-800.jpg` (60 KB), `/assets/art/winter/leech-winter-pike-1600.jpg` (1600×1273, 199 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**The New Year’s Dance (The Chimes, Fourth Quarter)**  
+John Leech (1817–1864), 1845. Wood engraving by W. J. Linton, printed with the text; from Charles Dickens, The Chimes (fourth edition, 1845).  
+Held by: University of California Libraries (scan on the Internet Archive), goblinstorchimes00dickrich, leaf n189. [Record](https://archive.org/details/goblinstorchimes00dickrich/page/n189/mode/1up) · [Source image](https://archive.org/download/goblinstorchimes00dickrich/page/n189_w1800.jpg)  
+Licence: Public domain (Internet Archive: ‘NOT_IN_COPYRIGHT’). Commercial use: Yes. The book was published in 1845 and all its artists died by 1883, so copyright has long expired; the Internet Archive records the scan as not in copyright, and under UK law (THJ Systems v Sheridan [2023] EWCA Civ 1354) a faithful scan of a two-dimensional public-domain work attracts no new copyright.  
+Attribution basis: Attributed (no signature seen on this scan).  
+Credit line: John Leech, The New Year’s Dance (The Chimes, Fourth Quarter), 1845. University of California Libraries (goblinstorchimes00dickrich, leaf n189).  
+Note: Page 174, the book’s last illustration. Leech is one of the four illustrators named for the book; the Victorian Web gives this picture, its title and its engraver to him and W. J. Linton. Shown as the whole printed page.  
+Files: `/assets/art/winter/leech-chimes-new-years-dance-1845-800.jpg` (261 KB), `/assets/art/winter/leech-chimes-new-years-dance-1845-1600.jpg` (1600×2584, 721 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
 
 ### Spring
 
@@ -265,3 +293,41 @@ Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zer
 Attribution basis: As catalogued by the holding institution.  
 Credit line: Winslow Homer, The Fourth of July in Tompkins Square, New York – ‘The Sogers Are Coming’, 1868. The Metropolitan Museum of Art, New York, Harris Brisbane Dick Fund, 1933 (33.21.6(2)).  
 Files: `/assets/art/fourth-of-july/homer-tompkins-square-1868-800.jpg` (89 KB), `/assets/art/fourth-of-july/homer-tompkins-square-1868-1600.jpg` (1600×1102, 368 KB). Resized; converted to sRGB. Colour and tone unaltered.
+
+**The Fugitive’s Song**  
+E. W. Bouvé Lithography Co., 1845. Lithograph on paper, the cover of a piece of sheet music by Jesse Hutchinson (Boston: Henry Prentiss, 1845).  
+Held by: National Portrait Gallery, Smithsonian Institution, Washington, DC, NPG.2014.29.1. [Record](https://npg.si.edu/object/npg_NPG.2014.29.1) · [Source image](https://ids.si.edu/ids/deliveryService?id=NPG-NPG_2014_29Douglasspg1-000003)  
+Licence: CC0 1.0 (Smithsonian Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Smithsonian releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: E. W. Bouvé Lithography Co., The Fugitive’s Song, sheet-music cover dedicated to Frederick Douglass, 1845. National Portrait Gallery, Smithsonian Institution, Washington, DC (NPG.2014.29.1).  
+Note: Catalogued by the National Portrait Gallery as ‘Frederick Douglass’. Published in Boston in the year of Douglass’s Narrative. Lettered: ‘The Fugitive’s Song, words composed and respectfully dedicated, in token of confident esteem to Frederick Douglass, a Graduate from the “Peculiar Institution”, for his fearless advocacy, signal ability and wonderful success in behalf of his brothers in bonds’.  
+Files: `/assets/art/fourth-of-july/bouve-fugitives-song-1845-800.jpg` (157 KB), `/assets/art/fourth-of-july/bouve-fugitives-song-1845-1600.jpg` (1600×2178, 617 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+### Individual works: Macbeth
+
+**The Weird Sisters** (detail)  
+John Raphael Smith after Henry Fuseli (Smith 1751–1812; Fuseli 1741–1825), 10 March 1785. Mezzotint.  
+Held by: The Metropolitan Museum of Art, New York, 59.570.361. [Record](https://www.metmuseum.org/art/collection/search/395662) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP860122.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: John Raphael Smith after Henry Fuseli, The Weird Sisters (Shakespeare, Macbeth, Act 1, Scene 3), 10 March 1785. The Metropolitan Museum of Art, New York, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1959 (59.570.361).  
+Note: Lettered beneath: ‘Painted by H. Fuseli’; ‘Shakespear Macbeth Act 1st’; ‘each at once her choppy finger THE WEIRD SISTERS laying upon her skinny lips’; ‘London Publish’d March 10th 1785 by J. R. Smith No 83 Oxford Street’; ‘Engraved by J. R. Smith Mezzotinto Engraver to his Royal Highness the Prince of Wales’. Shown here: the picture, without the lettering.  
+Files: `/assets/art/works/macbeth/fuseli-smith-weird-sisters-1785-800.jpg` (49 KB), `/assets/art/works/macbeth/fuseli-smith-weird-sisters-1785-1600.jpg` (1600×1268, 223 KB). Cropped to the printed area, without the lettering (detail); resized; converted to sRGB. Colour and tone unaltered.
+
+**Pity**  
+William Blake (1757–1827), c. 1795. Relief etching, printed in colour and finished with pen and ink and watercolour.  
+Held by: The Metropolitan Museum of Art, New York, 58.603. [Record](https://www.metmuseum.org/art/collection/search/347416) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP108219.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: William Blake, Pity, c. 1795. The Metropolitan Museum of Art, New York, Gift of Mrs. Robert W. Goelet, 1958 (58.603).  
+Note: Blake’s picture of Macbeth’s lines in Act 1, Scene 7: ‘And pity, like a naked new-born babe, / Striding the blast, or heaven’s cherubin, hors’d / Upon the sightless couriers of the air’. The Met catalogues Shakespeare as its subject.  
+Files: `/assets/art/works/macbeth/blake-pity-1795-800.jpg` (115 KB), `/assets/art/works/macbeth/blake-pity-1795-1600.jpg` (1600×1276, 418 KB). Trimmed of the dark edge of the photograph; resized; converted to sRGB. Colour and tone unaltered.
+
+**Macbeth**  
+Thomas Goff Lupton after John Martin (Lupton 1791–1873; Martin 1789–1854), 1828. Mezzotint; proof before letters.  
+Held by: The Metropolitan Museum of Art, New York, 67.797.42. [Record](https://www.metmuseum.org/art/collection/search/373639) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP860039.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: Thomas Goff Lupton after John Martin, Macbeth, 1828. Mezzotint; proof before letters. The Metropolitan Museum of Art, New York, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1969 (67.797.42).  
+Note: A proof before letters: printed before the title and credits were engraved beneath. The Museum records John Martin as the designer and Walter Benjamin Tiffin as the publisher.  
+Files: `/assets/art/works/macbeth/martin-lupton-macbeth-1828-800.jpg` (67 KB), `/assets/art/works/macbeth/martin-lupton-macbeth-1828-1600.jpg` (1600×1135, 264 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.

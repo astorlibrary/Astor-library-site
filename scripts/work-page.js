@@ -66,7 +66,7 @@ function section(id, title, body, { tone = '', head = '', label } = {}) {
 }
 
 function workPage(parts) {
-  const { book, titleHtml, titleText, authorHtml, decks, editionHtml, buyRows, otherEdition, coverSrc, kept, sourcesHtml,
+  const { book, titleHtml, titleText, authorHtml, decks, editions, coverSrc, kept, sourcesHtml,
     passages, seasons, record, guideSlug, collectionHref, related, proNote, cards, plate } = parts;
   const slug = String(book.href || '').split('/')[2] || '';
   const art = workArt(slug);
@@ -83,7 +83,7 @@ function workPage(parts) {
   const opening = art && art.opening;
   const picture = opening
     ? '<figure class="al-work-picture">' +
-      '<img src="' + esc(opening.files['1600'].path) + '" srcset="' + Object.values(opening.files).map(file => esc(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="100vw"' +
+      '<img src="' + esc(opening.files['1600'].path) + '" srcset="' + Object.values(opening.files).map(file => esc(file.path) + ' ' + file.width + 'w').join(', ') + '" sizes="(min-width: 901px) 58vw, 100vw"' +
       ' width="' + opening.files['1600'].width + '" height="' + opening.files['1600'].height + '" alt="' + esc(opening.alt) + '" style="object-position: ' + esc(art.focus) + '" fetchpriority="high" decoding="async">' +
       '<figcaption><cite>' + esc(opening.title) + '</cite> (detail). ' + esc(opening.artist) + ', ' + esc(opening.date) + '. ' + esc(opening.institution.replace(/, New York$|, London$/, '')) + '. <a href="/picture-credits/#work-' + esc(slug) + '">Credits</a></figcaption></figure>'
     : '';
@@ -93,12 +93,14 @@ function workPage(parts) {
   // darker ground of the cover's own colour.
   const heroCover = !opening && coverSrc;
   const facts = record ? '<p class="al-work-facts">' + esc(formLine(record)) + '</p>' : '';
-  const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1>' + titleHtml + '</h1>' + facts;
+  // A long title is set smaller, so that it stays a few lines and not six.
+  const titleSize = titleText.length > 30 ? ' class="is-longer"' : titleText.length > 16 ? ' class="is-long"' : '';
+  const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1' + titleSize + '>' + titleHtml + '</h1>' + facts;
   out.push(heroCover
     ? '<header class="al-work-hero has-cover"' + (plate || '') + '><div class="al-wrap al-work-hero-text">' + crumbs +
       '<div class="al-work-hero-grid"><div class="al-work-hero-title">' + titleBlock + '</div>' +
       '<figure class="book-cover al-work-hero-cover"><img src="' + esc(coverSrc) + '" alt="' + esc(short) + ', Astor Library edition" width="400" height="600" fetchpriority="high"></figure></div></div></header>'
-    : '<header class="al-work-hero' + (opening ? '' : ' is-plain') + '">' +
+    : '<header class="al-work-hero' + (opening ? ' has-picture' : ' is-plain') + '">' +
       '<div class="al-wrap al-work-hero-text">' + crumbs + titleBlock + '</div>' + picture + '</header>');
 
   // --- introduction and the edition ---------------------------------------------
@@ -115,13 +117,21 @@ function workPage(parts) {
     (introLinks.length ? '<p class="al-work-actions">' + introLinks.join('') + '</p>' : '') + '</div>' +
     cover + '</div></section>');
 
-  if (buyRows) {
-    nav.push(['buy', 'The edition']);
-    out.push('<section class="al-section is-tint al-work-edition" id="buy" aria-labelledby="buy-title"><div class="al-wrap">' +
-      '<div class="al-work-edition-grid"><div class="al-work-edition-text"><h2 id="buy-title">The Astor edition</h2>' +
-      (editionHtml ? '<div class="al-work-edition-note">' + editionHtml + '</div>' : '') + otherEdition + '</div>' +
-      '<ul class="al-work-formats astor-buy-list">' + buyRows + '</ul></div>' + (proNote || '') +
-      '</div></section>');
+  // The editions that exist, one after another: at the left the edition's
+  // name and what it contains, at the right its formats, each with its details
+  // and the link to buy it. A work with one edition needs no name for it.
+  if (editions.length) {
+    const several = editions.length > 1;
+    nav.push(['buy', several ? 'The editions' : 'The edition']);
+    const title = '<h2 id="buy-title">' + (several ? 'The Astor editions' : 'The Astor edition') + '</h2>';
+    out.push('<section class="al-section is-tint al-work-edition" id="buy" aria-labelledby="buy-title"><div class="al-wrap al-editions' + (several ? ' is-several' : '') + '">' +
+      (several ? title : '') +
+      editions.map((edition, i) => '<div class="al-edition is-' + edition.kind + (i ? '' : ' is-first') + '">' +
+        '<div class="al-edition-about">' + (several ? '<h3>' + edition.name + '</h3>' : title) +
+        (edition.about ? '<div class="al-work-edition-note">' + edition.about + '</div>' : '') +
+        (edition.page ? '<p class="al-edition-page"><a class="book-format-more" href="' + esc(edition.page) + '">' + esc(edition.pageName) + '</a></p>' : '') + '</div>' +
+        (edition.rows ? '<ul class="al-work-formats astor-buy-list">' + edition.rows + '</ul>' : '') + '</div>').join('') +
+      (proNote || '') + '</div></section>');
   }
 
   // --- the study guide, part by part -------------------------------------------

@@ -59,3 +59,11 @@ windows the close-reading plan falls back to a standing order. Both are also
 worked out in the reader's browser, so the page moves on between deploys.
 `ASTOR_HOME_SEASON=christmas node scripts/build-static.js` previews a season
 on any day.
+
+## The refinement pass (December 2026)
+
+`REFINEMENT.md` records the refinement of the Folger-led redesign. It covers
+the changes in order of priority, the homepage schedule for one editor, the
+catalogue information still needed, the artwork audit, the Astor Pro
+compatibility notes, the study-guide points for editorial review and what
+was tested.

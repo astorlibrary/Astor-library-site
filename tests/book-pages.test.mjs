@@ -67,3 +67,20 @@ test('Macbeth links to its study guide, Revise and the Expanded Scholarly Editio
   assert.ok(page.includes('Paired Study Edition'), 'the paired volumes are named as such');
   assert.doesNotMatch(page, /the critics and model paragraphs/);
 });
+
+test('a work names each kind of edition once, and has one filled button', { skip: !haveDist && 'run npm run build first' }, () => {
+  const { list } = JSON.parse(fs.readFileSync('scripts/study-editions.json', 'utf8'));
+  const study = new Map(list.map(edition => [edition.buy, edition]));
+  const formats = JSON.parse(fs.readFileSync('scripts/book-formats.json', 'utf8'));
+  for (const [slug, rows] of Object.entries(formats)) {
+    if (!fs.existsSync('dist/books/' + slug + '/index.html')) continue;
+    const buy = main(built(slug)).match(/<section class="al-section is-tint al-work-edition"[\s\S]*?<\/section>/)[0];
+    const kinds = [...buy.matchAll(/<div class="al-edition is-([a-z]+)( is-first)?"/g)].map(match => match[1]);
+    assert.equal(new Set(kinds).size, kinds.length, slug + ' repeats a kind of edition');
+    const has = test => rows.some(row => study.has(row.url) && test(study.get(row.url)));
+    assert.equal(kinds.includes('study'), has(edition => !edition.paired), slug + ' study edition');
+    assert.equal(kinds.includes('paired'), has(edition => edition.paired), slug + ' paired editions');
+    assert.equal((buy.match(/ is-first"/g) || []).length, 1, slug);
+    assert.equal(buy.includes('<h3>'), kinds.length > 1, slug + ' names its editions only when there are several');
+  }
+});

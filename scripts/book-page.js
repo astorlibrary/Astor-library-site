@@ -289,6 +289,18 @@ function studyNote(edition) {
   return added.length ? 'Includes ' + listWords(added) + '.' : '';
 }
 
+// What a Study Edition contains, in a sentence, from the same record.
+const WHOLE_TEXT = /^(the (full|complete)\b|both parts|the 1897 text|the play, annotated)/i;
+function studyContents(edition) {
+  if (!edition) return '';
+  const text = (edition.contents.find(item => WHOLE_TEXT.test(item)) || '').replace(/, with line numbers$/, '');
+  const added = edition.contents
+    .filter(item => !BASIC_CONTENTS.test(item) && !WHOLE_TEXT.test(item))
+    .map(item => (/^(GCSE|A-level|“)/.test(item) ? item : item.charAt(0).toLowerCase() + item.slice(1)));
+  if (!text) return studyNote(edition);
+  return text + (added.length ? ', with ' + listWords(added) : '') + '.';
+}
+
 // A format note that only repeats the edition's list of contents is left out.
 function repeatsList(note, listHtml) {
   if (!note || !listHtml) return false;
@@ -315,10 +327,19 @@ function repeatsDetails(note, detailsHtml) {
   return numbers.length > 0 && numbers.every(number => details.includes(number));
 }
 
-function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml) {
+// The editions whose name is the heading their formats stand under.
+const NAMED_ABOVE = /^(expanded scholarly|standard) edition$/i;
+
+// `allCovers` shows every row's cover once any row has a cover of its own (a
+// hardback's differs from the paperback's), so that the rows of one list
+// line up. `underHeading` is for a list that stands beside the name and
+// contents of its edition: a Study Edition's row is then named by its title,
+// and neither the kind of edition nor what it contains is said twice.
+function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml, { allCovers = false, underHeading = false } = {}) {
   if (!formats || !formats.length) return '';
   // The Hardbacks page links to #hardback-edition on each book's page.
   const firstHardback = formats.find(format => format.format === 'Hardback');
+  const someCover = allCovers && formats.some(format => format.image && format.image !== mainImage);
   return formats.map(format => {
     const isStudy = /study/i.test(format.format);
     const edition = isStudy ? STUDY_EDITIONS.get(format.url) : null;
@@ -328,24 +349,86 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml) {
     const key = text => String(text).toLowerCase().replace(/[^a-z0-9]/g, '');
     const sameTitle = (a, b) => key(a).startsWith(key(b)) || key(b).startsWith(key(a));
     const editionName = format.edition || (edition && !edition.paired && bookTitle && !sameTitle(edition.title, bookTitle) ? edition.title : '');
-    const named = editionName ? ' <span class="book-format-edition">' + escapeHtml(editionName) + '</span>' : '';
+    const named = editionName && !(underHeading && (edition || NAMED_ABOVE.test(editionName))) ? ' <span class="book-format-edition">' + escapeHtml(editionName) + '</span>' : '';
     const noteText = (repeatsList(format.note, listHtml) || repeatsDetails(format.note, detailsHtml) ? '' : format.note) || studyNote(edition);
-    const note = noteText ? '<p class="book-format-note">' + escapeHtml(noteText) + '</p>' : '';
+    const note = noteText && !(underHeading && edition) ? '<p class="book-format-note">' + escapeHtml(noteText) + '</p>' : '';
     // Each item stays on one line, so a narrow screen breaks between them.
     const detailItems = formatDetails(format);
     const details = detailItems.length && !repeatsDetails(detailItems.join(' · '), detailsHtml)
       ? '<p class="book-format-details">' + detailItems.map(item => '<span>' + escapeHtml(item) + '</span>').join('&nbsp;· ') + '</p>'
       : '';
-    const thumb = format.image && format.image !== mainImage
+    const thumb = format.image && (format.image !== mainImage || someCover)
       ? '<img class="book-format-cover" src="' + escapeHtml(format.image) + '" alt="" width="48" height="72" loading="lazy" decoding="async">'
       : '';
-    const more = format.page ? '<a class="book-format-more" href="' + escapeHtml(format.page) + '">About this edition</a>' : '';
+    // Every link reads "Buy on Amazon"; a screen reader also hears which
+    // format it buys.
+    const which = isStudy
+      ? label + (editionName || edition?.paired ? ', ' + (editionName || edition.title) : '')
+      : (editionName ? editionName + ', ' : '') + format.format.toLowerCase();
+    const more = format.page && !underHeading ? '<a class="book-format-more" href="' + escapeHtml(format.page) + '">About this edition</a>' : '';
     const unavailable = format.unavailableIn ? ' data-unavailable-in="' + escapeHtml(format.unavailableIn.join(' ')) + '"' : '';
     const anchor = format === firstHardback ? ' id="hardback-edition"' : '';
-    return '<li class="book-format astor-buy-item' + (thumb ? ' has-cover' : '') + '"' + anchor + unavailable + '>' + thumb +
-      '<div class="book-format-text"><p class="book-format-name">' + escapeHtml(label) + named + '</p>' + note + details + more + '</div>' +
-      '<p class="astor-buy-actions"><a class="book-format-buy astor-buy-button" href="' + escapeHtml(format.url) + '" rel="noopener">Buy on Amazon</a></p></li>';
+    const brief = !note && !details && !more ? ' is-brief' : '';
+    return '<li class="book-format astor-buy-item' + (thumb ? ' has-cover' : '') + brief + '"' + anchor + unavailable + '>' + thumb +
+      '<div class="book-format-text"><p class="book-format-name">' + (underHeading && edition ? '<strong>' + escapeHtml(edition.title) + '</strong>' : escapeHtml(label)) + named + '</p>' + note + details + more + '</div>' +
+      '<p class="astor-buy-actions"><a class="book-format-buy astor-buy-button" href="' + escapeHtml(format.url) + '" rel="noopener">Buy on Amazon<span class="astor-visually-hidden">: ' + escapeHtml(which) + '</span></a></p></li>';
   }).join('');
+}
+
+// The editions of a work that exist, in one order: the edition the page is
+// about with its formats, the Study Edition, the Paired Study Editions, and
+// the Expanded Scholarly Edition (or, on that edition's own page, the
+// standard one). Each has a name, what it contains, and its formats to buy.
+const EXPANDED_NOTE = 'The complete play, with more on its text, criticism, context and performance history.';
+const STANDARD_NOTE = 'The complete play with notes, in a shorter volume.';
+function editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml, otherEditionLink, expanded }) {
+  const all = formats || [];
+  const rows = (list, options) => formatRows(list, coverSrc, editionList, titleText, detailsHtml, { underHeading: true, ...options });
+  const study = all.filter(format => /study/i.test(format.format));
+  const paired = study.filter(format => STUDY_EDITIONS.get(format.url)?.paired);
+  const single = study.filter(format => !paired.includes(format));
+  const own = all.filter(format => !study.includes(format));
+  // Great Expectations describes its Study Edition here, so the words go with
+  // that edition; and where two paperbacks each say what they contain, a line
+  // about one of them (Frankenstein's) would be wrong above both.
+  const aboutStudy = single.length === 1 && /^<p>The Study Edition\b/.test(editionHtml);
+  const named = own.filter(format => format.edition && format.note).length > 1;
+  const aboutOne = named && /^<p>This edition\b/.test(editionHtml);
+  const groups = [{
+    kind: expanded ? 'expanded' : 'standard',
+    name: expanded ? 'Expanded Scholarly Edition' : own.filter(format => format.format === 'Paperback').length > 1 ? 'Standard annotated editions' : 'Standard annotated edition',
+    about: aboutStudy || aboutOne ? '' : editionHtml,
+    rows: rows(own, { allCovers: true })
+  }];
+  if (single.length) {
+    const several = single.length > 1;
+    const about = single.map(format => {
+      const edition = STUDY_EDITIONS.get(format.url);
+      const contents = studyContents(edition);
+      return contents ? '<p>' + (several ? '<strong>' + escapeHtml(edition.title) + '</strong> ' : '') + escapeHtml(contents) + '</p>' : '';
+    }).join('');
+    groups.push({
+      kind: 'study', name: several ? 'Study Editions' : 'Study Edition', about: aboutStudy ? editionHtml : about, rows: rows(single),
+      page: (single.find(format => format.page) || {}).page, pageName: several ? 'About the Study Edition of ' + titleText : 'About this edition'
+    });
+  }
+  if (paired.length) {
+    groups.push({
+      kind: 'paired', name: paired.length > 1 ? 'Paired Study Editions' : 'Paired Study Edition',
+      about: '<p>Two texts in one volume, with recaps, context, key quotations, themes and critical analysis for both.</p>', rows: rows(paired)
+    });
+  }
+  if (otherEditionLink) {
+    const other = otherEditionLink.href.split('/')[2];
+    const toExpanded = /-expanded-scholarly-edition$/.test(other);
+    groups.push({
+      kind: toExpanded ? 'expanded' : 'standard', name: toExpanded ? 'Expanded Scholarly Edition' : 'Standard annotated edition',
+      about: '<p>' + (toExpanded ? EXPANDED_NOTE : STANDARD_NOTE) + '</p>',
+      rows: formatRows((require('./book-formats.json')[other] || []).filter(format => !/study/i.test(format.format)).map(({ note, ...format }) => ({ ...format, edition: toExpanded ? 'Expanded Scholarly Edition' : 'Standard edition' })), coverSrc, '', '', '', { underHeading: true }),
+      page: otherEditionLink.href, pageName: 'About this edition'
+    });
+  }
+  return groups.filter(group => group.rows || group.page);
 }
 
 // Astor Pro: the complete text on screen, with the edition's annotations. It
@@ -433,7 +516,9 @@ function restructureBookPage(html, ctx) {
   // --- the standard and expanded editions ------------------------------------------
   // Five plays have an Expanded Scholarly Edition as well as the standard one.
   // The old "Standard or expanded scholarship" panel becomes one sentence.
+  // On a work's own page it becomes a line among the other editions.
   let otherEdition = '';
+  let otherEditionLink = null;
   const choice = blocks.find(block => /^<section class="edition-choice-band"/.test(block));
   if (choice) {
     const hrefs = [...choice.matchAll(/href="([^"]+)"/g)].map(match => match[1]);
@@ -441,8 +526,10 @@ function restructureBookPage(html, ctx) {
     const standard = hrefs.find(href => !/-expanded-scholarly-edition\/$/.test(href));
     if (expanded && ctx.href !== expanded) {
       otherEdition = '<p class="book-other-edition">There is also an <a href="' + escapeHtml(expanded) + '">Expanded Scholarly Edition</a>, with more on the text, its criticism, its context and its performance history.</p>';
+      otherEditionLink = { href: expanded, name: 'Expanded Scholarly Edition', note: EXPANDED_NOTE };
     } else if (standard && ctx.href !== standard) {
       otherEdition = '<p class="book-other-edition">The <a href="' + escapeHtml(standard) + '">standard Astor edition</a> is also available.</p>';
+      otherEditionLink = { href: standard, name: 'The standard Astor edition', note: '' };
     }
   }
 
@@ -545,9 +632,10 @@ function restructureBookPage(html, ctx) {
   // assembled there from the same material.
   if (ctx.workPage) {
     const { workPage } = require('./work-page');
+    const editions = editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml, otherEditionLink, expanded: /-expanded-scholarly-edition\/$/.test(String(ctx.href || book.href || '')) });
     const keptHtml = kept.map(section => section.replace(/<p class="year">([^<]*)<\/p>/g, (whole, text) => (/\d/.test(text) ? whole : '')));
     const page = workPage({
-      book, titleHtml, titleText, authorHtml: author, decks, editionHtml, buyRows, otherEdition, coverSrc,
+      book, titleHtml, titleText, authorHtml: author, decks, editions, coverSrc,
       kept: keptHtml, sourcesHtml, passages, seasons, record: ctx.record, guideSlug, collectionHref,
       related: ctx.related || [], proNote, cards: ctx.cards || {},
       plate: plateAttributes(String(ctx.href || book.href || '').split('/')[2] || '')

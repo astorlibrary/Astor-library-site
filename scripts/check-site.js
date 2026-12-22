@@ -367,25 +367,30 @@ if (/class="seasonal-feature"|class="academic-feature"|class="home-intro-covers"
 // without them.
 if (builtHomepage && (!builtHomepage.includes('data-season-switch') || !builtHomepage.includes('/assets/seasonal-theme.css'))) failures.push('The built homepage is missing the seasonal switch or its stylesheet');
 if (!/^\.astor-season-ribbon,\s*\.astor-season-badge \{\s*display: none;/m.test(fs.readFileSync(path.join(root, 'assets', 'seasonal-theme.css'), 'utf8'))) failures.push('The seasonal ribbon and badges must be hidden out of season');
-// The order of the page: the opening feature, the newest editions, the close
-// reading of the week, study and the catalogue, each once.
+// The order of the page: the opening feature with its shelf of books, the
+// close reading of the week, From the Library, study and the catalogue, each
+// once. The close reading stands between the two rows of covers.
 {
-  const order = ['al-feature ', 'al-section al-recent', 'al-section al-reading', 'al-section al-study', 'al-section al-browse'];
+  const order = ['al-feature ', 'al-section al-reading', 'al-section al-library', 'al-section al-study', 'al-section al-browse'];
   const at = order.map(name => homepageMain.indexOf('<section class="' + name));
-  if (at.some(i => i === -1) || at.some((i, n) => n && i < at[n - 1])) failures.push('The homepage must run: opening feature, recently published, close reading, study guides, catalogue');
+  if (at.some(i => i === -1) || at.some((i, n) => n && i < at[n - 1])) failures.push('The homepage must run: opening feature, close reading, From the Library, study guides, catalogue');
   for (const name of order) if (countMatches(homepageMain, new RegExp('<section class="' + name.trim().replace(/ /g, ' '), 'g')) !== 1) failures.push('The homepage must have one ' + name.trim() + ' section');
 }
-// The editions listed as recently published come from book-formats.json,
-// newest first, and each has a page.
+// From the Library: six books, each with its cover, title and author and
+// nothing else, and the list the page moves on to when the fortnight is over.
 {
-  const recent = homepageMain.match(/<section class="al-section al-recent"[\s\S]*?<\/section>/)?.[0] || '';
-  const { homepage: homepageData } = require('./homepage-data');
-  const listed = [...recent.matchAll(/<li><a href="([^"]+)"/g)].map(match => match[1]);
-  const dates = [...recent.matchAll(/<time datetime="(\d{4}-\d{2}-\d{2})">/g)].map(match => match[1]);
-  if (!listed.length) failures.push('The homepage lists no recently published editions');
-  if (listed.length > homepageData.recent.count) failures.push('The homepage lists more recent editions than homepage.json asks for');
-  if (dates.length !== listed.length || dates.some((date, i) => i && date > dates[i - 1])) failures.push('The recently published editions must each carry a date, newest first');
-  for (const href of listed) if (!fs.existsSync(path.join(root, href.slice(1), 'index.html'))) failures.push('A recently published edition on the homepage has no page: ' + href);
+  const { rotation, FILE } = require('./from-the-library');
+  const library = homepageMain.match(/<section class="al-section al-library"[\s\S]*?<\/section>/)?.[0] || '';
+  const listed = [...library.matchAll(/<li data-library-place="\d"><a href="([^"]+)"/g)].map(match => match[1]);
+  if (new Set(listed).size !== 6) failures.push('From the Library must show six different books');
+  if (/<time|<p\b|Paperback|Hardback|Kindle/i.test(library)) failures.push('From the Library shows only covers, titles and authors');
+  if (!library.includes('href="/library/"')) failures.push('From the Library must link to all the books');
+  if (!fs.existsSync(FILE) || JSON.stringify(JSON.parse(fs.readFileSync(FILE, 'utf8'))) !== JSON.stringify(rotation())) failures.push('assets/from-the-library.json is out of date: run node scripts/rebuild-library.js');
+  for (const book of rotation().books) {
+    if (!fs.existsSync(path.join(root, book.href.slice(1), 'index.html'))) failures.push('From the Library lists a book with no page: ' + book.href);
+    for (const cover of [book.cover, book.cover.replace(/\.jpg$/, '-360.jpg')]) if (!fs.existsSync(path.join(root, cover.slice(1)))) failures.push('From the Library is missing a cover: ' + cover);
+  }
+  if (builtHomepage && !/data-library-from="[\d-]+" data-library-until="[\d-]+" data-library-data="\/assets\/from-the-library\.json\?v=[a-f0-9]+" data-library-script="/.test(builtHomepage)) failures.push('The built masthead must say when the book beside the Books menu changes');
 }
 // The close reading under the opening feature: a passage with its marked
 // phrases, a note for each, and the ways on to the whole reading and to study

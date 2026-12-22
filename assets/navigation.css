@@ -114,6 +114,10 @@
   --al-on-dark: #ffffff;
   --al-on-dark-2: #c9cedd;
   --al-focus: #2340c8;
+  /* The links to buy an edition, in a deeper ink than the accent. */
+  --al-buy: #1c2a6b;
+  --al-buy-deep: #0e1a3c;
+  --al-buy-ink: #ffffff;
 
   --al-wide: 1320px;
   --al-gutter: max(20px, calc((100% - var(--al-wide)) / 2));
@@ -163,6 +167,9 @@
     --al-navy: #0a1230;
     --al-navy-2: #141f4a;
     --al-focus: #9db0ff;
+    --al-buy: #b8c5ff;
+    --al-buy-deep: #d6deff;
+    --al-buy-ink: #0e1a3c;
   }
 }
 
@@ -734,6 +741,12 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
     margin: 0 0 8px;
   }
 
+  .al-panel-all {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
   .al-panel-groups {
     margin-top: 8px;
     grid-template-columns: minmax(0, 1fr);
@@ -772,6 +785,29 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
     color: var(--al-ink);
     font-size: 17px;
     font-weight: 600;
+  }
+}
+
+/* On a phone the bar is shorter: the wordmark, search and the menu. */
+@media (max-width: 560px) {
+  .al-masthead-inner {
+    min-height: 56px;
+    padding: 0 10px 0 16px;
+  }
+
+  .al-wordmark {
+    padding: 6px 0;
+  }
+
+  .al-masthead-search,
+  .al-masthead-toggle {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 6px 8px;
+  }
+
+  .al-masthead.is-open .al-nav {
+    max-height: calc(100dvh - 56px);
   }
 }
 

@@ -5,8 +5,8 @@
     "occasions: dated lines printed in the opening band on the day (anniversaries, festivals, observances). {uk} and {us} stand for the year whose writers enter the public domain on 1 January in the UK and the US. Each must be true as written: add only what can be checked.",
     "closeReadings: the passage from the Passage Room shown each week. Windows name the readings that suit part of the year and take turns a week each; 'order' is used on any day no window covers.",
     "study: the study guides listed in the Study band, by the guide's slug (its address under /guides/), in order.",
-    "recent: how many of the newest editions the homepage lists. The editions and their dates come from scripts/book-formats.json, the record of what has been published; editions dated after the build are not listed.",
-    "recommendations: books chosen by hand, shown under the new editions between two dates and not otherwise: for an author's anniversary, a new study guide, a book in the news. Each has 'from' and 'to' (as '9 March 2027'), a 'heading', an optional sentence ('text'), the books by their address ('books': [\"/books/mrs-dalloway/\"]), and optionally a 'link' ({\"href\", \"text\"}). Leave the list empty when there is nothing to recommend."
+    "fromTheLibrary: the six books under the close reading. They change by themselves every other Monday and need no attention; scripts/from-the-library.js explains how they are chosen, and 'node scripts/from-the-library.js 2027' prints a year of them. To choose six yourself, add to 'overrides' a 'from' and a 'to' (as YYYY-MM-DD) and six 'books' by their address: they are shown between those dates and the automatic selection resumes afterwards. 'leaveOut' lists volumes that gather works with pages of their own, and 'onlyBetween' keeps a book named for a festival to its part of the year (MM-DD).",
+    "recommendations: books chosen by hand, shown under the opening band between two dates and not otherwise: for an author's anniversary, a new study guide, a book in the news. Each has 'from' and 'to' (as '9 March 2027'), a 'heading', an optional sentence ('text'), the books by their address ('books': [\"/books/mrs-dalloway/\"]), and optionally a 'link' ({\"href\", \"text\"}). Leave the list empty when there is nothing to recommend."
   ],
   "features": [
     {
@@ -987,8 +987,20 @@
       "sign-of-four"
     ]
   },
-  "recent": {
-    "count": 6
+  "fromTheLibrary": {
+    "overrides": [],
+    "leaveOut": [
+      "/books/henry-iv-parts-1-and-2/",
+      "/books/henry-vi-parts-1-2-and-3/",
+      "/books/the-rape-of-lucrece-and-venus-and-adonis/",
+      "/books/dickens-at-christmas/"
+    ],
+    "onlyBetween": {
+      "/books/sleepy-hollow-and-other-stories/": ["09-01", "11-30"],
+      "/books/a-victorian-bonfire-night/": ["10-01", "11-06"],
+      "/books/a-victorian-christmas/": ["11-01", "12-26"],
+      "/books/american-christmas-stories/": ["11-01", "12-26"]
+    }
   },
   "recommendations": []
 }

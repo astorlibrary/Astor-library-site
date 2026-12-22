@@ -1,16 +1,16 @@
 'use strict';
 
 // The parts of the homepage that are not the opening feature or the close
-// reading of the week: the editions most recently published, any
-// recommendation in season, the study guides and the way into the catalogue.
+// reading of the week: any recommendation in season, the six books From the
+// Library, the study guides and the way into the catalogue.
 // rebuild-homepage.js writes them into index.html, and build-static.js
-// writes the date-dependent ones again on the day it runs, so a deploy
-// always lists the editions published by then.
+// writes the date-dependent ones again on the day it runs.
 
 const fs = require('fs');
 const path = require('path');
 const { homepage } = require('./homepage-data');
-const { recentEditions, discovery, coverThumb, buildDate, parseDay } = require('./editorial-data');
+const { discovery, coverThumb, buildDate, parseDay } = require('./editorial-data');
+const { onDay } = require('./from-the-library');
 
 const root = path.join(__dirname, '..');
 const esc = value => String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -29,17 +29,17 @@ function thumb(image, width) {
     ' alt="" width="' + width + '" height="' + Math.round(width * 1.5) + '" loading="lazy" decoding="async">';
 }
 
-// The editions published most recently, by the dates in book-formats.json.
-function recentHtml(on = buildDate()) {
-  const list = recentEditions({ limit: homepage.recent.count, on });
-  if (!list.length) return '';
-  return '<section class="al-section al-recent" aria-labelledby="home-recent-title"><div class="al-wrap">' +
-    '<div class="al-section-head"><h2 id="home-recent-title">Recently published</h2><a class="al-arrow" href="/library/">All books</a></div>' +
-    '<ol class="al-recent-list">' + list.map(item =>
-      '<li><a href="' + esc(item.href) + '"><span class="al-recent-cover">' + thumb(item.image, 220) + '</span>' +
-      '<strong>' + esc(item.title) + '</strong><span class="al-recent-author">' + esc(shortAuthor(item.author)) + '</span>' +
-      '<span class="al-recent-date">' + esc(item.format) + ', <time datetime="' + item.date.toISOString().slice(0, 10) + '">' + esc(item.dateLabel) + '</time></span></a></li>').join('') +
-    '</ol></div></section>';
+// Six books that change every other Monday (scripts/from-the-library.js). The
+// reader's browser fills the same six places again once their fortnight is
+// over (assets/astor/from-the-library.js), so the page needs no deploy.
+function fromTheLibraryHtml(on = buildDate()) {
+  const { from, books: six } = onDay(on);
+  return '<section class="al-section al-library" data-library-day="' + from + '" aria-labelledby="home-library-title"><div class="al-wrap">' +
+    '<div class="al-section-head"><h2 id="home-library-title">From the Library</h2><a class="al-arrow" href="/library/">All books</a></div>' +
+    '<ul class="al-library-list">' + six.map((book, i) =>
+      '<li data-library-place="' + i + '"><a href="' + esc(book.href) + '"><span class="al-library-cover">' + thumb(books.get(book.href).image, 220) + '</span>' +
+      '<strong>' + esc(book.title) + '</strong><span class="al-library-author" data-library-author>' + esc(book.author) + '</span></a></li>').join('') +
+    '</ul></div></section>';
 }
 
 // A recommendation is shown between its dates, or not at all. Each is
@@ -119,4 +119,4 @@ function browseHtml() {
     '</div></div></section>';
 }
 
-module.exports = { recentHtml, picksHtml, studyHtml, browseHtml, COLLECTIONS };
+module.exports = { fromTheLibraryHtml, picksHtml, studyHtml, browseHtml, COLLECTIONS };
