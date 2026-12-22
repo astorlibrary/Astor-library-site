@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { seasons, e, hrefFor, booksFor, resourcesFor } = require('./seasonal-helpers');
 const design = require('./seasonal-design');
+const { astorSeasonNow, leadingSeason, leaderOf } = require('./season-order');
 const index = JSON.parse(fs.readFileSync('assets/content-index.json', 'utf8'));
 const bookMap = new Map(index.books.map(b => [b.href, b]));
 const thumbnails = JSON.parse(fs.readFileSync('assets/book-thumbnails.json', 'utf8'));
@@ -33,24 +34,6 @@ function head(title, description) {
 const footer = '<footer class="site-footer"></footer></body></html>';
 
 const headingOf = s => s.heading || s.title;
-
-// Which collection is in season on a date: the same windows and the same
-// rule for overlaps as the homepage (the features in homepage.json), counting only the
-// windows that belong to a collection. Between two windows (the last days of
-// December, after Christmas and before the winter collection begins) the
-// collection whose window ended most recently is still the one in season.
-// The function is also inlined into the Seasonal Library page, so that the
-// page follows the reader's own date between deploys.
-function astorSeasonNow(date, calendar, rule) {
-  var themes = [], i, d, r;
-  for (i = 0; i < calendar.themes.length; i++) if (calendar.themes[i].season) themes.push(calendar.themes[i]);
-  for (i = 0; i < 366; i++) {
-    d = new Date(date.getFullYear(), date.getMonth(), date.getDate() - i);
-    r = rule(d, { themes: themes, notes: [] }).theme;
-    if (r) { for (var j = 0; j < themes.length; j++) if (themes[j].slug === r) return themes[j].season; }
-  }
-  return null;
-}
 
 // The other collections, in the order of the year from the one after s.
 function yearFrom(slug) {
@@ -137,9 +120,10 @@ for (const s of seasons) {
 
 // The Seasonal Library itself: an illustrated contents of the year. The
 // collection in season comes first, across the width of the page; the rest
-// follow in the order of the year from it. The page is built for the build
-// date, and a small script puts the reader's own season first when the date
-// has moved on since.
+// follow in the order of the year from it. The page is written for the build
+// date, or for the season ASTOR_HOME_SEASON forces (see season-order.js), and
+// a small script puts the reader's own season first when the date has moved
+// on since.
 const { calendar } = require('./homepage-data');
 const { astorHomeCalendar } = require('./home-calendar-rules');
 const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_DATE + 'T12:00:00') : new Date();
@@ -153,7 +137,8 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
       '<div class="season-entry-copy"><h2><a href="' + hrefFor(s) + '">' + e(shortName(s)) + '</a></h2><p class="season-entry-when">' + e(datesOf(s)) + '</p><p class="season-entry-deck">' + e(s.deck) + '</p>' +
       '<p class="season-entry-credit"><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + e(p.artist) + ', ' + e(p.date) + '</p></div></li>';
   };
-  const now = astorSeasonNow(buildDate, calendar, astorHomeCalendar) || inCalendarOrder[0].slug;
+  const file = 'seasons/index.html';
+  const now = leadingSeason(fs.existsSync(file) ? leaderOf(fs.readFileSync(file, 'utf8')) : undefined) || inCalendarOrder[0].slug;
   const order = [bySlug.get(now), ...yearFrom(now)];
   const rules = fs.readFileSync(path.join(__dirname, 'home-calendar-rules.js'), 'utf8')
     .replace(/^\s*\/\/.*\n/gm, '').replace(/\nif \(typeof module[\s\S]*$/, '').replace(/\n\s+/g, '\n').trim();
@@ -173,7 +158,7 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
     '<ol class="season-entries">' + order.map((s, i) => entry(s).replace('class="season-entry ', 'class="season-entry' + (i === 0 ? ' is-now' : '') + ' ')).join('') + '</ol>' + orderScript +
     '<p class="season-index-credits"><a href="/picture-credits/">Picture credits</a></p>' +
     '</div></main>' + footer;
-  fs.writeFileSync('seasons/index.html', home);
+  fs.writeFileSync(file, home);
 }
 
 // Picture credits: every picture on the site, with its source and licence,

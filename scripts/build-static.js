@@ -18,6 +18,7 @@ const { passageRoutes } = require('./passage-routes');
 const { searchDescription } = require('./text-excerpt');
 const { astorHomeCalendar } = require('./home-calendar-rules');
 const { astorHomeFeature } = require('./home-feature-rules');
+const { leadingSeason, withLeader } = require('./season-order');
 const { mastheadHtml, colophonHtml } = require('./masthead');
 
 const root = process.cwd();
@@ -1381,6 +1382,14 @@ function currentSeasonHero(html, source) {
   return html.slice(0, from + marker.length) + '\n  ' + hero + '\n  ' + html.slice(to);
 }
 
+// The Seasonal Library index opens on the collection in season, as the
+// homepage does: the committed page keeps the order it was last regenerated
+// in, and the build puts in the order for the day it runs.
+function currentSeasonOrder(html, source) {
+  if (path.relative(root, source) !== path.join('seasons', 'index.html')) return html;
+  return withLeader(html, leadingSeason());
+}
+
 // The homepage's close reading of the week, as the seasonal hero above it: the
 // committed page carries one reading, and the build puts in the one for the
 // day it runs. ASTOR_HOME_FEATURE=<slug> forces a reading.
@@ -1852,6 +1861,7 @@ function prepareHtml(html, source) {
   html = currentSeasonHero(html, source);
   html = currentHomeFeature(html, source);
   html = currentHomeSections(html, source);
+  html = currentSeasonOrder(html, source);
   html = html.replace(/(<span data-count="books">)\d+(<\/span>)/g, '$1' + catalogueBookCount + '$2');
   // The site publishes British English and stamps en-GB metadata everywhere;
   // normalise the bare lang="en" used by older source pages to match.
