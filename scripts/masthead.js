@@ -4,8 +4,8 @@
 // the reader's own things: Search, My Library and Sign in. Each section but
 // About opens a panel across the page with a picture or a passage, the
 // section's name and its pages. The pictures are taken from what the site
-// already has on the day it is built: the newest edition's cover, the
-// season's illustration, the close reading of the week.
+// already has on the day it is built: the first of the books From the
+// Library, the season's illustration, the close reading of the week.
 //
 // The markup keeps the hooks site.js, auth.js and palette.mjs look for:
 // [data-masthead], [data-masthead-nav], [data-masthead-toggle], details
@@ -14,7 +14,9 @@
 
 const fs = require('fs');
 const path = require('path');
-const { recentEditions, buildDate, coverThumb } = require('./editorial-data');
+const crypto = require('crypto');
+const { buildDate, coverThumb } = require('./editorial-data');
+const { onDay } = require('./from-the-library');
 const { seasons, hrefFor } = require('./seasonal-helpers');
 const { astorHomeCalendar } = require('./home-calendar-rules');
 const { astorHomeFeature } = require('./home-feature-rules');
@@ -69,28 +71,28 @@ const COLLECTIONS = [
 ];
 
 const EDITIONS = [
-  ['/hardbacks/', 'Hardbacks', 'Shown beside the paperback on each book’s page'],
-  ['/study/', 'Study Editions', 'The complete text with revision material, in print'],
+  ['/hardbacks/', 'Hardbacks', ''],
+  ['/study/', 'Study Editions', 'The complete text with revision material'],
   ['/shakespeare/expanded-scholarly-editions/', 'Shakespeare: Scholarly Editions', 'Five plays with expanded introductions and criticism'],
   ['/shakespeare/apocrypha/', 'Shakespeare Apocrypha', 'Eight plays once attributed to Shakespeare']
 ];
 
 const STUDY = [
-  ['/guides/', 'Study guides', guideCount + ' books: plot, characters, themes, quotations and context'],
-  ['/play/', 'Revision', 'Quizzes and flashcards for every book with a guide'],
-  ['/today/', 'Today’s questions', 'Five questions a day, each with a hint'],
-  ['/explore/quotations/', 'Quotations', 'Every quotation in the guides, by book, speaker or theme'],
+  ['/guides/', 'Study guides', guideCount + ' books'],
+  ['/play/', 'Revision', 'Quizzes and flashcards'],
+  ['/today/', 'Today’s questions', 'Five a day, each with a hint'],
+  ['/explore/quotations/', 'Quotations', 'By book, speaker or theme'],
   ['/explore/characters/', 'Character maps', 'How the connections change, act by act'],
-  ['/explore/themes/', 'Themes', 'Each theme across the catalogue, with its quotations'],
-  ['/explore/techniques/', 'Literary terms', 'Each term shown at work in a line from a book'],
-  ['/explore/compare/', 'Compare two books', 'Two titles side by side']
+  ['/explore/themes/', 'Themes', ''],
+  ['/explore/techniques/', 'Literary terms', 'With examples from the books'],
+  ['/explore/compare/', 'Compare two books', '']
 ];
 
 const EXPLORE = [
   ['/passage-room/', 'Close readings', (discovery.passages || []).length + ' annotated passages'],
-  ['/authors/', 'Writers', 'Every writer in the catalogue'],
-  ['/explore/timeline/', 'Timeline', 'The books in order of first publication'],
-  ['/explore/map/', 'Map of settings', 'Where the books are set'],
+  ['/authors/', 'Writers', ''],
+  ['/explore/timeline/', 'Timeline', 'By date of first publication'],
+  ['/explore/map/', 'Map of settings', ''],
   ['/classic-literature/', 'Classic literature', 'The collections from Homer to Orwell']
 ];
 
@@ -114,7 +116,12 @@ function menu(id, label, isCurrent, inner) {
 const searchIcon = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 
 // Computed once per build: the same panels on every page.
-const newest = recentEditions({ limit: 1 })[0] || null;
+const library = onDay();
+const address = file => '/' + file + '?v=' + crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex').slice(0, 10);
+// When the printed book stops being the right one, and what site.js needs to
+// put the next in its place.
+const libraryClock = ' data-library-from="' + library.from + '" data-library-until="' + library.until +
+  '" data-library-data="' + address('assets/from-the-library.json') + '" data-library-script="' + address('assets/astor/from-the-library.js') + '"';
 const seasonNow = seasonOfTheDay();
 const reading = readingOfTheWeek();
 
@@ -138,12 +145,11 @@ function mastheadHtml(href, pro) {
   const seasonsCurrent = within('/seasons/');
   const aboutCurrent = href === '/about/';
 
-  const booksFigure = newest
-    ? '<figure class="al-panel-figure"><a href="' + escapeHtml(newest.href) + '"><img class="is-cover" src="' + escapeHtml(newest.cover) +
-      '" alt="" width="180" height="270" loading="lazy" decoding="async"><figcaption><strong>' + escapeHtml(newest.title) + '</strong>' +
-      escapeHtml(newest.format + ', published ' + newest.dateLabel) + '</figcaption></a></figure>'
-    : '';
-  const books = '<div class="al-panel-inner' + (booksFigure ? '' : ' no-figure') + '">' + booksFigure + '<div>' +
+  const [featured] = library.books;
+  const booksFigure = '<figure class="al-panel-figure" data-library-place="0"' + libraryClock + '><a href="' + escapeHtml(featured.href) + '"><img class="is-cover" src="' + escapeHtml(featured.cover) +
+    '" alt="" width="180" height="270" loading="lazy" decoding="async"><figcaption><strong>' + escapeHtml(featured.title) + '</strong>' +
+    '<span data-library-author>' + escapeHtml(featured.author) + '</span></figcaption></a></figure>';
+  const books = '<div class="al-panel-inner">' + booksFigure + '<div>' +
     '<div class="al-panel-head"><h2>Books</h2><a class="al-panel-all" href="/library/">All books</a></div>' +
     '<div class="al-panel-groups">' +
     group('Collections', COLLECTIONS.map(([route, name]) => [route, name, '']), href, true) +

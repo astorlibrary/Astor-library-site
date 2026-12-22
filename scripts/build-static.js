@@ -1400,12 +1400,12 @@ function currentHomeFeature(html, source) {
   return html.slice(0, from + marker.length) + '\n  ' + JSON.parse(fs.readFileSync(fragment, 'utf8')).html + '\n  ' + html.slice(to);
 }
 
-// The editions published by the day the build runs, and any recommendation
-// whose dates include it, written again between their markers.
+// The six books From the Library on the day the build runs, and any
+// recommendation whose dates include it, written again between their markers.
 function currentHomeSections(html, source) {
   if (path.relative(root, source) !== 'index.html') return html;
-  const { recentHtml, picksHtml } = require('./homepage-sections');
-  for (const [name, render] of [['recent', recentHtml], ['recommendations', picksHtml]]) {
+  const { fromTheLibraryHtml, picksHtml } = require('./homepage-sections');
+  for (const [name, render] of [['library', fromTheLibraryHtml], ['recommendations', picksHtml]]) {
     const start = '<!-- ' + name + ':start -->';
     const end = '<!-- ' + name + ':end -->';
     const from = html.indexOf(start);

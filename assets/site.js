@@ -523,6 +523,24 @@
   if (currentPath.startsWith('/books/') || currentPath.startsWith('/study/')) scrollToCurrentSection();
 })();
 
+// From the Library: the six books on the homepage and the one beside the
+// Books menu change every other Monday. The page is printed with the right
+// ones for the day it was built; once their fortnight is over, the next are
+// put in their places from the list the build has already made. ?date= shows
+// another day, as it does for the rest of the homepage.
+(() => {
+  const clock = document.querySelector('[data-library-until]');
+  if (!clock) return;
+  const { libraryFrom, libraryUntil, libraryData, libraryScript } = clock.dataset;
+  const asked = /[?&]date=(\d{4}-\d{2}-\d{2})(?:&|$)/.exec(window.location.search);
+  const today = asked ? asked[1] : new Date().toISOString().slice(0, 10);
+  if (today >= libraryFrom && today < libraryUntil) return;
+  // The menu's picture is only shown on a wide screen.
+  const home = document.querySelector('.al-library-list');
+  if (!home && !window.matchMedia('(min-width: 1121px)').matches) return;
+  import(libraryScript).then(() => window.astorFromTheLibrary.show(libraryData, today)).catch(() => {});
+})();
+
 // Light / dark theme. A small script at the top of every page has already set
 // data-theme on <html> from the saved choice, or from the system setting, so
 // the page paints in the right colours. This wires up the toggle, saves an

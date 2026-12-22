@@ -65,20 +65,8 @@ function section(id, title, body, { tone = '', head = '', label } = {}) {
     body + '</div></section>';
 }
 
-// The cover of another edition of the work, from the catalogue.
-let catalogue = null;
-function editionCover(href) {
-  if (!catalogue) {
-    const fs = require('fs');
-    const path = require('path');
-    catalogue = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'assets', 'content-index.json'), 'utf8')).books || [];
-  }
-  const entry = catalogue.find(item => item.href === href);
-  return entry && entry.image ? entry.image : '';
-}
-
 function workPage(parts) {
-  const { book, titleHtml, titleText, authorHtml, decks, editionHtml, buyRows, editionRows, studyRows, otherEditionLink, coverSrc, kept, sourcesHtml,
+  const { book, titleHtml, titleText, authorHtml, decks, editions, coverSrc, kept, sourcesHtml,
     passages, seasons, record, guideSlug, collectionHref, related, proNote, cards, plate } = parts;
   const slug = String(book.href || '').split('/')[2] || '';
   const art = workArt(slug);
@@ -129,28 +117,21 @@ function workPage(parts) {
     (introLinks.length ? '<p class="al-work-actions">' + introLinks.join('') + '</p>' : '') + '</div>' +
     cover + '</div></section>');
 
-  // The edition: what it contains at the left; at the right its formats in
-  // one list, each with its details and the link to buy it, then the other
-  // editions of the work (the Study and Paired Study Editions, and the
-  // Expanded Scholarly Edition or the standard one), which are books of
-  // their own.
-  if (buyRows) {
-    nav.push(['buy', 'The edition']);
-    const otherCover = otherEditionLink ? editionCover(otherEditionLink.href) : '';
-    const others = (studyRows || '') + (otherEditionLink
-      ? '<li class="book-format al-work-other-edition' + (otherCover ? ' has-cover' : '') + '">' +
-        (otherCover ? '<img class="book-format-cover" src="' + esc(otherCover) + '" alt="" width="48" height="72" loading="lazy" decoding="async">' : '') +
-        '<div class="book-format-text"><p class="book-format-name">' + esc(otherEditionLink.name) + '</p>' +
-        (otherEditionLink.note ? '<p class="book-format-note">' + esc(otherEditionLink.note) + '</p>' : '') +
-        '<a class="book-format-more" href="' + esc(otherEditionLink.href) + '">About this edition</a></div></li>'
-      : '');
-    out.push('<section class="al-section is-tint al-work-edition" id="buy" aria-labelledby="buy-title"><div class="al-wrap">' +
-      '<div class="al-work-edition-grid"><div class="al-work-edition-text"><h2 id="buy-title">The Astor edition</h2>' +
-      (editionHtml ? '<div class="al-work-edition-note">' + editionHtml + '</div>' : '') + '</div>' +
-      '<div class="al-work-buy"><ul class="al-work-formats astor-buy-list">' + (editionRows || buyRows) + '</ul>' +
-      (others ? '<h3 class="al-work-buy-head">Other editions</h3><ul class="al-work-formats is-others astor-buy-list">' + others + '</ul>' : '') +
-      '</div></div>' + (proNote || '') +
-      '</div></section>');
+  // The editions that exist, one after another: at the left the edition's
+  // name and what it contains, at the right its formats, each with its details
+  // and the link to buy it. A work with one edition needs no name for it.
+  if (editions.length) {
+    const several = editions.length > 1;
+    nav.push(['buy', several ? 'The editions' : 'The edition']);
+    const title = '<h2 id="buy-title">' + (several ? 'The Astor editions' : 'The Astor edition') + '</h2>';
+    out.push('<section class="al-section is-tint al-work-edition" id="buy" aria-labelledby="buy-title"><div class="al-wrap al-editions' + (several ? ' is-several' : '') + '">' +
+      (several ? title : '') +
+      editions.map((edition, i) => '<div class="al-edition is-' + edition.kind + (i ? '' : ' is-first') + '">' +
+        '<div class="al-edition-about">' + (several ? '<h3>' + edition.name + '</h3>' : title) +
+        (edition.about ? '<div class="al-work-edition-note">' + edition.about + '</div>' : '') +
+        (edition.page ? '<p class="al-edition-page"><a class="book-format-more" href="' + esc(edition.page) + '">' + esc(edition.pageName) + '</a></p>' : '') + '</div>' +
+        (edition.rows ? '<ul class="al-work-formats astor-buy-list">' + edition.rows + '</ul>' : '') + '</div>').join('') +
+      (proNote || '') + '</div></section>');
   }
 
   // --- the study guide, part by part -------------------------------------------

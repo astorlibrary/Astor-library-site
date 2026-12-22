@@ -488,9 +488,9 @@ main[data-design="library"] em {
 .al-theme-world-poetry-day { --x-bg: #2c2350; --x-ink: #faf8ff; --x-soft: #d8d2ec; --x-accent: #f1c27d; --x-line: rgba(250, 248, 255, 0.22); }
 .al-theme-thanksgiving { --x-bg: #5b3416; --x-ink: #fbf3e6; --x-soft: #e6cfb5; --x-accent: #f0b35c; --x-line: rgba(251, 243, 230, 0.22); }
 
-/* --- Recently published ----------------------------------------------------------- */
+/* --- From the Library -------------------------------------------------------------- */
 
-.al-recent-list {
+.al-library-list {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -499,18 +499,18 @@ main[data-design="library"] em {
   gap: 40px 32px;
 }
 
-.al-recent-list a {
+.al-library-list a {
   display: block;
   color: var(--al-ink) !important;
   text-decoration: none !important;
 }
 
-.al-recent-cover {
+.al-library-cover {
   margin-bottom: 18px;
   display: block;
 }
 
-.al-recent-cover img {
+.al-library-cover img {
   width: 100%;
   aspect-ratio: 2 / 3;
   display: block;
@@ -520,35 +520,28 @@ main[data-design="library"] em {
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.al-recent-list a:hover img {
+.al-library-list a:hover img {
   transform: translateY(-4px);
   box-shadow: 0 20px 36px rgba(14, 26, 60, 0.24);
 }
 
-.al-recent-list strong {
+.al-library-list strong {
   display: block;
   font: 700 19px/1.25 var(--al-sans);
 }
 
-.al-recent-list a:hover strong {
+.al-library-list a:hover strong {
   color: var(--al-accent);
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-.al-recent-list .al-recent-author {
+.al-library-list .al-library-author {
   margin-top: 4px;
   display: block;
   color: var(--al-ink-2);
   font-size: 17px;
   line-height: 1.4;
-}
-
-.al-recent-list .al-recent-date {
-  margin-top: 8px;
-  display: block;
-  color: var(--al-ink-3);
-  font: 500 15px/1.4 var(--al-sans);
 }
 
 /* --- The close reading of the week ------------------------------------------------- */
@@ -952,7 +945,7 @@ main[data-design="library"] em {
 /* --- Narrower screens -------------------------------------------------------------- */
 
 @media (max-width: 1100px) {
-  .al-recent-list,
+  .al-library-list,
   .al-feature-books {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -1073,28 +1066,23 @@ main[data-design="library"] em {
   }
 
   /* Three books across, as on the shelf of the seasonal feature above. */
-  .al-recent-list {
+  .al-library-list {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 28px 14px;
   }
 
-  .al-recent-cover {
+  .al-library-cover {
     margin-bottom: 10px;
   }
 
-  .al-recent-list strong {
+  .al-library-list strong {
     font-size: 15px;
     hyphens: auto;
     overflow-wrap: break-word;
   }
 
-  .al-recent-list .al-recent-author {
+  .al-library-list .al-library-author {
     font-size: 14px;
-  }
-
-  .al-recent-list .al-recent-date {
-    margin-top: 4px;
-    font-size: 13px;
   }
 
   .al-feature-books {
@@ -1135,7 +1123,7 @@ main[data-design="library"] em {
 }
 
 @media (max-width: 359px) {
-  .al-recent-list {
+  .al-library-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1477,20 +1465,103 @@ main[data-design="library"] .al-work-nav-title {
   padding-left: 1.1em;
 }
 
-.al-work-edition .book-other-edition {
-  margin-top: 18px !important;
-  font-size: 18px;
-  line-height: 1.5;
+/* The editions of a work, each a band between rules: its name and what it
+   contains at the left, its formats at the right. The first format of the
+   page's own edition has the one filled button; the other links to buy are
+   plain links in the same ink, so that a work sold in seven forms does not
+   show seven buttons. */
+.al-edition {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 20px 64px;
+  align-items: start;
 }
 
-.al-work-buy {
-  min-width: 0;
+.al-editions.is-several > h2 {
+  margin-bottom: 32px;
 }
 
-/* The formats of the edition, and the other editions, each as one list:
-   a row for each, its name and details at the left and the link to buy it
-   at the right. The first format's link is filled; the others are drawn in
-   outline, so that the page has one strong button rather than five. */
+.al-editions.is-several .al-edition {
+  padding: 30px 0;
+  border-top: 1px solid var(--al-line);
+}
+
+.al-editions.is-several .al-edition:last-of-type {
+  padding-bottom: 0;
+}
+
+.al-edition h3 {
+  font: 700 22px/1.25 var(--al-sans);
+}
+
+.al-edition h3 + .al-work-edition-note {
+  margin-top: 8px;
+  font-size: 17px;
+}
+
+.al-edition .al-work-edition-note p + p {
+  margin-top: 10px !important;
+}
+
+.al-edition-page {
+  margin-top: 10px !important;
+  font: 600 16px/1.4 var(--al-sans);
+}
+
+.al-edition .book-format-name strong {
+  font: inherit;
+}
+
+.al-edition .book-format-details span:last-child {
+  white-space: nowrap;
+}
+
+.al-edition .al-work-formats {
+  border-radius: 0;
+  background: none;
+}
+
+.al-edition .al-work-formats .book-format {
+  padding: 16px 0;
+}
+
+.al-edition .al-work-formats .book-format:first-child {
+  padding-top: 0;
+}
+
+.al-edition .al-work-formats .book-format:last-child {
+  padding-bottom: 0;
+}
+
+main[data-design="library"] .al-edition .astor-buy-button:not(.is-unavailable) {
+  padding: 11px 0;
+  border-color: transparent;
+  background: none;
+  color: var(--al-buy) !important;
+  text-decoration: underline !important;
+  text-decoration-thickness: 1.5px !important;
+  text-underline-offset: 0.25em !important;
+}
+
+main[data-design="library"] .al-edition .astor-buy-button:not(.is-unavailable):hover {
+  color: var(--al-buy-deep) !important;
+  text-decoration-thickness: 2.5px !important;
+}
+
+main[data-design="library"] .al-edition.is-first .book-format:first-child .astor-buy-button:not(.is-unavailable) {
+  padding: 11px 20px;
+  border-color: var(--al-buy);
+  background: var(--al-buy);
+  color: var(--al-buy-ink) !important;
+  text-decoration: none !important;
+}
+
+main[data-design="library"] .al-edition.is-first .book-format:first-child .astor-buy-button:not(.is-unavailable):hover {
+  border-color: var(--al-buy-deep);
+  background: var(--al-buy-deep);
+}
+
+/* A list of formats on its own ground, as on a Study Edition's page. */
 .al-work-formats {
   margin: 0;
   padding: 0;
@@ -1559,12 +1630,6 @@ main[data-design="library"] .al-work-nav-title {
   margin: 0 !important;
 }
 
-.al-work-buy-head {
-  margin: 36px 0 14px !important;
-  color: var(--al-ink);
-  font: 700 20px/1.2 var(--al-sans);
-}
-
 main[data-design="library"] .astor-buy-button {
   min-height: 46px;
   padding: 11px 20px;
@@ -1582,18 +1647,6 @@ main[data-design="library"] .astor-buy-button {
 main[data-design="library"] .astor-buy-button:hover {
   border-color: var(--al-buy-deep);
   background: var(--al-buy-deep);
-}
-
-main[data-design="library"] .al-work-formats .book-format:not(:first-child) .astor-buy-button:not(.is-unavailable),
-main[data-design="library"] .al-work-formats.is-others .astor-buy-button:not(.is-unavailable) {
-  background: transparent;
-  color: var(--al-buy) !important;
-}
-
-main[data-design="library"] .al-work-formats .book-format:not(:first-child) .astor-buy-button:not(.is-unavailable):hover,
-main[data-design="library"] .al-work-formats.is-others .astor-buy-button:not(.is-unavailable):hover {
-  background: var(--al-buy);
-  color: var(--al-buy-ink) !important;
 }
 
 main[data-design="library"] .astor-buy-button.is-unavailable {
@@ -2187,6 +2240,11 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     gap: 40px;
   }
 
+  .al-edition {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
   .al-work-cover {
     max-width: 260px;
     margin: 0;
@@ -2278,6 +2336,41 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     padding-bottom: 10px;
     font-size: 14px;
     text-align: left;
+  }
+
+  .al-editions.is-several > h2 {
+    margin-bottom: 20px;
+  }
+
+  .al-editions.is-several .al-edition {
+    padding: 24px 0;
+  }
+
+  .al-editions.is-several .al-edition {
+    gap: 14px;
+  }
+
+  .al-edition .al-work-formats .book-format {
+    padding: 12px 0;
+    row-gap: 2px;
+  }
+
+  .al-edition.is-first .al-work-formats .book-format:first-child {
+    row-gap: 10px;
+  }
+
+  /* A format with nothing more to say than its name has its link beside it. */
+  .al-edition .al-work-formats .book-format.is-brief {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+
+  .al-edition .al-work-formats .book-format.is-brief.has-cover {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+  }
+
+  .al-edition .al-work-formats .book-format.is-brief .astor-buy-actions {
+    grid-column: auto;
   }
 
   /* Each format's link to buy it goes under its details. */
@@ -7318,6 +7411,19 @@ main.al-hub-author .author-sources .source-list {
 
   .al-section-head {
     margin-bottom: 28px;
+    column-gap: 10px;
+  }
+
+  .al-library .al-section-head {
+    margin-bottom: 18px;
+  }
+
+  .al-study-guides {
+    row-gap: 0;
+  }
+
+  .al-study-guides a {
+    padding: 10px 0;
   }
 
   .al-section-head h2,

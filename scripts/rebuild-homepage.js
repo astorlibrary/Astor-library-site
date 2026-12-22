@@ -1,8 +1,8 @@
 'use strict';
 
-// Writes index.html: the opening feature, the editions most recently
-// published, any recommendation in season, the close reading of the week,
-// the study guides and the way into the catalogue.
+// Writes index.html: the opening feature with its shelf of books, any
+// recommendation in season, the close reading of the week, six books From the
+// Library, the study guides and the way into the catalogue.
 //
 // Everything on the page comes from scripts/homepage.json and the catalogue's
 // own records, so the homepage is changed by editing that one file and
@@ -13,7 +13,8 @@
 
 const fs = require('fs');
 const path = require('path');
-const { recentHtml, picksHtml, studyHtml, browseHtml } = require('./homepage-sections');
+const { fromTheLibraryHtml, picksHtml, studyHtml, browseHtml } = require('./homepage-sections');
+const { write } = require('./from-the-library');
 
 const root = path.join(__dirname, '..');
 const file = path.join(root, 'index.html');
@@ -27,6 +28,13 @@ function kept(start, end, fallback) {
 
 const hero = kept('<!-- seasonal-hero:start -->', '<!-- seasonal-hero:end -->', '\n  ');
 const reading = kept('<!-- home-feature:start -->', '<!-- home-feature:end -->', '\n  ');
+
+// The six in the committed page stay those of the fortnight it was last
+// written for, so that regenerating it on another day changes nothing; the
+// build and the reader's browser put in the day's own.
+write();
+const day = process.env.ASTOR_HOME_DATE || (current.match(/data-library-day="(\d{4}-\d{2}-\d{2})"/) || [])[1];
+const library = day ? fromTheLibraryHtml(new Date(day + 'T12:00:00')) : fromTheLibraryHtml();
 
 const page = `<!doctype html>
 <html lang="en-GB">
@@ -44,13 +52,13 @@ const page = `<!doctype html>
 <main class="home" id="main-content" data-design="library">
   <h1 class="al-hidden" id="home-title">Astor Library</h1>
   <!-- seasonal-hero:start -->${hero}<!-- seasonal-hero:end -->
-  <!-- recent:start -->
-  ${recentHtml()}
-  <!-- recent:end -->
   <!-- recommendations:start -->
   ${picksHtml()}
   <!-- recommendations:end -->
   <!-- home-feature:start -->${reading}<!-- home-feature:end -->
+  <!-- library:start -->
+  ${library}
+  <!-- library:end -->
   ${studyHtml()}
   ${browseHtml()}
 </main>

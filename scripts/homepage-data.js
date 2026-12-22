@@ -1,7 +1,7 @@
 // The homepage's schedule, read from scripts/homepage.json: the features
 // that open the page and the dates they run, the occasions printed on the
 // day, the close reading of the week, the study guides in the Study band and
-// how many new editions to list. See the "about" lines at the top of that
+// the settings of From the Library. See the "about" lines at the top of that
 // file for how to change any of them.
 
 const homepage = require('./homepage.json');
