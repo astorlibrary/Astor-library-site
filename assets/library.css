@@ -4086,6 +4086,31 @@ main[data-design="library"] .al-season-hero h1 {
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
 }
 
+/* A wide picture set in the shelf itself, across two of its places. */
+.al-season-woven img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.al-season-woven figcaption {
+  margin-top: 12px;
+  color: var(--al-ink-3);
+  font: 400 15px/1.45 var(--al-sans);
+}
+
+@media (min-width: 700px) {
+  .al-season-woven {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 699px) {
+  .al-season-woven {
+    order: 1;
+  }
+}
+
 /* A shelf of four books or fewer (is-few, is-n1 to is-n4 from
    rebuild-seasons.js): each cover stands beside its text, three across, or
    two for two or four books, or one entry for a single book; beside a
@@ -4141,6 +4166,159 @@ main[data-design="library"] .al-season-hero h1 {
   grid-template-columns: 200px minmax(0, 1fr);
 }
 
+/* From here to the end of the block, a wide page only: rows that come out
+   even for the number of books (bookGrid in rebuild-seasons.js). */
+@media (min-width: 1101px) {
+  .al-season-shelf.has-pairs .al-season-shelf-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 56px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 36px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs .season-book {
+    grid-template-columns: 116px minmax(0, 1fr);
+    column-gap: 20px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs h3 {
+    font-size: 20px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs .season-book-text {
+    font-size: 16px;
+  }
+
+  .al-season .season-book-grid.is-n6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 28px;
+  }
+
+  .al-season .season-book-grid:is(.is-n8, .is-woven) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* One book beside a picture has a cover to match it. */
+  .al-season-shelf.has-picture .season-book-grid.is-n1 .season-book {
+    grid-template-columns: 280px minmax(0, 1fr);
+    column-gap: 40px;
+  }
+}
+
+/* Seven books stand as four covers, then three with their text beside them;
+   five on a tablet as three and two. */
+@media (min-width: 861px) {
+  .al-season .season-book-grid.is-n7 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+
+  .al-season .season-book-grid.is-n7 .season-book {
+    grid-column: span 3;
+  }
+
+  .al-season .season-book-grid.is-n7 .season-book:nth-child(n + 5) {
+    grid-column: span 4;
+    grid-template-columns: clamp(100px, 10vw, 132px) minmax(0, 1fr);
+    column-gap: clamp(18px, 2vw, 26px);
+    display: grid;
+    align-items: start;
+  }
+
+  .al-season .season-book-grid.is-n7 .season-book:nth-child(n + 5) .season-book-copy {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 860px) {
+  .al-season .season-book-grid.is-n5 {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+
+  .al-season .season-book-grid.is-n5 .season-book {
+    grid-column: span 2;
+  }
+
+  .al-season .season-book-grid.is-n5 .season-book:nth-child(n + 4) {
+    grid-column: span 3;
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    column-gap: 20px;
+    align-items: start;
+  }
+
+  .al-season .season-book-grid.is-n5 .season-book:nth-child(n + 4) .season-book-copy {
+    margin-top: 0;
+  }
+}
+
+/* A shelf of one book without a picture: its heading stands beside it. */
+@media (min-width: 861px) {
+  .al-season-shelf.is-single > .al-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 64px;
+    align-items: start;
+  }
+
+  .al-season-shelf.is-single .al-season-shelf-head {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1100px) {
+  .al-season-shelf.has-pairs .al-season-shelf-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 36px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs .season-book {
+    grid-template-columns: 92px minmax(0, 1fr);
+    column-gap: 16px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs h3 {
+    font-size: 18px;
+  }
+
+  .al-season-shelf.has-picture .season-book-grid.is-pairs .season-book-text {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 860px) {
+  .al-season .season-book-grid.is-n7 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1100px) {
+  .al-season .season-book-grid.is-n5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1100px) {
+  .al-season .season-book-grid:is(.is-n8, .is-woven) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+  }
+
+  .al-season .season-book-grid.is-n6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Several pictures from one book hang together after its shelf. */
 .al-season-shelf.has-set {
   padding-bottom: 72px;
@@ -4182,8 +4360,27 @@ main[data-design="library"] .al-season-hero h1 {
   padding: 0;
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 16px;
+}
+
+/* Three to a row; the last two or four go two to a row, and one alone takes
+   the width, so the list ends level. On a tablet, two to a row. */
+@media (min-width: 1101px) {
+  .al-season .season-resource-list li {
+    grid-column: span 2;
+  }
+
+  .al-season .season-resource-list li:nth-child(3n + 1):nth-last-child(2),
+  .al-season .season-resource-list li:nth-child(3n + 1):nth-last-child(2) ~ li,
+  .al-season .season-resource-list li:nth-child(3n + 1):nth-last-child(4),
+  .al-season .season-resource-list li:nth-child(3n + 1):nth-last-child(4) ~ li {
+    grid-column: span 3;
+  }
+
+  .al-season .season-resource-list li:only-child {
+    grid-column: 1 / -1;
+  }
 }
 
 .al-season .season-resource {
@@ -4338,16 +4535,28 @@ main[data-design="library"] .al-season-hero h1 {
 }
 
 @media (max-width: 1100px) {
-  .al-season .season-resource-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .al-season .season-resource-list li {
+    grid-column: span 3;
+  }
+
+  .al-season .season-resource-list li:nth-child(odd):last-child {
+    grid-column: 1 / -1;
   }
 
   .al-season-others ul {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
   }
 
   .al-season-shelf-grid {
     gap: 48px;
+  }
+
+  .al-season-hang.is-set .al-season-gathered {
+    gap: 24px;
+  }
+
+  .al-season-hang.is-set .season-plate {
+    flex-basis: 180px;
   }
 
   .al-season .season-book-grid.is-few {
@@ -4356,6 +4565,18 @@ main[data-design="library"] .al-season-hero h1 {
 
   .al-season .season-book-grid.is-n1 {
     grid-template-columns: minmax(0, 720px);
+  }
+
+  @media (min-width: 861px) {
+    .al-season-shelf:not(.has-picture) .season-book-grid.is-n3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px 28px;
+    }
+
+    .al-season-shelf:not(.has-picture) .season-book-grid.is-n3 .season-book {
+      grid-template-columns: 100px minmax(0, 1fr);
+      column-gap: 18px;
+    }
   }
 }
 
@@ -4389,9 +4610,18 @@ main[data-design="library"] .al-season-hero h1 {
     gap: 32px;
   }
 
+  /* The books come first and their picture after them, its caption beside. */
   .al-season-beside {
     position: static;
-    max-width: 420px;
+    order: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 24px;
+    align-items: end;
+  }
+
+  .al-season-beside figcaption {
+    margin-top: 0;
   }
 
   .al-season-hang {
@@ -4402,6 +4632,20 @@ main[data-design="library"] .al-season-hero h1 {
   .al-season-shelf.has-picture .season-book-grid.is-few {
     grid-template-columns: minmax(0, 1fr);
     gap: 36px;
+  }
+
+  @media (min-width: 700px) {
+    .al-season .season-book-grid.is-n4,
+    .al-season-shelf.has-picture .season-book-grid.is-pairs {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 36px 28px;
+    }
+
+    .al-season .season-book-grid.is-n4 .season-book,
+    .al-season-shelf.has-picture .season-book-grid.is-pairs .season-book {
+      grid-template-columns: 112px minmax(0, 1fr);
+      column-gap: 20px;
+    }
   }
 
   .al-season-hang.is-set .al-season-gathered {
@@ -4499,11 +4743,27 @@ main[data-design="library"] .al-season-hero h1 {
   }
 
   .al-season-beside {
-    max-width: 300px;
+    grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+    gap: 16px;
+  }
+
+  .al-season-beside figcaption {
+    font-size: 14px;
+  }
+
+  .al-season-resources .al-section-head,
+  .al-season-others .al-section-head {
+    margin-bottom: 20px;
+  }
+
+  .al-season-shelf-head {
+    margin-bottom: 24px;
   }
 
   .al-season-shelf-head p {
+    margin-top: 10px !important;
     font-size: 18px;
+    line-height: 1.5;
   }
 
   .al-season-hang.is-set {
@@ -4515,8 +4775,31 @@ main[data-design="library"] .al-season-hero h1 {
     font-size: 13px;
   }
 
+  /* Lists with a rule between, not a stack of cards. */
   .al-season .season-resource-list {
-    grid-template-columns: minmax(0, 1fr);
+    display: block;
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  .al-season .season-resource,
+  .al-season-resources.is-study .season-resource {
+    padding: 14px 0 16px;
+    border-top: 1px solid var(--al-line);
+    border-radius: 0;
+    background: none;
+  }
+
+  .al-season .season-resource:hover {
+    box-shadow: none;
+  }
+
+  .al-season .season-resource-title {
+    font-size: 18px;
+  }
+
+  .al-season .season-resource-text {
+    margin-top: 4px !important;
+    line-height: 1.5;
   }
 
   .al-season-others ul {
@@ -4525,11 +4808,11 @@ main[data-design="library"] .al-season-hero h1 {
   }
 
   .al-season-others strong {
-    font-size: 18px;
+    font-size: 17px;
   }
 
   .al-season-others li span {
-    padding: 12px 14px 14px;
+    padding: 10px 12px 12px;
   }
 
   .al-season-hang {

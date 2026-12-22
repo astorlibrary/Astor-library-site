@@ -41,7 +41,11 @@ const alt = {
   'greenaway-valentine-doves-1876': 'Two children sit in a wheatfield, framed by a border of white doves and lilies.',
   'lace-valentine-1880': 'A pink rose in a gilt oval at the centre of a card of embossed white lace paper laid over coloured paper.',
   'homer-fireworks-1868': 'A dense crowd of men, women and children look up at fireworks in the night sky.',
-  'homer-tompkins-square-1868': 'A policeman faces a large crowd of children on an open square, with firecrackers going off on the ground and houses beyond.'
+  'homer-tompkins-square-1868': 'A policeman faces a large crowd of children on an open square, with firecrackers going off on the ground and houses beyond.',
+  'quidor-headless-horseman-1858': 'Moonlight on a forest road: Ichabod Crane clings to his bolting white horse as the headless rider on a black horse lifts a pumpkin to throw.',
+  'holst-frankenstein-1831': 'The creature sits up on the floor of a dark study among bones and an open book, staring at his own body, while Victor Frankenstein looks back in horror from the doorway.',
+  'bouve-fugitives-song-1845': 'A sheet-music cover: Frederick Douglass, barefoot in a striped shirt with a bundle on a stick, flees through woods while riders follow on the far bank of a river. The dedication to him is lettered beneath.',
+  'leech-chimes-new-years-dance-1845': 'A printed page: neighbours dance in the New Year, led by an old man and a stout woman in a bonnet, while a man beats a drum above them. Lines of the story run beside the picture.'
 };
 
 // home: the picture the homepage prints while the collection is in season.
@@ -55,13 +59,13 @@ const alt = {
 // `set` hangs several together on the collection's colour after them. A
 // collection without it hangs them in turn (rebuild-seasons.js).
 const collections = {
-  'winter': { home: 'leech-winter-pike', plates: ['palmer-folding-last-sheep-1850'], months: [[12, 2]], ground: 'paper' },
-  'valentines-day': { home: 'greenaway-valentine-couple-1876', plates: ['greenaway-valentine-doves-1876', 'lace-valentine-1880'], months: [[2, 2]], day: [2, 14], ground: 'paper' },
+  'winter': { home: 'leech-winter-pike', plates: ['palmer-folding-last-sheep-1850', 'leech-chimes-new-years-dance-1845'], shelves: { 3: { beside: 'leech-chimes-new-years-dance-1845' } }, months: [[12, 2]], ground: 'paper' },
+  'valentines-day': { home: 'greenaway-valentine-couple-1876', plates: ['greenaway-valentine-doves-1876', 'lace-valentine-1880'], shelves: { 1: { beside: 'lace-valentine-1880' } }, months: [[2, 2]], day: [2, 14], ground: 'paper' },
   'spring': { home: 'palmer-early-ploughman-1861', plates: ['palmer-skylark-1850', 'greenaway-under-the-window-1878'], months: [[3, 5]], ground: 'paper' },
   'summer': { home: 'leech-hot-weather', plates: ['leech-riverside'], months: [[6, 8]], ground: 'paper' },
-  'fourth-of-july': { home: 'homer-fireworks-1868', plates: ['homer-tompkins-square-1868'], months: [[7, 7]], day: [7, 4], ground: 'night' },
-  'autumn': { home: 'palmer-rising-moon', plates: ['palmer-weary-ploughman'], months: [[9, 11]], ground: 'paper' },
-  'halloween': { home: 'stothard-halloween-1835', plates: ['palmer-lonely-tower-1879'], months: [[10, 10]], day: [10, 31], ground: 'night' },
+  'fourth-of-july': { home: 'homer-fireworks-1868', plates: ['homer-tompkins-square-1868', 'bouve-fugitives-song-1845'], shelves: { 1: { beside: 'bouve-fugitives-song-1845' } }, months: [[7, 7]], day: [7, 4], ground: 'night' },
+  'autumn': { home: 'palmer-rising-moon', plates: ['palmer-weary-ploughman', 'quidor-headless-horseman-1858'], shelves: { 1: { beside: 'quidor-headless-horseman-1858' } }, months: [[9, 11]], ground: 'paper' },
+  'halloween': { home: 'stothard-halloween-1835', plates: ['palmer-lonely-tower-1879', 'holst-frankenstein-1831'], shelves: { 3: { beside: 'holst-frankenstein-1831' } }, months: [[10, 10]], day: [10, 31], ground: 'night' },
   'bonfire-night': { home: 'rowlandson-bonfire-1813', plates: ['visscher-execution-1606', 'cruikshank-dee-guy-fawkes-1841'], shelves: { 1: { beside: 'cruikshank-dee-guy-fawkes-1841' } }, months: [[11, 11]], day: [11, 5], ground: 'night' },
   // The four pages from the first edition of The Chimes hang together after
   // Dickens's Christmas books, where The Chimes is.
@@ -86,7 +90,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 
 // "The Metropolitan Museum of Art" rather than the whole institution field.
 function holder(item) {
-  return item.institution.replace(/, New York$|, London$/, '').replace(/ \(.*\)$/, '');
+  return item.institution.replace(/, New York$|, London$|, Washington, DC$/, '').replace(/ \(.*\)$/, '');
 }
 function picture(id) {
   const item = art.get(id);

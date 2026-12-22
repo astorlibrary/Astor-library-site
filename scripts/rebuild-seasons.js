@@ -110,13 +110,16 @@ function placePictures(sections, d) {
   return { places, left: later.filter(id => !used.has(id)) };
 }
 
-// A shelf of four books or fewer sets each cover beside its text, so that a
-// few books fill the width rather than standing at one end of a row laid out
-// for six.
-function bookGrid(books) {
-  const few = books.length <= 4 ? ' is-few is-n' + books.length : '';
-  return '<div class="season-book-grid' + few + '">' + books.map(bookEntry).join('') + '</div>';
+// A shelf is laid out for the number of books on it, so that no row ends in
+// a gap. Four or fewer set each cover beside its text, and so do four or more
+// beside a picture, two to a row; six, seven and eight have rows of their own.
+// A wide picture with six books takes the first two of eight places.
+function bookGrid(books, besidePicture, woven) {
+  const n = books.length;
+  const layout = woven ? ' is-woven' : besidePicture && n >= 4 ? ' is-few is-pairs' : (n <= 4 ? ' is-few' : '') + ' is-n' + n;
+  return '<div class="season-book-grid' + layout + '">' + (woven || '') + books.map(bookEntry).join('') + '</div>';
 }
+const weaves = (id, books) => design.orientation(design.picture(id)) === 'landscape' && books.length === 6;
 
 // Each collection is an exhibition: it opens on its picture in its own
 // colours, and its other pictures hang between the shelves or beside them.
@@ -131,12 +134,13 @@ for (const s of seasons) {
   const sections = s.sections.map((section, i) => {
     const place = places[i];
     const before = place.before ? hung(place.before) : '';
-    const beside = place.beside ? design.plate(place.beside, { sizes: '(min-width: 1000px) 36vw, 100vw', className: 'al-season-beside' }) : '';
-    return before + '<section class="al-section season-books al-season-shelf' + (beside ? ' has-picture' : '') + (place.set.length ? ' has-set' : '') + '" id="shelf-' + (i + 1) + '" aria-labelledby="shelf-' + (i + 1) + '-title"><div class="al-wrap">' +
+    const woven = place.beside && weaves(place.beside, section.books) ? design.plate(place.beside, { sizes: '(min-width: 1000px) 46vw, 100vw', className: 'al-season-woven' }) : '';
+    const beside = place.beside && !woven ? design.plate(place.beside, { sizes: '(min-width: 1000px) 36vw, 100vw', className: 'al-season-beside' }) : '';
+    return before + '<section class="al-section season-books al-season-shelf' + (beside ? ' has-picture' + (section.books.length >= 4 ? ' has-pairs' : '') : '') + (place.set.length ? ' has-set' : '') + (section.books.length === 1 && !beside ? ' is-single' : '') + '" id="shelf-' + (i + 1) + '" aria-labelledby="shelf-' + (i + 1) + '-title"><div class="al-wrap">' +
       (beside ? '<div class="al-season-shelf-grid">' + beside + '<div>' : '') +
       '<div class="al-season-shelf-head"><h2 id="shelf-' + (i + 1) + '-title">' + e(section.title) + '</h2>' +
       (section.description ? '<p>' + e(section.description) + '</p>' : '') + '</div>' +
-      bookGrid(section.books) +
+      bookGrid(section.books, Boolean(beside), woven) +
       (beside ? '</div></div>' : '') + '</div></section>' +
       (place.set.length ? gather(place.set, 'Pictures') : '');
   }).join('');
