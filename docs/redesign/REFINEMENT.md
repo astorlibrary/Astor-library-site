@@ -100,8 +100,9 @@ A short routine, about once a quarter:
    Leave the list empty when there is nothing to recommend. It is empty now,
    which is correct.
 3. When an edition is published, add its date to `scripts/book-formats.json`.
-   "Recently published" lists the six newest editions that are dated on or
-   before the build. It never invents a date.
+   The date appears on the edition's own page and in its structured data, and
+   the book joins From the Library from that date (see the second pass, at
+   the end).
 
 **What the review found.** The calendar for 21 December 2026 to
 27 December 2027 was run through the same functions the site uses.
@@ -126,9 +127,6 @@ A short routine, about once a quarter:
   (15 February, 20 September, 22 November) because it is in both the winter
   and autumn windows. Taking each out of one window would spread the
   readings more evenly.
-- "Recently published" shows editions up to 25 October 2026. That is the
-  newest published date in `scripts/book-formats.json`, so the list is
-  accurate. It will look current again as soon as new editions are dated.
 
 ## Catalogue information needed
 
@@ -286,3 +284,157 @@ changed.
   - search against the live index;
   - the Cloudflare Worker routes (`/go/*`, `/api/*`), which this pass did
     not touch.
+
+# Second pass: From the Library, editions and collections (December 2026)
+
+On the branch `claude/from-the-library`, which starts from the end of the
+pass above (`5ea74cab`). Nothing on it has been deployed. The design, type,
+colours and navigation are unchanged.
+
+## From the Library
+
+"Recently published" is gone from the homepage. In its place, after the close
+reading, are six books that change every other Monday: covers, titles,
+authors and a link to All books, and nothing else.
+
+**How it changes without a deployment.** `scripts/from-the-library.js` works
+out 520 fortnights ahead, from Monday 21 December 2026 to November 2046, and
+writes them to `assets/from-the-library.json` (38KB). Each page is printed
+with the current six and the dates they run. A browser that finds those dates
+have passed fetches the list and shows the right six. While the printed six
+are current, nothing is fetched. Days are counted in UTC, so all readers
+change over at the same moment. Without JavaScript, or if the list cannot be
+fetched, the six from the last deployment stay. After November 2046 the list
+begins again.
+
+**How the six are chosen.**
+
+- One book each from Shakespeare, Victorian, American Classics and Modern
+  Classics, and two from the smaller collections in turn. The covers follow
+  the collections, so every six has six colours, and at least five periods.
+- Each collection is a queue in a fixed, shuffled order. A book that is shown
+  goes to the back, so every book has its turn before any has a second, and
+  a famous one waits as long as an obscure one.
+- A book already on the homepage in that fortnight (on the seasonal shelf, in
+  the close reading or in a dated recommendation) is passed over and keeps
+  its place. No six has two books by one writer.
+- The first of the six also stands beside the Books menu. It is the one that
+  has led least often, and a book without a study guide goes before one with.
+- A new book joins the back of its queue on its publication date.
+
+**What is left out, 17 of 161,** and why:
+
+- the five Expanded Scholarly Editions, because the standard edition of the
+  same play is in;
+- four volumes that gather works with pages of their own: both *Henry IV*
+  plays in one, the three parts of *Henry VI* in one, *Lucrece* with *Venus
+  and Adonis*, and *Dickens at Christmas* (listed in `leaveOut`);
+- the eight books in the Study guides band directly below, which are always
+  on the homepage.
+
+Four volumes named for a festival appear only in their part of the year
+(`onlyBetween`).
+
+**Fairness, measured.** All 144 books are shown within 45 fortnights (by
+mid-September 2028). The shortest wait between a book's turns is ten
+fortnights.
+
+**To choose six by hand,** add to `overrides` under `fromTheLibrary` in
+`scripts/homepage.json`:
+
+```json
+{ "from": "2027-03-01", "to": "2027-03-14", "books": ["/books/dubliners/", "…five more"] }
+```
+
+Rebuild and deploy once. The six are shown between those dates, and the
+automatic selection resumes afterwards. A book that is not in the catalogue
+stops the build. `node scripts/from-the-library.js 2027` prints a year of
+selections.
+
+**One thing to know.** The list is worked out from the catalogue, the
+calendar and the study band. Changing any of them can change the current six
+when it is deployed. It does not change by itself within a fortnight.
+
+## Order of the homepage
+
+Seasonal or editorial feature, its shelf, this week's close reading, From the
+Library, Study guides, the catalogue, footer. The calendar has a feature for
+every day of the year, so the order is the same outside the festivals.
+
+## Menus
+
+The Books menu shows the first of the six, with its title and author and no
+date. Notes that only repeated the link were taken out (Hardbacks, Themes,
+Compare two books, Writers, Map of settings). Those that say what a kind of
+edition is were kept and shortened.
+
+## Purchase sections
+
+A book's page now groups its formats by the editions that exist: standard
+annotated, Study, Paired Study and Expanded Scholarly. Each has one sentence
+on what it holds and a row for each format. A page has one filled button, for
+the first format of the book it is about. The other purchase links are
+underlined.
+
+- No link, ISBN or date was removed or changed (222 pages, against the
+  baseline taken before the first pass).
+- The five plays with an Expanded Scholarly Edition and their scholarly pages
+  now list each other's formats. That adds 15 purchase links and 10 ISBNs,
+  all from `scripts/book-formats.json`.
+- On *Great Expectations*, the sentence about the Study Edition stands with
+  the Study Edition. On *Frankenstein*, a line repeating what the rows say is
+  no longer shown.
+
+**For editorial review.** The standard edition's text on *Henry IV, Part 2*
+reads as a list of the back matter, not as a description of the edition. It
+is unchanged.
+
+## Seasonal collections
+
+| Collection | What was wasted | What changed |
+| --- | --- | --- |
+| Christmas | One book alone with half the page empty | Its heading stands beside it |
+| Winter | Two books and an empty half-page | Leech's New Year dance from *The Chimes* beside them |
+| Valentine's Day | Rows of 5 + 1, 3 + 2 beside a short picture, 5 + 3 | Six beside the lace valentine, five across, 4 + 4 |
+| Spring | Four books in a column twice the height of their picture | Two to a row, level with the picture |
+| Summer | Nothing on a wide screen; uneven lists below | Lists end level; three and two on a tablet |
+| Fourth of July | Text filling half its width | The 1845 song sheet dedicated to Frederick Douglass beside his *Narrative* |
+| Autumn | A row of 5 + 1 | Quidor's *Headless Horseman* takes two of eight places |
+| Halloween | Rows of 5 + 2 and 5 + 1 | 4 + 3; six beside the 1831 frontispiece to *Frankenstein* |
+| Bonfire Night | One book beside a picture twice its height | A cover to match the picture |
+
+The layouts follow from the number of books (`bookGrid` in
+`scripts/rebuild-seasons.js`), so a shelf that gains a book is laid out
+again. Lists of close readings and study editions also end level. On phones
+they are ruled lists in place of stacked cards, pictures come after the books
+with their captions beside them, and the shelf headings stand closer.
+
+The four new pictures, with their holders, licences and sources, are in
+`ARTWORK.md`. Quidor and the song sheet are Smithsonian Open Access (CC0),
+the *Frankenstein* plate is Wellcome Collection (Public Domain Mark), and the
+*Chimes* page is from the same 1845 copy as the four already used. Leech's
+picture bears no signature that can be read on the scan, and is recorded as
+attributed.
+
+## What was tested in the second pass
+
+- **The rotation, on one build with no redeployment.** A browser's clock was
+  set to 123 dates between December 2026 and March 2047: every week to early
+  2029, each New Year's Eve and New Year's Day, and 29 February 2028. Every
+  eighth date was repeated in Auckland and Los Angeles time. 58 selections
+  were seen, with no fault, no book repeated from the seasonal shelf or the
+  close reading, and the Books menu matching each time. All 16 features came
+  up.
+- **Failures.** With the list blocked, and with JavaScript off, the printed
+  six stay.
+- **Publication facts.** The structured data on all 161 book pages is
+  identical to the live site's.
+- **Widths.** Homepage, menus and purchase sections were looked at at 375,
+  390, 430 and 1440, and the nine collections at 390, 768, 1024 and 1440.
+  Overflow was measured at 13 widths from 320 to 1920 on 19 pages: none.
+- **Accessibility.** axe-core on 16 pages at 390 and 1440, light and dark: no
+  violations.
+- **Site checks.** `check-site.js` passes and 223 of 223 tests pass, ten of
+  them new.
+- **Not tested:** real phones and tablets, Safari, Firefox and screen readers
+  by ear.

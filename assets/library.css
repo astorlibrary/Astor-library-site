@@ -7692,6 +7692,10 @@ main.al-hub-author .author-sources .source-list {
     padding: 52px 0;
   }
 
+  .al-section.al-season-intro {
+    padding-bottom: 0;
+  }
+
   .al-section-head {
     margin-bottom: 28px;
     column-gap: 10px;
