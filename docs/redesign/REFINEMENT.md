@@ -430,7 +430,10 @@ attributed.
 - **Publication facts.** The structured data on all 161 book pages is
   identical to the live site's.
 - **Widths.** Homepage, menus and purchase sections were looked at at 375,
-  390, 430 and 1440, and the nine collections at 390, 768, 1024 and 1440.
+  390, 430 and 1440. The nine collections were looked at at 1440, most of
+  them at 768 or 1024, and each at one phone width (Winter and Summer at 375,
+  Spring at 430, the others at 390). The other phone widths were measured,
+  not looked at.
   Overflow was measured at 13 widths from 320 to 1920 on 19 pages: none.
 - **Accessibility.** axe-core on 16 pages at 390 and 1440, light and dark: no
   violations.
