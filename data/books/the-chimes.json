@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "Four Quarters, about 30,000 words, named after the chimes a church clock rings at each quarter of the hour",
   "openingLine": "There are not many people—and as it is desirable that a story-teller and a story-reader should establish a mutual understanding as soon as possible, I beg it to be noticed that I confine this observation neither to young people nor to little people, but extend it to all conditions of people: little and big, young and old: yet growing up, or already growing down again—there are not, I say, many people who would care to sleep in a church.",
-  "summary": "Toby Veck, known as Trotty, is an old ticket-porter who waits for errands outside a London church. On the last day of the year he listens to gentlemen with statistics and opinions explain what is wrong with the poor, and by nightfall he has come to agree with them. The church bells then call him up the tower and show him what those opinions do to his daughter Meg over the years that follow. He wakes as the bells ring in the New Year, which is also her wedding day.",
+  "summary": "Toby Veck, known as Trotty, is an old ticket-porter who waits for errands outside a London church. On the last day of the year he listens to three gentlemen explain what is wrong with the poor, and by nightfall he has come to agree with them. That night the church bells call him up the tower and show him what may happen to his daughter Meg over the years that follow. He wakes as the bells ring in the New Year, which is also her wedding day.",
   "referenceStyle": "quarter, following the four divisions Dickens named after a clock’s quarter chimes",
   "sourceText": {
     "label": "Project Gutenberg text of The Chimes (eBook 653)",
@@ -62,7 +62,7 @@
         },
         {
           "ref": "Will Fern",
-          "summary": "A countryman explains, without raising his voice, why he wants the gentry to leave him alone, and Trotty carries his niece home."
+          "summary": "Will Fern explains why he wants the gentry to leave him alone, and Trotty carries his niece home."
         },
         {
           "ref": "The tower door",
@@ -124,7 +124,7 @@
       "id": "trotty",
       "name": "Toby Veck (Trotty)",
       "role": "Ticket-porter at the church door",
-      "summary": "An old porter, over sixty, who stands outside a London church waiting for errands and is called Trotty from his pace. He loves earning his money and wants to believe he is worth his salt, which is why the gentlemen’s talk hurts him: he takes it seriously. The book follows how he comes to think that people like him are born bad, and how hard it is for him to unlearn it.",
+      "summary": "An old porter, over sixty, who stands outside a London church waiting for errands and is called Trotty from his pace. He loves earning his money and wants to believe he is worth his salt, and so the gentlemen’s talk hurts him. He comes to think that people like him are born bad, and changes his mind only when he has seen in the vision how his own daughter might be driven to a crime.",
       "clue": "He eats tripe on a stranger’s doorstep, hears the bells tell him to keep a good heart, and spends the sixpence the Alderman paid him on tea and bacon for a guest.",
       "firstAppearance": "First Quarter",
       "relationships": [
@@ -182,7 +182,7 @@
       "id": "meg",
       "name": "Meg Veck",
       "role": "Trotty’s daughter, a needlewoman",
-      "summary": "Trotty’s only child, whose mother died when she was small. She brings her father his dinner, plans a New Year’s Day wedding with Richard, and is frightened out of it by one speech from Alderman Cute. In the vision she becomes the test case for the gentlemen’s theories, worked and starved over years until she carries her baby to the river.",
+      "summary": "Trotty’s only child, whose mother died when she was small. She brings her father his dinner, plans a New Year’s Day wedding with Richard, and is frightened out of it by one speech from Alderman Cute. In the vision she works at her needle for years, never earning enough to live on, until she carries her baby to the river.",
       "clue": "She makes her father guess what is in the basin, spreads a pocket-handkerchief for a tablecloth, and is told by an alderman that she is too handsome to come to any good.",
       "firstAppearance": "First Quarter",
       "relationships": [
@@ -319,7 +319,7 @@
       "id": "cute",
       "name": "Alderman Cute",
       "role": "Alderman and Justice of the Peace",
-      "summary": "A merry, knowing magistrate who is sure he understands the common people and means to Put Down whatever troubles him about them, from want and starvation to young mothers and suicide. When a rich banker shoots himself, he talks instead about nerves and the mysteries of the machine called Man.",
+      "summary": "A merry, knowing magistrate who is sure he understands the common people and means to Put Down whatever troubles him about them, from want and starvation to young mothers and suicide. When a rich banker shoots himself, he blames the nerves and the brain, and speaks of him with respect.",
       "clue": "He finishes Trotty’s tripe himself, tells Meg her sons will grow up bad, and chucks her under the chin.",
       "firstAppearance": "First Quarter",
       "relationships": [
@@ -352,7 +352,7 @@
       "id": "filer",
       "name": "Mr Filer",
       "role": "A political economist",
-      "summary": "A low-spirited gentleman who reduces everything to tables. He is so short-sighted that he has to put his face almost into Trotty’s tripe to see what it is, which is Dickens’s joke about how closely he looks at the poor. He calculates the waste on tripe until Trotty feels he has starved a garrison, and declares that the poor have no more right to marry than to be born.",
+      "summary": "A low-spirited gentleman who reduces everything to tables. He is so short-sighted that he has to put his face almost into Trotty’s tripe to see what it is, a joke about a man who looks at things so closely and understands them so little. He calculates the waste on tripe until Trotty feels he has starved a garrison, and declares that the poor have no more right to marry than to be born.",
       "clue": "He prods a piece of tripe with a pencil-case, divides the nation’s supply among its widows and orphans, and says four prison terms is over the average.",
       "firstAppearance": "First Quarter",
       "relationships": [
@@ -457,19 +457,19 @@
     {
       "id": "nature-nurture",
       "name": "Born bad",
-      "summary": "Trotty’s question at noon is whether the poor are born bad or have been made to feel that they are. The gentlemen answer it for him, a newspaper story seems to confirm the answer, and the vision exists to reverse it: Meg, the best person he knows, is driven towards the act he called unnatural that evening.",
+      "summary": "Trotty’s question at noon is whether the poor are born bad or have been made to feel that they are. The gentlemen tell him that they are born bad, and a newspaper story about a mother who has killed her child seems to prove it. In the vision Meg, the best person he knows, is about to do the same thing, and he understands how it could happen.",
       "development": "A doubt in the First Quarter, a conviction by the end of the Second, and a retraction at the river, where Trotty pleads that the crime has sprung from ‘Love perverted’."
     },
     {
       "id": "justice",
       "name": "Putting down",
-      "summary": "Alderman Cute’s favourite phrase treats punishment as social policy: whatever is inconvenient about poverty can be removed by a magistrate. Dickens tests it on Will Fern, jailed for sleeping in a shed and then for almost every attempt to live, and on the banker Deedles, who shoots himself and is mourned by Cute as the most respectable of men.",
-      "development": "Threatened in the First Quarter, rung by the bells, described from the receiving end in Fern’s speech at Bowley Hall, and exposed by the Deedles episode, which it never reaches."
+      "summary": "Alderman Cute’s favourite phrase supposes that a magistrate can remove whatever is inconvenient about poverty by punishing it. Dickens applies it to Will Fern, jailed for sleeping in a shed and then for almost every attempt to live, and on the banker Deedles, who shoots himself and is mourned by Cute as the most respectable of men.",
+      "development": "Threatened in the First Quarter, rung by the bells, described from the receiving end in Fern’s speech at Bowley Hall, and forgotten when the man who kills himself is rich."
     },
     {
       "id": "marriage",
       "name": "The right to marry",
-      "summary": "Richard and Meg want to marry because waiting will only make them old. Filer calls that ignorance of political economy and Cute calls it unbecoming, and in the vision their advice works: the engagement lingers and breaks, and the marriage that finally happens is a rescue attempt. The book ends with the wedding restored to New Year’s Day and a band in the room.",
+      "summary": "Richard and Meg want to marry because waiting will only make them old. Filer calls that ignorance of political economy and Cute calls it unbecoming, and in the vision their advice works: the engagement lingers and breaks, and the marriage that finally happens is a rescue attempt. When Trotty wakes the wedding is to take place on New Year’s Day after all.",
       "development": "Proposed at noon, talked out of existence by the gentlemen, shown failing across the vision, and reinstated in the last pages."
     },
     {
@@ -481,13 +481,13 @@
     {
       "id": "labour",
       "name": "The Dignity of Labour",
-      "summary": "Trotty loves to earn his money, and Fern says he never held his hand back from work however hard or poorly paid. Sir Joseph toasts the Dignity of Labour at a banquet his tenants are let into after eating their puddings in another hall. Meg and Lilian’s needlework shows what the phrase means in practice: long nights of work that earn only enough to go on working.",
+      "summary": "Trotty loves to earn his money, and Fern says he never held his hand back from work however hard or poorly paid. Sir Joseph toasts the Dignity of Labour at a banquet his tenants are let into after eating their puddings in another hall. Meg and Lilian’s needlework shows how such work is paid: they sew late into the night and earn barely enough to live on.",
       "development": "Praised as a principle in Sir Joseph’s library, toasted at Bowley Hall, and measured in the vision by what Meg can earn with a baby in her lap."
     },
     {
       "id": "respectability",
       "name": "Respectable men",
-      "summary": "The book saves the word for the rich. Deedles, who puts a pistol to his mouth in his own counting house, is ‘one of the most respectable men’ Cute ever knew, while the poor mother in Trotty’s newspaper is unnatural and cruel. At that point the narrator breaks in and asks Cute to weigh the two cases on his own scales.",
+      "summary": "The word ‘respectable’ is used of the rich. Deedles, who puts a pistol to his mouth in his own counting house, is ‘one of the most respectable men’ Cute ever knew, while the poor mother in Trotty’s newspaper is unnatural and cruel. At that point the narrator breaks in and asks Cute to weigh the two cases on his own scales.",
       "development": "Sir Joseph’s settled accounts set the standard in the Second Quarter; Deedles breaks it in the Third; Tugby, a ‘retail Friend and Father’, applies it to Meg in the Fourth."
     }
   ],
@@ -496,7 +496,7 @@
       "id": "irony",
       "name": "Mock praise",
       "definition": "Praising a character in terms that condemn him.",
-      "inThisBook": "Whenever Alderman Cute is at his worst, the narrator adds a line of applause in the voice of his admirers: famous man for the common people, always affable with the working classes, not a bit of pride. The praise comes straight after his cruellest remarks, so the reader does the judging."
+      "inThisBook": "Whenever Alderman Cute is at his worst, the narrator adds a line of applause in the voice of his admirers: famous man for the common people, always affable with the working classes, not a bit of pride. The praise comes straight after his cruellest remarks, and nobody could take it seriously."
     },
     {
       "id": "refrain",
@@ -508,13 +508,13 @@
       "id": "personification",
       "name": "Personification",
       "definition": "Objects and abstractions given bodies, voices and feelings.",
-      "inThisBook": "The bells were baptised by bishops and had godfathers; the old year lies down to die like a labourer who has done his work; the New Year is an infant heir. Dickens gives the calendar a class structure, and the Goblin of the Great Bell, speaking for Time, grows out of the same habit."
+      "inThisBook": "The bells were baptised by bishops and had godfathers; the old year lies down to die like a labourer who has done his work; the New Year is an infant heir. The Goblin of the Great Bell, who speaks for Time, is the fullest example."
     },
     {
       "id": "dialect",
       "name": "Dialect",
       "definition": "Spelling and grammar used to mark where a speaker comes from.",
-      "inThisBook": "Trotty says ‘obserwation’ and ‘creetur’, and Will Fern speaks a country English (‘I has a nat’ral angry word with that man’) that the gentlemen would hear as ignorance. Dickens gives Fern the most coherent argument in the book in that dialect, while Sir Joseph flounders for words in his own library."
+      "inThisBook": "Trotty says ‘obserwation’ and ‘creetur’, and Will Fern speaks a country English (‘I has a nat’ral angry word with that man’) that the gentlemen would hear as ignorance. Fern puts his case more clearly than any of them, and Sir Joseph, in his own library, cannot find the word he wants."
     },
     {
       "id": "direct-address",
@@ -536,7 +536,7 @@
       "reference": "First Quarter",
       "stage": "first-quarter",
       "context": "The narrator explains why Trotty feels a kinship with the bells.",
-      "analysis": "Every clause describes Trotty’s working day as well as the bells’: out in the weather, looking at other people’s fires through their windows. Dickens builds the likeness before any goblin appears, so that when the bells start to speak the reader already suspects they are speaking with Trotty’s voice.",
+      "analysis": "Everything said here about the bells is true of Trotty’s working day as well. He too is out in all weathers, looking at other people’s fires through their windows. Because he feels this likeness he already half believes that the bells speak to him, long before any goblin appears.",
       "themes": [
         "class"
       ],
@@ -559,7 +559,7 @@
       "reference": "First Quarter",
       "stage": "first-quarter",
       "context": "Trotty talking to himself outside the church before Meg arrives.",
-      "analysis": "He says ‘we’ throughout, so the doubt is about a class and not about himself. His phrases, ‘complained of and guarded against’ and ‘we fill the papers’, are the language in which the poor are written about, and the book’s argument starts here: Trotty has learnt his opinion of himself from newspapers.",
+      "analysis": "He says ‘we’ throughout, so the doubt is about a class and not about himself. His phrases, ‘complained of and guarded against’ and ‘we fill the papers’, come from what is written about the poor. Trotty is fond of reading the newspapers, and has learnt from them what to think of himself.",
       "themes": [
         "nature-nurture",
         "class"
@@ -606,7 +606,7 @@
       "reference": "First Quarter",
       "stage": "first-quarter",
       "context": "Filer’s reply when Richard says he and Meg will be married on New Year’s Day.",
-      "analysis": "The sentence moves from marrying to being born as if the second followed obviously from the first, and Filer adds: ‘We reduced it to a mathematical certainty long ago!’ He has just divided the nation’s tripe by its widows and orphans to reach a pennyweight each. Dickens lets the argument run in its own terms until the terms condemn it: a couple are told their existence was an error in the sums.",
+      "analysis": "The sentence moves from marrying to being born as if the second followed obviously from the first, and Filer adds: ‘We reduced it to a mathematical certainty long ago!’ He has just divided the nation’s tripe by its widows and orphans to reach a pennyweight each. Dickens does not need to argue with him. A man who can say this to two young people on the day before their wedding has shown what his figures leave out.",
       "themes": [
         "marriage",
         "nature-nurture"
@@ -631,7 +631,7 @@
       "reference": "First Quarter",
       "stage": "first-quarter",
       "context": "The narrator’s comment after Cute boasts that it is easy to deal with ‘this sort of people’ if you understand them.",
-      "analysis": "These lines have no main verb and no named speaker, and they sound like Cute’s reputation talking. Dickens repeats the trick each time the Alderman is at his worst, with ‘Always affable with the working classes’ and ‘O, he knew how to banter the common people’, until the praise has become an accusation the narrator never has to make outright.",
+      "analysis": "These lines have no main verb and no named speaker, and they sound like Cute’s reputation talking. Dickens repeats the trick each time the Alderman is at his worst, with ‘Always affable with the working classes’ and ‘O, he knew how to banter the common people’, and by then it is plain that the narrator means the opposite.",
       "themes": [
         "justice",
         "class"
@@ -655,7 +655,7 @@
       "reference": "First Quarter",
       "stage": "first-quarter",
       "context": "The end of Cute’s advice to Meg on the day she has agreed to marry.",
-      "analysis": "Four adverbs pile moral charges on an act of despair, and ‘fraudulently’ is the oddest of them, as if a starving woman who tried to drown herself were cheating someone. Cute says all this to a girl planning her wedding, cheerfully and in public. The Fourth Quarter sends Meg to the river his speech describes.",
+      "analysis": "Attempted suicide was a crime, and Cute, as a magistrate, could send people to prison for it. ‘Fraudulently’ is the oddest of his four adverbs. He seems to think that a starving woman who tried to drown herself would be cheating someone. Cute says all this to a girl planning her wedding, cheerfully and in public. The Fourth Quarter sends Meg to the river his speech describes.",
       "themes": [
         "justice",
         "nature-nurture"
@@ -705,7 +705,7 @@
       "reference": "Second Quarter",
       "stage": "second-quarter",
       "context": "Sir Joseph explains his system to Trotty in the library of his town house.",
-      "analysis": "Paternalism is stated here with no disguise at all. The clauses move from thinking to knowing to being a parent, and ‘perpetual’ means that Trotty is never to grow up. A few sentences later Sir Joseph names the one lesson the poor require as ‘entire Dependence on myself’, and Trotty, listening, begins to feel more comfortable.",
+      "analysis": "Sir Joseph believes that he is being kind. He will do Trotty’s thinking for him, and ‘perpetual’ means that Trotty is never to grow up. A few sentences later Sir Joseph names the one lesson the poor require as ‘entire Dependence on myself’, and Trotty, listening, begins to feel more comfortable.",
       "themes": [
         "class",
         "labour"
@@ -754,7 +754,7 @@
       "reference": "Second Quarter",
       "stage": "second-quarter",
       "context": "Alone by the fire, Trotty reads in his newspaper of a woman who killed herself and her young child.",
-      "analysis": "Almost every phrase is borrowed. ‘Born bad’ is his own doubt from the morning, ‘no business on the earth’ is what the gentlemen have said all day, and ‘too full of proof’ accepts Filer’s method. An hour after sheltering Fern and Lilian, Trotty still judges the woman in the paper by other men’s rules, and the bells answer him immediately.",
+      "analysis": "Almost every phrase is one that he has heard from somebody else. ‘Born bad’ is his own doubt from the morning, ‘no business on the earth’ is what the gentlemen have said all day, and ‘too full of proof’ accepts Filer’s method. An hour after sheltering Fern and Lilian, Trotty still judges the woman in the paper by other men’s rules, and the bells answer him immediately.",
       "themes": [
         "nature-nurture"
       ],
@@ -801,7 +801,7 @@
       "reference": "Third Quarter",
       "stage": "third-quarter",
       "context": "Trotty hears Meg’s voice in a dirge and thinks she is dead. The Bell tells him she is alive.",
-      "analysis": "Trotty hears a promise that Meg will prove the gentlemen right. The vision shows the opposite, how a good woman is pressed towards a bad act, so the sentence is ironic in a way only the ending can confirm. ‘From the creature dearest to your heart’ comes back in the Fourth Quarter as the bells drive him after her, and at the river he answers it: ‘I have learnt it’.",
+      "analysis": "Trotty hears a promise that Meg will prove the gentlemen right. The vision shows the opposite, how a good woman is pressed towards a bad act, and so the Goblin’s words turn out to be ironic. ‘From the creature dearest to your heart’ comes back in the Fourth Quarter as the bells drive him after her, and at the river he answers it: ‘I have learnt it’.",
       "themes": [
         "nature-nurture"
       ],
@@ -899,7 +899,7 @@
       "reference": "Fourth Quarter",
       "stage": "fourth-quarter",
       "context": "Tugby, standing in his shop doorway, refuses to let Meg and her baby back in.",
-      "analysis": "Sir Joseph’s title travels down the social scale to a small shopkeeper who was once his porter. ‘Retail’ is a shop word, and the joke has a serious point: the habit of mind needs no fortune, only a doorway to stand in. Tugby even echoes Sir Joseph’s rule about carrying nothing into the New Year, and Meg goes from his door towards the river.",
+      "analysis": "Sir Joseph’s title travels down the social scale to a small shopkeeper who was once his porter. ‘Retail’ means that he does on a small scale, over a shop counter, what Sir Joseph does on a large one. Tugby even echoes Sir Joseph’s rule about carrying nothing into the New Year, and Meg goes from his door towards the river.",
       "themes": [
         "respectability",
         "time"
@@ -946,7 +946,7 @@
       "reference": "Fourth Quarter",
       "stage": "fourth-quarter",
       "context": "The last paragraph, just after the narrator asks whether Trotty dreamed.",
-      "analysis": "Having left open whether the vision was a dream, the narrator insists that what it was drawn from is real. The request is modest and practical, and the parenthesis says no reader’s position is too grand or too small to count. The book began by asking for an understanding between story-teller and story-reader, and it ends by giving the reader a job.",
+      "analysis": "Having left open whether the vision was a dream, the narrator insists that what it was drawn from is real. The request is modest and practical, and the words between the dashes say that nobody is too important or too humble to do something. In the first sentence of the book he had asked for an understanding between story-teller and story-reader, and here he comes back to it.",
       "themes": [
         "class",
         "time"

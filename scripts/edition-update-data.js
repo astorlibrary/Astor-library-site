@@ -103,19 +103,19 @@ const editionUpdateBooks = [
       { label: 'Added documents', text: 'Brontë’s Preface to the second edition and Note to the third are included.' }
     ],
     overview: [
-      'Jane begins as an orphan dependent on the Reed family at Gateshead. Punished for resisting her bullying cousin and treated as an unwelcome burden, she is sent to Lowood School, where deprivation, disease and harsh discipline shape the principles that govern her adult life.',
-      'As a governess at Thornfield Hall, Jane meets Edward Fairfax Rochester. Their attachment offers a home and equality she has never possessed, but a concealed truth about Rochester’s existing marriage makes their wedding impossible. Jane leaves Thornfield with almost nothing, because staying would mean living with Rochester as his mistress.',
-      'Her later life with the Rivers family, an unexpected inheritance and St John Rivers’s proposal present different forms of dependence. Again and again Jane has to decide how much of herself to give up for love, duty, respectability or safety.',
-      'The supporting material follows the Gothic inheritance of Thornfield, Victorian class and the governess, marriage and property law, madness and confinement, Jamaica and empire, religion, gender and the novel’s direct address to its reader.'
+      'Jane is an orphan in the house of her aunt, Mrs Reed, who dislikes her and lets her cousins bully her. After she has hit back at John Reed and been locked in the room where her uncle died, she is sent to Lowood School. There the girls are cold and underfed, and many of them die in an outbreak of typhus. Jane makes two friends, Helen Burns and Miss Temple, and stays for eight years.',
+      'At Thornfield Hall Jane teaches Adèle, the ward of Edward Fairfax Rochester. She falls in love with him and he asks her to marry him. The wedding is stopped in the church by the news that he already has a wife, Bertha Mason, who is kept on the third storey of the house. Rochester begs Jane to live with him abroad. She refuses, and leaves Thornfield alone with almost no money.',
+      'She is taken in by St John Rivers and his sisters, who turn out to be her cousins, and she shares with them a fortune left to her by an uncle. St John asks her to marry him and work with him as a missionary in India, although he does not love her. She is on the point of agreeing when she hears Rochester’s voice calling her, and goes to find him.',
+      'The supporting material covers the Gothic novel, class and the position of the governess, marriage and property law, madness and confinement, Jamaica and the empire, religion, gender, and Jane’s way of addressing the reader.'
     ],
     editorial: [
-      'Brontë’s chapter divisions, paragraphing, spelling and punctuation are kept. The historical notes come in boxes after each chapter, so Jane’s narration runs on without footnotes.',
+      'Brontë’s chapter divisions, paragraphing, spelling and punctuation are kept. The historical notes come in boxes after each chapter, and there are no footnotes on the pages of the novel.',
       'The edition also covers the Bell pseudonyms, the novel’s sources, the main critical readings, its reception, and the later lives of Jane, Rochester, Bertha Mason, St John Rivers and Helen Burns in other books.'
     ],
     topics: [
-      { title: 'Independence and equality', body: 'Jane refuses relationships that require her to become dependent, concealed or spiritually subordinate.' },
-      { title: 'Gothic and domestic space', body: 'Gateshead, Lowood, Thornfield and Moor House each make questions of belonging and authority material.' },
-      { title: 'Voice and judgement', body: 'The adult narrator shapes childhood memory and repeatedly addresses the reader while insisting on Jane’s right to interpret her own life.' }
+      { title: 'Independence and equality', body: 'Jane refuses to be Rochester’s mistress, and refuses to be St John’s wife without being loved. She marries when she has money of her own.' },
+      { title: 'Gothic and domestic space', body: 'At Gateshead Jane is an unwanted relation, at Lowood a charity pupil, and at Thornfield a paid employee. Moor House is the first place where she has a family.' },
+      { title: 'Voice and judgement', body: 'Jane tells the story ten years after her marriage. She often speaks to the reader directly, and comments on what she thought and did as a child.' }
     ]
   }),
   inCollection('victorian', {
@@ -139,9 +139,9 @@ const editionUpdateBooks = [
       { label: 'Pepper’s Ghost', text: 'In 1862 John Henry Pepper used a scene from the story for the illusion that took his name.' }
     ],
     overview: [
-      'Redlaw, a solitary chemistry teacher, is haunted by memories of neglect, lost love and his sister’s death. On Christmas Eve a phantom in his own likeness offers what he believes he wants: the power to forget every sorrow, wrong and trouble he has known.',
-      'The bargain carries a second gift. The same loss of memory passes to those Redlaw meets. Pain disappears, but gratitude, tenderness and fellow-feeling disappear with it. Dickens makes suffering neither desirable nor easily redeeming; its moral value lies in what people learn to recognise in one another.',
-      'Milly Swidger provides the counterexample. Her grief has made her kinder. A neglected child remains immune because he possesses no loving memories to lose, making absence itself a terrible form of protection.',
+      'Redlaw, who teaches chemistry in an old London college, is haunted by memories of a neglected childhood, a lost love and his sister’s death. On Christmas Eve a phantom in his own likeness offers to let him forget every sorrow, wrong and trouble he has known, and he agrees.',
+      'The phantom then tells him that he will pass the gift to everyone he meets. As people lose their painful memories they also become ungrateful and unkind. A happy family begins to quarrel, and an old man turns away from his dying son.',
+      'Milly Swidger, the keeper’s wife, is not affected. She has lost a child, and says that remembering it makes her kinder to others. A street child whom she has taken in is not affected either, because he has never been treated kindly and has nothing to forget.',
       'The concluding stage-history essay follows Dickens’s permission for Pepper to use a scene from the book in the optical illusion later called Pepper’s Ghost. Pepper recorded that the scene ran for fifteen months.'
     ],
     editorial: [
@@ -149,9 +149,9 @@ const editionUpdateBooks = [
       'The material after each chapter explains Victorian chemistry, poverty, ragged schools and Christmas customs, and the story’s structure, characters, criticism and reception.'
     ],
     topics: [
-      { title: 'Memory and sympathy', body: 'The bargain is an experiment: what happens to a man’s feelings when his painful memories are taken away?' },
-      { title: 'Knowledge and experiment', body: 'Redlaw is a chemist, and the phantom’s gift works like an experiment that gets out of the laboratory.' },
-      { title: 'Stage afterlife', body: 'Pepper’s Ghost joins literary history to Victorian science, theatre and optical entertainment.' }
+      { title: 'Memory and sympathy', body: 'Milly tells Redlaw that it is good to remember a wrong, because then we can forgive it. The story bears her out.' },
+      { title: 'Knowledge and experiment', body: 'Redlaw is a chemist, and thinks of the gift first as an antidote and then as an infection. In the end he reasons his way out of it by means of what he knows about matter.' },
+      { title: 'Stage afterlife', body: 'In 1862 John Henry Pepper showed a scene from the story at the Royal Polytechnic Institution, using a sheet of glass and a hidden actor to make a ghost appear on the stage.' }
     ]
   }),
   inCollection('modern', {

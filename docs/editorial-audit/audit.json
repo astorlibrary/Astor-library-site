@@ -34,9 +34,26 @@
   "status": "reviewed",
   "uncertain": []
  },
+ "cricket-on-the-hearth": {
+  "changes": "Record corrected; book page consolidated by removing three sections that repeated the introduction.",
+  "issues": [
+   "Close reading said that seventeen stage versions were running in London by the end of January 1846. The source consulted says that seventeen productions opened during the Christmas season of 1845."
+  ],
+  "pages": [
+   "data/books/cricket-on-the-hearth.json",
+   "books/cricket-on-the-hearth",
+   "passage-room (close reading)"
+  ],
+  "sources": [
+   "Text of the story",
+   "https://en.wikipedia.org/wiki/The_Cricket_on_the_Hearth"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "depth-pass-shakespeare": {
   "changes": [
-   "Second pass over about 580 quotation notes. The first pass had removed unsupported claims but left many notes too short. Accurate observations about wording, grammar and staging from the original notes were restored in plainer prose."
+   "Second pass over 590 quotation notes. The first pass had removed unsupported claims but left many notes too short. Accurate observations about wording, grammar and staging from the original notes were restored in plainer prose."
   ],
   "issues": [
    "1 Henry IV: the note on 'The better part of valour is discretion' said that Falstaff reverses an existing proverb; the modern proverb comes from this line.",
@@ -70,6 +87,31 @@
   "status": "reviewed",
   "uncertain": [
    "Capell's edition of 1760 is cited from general reference knowledge."
+  ]
+ },
+ "great-expectations": {
+  "changes": "Record rewritten (summaries, characters, themes, techniques, timeline and all quotation notes). Book page and close reading rewritten in plain house style; repeated introductions and tagline headings removed.",
+  "issues": [
+   "Note counted nine imperatives in Miss Havisham's 'love her' speech; there are eight.",
+   "Page said the three volumes came out 'after serial publication': the first edition was issued in July 1861, before the last serial number of 3 August.",
+   "Bulwer-Lytton was said to have read the ending in manuscript; he read it in proof.",
+   "Home was called 'perfectly happy' before Pip's visit to Satis House; Chapter 14 says it 'had never been a very pleasant place'.",
+   "'Three streets away' was wrong for a scene at Satis House.",
+   "Character note on Estella called her mother 'a murderess'; Molly was tried and acquitted."
+  ],
+  "pages": [
+   "data/books/great-expectations.json",
+   "books/great-expectations",
+   "passage-room/great-expectations-marsh-country"
+  ],
+  "sources": [
+   "Text of the novel (Standard Ebooks)",
+   "https://en.wikipedia.org/wiki/Great_Expectations"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Sources disagree on whether the altered last sentence first appeared in 1862 or 1868; the page says 'a later edition'.",
+   "Restoration House as the model for Satis House, and Buss's Pickwick plates, are from general knowledge and were not looked up."
   ]
  },
  "henry-iv-parts-1-and-2": {
@@ -177,6 +219,23 @@
    "Wotton's letter on the Globe fire was not re-checked at source."
   ]
  },
+ "jane-eyre": {
+  "changes": "Record rewritten; page copy corrected in edition-section-overrides.json; close reading rewritten.",
+  "issues": [
+   "Page said that Jane corresponded 'about a position teaching a child under fourteen'. Fourteen is the limit in her own advertisement; Mrs Fairfax offers one pupil under ten."
+  ],
+  "pages": [
+   "data/books/jane-eyre.json",
+   "books/jane-eyre (generator data)",
+   "passage-room/jane-eyre-i-am-no-bird"
+  ],
+  "sources": [
+   "Text of the novel, with the prefaces of 1847 and 1848",
+   "https://www.gutenberg.org/ebooks/1700 (Gaskell, for 'as plain and as small as myself')"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "locrine": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -213,6 +272,27 @@
    "Stage-history details were not checked against an archive record."
   ]
  },
+ "pride-and-prejudice": {
+  "changes": "Record rewritten; second timeline that repeated the publication history removed from the page; close reading rewritten.",
+  "issues": [
+   "Note on 'In what an amiable light does this place him!' read 'this place' as a pun on the house. 'Place' is the verb. Context line also corrected: Elizabeth is hearing about Darcy as a landlord, not as a brother.",
+   "Wickham was said to tell his story 'within an hour' of meeting Elizabeth; it is at their second meeting.",
+   "'Without telling anyone' (Darcy's payment): the Gardiners know."
+  ],
+  "pages": [
+   "data/books/pride-and-prejudice.json",
+   "books/pride-and-prejudice",
+   "passage-room/pride-prejudice-self-knowledge"
+  ],
+  "sources": [
+   "Text of the novel",
+   "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "AQA listing is dated 'checked July 2026' on the page and has not been rechecked: FOR THE PUBLISHER."
+  ]
+ },
  "scholarly-editions": {
   "changes": [
    "Five expanded scholarly edition pages: story sections rewritten to say what happens; tagline headings made plain; abstract sentences removed; textual history of quartos and Folio kept and tightened.",
@@ -238,6 +318,25 @@
   "uncertain": [
    "Contents of each edition were not checked against the printed books, which are not in the repository."
   ]
+ },
+ "sense-and-sensibility": {
+  "changes": "Record rewritten; page and close reading rewritten.",
+  "issues": [
+   "Willoughby's visit to Cleveland was placed at midnight in two notes; the clock strikes eight as he arrives.",
+   "Norland was said to be entailed; it is tied up by an uncle's will.",
+   "Lucy was said to end 'richer than anybody'; nothing in the novel says so."
+  ],
+  "pages": [
+   "data/books/sense-and-sensibility.json",
+   "books/sense-and-sensibility",
+   "passage-room/sense-and-sensibility-annuity"
+  ],
+  "sources": [
+   "Text of the novel",
+   "https://en.wikipedia.org/wiki/Sense_and_Sensibility"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
  },
  "shakespeare-catalogue": {
   "changes": [
@@ -287,6 +386,63 @@
   "sources": [],
   "status": "corrected",
   "uncertain": []
+ },
+ "tess-of-the-durbervilles": {
+  "changes": "Record rewritten; page and close reading rewritten.",
+  "issues": [
+   "Outline of the seven phases put The Chase in the second phase (it closes the first) and Angel's rejection in the fourth (it opens the fifth).",
+   "Close reading said that Hardy later explained the 'President of the Immortals' as figurative in a preface. In the preface of July 1892 he defends it by quoting King Lear.",
+   "Close reading said that Tess is last seen asleep; her last words are 'I am ready'.",
+   "Close reading attributed the quarrel with critics to the note of November 1891; it is in the preface of 1892."
+  ],
+  "pages": [
+   "data/books/tess-of-the-durbervilles.json",
+   "books/tess-of-the-durbervilles",
+   "passage-room/tess-president-of-the-immortals"
+  ],
+  "sources": [
+   "Text of the novel",
+   "https://www.gutenberg.org/ebooks/110 (prefaces of 1891 and 1892)",
+   "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Names of the two sketches published separately in 1891 are from general knowledge."
+  ]
+ },
+ "the-chimes": {
+  "changes": "Light corrections to the record; book page copy corrected in the generator data.",
+  "issues": [
+   "Deck said that Trotty reads that the poor have no right to a New Year; he wonders about it himself after reading the paper."
+  ],
+  "pages": [
+   "data/books/the-chimes.json",
+   "books/the-chimes"
+  ],
+  "sources": [
+   "Text of the story (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-haunted-man-and-the-ghosts-bargain": {
+  "changes": "Record, page and close reading corrected.",
+  "issues": [
+   "Close reading and record called the sitter in the portrait the founder of the college. Philip corrects himself on this point: he was 'one of the learned gentlemen that helped endow us in Queen Elizabeth’s time'.",
+   "Statement in the close reading that the motto was quoted on memorials and in sermons removed: no source found."
+  ],
+  "pages": [
+   "data/books/the-haunted-man-and-the-ghosts-bargain.json",
+   "books/the-haunted-man-and-the-ghosts-bargain",
+   "passage-room/haunted-man-memory-green"
+  ],
+  "sources": [
+   "Text of the story"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Typhus in 1847 and the return of cholera (note 9) are from general knowledge."
+  ]
  },
  "the-london-prodigal": {
   "changes": "All copy rewritten in the source data.",
@@ -1224,5 +1380,26 @@
   ],
   "status": "reviewed",
   "uncertain": []
+ },
+ "wuthering-heights": {
+  "changes": "Record rewritten; book page and close reading rewritten; aphoristic and abstract copy removed.",
+  "issues": [
+   "Character note said that Nelly does not tell Catherine that Heathcliff is 'listening'; what Nelly conceals is that he had been there and has left.",
+   "The ghost says twenty years; by the novel's own dates Catherine has been dead about seventeen. The note now says so.",
+   "Invented detail that Heathcliff left 'four seconds' too soon removed."
+  ],
+  "pages": [
+   "data/books/wuthering-heights.json",
+   "books/wuthering-heights",
+   "passage-room/wuthering-heights-i-am-heathcliff"
+  ],
+  "sources": [
+   "Text of the novel (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The size of the first edition is not known; the page repeats an auction catalogue's estimate and says that it is one.",
+   "Details of the 1920 to 2022 adaptations checked for plausibility only."
+  ]
  }
 }

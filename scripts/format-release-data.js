@@ -842,7 +842,7 @@ const remainingBooks = [
     image: 'The Chimes Main Cover.png',
     purchaseUrl: 'https://astorlibrary.com/go/the-chimes',
     label: 'Christmas book · 1844',
-    deck: 'Trotty Veck, a London ticket-porter, reads in the newspaper that the poor have no right to a New Year, and half believes it. On New Year’s Eve the goblins of the church bells show him what will happen to his daughter and her friends. Dickens wrote it in Genoa in 1844, the year after A Christmas Carol.',
+    deck: 'Trotty Veck, a London ticket-porter, has heard so much about the faults of the poor that he wonders whether they have any right to a New Year. On New Year’s Eve the goblins of the church bells show him what may happen to his daughter and her friends. Dickens wrote the story in Genoa in 1844, the year after A Christmas Carol.',
     editionIncludes: [
       'Original explanatory notes throughout',
       'Chapter summaries and historical context',
@@ -856,9 +856,9 @@ const remainingBooks = [
       { label: 'Complete text', text: 'Spelling, punctuation, capitalisation and dialect forms are preserved.' }
     ],
     overview: [
-      'Toby “Trotty” Veck is an elderly ticket-porter who waits for work outside a London church. Poor but good-natured, he begins to accept the claim that people like him are born bad.',
-      'Mr Filer uses statistics against the poor, Alderman Cute proposes punishment as social policy and Sir Joseph Bowley presents dependence on wealthy patrons as benevolence. By nightfall, Trotty has lost faith in himself and his class.',
-      'The bells call him into the church tower and show a possible future in which those arguments govern ordinary lives. Meg, Richard, Lilian and Will Fern bear the consequences.',
+      'Toby ‘Trotty’ Veck is an elderly ticket-porter who waits for work outside a London church. He is poor and good-natured, and reads the newspapers when he can get them. He has begun to believe what they say about people like him, that they are born bad.',
+      'On the last day of the year he meets Mr Filer, who proves with figures that he has no right to his dinner; Alderman Cute, who means to put down poverty by sending people to prison; and Sir Joseph Bowley, who calls himself the poor man’s friend and expects to be obeyed. By nightfall Trotty agrees with them.',
+      'The bells call him into the tower, and there he sees the years to come. His daughter Meg wears herself out with sewing, her sweetheart Richard drinks, Will Fern goes in and out of prison, and the child Lilian is ruined. When Meg goes to the river with her baby Trotty understands that she has not been born bad.',
       'First published on 16 December 1844, The Chimes was Dickens’s second Christmas book. Its four divisions (First Quarter through Fourth Quarter) are Dickens’s own.'
     ],
     editorial: [
@@ -866,9 +866,9 @@ const remainingBooks = [
       'Longer sections follow the writing of the story in Genoa, its four-part structure, its characters and language, its reception and stage adaptations, and the political arguments of the 1840s.'
     ],
     topics: [
-      { title: 'Who defines poverty?', body: 'Statistics, law and paternal benevolence all claim authority over lives they do not adequately understand.' },
-      { title: 'A possible future', body: 'The supernatural vision tests the social consequences of ideas Trotty has been taught to accept.' },
-      { title: 'The quarters', body: 'The book is divided into four ‘quarters’, like the striking of a clock, and the chimes speak in it.' }
+      { title: 'Talking about the poor', body: 'Filer has his figures, Cute his prisons and Sir Joseph his charity. None of them asks Trotty, Meg or Will Fern anything. Fern gets his chance to answer them in the Third Quarter.' },
+      { title: 'The vision', body: 'What Trotty sees in the tower has not happened yet. In it Meg and Richard have taken the gentlemen’s advice and put off their marriage.' },
+      { title: 'The quarters', body: 'A church clock chimes at each quarter of the hour, and Dickens calls his four chapters Quarters. The story ends as the bells ring in the New Year.' }
     ]
   }),
   inCollection('american', {

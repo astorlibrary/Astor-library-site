@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "About 33,000 words in three chapters: The Gift Bestowed, The Gift Diffused and The Gift Reversed",
   "openingLine": "Everybody said so.",
-  "summary": "Redlaw, a famous chemist who lives alone in an old London college, is haunted by the memory of a neglected childhood, a friend who took the woman he loved, and a sister who died. On Christmas Eve a phantom with his own face offers to cancel his memory of sorrow, wrong and trouble, and he accepts. The gift spreads to everyone he meets. Tenderness, gratitude and forgiveness go with the painful memories: a loving family turns sour, an old man disowns his dying son, a grateful student insults his nurse. Only two people are proof against it: a starving boy who has never had a kind memory to lose, and Milly Swidger, the keeper’s wife, whose own grief has made her kind.",
+  "summary": "Redlaw, a famous chemist, lives alone in an old London college and cannot forget his unhappy childhood, the friend who took the woman he loved, or the sister who died. On Christmas Eve a phantom with his own face offers to take away his memory of sorrow, wrong and trouble, and he accepts. He then finds that he passes the gift on to everyone he meets, and that kindness, gratitude and forgiveness disappear with the painful memories. Only two people are unaffected: a starving street child, who has no kind memories to lose, and Milly Swidger, the wife of the college keeper.",
   "referenceStyle": "chapter, as Dickens numbered the book’s three chapters",
   "sourceText": {
     "label": "Project Gutenberg text of The Haunted Man and the Ghost’s Bargain (eBook 644)",
@@ -26,7 +26,7 @@
       "id": "the-gift-bestowed",
       "label": "Chapter I",
       "title": "The Gift Bestowed",
-      "summary": "Redlaw sits alone at twilight in his room, part library and part laboratory, in an old college squeezed among the streets of London. William Swidger, the keeper, brings his dinner; William’s wife Milly decorates the room with holly; William’s father Philip, who is eighty-seven, remembers Christmases back to his childhood and repeats the prayer under the founder’s portrait, Lord, keep my memory green. Milly mentions a sick, poor student in Jerusalem Buildings who will not let Redlaw help him. When they have gone a phantom in Redlaw’s likeness recites his history and offers to cancel his memory of sorrow, wrong and trouble. He accepts, and is told that he will destroy the same memory in everyone he approaches. A ragged boy Milly has taken in runs into the room, and Redlaw finds he feels nothing for him.",
+      "summary": "Redlaw sits alone at twilight in his room, part library and part laboratory, in an old college squeezed among the streets of London. William Swidger, the keeper, brings his dinner; William’s wife Milly decorates the room with holly; William’s father Philip, who is eighty-seven, remembers Christmases back to his childhood and repeats the prayer under a benefactor’s portrait, Lord, keep my memory green. Milly mentions a sick, poor student in Jerusalem Buildings who will not let Redlaw help him. When they have gone a phantom in Redlaw’s likeness recites his history and offers to cancel his memory of sorrow, wrong and trouble. He accepts, and is told that he will destroy the same memory in everyone he approaches. A ragged boy Milly has taken in runs into the room, and Redlaw finds he feels nothing for him.",
       "scenes": [
         {
           "ref": "Chapter I",
@@ -36,7 +36,7 @@
         {
           "ref": "Chapter I",
           "title": "The Swidgers",
-          "summary": "William’s praise of Mrs William, Philip’s holly and his memory of the founder’s portrait, and Milly’s account of the student who is ill."
+          "summary": "William’s praise of Mrs William, Philip’s holly and his memory of the portrait in the old dinner hall, and Milly’s account of the student who is ill."
         },
         {
           "ref": "Chapter I",
@@ -102,7 +102,7 @@
         {
           "ref": "Chapter III",
           "title": "The old hall",
-          "summary": "Milly speaks of her child, Redlaw’s memory returns, and the Swidgers dine by firelight beneath the founder’s portrait."
+          "summary": "Milly speaks of her child, Redlaw’s memory returns, and the Swidgers dine by firelight beneath the old portrait."
         }
       ]
     }
@@ -112,7 +112,7 @@
       "id": "redlaw",
       "name": "Redlaw",
       "role": "A learned chemist and lecturer at an old London college",
-      "summary": "Famous for his chemistry and loved by his students, he lives alone with the memory of a neglected childhood, a friend who took the woman he loved, and a sister who died. The bargain leaves his learning intact and takes everything that made it humane. He grows cold, then frightened of himself, and spends the rest of the night trying to reverse what he chose. By the end the learned man walks beside the keeper’s wife as though their positions were reversed and she were the teacher.",
+      "summary": "Famous for his chemistry and loved by his students, he lives alone with the memory of a neglected childhood, a friend who took the woman he loved, and a sister who died. The bargain leaves his learning intact and takes everything that made it humane. He grows cold, then frightened of himself, and spends the rest of the night trying to reverse what he chose. At the end he follows Milly’s advice, as though she were the teacher and he the student.",
       "clue": "He keeps every fact he has learnt, forgets why the sight of a starving child should hurt, and hides in a small back room to avoid a kind woman.",
       "firstAppearance": "Chapter I",
       "relationships": [
@@ -282,7 +282,7 @@
       "id": "philip",
       "name": "Philip Swidger",
       "role": "William’s father, custodian of the college for more than fifty years",
-      "summary": "He tells everyone that he is eighty-seven and remembers every Christmas since he was a small boy, including the one when his mother died. He knows the founder’s prayer by heart. At his eldest son’s deathbed he loses his memories and his love together, disowns George and nibbles at a sprig of holly, and he gets both back when Milly comes home.",
+      "summary": "He tells everyone that he is eighty-seven and remembers every Christmas since he was a small boy, including the one when his mother died. He knows the prayer under the portrait by heart. At his eldest son’s deathbed he loses his memories and his love together, disowns George and nibbles at a sprig of holly, and he gets both back when Milly comes home.",
       "clue": "He goes round the old building every Christmas with an armful of holly, and asks everywhere, Where’s my son William?",
       "firstAppearance": "Chapter I",
       "relationships": [
@@ -457,8 +457,8 @@
     {
       "id": "memory",
       "name": "The use of painful memory",
-      "summary": "The bargain rests on the idea that people would be happier without their memory of sorrow, wrong and trouble. Every scene after it proves the idea false: gratitude, forgiveness and love turn out to be made from the memories Redlaw gave away.",
-      "development": "Redlaw begins by calling memory his curse and ends by thanking Heaven for its return; the book’s last words are the founder’s prayer that his memory be kept green."
+      "summary": "The bargain rests on the idea that people would be happier without their memory of sorrow, wrong and trouble. The people whom Redlaw meets afterwards lose their affection for one another as soon as they lose their painful memories. Old Philip forgets why he loved his son, and the Tetterbys forget what they have been through together.",
+      "development": "Redlaw begins by calling memory his curse and ends by thanking Heaven for its return; the book’s last words are the old benefactor’s prayer that his memory be kept green."
     },
     {
       "id": "forgiveness",
@@ -469,7 +469,7 @@
     {
       "id": "nature-nurture",
       "name": "The street child",
-      "summary": "The boy is the one person on whom the gift has no effect, because nothing kind has ever happened to him. The Phantom makes him the book’s social argument: a nation that leaves children to grow up like this will reap what it sows.",
+      "summary": "The boy is the one person on whom the gift has no effect, because nothing kind has ever happened to him. The Phantom says that a nation which leaves children to grow up like this will reap what it sows. Dickens had visited a ragged school in 1843 and written about the children he saw there.",
       "development": "Redlaw moves from disgust at the boy to seeing his own face in him, and finally to vowing to protect and teach him."
     },
     {
@@ -481,13 +481,13 @@
     {
       "id": "knowledge",
       "name": "Learning and feeling",
-      "summary": "Redlaw keeps all his knowledge and loses only the feelings bound up with his memories. The question is what learning is worth when it is cut off from sympathy, and the book reverses the positions of the learned man and the uneducated woman.",
+      "summary": "Redlaw keeps all his knowledge and loses only the feelings bound up with his memories. He becomes no less clever, but he is no use to anyone. Milly, who says that she has no learning, understands what has happened to him better than he does.",
       "development": "Redlaw reaches the truth through his own science, reflecting that in the material world no atom can be lost without a gap, and applies it at last to good and evil in memory."
     },
     {
       "id": "class",
       "name": "Poverty",
-      "summary": "The characters live in a college lodge, a failing shop, a garret and a lodging-house for travellers under a viaduct. Dickens puts the destitute boy and the woman on the stairs in front of a learned man who has shut himself away from them.",
+      "summary": "The characters live in a college lodge, a failing shop, a garret and a lodging-house for travellers under a viaduct. Redlaw has lived among these streets without seeing much of them. That night the boy leads him to the lodging-house.",
       "development": "What begins as private grief becomes, in the Phantom’s speech over the sleeping boy, a charge against every parent, every country and every religion that tolerates such children."
     }
   ],
@@ -496,7 +496,7 @@
       "id": "doubling",
       "name": "The double",
       "definition": "A figure who mirrors or embodies part of another character.",
-      "inThisBook": "The Phantom has Redlaw’s face and speaks his thoughts as an echo, and the boy’s face comes to wear Redlaw’s expression. Dickens dramatises a man bargaining with himself."
+      "inThisBook": "The Phantom has Redlaw’s face and speaks his thoughts as an echo, and the boy’s face comes to wear Redlaw’s expression. In making a bargain with the Phantom, Redlaw is in a sense making it with himself."
     },
     {
       "id": "refrain",
@@ -508,7 +508,7 @@
       "id": "idiolect",
       "name": "Idiolect",
       "definition": "A way of talking that belongs to one character.",
-      "inThisBook": "William’s That’s what I always say, Philip’s Where’s my son William?, Milly’s That’s another. The phrases make the Swidgers comic, and their loss or distortion under the gift is how the reader sees the change."
+      "inThisBook": "William’s That’s what I always say, Philip’s Where’s my son William?, Milly’s That’s another. The phrases make the Swidgers comic. When the gift reaches William and Philip they stop talking in this way, and the change is alarming."
     },
     {
       "id": "catalogue",
@@ -519,12 +519,12 @@
     {
       "id": "symbolic-objects",
       "name": "Symbolic objects",
-      "definition": "Objects that carry the book’s meaning.",
-      "inThisBook": "Philip’s holly withers on Redlaw’s wall as the Phantom appears, and the old man later nibbles at a sprig with no memory of why it matters. The founder’s portrait, with its scroll, presides over the final dinner."
+      "definition": "Objects that recur and come to have associations beyond their use.",
+      "inThisBook": "Philip’s holly withers on Redlaw’s wall as the Phantom appears, and the old man later nibbles at a sprig with no memory of why it matters. The portrait in the old hall, with its scroll, presides over the final dinner."
     },
     {
       "id": "direct-address",
-      "name": "Narrative restraint",
+      "name": "The narrator’s comments",
       "definition": "The narrator speaking in his own voice to the reader.",
       "inThisBook": "The narrator opens by doubting what everybody says and closes by listing what people have said since about the story, before adding I say nothing, and then saying one thing more."
     },
@@ -538,7 +538,7 @@
       "id": "irony",
       "name": "Irony",
       "definition": "A gap between what is said or intended and what turns out to be true.",
-      "inThisBook": "The gift is offered as a blessing and works as a curse, George’s defiance is the sound of his repentance being taken away, and the learned man learns his lesson from a woman who says she does not know how to think properly."
+      "inThisBook": "The gift is offered as a blessing and works as a curse, George sounds defiant because his repentance has just been taken from him, and the learned man learns his lesson from a woman who says she does not know how to think properly."
     }
   ],
   "quotations": [
@@ -548,7 +548,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "The opening, after the narrator’s doubts about what everybody says.",
-      "analysis": "The first sentence of the book is Everybody said so, and this is what everybody said. Dickens lets the title come to us as gossip, and then spends two pages agreeing with it, so the reader meets Redlaw through his appearance before hearing him speak.",
+      "analysis": "The first sentence of the book is ‘Everybody said so’, and this is what everybody said. The narrator has remarked that everybody is often wrong, but he agrees with them about this. He goes on to describe Redlaw’s face, voice and rooms for several pages before Redlaw says anything.",
       "themes": [
         "memory"
       ],
@@ -569,8 +569,8 @@
       "text": "Lord! keep my memory green!",
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
-      "context": "Philip describes the scroll beneath the founder’s portrait in the old dinner hall.",
-      "analysis": "It was an Elizabethan benefactor’s prayer to be remembered after death. Philip applies it to himself, as a way of keeping his own past alive, which is what Redlaw is about to give away. The book ends on the same words.",
+      "context": "Philip describes the scroll beneath the portrait in the old dinner hall.",
+      "analysis": "It was an Elizabethan benefactor’s prayer to be remembered after death. Philip applies it to himself, as a way of keeping his own past alive, and he is proud that at eighty-seven he can remember so much of it. Redlaw, who is listening, would like to forget. The book ends with the same words.",
       "themes": [
         "memory"
       ],
@@ -593,7 +593,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "William begins to tell Redlaw about his wife’s latest kindnesses.",
-      "analysis": "The grammar collapses under the weight of his admiration, which is the joke and also the truth. William cannot say why Milly mothers everyone, only that she must; the book supplies the reason at the end, a child she lost.",
+      "analysis": "William is so full of admiration for his wife that his grammar gives way. He knows that she mothers everybody and does not say why. In the last chapter Milly explains it herself. She had a baby who died, and thinking of it makes her kinder to other children.",
       "themes": [
         "home"
       ],
@@ -616,7 +616,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "The Phantom finishes reciting Redlaw’s history in the first person.",
-      "analysis": "Spoken by the ghost, the wish belongs to the man, which is why Redlaw cannot argue with it. The book tests this one sentence.",
+      "analysis": "The Phantom speaks these words, and says ‘I’ and ‘my’, but the wish is Redlaw’s own. He recognises it and cannot deny it. The offer that follows is to do exactly what he has said he would like.",
       "themes": [
         "memory",
         "forgiveness"
@@ -640,7 +640,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "Redlaw closes the bargain.",
-      "analysis": "Sorrow, wrong and trouble are the book’s refrain, and the capitals on WILL make the bargain his own decision. He has already argued that he would take an antidote for poison in his body; this is the same reasoning applied to the mind.",
+      "analysis": "The three words ‘sorrow, wrong, and trouble’ are repeated throughout the book. The capitals show how firmly he says it: nobody has forced him. He has just argued that if there were poison in his body he would take an antidote, and that he may surely do the same for his mind.",
       "themes": [
         "memory"
       ],
@@ -662,7 +662,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "The Phantom’s condition, announced only after Redlaw has agreed.",
-      "analysis": "As in a fairy-tale bargain, the sting comes after the contract. Redlaw had asked what he himself would lose; he never asked what others would, and the rest of the book is the answer.",
+      "analysis": "As in many fairy tales, the worst part of the bargain is not mentioned until it is too late. Redlaw had hesitated, and had asked what else he would forget. It had not occurred to him to ask whether anybody else would be affected.",
       "themes": [
         "memory",
         "class"
@@ -685,7 +685,7 @@
       "reference": "Chapter I",
       "stage": "the-gift-bestowed",
       "context": "The narrator describes the boy who has rushed into Redlaw’s room.",
-      "analysis": "Each phrase is harsher than the last and each is qualified by his age. Dickens uses the language of horror for a six-year-old deliberately, so that the reader has to ask who made him so.",
+      "analysis": "‘Savage’ and ‘monster’ are shocking words for a child of six, and each is joined to a word that reminds us how young he is. ‘A child who had never been a child’ explains them: nobody has ever looked after him. In the last chapter the Phantom says who is to blame.",
       "themes": [
         "nature-nurture",
         "class"
@@ -708,7 +708,7 @@
       "reference": "Chapter II",
       "stage": "the-gift-diffused",
       "context": "Mrs Tetterby tells her husband why she stopped wishing she had married someone else.",
-      "analysis": "Everything she lists is a hardship, and every hardship is what binds them. It is Milly’s argument made in a poor family’s parlour before Redlaw arrives, and it is the thing his touch will take away a few minutes later.",
+      "analysis": "Everything on her list is a hardship, and she has realised that it is these things that have joined her to her husband. Milly will say much the same to Redlaw in the last chapter. In a few minutes Redlaw comes to the door, and Mrs Tetterby forgets all this.",
       "themes": [
         "home",
         "memory"
@@ -754,7 +754,7 @@
       "reference": "Chapter II",
       "stage": "the-gift-diffused",
       "context": "Redlaw, having heard Edmund insult Milly, strikes him and runs out.",
-      "analysis": "A chemist to the last, he reaches for the language of contagion. The antidote he wanted in the first chapter has turned out to be a poison he carries to others.",
+      "analysis": "Redlaw speaks as a man of science, of infection and poison. In the first chapter he thought of the gift as an antidote. He has now seen what it does to somebody else. London had suffered from typhus the year before the book was written, and cholera was returning.",
       "themes": [
         "knowledge",
         "memory"
@@ -778,7 +778,7 @@
       "reference": "Chapter II",
       "stage": "the-gift-diffused",
       "context": "George, who a moment before was asking whether there is hope for him, feels the gift reach him.",
-      "analysis": "It sounds like defiance and is really loss: the memories that were bringing him to repentance have just been taken, and bravado is what is left.",
+      "analysis": "A moment earlier George was thinking of his childhood and hoping to be forgiven. When Redlaw comes near he loses those memories, and goes back to talking as he has talked all his life.",
       "themes": [
         "memory",
         "forgiveness"
@@ -801,7 +801,7 @@
       "reference": "Chapter II",
       "stage": "the-gift-diffused",
       "context": "Redlaw’s prayer while Milly knocks at his door.",
-      "analysis": "Redlaw finds his repentance in his own subject. He applies the conservation of matter to memory, and concludes that sorrow and wrong cannot be subtracted without leaving a gap.",
+      "analysis": "Chemists had shown that matter is not destroyed when it changes its form. Redlaw has taught this for years, and now sees that it may be true of memories as well. If sorrow is taken away, something that depended on it will be missing.",
       "themes": [
         "knowledge",
         "memory"
@@ -824,7 +824,7 @@
       "reference": "Chapter III",
       "stage": "the-gift-reversed",
       "context": "The Phantom explains why the boy has been proof against Redlaw’s influence.",
-      "analysis": "The Phantom’s sentence sets the two characters at opposite poles and then joins them. The boy is what neglect makes; Redlaw is what pride has made of himself; both have arrived at the same emptiness.",
+      "analysis": "The two halves of the sentence are alike except for the last word. The boy has no kind feelings because other people were indifferent to him, and Redlaw has none because he presumed to think that he could do without his memories. The Phantom says that they have come from opposite directions to meet.",
       "themes": [
         "nature-nurture",
         "class"
@@ -850,7 +850,7 @@
       "reference": "Chapter III",
       "stage": "the-gift-reversed",
       "context": "The Phantom stands over the sleeping boy.",
-      "analysis": "The ghost turns from Redlaw’s private case to the country’s. The word monsters picks up the narrator’s description of the boy in the first chapter and throws it back at the reader.",
+      "analysis": "The Phantom is no longer speaking only of Redlaw. ‘Monster’ was the narrator’s word for the boy in the first chapter, and the Phantom says that there are thousands like him and that the whole nation will suffer for it. Dickens wrote in much the same way about real children in his journalism and speeches.",
       "themes": [
         "class",
         "nature-nurture"
@@ -874,7 +874,7 @@
       "reference": "Chapter III",
       "stage": "the-gift-reversed",
       "context": "Mrs Tetterby answers her husband’s apology once Milly is in sight.",
-      "analysis": "She repeats each unkind thing she thought and turns it round. The pun on air, meaning both manner and atmosphere, carries the whole reconciliation.",
+      "analysis": "While she was under Redlaw’s influence Mrs Tetterby had thought that her husband was small, and stooped, and had no ‘air’, or style, about him. She now takes back each of these remarks in turn. Here ‘air’ changes its meaning to the air that one breathes at home.",
       "themes": [
         "home"
       ],
@@ -896,7 +896,7 @@
       "reference": "Chapter III",
       "stage": "the-gift-reversed",
       "context": "Milly’s answer when she asks Redlaw why it is good to remember wrong done to us.",
-      "analysis": "Five words from a woman who says she has no learning answer the learned man’s reasoning of the first chapter. Forgetting a wrong makes it impossible to pardon.",
+      "analysis": "Milly has asked whether she may tell him why it seems to her a good thing to remember the wrongs that have been done to us. Redlaw had wanted to forget the man who injured him. He has just found that he cannot forgive him, because he does not know what there is to forgive.",
       "themes": [
         "forgiveness",
         "memory"
@@ -920,7 +920,7 @@
       "reference": "Chapter III",
       "stage": "the-gift-reversed",
       "context": "The last words of the book, on the scroll under the portrait in the old hall.",
-      "analysis": "The prayer returns without its exclamation marks and with Memory given a capital. After everything, it reads as a plain request, no longer an old man’s refrain.",
+      "analysis": "The prayer returns without its exclamation marks and with Memory given a capital. Philip read the words as a wish that he should keep his memory. The man in the portrait probably meant that he himself should be remembered. After what has happened to Redlaw they can be read in either way.",
       "themes": [
         "memory"
       ],
