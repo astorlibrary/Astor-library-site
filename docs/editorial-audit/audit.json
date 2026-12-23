@@ -610,6 +610,29 @@
    "Date given as 1594-96 on both pages; some scholars prefer 1591"
   ]
  },
+ "title:shakespeares-sonnets": {
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "issues": [
+   "Record said that the ‘lilies that fester’ line is spoken by a king in Edward III; it is spoken by the Earl of Warwick.",
+   "Record said that Sonnet 126 is the first to call the young man a boy; Sonnet 108 has ‘sweet boy’.",
+   "Record said that Sonnet 129 is the only sonnet that addresses nobody; Sonnet 94 also has neither ‘I’ nor ‘you’.",
+   "Record said that Sonnet 116 was written by a man being left; in the poems that follow it is the poet who has been unfaithful.",
+   "Record gave the last group twenty-five poems."
+  ],
+  "pages": [
+   "data/books/shakespeares-sonnets.json",
+   "books/shakespeares-sonnets/",
+   "passage-room/sonnet-130-false-compare/"
+  ],
+  "sources": [
+   "Project Gutenberg 1041 (Sonnets)",
+   "Project Gutenberg 1770 (Edward III)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The identification of Shakespeare’s own profession in Sonnet 111 is given as the usual view, not as fact."
+  ]
+ },
  "title:taming-of-the-shrew": {
   "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.",
   "issues": [
@@ -720,6 +743,74 @@
    "The bear made of book pages in David Farr’s 2009 RSC production and Kemble’s 1802 revival are general knowledge."
   ]
  },
+ "title:timon-of-athens": {
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "issues": [
+   "Book page said three times that Timon throws stones as well as warm water. The stage direction and the speech mention only water; one guest says afterwards that he gives them stones."
+  ],
+  "pages": [
+   "data/books/timon-of-athens.json",
+   "books/timon-of-athens/",
+   "passage-room/timon-of-athens-gold/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/Timon_of_Athens",
+   "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av66359",
+   "https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963.",
+   "Casts of the 1965 and 1980 RSC productions are general knowledge."
+  ]
+ },
+ "title:titus-andronicus": {
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "issues": [
+   "Record called stuprum the legal term for rape; it covers sexual crimes more widely.",
+   "Record said Marcus’s speech lasts forty lines; it is longer.",
+   "Book page credited Peter Brook’s 1955 production to the RSC, which was not founded until 1961. It was given at the Shakespeare Memorial Theatre, Stratford."
+  ],
+  "pages": [
+   "data/books/titus-andronicus.json",
+   "books/titus-andronicus/",
+   "passage-room/titus-andronicus-i-am-the-sea/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/Titus_Andronicus",
+   "https://www.whatsonstage.com/news/titus-andronicus-with-simon-russell-beale-at-the-rscs-swan-theatre-review_1675670",
+   "https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The discovery of the first quarto in Sweden in 1904 is general knowledge."
+  ]
+ },
+ "title:troilus-and-cressida": {
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "issues": [
+   "Record and page credited William Poel with the first modern production in England (1912). Charles Fry staged the play in London in 1907.",
+   "Record said Hector has three scenes to live after Act 4, Scene 5 and four scenes after Act 5, Scene 3; both counts were wrong.",
+   "Record said that Ulysses speaks four hundred lines before Cressida does anything; removed."
+  ],
+  "pages": [
+   "data/books/troilus-and-cressida.json",
+   "books/troilus-and-cressida/",
+   "passage-room/troilus-and-cressida-degree/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://www.taylorfrancis.com/chapters/edit/10.4324/9780203965870-15/troilus-cressida-perils-presentism-kier-na-rya",
+   "https://journeys.dartmouth.edu/exploratoryshakespeare/?p=1010",
+   "https://archive.spectator.co.uk/article/20th-august-1954/25/william-poel"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The venue of Poel’s production (King’s Hall, Covent Garden) was not confirmed by the sources found."
+  ]
+ },
  "title:twelfth-night": {
   "changes": "Record rewritten field by field (76 edits); 75 edits on two pages.",
   "issues": [
@@ -741,5 +832,22 @@
   "uncertain": [
    "Dench/Sinden casting for 1969 and the date of the Italian source comedy: general reference knowledge, not checked."
   ]
+ },
+ "title:venus-and-adonis": {
+  "changes": "The record was already sound and needed only small corrections. The book page and close reading were rewritten.",
+  "issues": [
+   "Close reading described the dedication as Shakespeare’s claim to own the poem, unlike his plays; unsupported."
+  ],
+  "pages": [
+   "data/books/venus-and-adonis.json",
+   "books/venus-and-adonis/",
+   "passage-room/venus-and-adonis-purple-coloured-face/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the poem",
+   "Coleridge, Biographia Literaria, chapter 15 (Project Gutenberg 6081)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
  }
 }
