@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "A poem of about 12,000 lines of Greek hexameter verse in twenty-four books. Butler translates it into continuous English prose, so it reads like a novel, but it is recorded here as a poem because that is what Homer made.",
   "openingLine": "Tell me, O Muse, of that ingenious hero who travelled far and wide after he had sacked the famous town of Troy.",
-  "summary": "A war poem has a sequel about getting home, and it turns out that getting home is the harder job. Odysseus has been gone twenty years; his son has grown up without him, his wife is holding off a hundred and eight suitors with a piece of weaving, and he himself is sitting on a beach crying. The poem spends half its length on the voyage everyone remembers and the other half in one house on one island, where a man dressed as a beggar has to find out who is still loyal to him before anybody finds out who he is. Its hero wins by lying, and the poem admires him for it; the last great test is set by his wife, after all the monsters.",
+  "summary": "Odysseus has been away from Ithaca for twenty years, ten of them at the siege of Troy and ten on the way home. His son has grown up without him, and his wife, Penelope, has been putting off a hundred and eight suitors by means of a piece of weaving that she never finishes. When the poem comes to him he is sitting on a beach and weeping. The voyages that everyone remembers take up four of the twenty-four books, and he tells them himself. The whole of the second half takes place in Ithaca, where he goes about his own house dressed as a beggar in order to find out who is still loyal to him, and where, after he has killed the suitors, his wife puts him to a test of her own.",
   "referenceStyle": "book, from Book 1 to Book 24, since Butler’s prose translation has no line numbers",
   "sourceText": {
     "label": "Samuel Butler’s prose translation of the Odyssey (1900), Project Gutenberg eBook 1727",
@@ -26,7 +26,7 @@
       "id": "books-1-4",
       "label": "Books 1–4",
       "title": "Telemachus’s journey",
-      "summary": "The hero of the poem does not appear for four books. Instead we get the hole he has left: a house being eaten by his wife’s suitors, and a son of twenty who has never had to act. Athene sends Telemachus abroad to ask after his father, and what he brings back is less news than an education in how a great house ought to be run.",
+      "summary": "The hero of the poem does not appear for four books. We see first what has happened in his absence: his house is full of men who are courting his wife and eating his cattle, and his son, who is about twenty, has never had to act for himself. Athene sends Telemachus abroad to ask for news of his father. He learns only a little about Odysseus, and a good deal about how other kings live.",
       "scenes": [
         {
           "ref": "Book 1",
@@ -54,7 +54,7 @@
       "id": "books-5-8",
       "label": "Books 5–8",
       "title": "From Calypso’s island to the Phaeacian court",
-      "summary": "Odysseus enters his own poem weeping on a beach, refuses immortality, builds a raft, is wrecked by Poseidon and crawls ashore naked among strangers. The Phaeacians test the rules of hospitality from the host’s side, and their blind bard sings the Trojan war back to a guest who turns out to have been in it.",
+      "summary": "Odysseus is first seen weeping on a beach. He refuses to be made immortal, builds a raft, is wrecked by Poseidon and crawls ashore naked among strangers. The Phaeacians entertain him without knowing who he is, and their blind bard sings about the Trojan war to a guest who took part in it.",
       "scenes": [
         {
           "ref": "Book 5",
@@ -82,7 +82,7 @@
       "id": "books-9-12",
       "label": "Books 9–12",
       "title": "The wanderings, told by the wanderer",
-      "summary": "Everything most readers think of as the Odyssey is here: the Cyclops, Circe, the dead, the Sirens and Scylla. All of it is narrated by Odysseus himself, after dinner, to hosts who are about to give him presents. He leaves Troy with twelve ships and ends the story alone, and the poem leaves the reader to decide how much of the account to take on trust.",
+      "summary": "Everything most readers think of as the Odyssey is here: the Cyclops, Circe, the dead, the Sirens and Scylla. All of it is narrated by Odysseus himself, after dinner, to hosts who are about to give him presents. He leaves Troy with twelve ships and ends the story alone. The poet vouches for some of what he says, such as Poseidon’s anger, and leaves us with his word for the rest.",
       "scenes": [
         {
           "ref": "Book 9",
@@ -110,7 +110,7 @@
       "id": "books-13-16",
       "label": "Books 13–16",
       "title": "Odysseus back in Ithaca, in disguise",
-      "summary": "The Phaeacians put Odysseus ashore asleep, and he wakes not knowing where he is. From here the poem slows right down. Athene turns him into an old beggar, he shelters with the swineherd Eumaeus, and father and son meet in a hut, where the first thing they do after weeping is count the enemy.",
+      "summary": "The Phaeacians put Odysseus ashore asleep, and he wakes not knowing where he is. From here the story moves much more slowly. Athene turns him into an old beggar, he shelters with the swineherd Eumaeus, and father and son meet in a hut, where the first thing they do after weeping is count the enemy.",
       "scenes": [
         {
           "ref": "Book 13",
@@ -138,7 +138,7 @@
       "id": "books-17-20",
       "label": "Books 17–20",
       "title": "The beggar in the hall",
-      "summary": "Odysseus goes into his own house in rags and is kicked, pelted and laughed at in it. These books are a long audit of loyalty: the dog knows him and dies, the nurse knows him and is silenced, the goatherd and the maids insult him, and Penelope questions him by firelight without, apparently, knowing who he is.",
+      "summary": "Odysseus goes into his own house in rags and is kicked, pelted and laughed at in it. His dog recognises him and dies, and his old nurse recognises him and is told to keep quiet. The goatherd and some of the maids insult him. Penelope questions him by the fire, and does not seem to know who he is.",
       "scenes": [
         {
           "ref": "Book 17",
@@ -166,7 +166,7 @@
       "id": "books-21-24",
       "label": "Books 21–24",
       "title": "The bow, the bed and the truce",
-      "summary": "The beggar strings the bow nobody else can bend, and the hall becomes a battlefield with the doors locked. After the killing comes a second test, and this time Odysseus is the one who has to pass it: Penelope’s trick about the bed. The final book goes down to the dead and out to Laertes’ farm, and stops a civil war by divine order.",
+      "summary": "The beggar strings the bow that nobody else can bend, and shoots the suitors in the hall, where they have been locked in without their weapons. Penelope will not believe that he is her husband until she has tried him with a trick about their bed. The final book goes down to the dead and out to Laertes’ farm, and stops a civil war by divine order.",
       "scenes": [
         {
           "ref": "Book 21",
@@ -196,8 +196,8 @@
       "id": "odysseus",
       "name": "Odysseus (Butler’s Ulysses)",
       "role": "King of Ithaca, ten years at Troy and ten more getting back",
-      "summary": "The Iliad’s heroes are strong; this one is clever, and the poem treats cleverness as a kind of endurance. He can build a raft, a bed and a lie with equal care, and he tells five separate false life-stories once he is home. He is also the only survivor of his expedition, a fact he narrates himself and for which he never fully takes the blame.",
-      "clue": "He gives a giant a false name and gets away with it, then cannot resist shouting the real one, and pays ten years for the pleasure.",
+      "summary": "Odysseus is strong and brave, and is famous above all for being clever. He can build a raft, a bed and a lie with equal care, and he tells five separate false life-stories once he is home. He is also the only survivor of his expedition, and since we have the story from him, we also have his opinion that it was generally the others’ fault.",
+      "clue": "He gives a giant a false name and gets away with it, then cannot resist shouting the real one.",
       "firstAppearance": "Book 5",
       "relationships": [
         {
@@ -268,7 +268,7 @@
       "id": "penelope",
       "name": "Penelope",
       "role": "Wife of Odysseus, besieged in her own house",
-      "summary": "She has no army, no husband and a son too young to help, and she holds a hundred-odd men off for three years with a loom. The poem never says exactly when she recognises the beggar, and her decision to set the bow contest on the very day he arrives can be read as despair, luck or collusion. She out-tricks Odysseus, which no other mortal in the poem manages.",
+      "summary": "She has no army, no husband and a son too young to help, and she holds a hundred-odd men off for three years with a loom. The poem never says exactly when she recognises the beggar, and her decision to set the bow contest on the very day he arrives can be read as despair, luck or collusion. She is the only mortal in the poem who succeeds in deceiving Odysseus.",
       "clue": "She weaves by day, unpicks by night, and at the end orders a bed moved that she knows cannot be moved.",
       "firstAppearance": "Book 1",
       "relationships": [
@@ -392,7 +392,7 @@
       "id": "poseidon",
       "name": "Poseidon (Butler’s Neptune)",
       "role": "God of the sea, father of the Cyclops",
-      "summary": "His anger is the reason a voyage of a few weeks takes ten years, and it has a specific cause: Odysseus blinded his son and then supplied a name for the curse. He cannot kill Odysseus, because fate has settled that the man gets home, so he settles for making it slow, solitary and expensive, and takes out the remainder on the Phaeacians.",
+      "summary": "His anger is the reason a voyage of a few weeks takes ten years, and it has a specific cause: Odysseus blinded his son and then supplied a name for the curse. He cannot kill Odysseus, because fate has settled that the man gets home, so he makes sure that Odysseus comes home late, alone and in somebody else’s ship, and then punishes the Phaeacians for lending it.",
       "clue": "He is away at a feast among the Ethiopians when the poem begins, which is the only reason anything can start.",
       "firstAppearance": "Book 5",
       "relationships": [
@@ -419,7 +419,7 @@
       "id": "polyphemus",
       "name": "Polyphemus",
       "role": "A Cyclops, shepherd and cannibal",
-      "summary": "He is the poem’s clearest picture of a host who breaks every rule: he asks his guests’ business before feeding them, eats them, and offers as his guest-gift the favour of being eaten last. Yet he is tender with his ram, and Odysseus was in his cave uninvited, helping himself to cheese. The episode is less one-sided than its teller makes it sound.",
+      "summary": "He breaks every rule that a host ought to keep: he asks his guests’ business before feeding them, eats them, and offers as his guest-gift the favour of being eaten last. Yet he is tender with his ram, and Odysseus was in his cave uninvited, helping himself to cheese. We hear only Odysseus’s side of it.",
       "clue": "His neighbours ask who is hurting him, and he gives them an answer that sends them back to bed.",
       "firstAppearance": "Book 9",
       "relationships": [
@@ -589,7 +589,7 @@
     {
       "id": "home",
       "name": "Homecoming",
-      "summary": "The Greek word is nostos, and the poem measures its hero against other men’s returns: Agamemnon got home quickly and was murdered at dinner; Menelaus got home rich and sits beside a wife he cannot quite trust. Arriving is the easy part. Home has to be re-entered carefully, in disguise, and won back room by room.",
+      "summary": "The Greek word is nostos, and the poem measures its hero against other men’s returns: Agamemnon got home quickly and was murdered at dinner; Menelaus got home rich and sits beside a wife he cannot quite trust. Odysseus reaches Ithaca when the poem is only half over. He has still to get into his own house, in disguise, and to win it back.",
       "development": "A longing on Calypso’s beach in Book 5, a coastline glimpsed and lost in Book 10, an unrecognised shore in Book 13, and finally an olive-tree bedpost in Book 23, after which Tiresias’s prophecy says he must leave again."
     },
     {
@@ -601,19 +601,19 @@
     {
       "id": "identity",
       "name": "Names, fame and recognition",
-      "summary": "Odysseus survives by being nobody and cannot bear it. A hero exists in what is said about him, so the man who calls himself Noman has to shout his name and address from the ship. In Ithaca the process runs the other way: he withholds his name and is recognised piece by piece, by a dog, a scar, a bow and a bed.",
+      "summary": "Odysseus escapes from the Cyclops by calling himself Noman, and cannot bear to leave it at that. In this poem a hero lives by what is said about him, and he shouts his name and his address from the ship. In Ithaca the process runs the other way: he withholds his name and is recognised piece by piece, by a dog, a scar, a bow and a bed.",
       "development": "Withheld for a whole book at the Phaeacian court, declared with pride in Book 9, hidden again from Book 13, and then surrendered in stages to son, nurse, servants, wife and father."
     },
     {
       "id": "disguise",
       "name": "Cunning, lies and disguise",
-      "summary": "The poem’s word for its hero is polytropos, ‘of many turns’, and it admires the quality without apology. Athene loves him because he lies well; Penelope matches him with the web and the bed. But deceit corrodes as well as protects: by Book 24 he cannot greet his own grieving father without first trying a false story on him.",
-      "development": "A tactic against the Cyclops, a habit by Book 13, a household policy in Books 17 to 21, and something close to a compulsion in the orchard scene of Book 24."
+      "summary": "The poem’s word for its hero is polytropos, ‘of many turns’, and it admires the quality without apology. Athene loves him because he lies well; Penelope matches him with the web and the bed. He goes on lying when there is no longer any need for it. In Book 24 he meets his own father, who is grieving for him, and tries a false story on him first.",
+      "development": "A tactic against the Cyclops, a habit by Book 13, a household policy in Books 17 to 21, and by the orchard scene of Book 24 something that he does even when he has nothing to gain."
     },
     {
       "id": "loyalty",
       "name": "Loyalty",
-      "summary": "Twenty years is long enough for everyone to have made a choice, and the second half of the poem goes through the household finding out what each one chose. Penelope, Eumaeus, Eurycleia, the cowherd Philoetius and the dog pass. Melanthius the goatherd and twelve of the fifty maids do not, and the poem’s punishment of them is savage: the maids are hanged and Melanthius is mutilated.",
+      "summary": "In the second half of the poem Odysseus goes through his household to find out who has been loyal to him in the last twenty years. Penelope, Eumaeus, Eurycleia, the cowherd Philoetius and the dog pass. Melanthius the goatherd and twelve of the fifty maids do not, and the poem’s punishment of them is savage: the maids are hanged and Melanthius is mutilated.",
       "development": "Tested gently in the swineherd’s hut, brutally in the hall, intimately at the footbath, and paid out in Book 22."
     },
     {
@@ -634,7 +634,7 @@
       "id": "in-medias-res",
       "name": "Beginning in the middle",
       "definition": "Opening an epic late in its story and supplying the earlier events afterwards, usually through a character’s own narration.",
-      "inThisBook": "The poem starts in the twentieth year, and with the wrong person: four books about Telemachus before Odysseus appears. The ten years of wandering are then folded into one evening’s talk, so that the poem’s present is only about forty days long."
+      "inThisBook": "The poem starts in the twentieth year of Odysseus’s absence, and gives us four books about Telemachus before he appears. The ten years of wandering are then folded into one evening’s talk, so that the poem’s present is only about forty days long."
     },
     {
       "id": "invocation",
@@ -676,7 +676,7 @@
       "id": "symbolic-objects",
       "name": "Symbolic objects",
       "definition": "Physical things that the narrative returns to until they stand for a relationship or an idea.",
-      "inThisBook": "The web that is never finished is Penelope’s marriage kept open. The bow that only one man can string is the kingship. The bed built round a living olive tree is a marriage that cannot be moved without being killed, and the poem makes the point by having someone threaten to move it."
+      "inThisBook": "The web that is never finished keeps Penelope from having to marry again. The bow belongs to the master of the house, and none of the suitors who hope to take his place can bend it. The bed has been built round a living olive tree and cannot be moved, and it is Penelope’s order to have it moved that makes Odysseus angry enough to prove who he is."
     }
   ],
   "quotations": [
@@ -686,7 +686,7 @@
       "reference": "Book 1",
       "stage": "books-1-4",
       "context": "The opening of the poem.",
-      "analysis": "The Iliad’s first noun is anger; this poem’s is a man, and an unnamed one. ‘Ingenious’ is Butler’s word for the Greek polytropos, ‘of many turns’, which can mean much-travelled or much-twisting, and the sentence allows both. Note too what he is credited with: visiting cities and learning customs, with no mention of killing. The hero is introduced as a kind of tourist with a sack of Troy behind him.",
+      "analysis": "The first word of the Iliad in Greek is ‘anger’, and the first word of this poem is ‘man’. He is not named. ‘Ingenious’ is Butler’s word for the Greek polytropos, ‘of many turns’, which can mean much-travelled or much-twisting, and the sentence allows both. He is said to have visited many cities and learned the customs of the people. The sack of Troy is mentioned, but briefly, and as something that was finished before he set out.",
       "themes": [
         "identity",
         "disguise"
@@ -710,7 +710,7 @@
       "reference": "Book 1",
       "stage": "books-1-4",
       "context": "Zeus opens the council of the gods, thinking of Aegisthus, who was warned not to murder Agamemnon and did.",
-      "analysis": "The first speech in the poem is a complaint about being misjudged, and it sets the moral rules for everything after. People are warned; people ignore the warning; people pay. The crew and the suitors will both fit the pattern exactly. What the speech leaves out is Poseidon, whose persecution of Odysseus is about to be discussed and looks more like a god’s temper than anybody’s folly.",
+      "analysis": "The first speech in the poem is a complaint. Zeus says that he sent Hermes to warn Aegisthus, who took no notice and was killed. Odysseus’s crew and the suitors will also be warned, and will also take no notice. He says nothing here of Poseidon, whose persecution of Odysseus is about to be discussed and looks more like a god’s temper than anybody’s folly.",
       "themes": [
         "justice"
       ],
@@ -731,7 +731,7 @@
       "reference": "Book 1",
       "stage": "books-1-4",
       "context": "Penelope has asked the bard to stop singing about the Greeks’ homecoming. Her son overrules her in front of the suitors.",
-      "analysis": "It is the first time Telemachus has asserted himself and he does it against the wrong target, which is comic and also sad. The lines are nearly those Hector speaks to Andromache in the Iliad, with ‘war’ changed to ‘speech’: in this poem talk is the weapon. Penelope goes upstairs ‘wondering’ and goes on weaving, and the loom he sends her back to is where she is really holding out against the suitors.",
+      "analysis": "This is the first time that Telemachus has asserted himself. The suitors are sitting in front of him, and it is his mother whom he puts in her place. The lines are nearly those Hector speaks to Andromache in the Iliad, with ‘war’ changed to ‘speech’, and in Ithaca a good deal will depend upon who is able to talk well. Penelope goes away ‘wondering’, and says nothing. He tells her to get on with her weaving, and he does not mention that her weaving is what has kept the suitors waiting for more than three years.",
       "themes": [
         "identity",
         "narration"
@@ -756,7 +756,7 @@
       "reference": "Book 2",
       "stage": "books-1-4",
       "context": "In the assembly, Antinous blames Penelope for the suitors’ long stay: she promised to choose when the shroud for Laertes was done.",
-      "analysis": "The story is told by her enemy, as an accusation, and it comes out as a tribute: three years, a hundred men, and they ‘never found her out’ until a maid told them. The web is a shroud, so she defers one man’s funeral to defer her own remarriage. It is also the female version of her husband’s craft. He makes things that hold, like a raft or a bed; she makes something that must never be finished.",
+      "analysis": "The story is told by her enemy, as an accusation, and it comes out as a tribute: three years, a hundred men, and they ‘never found her out’ until a maid told them. The web is a shroud for Odysseus’s father, and so it is an excuse to which nobody can decently object. Odysseus is a great maker of things, among them a raft and a bed. Penelope is as clever with her hands as he is, and has to take care that she never finishes.",
       "themes": [
         "disguise",
         "loyalty"
@@ -782,7 +782,7 @@
       "reference": "Book 5",
       "stage": "books-5-8",
       "context": "Calypso, ordered to let him go, asks whether she is really less attractive than his wife and reminds him that she can make him immortal.",
-      "analysis": "This is diplomacy, since he is speaking to a goddess who could still drown him, but it is also the poem’s central choice, made in three sentences. He concedes every point of comparison and then says ‘Nevertheless’. He is choosing the mortal life more than the better woman: ageing, a particular island, a death. After the Iliad’s heroes, who trade life for fame, here is one who turns down eternity for home.",
+      "analysis": "He is speaking to a goddess who could still do him harm, and he is careful to give way on every point. Penelope is shorter, less beautiful and will die. Then he says ‘Nevertheless’, and gives no reason except that he wants to go home. He does not claim that Penelope is worth more than Calypso. By refusing to be made immortal he is also agreeing to grow old and die, and he says a moment later that he is quite ready for more shipwrecks on the way.",
       "themes": [
         "home",
         "loyalty"
@@ -807,7 +807,7 @@
       "reference": "Book 6",
       "stage": "books-5-8",
       "context": "Naked, filthy and holding a branch in front of himself, Odysseus ends his appeal to Nausicaa by wishing her a good marriage.",
-      "analysis": "As rhetoric it is perfectly judged: a frightening stranger reassures a girl of marriageable age by praising marriage. But the Greek word behind ‘of one mind’, homophrosyne, describes what the poem will show in Book 23, where husband and wife turn out to think alike because each is testing the other. The last clause is the shrewdest: a good marriage is partly a secret, which is what the bed will be.",
+      "analysis": "It is a clever thing to say. He is alarming to look at, she is a girl who has been thinking about a husband, and he praises marriage to her. But the Greek word behind ‘of one mind’, homophrosyne, describes what the poem will show in Book 23, where husband and wife turn out to think alike because each is testing the other. In the last clause he says that the husband and wife ‘themselves know more about it than any one’. In his own case what they know is the secret of how a bed was made.",
       "themes": [
         "home",
         "hospitality"
@@ -831,7 +831,7 @@
       "reference": "Book 8",
       "stage": "books-5-8",
       "context": "At Odysseus’s own request, Demodocus sings of the wooden horse and the sack of Troy. The guest breaks down.",
-      "analysis": "The song is about his greatest success, and the simile puts him in the place of one of its victims: a Trojan widow, who in the following lines is beaten on the back with spears and led off to slavery. The poem does not say Odysseus feels guilt. It simply makes the sacker of cities cry in the shape of the sacked, and leaves the comparison there for the listener.",
+      "analysis": "The song is about his greatest success, and the simile puts him in the place of one of its victims: a Trojan widow, who in the following lines is beaten on the back with spears and led off to slavery. The poem does not say Odysseus feels guilt. It compares the man who took the city with a woman of the kind who was taken from it, and makes no comment on the likeness.",
       "themes": [
         "narration",
         "identity"
@@ -856,7 +856,7 @@
       "reference": "Book 9",
       "stage": "books-9-12",
       "context": "After a whole book as an anonymous guest, Odysseus finally answers Alcinous’s question and begins the story of his wanderings.",
-      "analysis": "He has just heard a bard sing about him, so he knows the claim about fame is true, and he makes it without embarrassment: in this world reputation is a fact like height. What he is famous for is ‘subtlety’, which means tricks. He is about to narrate four books in which that subtlety loses him twelve ships, and the boast in the first sentence frames how he wants the losses understood.",
+      "analysis": "He has just heard a bard sing about him, so he knows the claim about fame is true, and he makes it without embarrassment: in this world reputation is a fact like height. What he is famous for is ‘subtlety’, which means tricks. He is about to tell his hosts how he lost twelve ships and all his men, and it does him no harm to have begun by reminding them of his reputation.",
       "themes": [
         "identity",
         "narration"
@@ -907,7 +907,7 @@
       "reference": "Book 9",
       "stage": "books-9-12",
       "context": "From the ship, against the pleading of his crew, Odysseus taunts the blinded Cyclops a second time.",
-      "analysis": "The escape worked because he was nobody; he cannot stand to stay nobody. Name, father and home address are exactly what a curse requires, and Polyphemus uses all three in his prayer to Poseidon a moment later. The poem’s whole ten-year delay follows from this one sentence. It is the Iliad’s hero, hungry for credit, breaking out of the Odyssey’s survivor. The crew, who begged him to be quiet, are the ones who pay.",
+      "analysis": "He has escaped because the Cyclops believed that he was nobody, and he will not leave him in that belief. He gives his name, his father’s name and the place where he lives. Polyphemus needs all three for his prayer to Poseidon a moment later, and repeats them. A warrior in the Iliad would think it natural to tell a beaten enemy who had beaten him. The crew have begged him to be quiet, and none of them will reach home.",
       "themes": [
         "identity",
         "justice"
@@ -934,7 +934,7 @@
       "reference": "Book 11",
       "stage": "books-9-12",
       "context": "In the land of the dead, the prophet tells Odysseus what he must do after he has killed the suitors.",
-      "analysis": "Before the homecoming has happened, the poem announces that it will not be the end. He must walk inland until someone mistakes the oar for a winnowing shovel, among people for whom his entire story means nothing, and make his peace with Poseidon there. It is a strange idea: the man whose fame ‘ascends to heaven’ is sent to find the place where nobody has heard of him.",
+      "analysis": "Before the homecoming has happened, the poem announces that it will not be the end. He must walk inland until someone mistakes the oar for a winnowing shovel, among people for whom his entire story means nothing, and make his peace with Poseidon there. He has told the Phaeacians that his fame ‘ascends to heaven’, and this journey will take him among people who have not heard even of the sea.",
       "themes": [
         "home",
         "justice"
@@ -960,7 +960,7 @@
       "reference": "Book 11",
       "stage": "books-9-12",
       "context": "Odysseus meets the ghost of his mother Anticleia, who has told him she died of longing for him.",
-      "analysis": "He did not know she was dead; he learns it by seeing her among the ghosts. The triple attempt became a fixture of later epic, and Virgil borrows it twice. Here, for the first time, he is shown in person what the twenty years have cost him. Cleverness is no use: for once he is reduced to grabbing at something, and the mother who could always be embraced is the one thing on the voyage he cannot hold.",
+      "analysis": "He did not know she was dead; he learns it by seeing her among the ghosts. The triple attempt became a fixture of later epic, and Virgil borrows it twice. When he set out for Troy she was alive. Odysseus can generally think of some way round a difficulty, and here all that he can do is to try the same thing three times. She has to explain to him that the dead have no flesh and bones.",
       "themes": [
         "home"
       ],
@@ -984,7 +984,7 @@
       "reference": "Book 11",
       "stage": "books-9-12",
       "context": "Odysseus has congratulated Achilles on being honoured like a god in life and a great prince among the dead.",
-      "analysis": "In the Iliad Achilles chose a short life and lasting glory; here the Odyssey lets him review the bargain and reject it. It is the later poem quarrelling with the earlier one, and doing so through its greatest hero. The speech also justifies Odysseus’s own choice in Book 5. A hired labourer on someone else’s farm is the lowest free rank there is, and Achilles would take it. Odysseus, in rags in Ithaca, more or less does.",
+      "analysis": "In the Iliad Achilles chose a short life and lasting glory; and here he says that it was a bad bargain. It is hard not to see this as the later poem answering the earlier. It bears too on what Odysseus said to Calypso, though he has refused to live for ever and Achilles would be glad to live at all. A hired labourer on someone else’s farm is the lowest free rank there is, and Achilles would take it. Later on one of the suitors, as a joke, offers just such work to Odysseus.",
       "themes": [
         "identity",
         "home"
@@ -1009,7 +1009,7 @@
       "reference": "Book 12",
       "stage": "books-9-12",
       "context": "The crew row past with wax in their ears; Odysseus, tied to the mast, hears the song.",
-      "analysis": "What the Sirens offer is knowledge, more than pleasure: they go on to say they know everything that happened at Troy. In other words they offer to sing him the Iliad, with himself in it, for ever. The temptation is made for a man who wept at Demodocus’s song. The meadow around them is heaped with bones, and the danger is the one the whole poem worries at: a story so good you never go home.",
+      "analysis": "What the Sirens offer is knowledge, more than pleasure: they go on to say they know everything that happened at Troy. Odysseus has already wept to hear Demodocus sing about Troy, and he makes signs to his men to untie him. The Sirens say that whoever listens ‘will go on his way’. Circe has told him that there is a great heap of dead men’s bones lying round them.",
       "themes": [
         "narration",
         "home"
@@ -1033,7 +1033,7 @@
       "reference": "Book 13",
       "stage": "books-13-16",
       "context": "On the beach in Ithaca, Odysseus has refused to believe even Athene that he is really home.",
-      "analysis": "A goddess explains her loyalty, and the reasons are three words a moralist would use as charges. Butler’s ‘shifty’ is sharper than most translators allow themselves and catches the tone: affectionate, amused, professional. She has just listened to him lie to her face and enjoyed it. The line tells us what kind of virtue this poem rewards: wariness, more than honesty, and an unwillingness to take even a homecoming on trust.",
+      "analysis": "Athene gives three reasons for being fond of him, and any one of them would do for an accusation. Butler’s ‘shifty’ is a rude word, ruder than most translators have cared to use, and it suits her tone, since she is teasing him. She has just listened to him tell her a long and quite untrue story about himself, and has enjoyed it. She goes on to say that any other man would have run straight home to his wife, and she admires him for wanting to make sure of her first.",
       "themes": [
         "disguise",
         "loyalty"
@@ -1057,7 +1057,7 @@
       "reference": "Book 14",
       "stage": "books-13-16",
       "context": "The swineherd has called off his dogs, seated the beggar on his own bed-covering and been thanked for it.",
-      "analysis": "The law of hospitality gets its plainest statement from a slave in a pig farm, with no audience and nothing to gain. The suitors, noblemen in a palace, will throw furniture at the same beggar. The narrator marks the moment by turning to address the swineherd directly (‘you answered, O swineherd Eumaeus’), a warmth the poem saves for him. Rank in the Odyssey is tested by what you do with a stranger.",
+      "analysis": "The law of hospitality gets its plainest statement from a slave in a pig farm, with no audience and nothing to gain. The suitors, noblemen in a palace, will throw furniture at the same beggar. The narrator marks the moment by turning to address the swineherd directly (‘you answered, O swineherd Eumaeus’), and in this poem he speaks in that way to nobody else.",
       "themes": [
         "hospitality",
         "loyalty"
@@ -1082,7 +1082,7 @@
       "reference": "Book 16",
       "stage": "books-13-16",
       "context": "Telemachus, seeing the beggar transformed, insists he must be a god and not his father.",
-      "analysis": "Every other recognition in the poem rests on a token. This one cannot: Telemachus was a baby, there is no shared memory to appeal to, and the father can only say, in effect, I am all you are going to get. ‘Such as I am’ is a modest phrase from a man who announced his fame to the Phaeacians. The son has spent four books looking for a legend, and what arrives is this.",
+      "analysis": "Most of the other recognitions in the poem depend on some sign. Here there can be none, because Telemachus was a baby when his father left and has nothing to remember. Odysseus can only tell him that no other father is going to come. ‘Such as I am’ is a modest phrase from a man who announced his fame to the Phaeacians. Telemachus has heard about his father from Nestor, Menelaus and Helen, and all of them spoke of a famous man.",
       "themes": [
         "identity",
         "home"
@@ -1106,7 +1106,7 @@
       "reference": "Book 17",
       "stage": "books-17-20",
       "context": "At the gate of his own house Odysseus passes his old hunting dog, lying neglected and flea-ridden on a dung heap.",
-      "analysis": "Athene’s disguise works on every human being in Ithaca and fails on a dog, instantly. Argos is also a picture of the household: once swift, now lying in filth because ‘the women take no care of him’. Odysseus has to wipe away a tear without Eumaeus seeing, and walk on; the dog dies as he goes in. The only recognition that costs him nothing in risk is the one he is not allowed to answer.",
+      "analysis": "Athene’s disguise works on every human being in Ithaca and fails on a dog, instantly. Argos is also a picture of the household: once swift, now lying in filth because ‘the women take no care of him’. Odysseus has to wipe away a tear without Eumaeus seeing, and walk on; the dog dies as he goes in. He cannot greet the dog, because Eumaeus would see it and ask why.",
       "themes": [
         "loyalty",
         "identity"
@@ -1132,7 +1132,7 @@
       "reference": "Book 19",
       "stage": "books-17-20",
       "context": "Eurycleia washes the beggar’s feet on Penelope’s orders. He has turned away from the firelight, too late.",
-      "analysis": "At the instant of discovery the poem stops and tells, at length, how the boy got the scar and how his grandfather Autolycus, ‘the most accomplished thief and perjurer in the whole world’, gave him his name. Only then does the foot fall into the basin. The digression is not a lapse in suspense; it says that identity is a history written on the body, which no goddess’s disguise reaches.",
+      "analysis": "At the instant of discovery the poem stops and tells, at length, how the boy got the scar and how his grandfather Autolycus, ‘the most accomplished thief and perjurer in the whole world’, gave him his name. Only then does the foot fall into the basin. Erich Auerbach made this passage famous by his discussion of it. We are kept waiting for some seventy lines to learn what the nurse will do, and by the end of them we know as well as she does how he came by the scar. Athene has altered his skin, his hair and his clothes, and has left it where it was.",
       "themes": [
         "identity",
         "loyalty"
@@ -1158,7 +1158,7 @@
       "reference": "Book 19",
       "stage": "books-17-20",
       "context": "Penelope has told the beggar her dream of an eagle killing her geese; he assures her it means the suitors will die.",
-      "analysis": "False dreams come through ivory, true ones through horn, and Penelope says she thinks hers was ivory. Then, in the next breath, she announces the contest of the bow for tomorrow. Either she has given up, or she has understood more from this stranger than she admits and is handing him his weapon. The poem does not settle it, and her refusal to hope aloud is of a piece with twenty years of caution.",
+      "analysis": "False dreams come through ivory, true ones through horn, and Penelope says she thinks hers was ivory. Then, in the next breath, she announces the contest of the bow for tomorrow. Either she has given up, or she has understood more from this stranger than she admits and is handing him his weapon. Readers have argued for both. She has been told many times before that Odysseus is on his way home, and she has learned not to say that she believes it.",
       "themes": [
         "disguise",
         "loyalty"
@@ -1183,7 +1183,7 @@
       "reference": "Book 21",
       "stage": "books-21-24",
       "context": "The suitors have all failed to bend the bow. The beggar turns it over, checks it for worm, and strings it.",
-      "analysis": "At the moment he becomes a killer, he is compared to a poet. The string then ‘sang sweetly under his touch’, and his next words invite the suitors to ‘song and dance’. The simile closes a circle drawn since Book 8: the man who wept at a bard’s song and took over as narrator now plays an instrument of his own, and the performance that follows is the one the whole poem has been tuning for.",
+      "analysis": "At the moment he becomes a killer, he is compared to a poet. The string then ‘sang sweetly under his touch’, and his next words invite the suitors to ‘song and dance’. Alcinous had told Odysseus that he told his story like a bard, and here he is one in earnest. The comparison also shows how easily he does it. The suitors have warmed the bow and greased it and sat struggling with it, and he handles it as a man handles something that he has owned for a long time.",
       "themes": [
         "narration",
         "identity"
@@ -1208,7 +1208,7 @@
       "reference": "Book 22",
       "stage": "books-21-24",
       "context": "Eurycleia comes into the hall, sees the heaped corpses and her master spattered like a lion, and begins to cry out in triumph.",
-      "analysis": "Iliadic heroes vaunt over the fallen as a matter of course, and Odysseus vaunted over the Cyclops to his cost. Here he has learnt, or the poem has: the suitors died by ‘heaven’s doom and their own evil deeds’, and the killer presents himself as an instrument. It is a scruple of piety, though, and has nothing to do with mercy. His very next sentence asks the nurse which of the women have been disloyal.",
+      "analysis": "Iliadic heroes vaunt over the fallen as a matter of course, and Odysseus vaunted over the Cyclops to his cost. Here he says that it was ‘heaven’s doom and their own evil deeds’ that killed the suitors, as if he had only been the means. He is afraid of offending the gods. It would be a mistake to think that he is sorry for the dead. His very next sentence asks the nurse which of the women have been disloyal.",
       "themes": [
         "justice"
       ],
@@ -1230,7 +1230,7 @@
       "reference": "Book 22",
       "stage": "books-21-24",
       "context": "Twelve maidservants who slept with the suitors are made to carry out the bodies and clean the hall; Telemachus then hangs them.",
-      "analysis": "The narrative says they deserve it; the simile does not sound convinced. Small birds heading home to their nest are caught in a net, and home is the poem’s own highest value. The next sentence, about their feet moving ‘but not for very long’, is as cold as anything in Homer. The women were slaves, and what choice they had is not discussed. The poem’s justice and the poem’s sympathy part company here, and both are left on the page.",
+      "analysis": "The narrative says they deserve it; the simile does not sound convinced. Small birds heading home to their nest are caught in a net, and home is the poem’s own highest value. The next sentence, about their feet moving ‘but not for very long’, is as cold as anything in Homer. The women were slaves, and what choice they had is not discussed. The poem approves of the punishment, and it also makes us look at it.",
       "themes": [
         "justice",
         "loyalty"
@@ -1255,7 +1255,7 @@
       "reference": "Book 23",
       "stage": "books-21-24",
       "context": "Penelope has told Eurycleia to move the master’s bed out of the bedroom. Odysseus, who has kept his temper through every insult the suitors could offer, loses it.",
-      "analysis": "It is a trap, and the master of traps walks into it: only the man who built the bed knows that one post is a rooted tree. His anger is the proof, because it is unplanned. The secret is apt as well as secure. He did not bring a bed into a house; he built the house around a living thing and made the marriage out of that. His fear that someone has been ‘cutting down the olive tree at its roots’ is the fear of the whole twenty years.",
+      "analysis": "Penelope has set a trap, and Odysseus, who has set so many, walks straight into it. Nobody except the two of them and one maid has ever been told that one of its posts is a living tree. His anger convinces her, because nobody could have told him to be angry. He goes through the work stage by stage, as a carpenter would, and is still so proud of it that he forgets that he is being questioned. If the bed has been moved somebody must have cut through the tree, and he asks her whether this has happened.",
       "themes": [
         "home",
         "identity",
@@ -1282,7 +1282,7 @@
       "reference": "Book 23",
       "stage": "books-21-24",
       "context": "Penelope has accepted the proof of the bed; husband and wife hold each other and weep.",
-      "analysis": "The simile begins as if it were about Odysseus, whom Poseidon wrecked in Book 5 in nearly these terms, and then turns: ‘even so was her husband welcome to her’. The shipwrecked swimmer is Penelope. In one comparison the poem gives her his ordeal and says that staying was a voyage too. It is the ‘one mind’ he wished on Nausicaa, enacted in the grammar of a sentence.",
+      "analysis": "The simile begins as if it were about Odysseus, whom Poseidon wrecked in Book 5 in nearly these terms, and then turns: ‘even so was her husband welcome to her’. The shipwrecked swimmer is Penelope. It is she who has been in danger of drowning, and he is the land. Butler keeps the order of the Greek, so that we do not discover this until the end of the sentence.",
       "themes": [
         "home",
         "loyalty"
@@ -1309,7 +1309,7 @@
       "reference": "Book 24",
       "stage": "books-21-24",
       "context": "In Hades the dead suitors tell their story, and Agamemnon, murdered by his own wife, responds.",
-      "analysis": "Undying fame in song is what Iliadic warriors die for, and here it is awarded to a woman for staying at home. The song Agamemnon predicts is, of course, the one we are reading. But he praises only her ‘constancy’, and the poem has shown a good deal more than that: nerve, deceit, and a test her husband failed to see coming. The dead king sees a faithful wife because a faithless one killed him.",
+      "analysis": "Fame that lasts after death is what the warriors of the Iliad hope for, and Agamemnon promises it to a woman who has stayed at home. We might say that the song he foretells is the one we are reading. He praises her only for her ‘constancy’. We have also seen her deceive the suitors for years, get presents out of them, and catch her husband in a trap. Agamemnon was murdered by his own wife, and her faithfulness is what strikes him.",
       "themes": [
         "loyalty",
         "narration"
@@ -1332,7 +1332,7 @@
       "reference": "Book 24",
       "stage": "books-21-24",
       "context": "The suitors’ families have armed to avenge them. Odysseus is swooping on them ‘like a soaring eagle’ when a thunderbolt lands at Athene’s feet.",
-      "analysis": "The poem ends by stopping its hero. Left to himself he would kill every man on the field, and the feud between the houses of Ithaca would run for generations; it takes Zeus’s thunderbolt and a direct order to end it. The peace is imposed from above, and the poem is honest about that. A poem that began with gods discussing human responsibility finishes by admitting that revenge has no natural stopping place.",
+      "analysis": "Athene has already told both sides to stop, and the men of Ithaca have dropped their weapons and run. It is Odysseus who goes on, and it takes a thunderbolt and an order given to him by name to prevent him. The dead suitors have fathers and brothers, and nobody on the field has suggested any other way of settling the matter. The gods make the peace, as they made the arrangements for his return in Book 1.",
       "themes": [
         "justice"
       ],

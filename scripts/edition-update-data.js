@@ -355,18 +355,18 @@ const editionUpdateBooks = [
       { label: 'Roman names', text: 'Notes explain Butler’s Victorian vocabulary and his use of Roman names for Greek gods and heroes.' }
     ],
     overview: [
-      'The poem begins with the quarrel between Achilles and Agamemnon. When Achilles withdraws from the battle, the Greeks start losing, and the poem shows what a code of honour costs when a man’s whole identity depends on public recognition.',
-      'Hector’s defence of Troy, Patroclus’s decision to enter battle and Achilles’ return after his friend’s death move the poem from anger towards catastrophic revenge. The ending does not celebrate the city’s fall; it pauses over Priam’s appeal and the funeral of Hector.',
-      'Butler’s prose prioritises clarity and narrative movement. The notes explain unfamiliar language, the social and religious world of the poem and the terminology of Homeric warfare without requiring readers to know ancient Greek.'
+      'Achilles and Agamemnon quarrel over a captive woman. Achilles withdraws from the battle, and the Greeks begin to lose. Because honour is something that other people give, and can take back, he feels that he has been left with nothing, and for a long time he will not listen to any offer.',
+      'Hector drives the Greeks back to their ships. Patroclus goes out to save them in Achilles’ armour, and is killed. Achilles then returns to the fighting for the sake of revenge. The poem does not go on to the fall of the city. It ends with Priam’s visit to Achilles and the funeral of Hector.',
+      'Butler wanted his prose to be easy to read, and it keeps the story moving. The notes explain unfamiliar words, the society and religion of the poem and the terms used for weapons and fighting. No knowledge of Greek is needed.'
     ],
     editorial: [
       'Each book of the poem has a summary and a note on its context. Longer essays introduce Homer, Samuel Butler’s translation, oral poetry, the Homeric question, the history that may lie behind Troy, and how the poem came down to us.',
       'Character studies and critical essays follow honour, glory, death, fate, the gods, the speeches, the similes and the fighting, and what later readers have made of Achilles, Hector, Priam and the war.'
     ],
     topics: [
-      { title: 'Anger and honour', body: 'Achilles’ withdrawal makes the demands of heroic status visible through the suffering that follows.' },
+      { title: 'Anger and honour', body: 'Achilles leaves the battle because he has been dishonoured in public, and many Greeks are killed as a result.' },
       { title: 'Mortality and glory', body: 'The heroes want lasting fame, and the poem never forgets that their bodies can be broken and that their families will grieve.' },
-      { title: 'A human ending', body: 'Priam comes to Achilles in the enemy camp, and the poem ends with a funeral.' }
+      { title: 'Priam and Achilles', body: 'Priam comes to Achilles in the enemy camp, and the poem ends with a funeral.' }
     ]
   }),
   inCollection('shakespeare', {

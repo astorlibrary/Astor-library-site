@@ -794,9 +794,9 @@ const remainingBooks = [
       'Each chapter is followed by a recap and, separately, notes on its history. The introduction covers the writing of the novel, its first reception and its revival.'
     ],
     topics: [
-      { title: 'Place and division', body: 'The Gold Coast, New York and the valley of ashes organise social distance as well as geography.' },
-      { title: 'Money in 1922', body: 'Prices, brands, advertising, motoring and Prohibition give material form to the novel’s social world.' },
-      { title: 'First reception and revival', body: 'The publication history follows the distance between the novel’s initial response and its later reputation.' }
+      { title: 'Place and division', body: 'Notes on the North Shore of Long Island, on Queens and on Manhattan as they were in 1922.' },
+      { title: 'Money in 1922', body: 'Notes on prices, brand names, advertisements, motor cars and Prohibition.' },
+      { title: 'First reception and revival', body: 'How the novel was received in 1925, and how it came to be read so widely after 1945.' }
     ]
   }),
   inCollection('modern', {

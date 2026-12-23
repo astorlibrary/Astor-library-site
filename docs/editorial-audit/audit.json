@@ -239,6 +239,21 @@
   "status": "reviewed and corrected",
   "uncertain": []
  },
+ "common-sense-and-the-american-crisis": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [],
+  "pages": [
+   "data/books/common-sense-and-the-american-crisis.json",
+   "books/common-sense-and-the-american-crisis"
+  ],
+  "sources": [
+   "Project Gutenberg eBooks 147 and 3741"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Sales figures, the parts played by Rush and Bell, and the 1772 pamphlet on the Excise are from general knowledge."
+  ]
+ },
  "cricket-on-the-hearth": {
   "changes": "Record corrected; book page consolidated by removing three sections that repeated the introduction.",
   "issues": [
@@ -273,6 +288,31 @@
   "status": "reviewed",
   "uncertain": [
    "Proverb history for 'discretion is the better part of valour': a comparable sentence is recorded in Caxton (1477) by proverb dictionaries, so the note says only that the modern saying comes from this line."
+  ]
+ },
+ "doctor-faustus": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "The final soliloquy was given as fifty-seven lines in one place and fifty-odd in another; it is about sixty.",
+   "'This is hell' was placed in Faustus's study; he is in the grove.",
+   "The Chorus and the scholars were said to have been taught the Troy story by Faustus; unsupported.",
+   "In the Pope scene Faustus was said to learn that he will be excommunicated; he is told that he will be cursed with bell, book and candle.",
+   "Despair was called the sin that cannot be forgiven; removed as a statement of doctrine that the play does not make.",
+   "The Vanholt/Anhalt court was put at 'a day's ride' from Wittenberg; unsupported.",
+   "The 1604 text was put at 'half the length of Hamlet'; too confident, and removed.",
+   "The page said that the play was 'probably being performed' in 1592-93; the date is disputed and is now given as such."
+  ],
+  "pages": [
+   "data/books/doctor-faustus.json",
+   "books/doctor-faustus",
+   "passage-room/doctor-faustus-thousand-ships"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 779 (Dyce)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Privy Council intervention over Marlowe's degree, Henslowe's records, the dates of Goethe's Faust and the arguments for 1588-89 are from general knowledge."
   ]
  },
  "dorian-gray": {
@@ -320,6 +360,21 @@
    "Details of the Rosenbach notes, the first edition's binding and price, the stage versions and the films are from general knowledge and were checked for plausibility only."
   ]
  },
+ "e-f-benson-ghost-stories": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [],
+  "pages": [
+   "data/books/e-f-benson-ghost-stories.json",
+   "books/e-f-benson-ghost-stories"
+  ],
+  "sources": [
+   "Project Gutenberg eBooks 72421 and 60339"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Stories were sampled against the texts and not checked line by line."
+  ]
+ },
  "edward-iii": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -337,6 +392,32 @@
   "status": "reviewed",
   "uncertain": [
    "Capell's edition of 1760 is cited from general reference knowledge."
+  ]
+ },
+ "ethan-frome": {
+  "changes": "Record and close reading rewritten. Book page read and left as it was.",
+  "issues": [
+   "'He looks as if he was dead and in hell now!' was attributed to Harmon Gow; the narrator says it.",
+   "Andrew Hale was said to appear first in Chapter VIII; he appears in Chapter IV.",
+   "Mrs Hale was called the first person into the house after the accident; the text does not say so.",
+   "Ethan was said to have a newspaper that he never opens; the text does not say so.",
+   "The cat was said to be startled off the table.",
+   "Wharton was called the first woman to receive a Pulitzer Prize; she was the first to win it for a novel.",
+   "A real town was given as the model for Bettsbridge without evidence.",
+   "The close reading said that the frame closes at the post-office; it closes in Mrs Hale's parlour."
+  ],
+  "pages": [
+   "data/books/ethan-frome.json",
+   "books/ethan-frome",
+   "passage-room/ethan-frome-bit-by-bit"
+  ],
+  "sources": [
+   "Standard Ebooks text",
+   "https://en.wikipedia.org/wiki/Ethan_Frome"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Wharton's 1922 introduction, her remark in A Backward Glance, the Lenox accident of 1904 and Trilling's essay are from general knowledge."
   ]
  },
  "great-expectations": {
@@ -362,6 +443,48 @@
   "uncertain": [
    "Sources disagree on whether the altered last sentence first appeared in 1862 or 1868; the page says 'a later edition'.",
    "Restoration House as the model for Satis House, and Buss's Pickwick plates, are from general knowledge and were not looked up."
+  ]
+ },
+ "gullivers-travels": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "The King of Brobdingnag was said to keep 'a small army'; Gulliver gives 176,000 foot and 32,000 horse, though unpaid.",
+   "The Laputan king was said to spare the towns below because his own estates are there; it is his ministers who have estates there.",
+   "Gulliver was said to admit his own pride a few lines before he condemns it; he does not.",
+   "1,728 meals corrected to the 1,724 printed in the text.",
+   "Glumdalclitch was called the only person in four voyages who loves him, and his first thought on escaping was said to be of her grief; both overstated.",
+   "Nagasaki was called the one real country that Gulliver visits.",
+   "Thackeray was said to have softened his view later; unsupported and removed.",
+   "A Modest Proposal was tied to a famine; reworded."
+  ],
+  "pages": [
+   "data/books/gullivers-travels.json",
+   "books/gullivers-travels",
+   "passage-room/gullivers-travels-odious-vermin"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Publication history (Motte 1726, Faulkner 1735), Swift's letter to Pope, Orwell's and Thackeray's remarks, and the political identifications are from general knowledge."
+  ]
+ },
+ "heart-of-darkness": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "The glass beads alone were said to be worth several elephant tusks; Marlow says it of everything that the woman wears."
+  ],
+  "pages": [
+   "data/books/heart-of-darkness.json",
+   "books/heart-of-darkness"
+  ],
+  "sources": [
+   "1902 Blackwood text (Internet Archive scan)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Statements about the reception of the book, including Achebe, are paraphrased from general knowledge."
   ]
  },
  "henry-iv-parts-1-and-2": {
@@ -504,6 +627,162 @@
    "Buc's note about Charles Tilney is a disputed document; it is reported as evidence, not as proof."
   ]
  },
+ "lyrical-ballads": {
+  "changes": "Record and close reading rewritten. Book page read and left as it was.",
+  "issues": [
+   "Johnny's couplet in 'The Idiot Boy' was called synaesthesia; he takes the owls for cocks and the moon for the sun.",
+   "'We murder to dissect' was placed in the stanza about science and art; it ends the stanza before.",
+   "The 1802 Preface was said to have added 'the spontaneous overflow of powerful feelings'; the phrase is already in the Preface of 1800.",
+   "The girl in 'We Are Seven' was said to answer every argument with the same three words, and Martha Ray to repeat the same two; neither is so.",
+   "The volume was described as twenty-two ballads before the last poem; several are in blank verse.",
+   "The distance from Alfoxden to Nether Stowey was given as three miles and as four; now 'a few miles'.",
+   "The book was said to be issued in Bristol by Cottle; it was printed there and most copies were sold to J. and A. Arch of London.",
+   "The close reading said that Wordsworth avoids the word 'spirit', which he uses, and that the Preface described how the two poets divided the work, which Coleridge does in Biographia Literaria."
+  ],
+  "pages": [
+   "data/books/lyrical-ballads.json",
+   "books/lyrical-ballads",
+   "passage-room/tintern-abbey-sense-sublime"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 9622"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The Fenwick notes, Shelvocke's voyage, Darwin's Zoonomia, Southey's review and later revisions are from general knowledge."
+  ]
+ },
+ "m-r-james-collected-ghost-stories": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "Karswell was called James's one true villain, and his story the only one in which the trap can be reversed; Mr Abney is as much a villain.",
+   "The summary of 'The Stalls of Barchester Cathedral' had the wrong plot.",
+   "Paxton was said to be followed home; he is followed at Seaburgh.",
+   "James was said to want a window of escape that is then closed; he says that a loophole should be too narrow to be quite practicable.",
+   "The stories in A Thin Ghost were dated to the war and after; two were printed before it.",
+   "He was said to have stayed at King's for most of his life; he left for Eton in 1918.",
+   "'Never been out of print' and 'the church is never a refuge' removed; Dennistoun's crucifix protects him."
+  ],
+  "pages": [
+   "data/books/m-r-james-collected-ghost-stories.json",
+   "books/m-r-james-collected-ghost-stories"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 8486 (the 1904 volume)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The later volumes were not available in a checked text, so plot details of stories published after 1904, and the Cambridge Review dates, are from general knowledge."
+  ]
+ },
+ "moby-dick": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "Pip was said to be lost in the Pacific; the ship has not reached it.",
+   "Chapter 23 was called the shortest chapter; Chapter 122 is far shorter.",
+   "'Some certain significance lurks in all things' was analysed as Ahab's; it is the narrator's.",
+   "The Symphony was dated three days before the chase; the whale is sighted the next day.",
+   "Queequeg's tattoos were said to be his whole history; they are a theory of the heavens and the earth.",
+   "The voyage was implied to go round Cape Horn; it goes by the Cape of Good Hope.",
+   "Six people were said to read the coin after Ahab; there are seven.",
+   "A line from Ahab's last speech was called his last words."
+  ],
+  "pages": [
+   "data/books/moby-dick.json",
+   "books/moby-dick",
+   "passage-room/moby-dick-call-me-ishmael"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The revival (Weaver, Kent, Lawrence), C. L. R. James, Morrison and Welles are from general knowledge."
+  ]
+ },
+ "mrs-dalloway": {
+  "changes": "Record and close reading rewritten. Book page read and left as it was.",
+  "issues": [
+   "Clarissa was said to have been rude about a neighbour's affair; the squire had married his housemaid, who had already had a child.",
+   "The dirge from Cymbeline was said to be sung over a body; Imogen only seems to be dead.",
+   "The sentence about leaden circles was said to return for the last time just after a death; its four appearances are now described more exactly.",
+   "An opening sentence was said to withhold its verb for forty words.",
+   "The girlhood scene was dated thirty-four years earlier as if the text said so."
+  ],
+  "pages": [
+   "data/books/mrs-dalloway.json",
+   "books/mrs-dalloway",
+   "passage-room/mrs-dalloway-flowers-herself"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The Modern Library introduction, Woolf's diary, the War Office committee of 1922 and the biography are from general knowledge."
+  ]
+ },
+ "narrative-of-the-life-of-frederick-douglass": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "The first attempt to escape was dated 1836; the Narrative says 1835.",
+   "Freeland was called his employer in 1835; it was 1834 and 1835.",
+   "Six men were said to have planned to go; Sandy had withdrawn.",
+   "Hugh Auld was called a shipbuilder; he was a foreman in a shipyard.",
+   "The surname was said to be chosen over a breakfast table; not in the text.",
+   "Douglass's mother was said to have visited 'perhaps five times'; he says four or five."
+  ],
+  "pages": [
+   "data/books/narrative-of-the-life-of-frederick-douglass.json",
+   "books/narrative-of-the-life-of-frederick-douglass",
+   "passage-room/douglass-pathway-freedom"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The birth date now accepted, later research on the year with Covey, and details of the escape from his later autobiography are from general knowledge."
+  ]
+ },
+ "notes-from-underground": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [],
+  "pages": [
+   "data/books/notes-from-underground.json",
+   "books/notes-from-underground"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 36034 (Garnett)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Dostoevsky's letter to his brother about the censor, and the allusions to Diderot and Plato, are from general knowledge."
+  ]
+ },
+ "paradise-lost": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "The first sentence was said to withhold its verb for sixteen lines; 'Sing' is in line 6.",
+   "Book IV was called the one place where Satan finds good attractive; it happens again in Book IX.",
+   "'Be lowly wise' was called Raphael's parting advice; he goes on talking for some time.",
+   "The Son was said to kneel to clothe Adam and Eve; not in the text.",
+   "The poem was said to be near completion at Chalfont; Ellwood was given a complete manuscript there.",
+   "The folio of 1688 was said to have made the poem a national monument; unsupported."
+  ],
+  "pages": [
+   "data/books/paradise-lost.json",
+   "books/paradise-lost",
+   "passage-room/paradise-lost-mind-its-own-place"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Ellwood's account, the contract, the note on the verse, and the paraphrases of Johnson, Lewis, Fish, Blake, Shelley and Eliot are from general knowledge."
+  ]
+ },
  "pericles-prince-of-tyre": {
   "changes": "All reader-facing copy on the book page rewritten in the source data: synopsis, edition description, plot, language, sources, characters and questions.",
   "issues": [
@@ -541,6 +820,69 @@
   "status": "reviewed and corrected",
   "uncertain": [
    "AQA listing is dated 'checked July 2026' on the page and has not been rechecked: FOR THE PUBLISHER."
+  ]
+ },
+ "puddnhead-wilson": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "Wilson was said to be elected mayor because of the trial; he is mayor before the murder.",
+   "Four thieving slaves were said to be sold; three confessed and were sold, and Roxy had not stolen.",
+   "The disclosure to Tom was dated wrongly, and said to come thirteen chapters before the trial; it is in Chapter IX, twelve before.",
+   "'Tell the truth or trump' was called the first motto in the book; it is not.",
+   "Roxy was said to be able to hang Tom with a sentence; she could have him sold.",
+   "The Judge was called sixty; he is a year or two older."
+  ],
+  "pages": [
+   "data/books/puddnhead-wilson.json",
+   "books/puddnhead-wilson"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 102"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The history of fingerprinting (Herschel, Faulds, Galton), Leavis and Fiedler, and Twain's account of the 'literary Caesarean operation' are from general knowledge."
+  ]
+ },
+ "red-badge-of-courage": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "The context of the flag quotation said that Henry was taking the colours from a dying sergeant; the sentence comes just before the sergeant is hit, and he is dead when they seize it.",
+   "The close reading said that Jim Conklin dies by the roadside; he dies in a field."
+  ],
+  "pages": [
+   "data/books/red-badge-of-courage.json",
+   "books/red-badge-of-courage",
+   "passage-room/red-badge-sun-like-a-wafer"
+  ],
+  "sources": [
+   "Standard Ebooks text",
+   "https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Crane's remark to Conrad, Wells's and Conrad's comments and the history of the 1951 film are from general knowledge."
+  ]
+ },
+ "robinson-crusoe": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "The Portuguese captain was said to be met again nearly thirty years later; it is more than thirty.",
+   "He was described as wholly generous; he also buys Xury.",
+   "The last chapter was said to end with wolves, and Crusoe to finish with a fleet of settlers; it ends with a later visit to the island.",
+   "Several superlatives removed ('the most frightening moment in eighteenth-century English fiction')."
+  ],
+  "pages": [
+   "data/books/robinson-crusoe.json",
+   "books/robinson-crusoe",
+   "passage-room/robinson-crusoe-footprint"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Selkirk, Defoe's pillory, Rousseau, Joyce's lecture, Watt and Stevenson are from general knowledge."
   ]
  },
  "scholarly-editions": {
@@ -663,6 +1005,50 @@
   "status": "corrected",
   "uncertain": []
  },
+ "sleepy-hollow-and-other-stories": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "Bierce's 'The Boarded Window' was set in Missouri in one place and Ohio in another; it is near Cincinnati, Ohio.",
+   "The remark about the anaconda was placed at the Van Tassels' table; it explains why Ichabod's wages were not enough.",
+   "Goodman Brown was said not to take his wife's hand in the street; he passes without a greeting.",
+   "All three of Poe's narrators were said to insist on their sanity; the narrator of 'Usher' does not.",
+   "'The Outsider' was linked to an antiquarian New England; it has no such setting.",
+   "The close reading counted five similes; there are four."
+  ],
+  "pages": [
+   "data/books/sleepy-hollow-and-other-stories.json",
+   "books/sleepy-hollow-and-other-stories",
+   "passage-room/sleepy-hollow-ichabod-crane"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/41",
+   "https://www.gutenberg.org/ebooks/1617",
+   "https://www.gutenberg.org/ebooks/13334",
+   "https://www.gutenberg.org/ebooks/4366",
+   "https://www.gutenberg.org/ebooks/512",
+   "https://www.hplovecraft.com/writings/texts/fiction/o.aspx"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "First-publication dates and Poe's work at Burton's are from general knowledge."
+  ]
+ },
+ "songs-of-innocence-and-of-experience": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [],
+  "pages": [
+   "data/books/songs-of-innocence-and-of-experience.json",
+   "books/songs-of-innocence-and-of-experience"
+  ],
+  "sources": [
+   "Sampson's edition of 1905",
+   "Project Gutenberg text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Notebook drafts, the ages of climbing boys, Lamb's letter of 1824 and the edition of 1839 are from general knowledge."
+  ]
+ },
  "tess-of-the-durbervilles": {
   "changes": "Record rewritten; page and close reading rewritten.",
   "issues": [
@@ -686,6 +1072,64 @@
    "Names of the two sketches published separately in 1891 are from general knowledge."
   ]
  },
+ "the-adventures-of-tom-sawyer": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "Huck was said to get no share of the welcome at the funeral; Tom protests, and Aunt Polly welcomes him.",
+   "Huck was called the one of the three with a murder on his mind; Tom saw it too.",
+   "Chapter 23 was said to leave Tom terrified for months; his fear belongs to Chapter 24.",
+   "The trial was said to happen because two children signed a shingle; it does not."
+  ],
+  "pages": [
+   "data/books/the-adventures-of-tom-sawyer.json",
+   "books/the-adventures-of-tom-sawyer"
+  ],
+  "sources": [
+   "Standard Ebooks text"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Publication history, Hannibal, Howells's advice and the film of 1938 are from general knowledge."
+  ]
+ },
+ "the-awakening": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "The passage about the sea was said to come back in the last chapter with almost no alteration; it is shorter, and leaves out a phrase.",
+   "Victor was said to be hammering at a shutter; he is mending a corner of the gallery.",
+   "The wedding ring was said to go back on within the paragraph; the maid finds it at the end of the chapter.",
+   "The swim was described as a few yards of shallow water; unsupported.",
+   "The 'courageous soul' speech was called the last piece of dialogue; it is not."
+  ],
+  "pages": [
+   "data/books/the-awakening.json",
+   "books/the-awakening"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/kate-chopin/the-awakening"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Louisiana law on married women's property, Seyersted, Cather's review and Toth's findings about the St Louis libraries are from general knowledge."
+  ]
+ },
+ "the-brothers-karamazov": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered."
+  ],
+  "pages": [
+   "data/books/the-brothers-karamazov.json",
+   "books/the-brothers-karamazov"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/28054"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Freud, Bakhtin, the Ilyinsky case, the visit to Optina and the letters are paraphrased from general knowledge."
+  ]
+ },
  "the-chimes": {
   "changes": "Light corrections to the record; book page copy corrected in the generator data.",
   "issues": [
@@ -700,6 +1144,96 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": []
+ },
+ "the-death-of-ivan-ilyich": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "Ivan was said to die of a fall; he is hurt in it, and dies of the illness that follows.",
+   "'It's only a bruise' was called the last carefree thing that he says; unsupported.",
+   "His recognition that his life was a deception was placed at the end; it comes after communion in Chapter XI."
+  ],
+  "pages": [
+   "data/books/the-death-of-ivan-ilyich.json",
+   "books/the-death-of-ivan-ilyich"
+  ],
+  "sources": [
+   "Maude translation (Internet Archive transcription)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Mechnikov, diary dates, Stasov, Tchaikovsky, Heidegger and Nabokov are from general knowledge."
+  ]
+ },
+ "the-diary-of-a-nobody": {
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "issues": [
+   "The blanc-mange was said to last five days; it lasts from Wednesday to Saturday.",
+   "The entry about the freehold was called the last but one; it is the last.",
+   "A remark about ambition was said to end its chapter; another follows.",
+   "Carrie's speech was dated to the morning after the ball; it is two days after.",
+   "The letter addressed to 'Pewter' was called the third attempt; it is the second.",
+   "The scraper was said to trip four callers; there are five.",
+   "The dream about ice was called the single imaginative thing that Pooter produces."
+  ],
+  "pages": [
+   "data/books/the-diary-of-a-nobody.json",
+   "books/the-diary-of-a-nobody"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1026"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The Grossmiths' biographies and the later adaptations are from general knowledge."
+  ]
+ },
+ "the-duchess-of-malfi": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "The page said that the brothers have ordered permanent mourning; they forbid her to marry again.",
+   "'I can do both like a prince' was said to be spoken to an empty room; Ferdinand has come in and hears it.",
+   "The close reading spoke of the Duchess's widowhood in prison; Antonio is alive, though she believes that he is dead.",
+   "The page said that two children of the marriage are only apparently dead at the time of the tomb-maker's visit without explaining the wax figures; reworded."
+  ],
+  "pages": [
+   "data/books/the-duchess-of-malfi.json",
+   "books/the-duchess-of-malfi",
+   "passage-room/duchess-of-malfi-still"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 2232",
+   "Project Gutenberg eBook 12915 (The White Devil, for the repeated couplet)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "This text divides Act I into three scenes, so the proposal is cited as 1.3; many editions have one scene, and the close reading says so.",
+   "The first performance (about 1613-14) and the route of the story through Bandello, Belleforest and Painter are from general knowledge."
+  ]
+ },
+ "the-great-gatsby": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. Page copy rewritten in the generator data; close reading rewritten.",
+  "issues": [
+   "‘Her voice is full of money’ was placed in Gatsby’s house, with Daisy speaking in the next room. Gatsby says it outside the Buchanans’ house.",
+   "Jordan’s ‘honest, straightforward person’ was called her reply to Nick’s ‘I’m thirty’. She says it first, and does not answer him.",
+   "‘Rotten driver’ was set on the way back from a party. The two are staying at a house-party.",
+   "Nick’s ‘You’re worth the whole damn bunch’ was called the last thing Gatsby hears from anyone. Nick calls to him again, and his servants speak to him later.",
+   "The carelessness theme said that nobody in the car is inconvenienced. Gatsby was in it, and is killed as a result.",
+   "Myrtle’s flat was called one room; it has a living-room, a dining-room, a bedroom and a bath.",
+   "Nick was called the only mourner; Gatsby’s father, Owl Eyes and some servants are there.",
+   "The Eggs were said to be described in Chapter 2 (they are in Chapter 1). Jordan’s moved golf ball was stated as fact, where the novel gives it as a rumour."
+  ],
+  "pages": [
+   "books/the-great-gatsby",
+   "study/the-great-gatsby",
+   "passage-room/great-gatsby-boats-against-the-current"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/text/single-page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The quotations follow an online text with British spelling and ‘orgiastic’. The Astor edition is said to follow the first edition (American spelling, ‘orgastic’). The publisher should decide which to quote."
+  ]
  },
  "the-haunted-man-and-the-ghosts-bargain": {
   "changes": "Record, page and close reading corrected.",
@@ -720,6 +1254,77 @@
    "Typhus in 1847 and the return of cholera (note 9) are from general knowledge."
   ]
  },
+ "the-hound-of-the-baskervilles": {
+  "changes": "Quotation notes and some themes and techniques rewritten. The page was read and left as it was.",
+  "issues": [
+   "Beryl’s warning letter was called the one act that she dared against her husband. She also warns Watson on the moor, and refuses to act as a decoy."
+  ],
+  "pages": [
+   "books/the-hound-of-the-baskervilles",
+   "study/the-hound-of-the-baskervilles"
+  ],
+  "sources": [
+   "George Newnes edition, 1902 (Internet Archive scan)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-house-on-the-borderland": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note.",
+  "issues": [
+   "The summary, the last stage and three other entries stopped at the vision of the end of the world and said that the Recluse ends alone in space. He comes back to his study, and the last five chapters (Pepper’s dust, the new dog, the wound that spreads, the opening trap-door, the unfinished word) had been left out.",
+   "Mary was said to be told nothing and to cook through the siege. She runs from the creatures with her brother, tries to unbolt the back door and is locked in her room; he tells her that the dog was hurt by a wildcat.",
+   "Four quotations had the wrong chapter: ‘the face of a swine’ is in ‘The House in the Arena’, the dog’s dust in ‘The Noise in the Night’, and the Sun of Darkness in ‘The Dark Sun’.",
+   "‘That little hill of ash’ was called four words."
+  ],
+  "pages": [
+   "books/the-house-on-the-borderland",
+   "study/the-house-on-the-borderland"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/10002"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-iliad": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. Page copy revised in the generator data; close reading rewritten.",
+  "issues": [
+   "The close reading said that Hector had already told Andromache that Troy will fall when he speaks of facing the Trojans. He says it immediately afterwards.",
+   "The sceptre of Book 1 was described as the authority of kings; it is held by whoever is speaking in the assembly.",
+   "The note on Achilles’ two fates said that he reverses his choice only when Patroclus dies. He has already stopped talking of sailing before the ambassadors leave (Book 9)."
+  ],
+  "pages": [
+   "books/the-iliad",
+   "study/the-iliad",
+   "passage-room/iliad-hectors-helmet"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/2199"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-importance-of-being-earnest": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. The page was read and left as it was.",
+  "issues": [
+   "Lane’s ‘I didn’t think it polite to listen’ was called the fourth line of the play; it is the second speech.",
+   "‘The truth is rarely pure’ was said to be spoken while Algernon is pressing Jack about Cecily. It answers Jack’s ‘the whole truth pure and simple’.",
+   "Both diaries were called records of events that never happened. Gwendolen’s entry records a real proposal, and so does Cecily’s last one.",
+   "The run was said to have ended when Wilde was tried and imprisoned; it closed in May 1895, after his arrest and before his conviction."
+  ],
+  "pages": [
+   "books/the-importance-of-being-earnest",
+   "study/the-importance-of-being-earnest"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/oscar-wilde/the-importance-of-being-earnest/text/single-page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The online text prints ‘handbag’; the 1899 edition has ‘hand-bag’. Quotations have been left as in the named source."
+  ]
+ },
  "the-london-prodigal": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -734,6 +1339,88 @@
    "Project Gutenberg text of the play (ebook 4031)"
   ],
   "status": "reviewed",
+  "uncertain": []
+ },
+ "the-man-who-was-thursday": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. Page copy and close reading rewritten.",
+  "issues": [
+   "Syme’s election was placed in Chapter II, and the breakfast with Sunday in Chapter III. The election is in Chapter III and the breakfast in Chapter V.",
+   "Gregory was said to lose his seat by being honest about his convictions. He loses it because he makes a mild speech in order to deceive Syme.",
+   "Syme was said to meet six others and their president; there are five.",
+   "Four more blue cards were said to appear; there are five.",
+   "The number of chases was given as five without any evidence."
+  ],
+  "pages": [
+   "books/the-man-who-was-thursday",
+   "study/the-man-who-was-thursday",
+   "passage-room/man-who-was-thursday-victoria"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1695"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Chesterton’s comments on Sunday (Nature, not God) and the dating of his introduction to Job (1907) are from general knowledge."
+  ]
+ },
+ "the-moonstone": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. Page copy rewritten in the generator data; close reading rewritten.",
+  "issues": [
+   "The diamond was said in three places to have been stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that sack and is taken to Benares; the diamond is seized in the reign of Aurungzebe, early in the eighteenth century.",
+   "Ezra Jennings was said to ask for nothing except to be remembered. He asks that his grave should be forgotten.",
+   "Jennings’s hair was described as black on one side and white on the other; it is black on the top of his head and white at the sides.",
+   "Miss Clack was said to leave The Serpent at Home for her aunt to find; she hands it to her.",
+   "Godfrey’s proposal was placed in the first three chapters of Miss Clack’s narrative; it is in Chapter V.",
+   "The Indians were said to go overboard and swim ashore; they steal a boat.",
+   "The novel was said to have three hundred pages to run after Franklin finds his name on the nightgown; about a third of it remains.",
+   "Collins’s 1877 play was said only to have cut the narrators; it left out Rosanna Spearman, Ezra Jennings and the Indians."
+  ],
+  "pages": [
+   "books/the-moonstone",
+   "study/the-moonstone",
+   "passage-room/moonstone-robinson-crusoe"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/wilkie-collins/the-moonstone/text/single-page",
+   "https://www.wilkie-collins.info/play_moonstone.htm",
+   "https://en.wikipedia.org/wiki/The_Moonstone"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-odyssey": {
+  "changes": "Targeted edits to the summary, stages, characters, themes and most quotation notes, whose closing sentences were often epigrams. Page copy and close reading rewritten. The analytical content of the record has been kept.",
+  "issues": [
+   "The ten-year delay was said to follow from Odysseus’s shouting his name to the Cyclops; seven of the ten years are spent on Calypso’s island.",
+   "Penelope was said to go on weaving after Telemachus sends her upstairs in Book 1; she weeps until Athene sends her to sleep.",
+   "The page used both Athena and Athene; Athene is now used throughout, as in the study guide."
+  ],
+  "pages": [
+   "books/the-odyssey",
+   "study/the-odyssey",
+   "passage-room/odyssey-olive-bed"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1727"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The dating of the poem and the history of the book divisions are given as probable."
+  ]
+ },
+ "the-overcoat": {
+  "changes": "Newer record, accurate against the text. Twenty-four small edits to notes and themes that ended in epigrams; one sentence of the page introduction. The page was otherwise left as it was.",
+  "issues": [
+   "The page said that the story ‘started a whole line’ of Russian fiction about poor clerks; now says that many such stories were written after it."
+  ],
+  "pages": [
+   "books/the-overcoat",
+   "study/the-overcoat"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/36238"
+  ],
+  "status": "reviewed and corrected",
   "uncertain": []
  },
  "the-puritan": {

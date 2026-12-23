@@ -122,39 +122,39 @@ module.exports = {
   },
 
   'the-moonstone': {
-    heading: 'A country-house mystery told by its witnesses.',
+    heading: 'A country-house mystery told by its witnesses',
     introduction: [
-      'The Moonstone opens before its English country-house plot, during the British storming of Seringapatam in 1799. A sacred diamond is taken in an act of military violence and later reaches Rachel Verinder as an eighteenth-birthday gift. When it disappears from her room, the household becomes an investigative archive: servants, relatives, visitors and professionals supply accounts written from different positions and at different times. The case is therefore never separate from the people telling it.',
-      'Collins gives each narrator a method and a blind spot. Gabriel Betteredge trusts habit, his place in the household and Robinson Crusoe; Miss Clack mostly displays her own piety; Franklin Blake puts the record together and finds that his own memory cannot be trusted; Ezra Jennings runs an experiment to recover what no witness can tell. Sergeant Cuff is important, but the novel is larger than a single detective. Its solution depends on reading character, medicine, objects, documents and imperial history together.'
+      'The novel begins fifty years before the main story, with the British attack on Seringapatam in 1799. An English officer, John Herncastle, murders three Indians for the sake of a sacred diamond. When he dies he leaves it to his niece, Rachel Verinder, for her eighteenth birthday, and it disappears from her room the same night. Two years later her cousin Franklin Blake asks everyone who had any part in the affair to write down what he or she knows, and these accounts make up the book.',
+      'Each of them has a different way of telling it, and most of them have a favourite mistake. Gabriel Betteredge, the steward, trusts <em>Robinson Crusoe</em> and distrusts women. Miss Clack, who distributes tracts, writes down an offer of marriage word for word and does not see that the man wants money. Franklin Blake sets out to find the thief and is led to himself. Sergeant Cuff solves part of the mystery and is wrong about the rest of it, and it is a doctor’s assistant, Ezra Jennings, who thinks of the experiment that explains what happened.'
     ],
-    movementHeading: 'The diamond’s journey.',
-    movementDeck: 'A prologue of imperial seizure becomes a domestic investigation and finally a question of restitution.',
-    archiveHeading: 'Collins and the first edition.',
-    archiveDeck: 'The author’s portrait and the 1868 title page place the many-voiced investigation beside the form in which its first book readers encountered it.',
-    closeReadingHeading: 'Property, detection and books.',
-    closeReadingDeck: 'The novel’s recurring words keep the stone’s geography, the risks of investigative certainty and Betteredge’s habits of reading in view.',
-    sourcesHeading: 'The serial, the first edition and the documents.',
-    sourcesDeck: 'Publication histories, Collins’s letters and the searchable text distinguish the novel’s documented making from later genre shorthand.',
+    movementHeading: 'The diamond’s journey',
+    movementDeck: 'From a palace in India to a house in Yorkshire, a bank in London, and back again.',
+    archiveHeading: 'Collins and the first edition',
+    archiveDeck: 'A portrait of the author, and the title page of the London edition of 1868.',
+    closeReadingHeading: 'Three phrases from the novel',
+    closeReadingDeck: 'Two of them are used many times. All three are Betteredge’s.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Where to read more about the serial, the first edition and Collins’s life.',
     movements: [
       {
         title: 'A violent inheritance',
         body: [
-          'The prologue makes the diamond stolen property before it becomes Rachel’s property. Colonel Herncastle takes it during the assault on Seringapatam, and the narrative of curses grows around a documented act of conquest and killing. By the time Franklin brings the stone to Yorkshire, celebration and threat are already inseparable.',
-          'The birthday gathers the household and establishes relationships that the later investigation will strain. Rachel’s refusal to explain herself looks obstructive to others, but the reason for her silence is bound to what she believes she has seen. Suspense grows from ethical misreadings as much as missing information.'
+          'Herncastle was not the first person to steal the diamond. It was taken from its shrine at Benares early in the eighteenth century by an officer of the Emperor Aurungzebe, and three Brahmins have followed it ever since. The curse is repeated by several characters and believed by hardly any of them. By the time that Franklin Blake brings the stone to Yorkshire he knows that somebody has been following him.',
+          'The birthday dinner brings many of the important characters together. Next morning the diamond has gone, and Rachel will not speak to Franklin or help the police. Everyone tries to explain her behaviour, and nobody hits on the reason, which is that she saw him take it. The reader does not learn this until the novel is nearly three-quarters over.'
         ]
       },
       {
         title: 'Witnesses, suspicion and the Shivering Sand',
         body: [
-          'Sergeant Cuff reads paint, clothing, timing and behaviour, yet even his powerful inferences are incomplete. Rosanna Spearman’s history and attachment to Franklin make her vulnerable to suspicion and to the household’s failure to understand her. The Shivering Sand is a real quicksand on the coast, and Rosanna Spearman hides the nightgown there before she drowns herself in it.',
-          'The change of narrators does not halt the detection. It exposes how religion, class, loyalty and vanity alter what each witness notices. Miss Clack supplies useful facts while revealing how aggressively a narrator can shape another person into a moral example.'
+          'Sergeant Cuff sees a smear on a newly painted door, and works out from it that somebody in the house must have a stained garment. He then learns that the second housemaid, Rosanna Spearman, has been secretly making a nightgown. He knows that she has been in prison, and concludes that she is helping Rachel to hide the diamond. In fact she is protecting Franklin, with whom she is in love. She hides the stained nightgown in the quicksand called the Shivering Sand, and afterwards drowns herself there.',
+          'Miss Clack takes over when the family goes to London. She dislikes Rachel and admires Godfrey Ablewhite, a popular speaker on behalf of charities. Nearly everything that she tells us about him to his credit turns out to be a reason for suspecting him. Mr Bruff, the family solicitor, then explains what he had found out about Godfrey’s interest in Lady Verinder’s will.'
         ]
       },
       {
         title: 'Experiment, confession and return',
         body: [
-          'Ezra Jennings proposes that Franklin acted under opium without forming an ordinary memory. Repeating the conditions of the birthday night makes the body a form of evidence. The experiment does not solve everything, but it explains how Rachel could see Franklin take the diamond while Franklin remembers nothing: he did it under laudanum.',
-          'The final pursuit reaches London and then points beyond England. The diamond’s return to India closes the route begun at Seringapatam without erasing the deaths and betrayals it produced. The English narrators can complete their record, but they do not own the last meaning of the stone.'
+          'Franklin was given laudanum at the birthday party without knowing it, by a doctor whom he had annoyed. Ezra Jennings, the doctor’s assistant, believes that he moved the diamond while he was under its influence, and proposes to repeat the dose in the same house and see what he does. The experiment shows that Rachel was telling the truth and that Franklin was too. It does not show what became of the stone.',
+          'The diamond has been pledged with a London moneylender. The man who collects it is followed to a public house by the river, and is found dead in bed the next morning. The three Indians have got it back. The last witness, a traveller called Murthwaite, sees it in the forehead of the moon-god at a festival in Kattiawar, and nobody in England knows where it is until they have his letter.'
         ]
       }
     ],
@@ -163,29 +163,29 @@ module.exports = {
         phrase: 'the Indian Diamond',
         title: 'The Indian diamond',
         body: [
-          'The repeated adjective prevents the Moonstone from becoming merely an English heirloom. Even when it sits in a Yorkshire cabinet or a London bank, its name recalls another history of custody and worship. The word ‘Indian’ in these passages keeps reminding readers where the diamond came from, and how.',
-          'The wording also exposes the limits of possession. Characters can inherit, steal, pledge or recover the stone under English law while the narrative continues to ask how it entered that system.'
+          'The family generally call it ‘the Indian Diamond’, even when it is in Rachel’s cabinet in Yorkshire or in a London bank. The name is a convenient one, and nobody who uses it seems to notice that it says to whom the stone belongs.',
+          'In the course of the novel the diamond is stolen, bequeathed, given as a present and pledged for a loan. English law has something to say about each of these. It has nothing to say about how Herncastle came to own it, although his cousin’s letter has told us.'
         ]
       },
       {
         phrase: 'detective-fever',
         title: 'Detective-fever',
         body: [
-          'Betteredge’s comic phrase catches a formal change in the novel. Once Sergeant Cuff starts asking questions, every detail looks like a clue and everyone in the house is a possible suspect. Detection is not confined to the police officer; it reorganises the household’s attention.',
-          '“Fever” also implies distortion. An appetite for solutions can produce premature certainty, especially when class prejudice supplies an easy explanation for difficult behaviour.'
+          'Betteredge uses this phrase when Sergeant Cuff takes him down to the beach to look for footprints, and he comes back to it whenever he is ashamed of being so interested. He is a respectable servant, and thinks it wrong to suspect the people he works for or with. He finds, however, that he cannot stop.',
+          'A fever is an illness, and the people who catch this one do not always see clearly. Cuff is quite sure of Rachel’s guilt, and other people in the house are ready to believe anything of Rosanna, because she has been in prison.'
         ]
       },
       {
         phrase: 'Robinson Crusoe',
         title: 'Betteredge’s Robinson Crusoe',
         body: [
-          'Betteredge returns to Defoe’s novel for guidance, opening it as though any page will comment on the present crisis. The running joke establishes his distinctive voice, but it also places one foundational story of English trade, mastery and colonial possession inside another.',
-          'His reading practice is affectionate and absurd. It reminds us that witnesses do not approach events empty-handed: they carry favourite books, assumptions and phrases that decide what counts as sense.'
+          'Betteredge opens the book at random when he is in difficulties, and always finds a passage that seems to fit. It is a joke, and Collins keeps it going to the last page of Betteredge’s last narrative, in which the book foretells the birth of a child. Defoe’s story is about an Englishman who makes himself master of an island and is served by a man of another race, and Betteredge never remarks on it.',
+          'In a crisis another man of his age and position might be expected to open the Bible. Collins makes fun of the habit, and is plainly fond of it. He also uses it to show how Betteredge treats evidence, since he always finds what he is looking for.'
         ]
       }
     ],
-    contextHeading: 'Weekly parts, India and the detective.',
-    contextDeck: 'The novel’s form was shaped by weekly publication, while its mystery draws on histories far beyond the country house.',
+    contextHeading: 'Weekly parts, India and the detective',
+    contextDeck: 'How the novel was published, the war in which it begins, and the opium that solves the mystery.',
     contexts: [
       {
         label: 'Serial form',
@@ -207,7 +207,7 @@ module.exports = {
         label: 'Detection and medicine',
         title: 'Detection and opium',
         body: [
-          'T. S. Eliot called it “the first, the longest, and the best of modern English detective novels”, though Poe’s Dupin stories and Dickens’s Inspector Bucket came before it. It has a professional detective, written testimony, physical clues, wrong conclusions and a final reconstruction.',
+          'T. S. Eliot called it ‘the first, the longest, and the best of modern English detective novels’, though Poe’s Dupin stories and Dickens’s Inspector Bucket came before it. It has a professional detective, written testimony, physical clues, wrong conclusions and a final reconstruction.',
           'Collins was taking large doses of laudanum for gout while he wrote the book, and the solution turns on an experiment with opium, devised by Ezra Jennings, a doctor’s assistant who takes the drug himself for an incurable illness.'
         ]
       }
@@ -864,46 +864,46 @@ module.exports = {
   },
 
   'the-great-gatsby': {
-    heading: 'Nick’s account, told in nine chapters.',
+    heading: 'Nick’s account, told in nine chapters',
     introduction: [
-      'The Great Gatsby gives no neutral view of the Jazz Age. Nick Carraway tells the story after leaving the East, arranging a summer of encounters into a retrospective judgement. Information arrives out of order: Gatsby first appears as a silhouette, then as rumour, host and former lover, and only later as James Gatz. We meet the invention before the history underneath it. Nick’s selection (what he withholds, reconstructs and finally condemns) is part of the novel’s action.',
-      'Place performs an equally exact function. East Egg, West Egg, Manhattan, the valley of ashes and the Midwest distinguish inherited position, new money, labour, spectacle and retreat. Cars, trains, telephones, advertising and illicit alcohol keep those spaces connected while distributing risk unequally. Gatsby can cross the bay and fill a house, but he cannot make Daisy’s intervening life disappear. The tragedy grows from treating time as something wealth and performance ought to be able to purchase.'
+      'Nick Carraway tells the story about two years after it happened, when he has gone back to the Midwest, and he does not tell it in order. We see Gatsby first as a figure on a lawn, and then hear the rumours about him. He is a host in the third chapter and a nervous lover in the fifth, and only in the sixth do we learn that he was born James Gatz. Nick says that he was told this much later in the summer, and that he has moved it forward to put an end to the rumours. He has arranged the rest with the same care, and it is reasonable to ask what else he has moved, and why.',
+      'Everybody in the novel can be placed on a map. The Buchanans live in East Egg, among families who have been rich for some time, and Gatsby and Nick in West Egg, among people who have not. Myrtle and George Wilson live beside the ash-heaps on the road to New York, and New York is where Tom goes to meet Myrtle and where Gatsby does his business. All the main characters come from further west, as Nick points out in the last chapter, and he wonders whether this made them unfit for life in the East. Gatsby’s house is directly across the water from Daisy’s. He has bought it for that reason, and it is as near as he can get for five years.'
     ],
-    movementHeading: 'The story, chapter by chapter.',
-    movementDeck: 'Fitzgerald discloses Gatsby in layers, then makes the retrospective narrator judge what the summer revealed.',
-    archiveHeading: 'Fitzgerald and New York in 1922.',
-    archiveDeck: 'A 1917 portrait and a Fifth Avenue roof garden photographed in 1922 place the retrospective story beside its author’s generation and urban setting.',
-    closeReadingHeading: 'Judgement, distance and class.',
-    closeReadingDeck: 'Nick’s opening claim, the changing scale of the green light and Daisy’s voice show how the novel makes interpretation part of its action.',
-    sourcesHeading: 'The manuscript, the first edition and the law.',
-    sourcesDeck: 'Princeton’s drafts, the public-domain text and primary records for Prohibition and copyright provide the evidence behind this account.',
+    movementHeading: 'The story, chapter by chapter',
+    movementDeck: 'The nine chapters cover one summer, from June to the early autumn of 1922.',
+    archiveHeading: 'Fitzgerald and New York in 1922',
+    archiveDeck: 'Fitzgerald in uniform in 1917, the year in which Gatsby meets Daisy, and a New York roof garden in the summer of the novel.',
+    closeReadingHeading: 'Judgement, distance and class',
+    closeReadingDeck: 'Three short passages: Nick on his own habits, the green light, and Gatsby on Daisy’s voice.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Fitzgerald’s drafts at Princeton, a public-domain text of the novel, and records of Prohibition and copyright.',
     movements: [
       {
         title: 'Arrival and social division',
         body: [
-          'Nick rents in West Egg, visits Tom and Daisy Buchanan across the bay and sees Gatsby reaching towards a distant light. The next journey crosses the valley of ashes to George Wilson’s garage and then to Tom and Myrtle’s Manhattan apartment. The movement from polished dinner to violent party makes class power spatial before the plot explains it.',
-          'Nick claims reserve while recording gestures, voices, rooms and racial talk with sharp evaluation. The reader’s first task is therefore not to label him reliable or unreliable once and for all, but to notice how declared tolerance gives him access to other people’s confidences.'
+          'Nick takes a house in West Egg, has dinner with Tom and Daisy Buchanan across the bay, and comes home to see Gatsby stretching out his arms towards a light. In the second chapter Tom takes him to George Wilson’s garage among the ash-heaps, and on to the flat in Manhattan where he meets George’s wife. The first of these evenings is polite and tense. The second ends with Tom breaking Myrtle’s nose, and nobody seems to think that anything will be done about it.',
+          'Nick has said on the first page that he reserves judgement. He then describes Tom’s body, Daisy’s voice and Jordan’s chin in ways that leave little doubt of what he thinks. He does listen, however, and people tell him things. By the end of the second chapter he has learned about two marriages from people who had no business to discuss them.'
         ]
       },
       {
         title: 'Spectacle, rumour and reunion',
         body: [
-          'Gatsby’s party is assembled from music, colour, movement and names. Nick meets his host only after hearing contradictory biographies, so Gatsby exists socially as a collective story before he speaks for himself. Jordan’s account of Daisy gives the spectacle its private purpose.',
-          'The reunion at Nick’s cottage moves through rain, embarrassment, a nearly broken clock and clearing weather. Gatsby’s mansion then becomes a theatre of proof. Once Daisy is physically present, the distant green light becomes an ordinary dock light and loses some of its imaginative force.'
+          'Nick goes to one of Gatsby’s parties, hears that he has killed a man and that he was a German spy, and talks for some time to a stranger who turns out to be Gatsby. The next chapter has his own account of himself, which Nick finds hard to believe. Then Jordan tells Nick about Louisville in 1917, and he understands what the parties are for.',
+          'Gatsby and Daisy meet again at Nick’s cottage, in pouring rain, and Gatsby knocks Nick’s clock off the mantelpiece and catches it. Half an hour later they are both happy. He takes her over his house and shows her everything that he owns. When he tells her about the green light at the end of her dock, Nick supposes that it has stopped meaning anything to him, since she is standing beside him.'
         ]
       },
       {
         title: 'The Plaza and the accident',
         body: [
-          'The history of James Gatz arrives only after Gatsby’s performances have been established. On the hottest day of the summer they drive to the Plaza Hotel, where Gatsby demands that Daisy tell Tom she never loved him. Tom’s inherited position proves harder to displace than Gatsby’s possessions suggest.',
-          'The exchanged cars carry that struggle back through the valley of ashes. Myrtle’s death depends on ownership, mistaken recognition and transferred responsibility, binding the novel’s social geography to its fatal mechanics.'
+          'In Chapter VI we learn about James Gatz, and hear Gatsby say that he can repeat the past. In Chapter VII, on the hottest day of the summer, Tom, Daisy, Gatsby, Jordan and Nick take a suite at the Plaza Hotel. Gatsby asks Daisy to say that she has never loved her husband. She tries, and cannot. Tom then tells her where Gatsby’s money comes from, and is so sure of having won that he sends the two of them home together.',
+          'They had changed cars on the way into town, so that Tom was driving Gatsby’s yellow one when he stopped at the garage. Myrtle saw it. When it comes past again in the evening she runs out to stop it, thinking that Tom is inside. Daisy is driving, with Gatsby beside her, and she does not stop. Gatsby tells Nick that he will say it was he.'
         ]
       },
       {
         title: 'Aftermath',
         body: [
-          'Gatsby waits for a telephone call that does not come. Nick reconstructs the first courtship after its failure, then confronts Gatsby’s death, the nearly empty funeral and the return of people able to retreat into money. His judgement becomes explicit only when action can no longer be repaired.',
-          'The final shore enlarges one man’s backward-looking project into a meditation on beginnings and repetition. Gatsby is often taken as the American Dream in person, but what he wants is a fresh start, and what he means by it is recovering a past he has partly invented.'
+          'Gatsby waits for Daisy to telephone, and she does not. George Wilson, who has found out whose car it was, shoots him in his swimming pool and then shoots himself. Nick arranges the funeral, and hardly anyone comes. When he meets Tom in October he learns that it was Tom who gave Wilson the name. He knows that Daisy was driving, and does not tell him.',
+          'In the last pages Nick lies on the beach, and thinks about the Dutch sailors who came there three hundred years before. The passage has made many readers take Gatsby as a figure of the American Dream. It is worth looking closely at what he does want. He is not trying to make a new life. He would like to go back to 1917 and have the same one over again, with one thing put right.'
         ]
       }
     ],
@@ -912,29 +912,29 @@ module.exports = {
         phrase: 'reserve all judgments',
         title: 'Nick’s claim to reserve judgement',
         body: [
-          'The opening presents suspended judgement as advice and personal habit. Yet Nick’s narration assigns moral, aesthetic and social value constantly. The contradiction is productive: reserving judgement makes him a receiver of confidences, while writing later allows him to order those confidences into a verdict.',
-          'Readers can ask where Nick’s patience turns into complicity, where his disgust becomes insight, and which characters he describes only from the outside.'
+          'Nick has the habit from his father, and he describes what it has done for him. It has made him a man to whom people tell their secrets. He says that he generally tried to avoid them. Before long he admits that his tolerance has a limit, and that when he came back from the East he wanted the world to stand ‘at a sort of moral attention forever’. He makes an exception for Gatsby, although Gatsby stood for everything that he despised.',
+          'He is less detached than he sounds. He arranges the meeting between Gatsby and a married woman, keeps Tom’s secret from Daisy, and at the end keeps Daisy’s from Tom. How much of this does he seem to regret?'
         ]
       },
       {
         phrase: 'minute and far away',
         title: 'The green light',
         body: [
-          'At first the light is real, small and barely distinguishable before Nick knows what it means to Gatsby. After the reunion, it becomes simply a light on Daisy’s dock and one of Gatsby’s enchanted objects has diminished. The final page enlarges it again within Nick’s historical meditation.',
-          'Its function changes because distance changes. The object does not carry one fixed symbolic definition; it measures the relation between desire, knowledge and reach.'
+          'In the first chapter the light is ‘minute and far away’, and Nick does not know why his neighbour should be stretching out his arms to it. In the fifth Gatsby mentions it to Daisy, almost in passing. Nick thinks that until that moment it had seemed to Gatsby as close to her ‘as a star to the moon’, and that it is now only a light on a dock.',
+          'It comes back once more on the last page, where it is ‘the orgiastic future that year by year recedes before us’. So the same small green lamp has been a puzzle to Nick, a sign of Daisy to Gatsby, and at last something that all of us are said to believe in. It would be hard to say that it stands for any one of these alone.'
         ]
       },
       {
         phrase: 'Her voice is full of money',
         title: 'Daisy’s voice',
         body: [
-          'Gatsby identifies inherited ease as a quality of sound. Daisy’s attraction cannot be separated from protection, continuity and a confidence formed by wealth. The sentence is more exact than a catalogue of expensive objects because it makes class appear embodied and apparently effortless.',
-          'Gatsby can acquire a mansion, shirts and a spectacular car, but the voice exposes why accumulation cannot reproduce Daisy’s position. His performance remains audible as performance to those secure enough to dismiss it.'
+          'Nick has tried several times to say what is remarkable about Daisy’s voice. He has called it low and thrilling, and noticed that people lean towards her to hear it. Gatsby says that it is full of money. This does not mean that she talks about it. She has never been without it, and the confidence that it has given her can be heard in whatever she says.',
+          'Gatsby has a mansion, a cream-coloured car and shirts sent from England, and he cannot get this. Tom knows from his pink suit that he did not go to Oxford in the way that Tom went to Yale. What Gatsby says about the voice shows that he has understood the difference very well, and Nick, who was born closer to the Buchanans’ world, had not been able to put it into words.'
         ]
       }
     ],
-    contextHeading: 'Revision, Prohibition and the novel’s revival.',
-    contextDeck: 'The finished novel emerged from radical rewriting and reached its present reputation only after its first readership had passed.',
+    contextHeading: 'Writing, Prohibition and reception',
+    contextDeck: 'How the book was written, what the law was in 1922, and how a novel that sold rather badly became one that nearly everybody has read.',
     contexts: [
       {
         label: 'Composition',

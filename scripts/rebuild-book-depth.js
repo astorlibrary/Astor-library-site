@@ -11,7 +11,7 @@ for (const record of records) {
   let html = fs.readFileSync(file, 'utf8').replace(/\n?<!-- ASTOR BOOK DEPTH START -->[\s\S]*?<!-- ASTOR BOOK DEPTH END -->\n?/g, '\n');
   html = html.replace(/<a href="#further-context">[^<]*<\/a>/g, '');
   const content = '\n<!-- ASTOR BOOK DEPTH START -->\n' +
-    '<section class="book-depth" id="further-context" aria-labelledby="further-context-title"><div class="section-title"><p class="kicker">A closer look</p><h2 id="further-context-title">Publication, text and historical context.</h2></div>' +
+    '<section class="book-depth" id="further-context" aria-labelledby="further-context-title"><div class="section-title"><p class="kicker">A closer look</p><h2 id="further-context-title">Publication, text and historical context</h2></div>' +
     '<div class="book-depth-grid">' + record.sections.map(section => '<article><h3>' + escape(section.heading) + '</h3>' + section.paragraphs.map(p => '<p>' + escape(p) + '</p>').join('') + '</article>').join('') + '</div>' +
     '<details class="book-depth-sources"><summary>Sources for this account</summary><ul>' + record.sources.map(s => '<li><a href="' + escape(s.href) + '">' + escape(s.label) + '</a></li>').join('') + '</ul></details></section>\n<!-- ASTOR BOOK DEPTH END -->\n';
   const anchor = /<!-- ASTOR FORMAT OPTIONS START -->|<section class="edition-choice-band"|<nav class="book-end-nav"|<\/main>/;
