@@ -14,7 +14,7 @@
   "difficulty": 4,
   "lengthNote": "Twenty-three poems in 1798, opening with ‘The Rime of the Ancyent Marinere’ and closing with ‘Tintern Abbey’; the Astor edition adds poems from the 1800 volume",
   "openingLine": "It is an ancyent Marinere, And he stoppeth one of three.",
-  "summary": "Two young poets published this anonymously in 1798 and changed what English poetry was allowed to be about. The subjects are people who had been comic or invisible in verse: a soldier’s widow on the roads, a woman whose child has died, an old huntsman who cannot cut through a root, a boy sent for the doctor who spends the night listening to the owls. The language is deliberately plain, the metre is borrowed from street ballads, and the book ends with a hundred and sixty lines of blank verse above the Wye that set the terms for the next century of poetry.",
+  "summary": "Wordsworth and Coleridge published this book in 1798 without their names on it. Coleridge’s ‘Rime of the Ancyent Marinere’ comes first. Most of the other poems are by Wordsworth, and many are about people who had seldom been treated seriously in verse: a soldier’s widow on the roads, an old huntsman who cannot cut through a root, a shepherd who has sold all his sheep but one, a boy sent for the doctor who spends the night listening to the owls. The language is mostly plain and the metres are often those of ballads. The last poem, ‘Tintern Abbey’, is different, a meditation of about a hundred and sixty lines in blank verse on a return to the Wye.",
   "referenceStyle": "poem title, and the Astor Library Edition’s line numbers where the poem is long enough to need them",
   "sourceText": {
     "label": "Project Gutenberg text of Lyrical Ballads, With a Few Other Poems (eBook 9622)",
@@ -26,22 +26,22 @@
       "id": "advertisement",
       "label": "The Advertisement and the Marinere",
       "title": "The Advertisement, and Coleridge’s ballad",
-      "summary": "The book opens by telling its readers that they may not think these are poems at all, and then hands them the strangest thing in it. Coleridge’s Marinere is in archaic spelling and ballad stanzas, and it takes up nearly a quarter of the volume: a supernatural sea voyage placed at the front of a book that is otherwise about the rural poor.",
+      "summary": "The Advertisement at the front warns readers that they may look round for poetry and not find it. Coleridge’s ‘Marinere’ comes next, in ballad stanzas and an imitation of old spelling. It is much the longest poem in the book, and its supernatural voyage has little in common with the country people who appear in most of the others.",
       "scenes": [
         {
           "ref": "Advertisement",
           "title": "Experiments",
-          "summary": "The poems are offered as trials of whether the language of ordinary conversation can be used for poetry, with a warning that readers will have to set their usual expectations aside."
+          "summary": "The poems are offered as experiments in using the language of ordinary conversation, and readers are asked to put aside their usual expectations."
         },
         {
           "ref": "The Rime of the Ancyent Marinere",
           "title": "The albatross",
-          "summary": "A wedding guest is held by an old sailor who shot a bird, watched his crew die, and cannot stop telling anyone about it."
+          "summary": "A wedding guest is stopped by an old sailor, who tells him how he shot an albatross and saw the whole of his crew die."
         },
         {
           "ref": "The Rime of the Ancyent Marinere",
           "title": "The becalmed sea",
-          "summary": "Thirst, rotting decks and a painted ship: the stretch of the poem everybody remembers."
+          "summary": "The ship lies without wind on a rotting sea, and the crew are dying of thirst."
         }
       ]
     },
@@ -49,27 +49,27 @@
       "id": "experiments-in-speech",
       "label": "The talking poems",
       "title": "Wordsworth’s narrative poems",
-      "summary": "Many of Wordsworth’s poems sound like someone telling you a story at a gate. The diction is deliberately flat, the narrators are unreliable or obtuse, and the incidents are so slight that reviewers thought the book a joke. ‘The Thorn’ is narrated by a garrulous retired sea captain; ‘The Idiot Boy’ spends four hundred lines on a boy who is never in any danger.",
+      "summary": "Many of Wordsworth’s narrative poems sound like stories told by a neighbour. The words are plain, the events are small, and the narrators do not always understand what they are describing. ‘The Thorn’ is spoken by a talkative man whom Wordsworth imagined as a retired sea captain. ‘The Idiot Boy’ takes more than four hundred lines to tell how a boy is sent for a doctor and does not arrive.",
       "scenes": [
         {
           "ref": "Goody Blake and Harry Gill",
           "title": "A curse that works",
-          "summary": "An old woman gathers sticks from a hedge, a young farmer catches her, and her prayer leaves him cold for the rest of his life."
+          "summary": "An old woman takes sticks from a hedge to make a fire. A young farmer catches her, and after her prayer he is cold for the rest of his life."
         },
         {
           "ref": "Simon Lee",
           "title": "The root",
-          "summary": "An old huntsman cannot cut through a root; the poet does it in one blow, and the gratitude he gets makes him more uncomfortable than ingratitude would."
+          "summary": "An old huntsman cannot cut through a root. The poet does it with one blow, and is saddened by the old man’s gratitude."
         },
         {
           "ref": "The Thorn",
           "title": "Three feet long, and two feet wide",
-          "summary": "A narrator who cannot stop measuring things tells, or half tells, the story of Martha Ray and her child."
+          "summary": "The narrator describes the thorn, the pond and the mound of moss, and tells what he has heard about Martha Ray and her child."
         },
         {
           "ref": "The Idiot Boy",
           "title": "The owl and the moon",
-          "summary": "Betty Foy sends her son for the doctor; the comedy is real, and so is the tenderness, and Wordsworth defended the poem for the rest of his life."
+          "summary": "Betty Foy sends her son for the doctor at night and goes out to look for him when he does not return. Wordsworth defended the poem in a letter of 1802."
         }
       ]
     },
@@ -77,27 +77,27 @@
       "id": "children-and-the-poor",
       "label": "The dispossessed",
       "title": "‘We Are Seven’, ‘The Last of the Flock’ and other poems of loss",
-      "summary": "A cluster of poems about people who have lost something and will not be talked out of the loss: a girl who counts her dead siblings among the living, a shepherd down to his last sheep, a mother without a home. They are the most political poems in the book, and none of them argues.",
+      "summary": "In these poems people talk about what they have lost. A girl counts her dead brother and sister with the living, a shepherd carries the last of his flock, and a woman who has lost her home, her husband and her children tells her story. They touch on war, poverty and the parish, and make no direct argument about any of them.",
       "scenes": [
         {
           "ref": "We are seven",
           "title": "The arithmetic",
-          "summary": "An adult explains twice that two of the children are dead, and the little girl declines to change her answer."
+          "summary": "A man tells the little girl that two of the seven children are dead, and she goes on saying that there are seven."
         },
         {
           "ref": "Anecdote for Fathers",
           "title": "How to make a child lie",
-          "summary": "A father presses his son for a reason and gets an invented one, and the poem’s subtitle calls it a lesson in teaching falsehood."
+          "summary": "A father keeps asking his son for a reason until the boy invents one. The subtitle is ‘Shewing how the art of lying may be taught’."
         },
         {
           "ref": "The Last of the Flock",
           "title": "Fifty sheep to one",
-          "summary": "A man weeps in a public road over the last of the flock he has sold, one by one, to feed his children."
+          "summary": "A man is crying on the public road. He once had fifty sheep, and has sold them one by one to feed his children."
         },
         {
           "ref": "The Female Vagrant",
           "title": "War and the parish",
-          "summary": "A woman’s account of eviction, an army camp and destitution, in Spenserian stanzas that predate the rest of the book."
+          "summary": "A woman describes how her father lost his land and how she followed her husband to the American war. It was begun before the other poems, and is in Spenserian stanzas."
         }
       ]
     },
@@ -105,22 +105,22 @@
       "id": "the-doctrine",
       "label": "The arguing poems",
       "title": "‘Expostulation and Reply’ and ‘The Tables Turned’",
-      "summary": "Two short poems in dialogue set out the book’s position more baldly than the Advertisement dares: reading is not the only way of learning, and dissection destroys what it examines. They are quotable to the point of being misquoted.",
+      "summary": "Two short poems form a conversation between William and his friend Matthew about whether one can learn anything without books. They are light in tone and contain some of the most often quoted lines in the volume.",
       "scenes": [
         {
           "ref": "Expostulation and Reply",
           "title": "On a grey stone",
-          "summary": "Matthew asks why the poet is sitting idle instead of reading, and gets an answer about the mind’s passive powers."
+          "summary": "Matthew asks why his friend is sitting on a stone when he might be reading, and is told that the mind can be fed by being quiet."
         },
         {
           "ref": "The Tables Turned",
           "title": "One impulse from a vernal wood",
-          "summary": "The reply, with the book closed: nature as teacher, and the famous charge that analysis murders its subject."
+          "summary": "William tells his friend to shut his books and come outside. He says that a spring wood can teach more about good and evil than all the sages."
         },
         {
           "ref": "Lines written in early spring",
           "title": "What man has made of man",
-          "summary": "Pleasure in a grove and grief at human arrangements, held in the same short poem."
+          "summary": "The poet sits in a grove enjoying the birds and the flowers, and is made unhappy by the thought of how men treat each other."
         }
       ]
     },
@@ -128,22 +128,22 @@
       "id": "tintern-abbey",
       "label": "Tintern Abbey",
       "title": "Wordsworth returns to the Wye",
-      "summary": "The last poem in the volume is unlike the ballads before it: blank verse, unhurried, and built out of one long act of remembering. Wordsworth composed it in his head walking back to Bristol and wrote nothing down until he arrived. It states the whole Romantic argument about memory, landscape and consolation, and then hands it to his sister as insurance.",
+      "summary": "The last poem in the book is unlike the ballads. It is in blank verse, with long sentences, and is spoken by Wordsworth himself on returning to the Wye after five years. He said later that he composed it on the way to Bristol and wrote none of it down until he arrived. He describes how his feeling for nature has changed since he was younger, and ends by speaking to his sister.",
       "scenes": [
         {
           "ref": "Tintern Abbey, lines 1–22",
           "title": "The return",
-          "summary": "Five summers on, the same cliffs, the same hedge-rows, and a mind checking itself against a remembered place."
+          "summary": "He sees the same cliffs, hedges and farms as he saw five years before, and compares them with what he remembers."
         },
         {
           "ref": "Tintern Abbey, lines 58–111",
           "title": "The compensation",
-          "summary": "What is lost with youth is replaced by the still, sad music of humanity and a sense of something deeply interfused."
+          "summary": "He no longer feels the excitement that he felt as a young man. In its place he hears ‘the still, sad music of humanity’, and is aware of a presence in all things."
         },
         {
           "ref": "Tintern Abbey, lines 111–159",
           "title": "The address to Dorothy",
-          "summary": "He turns to his sister and asks her to carry the memory for him, and a poem about time becomes a poem about someone else."
+          "summary": "He turns to his sister, sees in her what he used to be, and asks her to remember this day."
         }
       ]
     }
@@ -153,8 +153,8 @@
       "id": "marinere",
       "name": "The Ancyent Marinere",
       "role": "The sailor who stops the wedding guest",
-      "summary": "He shot a bird for no reason he can name and has been explaining it ever since. The poem gives him a punishment with no proportion to the crime and a moral at the end that does not cover what happened, and leaves the difference unexplained.",
-      "clue": "Holds a wedding guest with his eye, and cannot finish being sorry.",
+      "summary": "The Marinere kills an albatross that has followed the ship, and gives no reason. The ship is becalmed, his companions die, and he alone comes home. From time to time he is forced to tell the story again, to a listener whom he picks out by his face. He ends with a simple moral about loving all creatures, which many readers have found too small for what he has described.",
+      "clue": "He stops a wedding guest on the way to the feast and holds him with his glittering eye.",
       "firstAppearance": "The Rime of the Ancyent Marinere",
       "relationships": [
         {
@@ -171,8 +171,8 @@
       "id": "wedding-guest",
       "name": "The Wedding Guest",
       "role": "The listener, kept from the feast",
-      "summary": "He is late, he is unwilling, and he is changed by the end. His resistance is the poem’s measure of the tale’s force, and his final state, ‘a sadder and a wiser man’, is the closest thing the volume has to a statement about what listening to other people costs.",
-      "clue": "Beats his breast, hears the bassoon, and cannot leave.",
+      "summary": "He is one of the bridegroom’s relations, and is hurrying to the feast when he is stopped. He protests, beats his breast when he hears the bassoon, and several times interrupts the story in fear. When it is over he does not go in. The next morning he wakes ‘a sadder and a wiser man’.",
+      "clue": "He hears the bassoon and beats his breast, but cannot choose but listen.",
       "firstAppearance": "The Rime of the Ancyent Marinere",
       "relationships": [
         {
@@ -189,8 +189,8 @@
       "id": "martha-ray",
       "name": "Martha Ray",
       "role": "The woman by the thorn",
-      "summary": "She sits on the mountain in a scarlet cloak crying oh misery, and the poem never establishes what happened to her child. Wordsworth gives the story to a narrator who cannot tell it, so the reader is left doing what the village does: assembling a woman’s tragedy out of gossip and a measured pond.",
-      "clue": "Named in a poem that will not say what she did.",
+      "summary": "Martha Ray sits by the thorn in a scarlet cloak and cries ‘Oh misery!’. She was to have married Stephen Hill, who married somebody else on the same day, and she was expecting his child. Nobody knows what became of it. Some say that she hanged it, or drowned it in the pond. The narrator repeats these stories and will not say that he believes them.",
+      "clue": "She wears a scarlet cloak and is seen at all hours beside a thorn, a pond and a mound of moss.",
       "firstAppearance": "The Thorn",
       "relationships": [
         {
@@ -207,8 +207,8 @@
       "id": "thorn-narrator",
       "name": "The narrator of ‘The Thorn’",
       "role": "A retired sea captain with time on his hands",
-      "summary": "Wordsworth’s note describes him as a man of slow faculties and deep feelings who has settled in a village where he knows nobody. He measures the pond, repeats himself, and passes on what he has heard, and the poem turns out to be about his way of telling, more than the events.",
-      "clue": "Has measured the pond: three feet long, and two feet wide.",
+      "summary": "Wordsworth explained in a note that he had imagined a retired captain of a small trading ship, a man of ‘slow faculties and deep feelings’, living in a village where he was not born. He is exact about the size of the pond and vague about everything that matters. He once took a woman in a cloak for a jutting crag, and ran towards her for shelter from the rain.",
+      "clue": "He has measured the pond, and found it three feet long and two feet wide.",
       "firstAppearance": "The Thorn",
       "relationships": [
         {
@@ -225,8 +225,8 @@
       "id": "little-maid",
       "name": "The little maid",
       "role": "The eight-year-old of ‘We are seven’",
-      "summary": "She lives in a churchyard cottage with two of her siblings buried twelve steps from the door, and counts them in. The adult questioner repeats the arithmetic three times and gets nowhere, and the poem ends with his failure; she is never corrected.",
-      "clue": "Answers every argument about death with the same three words: we are seven.",
+      "summary": "The little girl is eight years old and lives with her mother in the churchyard cottage. A brother and a sister are buried ‘twelve steps or more’ from the door, and she sits by the graves to knit and to eat her supper. The visitor explains to her that two from seven leaves five. She does not argue with him, and she does not change her answer.",
+      "clue": "She has a brother and a sister in the churchyard, two at Conway and two at sea, and counts seven.",
       "firstAppearance": "We are seven",
       "relationships": [
         {
@@ -243,8 +243,8 @@
       "id": "questioner",
       "name": "The questioner",
       "role": "The adult voice in the child poems",
-      "summary": "He appears in ‘We are seven’ and in ‘Anecdote for Fathers’, and in both he is the one who comes off worse. Wordsworth uses him to put the reader’s own reasonableness in the poem and let it be defeated by a child who is not arguing at all.",
-      "clue": "Presses a child for a reason twice, and is taught something both times.",
+      "summary": "In ‘We are seven’ and ‘Anecdote for Fathers’ an adult puts questions to a child and expects a sensible reply. In the first he cannot make the girl take away two from seven. In the second he presses the boy so hard for a reason that the boy makes one up. The second poem ends with his admission that he has learnt more than he could teach.",
+      "clue": "He asks one child to do a sum and another to give a reason, and is not satisfied by either answer.",
       "firstAppearance": "We are seven",
       "relationships": [
         {
@@ -261,8 +261,8 @@
       "id": "betty-foy",
       "name": "Betty Foy",
       "role": "The mother of the idiot boy",
-      "summary": "She sends her son out at night for a doctor and then spends the poem in an agony of self-reproach looking for him. Wordsworth defended the poem against charges of condescension, and the writing bears him out: her panic is given the attention a heroine’s would get.",
-      "clue": "Sends her son on a pony for the doctor, searches all night, and finds him sitting on the pony by a waterfall.",
+      "summary": "Betty’s neighbour Susan Gale is ill, and Betty’s husband is away at work in the woods. She sends her son for the doctor on the pony, and is proud of him until he fails to come back. She then runs out to look for him, and forgets to ask the doctor to visit Susan. Wordsworth laughs at her a little, and describes her fear and joy with great sympathy.",
+      "clue": "She sends her son out on a pony by moonlight, searches for him all night, and finds him near a waterfall.",
       "firstAppearance": "The Idiot Boy",
       "relationships": [
         {
@@ -279,8 +279,8 @@
       "id": "johnny",
       "name": "Johnny Foy",
       "role": "The boy sent for the doctor",
-      "summary": "He never reaches the doctor and comes home with a report of the night that is pure sensation: cocks crowing, a cold sun, the moon. His account is the only piece of poetry produced inside the poem, which is the joke and the argument together.",
-      "clue": "Says the cocks crowed to-whoo, and that the sun shone cold.",
+      "summary": "Johnny is sent to fetch the doctor, with careful instructions and a holly bough in his hand. The pony takes him where it likes, and he never reaches the town. He spends the night out of doors listening to the owls. When he is asked what he saw, he says that the cocks crowed to-whoo and that the sun shone cold.",
+      "clue": "He sets out for the doctor with a holly bough for a whip, and comes home talking of cocks and a cold sun.",
       "firstAppearance": "The Idiot Boy",
       "relationships": [
         {
@@ -297,8 +297,8 @@
       "id": "dorothy",
       "name": "The sister above the Wye",
       "role": "The listener of ‘Tintern Abbey’, addressed in the last fifty lines",
-      "summary": "She is silent throughout and is given the poem’s whole argument to keep. Wordsworth turns from his own loss to her present pleasure, predicts her future grief, and asks her to remember that he stood there, so memory becomes something two people hold.",
-      "clue": "Has wild eyes, and is told what she will need when the poet is gone.",
+      "summary": "Wordsworth’s sister Dorothy was with him on the walk. She is not mentioned until the last fifty lines, and is not named. He hears his own former voice in hers and sees his former pleasures in her ‘wild eyes’. He hopes that she will remember this place, and him, when she is unhappy.",
+      "clue": "The poet speaks to her on the bank of the Wye, and sees his earlier self in her wild eyes.",
       "firstAppearance": "Tintern Abbey",
       "relationships": [
         {
@@ -315,8 +315,8 @@
       "id": "speaker",
       "name": "The poet",
       "role": "The first-person voice of the Wordsworth poems",
-      "summary": "He walks, listens, asks the wrong questions and reports what he could not get. Across the volume he is a man being taught by the people he meets and by the places he returns to, and the last poem turns him from a collector of other people’s stories into the subject of one.",
-      "clue": "Cuts through the root Simon Lee cannot, and is left mourning by the thanks.",
+      "summary": "Most of the poems by Wordsworth are spoken by a man who walks about the country and talks to the people he meets. He is often at a loss. The child will not agree with him, and Simon Lee’s thanks make him sad. In ‘Tintern Abbey’ he talks about himself, and about how he came to be the person who wrote the other poems.",
+      "clue": "He cuts through Simon Lee’s root with a single blow, and is left mourning by the old man’s gratitude.",
       "firstAppearance": "Simon Lee",
       "relationships": [
         {
@@ -342,38 +342,38 @@
     {
       "id": "language",
       "name": "The language really used by men",
-      "summary": "The Advertisement puts the whole book forward as an experiment in whether ordinary conversation can carry poetry. In practice that means short words, flat statements, a good deal of repetition, and reviewers who complained that they had been sent prose.",
-      "development": "The 1798 poems try it on tramps, farmers and children; by 1800 Wordsworth had written a preface to defend what he had done, and by 1817 Coleridge had written chapters of Biographia Literaria disputing the theory."
+      "summary": "The Advertisement says that the poems were written to find out how far ‘the language of conversation in the middle and lower classes of society’ could be used in poetry. In practice this means short words, plain statements and a good deal of repetition. The phrase that is usually quoted, ‘language really used by men’, comes from the Preface that Wordsworth wrote for the later editions.",
+      "development": "The 1798 volume carries a short Advertisement. Wordsworth defends the experiment at length in the Preface of 1800, and Coleridge disputes it in Biographia Literaria in 1817."
     },
     {
       "id": "nature",
       "name": "Nature as teacher",
-      "summary": "Nature in this volume teaches. The poems set it directly against books, sermons and analysis, and credit it with the moral education the schoolroom claims.",
-      "development": "Stated as a joke against study in ‘The Tables Turned’, complicated in ‘Lines written in early spring’, and turned into something far stranger in ‘Tintern Abbey’, where the teacher is a presence the poet cannot name."
+      "summary": "Wordsworth contrasts nature with books in several poems, and says that a spring wood can teach more about right and wrong than philosophers do. In ‘Tintern Abbey’ he makes the claim more carefully. He says what nature has given him at different times in his life, and allows that he may be mistaken about some of it.",
+      "development": "It is stated boldly in ‘The Tables Turned’, with some sadness in ‘Lines written in early spring’, and at length in ‘Tintern Abbey’."
     },
     {
       "id": "memory",
       "name": "Memory",
-      "summary": "The book’s last poem makes remembering an activity: a man measures his present feeling against one five years old and finds the loss and the compensation in the same landscape.",
-      "development": "Memory is a burden in the Marinere, a comfort in ‘Tintern Abbey’, and in both cases something that has to be told to another person before it can be borne."
+      "summary": "In ‘Tintern Abbey’ Wordsworth compares what he feels now with what he felt in the same place five years earlier. The remembered landscape has helped him in towns and in low spirits. The Marinere’s memory does him no good. It comes back as a pain, which stops only when he has told his story to somebody.",
+      "development": "The Marinere has to tell his story again and again. The shepherd and the female vagrant tell theirs once. In ‘Tintern Abbey’ the poet asks his sister to remember for him."
     },
     {
       "id": "class",
       "name": "Vagrants and the poor",
-      "summary": "A woman turned off her father’s land and widowed by war, a shepherd selling his last sheep, an old huntsman too weak to cut a root, an old woman gathering sticks from a hedge. Poetry had used such figures for pathos or comedy; this book gives them the grammar of the poem and lets them speak first.",
-      "development": "The 1798 poems mostly report the poor without moralising. War, the loss of land and the parish system stand behind many of them and are named only in passing, as when the shepherd asks the parish for relief and is told to sell his sheep."
+      "summary": "These poems describe a woman whose father lost his land and whose husband died at war, a shepherd who has sold his flock, and an old huntsman too weak to dig up a root. Such people had appeared in poetry before, usually to be pitied. Wordsworth often lets them tell their own stories, in the first person, with details about prices, rent and parish relief.",
+      "development": "War, the loss of land and the parish system are behind many of the 1798 poems. The shepherd asks the parish for relief, and is told to sell his sheep."
     },
     {
       "id": "knowledge",
       "name": "Books and nature",
-      "summary": "Two poems stage a straight argument about how a person learns, and the book’s most quoted line accuses science of killing what it examines. The position is more careful than the slogan: the poems attack dissection and praise attention.",
-      "development": "‘Expostulation and Reply’ raises it, ‘The Tables Turned’ pushes it to an extreme, and ‘Tintern Abbey’ then describes a kind of seeing that is neither idleness nor analysis."
+      "summary": "Matthew thinks that William is wasting his time by sitting on a stone when he could be reading. William answers that the mind can learn by being still and receiving what is round it. In the second poem he goes further, and says that the intellect spoils what it takes apart. Both poems are written to a friend, and are partly a joke.",
+      "development": "The disagreement is set out in ‘Expostulation and Reply’ and pushed further in ‘The Tables Turned’. In ‘Tintern Abbey’ the poet describes the state of mind that he was recommending."
     },
     {
       "id": "isolation",
       "name": "Isolation",
-      "summary": "A child who will not revise her count, a woman who sits on a mountain saying the same two words, a sailor nobody can help, a man cursed with a cold that no fire touches. The volume keeps arriving at someone who cannot be argued out of their condition.",
-      "development": "Early poems treat the isolation as a puzzle for the observer; by ‘Tintern Abbey’ the poet has accepted that the only remedy on offer is another person’s presence."
+      "summary": "Several poems are about somebody who is shut off from other people. Martha Ray sits alone by her thorn. Harry Gill is cold whatever he wears. The Marinere has been alone on a wide sea, and prays in a crowd with relief at the end. The speaker can usually describe such people but cannot help them.",
+      "development": "In the ballads the lonely person is watched by somebody else. In ‘Tintern Abbey’ the poet expects to be separated from his sister one day, and asks her to remember him."
     }
   ],
   "techniques": [
@@ -381,43 +381,43 @@
       "id": "ballad",
       "name": "The ballad stanza",
       "definition": "Four-line stanzas alternating four and three stresses, rhyming abcb: the metre of street songs and broadsides.",
-      "inThisBook": "Using it for serious poetry was the book’s first provocation. Coleridge keeps its archaic furniture and adds to it; Wordsworth strips it down until the metre is carrying a conversation about a dead child."
+      "inThisBook": "Coleridge uses the stanza for a story that might be three hundred years old, with archaic words to match, and often adds extra lines. Wordsworth uses it in ‘We are seven’ for a conversation about a dead brother and sister. In 1798 it was associated with old ballads and cheap broadsides more than with serious poetry."
     },
     {
       "id": "refrain",
       "name": "Refrain",
       "definition": "A phrase repeated at intervals, often without change.",
-      "inThisBook": "Martha Ray’s cry and the thorn’s measurements return again and again, so that the poem behaves like the mind of its narrator. The repetition irritated the first reviewers, which was the price of the effect."
+      "inThisBook": "Martha Ray’s cry comes back several times in ‘The Thorn’, and the narrator repeats his own words about the pond and the moss. Wordsworth explained in a note that people who are strongly moved, and cannot find the words they want, will cling to the ones they have."
     },
     {
       "id": "blank-verse",
       "name": "Unrhymed pentameter",
       "definition": "Five-stress lines without rhyme, the metre of Milton and of English drama.",
-      "inThisBook": "Blank verse runs through the volume, in ‘The Foster-Mother’s Tale’, the Yew-tree lines, ‘The Nightingale’ and ‘The Dungeon’, but ‘Tintern Abbey’ gives it its longest and freest run: the sentences open out over whole paragraphs, and the change of scale is the change of subject."
+      "inThisBook": "Several poems in the book are in blank verse, among them ‘The Foster-Mother’s Tale’, ‘The Nightingale’ and ‘The Dungeon’. ‘Tintern Abbey’ is the longest of Wordsworth’s, and its sentences run on through many lines, with qualifications and second thoughts that would not fit into a ballad stanza."
     },
     {
       "id": "dialogue",
       "name": "Dialogue poems",
       "definition": "A poem built as an exchange between two speakers.",
-      "inThisBook": "‘Expostulation and Reply’ and ‘The Tables Turned’ are two halves of one conversation; ‘We are seven’ and ‘Anecdote for Fathers’ are arguments the adult loses. Putting the opposition inside the poem stops the doctrine becoming a sermon."
+      "inThisBook": "‘Expostulation and Reply’ gives Matthew’s view first and William’s second, and ‘The Tables Turned’ continues the discussion. In ‘We are seven’ and ‘Anecdote for Fathers’ the speakers are an adult and a child. The reader hears both sides, and in the poems with children the adult does not win."
     },
     {
       "id": "direct-address",
       "name": "Address",
       "definition": "Turning from the reader to a named listener inside the text.",
-      "inThisBook": "The Marinere fixes the wedding guest; ‘Tintern Abbey’ turns to a sister who never speaks. Both poems need a listener present, so that the reader is watching someone else being told."
+      "inThisBook": "The Marinere speaks to the wedding guest, whose protests break into the story. In ‘Tintern Abbey’ the poet has been talking for more than a hundred lines before we learn that his sister is beside him. She does not reply."
     },
     {
       "id": "landscape",
       "name": "Precise settings",
       "definition": "Naming and describing real ground.",
-      "inThisBook": "Hedge-rows run wild, the smoke rises from among the trees, the thorn stands a certain number of paces from a pond. Because of that precision, the argument about nature is more than a preference."
+      "inThisBook": "The hedges above the Wye are ‘little lines of sportive wood run wild’, and the pond in ‘The Thorn’ is measured in feet. In ‘Anecdote for Fathers’ the boy prefers Kilve to Liswyn farm, and both are real places. Wordsworth takes his examples from places that he knew."
     },
     {
       "id": "retrospective-narration",
       "name": "Retrospective narration",
       "definition": "A narrator recounting events that are already over, with the ending known.",
-      "inThisBook": "Almost every poem here is a report: the Marinere’s voyage, the vagrant’s ruin, the huntsman’s better days. The distance between the event and the telling is where the feeling collects."
+      "inThisBook": "In most of these poems something has already happened, and somebody is telling us about it. The Marinere has been home for a long time. The female vagrant looks back over her whole life. The listener often cannot do anything except hear the story to the end."
     }
   ],
   "quotations": [
@@ -427,7 +427,7 @@
       "reference": "Advertisement",
       "stage": "advertisement",
       "context": "The opening sentence of the unsigned note that introduces the 1798 volume.",
-      "analysis": "A word borrowed from the laboratory, at a moment when poetry was still expected to be an art of finish. It asks the reader to judge by results more than by decorum, and it is the first sign that the book means to make an argument as well as a collection.",
+      "analysis": "Experiments belong to the laboratory, and in 1798 they were very much in fashion. A poet who used the word was admitting that some of the poems might not succeed. The Advertisement goes on to say what is being tested, which is whether the language of ordinary conversation can give poetic pleasure. It asks readers to forget what they think poetry ought to be, and to judge by the result.",
       "themes": [
         "language"
       ],
@@ -447,7 +447,7 @@
       "reference": "The Rime of the Ancyent Marinere, 1–2",
       "stage": "advertisement",
       "context": "The first lines of the book.",
-      "analysis": "Archaic spelling, ballad metre and a man seizing a stranger, all in eleven words. Coleridge is announcing an old form on purpose; the volume that claims to use ordinary speech opens in a language nobody had spoken for two hundred years.",
+      "analysis": "The poem begins with ‘It is’, as if in answer to a question, and by the second line somebody has been stopped in the street. Coleridge imitates the old ballads, which also start in the middle, and he has spelt ‘Mariner’ and ‘ancient’ in a way that was meant to look medieval. The next poem in a book about ordinary language could hardly be more different. Later editions removed most of the old spelling.",
       "themes": [
         "isolation"
       ],
@@ -470,8 +470,8 @@
       "text": "With my cross bow I shot the Albatross.",
       "reference": "The Rime of the Ancyent Marinere",
       "stage": "advertisement",
-      "context": "The end of the first part, after the bird has followed the ship for nine days.",
-      "analysis": "The crime is reported in a single line with no motive attached, and the poem never supplies one. Everything that follows is out of proportion to it: the Marinere’s world runs on a scale of consequence that no explanation will fit.",
+      "context": "The end of the first part. The albatross has followed the ship for nine evenings, and the wedding guest has just asked what is troubling him.",
+      "analysis": "The Marinere gives no reason, in this line or later. He has told us that the crew fed the bird and that it came when they called, so the act looks senseless and ungrateful. The wedding guest has seen his face change, and asks what is wrong before he hears. ‘Cross bow’ gives the period. The statement is as short as a confession can be, and the part ends on it.",
       "themes": [
         "isolation"
       ],
@@ -493,7 +493,7 @@
       "reference": "The Rime of the Ancyent Marinere",
       "stage": "advertisement",
       "context": "The becalmed ship on a rotting sea.",
-      "analysis": "The 1798 spelling keeps the archaic ‘ne’, which later editions dropped, and the line is better for the awkwardness: the ballad is pretending to be older than it is. The image survives in ordinary speech, usually misquoted, which is a fair measure of the poem’s reach.",
+      "analysis": "There is water in every direction, and none of it can be drunk. Two lines before, the same words are followed by the boards of the ship, which are shrinking in the heat. ‘Ne’ is an old form of ‘nor’, and later editions printed ‘Nor any drop to drink’. The last line is often misquoted as ‘and not a drop to drink’.",
       "themes": [
         "isolation"
       ],
@@ -516,7 +516,7 @@
       "reference": "Goody Blake and Harry Gill",
       "stage": "experiments-in-speech",
       "context": "The opening of the poem about a farmer who catches an old woman taking sticks.",
-      "analysis": "A poem that begins with a question a neighbour would ask over a wall. Wordsworth took the incident from a medical book and put it in ballad metre, and the effect is a case study told in the voice of village gossip.",
+      "analysis": "The poem opens with the question that everybody in the village is asking about Harry Gill, whose teeth will not stop chattering. The repetition sounds like real surprise. Wordsworth found the story in a medical book, Erasmus Darwin’s Zoönomia, which reports it as a true case. He says in the Advertisement that it is founded on fact. The reader is left to decide whether the old woman’s prayer or the farmer’s conscience has made him cold.",
       "themes": [
         "class",
         "language"
@@ -538,7 +538,7 @@
       "reference": "The Thorn",
       "stage": "experiments-in-speech",
       "context": "The narrator describing the pond beside the thorn.",
-      "analysis": "The most mocked couplet of the age, and entirely deliberate: a man who cannot tell a story reaches for the only certainty he has, a tape measure. Wordsworth cut the lines in 1820 under pressure, which is the clearest evidence of how far the experiment had gone.",
+      "analysis": "Readers laughed at this from the first, and Wordsworth took it out in 1820. He meant the lines to sound like the narrator, a slow and careful man who is sure of very little. He does not know what happened to the child, but he does know the size of the pond in which it is said to have been drowned. When that is remembered, the measurement is less ridiculous and rather horrible.",
       "themes": [
         "language"
       ],
@@ -560,8 +560,8 @@
       "text": "The cocks did crow to-whoo, to-whoo, And the sun did shine so cold.",
       "reference": "The Idiot Boy",
       "stage": "experiments-in-speech",
-      "context": "Johnny’s entire account of his night, given at the end of the poem.",
-      "analysis": "Four hundred lines of a mother’s terror resolve into two lines of synaesthesia from the boy everyone in the poem has been worrying about. It is the volume’s boldest claim: the imagination it has been arguing for turns up in the character the reader was invited to pity.",
+      "context": "Betty asks Johnny what he has heard and seen all night, and this is his whole reply.",
+      "analysis": "Johnny has been listening to owls and looking at the moon. He knows about cocks and the sun, which belong to the day, and he describes the night by means of them. The mistakes are easy to explain and the result is strange and accurate: a cold sun is what the moon looks like. The poem has been full of his mother’s fears, and he has been perfectly happy.",
       "themes": [
         "language",
         "knowledge"
@@ -585,7 +585,7 @@
       "reference": "We are seven, 1",
       "stage": "children-and-the-poor",
       "context": "The first line of the poem, in its 1798 form.",
-      "analysis": "The address to ‘brother Jim’ was dropped from later editions, and with it the sense of a poem begun in the middle of a conversation. Keeping the 1798 reading shows how casual the opening was meant to sound before the argument starts.",
+      "analysis": "The name makes it sound as though the poet is talking to a friend. Wordsworth said that Coleridge supplied this first stanza and put in ‘dear brother Jim’ as a joke, and he removed the words later. The stanza goes on to ask what a child should know of death. The girl turns out to know a good deal: she watched her sister die, and has played round the grave.",
       "themes": [
         "language"
       ],
@@ -607,8 +607,8 @@
       "text": "Nay, we are seven!",
       "reference": "We are seven, 69",
       "stage": "children-and-the-poor",
-      "context": "The last line of the poem, after the adult has explained twice that two of the children are dead.",
-      "analysis": "The poem ends with the child unmoved and the adult out of arguments, and Wordsworth gives her the last word; there is no moral. What looks like a poem about a child’s confusion is a poem about an adult’s certainty failing in the open.",
+      "context": "The last line of the poem. The man has told her once more that the two children are dead and in heaven.",
+      "analysis": "The man thinks that he is correcting a mistake in subtraction. The girl knows perfectly well that her brother and sister are dead, and has just described how each of them died. She goes on counting them because they are still her brother and sister, and she still eats her supper beside them. ‘Nay’ is polite and firm. She has the last word, and the man does not say what he makes of it.",
       "themes": [
         "knowledge",
         "isolation"
@@ -632,7 +632,7 @@
       "reference": "Expostulation and Reply, 1",
       "stage": "the-doctrine",
       "context": "Matthew opening the argument, finding the poet sitting and doing nothing.",
-      "analysis": "The objection is given first and given a name. By letting the sensible view speak in its own voice, the poem earns the reply it is about to make, and the pair becomes a debate.",
+      "analysis": "Matthew begins, and his complaint is a fair one. His friend has been sitting on a stone for half a day and might have been reading. Wordsworth uses his own name for the idler, and gives Matthew three stanzas in which to put his case before he replies. He says in the Advertisement that the poem came out of a conversation with a friend who was too fond of books of moral philosophy.",
       "themes": [
         "knowledge"
       ],
@@ -655,7 +655,7 @@
       "reference": "Expostulation and Reply",
       "stage": "the-doctrine",
       "context": "The poet’s answer to Matthew.",
-      "analysis": "The case for what he calls a wise passiveness, put as a question. ‘Things for ever speaking’ gives the world the active part and the mind the receptive one, reversing the usual account of attention.",
+      "analysis": "William answers with a question. He does not say that it is wrong to look for knowledge, only that some of it may arrive without being looked for. ‘Things for ever speaking’ means that the world is always telling us something, and that the listener has only to be quiet. In the stanza before he has called this ‘a wise passiveness’.",
       "themes": [
         "knowledge",
         "nature"
@@ -678,7 +678,7 @@
       "reference": "The Tables Turned, 1",
       "stage": "the-doctrine",
       "context": "The reply poem, ordering Matthew away from his books.",
-      "analysis": "The exclamation marks do real work: the poem’s argument is about energy, and it starts by sounding like someone pulling a friend out of a chair. The doctrine that follows is only tolerable because it arrives in this voice.",
+      "analysis": "The poem opens with two shouts. Matthew has been bending over his books, and his friend tells him that he will grow double. In later editions Wordsworth changed the order, so that this line came third. The energy of the opening is part of the argument, since the poem wants the reader to get up and go outside. It is spoken in the evening, when the fields are yellow in the sun.",
       "themes": [
         "knowledge"
       ],
@@ -700,7 +700,7 @@
       "reference": "The Tables Turned, 21–24",
       "stage": "the-doctrine",
       "context": "The middle of the poem, at its most provocative.",
-      "analysis": "The claim is deliberately excessive (more than all the sages), and that excess has been quoted against Wordsworth ever since. Read in the argument it belongs to, it is one move in a friendly debate.",
+      "analysis": "This is a very large claim for one walk in a wood, and Wordsworth knows it. He is teasing a friend who has been studying moral philosophy, and ‘more of man’ is chosen to provoke him. ‘Impulse’ is a feeling that comes from outside and moves one to act. It is unwise to take the stanza as a full statement of what Wordsworth believed, since he was himself a great reader.",
       "themes": [
         "nature",
         "knowledge"
@@ -722,8 +722,8 @@
       "text": "We murder to dissect.",
       "reference": "The Tables Turned, 28",
       "stage": "the-doctrine",
-      "context": "The end of the stanza about science and art.",
-      "analysis": "Four words that have outlived their poem. The charge is against a method that takes a living thing apart in order to describe it, and the volume’s own practice, watching people closely without explaining them, is the alternative on offer.",
+      "context": "The end of the stanza that blames ‘our meddling intellect’ for spoiling what nature shows us.",
+      "analysis": "To dissect an animal it has first to be killed, and the anatomist then learns how a dead thing is made. Wordsworth applies this to any study that takes its subject apart. ‘We’ includes himself. The line is often quoted against literary criticism, which is not mentioned. In the next stanza he tells his friend to shut his books and bring with him ‘a heart that watches and receives’.",
       "themes": [
         "knowledge"
       ],
@@ -745,7 +745,7 @@
       "reference": "Tintern Abbey, 1–2",
       "stage": "tintern-abbey",
       "context": "The opening of the last poem in the volume.",
-      "analysis": "The same span counted three ways, each slower than the last, so that the line performs the passage it reports. After twenty-two ballads the ear notices immediately that the rhyme has gone and the sentences no longer stop every fourth line.",
+      "analysis": "Wordsworth counts the same five years three times, as years, as summers and as winters, and they seem longer each time. ‘Length’ and ‘long’ make the winters longest. The date in the title shows that he had been there before in 1793. There is no rhyme, and the first sentence ends in the middle of a line, so that anybody who has come to this poem from the ballads will notice a change at once.",
       "themes": [
         "memory"
       ],
@@ -767,7 +767,7 @@
       "reference": "Tintern Abbey, 29–30",
       "stage": "tintern-abbey",
       "context": "Describing what the remembered landscape has done for him in the years away.",
-      "analysis": "The claim is physiological more than sentimental: a memory of a place is described as something circulating in the body. It is the volume’s clearest statement that feeling is a kind of evidence.",
+      "analysis": "Most people would say that they remember a place in the mind. Wordsworth says that he has felt this one in his blood and along his heart, as a warmth or a movement in the body. It has helped him in ‘lonely rooms’ and in the noise of towns. He then adds that the feelings may have made him kinder, in small acts that he has forgotten.",
       "themes": [
         "memory",
         "nature"
@@ -790,7 +790,7 @@
       "reference": "Tintern Abbey, 94",
       "stage": "tintern-abbey",
       "context": "Accounting for what maturity has given him in place of youth’s raw pleasure.",
-      "analysis": "The compensation is other people’s suffering, and it is heard as music. The phrase justifies the rest of the book without fuss: the vagrants, huntsmen and mothers of the earlier poems are the music he means.",
+      "analysis": "Wordsworth says that he has learnt to look at nature differently, and then tells us what he hears. The sound is sad but not harsh, and it has the power ‘to chasten and subdue’. It is made by human beings, though the poem has few of them in it: a hermit, perhaps, and some vagrants in the woods. A reader who has come to the end of the book will be able to think of others.",
       "themes": [
         "memory",
         "class"
@@ -813,7 +813,7 @@
       "reference": "Tintern Abbey, 98–99",
       "stage": "tintern-abbey",
       "context": "The poem’s central and most careful passage.",
-      "analysis": "Everything here is held at arm’s length (‘a sense’, ‘something’, ‘far more deeply’), because naming it would commit him to a doctrine. The vagueness is exact: this is a man describing an experience he trusts and cannot define.",
+      "analysis": "Wordsworth is trying to be exact about something that he cannot name. He calls it a presence, a sense, a something and a spirit, and says where it is found: in sunsets, the ocean, the air, the sky and the human mind. ‘Interfused’ means poured into and mixed with. He does not call it God. ‘Far more deeply’ is a comparison, and he does not say with what.",
       "themes": [
         "nature",
         "knowledge"
@@ -836,7 +836,7 @@
       "reference": "Tintern Abbey, 126–127",
       "stage": "tintern-abbey",
       "context": "Turning to his sister, and telling her what will hold when the rest does not.",
-      "analysis": "A promise made to somebody else, at the point where the poet has stopped trusting his own future. Read beside the Marinere’s voyage at the other end of the book, the assurance looks less like a doctrine than a hope stated out loud.",
+      "analysis": "Wordsworth has just said that he sees in his sister what he used to be. He promises her that nature will not let her down, and speaks of it as a faithful lover or friend. The statement is not true of everything in the book, and least of all of the sea in ‘The Ancyent Marinere’. A few lines later he turns to what she may suffer in time to come: ‘solitude, or fear, or pain, or grief’.",
       "themes": [
         "nature",
         "memory"
@@ -860,19 +860,19 @@
     {
       "year": 1795,
       "label": "Wordsworth and Coleridge meet",
-      "detail": "Introduced in Bristol; within two years they were living four miles apart in Somerset.",
+      "detail": "They were introduced in Bristol. Two years later they were living within a few miles of each other in Somerset.",
       "kind": "author"
     },
     {
       "year": 1797,
       "label": "The Wordsworths move to Alfoxden, near Coleridge",
-      "detail": "The Wordsworths take Alfoxden House, a walk from Coleridge’s cottage at Nether Stowey. Most of the book is written in the twelve months that follow.",
+      "detail": "The house was within walking distance of Coleridge’s cottage at Nether Stowey. Most of the book was written in the year that followed.",
       "kind": "author"
     },
     {
       "year": 1797,
       "label": "Coleridge begins The Ancyent Marinere on a walk",
-      "detail": "Planned in November on a walk towards Lynton, partly to pay for the trip; a friend’s dream of a skeleton ship and a sailor’s account of albatrosses went into it.",
+      "detail": "The two poets planned it in November, partly to pay for the expedition. Wordsworth suggested the shooting of the albatross, which he had read about in a book of voyages, and the skeleton ship came from a friend’s dream.",
       "kind": "work"
     },
     {
@@ -884,43 +884,43 @@
     {
       "year": 1798,
       "label": "First edition published anonymously",
-      "detail": "Joseph Cottle issues five hundred copies in Bristol in September with neither poet named.",
+      "detail": "The Bristol bookseller Joseph Cottle had the book printed and then sold most of the copies to the London firm of J. and A. Arch. Neither poet was named.",
       "kind": "work"
     },
     {
       "year": 1798,
       "label": "Southey’s hostile review in the Critical Review",
-      "detail": "In the Critical Review he calls the Marinere a Dutch attempt at German sublimity, and the volume’s best-known poem is dismissed out of hand.",
+      "detail": "Southey was Coleridge’s brother-in-law and knew who the authors were. He called the ‘Marinere’ a Dutch attempt at German sublimity.",
       "kind": "reception"
     },
     {
       "year": 1798,
       "label": "Wordsworth and Coleridge leave for Germany",
-      "detail": "The two poets leave for Goslar and Ratzeburg; the separation ends the year of daily collaboration.",
+      "detail": "Coleridge went to Ratzeburg and Göttingen, and William and Dorothy Wordsworth spent the winter at Goslar.",
       "kind": "author"
     },
     {
       "year": 1800,
       "label": "The second edition",
-      "detail": "Two volumes, Wordsworth’s name alone on the title page, ‘Michael’ and the Lucy poems added, the Marinere respelled and moved out of first place.",
+      "detail": "It had two volumes, and only Wordsworth’s name was on the title page. ‘Michael’ and the Lucy poems were added, and the ‘Marinere’ was revised and moved from the front of the book.",
       "kind": "work"
     },
     {
       "year": 1802,
       "label": "The Preface expanded",
-      "detail": "Wordsworth adds the definitions the book is now remembered by, including poetry as the spontaneous overflow of powerful feelings.",
+      "detail": "Wordsworth added a long passage on what a poet is, ‘a man speaking to men’, and an appendix on poetic diction. The description of poetry as the ‘spontaneous overflow of powerful feelings’ was already in the Preface of 1800.",
       "kind": "work"
     },
     {
       "year": 1817,
       "label": "Coleridge disputes the Preface in Biographia Literaria",
-      "detail": "Biographia Literaria devotes two chapters to disputing Wordsworth’s theory of poetic diction while praising the poems it produced.",
+      "detail": "Several chapters of Biographia Literaria argue against Wordsworth’s theory of poetic diction, while praising many of the poems.",
       "kind": "reception"
     },
     {
       "year": 1820,
       "label": "Wordsworth cuts the mocked couplet from ‘The Thorn’",
-      "detail": "Wordsworth finally cuts the couplet in which the narrator measures the pond (‘three feet long, and two feet wide’) from ‘The Thorn’ after twenty years of ridicule.",
+      "detail": "He removed the lines in which the narrator measures the pond (‘three feet long, and two feet wide’), which reviewers had laughed at for twenty years.",
       "kind": "work"
     }
   ],
@@ -935,19 +935,19 @@
       "name": "Nether Stowey",
       "lat": 51.1517,
       "lon": -3.1553,
-      "note": "Coleridge’s cottage, three miles across the hills."
+      "note": "Coleridge’s cottage, a few miles from Alfoxden."
     },
     {
       "name": "Tintern, Monmouthshire",
       "lat": 51.6977,
       "lon": -2.6772,
-      "note": "The abbey a few miles below the spot on the Wye where the last poem is set."
+      "note": "The abbey is a few miles below the place on the Wye where the last poem is set. It is not described in the poem."
     },
     {
       "name": "Bristol",
       "lat": 51.4545,
       "lon": -2.5879,
-      "note": "Joseph Cottle’s shop, where the book was printed and published in 1798."
+      "note": "Joseph Cottle had his shop here, and the book was printed here in 1798."
     },
     {
       "name": "Lynton, north Devon",
@@ -967,14 +967,14 @@
       "critic": "Samuel Taylor Coleridge",
       "work": "Biographia Literaria",
       "year": "1817",
-      "summary": "Coleridge described the division of labour behind the book: he was to make supernatural subjects real enough to win ‘that willing suspension of disbelief for the moment, which constitutes poetic faith’, and Wordsworth to give the charm of novelty to things of every day."
+      "summary": "Coleridge explained how the work had been divided. He was to write about supernatural people and events and make them real enough to win ‘that willing suspension of disbelief for the moment, which constitutes poetic faith’. Wordsworth was to write about everyday things and make them seem new."
     },
     {
       "critic": "William Hazlitt",
       "essay": "Mr. Wordsworth",
       "work": "The Spirit of the Age",
       "year": "1825",
-      "summary": "Hazlitt called Wordsworth’s genius a pure emanation of the spirit of the age, and his muse a levelling one: it chose humble people and plain subjects, as the politics of the 1790s had tried to level society."
+      "summary": "Hazlitt called Wordsworth’s genius ‘a pure emanation of the Spirit of the Age’, and described his muse as a levelling one. He connected his choice of humble people and plain language with the political changes of the time."
     }
   ]
 }

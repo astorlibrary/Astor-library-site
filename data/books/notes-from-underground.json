@@ -14,7 +14,7 @@
   "difficulty": 4,
   "lengthNote": "About 44,000 words in Garnett’s English: eleven chapters of argument, then ten chapters of story set some sixteen years earlier",
   "openingLine": "I am a sick man.... I am a spiteful man. I am an unattractive man.",
-  "summary": "A retired official of forty, living on a small legacy in a corner of St Petersburg, writes notes that he says nobody will read. In the first part he argues, with spite and brilliance, against the belief that people would behave well if only they understood their own interests: a man will choose to harm himself, he says, simply to prove that he is a man and not a piano-key. In the second he remembers what happened when he was twenty-four: a feud with an officer on the Nevsky, a disastrous farewell dinner, and a night with a young woman called Liza, whom he moves with a speech and then humiliates. He calls himself an anti-hero, and many later writers recognised themselves in him.",
+  "summary": "A retired official of forty, living on a small legacy in a corner of St Petersburg, writes notes that he says nobody will read. In the first part he argues against the belief that people would behave well if only they understood their own interests. A man will choose to harm himself, he says, simply to prove that he is a man and not a piano-key. In the second he remembers what happened when he was twenty-four: a feud with an officer on the Nevsky, a disastrous farewell dinner, and a night with a young woman called Liza, whom he moves with a speech and then humiliates. He calls himself an anti-hero, and many later writers recognised themselves in him.",
   "referenceStyle": "part and chapter, as the book numbers them: Part I (Underground), chapters I to XI; Part II (À Propos of the Wet Snow), chapters I to X",
   "sourceText": {
     "label": "Project Gutenberg text of White Nights and Other Stories, translated by Constance Garnett (eBook 36034)",
@@ -180,7 +180,7 @@
       "name": "The Underground Man",
       "shortName": "The narrator",
       "role": "The narrator: forty, a retired collegiate assessor living on a small legacy",
-      "summary": "Intelligent, well read, spiteful and acutely aware of all of it. At forty he writes that consciousness is a disease and argues that people will always choose freedom over their own advantage. At twenty-four he nursed grudges for years, dreamed of being a hero, forced himself on people who despised him and humiliated the one person who was kind to him. He contradicts himself on principle, admits to lying and then lies about the admission, and he is often funny. Dostoevsky’s footnote calls him a type who must exist in Russian society.",
+      "summary": "Intelligent, well read, spiteful and acutely aware of all of it. At forty he writes that consciousness is a disease and argues that people will always choose freedom over their own advantage. At twenty-four he nursed grudges for years, dreamed of being a hero, forced himself on people who despised him and humiliated the one person who was kind to him. He contradicts himself, admits to lying and then takes the admission back, and he is often funny. Dostoevsky’s footnote calls him a type who must exist in Russian society.",
       "clue": "At twenty-four he spent a long time planning to bump into an officer on the Nevsky, and at forty he writes that twice two makes five is sometimes charming.",
       "firstAppearance": "Part I, chapter I",
       "relationships": [
@@ -243,7 +243,7 @@
       "id": "liza",
       "name": "Liza",
       "role": "Twenty, from Riga, a fortnight in a Petersburg brothel",
-      "summary": "She says little at first and answers his questions curtly. Moved by his pictures of home, marriage and a lonely death, she breaks down, then shows him her one treasure, a respectful love letter from a student who knew her as a child in Riga. When she comes to his lodging she sees his poverty and his rage, understands better than he does that he is unhappy, and embraces him. She leaves his five roubles on the table. She is the only person in the book who acts out of simple kindness.",
+      "summary": "She says little at first and answers his questions curtly. Moved by his pictures of home, marriage and a lonely death, she breaks down, then shows him her one treasure, a respectful love letter from a student who knew her as a child in Riga. When she comes to his lodging she sees his poverty and his rage, understands better than he does that he is unhappy, and embraces him. She leaves his five roubles on the table. Nobody else in the book is as kind to him.",
       "clue": "She keeps a respectful letter from a medical student as her one treasure, and leaves a crumpled five-rouble note behind on a table.",
       "firstAppearance": "Part II, chapter V",
       "relationships": [
@@ -410,13 +410,13 @@
     {
       "id": "consciousness",
       "name": "Consciousness as a disease",
-      "summary": "To be too conscious is an illness: that is the narrator’s first idea. A man who sees every side of every question cannot act, cannot revenge himself honestly and cannot even become an insect; he has been going on like this for twenty years, and he learns to enjoy his own degradation because he understands it so well. The whole book is a demonstration: at forty he analyses himself without mercy, and at twenty-four his self-consciousness wrecks every encounter he has.",
+      "summary": "To be too conscious is an illness: that is the narrator’s first idea. A man who sees every side of every question cannot act, cannot revenge himself honestly and cannot even become an insect; he has been going on like this for twenty years, and he learns to enjoy his own degradation because he understands it so well. At forty he analyses himself without mercy. At twenty-four his self-consciousness spoils every meeting that he has with other people.",
       "development": "The sick man; the conscious mouse and the man of action; the pleasure in toothache; three hours from the table to the stove; I cannot be good."
     },
     {
       "id": "freedom",
       "name": "Free will against reason",
-      "summary": "Against the belief that science will one day tabulate every desire, the narrator sets the freedom to choose, even to choose what is harmful and stupid. A man, he says, will do something perverse simply to prove he is a man and not a piano-key, and would go mad to escape reason if madness were calculated too. The argument is serious and extreme at the same time, and Part II shows what this freedom looks like in the life of the man who defends it.",
+      "summary": "Against the belief that science will one day tabulate every desire, the narrator sets the freedom to choose, even to choose what is harmful and stupid. A man, he says, will do something perverse simply to prove he is a man and not a piano-key, and would go mad to escape reason if madness were calculated too. Part II shows what this freedom looks like in the life of the man who defends it, and it does not seem to have made him or anybody else happy.",
       "development": "Advantage and the advantage every list leaves out; the organ-stop; twice two makes four as the beginning of death; the ungrateful biped; caprice guaranteed when necessary."
     },
     {
@@ -428,7 +428,7 @@
     {
       "id": "humiliation",
       "name": "Humiliation and spite",
-      "summary": "Everything in Part II turns on being noticed or not noticed. The officer moves him like furniture, the schoolfellows treat him as a fly, Zverkov says he is incapable of insulting anybody, and Apollon stares him down. Each humiliation produces spite, and each piece of spite is passed downward, until he tells Liza plainly that because he had been humiliated he wanted to humiliate someone else.",
+      "summary": "In Part II the narrator cannot bear to be overlooked. The officer moves him like furniture, the schoolfellows treat him as a fly, Zverkov says he is incapable of insulting anybody, and Apollon stares him down. He cannot retaliate against any of them. He admits to Liza that because he had been humiliated he wanted to humiliate somebody else.",
       "development": "The sword clanking in his office; moved without being noticed; the collision on the Nevsky; the dinner; the war over wages; the five-rouble note."
     },
     {
@@ -440,7 +440,7 @@
     {
       "id": "love",
       "name": "Love and power",
-      "summary": "Liza offers him the only real feeling anyone shows him in the book, and he can only treat it as a contest. He wins her tears with a speech, confesses that what he wanted was power, and afterwards writes that for him loving meant tyrannising and showing his moral superiority. Liza understands his unhappiness and loves him anyway, and her leaving the money on the table is the one act in the book he cannot answer.",
+      "summary": "Liza is sorry for him and embraces him, and he can only think of it as a contest that he has lost. He had made her cry with a speech, and confesses that what he wanted was power. Afterwards he writes that for him loving meant tyrannising and showing his moral superiority. When she leaves his money on the table he runs after her, and does not catch her.",
       "development": "The speech in the dark; the student’s letter; the dressing-gown; the embrace; the five roubles; cheap happiness or exalted sufferings."
     },
     {
@@ -452,7 +452,7 @@
     {
       "id": "petersburg",
       "name": "St Petersburg",
-      "summary": "Petersburg, the narrator says, is the most theoretical and intentional town on the whole terrestrial globe, a city planned by decree and full of people who live in their heads. Part II is set in its wet snow and among its landmarks: the Nevsky where he stalks the officer, the Haymarket and the waterlogged Volkovo Cemetery he describes to Liza, and the Five Corners where his superior lives.",
+      "summary": "Petersburg, the narrator says, is the most theoretical and intentional town on the whole terrestrial globe, and he thinks it especially bad for a man who is already too conscious. Part II is set in its wet snow and among its landmarks: the Nevsky where he stalks the officer, the Haymarket and the waterlogged Volkovo Cemetery he describes to Liza, and the Five Corners where his superior lives.",
       "development": "The Petersburg climate that is bad for him; the Nevsky at four o’clock; Gostiny Dvor and the German beaver; the Hôtel de Paris; the Haymarket; snow falling almost perpendicularly on an empty street."
     }
   ],
@@ -473,7 +473,7 @@
       "id": "objection-and-reply",
       "name": "Objection and reply",
       "definition": "An argument that states the opponent’s case in order to answer it.",
-      "inThisBook": "Part I is built as a quarrel: you will say that science has proved there is no free will; you will laugh; you will scream at me. The narrator gives the rationalist position its best form, in quotation marks, and then tears it down, which is why the argument still reads as alive."
+      "inThisBook": "Part I is built as a quarrel: you will say that science has proved there is no free will; you will laugh; you will scream at me. The narrator puts the rationalist case into quotation marks, as if somebody in the room had made it, and then attacks it."
     },
     {
       "id": "paradox",
@@ -485,13 +485,13 @@
       "id": "retrospective-narration",
       "name": "Remembering at forty",
       "definition": "An account given after the event by a narrator who already knows how it ends.",
-      "inThisBook": "Part II is written by the man of Part I about himself at twenty-four, and he interrupts it to judge himself, to say what he has learned since, and to insist on the loathsome truth. The two parts show the ideas first and the life that produced them second."
+      "inThisBook": "Part II is written by the man of Part I about himself at twenty-four, and he interrupts it to judge himself, to say what he has learned since, and to insist on the loathsome truth. The reader meets his ideas first, and then the events that helped to produce them."
     },
     {
       "id": "frame-narrative",
       "name": "The editor’s frame",
       "definition": "A story placed inside another story or presented by an outside voice.",
-      "inThisBook": "A footnote signed by the author opens the book, saying that the diarist is imaginary but a type who must exist; an unnamed editor closes it, saying that the paradoxalist’s notes go on but that we may stop here. The frame keeps Dostoevsky at a distance from his narrator."
+      "inThisBook": "A footnote signed by the author opens the book, saying that the diarist is imaginary but a type who must exist; an unnamed editor closes it, saying that the paradoxalist’s notes go on but that we may stop here. Both make it clear that the narrator’s opinions are not the author’s."
     },
     {
       "id": "leitmotif",
@@ -513,7 +513,7 @@
       "reference": "Part I, chapter I",
       "stage": "sick-man",
       "context": "The first lines of the book.",
-      "analysis": "The book opens with four short sentences, each a confession and each a provocation. He introduces himself by his flaws, as if daring the reader to disagree, and within a page he admits that the second one was a lie told from spite. The voice is sick, clever and theatrical, and it does not change for the rest of the book.",
+      "analysis": "He introduces himself by his faults, and seems to be daring the reader to disagree. The sentences are short, and each begins with the same two words, so that he sounds rather pleased with the list. Within a page he has admitted that the second statement was a lie, told out of spite. We have been warned not to believe him, and the warning comes from the same man.",
       "themes": [
         "consciousness"
       ],
@@ -535,7 +535,7 @@
       "reference": "Part I, chapter I",
       "stage": "sick-man",
       "context": "A few lines after admitting that he was never really a spiteful official.",
-      "analysis": "Here is his condition in one sentence: every opposite cancels the other, and nothing is left. He goes on to argue that an intelligent man cannot become anything and only fools can, which makes his paralysis a proof of intelligence. The insect returns in the next chapter, where he says he has many times tried to become one and failed.",
+      "analysis": "‘Neither’ is followed by six nouns and adjectives, arranged in pairs of opposites, and he has not managed to be any of them. He goes on to argue that an intelligent man cannot seriously become anything, and that only fools do. That is a comfortable theory for a man with no achievements, and he knows it. The insect comes back in the next chapter, where he says that he has often wished to turn into one.",
       "themes": [
         "consciousness"
       ],
@@ -557,7 +557,7 @@
       "reference": "Part I, chapter I",
       "stage": "sick-man",
       "context": "The end of the first chapter.",
-      "analysis": "Self-absorption is announced as a joke about everyone, decent men included. The question-and-answer form mimics a catechism. It is also a fair description of the whole book, which never leaves his head, and of the genre of confession Dostoevsky is writing inside and against.",
+      "analysis": "This is a joke at everybody’s expense, since he says that any decent man would do the same. The question and answer are set out like a catechism. It is also a fair warning about the rest of the book. He says later, quoting Heine, that a true autobiography is almost impossible, because a man is bound to lie about himself.",
       "themes": [
         "isolation"
       ],
@@ -579,7 +579,7 @@
       "reference": "Part I, chapter II",
       "stage": "sick-man",
       "context": "He begins to explain why he could not even become an insect.",
-      "analysis": "Gentlemen, the imagined audience, appears as he makes his central claim. Consciousness, the faculty the nineteenth century was proudest of, is presented as a disease that makes action and even character impossible. Much of Part I is a clinical history of that illness, written by the patient.",
+      "analysis": "He addresses the ‘gentlemen’, whom he has invented, as he comes to his main idea. Most of his educated contemporaries would have said that consciousness was what raised a man above the animals. He calls it an illness, and means it nearly literally: it stops him from acting, as a fever might. He is both the doctor who describes the symptoms and the patient who has them, and he does not suggest a cure.",
       "themes": [
         "consciousness"
       ],
@@ -602,7 +602,7 @@
       "reference": "Part I, chapter II",
       "stage": "sick-man",
       "context": "Describing the fatal ill-luck of being a cultivated man in the nineteenth century.",
-      "analysis": "Peter the Great built Petersburg on a marsh by decree, and the narrator makes the city a symptom: a town planned in theory produces citizens who live in their heads. He adds in brackets that there are intentional and unintentional towns. The joke places his disease in a real place and a real history.",
+      "analysis": "Peter the Great founded the city by decree in 1703, on marshy ground, and had it laid out to a plan. ‘Intentional’ is an odd word for a town. The narrator suggests that people who live in a place that was thought out in advance will do too much thinking themselves. He adds in brackets that there are intentional and unintentional towns, as if this were a well-known scientific distinction.",
       "themes": [
         "petersburg",
         "consciousness"
@@ -625,7 +625,7 @@
       "reference": "Part I, chapter III",
       "stage": "sick-man",
       "context": "A comparison of the man of acute consciousness with the direct man of action.",
-      "analysis": "Humiliating on purpose, the image makes him a mouse. The man of action charges at his object like a bull and stops only at a wall; the conscious man, whom he calls retort-made, surrounds every insult with doubts until all he can do is creep into his hole and nurse his spite for forty years. The mouse is the ancestor of the underground.",
+      "analysis": "The man of action has been compared to a bull, which charges at what it wants and stops only at a wall. The other man thinks so much of him that he genuinely takes himself for a mouse. ‘Acutely conscious’ is a small vanity, since it is not a thing that one would say of most mice. He then describes how the mouse is insulted, fails to take its revenge, and creeps back into its hole to brood for forty years.",
       "themes": [
         "consciousness",
         "isolation"
@@ -648,7 +648,7 @@
       "reference": "Part I, chapter III",
       "stage": "sick-man",
       "context": "Men of strong nerves, he says, subside immediately when they meet the impossible.",
-      "analysis": "The wall is the book’s first great image of necessity. Other people accept it with relief; the narrator refuses to be reconciled to it simply because it is a wall and he is not strong enough to knock it down. His rebellion is hopeless and he knows it, and the knowledge becomes part of the ache.",
+      "analysis": "Ordinary men, he says, are calmed by the wall. When they are told that a thing is impossible they stop wanting it. He treats the laws of nature as if they were an insult to him personally, and refuses to be reconciled to them although he admits that he is not strong enough to knock them down. The two exclamation marks and the question catch the irritation of a man who is arguing with arithmetic.",
       "themes": [
         "freedom"
       ],
@@ -670,7 +670,7 @@
       "reference": "Part I, chapter IV",
       "stage": "sick-man",
       "context": "His imagined readers have laughed that he will find enjoyment in toothache next.",
-      "analysis": "He accepts the reductio and runs with it. The educated man with toothache moans maliciously, knowing his moans do no good and irritate everyone, and he enjoys exactly that. The example is comic and grotesque, and it makes his theory of pleasure in humiliation concrete in a way nobody could miss.",
+      "analysis": "His opponents mean to make him look ridiculous, and he agrees with them at once. He then describes an educated man with toothache. His moans are of no use, and he knows that they keep the whole household awake, and that is where the enjoyment lies. It is a comic example, but it supports what he has been saying about pleasure in humiliation. Most readers will have met somebody like this, or will recognise something in themselves.",
       "themes": [
         "consciousness",
         "humiliation"
@@ -694,7 +694,7 @@
       "reference": "Part I, chapter VII",
       "stage": "free-will",
       "context": "The end of his attack on the idea that enlightened people will always act in their own interest.",
-      "analysis": "This is the heart of Part I. The most advantageous advantage, the one that fits no classification, is choice itself, and it matters more than any benefit it could bring. Taken alone, the sentence reads like a founding statement of modern individualism; the story that follows shows how badly independent choice can serve the man who claims it.",
+      "analysis": "The philosophers whom he is attacking had made lists of what is good for people: prosperity, freedom, peace. He says that they have left out the wish to choose for oneself, which may upset all the rest. ‘Whatever that independence may cost’ is not an empty phrase. In the second half of the book he chooses freely, and what he chooses is to insult his schoolfellows and to ruin the one friendship that is offered to him.",
       "themes": [
         "freedom"
       ],
@@ -714,7 +714,7 @@
       "reference": "Part I, chapter VII",
       "stage": "free-will",
       "context": "He is describing the future his opponents promise, when every desire has been calculated.",
-      "analysis": "The crystal palace arrives as the crowning building of the rational future, and the narrator trails off before describing it. Readers in 1864 would recognise Chernyshevsky’s palace of iron and glass from What Is to Be Done?, and behind it the real Crystal Palace in London. He adds straight away that such halcyon days might be frightfully dull.",
+      "analysis": "In Chernyshevsky’s novel What Is to Be Done?, published the year before, the heroine dreams of a future in which everybody lives happily in a great building of iron and glass. The narrator begins to describe it, breaks off, and says ‘halcyon days’ in the voice of a man trying to be polite. He then adds that there is no guarantee that it will not be frightfully dull, and that boredom makes people do all kinds of things.",
       "themes": [
         "utopia"
       ],
@@ -736,7 +736,7 @@
       "reference": "Part I, chapter VIII",
       "stage": "free-will",
       "context": "For argument’s sake he has supposed that man is not stupid.",
-      "analysis": "This definition of man parodies the philosophers’ featherless biped, and it is also his thesis in brief. Give people every blessing, he argues, and out of sheer ingratitude they will play some nasty trick, because a man would sooner be perverse than be satisfied like a machine.",
+      "analysis": "An old joke, attributed to Plato, defined man as a featherless biped. The narrator improves on it. If people were given everything they could want, he says, they would do something destructive out of pure ingratitude, in order to prove that they were still their own masters. He puts it as an insult to mankind. It is also the nearest that he comes to a compliment, because an ungrateful creature is at least not a machine.",
       "themes": [
         "freedom"
       ],
@@ -758,7 +758,7 @@
       "reference": "Part I, chapter VIII",
       "stage": "free-will",
       "context": "The climax of his argument against a science of desire.",
-      "analysis": "Piano-keys come from Diderot, who described people as instruments played on by nature. For the narrator, freedom is not a means to happiness at all: it is a proof, repeated every minute, that one is not a mechanism. He goes on to say that man would go mad on purpose to escape reason, and the exclamation marks show how much depends on it for him.",
+      "analysis": "The image comes from Diderot, who compared human beings to instruments with keys that are struck by the world around them. If that were true then every action could be predicted. The narrator thinks that people would go mad on purpose to get out of it. ‘Every minute’ makes the proof sound tiring, and suggests that it never quite convinces the person who is giving it.",
       "themes": [
         "freedom"
       ],
@@ -781,7 +781,7 @@
       "reference": "Part I, chapter IX",
       "stage": "free-will",
       "context": "He has just called twice two makes four a pert coxcomb barring one’s path.",
-      "analysis": "Twice two makes four has stood throughout Part I for every closed system, and here he defends error for its own sake. The line is provocative and funny, and it has been quoted ever since as a slogan for the rights of the irrational. Orwell’s Nineteen Eighty-Four later reversed the values: there, holding that two and two make four is the last freedom.",
+      "analysis": "Through most of Part I ‘twice two makes four’ has stood for everything that is certain and cannot be argued with. Here he is studiously fair to it: it is ‘an excellent thing’, and must be given its due. He then speaks up for the wrong answer as ‘charming’, a word that belongs to drawing-rooms. Orwell used the same sum in Nineteen Eighty-Four, where the freedom to say that two and two make four is what the hero is trying to keep.",
       "themes": [
         "freedom",
         "utopia"
@@ -805,7 +805,7 @@
       "reference": "Part I, chapter X",
       "stage": "crystal-palace",
       "context": "In the chapter the censor cut, he explains why he fears the crystal palace.",
-      "analysis": "What he objects to in the utopia is that it asks him to accept a shelter as a fulfilment. He will take shelter if he must, but he will not call it the crown of his desires, and he demands a better ideal. Dostoevsky told his brother that the censors had cut the passages in this chapter where he drew from all this the need for faith and Christ.",
+      "analysis": "He says that he will use a hen-house to keep dry, and will not pretend to be grateful enough to call it a palace. In the same way he would accept the comforts that the reformers promise, and would not agree that they were all a person could wish for. He asks to be shown something better. Dostoevsky told his brother that the censor had cut the passages in this chapter where he argued from all this to the need for faith and Christ.",
       "themes": [
         "utopia",
         "freedom"
@@ -828,7 +828,7 @@
       "reference": "Part I, chapter XI",
       "stage": "crystal-palace",
       "context": "The last chapter of Part I opens.",
-      "analysis": "Part I concludes with a cheer for paralysis. It lasts a few sentences: he admits he is lying, that he is thirsting for something quite different that he cannot find, and ends with damn underground! The swing from hurrah to damn is the book’s rhythm, and it prevents any reader from taking the underground as a philosophy to live by.",
+      "analysis": "He sounds as if he had reached a conclusion. Within a few lines he says that he is lying, that he does not want the underground at all but something quite different which he cannot find, and he ends by damning it. ‘Conscious inertia’ is a scholarly phrase, and ‘hurrah’ is what one shouts at a parade. Anybody who takes the first half of the book for a philosophy will find that the philosopher has already given it up.",
       "themes": [
         "isolation",
         "consciousness"
@@ -852,7 +852,7 @@
       "reference": "Part I, chapter XI",
       "stage": "crystal-palace",
       "context": "Why, he asks himself, address gentlemen who do not exist?",
-      "analysis": "He insists that the audience is a convenience, and a moment later imagines someone catching him out: why explain yourself, then? The book is full of people he claims not to care about and cannot stop talking to. Dostoevsky, who did have readers, printed the notes in his own journal.",
+      "analysis": "He explains that it is easier for him to write if he pretends that somebody is listening. A moment later he hears an objection from the reader who does not exist, and begins to answer it. He has never been able to stop caring what other people think, and even in private he cannot do without an audience. The joke depends on the fact that we are reading him.",
       "themes": [
         "isolation"
       ],
@@ -875,7 +875,7 @@
       "reference": "Part II, chapter I",
       "stage": "the-officer",
       "context": "An officer in a tavern billiard room has shifted him out of the way.",
-      "analysis": "The insult is invisibility. A blow would at least have treated him as an opponent; being moved like a chair treats him as nothing. Years of stalking, planning and dreaming follow from this moment, which is the clearest case in the book of a small wound becoming a way of life.",
+      "analysis": "If the officer had struck him there would have been a quarrel, and perhaps a duel, and he would have been treated as an equal. Instead he has been shifted like a chair that was in the way. The two halves of the sentence are balanced so that the smaller injury outweighs the larger. He is unusually exact about what hurt him, and he goes on thinking about it for several years.",
       "themes": [
         "humiliation"
       ],
@@ -898,7 +898,7 @@
       "reference": "Part II, chapter I",
       "stage": "the-officer",
       "context": "After many failures, he at last refuses to step aside for the officer on the Nevsky.",
-      "analysis": "All this revenge comes down to a shove on a pavement, prepared with borrowed money, new gloves and a beaver collar. He goes home triumphant and sings Italian arias; the officer does not even look round. The comedy is exact, and so is the sadness of a man whose victories have to be this small.",
+      "analysis": "He has spent years on the plan, and has borrowed money for a better collar so that he can meet the officer on equal terms. He closes his eyes at the last moment. ‘Full tilt’ is a phrase from jousting, and what happens is that two men bump into each other on a pavement. The officer does not look round. The narrator is certain that he was only pretending not to notice, and goes home singing Italian arias.",
       "themes": [
         "humiliation",
         "petersburg"
@@ -922,7 +922,7 @@
       "reference": "Part II, chapter II",
       "stage": "the-officer",
       "context": "He describes the dreams of the good and the beautiful that followed his bouts of dissipation.",
-      "analysis": "His inner life has two settings, grandeur and degradation, and each excuses the other. When he was in the mud he comforted himself that at other times he was a hero, and the hero was a cloak for the mud. The sentence describes a familiar trap, and the dinner in the next chapters shows it at work.",
+      "analysis": "The sentence leaves out nearly everything that most people are for most of the time. He admits that each extreme was useful to the other. When he had behaved badly he could tell himself that he was a hero, and that a hero was too great to be altogether soiled by it. The dreams were at their sweetest, he says, straight after the dissipation.",
       "themes": [
         "consciousness",
         "books"
@@ -946,7 +946,7 @@
       "reference": "Part II, chapter IV",
       "stage": "the-dinner",
       "context": "At the end of the evening the narrator tries to apologise.",
-      "analysis": "Zverkov’s reply is the cruellest thing said at the dinner because it is not meant to be cruel. To be incapable of insulting someone is to be beneath consideration, and it echoes the officer who moved him without noticing him. The narrator stands, he says, as though spat upon.",
+      "analysis": "The narrator has asked for Zverkov’s friendship, and apologised for insulting him. Zverkov does not accept the apology, because he does not agree that there has been an insult. A person like the narrator is not important enough to offend him. The emphasis falls on ‘you’ and then on ‘me’. It is the same injury that he received from the officer, and this time it is put into words. He says that he stood ‘as though spat upon’.",
       "themes": [
         "humiliation"
       ],
@@ -967,7 +967,7 @@
       "reference": "Part II, chapter IV",
       "stage": "the-dinner",
       "context": "His schoolfellows have moved to the sofa and ignore him.",
-      "analysis": "Three hours of pacing, thumping his heels so they will notice him, is the book’s great image of spite that hurts only the spiteful. He knows that he will remember it with loathing for forty years, and he does: the forty-year-old writing the notes is proof. The scene makes humiliation long, repetitive and physical.",
+      "analysis": "‘Patience’ is a strange word for what he is doing. He stamps with his boots so that the others will hear, and none of them looks round. He knows that he will remember these three hours with disgust for the rest of his life, and still he cannot bring himself to leave. The sentence is as repetitive as the walk, going from eight till eleven and from the table to the stove and back again.",
       "themes": [
         "humiliation",
         "consciousness"
@@ -990,7 +990,7 @@
       "reference": "Part II, chapter V",
       "stage": "the-dinner",
       "context": "In the sledge, he imagines coming back after fifteen years in Siberia to forgive Zverkov.",
-      "analysis": "Pushkin’s story The Shot and Lermontov’s play supply the revenge fantasy ready-made, and he weeps at it while knowing where it came from. Consciousness does not stop the fantasy; it only adds shame. He gets out of the sledge, stands in the snow, and then gets back in.",
+      "analysis": "He has been picturing the scene in detail: the hollow cheeks, the rags, the pistol fired into the air. It is taken from a story by Pushkin and a play by Lermontov, and he knows it. That does not prevent the tears from coming. He is then so ashamed that he stops the sledge and stands in the snow, and a moment later he gets in again and tells the driver to hurry.",
       "themes": [
         "books",
         "consciousness"
@@ -1014,7 +1014,7 @@
       "reference": "Part II, chapter VI",
       "stage": "liza",
       "context": "He has painted a long picture of the happiness of married life and a baby at the breast.",
-      "analysis": "Liza sees through him, but not as he thinks. The narrator writes that he did not understand then that her irony was a shield for feelings she was ashamed to show. Wounded, he decides to go further, and the speech that follows is crueller and far more effective.",
+      "analysis": "He has been moved by his own eloquence, and her remark wounds him. She has noticed that the picture is second-hand. Writing sixteen years later he sees that he misunderstood her: the irony was a way of hiding that she had been touched. At the time he only felt that he had been laughed at. He goes on to describe her future, and is careful this time to be cruel.",
       "themes": [
         "books",
         "love"
@@ -1036,7 +1036,7 @@
       "reference": "Part II, chapter VI",
       "stage": "liza",
       "context": "Liza has just agreed, sharply, that their encounter was hideous.",
-      "analysis": "He admits his motive in a single flat sentence in the middle of his most eloquent performance. Power over another person’s feelings is the one thing he has never had, and he finds it with the most vulnerable person in the book. The honesty of the admission is real, and it does not make the act any better.",
+      "analysis": "He has just said something true to her, that people ought not to meet as they have met, and she has agreed at once. A better man might have stopped there. What interests him is that it has worked. He puts the admission between two sentences of ordinary description, without any comment. He has been powerless with everybody else in the story, and she is twenty and has nobody to protect her.",
       "themes": [
         "love",
         "humiliation"
@@ -1061,7 +1061,7 @@
       "reference": "Part II, chapter IX",
       "stage": "liza-visit",
       "context": "Liza has come to his lodging and found him shouting at Apollon; he tells her why he spoke to her as he did.",
-      "analysis": "The chain of humiliation is laid bare in two clauses. Everything done to him by the officer and the schoolfellows has been passed down to someone weaker. He says it to her face, with tears, and it is a confession and also a new cruelty, since he tells her the speech that moved her was mockery.",
+      "analysis": "The two halves of the sentence have the same pattern, and each gives a cause and an effect, so that it sounds almost reasonable. He is describing what he did to her. He knows that she was not one of the people who had humiliated him. He is crying as he says it, and it is hard to tell whether he is asking to be forgiven or hurting her again. Liza sees that he is unhappy, which he had not expected.",
       "themes": [
         "humiliation",
         "love"
@@ -1083,7 +1083,7 @@
       "reference": "Part II, chapter X",
       "stage": "liza-visit",
       "context": "Looking back, he explains why he could not love Liza though she loved him.",
-      "analysis": "Merciless as a diagnosis, the sentence then becomes a generalisation, suggesting that love may really be the right, freely given, to tyrannise over the beloved. The reader has just seen what that means for Liza. The same chapter shows her understanding him better than he understands himself.",
+      "analysis": "‘For I repeat’ gives the sentence a dry, logical air, as though he were proving a proposition. He says that he has never been able to imagine any other kind of love. He then suggests that perhaps nobody can, and that love may consist in a right to tyrannise which the other person freely grants. The general theory is his way of excusing himself. Liza’s behaviour in the same chapter does not agree with it.",
       "themes": [
         "love"
       ],
@@ -1106,7 +1106,7 @@
       "reference": "Part II, chapter X",
       "stage": "liza-visit",
       "context": "Liza has left, and he goes back to the table where she sat.",
-      "analysis": "Payment makes their meeting a transaction again, which is the worst insult he can offer, and Liza refuses it without a word. The note on the table is her answer to everything he has said. He runs out into the snow after her, stops at the crossroads, and goes home.",
+      "analysis": "He pushed the money into her hand to make her feel that he was paying her. She has said nothing about it, and he finds out what she thought only when he sees the note. ‘Crumpled’ shows that she had closed her hand on it before she threw it down. He says that he ought to have expected it of her, and then that he was too great an egoist to have imagined it. He runs out after her, and is too late.",
       "themes": [
         "love",
         "humiliation"
@@ -1128,7 +1128,7 @@
       "reference": "Part II, chapter X",
       "stage": "liza-visit",
       "context": "At home that night he persuades himself that her resentment will purify her.",
-      "analysis": "He calls it an idle question, and it is the question of Part I asked again in a real life. He has chosen suffering for her as well as for himself, and dressed the choice in philosophy. The repeated which is better? shows he cannot quite believe his own answer.",
+      "analysis": "He has just told himself that the insult will be good for Liza, because it will raise and purify her. The question makes this sound like philosophy. He calls it ‘idle’, and does not answer it, and the second ‘which is better?’ is a little louder than the first. It is Liza who will have to do the suffering. He adds that he was pleased with the phrase for a long time afterwards, although he nearly fell ill from misery.",
       "themes": [
         "consciousness",
         "love"
@@ -1151,7 +1151,7 @@
       "reference": "Part II, chapter X",
       "stage": "liza-visit",
       "context": "In his closing reflections he wonders whether to end his notes.",
-      "analysis": "‘Anti-hero’ is a word critics would use for a century and more, and here the narrator applies it to himself. The traits are gathered on purpose, he says, and he then turns on his readers: he has only carried to an extreme what they have not dared to carry half-way. The book ends by implicating everyone who has been judging him.",
+      "analysis": "The word ‘anti-hero’ was not new, but this book did a great deal to make it familiar. He seems to be judging himself as a critic would, and finds that he will not do. He then turns on the reader. Everybody has lost touch with real life, he says, and he has only carried to an extreme what the rest of us have not dared to carry half-way.",
       "themes": [
         "books",
         "isolation"
@@ -1174,7 +1174,7 @@
       "reference": "Part II, chapter X",
       "stage": "liza-visit",
       "context": "An editor’s note after the narrator says he wants to write no more.",
-      "analysis": "A second voice takes the book away from him. The narrator could not stop, the editor says, so someone else has to. The note matches the author’s footnote at the start and closes the frame, and it tells the reader that the underground has no natural end, only an interruption.",
+      "analysis": "Somebody whom we have not met before takes the manuscript out of the narrator’s hands. He is described in one word, ‘paradoxalist’, politely and from a distance. He has just announced that he does not want to write any more ‘from underground’, and we now learn that he went on writing. The author’s footnote on the first page and this note on the last are the only places in the book where we hear another voice than his.",
       "themes": [
         "isolation"
       ],

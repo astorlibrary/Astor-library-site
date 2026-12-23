@@ -175,19 +175,19 @@ const editionUpdateBooks = [
       { label: 'Sixteen parts', text: 'The Astor edition adds four clearly marked reading divisions within Woolf’s exceptionally long ninth section.' }
     ],
     overview: [
-      'Clarissa walks through Westminster and St James’s to buy flowers, remembering Peter Walsh, Sally Seton and the choices that produced her present life with Richard Dalloway. The party gathers private memory, social performance and public London into one evening.',
-      'Elsewhere in the same city, Septimus Warren Smith suffers hallucinations after returning from the First World War unable to grieve the death of his officer and friend Evans. His doctors tell him he has lost his sense of proportion and prescribe rest in the country, away from Rezia.',
-      'Motor cars, aeroplanes, bells, crowds and the repeated striking of clocks move the narrative from one consciousness to another. When news of Septimus reaches Clarissa’s party, the separate stories become different responses to life, death, isolation and survival.',
-      'The edition explains historical and literary references while preserving the punctuation that carries Woolf’s rhythms and transitions between minds.'
+      'Clarissa walks through Westminster and St James’s to buy flowers. She remembers Bourton, the country house where she grew up, her friend Sally Seton, and Peter Walsh, whom she refused to marry. All of them come to her party in the evening.',
+      'In Bloomsbury and Regent’s Park Septimus Warren Smith, who served in the First World War, has begun to see and hear things that are not there. He is tormented because he felt nothing when his officer and friend Evans was killed. One doctor tells him that he is not ill. Another says that he lacks a sense of proportion, and orders him to rest in the country, away from his wife, Rezia.',
+      'The narrative passes from one person to another as they notice the same motor car, the same aeroplane or the same clock. The news of Septimus’s death reaches Clarissa’s party through his doctor’s wife.',
+      'The edition explains historical and literary references, and keeps Woolf’s punctuation.'
     ],
     editorial: [
       'The reading text follows the first American setting of 1925 as preserved in a later Harcourt impression, with the erroneous Richard corrected to Peter near the close. Woolf’s twelve original section breaks are restored.',
       'The text is divided into sixteen numbered parts as places to stop. The contents page shows which breaks are Woolf’s and which four were added, each at a point where a clock strikes.'
     ],
     topics: [
-      { title: 'Time and consciousness', body: 'Public clocks measure the day while memory opens private histories within a single moment.' },
-      { title: 'War and medicine', body: 'Septimus’s story records trauma and exposes the authority, distance and coercion of his doctors.' },
-      { title: 'Privacy and society', body: 'Clarissa’s party is a social performance, and it also brings separate lives together for an evening.' }
+      { title: 'Time and consciousness', body: 'The clocks of London strike through the day, while the characters are often thinking about something that happened thirty years before.' },
+      { title: 'War and medicine', body: 'Septimus is still suffering from the effects of the war, and his doctors have the power to send him away from his wife.' },
+      { title: 'Privacy and society', body: 'Clarissa values her privacy, and also likes to bring people together who would not otherwise meet.' }
     ]
   }),
   inCollection('romantic', {
@@ -279,23 +279,23 @@ const editionUpdateBooks = [
     facts: [
       { label: '1719', text: 'The first edition appeared without the twenty-chapter division used by this reading text.' },
       { label: 'September 1659', text: 'Crusoe dates the shipwreck that leaves him alone on the island.' },
-      { label: 'Twenty-eight years', text: 'He transforms the island through salvage, building, agriculture, pottery and livestock.' },
+      { label: 'Twenty-eight years', text: 'He salvages stores from the wreck, builds a house, grows corn, makes pottery and keeps goats.' },
       { label: 'Complete novel', text: 'The Astor edition is unabridged and principally follows the first edition.' }
     ],
     overview: [
       'Born in York, Crusoe rejects his father’s advice to remain in the middle station. Voyages bring storms, enslavement at Salé, escape down the African coast and prosperity as a plantation owner in Brazil.',
-      'The shipwreck follows an expedition intended to obtain enslaved Africans from the Guinea coast. Alone, Crusoe salvages weapons and tools, builds a fortified dwelling, keeps a journal, grows barley and rice, makes pottery and reads survival through Providence and repentance.',
-      'The discovery of a human footprint destroys his constructed security. Rescuing the man he names Friday ends isolation but creates a relationship organised around language, Christianity, service and colonial authority. A mutinied English ship later gives Crusoe the chance to present himself as governor.',
-      'The edition places the survival narrative inside maritime travel, Atlantic commerce, slavery, colonial expansion and the development of the English novel.'
+      'The ship is on its way to buy enslaved Africans on the Guinea coast when it is wrecked. Crusoe is the only survivor. He saves weapons and tools from the wreck, builds a house with a strong fence round it, keeps a journal, grows barley and rice, and makes pots. After an illness he begins to read the Bible and to believe that Providence has been directing his life.',
+      'In his fifteenth year on the island he finds a human footprint, and is terrified. Nine years later he rescues a man from cannibals, calls him Friday, teaches him English and Christianity, and makes him his servant. An English ship arrives in the hands of mutineers. Crusoe helps the captain to recover it, and allows the crew to believe that he is the governor of the island.',
+      'The notes also deal with trade, slavery and colonial settlement in the Atlantic world, and with the place of the book in the history of the English novel.'
     ],
     editorial: [
       'Spelling and punctuation are modernised where the sense needs it, but Defoe’s long sentences and dated journal entries are kept. Defoe did not divide the book into chapters; the familiar twenty were added by later editors.',
       'Footnotes explain nautical and archaic words, and each chapter is followed by a recap and a note on its context. Longer sections cover Defoe, Alexander Selkirk, Providence, property, Friday, realism, criticism and adaptation.'
     ],
     topics: [
-      { title: 'Labour and property', body: 'Crusoe converts survival into possession and repeatedly treats work as a claim to rule the space around him.' },
-      { title: 'Providence and narrative', body: 'Journal, memory and religious interpretation compete to explain why events occur and what survival means.' },
-      { title: 'Colonial authority', body: 'The language used for Friday and the island links the private adventure to slavery, conversion and empire.' }
+      { title: 'Labour and property', body: 'When Crusoe has worked on something he regards it as his own. In time he regards the whole island in the same way, and calls himself its king.' },
+      { title: 'Providence and narrative', body: 'Crusoe often gives two explanations of an event, the one that he thought of at the time and the one that he has come to believe since. In most cases the second is religious.' },
+      { title: 'Colonial authority', body: 'Crusoe teaches Friday to call him ‘Master’. He has been a slave himself, has sold a boy, and was on his way to buy slaves when he was wrecked.' }
     ]
   }),
   inCollection('renaissance', {

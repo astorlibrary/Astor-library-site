@@ -9,12 +9,12 @@
   "period": "American Classics",
   "written": "Between 1820 and 1926, by seven writers who had no October holiday in mind",
   "firstPublished": 1820,
-  "setting": "A Dutch valley on the Hudson, a Salem forest at night, a house beside a tarn, a Missouri cabin, a nursery with barred windows, and a castle with no stairs up",
+  "setting": "A Dutch valley on the Hudson, a forest near Salem, a house beside a tarn, a cabin near Cincinnati, a nursery with barred windows, and a castle without mirrors",
   "readingTime": 330,
   "difficulty": 3,
   "lengthNote": "Twelve stories by seven writers, about 95,000 words, with notes returning each to the magazine or volume it first appeared in",
   "openingLine": "In the bosom of one of those spacious coves which indent the eastern shore of the Hudson, at that broad expansion of the river denominated by the ancient Dutch navigators the Tappan Zee, and where they always prudently shortened sail, and implored the protection of St. Nicholas when they crossed, there lies a small market town or rural port, which by some is called Greensburgh, but which is more generally and properly known by the name of Tarry Town.",
-  "summary": "Twelve American stories that Halloween adopted afterwards. Irving’s schoolmaster rides home past a Dutch burying ground; Hawthorne’s Goodman Brown walks into the forest and comes back unable to look at his neighbours; Poe supplies a house, a cat and a heart under the floorboards; Bierce, Gilman and Freeman work the same ground colder; and Lovecraft’s Outsider climbs out of a castle to find a mirror. Not one was written for the holiday, and the introduction follows how the holiday got them: through jack-o’-lanterns, print, repetition and trade.",
+  "summary": "Twelve American stories which are now often read at Halloween, though none of them was written for it. In the first, a schoolmaster rides home at night past the churchyard where a headless horseman is said to be buried. Hawthorne’s Goodman Brown meets the devil in a forest, and never trusts his neighbours again. Three stories are by Poe, and two by Ambrose Bierce, who had fought in the Civil War. Charlotte Perkins Gilman and Mary Wilkins Freeman set theirs in ordinary houses. The last is by H. P. Lovecraft. The introduction explains how Halloween came to be kept in America as it is, and how these stories were attached to it.",
   "referenceStyle": "story title, with first publication given in the notes",
   "sourceText": {
     "label": "Project Gutenberg text of The Legend of Sleepy Hollow (eBook 41)",
@@ -26,12 +26,12 @@
       "id": "irving",
       "label": "Washington Irving",
       "title": "A Dutch valley, a schoolmaster and a bargain with the devil",
-      "summary": "The collection opens with the two Irving tales that taught American writing how to be funny and frightening in the same paragraph. Sleepy Hollow spends most of its length on food, dancing and local gossip before it puts anything on the road behind Ichabod; ‘The Devil and Tom Walker’ is a New England money story with a black man in the swamp keeping the accounts.",
+      "summary": "Both of Irving’s stories are comic as well as frightening. The first is mostly about a poor schoolmaster who would like to marry a rich farmer’s daughter, and the ghost does not appear until the end. In the second a miser called Tom Walker meets the devil in a swamp near Boston, and is set up by him as a moneylender.",
       "scenes": [
         {
           "ref": "The Legend of Sleepy Hollow (1820)",
           "title": "The Hollow",
-          "summary": "A valley where a drowsy influence hangs over the land, and where the local ghost is a Hessian trooper looking for his head."
+          "summary": "The people of the valley are fond of ghost stories, and their favourite is about a Hessian trooper who is looking for his head."
         },
         {
           "ref": "The Legend of Sleepy Hollow",
@@ -41,7 +41,7 @@
         {
           "ref": "The Devil and Tom Walker (1824)",
           "title": "The swamp",
-          "summary": "A miserly Massachusetts man meets the devil among the ruins of an Indian fort and takes the usury business."
+          "summary": "A miserly Massachusetts man meets the devil among the ruins of an Indian fort and agrees to lend money on his behalf."
         }
       ]
     },
@@ -49,17 +49,17 @@
       "id": "hawthorne",
       "label": "Nathaniel Hawthorne",
       "title": "‘Young Goodman Brown’ and ‘The Minister’s Black Veil’",
-      "summary": "Hawthorne makes the New England past a moral problem with no way out. Young Goodman Brown goes into the woods on one night’s errand and never recovers from what he may only have dreamed; ‘The Minister’s Black Veil’ puts a piece of crape between one man and his parish and lets the parish supply the meaning.",
+      "summary": "Hawthorne came of an old Salem family, and one of his ancestors had been a judge at the witch trials. Goodman Brown goes into the forest to meet the devil, and finds that everyone he respects has got there before him. In the other story a minister puts a black veil over his face one Sunday and will not take it off, or say why, for the rest of his life.",
       "scenes": [
         {
           "ref": "Young Goodman Brown (1835)",
           "title": "The errand",
-          "summary": "A night walk into the forest, a congregation at a fire, and a man who cannot afterwards look at his wife."
+          "summary": "A night walk into the forest, a congregation at a fire, and a man who is never happy with his wife again."
         },
         {
           "ref": "The Minister’s Black Veil (1836)",
           "title": "The crape",
-          "summary": "A minister covers his face and refuses to explain, and the explanation his people invent is the story."
+          "summary": "A minister covers his face and will not explain it. His people are frightened of him, and send for him when they are dying."
         }
       ]
     },
@@ -67,22 +67,22 @@
       "id": "poe",
       "label": "Edgar Allan Poe",
       "title": "‘Usher’, ‘The Black Cat’ and ‘The Tell-Tale Heart’",
-      "summary": "Three of the most quoted stories in American literature, all told by men explaining themselves. ‘Usher’ is atmosphere and collapse; ‘The Black Cat’ and ‘The Tell-Tale Heart’ are confessions from narrators who begin by insisting on their sanity and end by producing the evidence against themselves.",
+      "summary": "The narrator of ‘Usher’ visits an old friend whose house and family are both close to their end. The other two stories are told by murderers. One says that he is not mad, and the other that he does not expect to be believed. Each has hidden a body and thinks himself safe, and each of them gives himself away while the police are in the house.",
       "scenes": [
         {
           "ref": "The Fall of the House of Usher (1839)",
           "title": "The tarn",
-          "summary": "A visitor arrives at a house with a fissure in it, and leaves as the fissure finishes its work."
+          "summary": "A visitor notices a crack in the front of the house when he arrives, and sees it widen as he runs away."
         },
         {
           "ref": "The Tell-Tale Heart (1843)",
           "title": "Under the boards",
-          "summary": "A murder committed for an eye, and a sound the murderer alone can hear while the police sit talking."
+          "summary": "An old man is killed because of his eye. The murderer hears a heart beating while the police sit and talk."
         },
         {
           "ref": "The Black Cat (1843)",
           "title": "The wall",
-          "summary": "Drink, cruelty, a second cat, and a rap on the plaster that gives the whole thing away."
+          "summary": "A man who drinks kills his cat, and then his wife. He raps on the wall where he has hidden her, and is answered."
         }
       ]
     },
@@ -90,17 +90,17 @@
       "id": "the-1890s",
       "label": "Bierce, Gilman and Freeman",
       "title": "Stories from the 1890s",
-      "summary": "Four stories from the 1890s and after, written by people who had seen a civil war and a rest cure. Bierce’s horrors are reported flatly, by soldiers and coroners; Gilman’s room is a medical arrangement; Freeman’s haunting arrives as a domestic detail that the women of the house discuss over their work.",
+      "summary": "Bierce tells his stories in a dry voice, and leaves the worst until the end. Gilman’s story is the diary of a woman who has been ordered to rest after having a baby, and who gradually goes out of her mind. In Freeman’s, three sisters sit sewing in the house where their brother has just died, and see his shadow on the wall.",
       "scenes": [
         {
           "ref": "The Boarded Window (1891)",
           "title": "The cabin",
-          "summary": "A frontier widower sits with his wife’s body, and the reason the window is boarded is given in the last sentence."
+          "summary": "A settler in the forest falls asleep beside his wife’s body. What had happened in the night is made clear by the last sentence."
         },
         {
           "ref": "The Damned Thing (1893)",
           "title": "The inquest",
-          "summary": "A coroner’s court hears about a creature of a colour outside human sight, and returns the verdict it prefers."
+          "summary": "A man has been killed by something that nobody could see. The jury decides that it was a mountain lion."
         },
         {
           "ref": "The Yellow Wall-Paper (1892)",
@@ -110,7 +110,7 @@
         {
           "ref": "The Shadows on the Wall (1903)",
           "title": "The shadow",
-          "summary": "A shadow in a New England parlour that matches nobody present, and the sisters who keep looking at it."
+          "summary": "A shadow appears on the parlour wall, and there is nobody in the room to cast it."
         }
       ]
     },
@@ -118,17 +118,17 @@
       "id": "lovecraft-and-after",
       "label": "Lovecraft, and the holiday",
       "title": "‘The Outsider’, and how the stories became Halloween reading",
-      "summary": "Lovecraft’s story closes the century of writing the book covers, and the introduction then does the other half of the job: how jack-o’-lanterns, postcards, shop decorations and repeated anthologies made a set of unrelated tales into Halloween reading.",
+      "summary": "In Lovecraft’s story a man who has always lived alone in a dark castle climbs out of it to look for company. The introduction to the volume deals with the history of Halloween in America, including lanterns, postcards, shop decorations and trick-or-treating, and explains how unconnected stories came to be collected for it.",
       "scenes": [
         {
           "ref": "The Outsider (1926)",
           "title": "The mirror",
-          "summary": "A climb out of a castle with no stairs up, a lit house, and a reflection."
+          "summary": "He climbs a ruined tower, finds a house where there is a party, and everybody runs away."
         },
         {
           "ref": "The introduction",
           "title": "Making the canon",
-          "summary": "Trick-or-treating, printing and habit: how the stories acquired an October association none of their authors intended."
+          "summary": "How Halloween customs developed, and how the stories came to be printed for the season."
         }
       ]
     }
@@ -138,8 +138,8 @@
       "id": "ichabod",
       "name": "Ichabod Crane",
       "role": "The Connecticut schoolmaster of Sleepy Hollow",
-      "summary": "Lank, greedy, superstitious and calculating, he courts an heiress for her father’s barns and reads Cotton Mather for pleasure after dark. Irving gives him no dignity and a good deal of sympathy, and then removes him from the story without saying what happened.",
-      "clue": "Has the dilating powers of an anaconda at a table, and an appetite for the marvellous to match.",
+      "summary": "Ichabod is a schoolmaster from Connecticut who lodges with the farmers in turn. He is tall and thin and always hungry, teaches singing as well, and believes every ghost story that he hears. He hopes to marry Katrina Van Tassel, and when he looks at her father’s animals he sees them already cooked. He disappears after a party at the Van Tassels’ house. A farmer reports later that he is alive, and has become a lawyer.",
+      "clue": "He can eat like an anaconda, and swallows ghost stories in the same way.",
       "firstAppearance": "The Legend of Sleepy Hollow",
       "relationships": [
         {
@@ -172,8 +172,8 @@
       "id": "brom",
       "name": "Brom Bones",
       "role": "Abraham Van Brunt, the local champion",
-      "summary": "Broad, good-humoured and fond of practical jokes, he is the obvious husband and the obvious suspect. Irving’s last paragraphs let him look knowing whenever the pumpkin is mentioned, which is as close to a solution as the story offers.",
-      "clue": "Laughs whenever anyone brings up the pumpkin found beside the hat.",
+      "summary": "Brom is a big, good-humoured young man, and the best rider in the district. He is known for his practical jokes. He plays a number of them on Ichabod when he finds that they are both courting Katrina, and he marries her when Ichabod has gone. He is said to look very knowing when the story is told. The narrator says that some people suspected him, and leaves it at that.",
+      "clue": "He always bursts out laughing when somebody mentions the pumpkin.",
       "firstAppearance": "The Legend of Sleepy Hollow",
       "relationships": [
         {
@@ -198,8 +198,8 @@
       "id": "katrina",
       "name": "Katrina Van Tassel",
       "role": "The farmer’s daughter, and his only heir",
-      "summary": "Eighteen, plump, and perfectly aware of what she is worth. She is described in the same sentences as her father’s land and livestock, which is Irving’s joke about the courtship and his most pointed observation about it.",
-      "clue": "Is appraised alongside the barns, the poultry and the buckwheat fields.",
+      "summary": "Katrina is eighteen, and the only child of a rich farmer. The narrator introduces her looks and her ‘vast expectations’ in the same sentence, and says that she is something of a coquette. She dances with Ichabod at the party. Afterwards he stays behind to speak to her and comes away looking miserable. The narrator says that he does not know what was said, and wonders whether she had only been using him to make Brom jealous.",
+      "clue": "Her suitor finds it hard to think about her without thinking about her father’s pigs.",
       "firstAppearance": "The Legend of Sleepy Hollow",
       "relationships": [
         {
@@ -224,8 +224,8 @@
       "id": "horseman",
       "name": "The Headless Horseman",
       "role": "The Hessian trooper of the local stories",
-      "summary": "A cavalryman whose head was carried off by a cannon-ball in the Revolution, said to ride nightly in search of it and to be obliged to return to the churchyard before daybreak. He exists in the village’s talk long before he appears on the road, which is how Irving has it both ways.",
-      "clue": "Throws his head, and the head turns out to be a pumpkin.",
+      "summary": "A cavalryman whose head was carried off by a cannon-ball in the Revolution, said to ride nightly in search of it and to be obliged to return to the churchyard before daybreak. We hear a good deal about him before anything is seen on the road, and Ichabod has been listening to stories about him all evening.",
+      "clue": "He throws his head at a schoolmaster, and in the morning somebody finds a broken pumpkin.",
       "firstAppearance": "The Legend of Sleepy Hollow",
       "relationships": [
         {
@@ -242,8 +242,8 @@
       "id": "goodman-brown",
       "name": "Young Goodman Brown",
       "role": "Hawthorne’s Salem husband, out for one night",
-      "summary": "He leaves his wife Faith at sunset on an errand he will not describe and meets, in the forest, everybody he has been taught to respect. Whether the meeting happened is left open; what it does to the rest of his life is not.",
-      "clue": "Comes home and will not take his wife’s hand in the street.",
+      "summary": "Goodman Brown has been married for three months. He leaves his wife, whose name is Faith, at sunset, and goes into the forest to keep an appointment with the devil. He sees his minister there, and the woman who taught him his catechism, and finally Faith herself. In the morning he does not know whether he dreamed it. He lives to be an old man, and distrusts everybody until he dies.",
+      "clue": "In the morning his wife runs to meet him in the street, and he walks past her without a word.",
       "firstAppearance": "Young Goodman Brown",
       "relationships": [
         {
@@ -261,8 +261,8 @@
       "id": "poe-narrator",
       "name": "Poe’s narrators",
       "role": "The men explaining themselves in three of the stories",
-      "summary": "Each opens by disputing an accusation nobody in the text has made (that he is mad, or nervous, or fanciful), and then supplies the account that convicts him. Poe’s method is to make the reader the jury and the confession the evidence.",
-      "clue": "Insists on his own sanity in the first paragraph, every time.",
+      "summary": "Two of these men are murderers, who are telling us how clever they have been. The one in ‘The Tell-Tale Heart’ says that he cannot be mad, because he planned it all so carefully. The one in ‘The Black Cat’ blames drink, and ‘perverseness’, and the cat. The narrator of ‘Usher’ has done nothing wrong. He is a visitor, and becomes nearly as frightened as his friend.",
+      "clue": "One of them asks why we should say that he is mad, and then tells us why.",
       "firstAppearance": "The Tell-Tale Heart",
       "relationships": [
         {
@@ -279,7 +279,7 @@
       "id": "the-wallpaper-narrator",
       "name": "The narrator of The Yellow Wall-Paper",
       "role": "A woman under a rest cure, writing in secret",
-      "summary": "Forbidden to work, she gives the pattern on the wall the attention she would have given a book, and finds a woman behind it. The story is the sharpest thing in the volume about who is believed, and it was written by someone who had been through the treatment.",
+      "summary": "Her husband is a doctor, and he has forbidden her to work or to write. She has nothing to look at except the wallpaper, and studies it until she can see a woman behind the pattern. Gilman had been given a treatment of the same kind, and said that it had very nearly driven her mad.",
       "clue": "Keeps a journal because writing has been forbidden.",
       "firstAppearance": "The Yellow Wall-Paper",
       "relationships": [
@@ -297,7 +297,7 @@
       "id": "outsider",
       "name": "The Outsider",
       "role": "Lovecraft’s narrator, climbing out",
-      "summary": "He has lived in a castle among books and cannot remember anyone speaking to him. The story is a single movement upward towards light and company, and its last paragraph rearranges everything that came before it.",
+      "summary": "He has lived in a castle among books and cannot remember anyone speaking to him. He climbs out to look for light and company. He supposes that the people in the house are running away from some monster behind him, and finds out what they have seen in the last sentence.",
       "clue": "Reaches for the figure in the doorway and touches a mirror.",
       "firstAppearance": "The Outsider",
       "relationships": [
@@ -316,38 +316,38 @@
     {
       "id": "fear",
       "name": "Village superstition",
-      "summary": "The collection’s hundred years runs from a community’s shared ghost to a single mind’s private one. Irving’s horseman belongs to everyone in the Hollow; Poe’s heart is audible to one man; Gilman’s woman is behind one room’s paper.",
-      "development": "The fear moves steadily indoors and inward, and the later stories have no village left to consult."
+      "summary": "The people of Sleepy Hollow share their ghosts, and enjoy talking about them. In several of the later stories there is only one person who hears or sees anything. The heart in ‘The Tell-Tale Heart’ is heard by the murderer and not by the police. The woman behind the wallpaper is seen by the narrator, and she soon stops telling her husband about it.",
+      "development": "Irving’s ghost belongs to a whole valley. In Poe and Gilman one person is alone with what he or she sees, and in Freeman’s story a family sees it and does not like to mention it."
     },
     {
       "id": "narration",
       "name": "Narrators",
-      "summary": "Nearly every story arrives through a teller with an interest: a chronicler quoting a village, a murderer insisting on his sanity, a coroner’s court reading from a dead man’s diary, a woman writing where she has been told not to.",
-      "development": "Irving’s narrator is amused and detached; by the 1890s the tellers are inside the events, and by ‘The Outsider’ the teller does not know what he is."
+      "summary": "We often have to ask how far a storyteller can be trusted. Irving’s narrator says that he had the story from somebody else, who did not believe half of it himself. Poe’s murderers want to be admired. The narrator of ‘The Yellow Wall-Paper’ tries hard to believe that her husband knows best. In ‘The Damned Thing’ the most important evidence is in a diary that the jury is not shown.",
+      "development": "Irving’s narrator stands well back and is amused. Poe’s and Gilman’s narrators are telling us about themselves, and Lovecraft’s does not know what he is until the end."
     },
     {
       "id": "guilt",
       "name": "Concealment",
-      "summary": "Hawthorne’s veil, Poe’s floorboards and plastered wall, Bierce’s boarded window: again and again the volume hides something and then listens to it. Concealment is the plot of at least half these stories.",
-      "development": "In Hawthorne the guilt is general and unnameable; in Poe it is specific and buried; in Bierce it is a fact the narrator withholds until the final line."
+      "summary": "Mr Hooper puts on a veil and will not say what he is hiding. The murderers in the two stories by Poe put a body under the floor or behind a wall. In ‘The Boarded Window’ we are told that the window has been closed up, and have to wait for the reason. The person who knows generally gives it away, or dies without telling anyone.",
+      "development": "Hawthorne never tells us the minister’s secret. In Poe we know the secret from the start and wait for it to be found out. Bierce keeps his until the last sentence."
     },
     {
       "id": "religion",
       "name": "Puritan inheritance",
-      "summary": "Salem, Mather, the meeting-house and the devil in the woods sit under the American stories the way old churches sit under English ones. Irving’s schoolmaster reads witchcraft history for entertainment; Hawthorne’s characters live in its consequences.",
-      "development": "What begins as a comic superstition in Irving becomes, in Hawthorne, a religion that can ruin a man in one night."
+      "summary": "The Puritans who settled New England believed in witches, and hanged a number of people for witchcraft at Salem in 1692. Ichabod has read about it in Cotton Mather, and finds it delightful. Hawthorne does not. Goodman Brown has been taught that everybody is sinful, and that the good people of the village are an exception, and he cannot bear to find that they are not.",
+      "development": "In Irving witchcraft is something to talk about beside the fire. In Hawthorne’s two stories a belief in sin comes between a man and everyone he knows."
     },
     {
       "id": "nature",
       "name": "American settings",
-      "summary": "A Dutch valley, a swamp, a forest, a tarn, a frontier clearing. The settings are local, named and recent, and the supernatural in them belongs to a particular soil, a long way from old castles.",
-      "development": "Usher’s tarn and Lovecraft’s castle are the exceptions, unplaced and old, and even the castle turns out to be somewhere else."
+      "summary": "Most of these stories take place somewhere that can be found on a map: the Hudson valley, the country round Boston and Salem, the forest near Cincinnati. Their ghosts belong to local history. The Hessian had fought in the Revolution, which many of Irving’s first readers could remember. Poe and Lovecraft are different. Neither of them says where his old house is.",
+      "development": "Irving and Hawthorne use real places. ‘Usher’ and ‘The Outsider’ might be set anywhere, and the narrator of the second is surprised to find where he is."
     },
     {
       "id": "class",
       "name": "Money and land",
-      "summary": "Irving’s ghost story is also a story about a poor schoolmaster’s designs on a rich man’s barns, and ‘The Devil and Tom Walker’ is about usury. The supernatural keeps arriving where property is at stake.",
-      "development": "The theme fades as the stories move indoors: by Gilman and Freeman the question is authority inside a household, no longer property."
+      "summary": "Ichabod wants to marry a rich man’s daughter, sell the farm and move to the West. Tom Walker sells his soul for money, and grows rich by ruining other people. In ‘The Shadows on the Wall’ two brothers have quarrelled because one of them was living in the family house without paying for anything, and on the next day he is dead.",
+      "development": "Money is a joke in the first story and a serious matter in the second. In Freeman’s the quarrel about the house explains whose shadow it is."
     }
   ],
   "techniques": [
@@ -355,43 +355,43 @@
       "id": "frame-narrative",
       "name": "Found manuscripts",
       "definition": "Presenting a tale as something recorded, inherited or overheard.",
-      "inThisBook": "Irving attributes Sleepy Hollow to the papers of Diedrich Knickerbocker and ends with a note on a man who told it at a corporation meeting. Bierce uses a coroner’s inquest and a dead man’s diary. The distance is part of the joke and part of the fright."
+      "inThisBook": "‘The Legend of Sleepy Hollow’ is supposed to have been found among the papers of an old Dutch gentleman called Diedrich Knickerbocker, and has a postscript in his handwriting. ‘The Damned Thing’ ends with some pages from a dead man’s diary."
     },
     {
       "id": "unreliable-narrator",
       "name": "Unreliable narrators",
       "definition": "A first-person account the reader is meant to read against.",
-      "inThisBook": "Two of Poe’s three stories open with a denial of madness and close with a confession. Gilman’s narrator is wrong about the paper and right about the marriage, which is the harder version of the same device."
+      "inThisBook": "The murderer in ‘The Tell-Tale Heart’ says that he can hear all things in heaven and earth, and many things in hell, and asks how he can be mad. The narrator of ‘The Yellow Wall-Paper’ is mistaken about the wallpaper, and sees more clearly than she says what is wrong with her marriage."
     },
     {
       "id": "deadpan",
       "name": "Comedy and horror",
       "definition": "Keeping a light, ironic tone over frightening material.",
-      "inThisBook": "Irving spends pages on pies and dancing before anything appears on the road, and describes an heiress in the same breath as her father’s poultry. The laughter makes the ride home work."
+      "inThisBook": "Irving spends pages on pies and dancing before anything appears on the road, and describes an heiress in the same breath as her father’s poultry. When the horseman comes we are still half inclined to laugh."
     },
     {
       "id": "landscape",
       "name": "American settings",
       "definition": "Using real, local geography instead of generic gothic scenery.",
-      "inThisBook": "The Tappan Zee, Tarry Town, the Dutch burying ground, an Ohio clearing. Most of the stories put their horror somewhere a reader could drive to."
+      "inThisBook": "The Tappan Zee, Tarry Town, the Dutch burying ground, and the forest round Cincinnati in 1830 are all real. Tarry Town and Sleepy Hollow are still on the map."
     },
     {
       "id": "symbolic-objects",
       "name": "Symbolic objects",
       "definition": "A single physical thing that carries the whole tale.",
-      "inThisBook": "A pumpkin, a veil, a heart, a cat, a boarded window, a pattern on a wall, a mirror. The collection can almost be indexed by its objects."
+      "inThisBook": "A pumpkin, a veil, a heart, a cat, a boarded window, a pattern on a wall, a mirror. Most readers remember the stories by them."
     },
     {
       "id": "ellipsis",
       "name": "Withheld endings",
       "definition": "Keeping the decisive piece of information out of the story, or until the final sentence.",
-      "inThisBook": "Irving gives Ichabod two endings, a farmer’s report and the old wives’ story, and does not choose between them; Bierce’s Boarded Window holds its explanation to the last line; Hawthorne refuses to say whether the forest meeting was a dream."
+      "inThisBook": "Irving gives Ichabod two endings, a farmer’s report and the old wives’ story, and does not choose between them; Bierce’s ‘The Boarded Window’ keeps its explanation for the last line. Hawthorne does not say whether the forest meeting was a dream."
     },
     {
       "id": "gothic",
       "name": "American Gothic",
       "definition": "Gothic machinery adapted to a country without ruins.",
-      "inThisBook": "Apart from Usher’s ancient house, there are no abbeys here and few curses older than the colony. These writers use recent history instead (a Revolutionary cavalryman, a witch trial, a frontier cabin), which is why the stories still feel close."
+      "inThisBook": "Apart from Usher’s ancient house, there are no abbeys here and few curses older than the colony. These writers use the history that they had: a cavalryman from the Revolution, the witch trials at Salem, a cabin on the frontier."
     }
   ],
   "quotations": [
@@ -401,7 +401,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "Introducing the valley, before any character appears.",
-      "analysis": "The place is named by its reputation, and the capitals make the name sound quoted from local speech. Irving establishes from the start that everything in the story is what people say about the place.",
+      "analysis": "The narrator has not introduced anybody yet, and is still describing the ground. He gives two reasons for the name, the quietness of the place and the character of the people. ‘Has long been known by the name of’ is how a local historian would put it, and the capitals look like the lettering on a map. The valley has a reputation before it has a story. Throughout what follows the narrator will be very careful to say who told him each thing.",
       "themes": [
         "nature",
         "narration"
@@ -423,7 +423,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "The next sentence, explaining the valley’s character.",
-      "analysis": "Two adjectives mean nearly the same thing, and the verb will not commit: ‘seems’. Irving builds the supernatural out of climate and hearsay, so that nothing in the story ever has to be true.",
+      "analysis": "‘Drowsy’ and ‘dreamy’ sound alike and mean nearly the same, and the sentence slows down to say them. ‘Seems’ leaves the narrator free to deny it afterwards. He goes on to offer two explanations, a German doctor who bewitched the place and an Indian chief who held his powwows there, and does not choose between them. People who live in this air are always seeing visions, he says. Ichabod has not been there long, and has caught it badly.",
       "themes": [
         "nature",
         "fear"
@@ -445,7 +445,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "The dominant spirit of the place, as the neighbourhood describes it.",
-      "analysis": "The most famous image in American folklore is introduced as a piece of village reputation, at second hand, several thousand words before anything rides. Irving lets the community invent the ghost, and then sends Ichabod out to meet what it invented.",
+      "analysis": "The neighbourhood has a great many ghosts, and this one is described as their commander-in-chief. It is ‘the apparition of a figure’, which puts two words between us and the thing itself. We are then told that ‘it is said by some’ to be the ghost of a Hessian. Irving did not invent headless riders, which are found in German and Scottish stories too. He gave this one a war to have died in, and a churchyard that his readers could visit.",
       "themes": [
         "fear",
         "narration"
@@ -468,7 +468,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "The first description of Ichabod Crane.",
-      "analysis": "The comic exaggeration is done with exact parts (shoulders, arms, sleeves), so the reader can see him before the sentence ends. Irving is teaching American prose how to do caricature without cruelty, and the technique passes straight into Twain.",
+      "analysis": "The description works downwards and outwards from the shoulders, and each part of him is longer than the last. ‘Lank’ is an ugly word, and suits him. ‘A mile out of his sleeves’ is the kind of exaggeration that people use in talking. It also tells us that he has grown out of his coat, or never had one that fitted, and cannot afford another. The narrator is laughing at him. Some of what he is laughing at is that Ichabod is poor.",
       "themes": [
         "class"
       ],
@@ -490,7 +490,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "Ichabod’s professional motto, quoted approvingly by the narrator.",
-      "analysis": "A proverb from Proverbs, used to license a schoolmaster’s caning and reported with a perfectly straight face. It is the first sign that this narrator will tell you what people believe without ever telling you what he believes.",
+      "analysis": "This is a proverb, and has a source in the Book of Proverbs: ‘He that spareth his rod hateth his son.’ The narrator calls it a ‘golden maxim’, and says that Ichabod was a conscientious man and always bore it in mind. ‘Ichabod Crane’s scholars certainly were not spoiled’ follows at once. He adds that Ichabod beat the big strong boys and let the weak ones off. It is hard to tell whether he approves, which is generally the case with this narrator.",
       "themes": [
         "religion",
         "class"
@@ -513,7 +513,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "On Ichabod’s reading, which includes Cotton Mather’s history of New England witchcraft.",
-      "analysis": "The eating metaphor runs through the whole portrait: the man who can out-eat anybody also swallows every story he is told. Irving makes credulity a form of greed, which sets up the ride home exactly.",
+      "analysis": "We already know how much Ichabod eats. Here his mind is given a stomach as well: he has an appetite, he digests, and in the next sentence he has a ‘capacious swallow’. ‘Equally extraordinary’ is polite. He has been reading Cotton Mather on witchcraft, and believes every word. He likes to lie on the grass with the book after school until it is too dark to read, and then has to walk home. The last part of the story is prepared for here, long before he gets on a horse.",
       "themes": [
         "religion",
         "fear"
@@ -535,8 +535,8 @@
       "text": "a huge feeder, and, though lank, had the dilating powers of an anaconda",
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
-      "context": "At the Van Tassel table.",
-      "analysis": "A schoolmaster compared to a snake swallowing something whole, in a sentence that is entirely affectionate. The joke also tells you what he wants from the farm, which is everything on it.",
+      "context": "Explaining why Ichabod’s wages were not enough to keep him.",
+      "analysis": "An anaconda can swallow an animal wider than itself, and goes back to its usual shape afterwards, which explains how Ichabod can eat so much and stay so thin. ‘Dilating powers’ sounds like natural history. The farmers board him for a week at a time, and must have been glad when the week was over. When he visits the Van Tassels he looks at the pigs and pigeons in the yard, and sees them roasted, with gravy.",
       "themes": [
         "class"
       ],
@@ -558,7 +558,7 @@
       "reference": "The Legend of Sleepy Hollow",
       "stage": "irving",
       "context": "What the search party finds by the brook in the morning.",
-      "analysis": "The evidence is laid out and not interpreted: a hat, a pumpkin, hoof-prints at furious speed. Irving gives the reader everything needed to solve it and then spends his last pages letting the village prefer the ghost.",
+      "analysis": "The sentence puts the pumpkin last, and says nothing about it. Hoof-prints have been traced as far as the bridge, and the hat was lying beside the brook. Ichabod had believed that the horseman threw his head at him. A reader will work out what hit him, and probably who threw it. The people who found it do not say, and before long the old women of the district have decided that he was carried off by the ghost. It makes a better story for the winter.",
       "themes": [
         "narration",
         "fear"
@@ -583,7 +583,7 @@
     {
       "year": 1783,
       "label": "The Revolution ends",
-      "detail": "The Hessian trooper of the legend is a soldier of that war, which was within living memory when Irving wrote.",
+      "detail": "The Hessian trooper of the legend is a soldier of that war. Irving was born in the year that it ended.",
       "kind": "context"
     },
     {
@@ -595,7 +595,7 @@
     {
       "year": 1824,
       "label": "Irving’s ‘The Devil and Tom Walker’ published",
-      "detail": "Printed in Tales of a Traveller, moving the same comic-gothic method to New England money.",
+      "detail": "Printed in Tales of a Traveller. The story is set near Boston in the 1720s.",
       "kind": "work"
     },
     {
@@ -607,7 +607,7 @@
     {
       "year": 1839,
       "label": "Poe’s ‘The Fall of the House of Usher’ published",
-      "detail": "Poe in Burton’s Gentleman’s Magazine, setting the terms for American gothic interiors.",
+      "detail": "It appeared in Burton’s Gentleman’s Magazine, of which Poe was then an editor.",
       "kind": "work"
     },
     {
@@ -619,7 +619,7 @@
     {
       "year": 1891,
       "label": "Bierce’s ‘The Boarded Window’ published",
-      "detail": "Bierce, a Civil War veteran, publishes the frontier story whose last line does all the work.",
+      "detail": "Bierce, a Civil War veteran, published it in a San Francisco newspaper.",
       "kind": "work"
     },
     {
@@ -637,7 +637,7 @@
     {
       "year": 1926,
       "label": "Lovecraft’s ‘The Outsider’ in Weird Tales",
-      "detail": "Lovecraft in Weird Tales, closing the century the collection covers.",
+      "detail": "This is the latest of the twelve stories.",
       "kind": "work"
     }
   ],
@@ -670,7 +670,7 @@
       "name": "Providence, Rhode Island",
       "lat": 41.824,
       "lon": -71.4128,
-      "note": "Lovecraft’s city, and the source of the antiquarian New England in ‘The Outsider’."
+      "note": "Lovecraft’s city, where he lived for most of his life."
     }
   ]
 }

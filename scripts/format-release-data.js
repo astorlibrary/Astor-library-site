@@ -206,7 +206,7 @@ const books = [
       { label: 'Selected edition', text: 'The volume does not claim to reproduce the complete contents of both early editions.' }
     ],
     overview: [
-      'First published anonymously in 1798, Lyrical Ballads brought Wordsworth and Coleridge together at a decisive moment in English Romantic poetry.',
+      '<em>Lyrical Ballads</em> was first published anonymously in 1798. Most of the poems are by Wordsworth, and Coleridge contributed four, including the longest.',
       'The selection includes Coleridge’s original 1798 Rime of the Ancyent Marinere alongside Wordsworth’s ‘We Are Seven’, ‘The Thorn’, ‘The Idiot Boy’ and ‘Tintern Abbey’.',
       'The Lucy poems, ‘Nutting’, ‘The Old Cumberland Beggar’ and ‘Michael’ represent the enlarged 1800 edition. Each work appears in the form in which it first entered Lyrical Ballads.',
       'Original notes and summaries trace unfamiliar words, people, books, landscapes and events, while supporting essays explain the collaboration, publication, reception and later history of the poems.'
@@ -216,9 +216,9 @@ const books = [
       'This is a selection of thirty-six poems, and the introduction says so. It gives the sources and the history of the two early editions.'
     ],
     topics: [
-      { title: 'First forms', body: 'Reading the poems as they appeared in 1798 or 1800 reveals decisions obscured by later familiar revisions.' },
-      { title: 'Two poets', body: 'The selection makes the collaboration visible while preserving the different forms and subjects brought by Coleridge and Wordsworth.' },
-      { title: 'Place and encounter', body: 'Landscapes, speakers and meetings with other lives carry many of the collection’s formal experiments.' }
+      { title: 'First forms', body: 'Wordsworth and Coleridge both revised their poems for later editions. The first versions show what readers in 1798 and 1800 actually saw.' },
+      { title: 'Two poets', body: 'Poems by Coleridge and Wordsworth are printed together, as they were in the original volumes.' },
+      { title: 'Place and encounter', body: 'Many of the poems describe a meeting on a road or in a field, and are set in places that Wordsworth knew.' }
     ]
   }),
   inCollection('american', {
@@ -242,19 +242,19 @@ const books = [
       { label: 'Lenox, 1904', text: 'A serious coasting accident is documented, but Wharton did not claim it as her source.' }
     ],
     overview: [
-      'An unnamed engineer arrives in Starkfield and becomes interested in Ethan Frome, a scarred and crippled man whose appearance suggests a history villagers do not fully explain.',
-      'The reconstructed story returns twenty-four years. At twenty-eight, Ethan lives on a failing farm with his older wife Zeena, in a marriage shaped by resentment and persistent lack of money.',
-      'Zeena’s young cousin Mattie Silver brings companionship, but affection does not remove the mortgages, dependence and absence of another secure home that make leaving almost impossible.',
-      'First published in 1911, the novel grew from Wharton’s earlier French exercise Hiver and her knowledge of the Berkshires. Its sledding climax has a documented connection with a 1904 Lenox accident, though Wharton did not identify that accident as her source.'
+      'An unnamed engineer spends a winter in Starkfield and becomes interested in Ethan Frome, a scarred and lame man whose history the villagers seem unwilling to explain in full.',
+      'The main story takes place twenty-four years earlier. Ethan is twenty-eight and lives on a failing farm with his wife, Zeena, who is seven years older than he is and always ill. They are short of money and have little to say to each other.',
+      'Zeena’s young cousin Mattie Silver lives with them and helps in the house, and Ethan falls in love with her. The farm is mortgaged, neither he nor Mattie has any savings, and she has no other home to go to.',
+      'The novel was published in 1911. It grew from a French exercise, Hiver, that Wharton had written some years before, and drew on her knowledge of the Berkshires. A sledding accident at Lenox in 1904 has often been connected with its ending, though Wharton did not say that it was her source.'
     ],
     editorial: [
       'The text is Scribner’s of 1911. Its spelling and punctuation, and the phonetic spelling of Starkfield speech, are kept; only obvious misprints are corrected.',
       'The notes and essays explain rural work and debt, the geography of the Berkshires, winter travel, patent medicines, medical care, marriage and divorce, and the novel’s adaptations and reception.'
     ],
     topics: [
-      { title: 'Confinement', body: 'Farm debt, work, marriage and dependence give material force to the novel’s emotional confinement.' },
+      { title: 'Confinement', body: 'Ethan is tied to Starkfield by debt, by the work of the farm and the mill, and by a wife who depends on him.' },
       { title: 'The narrator’s reconstruction', body: 'The engineer pieces Ethan’s history together from what different people tell him.' },
-      { title: 'Starkfield winter', body: 'Roads, weather, farms and declining mills make place an active pressure on every available choice.' }
+      { title: 'Starkfield winter', body: 'Snow stops work, blocks the roads and keeps the three people at the farm indoors together.' }
     ]
   }),
   inCollection('victorian', {
@@ -887,7 +887,7 @@ const remainingBooks = [
     ],
     facts: [
       { label: 'Twelve stories', text: 'The collection runs from Washington Irving to H. P. Lovecraft.' },
-      { label: 'Not written for Halloween', text: 'The stories acquired their holiday associations after publication.' },
+      { label: 'Not written for Halloween', text: 'They came to be connected with the holiday after they were published.' },
       { label: 'Seven writers', text: 'Irving, Hawthorne, Poe, Bierce, Gilman, Freeman and Lovecraft are represented.' },
       { label: 'A developing holiday', text: 'The introduction follows jack-o’-lanterns, commercial decoration and the emergence of trick-or-treating.' }
     ],
@@ -898,13 +898,13 @@ const remainingBooks = [
       'Story notes return each work to its original publication setting, while the introduction and chronology explain how American Halloween customs developed during the nineteenth and early twentieth centuries.'
     ],
     editorial: [
-      'The publication history separates what belonged to each story when it first appeared from the Halloween associations it gathered later.',
+      'The history of publication shows where each story first appeared, and when it began to be printed for Halloween.',
       'A glossary, a chronology and historical notes go with the complete texts, and describe the holiday customs through which the stories came to be read at Halloween.'
     ],
     topics: [
-      { title: 'Stories before Halloween', body: 'The volume separates original literary purpose from the later seasonal tradition that adopted these works.' },
-      { title: 'An American supernatural line', body: 'Seven writers show continuities and changes across a long history of American short fiction.' },
-      { title: 'Making a holiday canon', body: 'Custom, publishing and repetition explain how certain images and stories became attached to October.' }
+      { title: 'Stories before Halloween', body: 'What each story was written for, where it was first printed, and what sort of reader it was meant for.' },
+      { title: 'An American supernatural line', body: 'Stories by seven American writers, from Washington Irving in 1820 to H. P. Lovecraft in 1926.' },
+      { title: 'Making a holiday canon', body: 'How lanterns, parties, shops and October anthologies came to be connected with these stories.' }
     ]
   }),
 ];

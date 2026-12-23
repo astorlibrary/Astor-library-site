@@ -16,69 +16,69 @@ module.exports = [
       { label: 'c. 1612–14', text: 'Webster probably wrote the play in these years; the King’s Men performed it at the Blackfriars and the Globe.' },
       { label: '1623', text: 'Nicholas Okes printed the first edition for the bookseller John Waterson.' },
       { label: 'A true history', text: 'The story grew from the life of Giovanna d’Aragona, Duchess of Amalfi, through accounts by Bandello and Painter.' },
-      { label: 'Four courts', text: 'The action moves through Malfi, Rome, Ancona and Milan as a private marriage becomes a public catastrophe.' }
+      { label: 'Four courts', text: 'The action begins at Malfi and moves to Rome, Loreto and Ancona. The last act is set in Milan.' }
     ],
     edition: [
-      'The play begins with a private act of choice. The widowed Duchess proposes to Antonio, her steward, and will not stay in the permanent mourning her brothers have ordered. Her marriage sets one household against a court run on spying, patronage and fear.',
-      'The complete play comes first in this edition. Scene summaries and explanatory notes make the action easier to follow, while longer material opens Webster’s sources, the Jacobean theatre, court service, tragedy, language and performance.',
-      'The study material leaves the Duchess more than an emblem and Bosola more than a puzzle with one answer. It gives readers the evidence needed to argue about freedom, rank, secrecy, conscience and what remains of identity when public power has been stripped away.'
+      'At the beginning of the play the widowed Duchess is told by her brothers that she must not marry again. As soon as they have gone she proposes to Antonio, her steward. The marriage has to be kept secret, and she is living in a household in which her brothers have already placed a spy.',
+      'The complete play comes first in this edition, with scene summaries and explanatory notes. Longer material follows on Webster’s sources, the Jacobean theatre, service at court, tragedy, language and performance.',
+      'The study material looks closely at the Duchess and at Bosola, about whom critics have disagreed a great deal, and at what the play has to say about rank, secrecy and conscience.'
     ],
-    movementTitle: 'The Duchess’s secret household.',
-    movementIntro: 'Five turns take the play from self-directed marriage to the final attempt to answer violence with violence.',
+    movementTitle: 'The five acts',
+    movementIntro: 'The marriage, the birth of a child, the discovery, the Duchess’s death and what follows it.',
     movements: [
-      { label: 'Marriage', title: 'The secret marriage', body: 'Ordered never to remarry, the Duchess proposes to Antonio herself. Cariola witnesses a ceremony that is loving, legally serious and dangerously private.' },
-      { label: 'Surveillance', title: 'Bosola’s spying', body: 'Ferdinand places Bosola in the household as a spy. Bosola uses apricots, a pregnancy and a dropped horoscope as evidence.' },
-      { label: 'Exposure', title: 'Discovery', body: 'Years pass and the couple have children. The Duchess trusts Bosola with Antonio’s supposed dismissal; he carries the truth to her brothers.' },
-      { label: 'Imprisonment', title: 'The torment of the Duchess', body: 'Ferdinand uses wax figures, darkness and a dance of madmen to assault the Duchess’s mind before executioners kill her, Cariola and two children.' },
-      { label: 'Reckoning', title: 'The deaths in the last act', body: 'Bosola turns against the brothers but kills Antonio by mistake. The Cardinal, Ferdinand and Bosola die, leaving the surviving son to carry the family forward.' }
+      { label: 'Marriage', title: 'The secret marriage', body: 'Ordered never to remarry, the Duchess proposes to Antonio herself. They marry by a spoken contract, without a priest, and her maid Cariola is the only witness.' },
+      { label: 'Surveillance', title: 'Bosola’s spying', body: 'Ferdinand places Bosola in the household as a spy. Bosola suspects that the Duchess is pregnant, and gives her apricots to find out. He then picks up the horoscope that Antonio has cast for the child.' },
+      { label: 'Exposure', title: 'Discovery', body: 'Several years pass, and there are two more children. Ferdinand finds his way into her bedroom. The Duchess pretends to dismiss Antonio for dishonesty, and tells Bosola the truth because he has spoken well of him. Bosola reports it to her brothers.' },
+      { label: 'Imprisonment', title: 'The torment of the Duchess', body: 'In prison Ferdinand gives her a dead man’s hand in the dark, shows her wax figures of her family, and sends madmen to dance for her. She is then strangled, and so are Cariola and two of the children.' },
+      { label: 'Reckoning', title: 'The deaths in the last act', body: 'Bosola turns against the brothers, but kills Antonio by mistake. He, Ferdinand and the Cardinal all die in the last scene, and Antonio’s eldest son is brought in as his mother’s heir.' }
     ],
-    readingTitle: 'Three key scenes.',
+    readingTitle: 'Three scenes',
     readings: [
       {
         label: 'Marriage',
         title: 'The wooing scene',
         paragraphs: [
-          '“The misery of us that are born great,” the Duchess observes: because nobody dares approach her, she must do the wooing. Rank gives her authority over Antonio, but also makes ordinary courtship impossible. She produces the ring and leads a wooing that is romantic, legal and ceremonial all together.',
-          'Her insistence that she is “flesh and blood” rejects the cold monument of the permanently mourning widow. Yet Cariola’s unease keeps danger in view. This act of self-determination has begun inside the same hidden world that will later let her brothers act without restraint.'
+          'Because nobody would dare to court her, the Duchess has to do the wooing herself, and she calls this ‘the misery of us that are born great’. She begins by asking Antonio to write down her will. She lends him her wedding ring to cure a bloodshot eye, having said that she will part with it only to a second husband, and then puts it on his finger. He sees what she means some time before he will say so.',
+          'She tells him that she is ‘flesh and blood’, and not the alabaster figure that kneels on her husband’s tomb. The marriage is a legal one, as she says that lawyers have told her, although there is no priest. Cariola, who has been listening behind the arras, is left alone at the end of the act. She calls it ‘a fearful madness’, and says that she pities her.'
         ]
       },
       {
         label: 'Service',
         title: 'Bosola',
         paragraphs: [
-          'As a spy Bosola watches her appetite, her sickness, her childbirth and her looks, and reports them. The apricot scene can be funny in performance, but its comedy is invasive: a woman’s pregnant body is being interpreted without her permission.',
-          'He understands the court’s ugliness better than almost anyone, yet continues to serve it. Poverty and neglected merit explain something about his position; they do not settle responsibility. His late revenge cannot restore the people he helped destroy and produces another fatal error.'
+          'As a spy Bosola notices that the Duchess is sick in the mornings, that her face has grown thin and that she is wearing a loose gown. He brings her early apricots, watches her eat them, and tells her that they were ripened in horse-dung. The scene is often funny in the theatre. She goes into labour before the end of it.',
+          'He has more to say than anybody else about the corruption of the court, and he takes its money. He served in the galleys for a murder which the Cardinal was thought to have ordered, and was never rewarded. This explains why he is poor and bitter. When the Duchess is dead, and he has not been paid for that either, he weeps over her. In trying to help Antonio he kills him.'
         ]
       },
       {
         label: 'Identity',
-        title: '“I am Duchess of Malfi still”',
+        title: '‘I am Duchess of Malfi still’',
         paragraphs: [
-          'By the execution scene, the Duchess has lost her household, freedom, husband and apparent children. ‘I am Duchess of Malfi still’: in one short line she keeps Ferdinand’s punishments from deciding who she is. Surrounded by theatrical horrors and evasive language, she speaks with a clarity her persecutors lack.',
-          'Webster shows two ways of dying in one scene. Cariola fights for her life, lying and pleading; the Duchess, worn down by Ferdinand’s torments, kneels and tells the executioners to pull hard. Her calm moves us because Webster keeps the fear and the injustice in view around it.'
+          'By the time that Bosola comes to her disguised as a tomb-maker, the Duchess has lost her household and her freedom, and believes that her husband is dead. He tells her that the body is a box of worm-seed. She asks whether she is not his duchess, and he makes a joke about her grey hairs. ‘I am Duchess of Malfi still’, she says. He answers that this is why she sleeps so badly.',
+          'Two women die in this scene. The Duchess forgives her executioners, asks for her little boy to be given syrup for his cold, and kneels, because the gates of heaven are not so high as those of palaces. Cariola, who had said that she would die with her, bites and scratches when the time comes, and tries one excuse after another. Webster does not suggest that she ought to be ashamed of it.'
         ]
       }
     ],
     contextTitle: 'History, theatre and service.',
     contexts: [
-      { label: 'Source', title: 'Sources', body: 'The real Giovanna d’Aragona secretly married Antonio Beccadelli after her first husband’s death. Webster inherited the story through European retellings and gives the Duchess a dramatic presence stronger than the surviving record affords her.' },
-      { label: 'Stage', title: 'Blackfriars and the Globe', body: 'Blackfriars could intensify darkness, music and close psychological pressure; the Globe offered a larger public space for ceremonies and sudden reversals. The play’s effects belong to bodies and voices in a theatre, and the page alone cannot supply them.' },
-      { label: 'Court', title: 'Service and surveillance', body: 'Antonio and Bosola depend upon aristocratic employment. Offices, rewards and patronage shape moral choices throughout a court where access to power is bought through usefulness.' }
+      { label: 'Source', title: 'Sources', body: 'The real Giovanna d’Aragona secretly married Antonio Beccadelli after her first husband’s death. The story was told by Matteo Bandello, and reached Webster in William Painter’s English version, which came from a French one. Painter thinks that the Duchess was to blame for what happened to her. Webster is a good deal more sympathetic.' },
+      { label: 'Stage', title: 'Blackfriars and the Globe', body: 'The Blackfriars was an indoor theatre lit by candles, so that the scene in which Ferdinand visits his sister in the dark could be played in something like darkness. The Globe was larger, and open to the sky, and its audience had to imagine the night.' },
+      { label: 'Court', title: 'Service and surveillance', body: 'Antonio and Bosola both earn their living in the service of the great. They depend on their employers for a place and a salary, and for protection, and can lose all three in an afternoon. Several other people in the play are waiting for a reward that does not come.' }
     ],
     figuresTitle: 'Characters.',
     figures: [
-      { name: 'The Duchess', body: 'A widowed ruler whose private marriage challenges patriarchal and dynastic control.' },
-      { name: 'Antonio Bologna', body: 'Her steward and husband: thoughtful and honourable, but increasingly vulnerable after exposure.' },
-      { name: 'Daniel de Bosola', body: 'A malcontent scholar, spy and murderer whose intelligence repeatedly outruns his moral courage.' },
-      { name: 'Ferdinand', body: 'The Duchess’s twin brother, driven by an unstable mixture of family pride, possessiveness and sexual disgust.' },
-      { name: 'The Cardinal', body: 'Ferdinand’s brother, a churchman whose calm methods conceal a more settled corruption.' },
-      { name: 'Cariola', body: 'The Duchess’s attendant, witness to the marriage and one of the few people inside her confidence.' }
+      { name: 'The Duchess', body: 'A young widow who marries her steward against her brothers’ orders.' },
+      { name: 'Antonio Bologna', body: 'Her steward and second husband. He is honest and thoughtful, and generally does as she tells him.' },
+      { name: 'Daniel de Bosola', body: 'A scholar and former galley-slave, who is hired as a spy. He says what is wrong with the court, and does its murders.' },
+      { name: 'Ferdinand', body: 'The Duchess’s twin brother, Duke of Calabria. He is obsessed with the idea of her taking a lover, and goes mad after her death.' },
+      { name: 'The Cardinal', body: 'Her other brother, who keeps a mistress. He is more careful than Ferdinand, and poisons a woman with a Bible.' },
+      { name: 'Cariola', body: 'The Duchess’s waiting-woman, who is the only witness to the marriage.' }
     ],
     questions: [
-      { title: 'What does secrecy protect?', body: 'Does the secret marriage preserve the Duchess’s freedom, or reproduce the hidden habits of the court around her?' },
-      { title: 'When does explanation end?', body: 'At what point can Bosola no longer claim that service, poverty and necessity are responsible for his choices?' },
-      { title: 'What survives power?', body: 'What remains of the Duchess’s authority after her political and physical power have been removed?' },
-      { title: 'How should Ferdinand be played?', body: 'Is his obsession chiefly dynastic anxiety, misogyny, sexual jealousy or an unstable combination of all three?' }
+      { title: 'The secret marriage', body: 'Could the Duchess have married Antonio openly? What does keeping it secret cost each of them?' },
+      { title: 'Bosola’s excuses', body: 'Bosola says that he preferred to seem a true servant than to be an honest man. How far do his poverty and his position excuse what he does?' },
+      { title: 'The Duchess in prison', body: 'What authority does the Duchess still have in Act IV, and how do Bosola, the servants and the executioners speak to her?' },
+      { title: 'Ferdinand’s motives', body: 'How would you explain Ferdinand’s feelings about his sister’s marriage? He gives a reason himself in Act IV, Scene 2. Do you believe it?' }
     ],
     sources: [
       { href: 'https://emed.folger.edu/malfi', label: 'Folger: early print and performance record' },
@@ -100,24 +100,24 @@ module.exports = [
     editionKind: 'Complete play with summaries, notes, textual history and material for further study.',
     deck: 'Faustus, a scholar at Wittenberg, has read logic, medicine, law and divinity and is bored with all of them. He signs his soul over to Lucifer in his own blood in return for twenty-four years with Mephistopheles as his servant, and spends them mostly on tricks: pranks on the Pope, grapes out of season for a duchess, a sight of Helen of Troy.',
     facts: [
-      { label: 'c. 1592–93', text: 'The play was probably being performed by the Admiral’s Men around these years, although its exact date remains disputed.' },
+      { label: 'c. 1592–93', text: 'The date is uncertain. Many scholars favour these years, and others put the play as early as 1588–89. The first performances on record were at the Rose in 1594.' },
       { label: '1604 / 1616', text: 'The shorter A-text and substantially longer B-text preserve different early versions of the play.' },
       { label: 'Faust book', text: 'Marlowe drew on an English translation of the German story of Doctor Johann Faust.' },
       { label: 'Twenty-four years', text: 'That is the term Faustus accepts before Lucifer claims his soul.' }
     ],
     edition: [
-      'Faustus begins by reviewing logic, medicine, law and theology. He dismisses every discipline because it cannot make him invulnerable or supreme. The first failure is therefore interpretive before it is magical: a gifted reader breaks texts away from context and hears only the limits he wants to escape.',
-      'This Astor Library edition presents the complete play with summaries and explanatory notes, then places the A-text and B-text, the Faust-book source, morality drama, Reformation argument and the play’s extraordinary stage life in view.',
-      'The longer study material follows knowledge, spectacle, repentance, despair and the changing relation between Faustus and Mephistopheles. It treats the play’s theological questions seriously without pretending that performance can settle them once and for all.'
+      'Faustus begins by reviewing logic, medicine, law and theology, and gives up each of them because it cannot make him more than a man. He quotes selectively as he goes. The two verses of scripture that he reads out both continue with a promise of forgiveness or eternal life, and he leaves the promises out.',
+      'This Astor Library edition presents the complete play with summaries and explanatory notes. It discusses the differences between the A-text and the B-text, Marlowe’s use of the Faust book, the play’s debt to morality drama, the religious arguments of the Reformation and the history of the play on stage.',
+      'The longer study material covers knowledge, spectacle, repentance, despair and the changing relation between Faustus and Mephistopheles. Whether Faustus can still be saved is a question on which critics and productions differ, and the notes set out the arguments on both sides.'
     ],
     movementTitle: 'Faustus’s twenty-four years.',
-    movementIntro: 'The play begins with global fantasies and ends by making every minute audible.',
+    movementIntro: 'The play covers twenty-four years. The first day and the last are shown at length, and the years between them pass quickly.',
     movements: [
-      { label: 'Choice', title: 'Faustus turns from his studies to magic', body: 'Faustus reviews the university disciplines and values each only by whether it can grant absolute power. Valdes and Cornelius encourage magic.' },
-      { label: 'Bargain', title: 'Mephistopheles, and the contract signed in blood', body: 'Mephistopheles explains hell, but Faustus negotiates with Lucifer, signs in blood and ignores the command “Homo, fuge” (fly, man).' },
-      { label: 'Diversion', title: 'Faustus wavers, and the Seven Deadly Sins', body: 'Good and Evil Angels compete for him. When his questions reach creation, Lucifer distracts him with the Seven Deadly Sins.' },
-      { label: 'Diminishment', title: 'The Emperor’s court, the ostlers and the horse-courser', body: 'Faustus travels and performs tricks for the Pope, Emperor, duke and lesser customers. His imagined command of nations contracts into display.' },
-      { label: 'Last hour', title: 'The Old Man, Helen, and the last hour', body: 'An Old Man makes a final appeal. Faustus asks for Helen, then for time, concealment and extinction as the clock moves towards midnight.' }
+      { label: 'Choice', title: 'Faustus turns from his studies to magic', body: 'Faustus reviews the subjects that he has studied and finds that none of them gives him the power he wants. Valdes and Cornelius encourage him to take up magic.' },
+      { label: 'Bargain', title: 'Mephistopheles, and the contract signed in blood', body: 'Mephistopheles describes the pain of losing heaven. Faustus offers his soul to Lucifer all the same, signs the deed in blood and disregards the words “Homo, fuge” (‘fly, man’) when they appear on his arm.' },
+      { label: 'Diversion', title: 'Faustus wavers, and the Seven Deadly Sins', body: 'The Good and Evil Angels argue over him. When he asks who made the world and calls on Christ, Lucifer comes in person and entertains him with the Seven Deadly Sins.' },
+      { label: 'Diminishment', title: 'The Emperor’s court, the ostlers and the horse-courser', body: 'Faustus plays tricks on the Pope, entertains the Emperor and the Duke of Vanholt, and cheats a horse-dealer. He had planned to command emperors.' },
+      { label: 'Last hour', title: 'The Old Man, Helen, and the last hour', body: 'An Old Man makes a final appeal. Faustus asks for Helen instead. In the last hour he begs for more time, then for somewhere to hide, and then to be turned into air or water.' }
     ],
     readingTitle: 'Reading the play.',
     readings: [
@@ -125,41 +125,41 @@ module.exports = [
         label: 'Opening',
         title: 'Faustus misreads scripture',
         paragraphs: [
-          'The opening soliloquy looks like an orderly survey of learning, but Faustus has decided its verdict in advance. Medicine is useless because it cannot grant immortality; law is petty; theology is reduced to selected statements about sin and death.',
-          'When he imagines the magician as “a mighty god”, scholarship becomes a fantasy of domination. His learning supplies magnificent language, but not the patience or humility needed to read accurately.'
+          'The opening soliloquy goes through the university subjects in order. Medicine will not do because it cannot make men live for ever, and law is about ‘paltry legacies’. When he comes to divinity he reads out two verses of the Bible about sin and death and stops before the end of each.',
+          'He then imagines the magician as “a mighty god”. His learning gives him splendid language for this, but it has not made him a careful reader.'
         ]
       },
       {
         label: 'Hell',
         title: 'Mephistopheles',
         paragraphs: [
-          '“Why, this is hell, nor am I out of it,” Mephistopheles tells him. The statement overturns Faustus’s assumption that hell is merely a distant place or an old story intended to frighten people. For the fallen spirit, memory itself has become punishment.',
-          'Faustus speaks as though he has gained a servant, but Mephistopheles serves Lucifer and draws him towards the loss he already suffers. The supposed master repeatedly ignores the clearest witness available to him.'
+          '“Why, this is hell, nor am I out of it,” Mephistopheles tells him. Faustus has supposed that hell is a place, and will later call it a fable. Mephistopheles has seen the face of God, and for him hell is the loss of it, which goes with him everywhere.',
+          'Faustus thinks that he has gained a servant, but Mephistopheles serves Lucifer and does only what Lucifer allows. He warns Faustus plainly, before the deed is signed, what it is like to be damned, and Faustus pays no attention.'
         ]
       },
       {
         label: 'Midnight',
         title: 'The final hour',
         paragraphs: [
-          'The last soliloquy compresses twenty-four years into minutes and seconds. Faustus hears the clock and imagines escape through earth, cloud, water or non-existence. Each proposed refuge fails before the next can be completed.',
-          'Even here he often wants delay or oblivion more than forgiveness. “I’ll burn my books” comes only at the end, when the knowledge he pursued can no longer protect him.'
+          'The last soliloquy covers an hour in about sixty lines. The clock strikes eleven, half past and twelve, and Faustus asks in turn for the earth to hide him, for the stars to draw him up like a mist, and for his soul to be changed into drops of water. None of these prayers is answered.',
+          'Much of the time he is asking for delay, or to stop existing, and only now and then for forgiveness. “I’ll burn my books” are almost his last words, spoken when the devils are already on stage.'
         ]
       }
     ],
     contextTitle: 'Text, theology and theatre.',
     contexts: [
-      { label: 'Reformation', title: 'Grace and despair', body: 'Free will, repentance, predestination and despair were urgent theological questions. Faustus can still hear the call to repent right to the end, and habit makes it feel impossible to answer.' },
-      { label: 'Text', title: 'Two early versions', body: 'The 1604 A-text and 1616 B-text differ in length, wording and incident. Theatre records also show payments for additions in 1602. Every modern performance must choose among versions.' },
-      { label: 'Form', title: 'Morality meets tragedy', body: 'Good and Evil Angels, devils and personified sins come from morality drama. Marlowe places them beside a Renaissance scholar, classical reference and ambitious blank verse.' }
+      { label: 'Reformation', title: 'Grace and despair', body: 'Free will, predestination, repentance and despair were matters of urgent debate when Marlowe was writing. Faustus is told almost to the end that he may repent, and says that he cannot.' },
+      { label: 'Text', title: 'Two early versions', body: 'The A-text of 1604 and the B-text of 1616 differ in length, wording and incident. Philip Henslowe’s accounts record a payment for additions in 1602, and scholars disagree about whether these are the additions printed in 1616. A modern production has to choose between the versions or combine them.' },
+      { label: 'Form', title: 'Morality meets tragedy', body: 'The Good and Evil Angels, the devils and the Seven Deadly Sins come from the morality plays. Marlowe puts them beside a Renaissance scholar who quotes Aristotle and Ovid and speaks ambitious blank verse.' }
     ],
     figuresTitle: 'Characters.',
     figures: [
-      { name: 'Doctor Faustus', body: 'A celebrated scholar whose appetite for limitless power steadily narrows his life.' },
-      { name: 'Mephistopheles', body: 'Lucifer’s agent: tempter, servant and deeply informed witness to damnation.' },
-      { name: 'Lucifer', body: 'The authority behind the bargain, intervening when thoughts of repentance become dangerous.' },
-      { name: 'The Good Angel', body: 'The recurring voice of return, mercy and spiritual possibility.' },
-      { name: 'The Evil Angel', body: 'The voice that gives him reasons, out of pride, fear and despair, to go on.' },
-      { name: 'The Old Man', body: 'A late human counterexample whose faith survives the threats that overwhelm Faustus.' }
+      { name: 'Doctor Faustus', body: 'A celebrated scholar who sells his soul for twenty-four years of power and pleasure.' },
+      { name: 'Mephistopheles', body: 'A devil in Lucifer’s service, who tempts Faustus, waits on him and tells him truthfully what damnation is like.' },
+      { name: 'Lucifer', body: 'The prince of devils, who comes in person when Faustus calls on Christ.' },
+      { name: 'The Good Angel', body: 'An angel who urges Faustus to repent and tells him that it is not too late.' },
+      { name: 'The Evil Angel', body: 'An angel who tempts Faustus with wealth and honour, and later tells him that repentance is useless.' },
+      { name: 'The Old Man', body: 'A stranger who urges Faustus to repent near the end, and whose own faith holds when devils come to torment him.' }
     ],
     questions: [
       { title: 'Can he still repent?', body: 'Is repentance really possible for Faustus until the final moment, and why does it feel out of his reach?' },
@@ -454,66 +454,66 @@ module.exports = [
       { label: 'In medias res', text: 'The action begins after Satan’s defeat, then ranges across rebellion, creation, the Fall and future history.' }
     ],
     edition: [
-      'Satan’s journey gives the poem some of its most memorable speeches, but Adam and Eve’s ordinary acts of trust, disagreement and blame carry its largest human consequences. Milton does not make Genesis a simple sequence of familiar events. He makes it into an argument about freedom, foreknowledge, persuasion and love.',
-      'This Astor Library edition presents the complete poem with book-by-book summaries and explanatory notes. Longer material opens the biblical and epic traditions, Milton’s politics and blindness, the 1667 and 1674 editions, blank verse, character, imagery, criticism and reception.',
-      'This material helps with Milton’s long sentences without flattening them, and with Satan’s rhetoric, which is forceful without being true. It connects the cosmic scale to the poem’s most personal question: how two people speak to each other before and after trust fails.'
+      'Milton tells the story of the first chapters of Genesis on the scale of Homer and Virgil. The poem begins in Hell, after the defeat of the rebel angels, and goes back to describe the war in Heaven and the creation of the world. Satan has the most famous speeches. The centre of the story is the marriage of Adam and Eve, their disagreement on one particular morning, and what follows from it.',
+      'This Astor Library edition prints the complete poem, with a summary of each book and explanatory notes. There are longer sections on Milton’s sources in the Bible and in classical epic, his politics and his blindness, the editions of 1667 and 1674, blank verse, the characters, imagery, criticism and reception.',
+      'The notes explain Milton’s long sentences and his references, and discuss how Satan’s speeches work. They also look closely at the conversations between Adam and Eve, before and after the Fall.'
     ],
-    movementTitle: 'The twelve books.',
-    movementIntro: 'Five large movements hold the twelve-book poem together.',
+    movementTitle: 'The twelve books',
+    movementIntro: 'What happens in each part of the poem.',
     movements: [
       { label: 'Books I–II', title: 'Hell', body: 'Satan and the fallen angels wake, build Pandemonium and debate their next action. Satan crosses Chaos towards the new world.' },
-      { label: 'Books III–IV', title: 'Heaven and Eden', body: 'God foresees the Fall, the Son offers redemption, and Satan enters Eden to watch Adam and Eve.' },
-      { label: 'Books V–VIII', title: 'Raphael’s story', body: 'The angel recounts revolt, war, the Son’s victory and creation; Adam describes awakening and meeting Eve.' },
-      { label: 'Books IX–X', title: 'The Fall', body: 'Eve and Adam eat by different paths. Judgement, shame and accusation follow while Sin and Death build their road.' },
-      { label: 'Books XI–XII', title: 'Michael’s visions', body: 'Michael shows Adam future violence, the Flood and redemption. Adam and Eve leave together with grief and responsibility.' }
+      { label: 'Books III–IV', title: 'Heaven and Eden', body: 'God foresees the Fall, and the Son offers to die for mankind. Satan enters Eden and watches Adam and Eve.' },
+      { label: 'Books V–VIII', title: 'Raphael’s story', body: 'Raphael tells Adam and Eve about Satan’s rebellion, the war in Heaven and the creation. Adam tells him what he remembers of his own creation and of his first meeting with Eve.' },
+      { label: 'Books IX–X', title: 'The Fall', body: 'Eve is deceived by the serpent, and Adam eats knowing what he does. They quarrel, and are judged. Sin and Death build a road from Hell to the world.' },
+      { label: 'Books XI–XII', title: 'Michael’s visions', body: 'Michael shows Adam the future, from the murder of Abel to the coming of Christ. Adam and Eve leave the garden.' }
     ],
-    readingTitle: 'Sentence, persuasion and conversation.',
+    readingTitle: 'Style and argument',
     readings: [
       {
         label: 'Invocation',
         title: 'The opening sentence',
         paragraphs: [
-          'The poem begins “Of Man’s first disobedience”, but its governing verb, “Sing”, does not arrive until line six. Before stating its action, the sentence has moved through forbidden fruit, death, suffering and promised restoration.',
-          'The “Heavenly Muse” belongs to Sinai and biblical creation as well as classical epic. Milton’s purpose to “justify the ways of God to men” gives readers a standard against which to test every account of liberty, obedience and justice.'
+          'The poem begins ‘Of Man’s first disobedience’, and its main verb, ‘Sing’, does not arrive until line six. By that time the sentence has mentioned the fruit, death, the loss of Eden and the coming of Christ.',
+          'Milton calls on a ‘Heavenly Muse’, as Homer and Virgil had called on the Muses of Greece, and says that she is the one who inspired Moses. He then states his purpose, which is to ‘justify the ways of God to men’.'
         ]
       },
       {
         label: 'Rhetoric',
         title: 'Satan’s language',
         paragraphs: [
-          'Satan talks about defeat in the language of courage. He names permanent loss as a campaign and calls Heaven tyrannical because he cannot possess its throne. The speeches are memorable because grievance sounds like principle.',
-          'Milton’s similes can make him gigantic or heroic, then introduce hidden diminishment. “Darkness visible” captures the method: language still has brilliance, but what it reveals is misery.'
+          'Satan talks about his defeat as if it were one battle in a long campaign. He calls God a tyrant, and describes his own envy as a love of liberty. The speeches are so well made that it is easy to forget what they are defending.',
+          'The narrator compares him with Titans, with a whale and with the sun in eclipse. The comparisons make him enormous, and several of them contain a warning: sailors take the whale for an island and drop their anchor in its side.'
         ]
       },
       {
         label: 'The Fall',
         title: 'Adam and Eve’s argument',
         paragraphs: [
-          'Book IX first separates Adam and Eve through an argument about work, trust and untested virtue. Satan turns Eve’s reasoning, independence and desire for knowledge towards a conclusion she had not first sought.',
-          'Adam is not deceived about the command. “To lose thee were to lose myself” sounds loving but places attachment above judgement. After they eat, speech moves rapidly from intimacy to concealment and blame.'
+          'Eve proposes that they should work apart, and Adam is afraid that she will be tempted. She answers that virtue is worth little if it has never been tried. He lets her go. When the serpent finds her, it begins by flattering her, and then puts to her a series of questions about why the fruit should be forbidden.',
+          'Adam is not deceived. He tells Eve that ‘to lose thee were to lose myself’, and eats. Within a short time they are quarrelling about whose fault it was, and the book ends with neither of them admitting to any.'
         ]
       }
     ],
-    contextTitle: 'Epic, politics and dictation.',
+    contextTitle: 'Epic, politics and dictation',
     contexts: [
-      { label: 'Genre', title: 'A biblical epic', body: 'Milton adopts invocation, councils, catalogues, warfare, journeys and extended similes from Homer and Virgil, then revises heroism around patience, sacrifice and inward government.' },
-      { label: 'History', title: 'Written after political defeat', body: 'Milton defended republican government before the Restoration. Arguments about liberty, tyranny, kingship and counsel carry that history without becoming a simple political key.' },
-      { label: 'Voice', title: 'Dictation and revision', body: 'Milton was blind and dictated the epic to assistants. Its long sentences and changing pauses reward reading aloud; the move from ten books to twelve records major revision.' }
+      { label: 'Genre', title: 'A biblical epic', body: 'Milton uses the conventions of Homer and Virgil: invocations, councils, catalogues, battles, journeys and long similes. In Book IX he says that he does not care for the usual subject of epic, which is war, and that ‘the better fortitude Of patience and heroic martyrdom’ has been left unsung.' },
+      { label: 'History', title: 'Written after political defeat', body: 'Milton had worked for the government of the Commonwealth and had defended the execution of Charles I. He finished the poem after the monarchy had been restored. It contains a good deal about kings, tyrants and rebels, and critics have not agreed about how it should be applied to the politics of his own time.' },
+      { label: 'Voice', title: 'Dictation and revision', body: 'Milton was blind, and dictated the poem to anybody who was available to write it down. In the second edition the ten books became twelve, which is the number in Virgil’s <em>Aeneid</em>.' }
     ],
     figuresTitle: 'Characters.',
     figures: [
-      { name: 'The narrator', body: 'An ambitious poetic voice invoking divine aid and reflecting on blindness, vocation and the act of telling.' },
-      { name: 'Satan', body: 'A defeated rebel whose rhetorical command coexists with envy, self-deception and diminishing freedom.' },
-      { name: 'God the Father', body: 'The voice of foreknowledge and justice at the centre of the poem’s theological problem.' },
-      { name: 'The Son', body: 'The agent of victory in Heaven and volunteer for humanity’s eventual redemption.' },
+      { name: 'The narrator', body: 'The poet himself. He asks for inspiration, comments on the action, and speaks several times about his own blindness.' },
+      { name: 'Satan', body: 'The leader of the fallen angels. He is brave and eloquent, and is eaten up with envy.' },
+      { name: 'God the Father', body: 'The ruler of Heaven. He explains that he has made angels and men free, and that he can see what they will do.' },
+      { name: 'The Son', body: 'He defeats the rebels, creates the world, judges Adam and Eve, and offers to die for mankind.' },
       { name: 'Adam', body: 'Thoughtful and loving, he chooses to disobey knowingly, sooner than be parted from Eve.' },
-      { name: 'Eve', body: 'Intelligent, curious and verbally alert, exceeding the simplified role Satan assigns her.' }
+      { name: 'Eve', body: 'Curious and quick, and a good arguer. She is deceived by the serpent, and is the first to ask forgiveness.' }
     ],
     questions: [
-      { title: 'Why is Satan persuasive?', body: 'How does Milton make the rhetoric attractive without requiring readers to accept its account of events?' },
+      { title: 'Why is Satan persuasive?', body: 'What makes his speeches attractive, and where does the poem tell us that they are untrue?' },
       { title: 'What kind of freedom?', body: 'If God knows Adam and Eve will fall, what freedom do they possess?' },
-      { title: 'Why does Adam eat?', body: 'Is his choice chiefly love, fear of separation, idolatry or a mixture?' },
-      { title: 'What can be restored?', body: 'What might a “paradise within” recover, and what has been permanently lost?' }
+      { title: 'Why does Adam eat?', body: 'Is it love, fear of being alone, or something else?' },
+      { title: 'What can be restored?', body: 'What does Michael mean by ‘a paradise within’? What have Adam and Eve lost that they will not get back?' }
     ],
     sources: [
       { href: 'https://milton.host.dartmouth.edu/reading_room/pl/book_1/text.shtml', label: 'Dartmouth: complete annotated Paradise Lost' },
