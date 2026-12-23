@@ -1,38 +1,38 @@
 module.exports = {
   'alices-adventures-in-wonderland': {
-    heading: 'A child in a world of rules and riddles.',
+    heading: 'Alice and the creatures',
     introduction: [
-      'Alice’s Adventures in Wonderland is often remembered as a sequence of marvellous creatures, but its movement is unusually exact. Alice follows the White Rabbit because curiosity interrupts an ordinary afternoon; once underground, every attempt to regain control produces another problem of scale, language or manners. Doors are too small, keys are left on tables, food changes the body that must use them, and apparently simple instructions stop being simple. Wonderland is not without rules. Its comedy comes from the discovery that each creature treats a private rule as universal and expects Alice to understand it immediately.',
-      'Alice remains the book’s centre because she observes, argues and revises. She tries school knowledge, polite introductions, recitation and common sense, then notices when each method fails. Carroll plays with the verse, lessons and improving talk every Victorian child knew: poems come out wrong when Alice recites them, words are taken literally, and people in authority give orders with no reason behind them. Readers who no longer recognise every poem being parodied can still follow the larger pattern. Alice is learning to distinguish a rule that helps people live together from a rule that merely protects the person shouting it.'
+      'Alice follows the White Rabbit because he has a watch and a waistcoat-pocket to keep it in. She does not stop to think how she will get out again. At the bottom of the hole there is a garden that she can see through a tiny door and cannot reach, and she spends the first seven chapters trying to become the right size to get into it. When she does she finds that it belongs to the Queen of Hearts, and is not a pleasant place at all.',
+      'Nearly everyone she meets is rude to her. They contradict her, order her about and make her recite. Alice has been carefully brought up, and at first she apologises. The verses that she repeats come out wrong, and what she says turns into other verses, which are parodies of poems that Victorian children had to learn by heart. By the end she has stopped apologising. The jokes depend on taking words exactly as they are said, and Carroll, who taught logic and mathematics at Oxford, enjoyed following a foolish remark to its proper conclusion.'
     ],
-    movementHeading: 'From a locked door to a pack of cards.',
-    movementDeck: 'The twelve chapters form an enlarging test of identity, conversation and public authority.',
-    archiveHeading: 'Carroll’s camera and the manuscript made for Alice Liddell.',
-    archiveDeck: 'A self-portrait and the decorated opening of Under Ground show the author at work in two media before the printed Wonderland.',
-    closeReadingHeading: 'Grammar, identity and the trial.',
-    closeReadingDeck: 'Three short phrases show Alice testing words, measuring herself and finally telling the court, ‘You’re nothing but a pack of cards!’',
-    sourcesHeading: 'The manuscript and publication record.',
-    sourcesDeck: 'The surviving manuscript, library chronology and public-domain text make the book’s route from river story to revised edition unusually visible.',
+    movementHeading: 'The story',
+    movementDeck: 'A summary of the twelve chapters.',
+    archiveHeading: 'Lewis Carroll and his manuscript',
+    archiveDeck: 'Carroll was a keen photographer, and this is a photograph that he took of himself. The first page of <em>Alice’s Adventures Under Ground</em> is in his own handwriting, with his own decoration.',
+    closeReadingHeading: 'Three short passages',
+    closeReadingDeck: 'Notes on three things that Alice says.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Library records for the manuscript and the first editions, and texts of the book.',
     movements: [
       {
-        title: 'Down the hole: body and identity',
+        title: 'Chapters I to IV',
         body: [
-          'In the opening chapters Alice’s curiosity gets her into practical trouble: she is too small to reach the key, then too big for the door. Alice falls, finds the little door and repeatedly changes size after drinking and eating. Her body will not remain a stable measure of the world, so questions of height become questions of selfhood. The pool of tears then carries the problem outward: Alice’s private distress becomes the environment through which a mixed company of animals must swim.',
-          'The Caucus-race offers the first public solution, but it is a procedure without a meaningful contest. Everyone runs, everyone stops when the Dodo says so, and everyone receives a prize. Carroll’s joke is about official language, which can make an arbitrary performance sound settled and fair.'
+          'Alice falls down the rabbit-hole and finds herself in a long hall. She drinks from a bottle, shrinks, and has left the key of the little door on the table above her. She eats a cake and grows until her head strikes the roof. She cries, and when she has shrunk again she nearly drowns in her own tears. A number of birds and animals have fallen in with her.',
+          'The Dodo proposes a Caucus-race to get everybody dry. They run about for half an hour, all of them win, and Alice gives them comfits as prizes. Then the White Rabbit mistakes her for his housemaid. She goes to his house to look for his gloves, drinks from another bottle and grows so large that she is stuck in the bedroom, with one arm out of the window.'
         ]
       },
       {
-        title: 'From the Caterpillar to the tea table',
+        title: 'Chapters V to VII',
         body: [
-          'The Caterpillar’s questions, the Duchess’s kitchen and the Mad Tea-Party make conversation itself hazardous. Speakers demand answers while changing the terms of the exchange. The Caterpillar asks Alice who she is just when she can no longer tell; in the Duchess’s kitchen the cook throws pans and the baby turns into a pig; the Hatter’s riddle has no answer. Alice keeps looking for the social contract behind the manners and repeatedly finds that there is none.',
-          'Size changes continue, but Alice becomes more deliberate about them. With the mushroom Alice can choose her size at last. That growing control matters: the child who entered Wonderland by accident is beginning to choose when to enter a scene, when to object and when to leave.'
+          'A Caterpillar on a mushroom asks Alice who she is, and tells her that the mushroom will make her taller or shorter. She comes to the house of the Duchess, whose cook puts too much pepper in the soup and throws saucepans. The Duchess gives Alice her baby to hold, and it turns into a pig. The Cheshire Cat, sitting in a tree, sends her on to the March Hare’s house. There she finds the Hatter, the March Hare and a Dormouse at a tea-party that never ends, because it is always six o’clock.',
+          'Alice keeps pieces of the mushroom in her pocket and can now be whatever size she likes. She uses them to get through the little door and into the garden.'
         ]
       },
       {
-        title: 'Croquet, trial and waking',
+        title: 'Chapters VIII to XII',
         body: [
-          'The Queen’s croquet ground enlarges the disorder into government. Living equipment will not hold its shape, the Queen substitutes sentences for decisions, and courtiers survive by anticipating her temper. In the trial of the Knave of Hearts, legal forms remain visible (judge, jury, evidence and verdict), but their order is reversed or ignored.',
-          'At the trial Alice grows in size and in confidence. She can name the court as a pack of cards because its authority has ceased to persuade her. The waking does not cancel what came before; it lets the book return the sister and reader to the riverbank with a sharper sense of how a child hears adult language.'
+          'The Queen of Hearts and her court are playing cards. They play croquet with flamingoes for mallets and hedgehogs for balls, and the Queen orders the players to be beheaded, one after another. Alice is taken to hear the Mock Turtle’s life story and to learn the Lobster Quadrille. They are interrupted by a cry that the trial is beginning. The Knave of Hearts is accused of stealing the Queen’s tarts.',
+          'None of the evidence has anything to do with the tarts. Alice begins to grow as she sits in court, and when she is called as a witness she knocks over the jury-box. She tells the King that he has made up his rule, and tells the Queen that it is nonsense to have the sentence before the verdict. ‘You’re nothing but a pack of cards!’ she says. They all fly at her, and she wakes on the river bank, where her sister is brushing dead leaves from her face.'
         ]
       }
     ],
@@ -41,29 +41,29 @@ module.exports = {
         phrase: 'curiouser and curiouser',
         title: 'Alice’s grammar',
         body: [
-          'Alice immediately knows that the comparative is non-standard and explains that surprise has made her forget how to speak properly. So the phrase does two things: it records her body changing, and the grammar changes with her. Carroll does not place nonsense outside language; he makes it by applying familiar habits one step beyond their usual limits.',
-          'The doubled word also gives the sentence its upward motion. Wonder is not a fixed quality of Wonderland. It increases as Alice tries to measure it.'
+          'The narrator explains that Alice was so much surprised that ‘for the moment she quite forgot how to speak good English’. The mistake is a sensible one. English makes ‘longer’ out of ‘long’, and Alice, who is growing longer as she speaks, applies the same rule to ‘curious’.',
+          'Said twice, the word appears to grow along with her. She is soon so tall that she can hardly see her feet, and she makes plans for sending them a new pair of boots every Christmas.'
         ]
       },
       {
         phrase: 'Who in the world am I?',
         title: 'Size and identity',
         body: [
-          'Alice wonders whether she has been changed for Mabel or Ada, and tests herself on her times tables and geography. The scene is comic, but its logic is serious: if the body, voice and remembered lessons alter, what evidence of continuity remains?',
-          'Carroll keeps the question grounded in a child’s available comparisons. Alice does not offer an abstract philosophy of identity. She thinks of other girls, school lessons and the life she might have to inhabit if she is no longer herself.'
+          'Alice supposes that she must have been changed in the night for one of the other children she knows. She tries to settle the matter by repeating her lessons, since she knows a great many things and Mabel knows very little. She gets everything wrong and concludes that she must be Mabel.',
+          'Philosophers had asked what makes a person the same from one day to the next, and John Locke’s answer was that it is memory. Alice has come to much the same view by herself. She takes it for granted that if she no longer knows what she used to know, she is no longer Alice.'
         ]
       },
       {
         phrase: 'nothing but a pack of cards',
         title: 'The court dismissed',
         body: [
-          'The word “but” reduces the whole court from sovereign spectacle to ordinary material. Alice can do this only after she has grown large enough to resist its threats and watched its rules collapse. Naming becomes an act of judgement: the court is dangerous while everyone agrees to treat it as a court.',
-          'The cards fly at Alice at the instant of exposure, joining the trial to the waking leaves on the riverbank. The ending preserves both explanations: the vivid danger of the dream and the paper-thin basis of its power.'
+          'She has known this since she first saw them, when she told herself that she need not be afraid of a pack of cards. Now she is her full size again and says it to their faces.',
+          'The court comes to an end when she says it. The cards rise into the air and fly down upon her, and in the next sentence they have become dead leaves falling from the trees on to her face.'
         ]
       }
     ],
-    contextHeading: 'From a river story to Macmillan’s book.',
-    contextDeck: 'The familiar book grew through retelling, expansion, illustration and an unusually visible false start in production.',
+    contextHeading: 'History and publication',
+    contextDeck: 'How the story was first told, written down and published.',
     contexts: [
       {
         label: 'Composition',
@@ -77,7 +77,7 @@ module.exports = {
         label: 'Publication',
         title: 'The withdrawn 1865 printing',
         body: [
-          'Macmillan prepared the first printing with an 1865 title page, but it was withdrawn after Tenniel objected to the quality of the reproduction of his illustrations. A replacement impression, dated 1866, became the effective first public edition. Surviving sheets from the suppressed printing and Carroll’s own production records make this episode unusually well documented.',
+          'Macmillan printed the book in 1865, but Tenniel was dissatisfied with the way his pictures had come out, and Carroll had the printing withdrawn. The book was set up again and published in time for Christmas, with the date 1866 on the title page. Very few copies of the first printing survive.',
           'Carroll went on correcting the text in later printings, so they are not all the same, and an edition has to say which one it follows.'
         ]
       },
@@ -86,7 +86,7 @@ module.exports = {
         title: 'The poems Alice gets wrong',
         body: [
           'When Alice tries to recite the poems she learned by heart, they come out wrong. “How doth the little crocodile” replaces Isaac Watts’s “How doth the little busy bee”, and “You are old, Father William” turns Robert Southey’s sober old man into one who stands on his head. Carroll’s first readers had learned the originals in the schoolroom and heard the joke at once.',
-          'Most of the originals are forgotten now, and the parodies work without them. Alice expects the words she has memorised to prove who she is, and they come back altered.'
+          'Most of the originals are forgotten now, and the parodies are better known than the poems they make fun of. Alice does not think them funny. She is trying to repeat what she has learned, and is distressed when it comes out wrong.'
         ]
       }
     ],
@@ -245,39 +245,39 @@ module.exports = {
   },
 
   'anne-of-green-gables': {
-    heading: 'The mistake at Bright River, and belonging.',
+    heading: 'Anne and the Cuthberts',
     introduction: [
-      'Anne of Green Gables begins with a practical error: Matthew and Marilla Cuthbert ask for a boy who can help on the farm and receive eleven-year-old Anne Shirley instead. Montgomery gives that premise emotional weight by letting every decision take time. Anne has already passed through institutions and households in which usefulness determined security. At Green Gables she talks because language is one of the few resources she completely controls; Marilla listens while insisting that affection must answer to work, truth and consequence.',
-      'The novel then makes belonging visible through repetition. Anne walks the same roads, enters the same school, offends and reconciles with neighbours, learns household tasks and renames pieces of landscape. Comic disasters are not loose episodes. After each one, Avonlea has to decide whether Anne is bad or just young. In the last chapters, after Matthew dies, Anne gives up her scholarship to Redmond College to stay with Marilla at Green Gables.'
+      'Matthew Cuthbert is sixty and has a weak heart, and he and his sister Marilla want a boy to help on the farm. A neighbour is to bring one from an orphan asylum in Nova Scotia. When Matthew goes to meet the train he finds a girl sitting on a pile of shingles. He is too shy to tell her that there has been a mistake, and takes her home. On the way she tells him about her red hair, and gives a new name to almost everything they pass.',
+      'Marilla decides to keep her, and brings her up strictly. Anne is good-hearted and gets into trouble continually. She loses her temper with Mrs Lynde, makes Diana Barry drunk by accident, and dyes her hair green. Each chapter tells a complete story, and together they cover about five years. At sixteen she wins a scholarship that would take her to Redmond College. Matthew dies soon afterwards, and she stays at home with Marilla, whose sight is failing.'
     ],
-    movementHeading: 'Arrival, growing up and the bend in the road.',
-    movementDeck: 'The novel follows Anne from conditional welcome to an adult choice made in grief and hope.',
-    archiveHeading: 'Montgomery and Anne in the first edition.',
-    archiveDeck: 'A signed portrait and the 1908 frontispiece place the author beside the earliest illustrated form of the book.',
-    closeReadingHeading: 'Names, imagination and loss.',
-    closeReadingDeck: 'Anne’s characteristic phrases connect self-naming and invention with the difficult adult choice made at the close.',
-    sourcesHeading: 'Montgomery’s manuscript and first edition.',
-    sourcesDeck: 'The digitised manuscript, publishing record and Cavendish history show what Montgomery planned, revised and transformed.',
+    movementHeading: 'The story',
+    movementDeck: 'A summary of the novel in three parts.',
+    archiveHeading: 'Two pictures',
+    archiveDeck: 'A portrait of Montgomery, and the frontispiece of the first edition.',
+    closeReadingHeading: 'Three of Anne’s phrases',
+    closeReadingDeck: 'Notes on three expressions that Anne uses.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'The digitised manuscript, and records of the book’s publication and of the farm at Cavendish.',
     movements: [
       {
-        title: 'Arrival at Green Gables',
+        title: 'Chapters 1 to 12',
         body: [
-          'Matthew’s journey to Bright River is organised around expectation: he looks for a boy and cannot reconcile the talkative girl on the platform with his errand. Anne’s delight in the drive to Green Gables makes the possible rejection more painful. She reads landscape as promise before Marilla has decided she may stay.',
-          'The early apology to Mrs Lynde shows Montgomery’s method. Anne’s anger is real, the demanded apology is theatrical, and Marilla must decide whether performance can still contain sincerity. Marilla’s discipline slowly becomes affection, and the threat of sending Anne back fades.'
+          'Marilla is dismayed to find that they have been sent a girl, and tells Anne so. Anne goes to bed in tears. The next day Marilla takes her to see Mrs Spencer, who made the arrangements, and learns that a Mrs Blewett would be glad to have her as a nursemaid. Mrs Blewett is known for working her servants hard and for her bad temper. Marilla takes Anne back to Green Gables.',
+          'Mrs Rachel Lynde comes to look at the orphan and says that she is skinny and has hair as red as carrots. Anne flies into a rage. She will not say that she is sorry, because she is not. When she does apologise she goes down on her knees and does it so eloquently that Marilla suspects her of enjoying it. She goes to Sunday school with flowers on her hat, and makes friends with Diana Barry.'
         ]
       },
       {
-        title: 'Mistakes and belonging',
+        title: 'Chapters 13 to 29',
         body: [
-          'School, church, Diana’s friendship and the rivalry with Gilbert bring Anne into public life. In the currant-wine mistake, the green hair dye and other episodes, Anne’s imagination has consequences. Anne learns practical judgement without losing the energy that first made Avonlea strange and beautiful to her.',
-          'The community changes too. People who initially reduce Anne to appearance, orphanhood or temperament begin to recognise persistence and generosity. Montgomery’s comedy therefore measures the education of neighbours as well as the education of the child.'
+          'At school Gilbert Blythe calls Anne ‘Carrots’, and she breaks her slate over his head and will not speak to him again. She gives Diana what she thinks is raspberry cordial. It is Marilla’s home-made currant wine, and Mrs Barry forbids the girls to meet. She changes her mind when Anne saves the life of Diana’s little sister, who has croup.',
+          'Anne puts liniment in a cake for the minister’s wife, falls off a roof, and nearly drowns while pretending to be the dead Elaine in Tennyson’s poem. Gilbert rescues her from the river and asks her to be friends. She refuses, and is sorry almost at once. Matthew, who has noticed that her dresses are not like those of the other girls, gives her one with puffed sleeves for Christmas.'
         ]
       },
       {
-        title: 'Education, grief and chosen duty',
+        title: 'Chapters 30 to 38',
         body: [
-          'Queen’s Academy and the Avery Scholarship open a future beyond Avonlea. Anne’s ambition is not presented as a rejection of home; study enlarges what home might allow. Her academic rivalry with Gilbert becomes mutual recognition once both can see achievement without the childhood quarrel governing it.',
-          'Matthew’s death and Marilla’s failing sight alter the available future. Anne’s decision to teach nearby relinquishes the immediate scholarship route, but the ending does not describe her life as finished. She chooses responsibility while retaining an unknown future beyond the next bend.'
+          'A new teacher, Miss Stacy, prepares some of her pupils for the entrance examination to Queen’s Academy in Charlottetown. Anne and Gilbert are equal first. After a year at Queen’s Gilbert wins the gold medal and Anne the Avery scholarship. She comes home and finds Matthew looking ill.',
+          'The bank in which the Cuthberts kept their money fails, and Matthew dies when he reads the news. Marilla has been told that she may go blind, and she thinks that she will have to sell the farm. Anne decides to teach and to live at home. Gilbert had been promised the school at Avonlea, and gives it up to her. She thanks him, and they agree to be friends.'
         ]
       }
     ],
@@ -286,44 +286,44 @@ module.exports = {
         phrase: 'Anne spelled with an E',
         title: 'Naming',
         body: [
-          'Anne insists on the final letter because a spoken name also has a visual life in her imagination. The preference is funny in its intensity, but it is not trivial. A child whose clothes, placements and destination have been decided by institutions claims authority over how she will be represented.',
-          'The letter cannot change her circumstances, yet the insistence establishes a habit that runs through the book: Anne answers other people’s descriptions by supplying language of her own.'
+          'Anne would like to be called Cordelia. When Marilla refuses, she asks at least to have her name spelled with an ‘e’. Marilla cannot see that it makes any difference, since it sounds the same. Anne explains that when she hears a name she sees it printed, and that ‘A-n-n looks dreadful’.',
+          'She asks this on the evening when she has been told that she is not wanted and will probably be sent away. It is the one thing in the matter about which she can have her own way, and Marilla grants it. Gilbert has more trouble: when a teacher writes her name on the blackboard without the ‘e’, she does not forgive him either.'
         ]
       },
       {
         phrase: 'scope for imagination',
         title: 'Imagination',
         body: [
-          'Anne uses the phrase when an ordinary place or object seems too narrow. Renaming lets her perceive colour, weather and possibility in a landscape other people take for granted. Imagination is a way of making a life inside material limits as well as an escape from them.',
-          'The comic plots also test that gift. Fantasy can lead to expectation, vanity or inattention; real cordial can be mistaken for raspberry cordial, and a hoped-for hair colour can become green. Maturity means learning when imagination clarifies the world and when it conceals a fact that needs attention.'
+          'Anne uses this phrase of places, of occupations and of school subjects. A railway platform has scope for imagination, and so has the wind. Patchwork, cookery and geometry have none. She was often unhappy before she came to Green Gables, and she tells Marilla quite cheerfully how she used to imagine herself somewhere else.',
+          'Montgomery does not suggest that this is always a good thing. Anne invents ghosts for the spruce wood and is then too frightened to walk through it after dark. She forgets the flour in a cake because she is thinking of a sad story. As she grows older she is less often carried away, and Marilla, who has been trying to bring this about, finds that she misses the talk.'
         ]
       },
       {
         phrase: 'kindred spirits',
         title: 'Kindred spirits',
         body: [
-          'Anne’s phrase names immediate imaginative sympathy, especially with Diana. It allows her to describe affinity outside the structures that have repeatedly failed her. Friendship becomes neither consolation prize nor childish decoration; it is one of the social forms through which she gains stability.',
-          'The novel later widens the idea. Matthew understands Anne with few words, Marilla’s guarded care deepens, and even Gilbert’s long rivalry can become friendship. Kindred feeling is discovered, but it is also proved through continued action.'
+          'A kindred spirit, for Anne, is somebody who understands without being told. She decides that Matthew is one on the drive from the station, although he has said hardly anything. Diana is another. Marilla thinks the expression ridiculous.',
+          'Anne finds more of them as she grows up. Mrs Allan, the minister’s wife, is one, and so to her surprise is Diana’s formidable great-aunt, Miss Barry. She says at last that kindred spirits are not so scarce as she used to think, and that it is splendid to find out there are so many of them in the world.'
         ]
       }
     ],
-    contextHeading: 'The manuscript, the Island and the first edition.',
-    contextDeck: 'Montgomery planned carefully, revised heavily and used real places around Cavendish for Avonlea.',
+    contextHeading: 'History and publication',
+    contextDeck: 'How the novel was written, where it is set and how it was published.',
     contexts: [
       {
         label: 'Composition',
         title: 'From a notebook entry to the manuscript',
         body: [
-          'Montgomery’s surviving notes preserve the seed of the plot: an elderly couple ask an orphanage for a boy and receive a girl. The official Anne manuscript project shows how she surrounded that premise with advance planning (what she called “spade work”) before beginning composition in June 1905.',
-          'The manuscript is full of crossings-out and insertions, some of them on reused paper. Anne’s voice sounds spontaneous, and Montgomery worked hard to make it sound that way.'
+          'Montgomery kept a notebook of ideas for stories. One entry read: ‘Elderly couple apply to orphan asylum for a boy. By mistake a girl is sent them.’ She spent some months planning the characters and incidents, and began to write in June 1905, in her grandparents’ kitchen at Cavendish.',
+          'The manuscript survives. It has many crossings-out and insertions, and some of it is written on the backs of other papers.'
         ]
       },
       {
         label: 'Place',
         title: 'Cavendish and Avonlea',
         body: [
-          'Green Gables was inspired by the Macneill farm near the home where Montgomery grew up with her grandparents. She knew its fields, woods and paths, and Parks Canada preserves the cultural landscape associated with her early life. Montgomery did not live in the Green Gables farmhouse itself.',
-          'Avonlea is not Cavendish under another name. Montgomery took roads, shorelines, farms, and the church and school life she knew, and renamed and rearranged them.'
+          'The model for Green Gables was a farm belonging to cousins of Montgomery’s grandfather, close to the house in Cavendish where she was brought up. She never lived in it. The farmhouse is now looked after by Parks Canada and is open to visitors.',
+          'Avonlea is based on Cavendish, but Montgomery changed the names and moved things about to suit her story. Anne’s Lake of Shining Waters was suggested partly by a pond at Park Corner, where Montgomery had relations.'
         ]
       },
       {
@@ -331,7 +331,7 @@ module.exports = {
         title: 'Boston publication and a Canadian world',
         body: [
           'Montgomery signed with the Boston firm L. C. Page in April 1907, and the novel appeared in June 1908. This edition follows that first edition, keeping its spelling and punctuation, which later British printings sometimes changed.',
-          'The book sold well at once and was translated into Swedish in 1909. Its world stays local all the same, with its farm work, the district school, church, the roads, and a household that has to count its money.'
+          'The book sold well at once, and a Swedish translation followed in 1909. Montgomery wrote seven more novels about Anne and her family.'
         ]
       }
     ],
@@ -339,7 +339,7 @@ module.exports = {
       { date: 'June 1905', title: 'Composition begins', body: 'After planning character and incident, Montgomery begins the novel in Cavendish.' },
       { date: '22 April 1907', title: 'Publishing contract', body: 'Montgomery signs with L. C. Page and Company of Boston.' },
       { date: 'June 1908', title: 'First publication', body: 'The first edition appears; Montgomery records receiving copies on 20 June.' },
-      { date: '1925', title: 'A reset text', body: 'L. C. Page issues a newly set and slightly altered edition, making the 1908 base text significant.' }
+      { date: '1925', title: 'A reset text', body: 'L. C. Page issues a newly set edition with small changes to the text.' }
     ],
     gallery: [
       {

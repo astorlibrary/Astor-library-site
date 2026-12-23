@@ -9,12 +9,12 @@
   "period": "Modern Classics",
   "written": "1910–12, for The Idler and The New Magazine",
   "firstPublished": 1910,
-  "setting": "A dining room at 427 Cheyne Walk, Chelsea, and whatever house Carnacki has just come back from: a Kentish manor, an Irish castle, a Galway billiard room, a Sussex chapel",
+  "setting": "A dining room at 427 Cheyne Walk, Chelsea, and the houses from which Carnacki has just come back, among them two in the west of Ireland, one in East Lancashire and a private chapel in Kent",
   "readingTime": 240,
   "difficulty": 3,
-  "lengthNote": "Six cases, about 70,000 words, each told after dinner to the same four friends and each ending with the same two words",
+  "lengthNote": "Six cases, about 54,000 words, each told after dinner to the same four friends",
   "openingLine": "In response to Carnacki’s usual card of invitation to have dinner and listen to a story, I arrived promptly at 427, Cheyne Walk, to find the three others who were always invited to these happy little times, there before me.",
-  "summary": "Carnacki investigates haunted houses the way a surveyor investigates subsidence: he measures the room, photographs it, seals the doors with tape, chalks a circle, and sits inside a ring of vacuum tubes he calls the Electric Pentacle. Some of the six cases turn out to be frauds and he says so; some are not, and the defences barely hold. The pattern never varies: dinner, the story, and then Carnacki’s cheerful ‘Out you go!’ It is the one thing in the book that can be relied on.",
+  "summary": "Carnacki is sent for when a house is thought to be haunted. He measures the rooms, takes photographs and seals the doors with tape and wax. If he still suspects a ghost, he spends the night inside a chalk circle and a ring of glowing vacuum tubes that he calls the Electric Pentacle. Some of the six cases turn out to be frauds, some do not, and one or two are a mixture. He tells each story to four friends after dinner, and sends them home when it is over.",
   "referenceStyle": "story number and title, following the magazine texts",
   "sourceText": {
     "label": "Project Gutenberg text of Carnacki, the Ghost Finder (eBook 10832)",
@@ -26,17 +26,17 @@
       "id": "the-dinners",
       "label": "The frame",
       "title": "The dinners at 427 Cheyne Walk",
-      "summary": "Every story is set inside the same evening: a card arrives, four friends dine, Carnacki refuses to be drawn until he is ready, tells the whole case without being interrupted, answers a question or two, and then throws them out. The narrator Dodgson records it. The frame gives the book its rhythm and its one joke.",
+      "summary": "Each story begins in Carnacki’s house in Chelsea, where he has invited four friends to dinner. He will not talk about his latest case until he is ready. Then he fills his pipe and tells it from beginning to end, answers a few questions, and turns them out. One of the four, Dodgson, writes it down for us.",
       "scenes": [
         {
           "ref": "Every story",
           "title": "The card",
-          "summary": "The usual invitation to dinner and a story, and four men who never decline it."
+          "summary": "A card arrives, inviting four men to dinner and a story."
         },
         {
           "ref": "Every story",
           "title": "Out you go",
-          "summary": "The same genial dismissal closes each case, whatever has just been described."
+          "summary": "In five of the six stories Carnacki ends the evening with these words. In ‘The Whistling Room’ he puts his friends out without them."
         }
       ]
     },
@@ -44,22 +44,22 @@
       "id": "the-method",
       "label": "The apparatus",
       "title": "Chalk, tape, garlic and a battery",
-      "summary": "Carnacki’s procedure is the book’s real subject. He measures the room, photographs everything and seals the doors and windows with tape and wax so that no human agent can enter, then builds the defences: a chalk circle, a water circle, bread and garlic, and the Electric Pentacle wired to accumulators. The reader learns the drill and then watches it be tested.",
+      "summary": "Carnacki first looks for human trickery. He measures the room, sounds the walls, and seals the doors and windows. If he finds nothing, he makes his ‘defences’: circles of chalk, of garlic and of water, and the Electric Pentacle, which runs off a battery. He explains the procedure at length in the first story and refers back to it in the others.",
       "scenes": [
         {
           "ref": "No. 1, The Gateway of the Monster",
           "title": "The Electric Pentacle",
-          "summary": "Hodgson’s invention arrives in the first case: vacuum tubes laid in a pentacle and switched on."
+          "summary": "A star of vacuum tubes, laid over one drawn in chalk and lit by a battery."
         },
         {
           "ref": "No. 2, The House Among the Laurels",
           "title": "Thirty-three feet",
-          "summary": "A circle measured with a tape rule, men posted inside it, and their pipes confiscated because the Sigsand MS. forbids light within the barrier."
+          "summary": "In an empty Irish manor Carnacki draws a circle thirty-three feet across for himself and the men with him, and makes them put out their pipes."
         },
         {
           "ref": "No. 1, The Gateway of the Monster",
           "title": "The Sigsand MS.",
-          "summary": "A fourteenth-century manuscript quoted in invented spelling and treated as a technical reference."
+          "summary": "A manuscript of the fourteenth century, invented by Hodgson, from which Carnacki takes his rules."
         }
       ]
     },
@@ -67,22 +67,22 @@
       "id": "the-real-cases",
       "label": "Cases that are real",
       "title": "The room, the ring and the hoof",
-      "summary": "In three of the six, something is really there. A ring and a bed-chamber produce a hand that hunts; a room in Ireland swells and whistles like a mouth; and in Lancashire a hoof walks through a closed door and down a passage between two men. These are the stories the book is remembered for, and in each the defences are nearly not enough.",
+      "summary": "In three of the stories there is something in the house that Carnacki cannot explain away. A huge hand appears in a bedroom, a room in an Irish castle whistles, and a hoof is heard in a dark passage. In the last of these a man has been imitating the ghost, and is killed when a sound comes that he is not making.",
       "scenes": [
         {
           "ref": "No. 1, The Gateway of the Monster",
           "title": "The Grey Room",
-          "summary": "A door that unlocks itself, a hand in the pentacle, and a ring that turns out to be the gateway."
+          "summary": "A bedroom door slams in the night, and Carnacki finds that he has a dangerous ring inside the pentacle with him."
         },
         {
           "ref": "No. 3, The Whistling Room",
           "title": "The mouth",
-          "summary": "A room in an Irish castle that whistles, and that Carnacki eventually sees as a vast pair of lips."
+          "summary": "The floor of a room in an Irish castle takes the shape of a pair of enormous lips."
         },
         {
           "ref": "No. 4, The Horse of the Invisible",
           "title": "The hoof in the passage",
-          "summary": "The sound of a great hoof passing between two men in the dark, after a human fraud has already been exposed."
+          "summary": "A family legend says that a ghostly horse will haunt any first-born daughter who becomes engaged."
         }
       ]
     },
@@ -90,22 +90,22 @@
       "id": "the-frauds",
       "label": "Cases that are not",
       "title": "The hoaxes",
-      "summary": "Carnacki is as pleased to find a hoax as a haunting, and says so. A chapel dagger that stabs by itself turns out to be machinery and a butler; a house among the laurels has a human explanation running alongside the inhuman one; and a family curse is being helped along by somebody who wants a marriage stopped. The detections are fair and the clues are given.",
+      "summary": "‘The House Among the Laurels’ and ‘The Thing Invisible’ have ordinary explanations. A gang has been frightening people away from an empty manor, and the dagger that strikes people in a chapel is part of an ancient trap. In ‘The Searcher of the End House’ a smuggler has been playing the ghost, but there are also a woman and a child whom he knows nothing about.",
       "scenes": [
         {
           "ref": "No. 6, The Thing Invisible",
           "title": "The chapel dagger",
-          "summary": "A weapon that strikes on its own, explained by mechanism, timing and a man with a reason."
+          "summary": "The butler is stabbed in the chapel when nobody is near him. The dagger was fired by a mechanism hidden in the gatepost."
         },
         {
           "ref": "No. 4, The Horse of the Invisible",
           "title": "Two causes",
-          "summary": "A human impostor is caught, and the hoof goes on sounding afterwards."
+          "summary": "Carnacki exposes the man who has been imitating the horse, and then they hear it again."
         },
         {
           "ref": "No. 5, The Searcher of the End House",
           "title": "His mother’s house",
-          "summary": "The only case in his own home, with a smell, a child’s footsteps and a long dull vigil that turns."
+          "summary": "Carnacki is living with his mother in a house on the south coast when he smells something disgusting on the stairs at night."
         }
       ]
     }
@@ -115,7 +115,7 @@
       "id": "carnacki",
       "name": "Thomas Carnacki",
       "role": "The ghost-finder",
-      "summary": "A professional investigator who believes in neither ghosts nor the absence of them until he has measured the room. He is brusque about being questioned, exact about his equipment, and honest when a case collapses into fraud. He is unusual among occult detectives in being frightened, saying so, and going back in anyway.",
+      "summary": "Carnacki is a professional investigator, and goes to a haunted house with an open mind. He is proud of his equipment and dislikes being interrupted. He is often very frightened, and says so. He is quite as pleased to find a trick as a ghost.",
       "clue": "Seals a room with tape and wax, then sits inside a pentacle of vacuum tubes until something happens.",
       "firstAppearance": "No. 1, The Gateway of the Monster",
       "relationships": [
@@ -152,7 +152,7 @@
       "id": "dodgson",
       "name": "Dodgson",
       "role": "The narrator, one of the four guests",
-      "summary": "He records the evenings and almost never intrudes. His one function is to be the man who asks a question too early in the first story and is politely frozen out, which teaches the reader the rules of the house.",
+      "summary": "Dodgson tells the stories and is one of the four guests, but says very little about himself. In the first story he asks a question too soon, is given a short answer, and starts to talk about his new gun.",
       "clue": "Changes the subject to a new gun when he has asked one question too many.",
       "firstAppearance": "No. 1, The Gateway of the Monster",
       "relationships": [
@@ -170,8 +170,8 @@
       "id": "arkright",
       "name": "Arkright",
       "role": "The guest who asks the technical questions",
-      "summary": "He is how the reader learns the theory: at the end of a case he asks what governs the Unknown Last Line of the Saaamaaa Ritual, and gets an answer about astral vibration and a protective force. Hodgson uses him to deliver exposition without slowing the stories.",
-      "clue": "Asks about the Unknown Last Line, and is told to read Harzan’s Monograph.",
+      "summary": "Arkright asks questions when the story is over. At the end of ‘The Whistling Room’ he wants to know who spoke the line of the ritual that saved Carnacki’s life. The answer is learned, and hard to follow.",
+      "clue": "Asks about the Unknown Last Line of a ritual, and is told to read Harzan’s Monograph.",
       "firstAppearance": "No. 1, The Gateway of the Monster",
       "relationships": [
         {
@@ -188,7 +188,7 @@
       "id": "sigsand",
       "name": "The Sigsand MS.",
       "role": "A fourteenth-century manuscript, quoted as a manual",
-      "summary": "Hodgson’s invented authority, written in a spelling of his own devising and cited the way an engineer cites a standard. It supplies the rules (no light within the barrier, the five hills, the properties of the circle), and its flat practicality makes the occult in these stories feel like a trade.",
+      "summary": "Hodgson made this up, and invented the spelling too. Carnacki quotes it as an engineer might quote a handbook. It tells him how to draw his circles, and why nobody inside them may strike a light.",
       "clue": "Warns that there must be no light from within the barrier, in fourteenth-century spelling.",
       "firstAppearance": "No. 1, The Gateway of the Monster",
       "relationships": [
@@ -206,8 +206,8 @@
       "id": "outer-monstrosities",
       "name": "The Outer Monstrosities",
       "role": "What the defences are for",
-      "summary": "Never described and barely named, they are the ab-human forces the pentacle keeps out. Hodgson gives them a theory instead of a shape: they press on the human from outside, and something inscrutable stands between them and the soul.",
-      "clue": "Their nearness produces a spiritual sickness worse than any physical pain.",
+      "summary": "The name that Carnacki gives to the beings which he believes are waiting outside the human world and trying to get in. He never says what they look like.",
+      "clue": "Their nearness produces a spiritual sickness that is worse than physical pain.",
       "firstAppearance": "No. 1, The Gateway of the Monster",
       "relationships": [
         {
@@ -225,38 +225,38 @@
     {
       "id": "evidence",
       "name": "Method",
-      "summary": "Before anything supernatural is entertained, Carnacki eliminates people: tape across the doors, wax on the windows, photographs of every wall. The haunting only begins once fraud has been ruled out in front of the reader.",
-      "development": "The method is set out in the first case, tested in the middle ones, and in the last it catches a hoax instead of a ghost, which proves the method was never rigged."
+      "summary": "Carnacki says that he has solved hundreds of cases simply by searching the house. He seals doors, measures walls, tests them with a microphone and photographs everything. Only when he can find no human cause does he begin to believe in another.",
+      "development": "In the first story he finds a ghost. In the second his precautions are right and his conclusion is wrong, because he has missed a hollow stair. In the sixth he compares two photographs and discovers a machine."
     },
     {
       "id": "knowledge",
       "name": "Occult learning",
-      "summary": "The stories assume a profession: manuscripts to consult, monographs to read, rituals with numbered signs, and defences that can be built wrong. Carnacki’s authority comes from reading; he claims no gift.",
-      "development": "Each case adds a scrap of the system (the Saaamaaa Ritual, the Unknown Last Line, the Incantation of Raaaee), and none of it is ever explained fully enough to be checked."
+      "summary": "Carnacki has books to consult, and speaks of them as a doctor might speak of medical textbooks. All of them are invented. He does not claim to have any special gift, and depends on what he has read and on what he has tried for himself.",
+      "development": "The Sigsand manuscript appears in the first case, and later we hear of the Saaamaaa Ritual, the Incantation of Raaaee and Harzan’s Monograph. Hodgson never explains them fully."
     },
     {
       "id": "technology",
       "name": "The Electric Pentacle",
-      "summary": "The Electric Pentacle is the book’s best idea: the mediaeval figure of protection, wired with vacuum tubes and run off accumulators. Edwardian electricity meets a fourteenth-century manuscript and neither is treated as absurd.",
-      "development": "It is introduced as an improvement, relied on in every serious case, and its weakness (it can be broken by a hand reaching across it) makes the first story frightening."
+      "summary": "A pentacle is a five-pointed star used in magic for protection. Carnacki makes his from glass tubes with the air pumped out of them, which glow when a current is passed through. He says that he got the shape from an old manuscript and the electricity from a scientific paper.",
+      "development": "He sets it up for the first time in ‘The Gateway of the Monster’. It keeps out the hand, but he has brought inside with him the ring through which the hand can enter the room."
     },
     {
       "id": "performance",
       "name": "The storytelling evening",
-      "summary": "The card, the dinner, the refusal to be hurried, the story told without interruption, the dismissal. The frame is as fixed as the pentacle, and it does the same job: it holds a shape around something unruly.",
-      "development": "Six stories, one unvarying evening, and the reader comes to want the closing words as much as the guests do."
+      "summary": "Four friends come to dinner, and the host tells a story and sends them home. Nothing in Cheyne Walk ever changes. We know, too, that Carnacki has come back alive from whatever he is going to describe, since he is sitting there with his pipe.",
+      "development": "Hodgson varies the pattern slightly. In the fourth story Dodgson arrives early and looks at some photographs before Carnacki has said anything about them, and in the fifth Carnacki tells two stories in one evening."
     },
     {
       "id": "faith",
       "name": "A protective power",
-      "summary": "The one piece of comfort in Hodgson’s universe is stated in an aside: an inscrutable protective force intervenes between the human soul and what is outside. It is not called God and it does not always arrive early.",
-      "development": "It saves Carnacki in the third case, is explained to Arkright in the same story, and is never claimed as certain."
+      "summary": "In ‘The Whistling Room’ Carnacki is about to be killed when an unknown voice speaks the words that save him. He believes that there is a power which protects the human soul. He does not call it God, and says only that it is ‘inscrutable’.",
+      "development": "In the first story an ‘overmastering force’ throws back the hand. In the third Carnacki tells Arkright what he thinks the force is, and in the fourth Dodgson asks him for a cause and he replies, ‘God knows’."
     },
     {
       "id": "fear",
       "name": "Admitting fear",
-      "summary": "Carnacki reports his own terror as part of the evidence: the sweat, the cowed feeling, the spiritual sickness that comes with the ab-human. In a genre of unflappable experts, that is the collection’s most modern quality.",
-      "development": "He is frightened in the first story and still frightened in the sixth, and never pretends the experience gets easier."
+      "summary": "Carnacki describes his fear exactly: his hands sweat, his neck prickles, and he cannot think. He runs away more than once. He tells his friends all this without embarrassment, as part of the evidence.",
+      "development": "He is terrified in the Grey Room, and in the last story he is terrified in the chapel, where there turns out to be nothing but a machine."
     }
   ],
   "techniques": [
@@ -264,37 +264,37 @@
       "id": "frame-narrative",
       "name": "Frame narrative",
       "definition": "A story told aloud to a fixed audience inside another story.",
-      "inThisBook": "The dinner at Cheyne Walk supplies the audience, the interruptions and the closing question. It also lets Hodgson end a case without resolving it: a man telling a story after dinner is allowed to say he never found out."
+      "inThisBook": "Carnacki tells his story to four friends, who ask the questions that a reader would like to ask. Dodgson reports the whole evening, so that we hear one man’s voice inside another’s."
     },
     {
       "id": "refrain",
       "name": "The closing formula",
       "definition": "A phrase repeated at the same point in every story.",
-      "inThisBook": "Carnacki’s dismissal closes all six cases. Coming after a hand in the dark or a hoof in the passage, it works as the door of the barrier closing: the evening is sealed and everyone goes home."
+      "inThisBook": "Five of the stories end with ‘Out you go!’, and Dodgson calls it ‘the recognized formula’. After a hoof in a dark passage it is comforting to be sent home to bed."
     },
     {
       "id": "symbolic-objects",
       "name": "Equipment",
       "definition": "Instruments and devices whose working or failing moves the story on.",
-      "inThisBook": "Chalk, tape, wax, garlic, a camera, a tape measure and a battery. Whether a case ends well depends on whether the circle is complete and the tubes are lit, which gives the supernatural something to break."
+      "inThisBook": "Chalk, tape, wax, garlic, a camera, a tape measure and a battery are all described in detail, and in several of the stories the solution depends on one of them."
     },
     {
       "id": "unreliable-narrator",
       "name": "First-person retrospect",
       "definition": "An account with no corroboration beyond the teller.",
-      "inThisBook": "Carnacki’s photographs are described but not shown, and his friends never visit the houses. The frame makes the whole book one man’s word, and the fraud cases strengthen it: he is the sort who would say so if it were a trick."
+      "inThisBook": "We have only Carnacki’s word for what happened. He does bring back evidence from time to time, such as a photograph of a hoof, a lump of melted metal and a dagger, and hands it round for his friends to see."
     },
     {
       "id": "gothic",
       "name": "Haunted-house conventions",
       "definition": "The haunted-house tradition approached as a job of work.",
-      "inThisBook": "The manor, the castle and the chapel are all conventional, and everything Carnacki does in them is not. The contrast between inherited dread and a man with a tape measure is the collection’s whole comic and dramatic engine."
+      "inThisBook": "Hodgson uses the settings of the traditional ghost story, among them an old manor, an Irish castle and a private chapel, and sends into them a man with a tape measure and a camera."
     },
     {
       "id": "dialect",
       "name": "Invented sources",
       "definition": "Invented archaic orthography used for quoted authority.",
-      "inThisBook": "Theyre must noe lyght come from wythin the barryier. The spelling is fake and the effect is real: it makes the rules older than the man obeying them."
+      "inThisBook": "The Sigsand manuscript is written in a spelling that belongs to no real period, as in ‘Theyre must noe lyght come from wythin the barryier.’ It is meant to look old, and to sound like an authority."
     }
   ],
   "quotations": [
@@ -303,8 +303,8 @@
       "text": "In response to Carnacki’s usual card of invitation to have dinner and listen to a story, I arrived promptly at 427, Cheyne Walk",
       "reference": "No. 1, The Gateway of the Monster",
       "stage": "the-dinners",
-      "context": "The first sentence of the collection, and of five of the six stories.",
-      "analysis": "The important word is usual: before we have met anyone we know this has happened many times and will happen again. Hodgson establishes a routine so that the things inside it can be as irregular as he likes.",
+      "context": "The opening of the first story.",
+      "analysis": "‘Usual’ and ‘always’ tell us that we have come in the middle of something. Dodgson has been to many such dinners and expects to go to many more. A full postal address is given, as in Sherlock Holmes, whose stories Hodgson’s readers would certainly have known. The oddest words are ‘these happy little times’, when we remember that the guests come to hear about haunted houses.",
       "themes": [
         "performance"
       ],
@@ -326,8 +326,8 @@
       "text": "Out you go!",
       "reference": "Every story",
       "stage": "the-dinners",
-      "context": "Carnacki’s dismissal, which ends each case.",
-      "analysis": "Three words, genially delivered, immediately after something that ought to keep four grown men talking all night. The formula is a door closing on the subject, and by the third story the reader is waiting for it.",
+      "context": "Carnacki sends his friends home at the end of the evening. The words come in every story except ‘The Whistling Room’.",
+      "analysis": "Carnacki’s guests are used to being dismissed in this way, and nobody minds. Dodgson says that it is done ‘genially’ or ‘in friendly fashion’. The words put a stop to the discussion just when it has become interesting, for Carnacki has usually been asked something that he cannot answer. Then the four men walk home along the river in the dark, thinking about it.",
       "themes": [
         "performance"
       ],
@@ -349,8 +349,8 @@
       "text": "the Electric Pentacle, which is a most marvelous ‘Defense’",
       "reference": "No. 1, The Gateway of the Monster",
       "stage": "the-method",
-      "context": "Introducing his own improvement on the traditional protective circle.",
-      "analysis": "Hodgson’s single best invention, and the reason these stories still feel unlike anything else: a mediaeval figure of protection rewired with vacuum tubes. The quotation marks around Defense are Carnacki’s, and they are the mark of a man using a technical term from an old book.",
+      "context": "Carnacki explains to his friends how he came to combine an old magical figure with an electric current.",
+      "analysis": "Carnacki is an inventor, and is proud of what he has made. ‘Marvelous’ is a salesman’s word. He has put ‘Defense’ in quotation marks because it is the manuscript’s word and not his own. He goes on to say that it is a curious thing for a man of the twentieth century to believe in magic stars, and then explains how to connect the battery. Hodgson had been a photographer and knew about such equipment.",
       "themes": [
         "technology",
         "knowledge"
@@ -373,7 +373,7 @@
       "reference": "No. 2, The House Among the Laurels",
       "stage": "the-method",
       "context": "Quoted from the Sigsand MS. as he takes the men’s pipes away.",
-      "analysis": "Hodgson invents a fourteenth-century sentence and uses it as a safety regulation. The spelling makes it old, the context makes it operational, and the pipes being confiscated makes it real.",
+      "analysis": "The Sigsand manuscript speaks for the first time in this story as a sort of safety regulation. The spelling is Hodgson’s own invention, and nobody ever wrote ‘barryier’. Then Carnacki goes round and collects the pipes. The men are policemen and the owner of the house, and we can imagine what they thought. As it turns out there is no ghost in the house, and they might have smoked all night.",
       "themes": [
         "knowledge"
       ],
@@ -397,7 +397,7 @@
       "reference": "No. 2, The House Among the Laurels",
       "stage": "the-method",
       "context": "Setting the defences in the great hall.",
-      "analysis": "Carnacki mentions a tape measure in a haunted house without any irony. Carnacki’s method is in this clause: the occult is being handled by somebody who would rather be precise than impressive.",
+      "analysis": "Carnacki does not say why the circle should be thirty-three feet across rather than thirty. He gives the measurement as a builder would, and he says that he used a tape measure in the same tone in which he says that he drew magic signs. It is this matter-of-fact manner that makes him different from the mysterious experts of other ghost stories. Hodgson had taught gymnastics and had been a sailor, and he liked practical men.",
       "themes": [
         "evidence",
         "technology"
@@ -420,7 +420,7 @@
       "reference": "No. 2, The House Among the Laurels",
       "stage": "the-method",
       "context": "Warning the men who will spend the night inside the circle.",
-      "analysis": "He anticipates the reader’s scepticism and answers it in the tone of a foreman explaining a safety rule. Hodgson keeps making the characters take the ritual seriously as procedure, which is the only way the ritual can frighten anyone.",
+      "analysis": "‘Mumming’ is dressing up and play-acting. Carnacki knows very well what he looks like, a grown man drawing on the floor with chalk, and he speaks first in case anybody should laugh. He is quite right about the danger and quite wrong about its cause. Later in the story he hears the men who have been working the haunting laughing at his barrier, and says that he never felt such a fool in his life.",
       "themes": [
         "evidence",
         "knowledge"
@@ -442,8 +442,8 @@
       "text": "that feeling of spiritual sickness, as if some delicate, beautiful, inward grace had suffered, which is felt only upon the too near approach of the ab-human",
       "reference": "No. 1, The Gateway of the Monster",
       "stage": "the-real-cases",
-      "context": "In the pentacle, as the thing in the Grey Room comes close.",
-      "analysis": "The damage is moral more than physical, and Carnacki says it is worse than pain. This sentence separates Hodgson’s monsters from the ghosts of the period: what they threaten is something the narrator can only call grace.",
+      "context": "Carnacki has knocked over a jar of water in the pentacle, and the hand has leapt at him and been thrown back.",
+      "analysis": "Carnacki usually describes his fear by its effect on the body. Here he tries to say something different, and has to feel for it: ‘as if some delicate, beautiful, inward grace had suffered’. ‘Grace’ is a word from religion. The hand has not touched him, but he feels that some part of him has been damaged which has nothing to do with his body. He does not enlarge upon it, and goes on to tell us about the jars of water.",
       "themes": [
         "fear",
         "faith"
@@ -467,7 +467,7 @@
       "reference": "No. 4, The Horse of the Invisible",
       "stage": "the-real-cases",
       "context": "Just after the rational explanation has begun to look convincing.",
-      "analysis": "Hodgson’s timing is exact: the noise arrives in the sentence immediately after Carnacki has started listing commonplace possibilities. The detective story is allowed to nearly succeed before the ghost story takes it back.",
+      "analysis": "Carnacki has been explaining to a young couple that sounds carry a long way at night, and that when one is nervous a rustle of paper may sound like a kiss. He says himself that he was ‘preaching’. Then comes the hoof. ‘The billiard room we had just left’ means that it is close behind them, in a room that they know to be empty. Hodgson is being funny as well as frightening, and Carnacki’s next remark is that this ‘killed my pig’.",
       "themes": [
         "evidence",
         "fear"
@@ -490,7 +490,7 @@
       "reference": "No. 4, The Horse of the Invisible",
       "stage": "the-real-cases",
       "context": "Two men flattened against opposite walls of a passage.",
-      "analysis": "The noise is invented and repeated, and no creature is ever attached to it. The onomatopoeia is faintly ridiculous on the page and works completely in the ear, which is the risk Hodgson takes throughout and usually wins.",
+      "analysis": "It is difficult to spell a noise. Hodgson had tried it already with the whistling room, and here he gives the horse two separate sounds, ‘clungk’ and ‘clunck’, so that we shall hear the four beats of its walk. Looked at coldly on the page it is rather absurd. But the two men are standing against opposite walls to let it go by, and there is nothing to be seen, and Carnacki notices that it is going slowly.",
       "themes": [
         "fear"
       ],
@@ -511,8 +511,8 @@
       "text": "the shape of a single enormous hoof",
       "reference": "No. 4, The Horse of the Invisible",
       "stage": "the-real-cases",
-      "context": "In a photograph taken during the haunting, examined afterwards.",
-      "analysis": "The evidence is photographic, which for 1910 is the most modern proof available, and it still shows only a shape half-formed out of shadow. Carnacki studies it for a long time without understanding it better, and says so.",
+      "context": "Before dinner Dodgson looks through some photographs that Carnacki has given him.",
+      "analysis": "Dodgson describes the photograph before we know anything about the case. A girl is looking up as if she had heard something, and the hoof is above her head. He is puzzled, and hands it back without asking. When Carnacki comes to explain it at the end of the story he says that it may have been faked, and that he cannot tell. Photographs of ghosts were often produced in this period, and often exposed.",
       "themes": [
         "evidence"
       ],
@@ -531,10 +531,10 @@
     {
       "id": "protective-force",
       "text": "there is some inscrutable Protective Force constantly intervening between the human soul",
-      "reference": "No. 4, The Horse of the Invisible",
+      "reference": "No. 3, The Whistling Room",
       "stage": "the-real-cases",
-      "context": "Answering Arkright’s question about what governs the Unknown Last Line.",
-      "analysis": "The nearest thing to consolation in Hodgson, and it comes as jargon at the end of a story. Inscrutable is the operative word: something is on our side and nobody knows what it is.",
+      "context": "Carnacki answers Arkright’s question about the voice that saved him.",
+      "analysis": "Arkright has asked a plain question, and the answer is not very clear. Carnacki seems to mean that we are watched over, and that when something evil comes too near to a human soul it is prevented. ‘It is being proved, time after time’ makes this sound like the result of an experiment. ‘Inscrutable’ means that it cannot be understood. It protects the soul, he adds, and not the body.",
       "themes": [
         "faith",
         "knowledge"
@@ -546,7 +546,7 @@
         "carnacki",
         "arkright"
       ],
-      "source": "1910 text, story 4",
+      "source": "1910 text, story 3",
       "cloze": [
         "Protective",
         "soul"
@@ -555,10 +555,10 @@
     {
       "id": "outer-monstrosities",
       "text": "the Outer Monstrosities",
-      "reference": "No. 4, The Horse of the Invisible",
+      "reference": "No. 3, The Whistling Room",
       "stage": "the-method",
-      "context": "In the same explanation, naming what the protective force stands between us and.",
-      "analysis": "Capitalised, plural, and never described. Hodgson’s habit of naming forces he will not show gave later writers a whole vocabulary, and the restraint is why the phrase still carries weight.",
+      "context": "From the same answer, at the end of the story.",
+      "analysis": "Hodgson says no more than this. The name tells us that they are outside, that they are monstrous and that there is more than one of them, and the capital letters suggest that they are well known to people who study such things. H. P. Lovecraft, who admired Hodgson’s novels, made great use of the same device. In The House on the Borderland and The Night Land Hodgson had imagined such beings at much greater length.",
       "themes": [
         "knowledge",
         "fear"
@@ -570,7 +570,7 @@
         "outer-monstrosities",
         "carnacki"
       ],
-      "source": "1910 text, story 4",
+      "source": "1910 text, story 3",
       "cloze": [
         "Outer",
         "Monstrosities"
@@ -579,10 +579,10 @@
     {
       "id": "unknown-last-line",
       "text": "the Unknown Last Line of the Saaamaaa Ritual",
-      "reference": "No. 4, The Horse of the Invisible",
+      "reference": "No. 3, The Whistling Room",
       "stage": "the-method",
-      "context": "Arkright’s question after dinner.",
-      "analysis": "It is a named thing defined as unknown, in a ritual with numbered signs and a missing eighth place. The apparatus is elaborate enough to sound like scholarship and vague enough that nothing can be checked, which is the balance the stories need.",
+      "context": "Arkright’s question at the end of the evening.",
+      "analysis": "The line is ‘unknown’, and yet it has a name and Arkright has heard of it. Carnacki did not say it himself. It was whispered in the room when he was about to be killed, and he does not know by whom. Hodgson has fun with the names, and it is not at all clear how ‘Saaamaaa’ is to be pronounced. Carnacki recommends a book on the subject, and one can only be glad that it does not exist.",
       "themes": [
         "knowledge"
       ],
@@ -593,7 +593,7 @@
         "arkright",
         "carnacki"
       ],
-      "source": "1910 text, story 4",
+      "source": "1910 text, story 3",
       "cloze": [
         "Unknown",
         "Ritual"
@@ -667,7 +667,7 @@
       "name": "County Galway",
       "lat": 53.2707,
       "lon": -9.0568,
-      "note": "Iastrae Castle, twenty miles north-east of Galway, in ‘The Whistling Room’; ‘The House Among the Laurels’ is also set in the west of Ireland."
+      "note": "Iastrae Castle, in ‘The Whistling Room’, is about twenty miles north-east of Galway. ‘The House Among the Laurels’ is also set in the west of Ireland."
     },
     {
       "name": "Kent",

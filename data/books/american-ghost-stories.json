@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "Ten complete stories, 1878 to 1925, with six parts of essays on the magazines, publishers and editors that carried them",
   "openingLine": "Henry had words with Edward in the study the night before Edward died,",
-  "summary": "Ten American ghost stories from the half-century when the magazines ran on them. Crawford puts something cold and wet in the upper berth of a transatlantic liner; Bierce introduces his haunted house in the voice of the local paper; Glasgow’s nurse and Freeman’s three sisters see what the men of the house would rather they didn’t; and Olivia Howard Dunbar tells her story from the other side, as a dead wife watching her husband and her sister fall in love. Seven of the ten writers are women, and the edition’s essays follow how the stories were bought, edited and kept in print.",
+  "summary": "Ten American ghost stories, first published between 1878 and 1925, nearly all of them in magazines. Crawford puts something cold and wet in the upper berth of a transatlantic liner; Bierce introduces his haunted house in the voice of the local paper; Glasgow’s nurse sees a child who is supposed to be dead; Freeman’s three sisters watch a shadow on the study wall; and Olivia Howard Dunbar tells her story from the other side, as a dead wife watching her husband and her sister fall in love. Seven of the ten writers are women, and the edition’s essays follow how the stories were bought, edited and kept in print.",
   "referenceStyle": "story title, with the copy-text named at the head of each story",
   "sourceText": {
     "label": "Project Gutenberg text of Famous Modern Ghost Stories, ed. Dorothy Scarborough (eBook 15143)",
@@ -90,7 +90,7 @@
       "id": "the-other-side",
       "label": "Dunbar and Wharton",
       "title": "The dead who stay",
-      "summary": "The collection closes with its two strangest stories. Dunbar’s Shell of Sense is narrated by Frances, a dead wife who stays in her house, watches her husband and her sister fall in love, keeps them apart, and finally brings them together. In Wharton’s ‘Bewitched’, the latest story here, three neighbours are summoned through the snow by a farmer’s wife who says her husband is meeting a dead girl at a shack on Lamer’s pond.",
+      "summary": "‘The Shell of Sense’ is narrated by Frances, a dead wife who stays in her house, watches her husband and her sister fall in love, keeps them apart, and finally brings them together. In Wharton’s ‘Bewitched’, the latest story here, three neighbours are summoned through the snow by a farmer’s wife who says her husband is meeting a dead girl at a shack on Lamer’s pond.",
       "scenes": [
         {
           "ref": "The Shell of Sense (1908)",
@@ -136,7 +136,7 @@
       "id": "theresa",
       "name": "Theresa",
       "role": "Her sister, living on in the house",
-      "summary": "She answers the condolence letters at her dead sister’s desk and has never minded disorder. She loves Allan, gives him up for her sister’s sake and prepares to leave the house; the story’s ending depends on her being decent.",
+      "summary": "She answers the condolence letters at her dead sister’s desk and has never minded disorder. She loves Allan, gives him up for her sister’s sake and prepares to leave the house. She changes her mind only when Allan tells her of the message.",
       "clue": "Wakes when the clock strikes one, certain her sister’s kiss is on her cheek.",
       "firstAppearance": "The Shell of Sense",
       "relationships": [
@@ -254,20 +254,20 @@
     {
       "id": "evidence",
       "name": "Proof",
-      "summary": "Bierce begins with testimony and ends with a footprint; Freeman’s Henry tests the shadow by moving every piece of furniture; Dunbar’s husband believes a message he cannot explain. Again and again the writers ask what a ghost story would need to convince anybody.",
-      "development": "The early stories rely on witnesses and objects; by Dunbar and Wharton belief is private, and the proof is what people do after it."
+      "summary": "Bierce begins with testimony and ends with a footprint; Freeman’s Henry tests the shadow by moving every piece of furniture; Dunbar’s husband believes a message he cannot explain. In each story somebody wants evidence, and in each the evidence is of a different kind.",
+      "development": "The early stories rely on witnesses and objects; in Dunbar’s two people compare what happened to each of them when the clock struck one, and find that it agrees."
     },
     {
       "id": "gender",
       "name": "Women writers",
-      "summary": "Seven of the ten writers are women, and several of their stories turn on women noticing what the men of the house deny: Glasgow’s nurse, Freeman’s sisters, Mrs Rutledge in ‘Bewitched’.",
+      "summary": "Seven of the ten writers are women, and in several of their stories a woman sees something that the men of the house deny: Glasgow’s nurse, Freeman’s sisters, Mrs Rutledge in ‘Bewitched’.",
       "development": "Crawford’s story is told among men after dinner; the later ones centre on a nurse, a young bride, three sisters and a dead wife."
     },
     {
       "id": "home",
       "name": "Haunted houses",
-      "summary": "Nearly every story is about a building: a state-room, a study, a room that may be a closet, a house that is not there, houses moved through the streets. The ghosts belong to places more than to people.",
-      "development": "The houses go from fixed and notorious in Bierce to unreliable in Wynne, Peattie and Dawson, until Dunbar’s narrator is the house’s memory of itself."
+      "summary": "Nearly every story is about a building: a state-room, a study, a room that may be a closet, a house that is not there, houses moved through the streets. In several of them it is the house itself, or a room in it, that comes and goes.",
+      "development": "The houses go from fixed and notorious in Bierce to unreliable in Wynne, Peattie and Dawson. Dunbar’s narrator has no quarrel with the house, only with the changes that have been made in it."
     },
     {
       "id": "guilt",
@@ -278,13 +278,13 @@
     {
       "id": "memory",
       "name": "What the dead leave behind",
-      "summary": "Dunbar’s narrator sees the unfilled gaps in her bookshelves and the disorder in her work-basket. The collection is unusually interested in the ordinary things a death leaves behind and who keeps them.",
-      "development": "Grief begins as possession (this is my room) and ends, in ‘The Shell of Sense’, as release."
+      "summary": "Dunbar’s narrator sees the unfilled gaps in her bookshelves and the disorder in her work-basket. In Glasgow’s story the nurse finds a child’s skipping-rope on the stairs.",
+      "development": "At the beginning of ‘The Shell of Sense’ Frances is hurt that anything has been moved. At the end she has no wish to stay."
     },
     {
       "id": "narration",
       "name": "Who tells the story",
-      "summary": "A clubman’s after-dinner yarn, a newspaper’s certainty, a nurse ready to swear on her deathbed, a dead woman’s first person. The form of the telling changes the ghost each time.",
+      "summary": "A clubman’s after-dinner yarn, a newspaper’s certainty, a nurse ready to swear on her deathbed, a dead woman’s first person. Each of these tellers wants to be believed, and each has a different reason for it.",
       "development": "Dunbar’s story is told by the ghost herself, and in it the ghost does the kindest thing in the book."
     }
   ],
@@ -293,25 +293,25 @@
       "id": "deadpan",
       "name": "Journalistic style",
       "definition": "Reporting the supernatural in the flat register of a local news item.",
-      "inThisBook": "Bierce opens by calling the haunting well known and dismissing doubters as cranks. The mock-official tone makes the house’s reputation a fact before anything has happened in it."
+      "inThisBook": "Bierce opens by calling the haunting well known and dismissing doubters as cranks. The tone is that of a paper that prints whatever its readers are saying."
     },
     {
       "id": "unreliable-narrator",
       "name": "Ghost narrator",
       "definition": "Giving the story to a teller whose position no reader can check.",
-      "inThisBook": "Dunbar’s narrator is dead, jealous and certain of her rights to the house. The story works because she gradually becomes less reliable to herself and more generous to everyone else."
+      "inThisBook": "Dunbar’s narrator is dead, jealous and certain of her rights to the house. She is not always just to her sister, and we have to allow for it, since nobody else can tell us what she sees."
     },
     {
       "id": "symbolic-objects",
       "name": "Domestic detail",
-      "definition": "A household object that carries the story’s meaning.",
-      "inThisBook": "A work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust, a skipping-rope on the stairs. The evidence is usually something a housekeeper would notice first."
+      "definition": "A household object used as evidence, or to show what a character feels.",
+      "inThisBook": "A work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust and a skipping-rope on the stairs. In several of the stories it is something of this kind, which a housekeeper would notice first, that shows somebody has been there."
     },
     {
       "id": "ellipsis",
       "name": "Endings",
       "definition": "Holding back the decisive fact until the very end.",
-      "inThisBook": "Bierce’s final line names the dead woman by her missing toe, and everything before it rearranges. Freeman ends on a telegram and never says what Henry did."
+      "inThisBook": "Bierce’s final line names the dead woman by her missing toe, and we then see why the porch conversation about toes was included. Freeman ends with two shadows on the wall and a telegram to say that Henry is dead. She never says what he did."
     },
     {
       "id": "frame-narrative",
@@ -323,7 +323,7 @@
       "id": "gothic",
       "name": "American interiors",
       "definition": "The old haunted-house form set in newer, plainer rooms.",
-      "inThisBook": "Studies, sickrooms, farmhouse closets, a steamship state-room, a shack on the plains. The haunted house has moved into ordinary American rooms."
+      "inThisBook": "Studies, sickrooms, farmhouse closets, a steamship state-room, a shack on the plains. Few of these buildings are old, and hardly any are grand."
     }
   ],
   "quotations": [
@@ -333,7 +333,7 @@
       "reference": "The Shadows on the Wall",
       "stage": "watching-indoors",
       "context": "The first line of Freeman’s story. Edward lies dead in the house.",
-      "analysis": "Freeman opens a murder story in the grammar of a family complaint. Had words is exactly what a sister would say, and it puts the crime, if there is one, inside the ordinary vocabulary of a household quarrel.",
+      "analysis": "‘Had words’ is a family’s way of describing a quarrel without saying what it was about. Caroline is accusing her brother, or very nearly, and she does it so quietly that she could deny it. Freeman begins with the suspicion and lets us learn afterwards who these people are.",
       "themes": [
         "guilt",
         "home"
@@ -357,7 +357,7 @@
       "reference": "The Shadows on the Wall",
       "stage": "watching-indoors",
       "context": "Describing Emma, the married sister and the family beauty, in her rocking-chair.",
-      "analysis": "The dash drops the corpse into the middle of a sentence about composure. Freeman’s comedy of manners is the ghost story: the body in the house is a parenthesis to the sisters’ self-possession.",
+      "analysis": "The news that there is a dead man in the house comes between two dashes, as if it were a matter of secondary importance. ‘Outward’ is the word to remember. Emma has been a beauty and takes care to look calm, but before long she is as frightened as her sisters.",
       "themes": [
         "home",
         "narration"
@@ -380,7 +380,7 @@
       "reference": "The Shadows on the Wall",
       "stage": "watching-indoors",
       "context": "Emma notices the shadow while sewing in the study; her sisters have seen it every night since Edward died.",
-      "analysis": "It enters the story as something to remark on, and Caroline will not turn round to look. Freeman lets the reader work out that the shadow is old news to everyone in the room but Emma.",
+      "analysis": "Emma is only puzzled. But Rebecca has hidden her face, and Caroline says that she is in a hurry to finish her letter, so that we can tell from their behaviour that they have seen it before and have been hoping that she would not notice. The word ‘strange’ seems very mild when we learn that it has come back every night since their brother died.",
       "themes": [
         "evidence",
         "home"
@@ -403,7 +403,7 @@
       "reference": "The Shadows on the Wall",
       "stage": "watching-indoors",
       "context": "Henry, a doctor, moves the study furniture to change the shadow.",
-      "analysis": "A shadow that ignores the light is a contradiction stated as an observation. Henry has tested it like a scientist and the test has failed; from here his reasonableness starts to look like fear.",
+      "analysis": "If the shadow were cast by something in the room it would change when the furniture was moved, and Henry, as a doctor, knows that he is making an experiment. He does it with ‘fierce jerks’. ‘It must be something in the room!’ he says when it has failed, and his voice gives him away.",
       "themes": [
         "evidence"
       ],
@@ -427,7 +427,7 @@
       "reference": "The Middle Toe of the Right Foot",
       "stage": "travellers",
       "context": "The first sentence of Bierce’s story.",
-      "analysis": "Well known is the phrase of a man who has not checked. Bierce starts in the voice of local consensus so that the story’s end can show what the consensus missed.",
+      "analysis": "‘It is well known’ is what people write when they have not troubled to find out. Bierce, who was a journalist, is imitating a country newspaper, and he leaves us to decide how much of it he believes. The odd thing is that the newspaper turns out to be right.",
       "themes": [
         "evidence",
         "narration"
@@ -448,7 +448,7 @@
       "reference": "The Middle Toe of the Right Foot",
       "stage": "travellers",
       "context": "Continuing the case for the haunting.",
-      "analysis": "Bierce mocks the sceptics and the local paper in one sentence, and the joke is aimed at everybody. The story takes neither side.",
+      "analysis": "Bierce mocks the sceptics and the local paper in one sentence, since the Marshall Advance has not yet learned the word ‘crank’. ‘Intellectual demesne’ is far too grand for a small-town weekly. The word was fairly new in this sense when Bierce was writing.",
       "themes": [
         "evidence"
       ],
@@ -468,7 +468,7 @@
       "reference": "The Middle Toe of the Right Foot",
       "stage": "travellers",
       "context": "Setting out the case like a lawyer.",
-      "analysis": "The house is called as a witness. The legal parody is funny, and it also tells you exactly how the story will be solved: by what the house kept, whatever anyone saw.",
+      "analysis": "The language is that of a barrister opening a case, and the house is to be called as a witness. In the end it does give evidence. Nobody living has seen what happened to Manton, but there are footprints in the dust on the floor.",
       "themes": [
         "evidence",
         "home"
@@ -490,7 +490,7 @@
       "reference": "The Middle Toe of the Right Foot",
       "stage": "travellers",
       "context": "The last line, spoken by Gertrude’s brother over the bare footprints in the dust.",
-      "analysis": "The detail was planted on the hotel porch, where King admits he once threw over a girl who had lost a toe. It returns as identification. Bierce’s method in one line: the supernatural is proved by a physical oddity, and the reader supplies the rest.",
+      "analysis": "The detail was planted on the hotel porch, where King admits he once threw over a girl who had lost a toe. It returns as identification. Bierce adds one more sentence, to say that Gertrude was the late Mrs Manton and Brewer’s sister, and stops. We are left to work out for ourselves who came into the room, and that she brought her children with her.",
       "themes": [
         "guilt",
         "evidence"
@@ -513,7 +513,7 @@
       "reference": "The Shell of Sense",
       "stage": "the-other-side",
       "context": "The first sentence of Dunbar’s story, spoken by the dead narrator.",
-      "analysis": "Intolerably is the word that tells you who is speaking: only someone who has left could find sameness unbearable. The ghost’s first feeling is a housekeeper’s discomfort at a room that has carried on without her.",
+      "analysis": "We do not know yet that the speaker is dead, and ‘intolerably’ is the first hint that something is wrong, since most people are glad to find a room as they left it. A few lines later she notices that some things have been changed, and that hurts her too.",
       "themes": [
         "memory",
         "home"
@@ -536,7 +536,7 @@
       "reference": "The Shell of Sense",
       "stage": "the-other-side",
       "context": "Noticing what has not changed.",
-      "analysis": "The dead notice absences. Dunbar gives her ghost an exact, bookish observation: the gaps are hers, and nobody has closed them. Grief is described from the side of the person grieved for.",
+      "analysis": "She remembers which books she took down. We are used to ghost stories in which the living are startled by the dead, and here it is the ghost who is startled, by finding that her own small untidiness has outlasted her.",
       "themes": [
         "memory"
       ],
@@ -558,7 +558,7 @@
       "reference": "The Shell of Sense",
       "stage": "the-other-side",
       "context": "One of the first signs that her sister has taken her place.",
-      "analysis": "The jealousy of the whole story arrives through a sewing basket. Dunbar makes the smallest domestic change carry the largest loss, and lets the narrator be embarrassed by her own feeling.",
+      "analysis": "‘Preposterous’ is a sensible woman’s word. Frances can see that she is being unreasonable, and is hurt all the same. She has died, and has borne it, but she cannot bear it that Theresa has been at her sewing things.",
       "themes": [
         "memory",
         "home",
@@ -584,7 +584,7 @@
       "reference": "The Shell of Sense",
       "stage": "the-other-side",
       "context": "The first words of the final section, after she has brought her husband and her sister together.",
-      "analysis": "Three words, after pages of possessive watching. The living do not lay this ghost to rest. It gets out by letting them go, which reverses the usual direction of the form.",
+      "analysis": "In most ghost stories the living have to do something before the ghost can rest. Frances does it for herself, by giving her husband to her sister. The sentence is as short as it could be, after a story in which she has explained her feelings at some length.",
       "themes": [
         "memory",
         "narration"
@@ -607,7 +607,7 @@
       "reference": "The Shell of Sense",
       "stage": "the-other-side",
       "context": "The last sentences of the story.",
-      "analysis": "The title phrase comes back. Halfway through, Frances used it in a line of verse for the living, pitying them; now it names the happiness she is leaving them to. Dunbar gives her ghost the last word and a larger joy than anyone left in the room.",
+      "analysis": "This is the only place in the story where the title phrase is used. The ‘shell of sense’ is the body, in which the living are shut up. Frances is glad for them, though she cannot help adding that her own joy is of a higher kind, and perhaps there is a little of the old jealousy left in that.",
       "themes": [
         "memory",
         "narration"

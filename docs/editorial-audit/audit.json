@@ -1,4 +1,42 @@
 {
+ "a-connecticut-yankee-in-king-arthurs-court": {
+  "changes": "Targeted edits to the record. Book page read and left as it was.",
+  "issues": [
+   "Arthur was said to carry a dying woman upstairs; he carries a dying girl of fifteen down from the loft to her mother.",
+   "The King was said to be sold because he could not stop walking like a monarch; he and Hank are sold because they cannot prove that they are freemen.",
+   "'a man is a man, at bottom' was described as five words; it is seven."
+  ],
+  "pages": [
+   "data/books/a-connecticut-yankee-in-king-arthurs-court.json",
+   "books/a-connecticut-yankee-in-king-arthurs-court"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 86"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "From general knowledge, not checked against a printed source: Twain's patents, that no real eclipse matches the date, Roosevelt and the phrase 'New Deal', Beard's use of living faces."
+  ]
+ },
+ "a-dolls-house": {
+  "changes": "Targeted edits to the record. Book page read and left as it was.",
+  "issues": [
+   "A note counted 'my house' among the possessives in a line that does not contain it.",
+   "The secret was said to have been kept for eight years; that is the length of the marriage, and the loan came later.",
+   "Claim that three words caused the play to be banned removed; no evidence found."
+  ],
+  "pages": [
+   "data/books/a-dolls-house.json",
+   "books/a-dolls-house"
+  ],
+  "sources": [
+   "Standard Ebooks text (translated by R. Farquharson Sharp)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The German actress's refusal of the ending, the sense of 'dukkehjem' and the Ibsens' move outside Skien are from general knowledge."
+  ]
+ },
  "a-yorkshire-tragedy": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -17,6 +55,117 @@
    "Calverley's death by pressing is given from general reference knowledge."
   ]
  },
+ "adventures-of-huckleberry-finn": {
+  "changes": "Record, book page and close reading rewritten where aphoristic or abstract.",
+  "issues": [
+   "'the only general statement Huck makes in the whole novel' is untrue and was removed.",
+   "Colonel Sherburn was said to kill Boggs in front of a child; his daughter arrives just afterwards.",
+   "Jim was said to be able to walk out of an unlocked door; he is chained to a bed-leg in a padlocked hut.",
+   "The apology was called the hardest thing Huck ever did, which he does not say."
+  ],
+  "pages": [
+   "data/books/adventures-of-huckleberry-finn.json",
+   "books/adventures-of-huckleberry-finn",
+   "passage-room/huckleberry-finn-apology"
+  ],
+  "sources": [
+   "Text of the novel (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Twain's remark about 'a sound heart and a deformed conscience', and the discovery of the first half of the manuscript in 1990, are from general knowledge."
+  ]
+ },
+ "adventures-of-sherlock-holmes": {
+  "changes": "Record, book page and close reading rewritten where aphoristic or abstract.",
+  "issues": [
+   "The 'three pipe problem' was placed at the concert; it is said at Baker Street before it.",
+   "'It is my business to know what other people don't know' was said to be spoken to the poultry salesman; it is spoken to James Ryder.",
+   "Helen Stoner was said to arrive before seven; the clock shows a quarter past.",
+   "Violet Hunter was said to use a hand-mirror; hers was broken and she used a piece of it.",
+   "Jabez Wilson was called ruined; he is not.",
+   "'Two wills and an annuity' as motives for murder is true of only one case.",
+   "The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen."
+  ],
+  "pages": [
+   "data/books/adventures-of-sherlock-holmes.json",
+   "books/adventures-of-sherlock-holmes",
+   "passage-room/sherlock-holmes-scandal"
+  ],
+  "sources": [
+   "Text of the stories (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Paget's brother as the model for Holmes, Doyle's mother and 'The Copper Beeches', and the twenty thousand cancelled subscriptions are traditional statements not traced to a source."
+  ]
+ },
+ "alices-adventures-in-wonderland": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "Summary said that Alice is sentenced before she is tried; it is the Knave of Hearts who is on trial, and the Queen then orders Alice's head off.",
+   "'Height changes eleven times' removed; the count could not be supported.",
+   "Alice's test of who she is was said to fail on all three girls and to cause the pool of tears; she rules out Ada by her hair, and the tears were shed earlier, when she was nine feet high.",
+   "'Head gardeners' corrected to three gardeners.",
+   "The Cat's advice and the King's advice were each called the only sound advice in the book.",
+   "The published book was said to more than double the manuscript; it is not quite twice as long.",
+   "Disney's film was said to have fixed the image 'for a century'; it was released in 1951."
+  ],
+  "pages": [
+   "data/books/alices-adventures-in-wonderland.json",
+   "books/alices-adventures-in-wonderland",
+   "passage-room/alice-in-wonderland-who-are-you"
+  ],
+  "sources": [
+   "Text of the book (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Carroll's 1896 answer to the riddle, the forty-two illustrations and the history of mock turtle soup are from general knowledge."
+  ]
+ },
+ "american-ghost-stories": {
+  "changes": "Targeted edits to the record. Book page read and left as it was.",
+  "issues": [
+   "A note claimed that 'shell of sense' occurs earlier in the story as a line of verse; it occurs once."
+  ],
+  "pages": [
+   "data/books/american-ghost-stories.json",
+   "books/american-ghost-stories"
+  ],
+  "sources": [
+   "Dorothy Scarborough's anthology, Project Gutenberg eBook 15143"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Plot details of the stories by Glasgow, Wharton, Crawford, White, Peattie, Dawson and Wynne were not checked against their texts."
+  ]
+ },
+ "anne-of-green-gables": {
+  "changes": "Record, page copy in the generator data and close reading rewritten.",
+  "issues": [
+   "Five quotations had the wrong setting: one placed after Matthew's funeral belongs to the night after his death; one placed on Anne's return from Queen's comes before she leaves; one placed after the hotel concert follows the Exhibition visit; 'algebra' should be geometry; Marilla uses a phrase back once, not twice.",
+   "The cordial was said to be mistaken for raspberry cordial; Anne serves Diana currant wine.",
+   "The close reading said that the community adopts Anne's names, and that she came from orphanages; Marilla keeps 'Barry's pond', and Anne had been in one asylum for four months.",
+   "The source note said that the Standard Ebooks text has American spelling; it has British spelling."
+  ],
+  "pages": [
+   "data/books/anne-of-green-gables.json",
+   "books/anne-of-green-gables",
+   "passage-room/anne-of-green-gables-naming"
+  ],
+  "sources": [
+   "Standard Ebooks text",
+   "Project Gutenberg eBook 45",
+   "https://annemanuscript.ca/",
+   "https://en.wikipedia.org/wiki/Anne_of_Green_Gables"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Contract date of 22 April 1907, the reset edition of 1925, and the original of the Lake of Shining Waters are not traced to a primary source.",
+   "Quotations on the site follow Standard Ebooks (British spelling) while the Astor edition keeps the American spelling of 1908. This is for the publisher to decide."
+  ]
+ },
  "arden-of-faversham": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -32,6 +181,62 @@
    "Project Gutenberg text of the play (ebook 43440)"
   ],
   "status": "reviewed",
+  "uncertain": []
+ },
+ "call-of-the-wild": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "The quarrel about the tent was set at Dawson; it takes place at Skagway.",
+   "A quotation about Buck as a killer was placed during the moose hunt; it follows the killing of a bear and comes before the hunt.",
+   "Buck was said to win the fight with Spitz by the same feint twice before breaking his legs; he feints once and breaks one foreleg after another.",
+   "Buck was said to break the law of club and fang; the text says that he killed 'in the face of' it."
+  ],
+  "pages": [
+   "data/books/call-of-the-wild.json",
+   "books/call-of-the-wild",
+   "passage-room/call-of-the-wild-ecstasy"
+  ],
+  "sources": [
+   "Text of the novel (Project Gutenberg)",
+   "https://en.wikipedia.org/wiki/The_Call_of_the_Wild"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Roosevelt's part in the 'nature fakers' dispute and London's 1908 essay are from general knowledge."
+  ]
+ },
+ "carmilla": {
+  "changes": "Targeted edits to the record; two paragraphs of page copy revised.",
+  "issues": [],
+  "pages": [
+   "data/books/carmilla.json",
+   "books/carmilla"
+  ],
+  "sources": [
+   "In a Glass Darkly, volume 3, Project Gutenberg eBook 37174"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "carnacki-the-ghost-finder": {
+  "changes": "Record rewritten. Book page read and left as it was.",
+  "issues": [
+   "Three quotations (the Protective Force, the Outer Monstrosities, the Unknown Last Line) were assigned to 'The Horse of the Invisible'; they are in 'The Whistling Room'.",
+   "The attack in the chapel was explained as 'machinery and a butler'; the butler is the victim, and Sir Alfred Jarnock set the trap.",
+   "The setting named a Galway billiard room and a Sussex chapel; the billiard room is in East Lancashire and the chapel in Kent.",
+   "The closing words were said to end all six stories; 'The Whistling Room' ends without them. The first sentence was said to open five of the six; it opens one.",
+   "'The House Among the Laurels' was said to keep an inhuman explanation beside the human one; Carnacki finds only a gang.",
+   "The length was given as about 70,000 words; the text has about 54,000.",
+   "Carnacki was said to puzzle over the photograph of the hoof; the narrator does. A missing 'eighth place' in the ritual and 'five hills' in the manuscript are not in the text."
+  ],
+  "pages": [
+   "data/books/carnacki-the-ghost-finder.json",
+   "books/carnacki-the-ghost-finder"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 10832"
+  ],
+  "status": "reviewed and corrected",
   "uncertain": []
  },
  "cricket-on-the-hearth": {
@@ -68,6 +273,51 @@
   "status": "reviewed",
   "uncertain": [
    "Proverb history for 'discretion is the better part of valour': a comparable sentence is recorded in Caxton (1477) by proverb dictionaries, so the note says only that the modern saying comes from this line."
+  ]
+ },
+ "dorian-gray": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "Lord Henry was said to have just called the soul a fashionable myth; he has been describing a street preacher.",
+   "Lord Henry was said to ask when Dorian would be paying for Sibyl; he asks what his actual relations with her are.",
+   "'Sibyl Vane is sacred' was said to contain the only exclamation marks that Dorian earns in the book.",
+   "The Importance of Being Earnest was said to open three months before the first trial; it was less than two.",
+   "The timeline said that Wilde declined to confirm the source of the yellow book, while the page said that he had named one. His letter says that it was partly suggested by A rebours."
+  ],
+  "pages": [
+   "data/books/dorian-gray.json",
+   "books/dorian-gray",
+   "passage-room/dorian-gray-preface"
+  ],
+  "sources": [
+   "Text of the 1891 edition (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Carson's cross-examination, Wilde's letters to the newspapers and to an undergraduate, and Stoddart's cuts are given from general knowledge of the published record."
+  ]
+ },
+ "dracula": {
+  "changes": "Record, book page and close reading rewritten.",
+  "issues": [
+   "The words about the snow and Mina's forehead were attributed to Van Helsing; Quincey Morris says them as he dies.",
+   "'The last I saw of Count Dracula' was said to describe the Count leaving the castle; it is the evening before.",
+   "The captain's last words were said to be in the log lashed to the wheel; they are in a paper in a bottle in his pocket.",
+   "'I doubt; I fear; I think strange things' was said to have clauses that grow shorter; they grow longer.",
+   "The welcome at the door was explained by the rule that a vampire must be invited; that rule applies to the vampire entering a house.",
+   "Harker was called a solicitor's clerk; he has qualified."
+  ],
+  "pages": [
+   "data/books/dracula.json",
+   "books/dracula",
+   "passage-room/dracula-children-of-the-night"
+  ],
+  "sources": [
+   "Text of the novel (Standard Ebooks)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Details of the Rosenbach notes, the first edition's binding and price, the stage versions and the films are from general knowledge and were checked for plausibility only."
   ]
  },
  "edward-iii": {
@@ -319,6 +569,16 @@
    "Contents of each edition were not checked against the printed books, which are not in the repository."
   ]
  },
+ "section-headings-and-notes": {
+  "changes": "154 section headings and introductory lines on about thirty book pages rewritten as plain headings.",
+  "issues": [],
+  "pages": [
+   "scripts/edition-section-overrides.json"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "sense-and-sensibility": {
   "changes": "Record rewritten; page and close reading rewritten.",
   "issues": [
@@ -354,6 +614,22 @@
   "sources": [],
   "status": "reviewed",
   "uncertain": []
+ },
+ "sign-of-four": {
+  "changes": "Record, book page and close reading rewritten; the existing correct statement about the Andamanese (not cannibals, no blowpipes) kept.",
+  "issues": [],
+  "pages": [
+   "data/books/sign-of-four.json",
+   "books/sign-of-four",
+   "passage-room/sign-of-four-seven-per-cent"
+  ],
+  "sources": [
+   "Project Gutenberg eBook 2097"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Doyle's phrase 'a golden evening', Meyer's novel of 1974 and Freud's papers on cocaine are from general knowledge."
+  ]
  },
  "sir-thomas-more": {
   "changes": "All copy rewritten in the source data.",

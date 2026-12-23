@@ -345,9 +345,9 @@ const books = [
     ],
     facts: [
       { label: '1908', text: 'Anne of Green Gables was first published in this year.' },
-      { label: 'Eleven years old', text: 'Anne arrives at Green Gables after being sent to the Cuthberts by mistake.' },
-      { label: 'First-edition text', text: 'American spelling, contractions, dialect and punctuation are retained.' },
-      { label: 'Every chapter', text: 'A Story So Far summary is followed by a historical Context section.' }
+      { label: 'Eleven years old', text: 'Anne is eleven when she is sent to the Cuthberts by mistake.' },
+      { label: 'First-edition text', text: 'The text keeps Montgomery’s spelling, contractions, dialect and punctuation as they were printed in 1908.' },
+      { label: 'Every chapter', text: 'Each chapter is followed by a summary, The Story So Far, and by notes on its historical background.' }
     ],
     overview: [
       'Anne of Green Gables follows eleven-year-old Anne Shirley after she is mistakenly sent to Matthew and Marilla Cuthbert at their Prince Edward Island farm.',
@@ -360,9 +360,9 @@ const books = [
       'Each chapter is followed by a short recap and, separately, notes on its setting in the 1890s.'
     ],
     topics: [
-      { title: 'Arrival by mistake', body: 'Anne’s place at Green Gables begins in error and develops through changing family expectations.' },
-      { title: 'Prince Edward Island', body: 'Farm, school, church and domestic work give Avonlea a precise social and historical setting.' },
-      { title: 'Language retained', body: 'Dialect, contractions and first-edition spelling preserve the voices and print history of the novel.' }
+      { title: 'Anne and the Cuthberts', body: 'How do Matthew and Marilla each come to feel differently about the girl who was sent to them by mistake?' },
+      { title: 'Prince Edward Island', body: 'The notes explain what is said about farming, school, church and housekeeping on Prince Edward Island in the 1890s.' },
+      { title: 'Language retained', body: 'Each of the characters has a way of speaking. Matthew’s ‘Well now’ and Mrs Lynde’s ‘that’s what’ are the easiest to recognise.' }
     ]
   }),
   inCollection('victorian', {
@@ -382,8 +382,8 @@ const books = [
     facts: [
       { label: '1865', text: 'Alice’s Adventures in Wonderland was first published in this year.' },
       { label: 'Final revised text', text: 'The edition follows Carroll’s last revised wording.' },
-      { label: 'Earlier manuscript', text: 'Comparisons show how Alice’s Adventures Under Ground developed into the published book.' },
-      { label: 'Tenniel and Oxford', text: 'The illustrations and the book’s university background receive dedicated historical context.' }
+      { label: 'Earlier manuscript', text: 'Notes compare the published book with <em>Alice’s Adventures Under Ground</em>.' },
+      { label: 'Tenniel and Oxford', text: 'The introduction covers Tenniel’s illustrations and the Oxford of Carroll and the Liddells.' }
     ],
     overview: [
       'First published in 1865, Alice’s Adventures in Wonderland became one of the defining works of children’s fantasy.',
@@ -392,13 +392,13 @@ const books = [
       'Original essays follow the unusual publication history, Oxford setting, John Tenniel’s illustrations and Alice’s Adventures Under Ground, the earlier manuscript from which the published novel developed.'
     ],
     editorial: [
-      'The text is Carroll’s final revised version. Chapter recaps and footnotes help with the order of events in Wonderland without rewording it.',
-      'The edition compares the published book with the manuscript, Alice’s Adventures Under Ground, and gives the publication history, so the changes between the two can be followed.'
+      'The text is the last that Carroll revised, and the recaps and notes are printed separately from it.',
+      'The edition gives the history of the book’s publication, and compares it with the manuscript, <em>Alice’s Adventures Under Ground</em>, so that readers can see what Carroll added.'
     ],
     topics: [
-      { title: 'Language and recognition', body: 'Notes recover poems, phrases and customs that Carroll’s first readers could identify more readily.' },
-      { title: 'Manuscript to book', body: 'Comparison with Under Ground makes revision and expansion visible.' },
-      { title: 'Words and pictures', body: 'Tenniel’s illustrations belong to the publication history through which Wonderland reached its readers.' }
+      { title: 'Poems and customs', body: 'The notes identify the poems that Carroll is parodying, and explain phrases and customs that have been forgotten.' },
+      { title: 'The manuscript', body: 'Comparisons with <em>Under Ground</em> show which episodes were added for publication.' },
+      { title: 'Words and pictures', body: 'Tenniel worked closely with Carroll, who had drawn his own pictures for the manuscript.' }
     ]
   }),
   inCollection('victorian', {
