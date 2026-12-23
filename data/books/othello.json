@@ -18,7 +18,7 @@
   "difficulty": 3,
   "lengthNote": "Around 3,200 lines; the Folio prints roughly 160 that the quarto lacks, including the Willow Song",
   "openingLine": "Tush! never tell me; I take it much unkindly",
-  "summary": "A general marries a senator’s daughter without asking anyone, defends the marriage before the Venetian state, and wins. Then the war he was sent to fight is cancelled by a storm, and his ensign spends one long scene in a garden converting a handkerchief into evidence. The play is less about jealousy than about what a man will accept as proof when the person offering it has never once been wrong.",
+  "summary": "Othello, a general in the service of Venice, has married Desdemona without her father’s knowledge. He defends the marriage before the Senate and is sent to Cyprus to fight the Turks, whose fleet is wrecked by a storm. His ensign Iago then persuades him that Desdemona is having an affair with Cassio, chiefly by hints, invented reports and a stolen handkerchief. Othello kills her and learns the truth from Emilia too late.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of Othello",
@@ -30,12 +30,12 @@
       "id": "act-1",
       "label": "Act I",
       "title": "The marriage defended before the Senate",
-      "summary": "Iago begins the play complaining about promotion and ends it with a plan, and in between a private marriage becomes a matter of state. Brabantio accuses Othello of witchcraft before the Senate; Othello answers with an account of courtship and Desdemona answers with a statement of divided duty. They win, and the reward is a posting to a war.",
+      "summary": "Iago is angry that Cassio has been made lieutenant instead of him. He and Roderigo wake Brabantio at night to tell him that his daughter has married Othello. Brabantio accuses Othello of witchcraft before the Senate. Othello describes how he and Desdemona fell in love, she confirms it, and the Duke sends him to defend Cyprus.",
       "scenes": [
         {
           "ref": "1.1",
           "title": "Under the window",
-          "summary": "Iago and Roderigo wake Brabantio with the most racially loaded language in the play."
+          "summary": "Iago and Roderigo wake Brabantio and tell him about the marriage in crude and racist language."
         },
         {
           "ref": "1.2",
@@ -53,7 +53,7 @@
       "id": "act-2",
       "label": "Act II",
       "title": "Cyprus, and Cassio’s disgrace",
-      "summary": "The Turkish fleet is destroyed by weather before a shot is fired, which strands a garrison with nothing to do. Iago uses the holiday to get Cassio drunk, start a brawl and have him stripped of his lieutenancy, then offers, as a friend, to help him get it back by asking Desdemona.",
+      "summary": "The Turkish fleet is destroyed by a storm, so there is no battle. During the celebrations Iago persuades Cassio to drink, and Roderigo provokes him into a fight. Othello dismisses him. Iago then advises Cassio to ask Desdemona to speak to Othello on his behalf.",
       "scenes": [
         {
           "ref": "2.1",
@@ -68,7 +68,7 @@
         {
           "ref": "2.3",
           "title": "The watch",
-          "summary": "Drink, a stabbing, a cashiered lieutenant, and a piece of advice that starts the plot."
+          "summary": "Cassio gets drunk, wounds Montano and loses his post; Iago advises him to ask Desdemona for help."
         }
       ]
     },
@@ -76,7 +76,7 @@
       "id": "act-3",
       "label": "Act III",
       "title": "The temptation scene, and the handkerchief",
-      "summary": "In about five hundred lines Iago moves Othello from ‘I do love thee’ to a demand for a wife’s death, without producing a single fact. The handkerchief drops by accident, is picked up by Emilia and planted; by the end of the act it has stopped being cloth and become a document.",
+      "summary": "In one long scene Iago hints that Desdemona is unfaithful, describes a dream that he says Cassio had, and claims to have seen Cassio with her handkerchief. Desdemona has in fact dropped it, and Emilia has given it to her husband. By the end of the scene Othello wants both Cassio and Desdemona dead.",
       "scenes": [
         {
           "ref": "3.1",
@@ -91,12 +91,12 @@
         {
           "ref": "3.3",
           "title": "The garden",
-          "summary": "Insinuation, repetition, a dropped handkerchief and a demand for ocular proof."
+          "summary": "Iago hints at an affair, Desdemona drops the handkerchief, and Othello demands to see proof."
         },
         {
           "ref": "3.4",
           "title": "The handkerchief",
-          "summary": "Othello asks for it, invents or reports its history, and will not hear about Cassio."
+          "summary": "Othello asks for the handkerchief, tells Desdemona that it is magical, and will not listen to her pleading for Cassio."
         }
       ]
     },
@@ -104,12 +104,12 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "The overheard conversation, and Othello strikes Desdemona",
-      "summary": "Iago stages a conversation about Bianca and lets Othello overhear it as a conversation about Desdemona. Othello, who has already fallen into a fit, then strikes his wife in front of a Venetian envoy. The act ends in a bedroom with two women talking honestly about marriage while one of them prepares the bed she will be killed in.",
+      "summary": "Othello is so distressed that he falls into a fit. Iago lets him watch Cassio laughing about Bianca, and Othello thinks that he is talking about Desdemona. He strikes his wife in front of Lodovico, who has just arrived from Venice. That evening Desdemona and Emilia talk about marriage while she prepares for bed.",
       "scenes": [
         {
           "ref": "4.1",
           "title": "The overhearing",
-          "summary": "A staged conversation, the handkerchief produced by the wrong woman, and a blow struck in public."
+          "summary": "Othello watches a conversation he misunderstands, sees Bianca with the handkerchief, and hits Desdemona in public."
         },
         {
           "ref": "4.2",
@@ -127,12 +127,12 @@
       "id": "act-5",
       "label": "Act V",
       "title": "Desdemona’s murder, and Emilia’s truth",
-      "summary": "Roderigo is finally spent and killed; Cassio is wounded in the dark. Othello comes to the bedchamber with a speech about cause and light, and kills his wife as though carrying out a sentence. Emilia takes the whole structure apart in about forty lines, and pays for it.",
+      "summary": "Roderigo attacks Cassio in the dark, and Iago kills Roderigo to keep him quiet. Othello smothers Desdemona. Emilia finds her dying, learns what Othello believed and tells everyone how the handkerchief came to Iago. Iago stabs her. Othello wounds Iago and then kills himself.",
       "scenes": [
         {
           "ref": "5.1",
           "title": "The street",
-          "summary": "Iago’s last improvisation: two attacks in the dark and a witness silenced."
+          "summary": "Roderigo and Cassio are both wounded in the dark, and Iago murders Roderigo."
         },
         {
           "ref": "5.2",
@@ -147,7 +147,7 @@
       "id": "othello",
       "name": "Othello",
       "role": "A general in the service of Venice",
-      "summary": "Indispensable to the state and never fully part of it, he is the most controlled speaker in the play until the middle of Act III and one of the least controlled afterwards. He is not credulous in general (his answer to Brabantio before the senate is calm and persuasive); what destroys him is a standard of proof that he hands over to somebody else.",
+      "summary": "Othello has been a soldier since childhood and has risen to command the forces of Venice. In Act I he answers Brabantio calmly and wins over the Senate. In Act III he begins to believe Iago, whom he has known in war and thinks honest, and he does not question Desdemona or Cassio directly until it is too late. After learning the truth he gives his own account of himself and stabs himself.",
       "clue": "He answers a charge of witchcraft with a story about his life, and later demands to be shown something he can see.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -184,7 +184,7 @@
       "id": "desdemona",
       "name": "Desdemona",
       "role": "Brabantio’s daughter, Othello’s wife",
-      "summary": "She marries against her father, argues her own case before the Senate, and then finds that every quality she showed in Act I is used against her: constancy becomes persistence, generosity becomes appetite. Her worst mistake is a piece of ordinary decency: pressing Cassio’s suit because she believes he has been wronged.",
+      "summary": "Desdemona marries without telling her father and explains her choice to the Senate herself. She asks to go with Othello to Cyprus. She speaks up for Cassio because she thinks he deserves to be forgiven, and goes on doing so when it angers Othello. She cannot understand why he has changed. As she dies she says that nobody killed her but herself.",
       "clue": "She defends her own marriage before the Venetian Senate, and with her last breath says nobody killed her.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -224,7 +224,7 @@
       "id": "iago",
       "name": "Iago",
       "role": "Othello’s ensign",
-      "summary": "He gives more reasons for what he does than any other Shakespearean villain and none of them holds: the promotion, the rumour about Emilia, the claim that he too loves Desdemona. What is consistent is method. He almost never lies outright; he times, he hesitates, he declines to say things, and lets other people finish his sentences for him.",
+      "summary": "Iago gives several reasons for hating Othello: the promotion that went to Cassio, a rumour that Othello has slept with Emilia, and his own desire for Desdemona. Critics have disagreed about whether any of these is enough. He works by hints and pretended reluctance, and he also tells direct lies. He invents Cassio’s dream, for example, and tells Othello that Cassio has confessed.",
       "clue": "He is called honest by nearly everyone in the play, and his last decision is to stop speaking.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -264,8 +264,8 @@
       "id": "emilia",
       "name": "Emilia",
       "role": "Iago’s wife, Desdemona’s attendant",
-      "summary": "She hands her husband the handkerchief without asking why, and spends the last act making up for it. Her long speech in 4.3 is the only sustained argument in the play against the sexual double standard, and it is spoken by a woman who has been married to Iago for years and has clearly learned it from him.",
-      "clue": "She picks up a handkerchief to please her husband, and later tells the truth about it knowing what he will do.",
+      "summary": "Emilia finds the handkerchief and gives it to Iago, who has often asked her to steal it. She asks what he wants it for and he will not say. She sees Othello’s anger about it later and does not tell Desdemona where it went. In 4.3 she says that husbands are to blame when wives are unfaithful. In the last scene she tells the truth although Iago orders her to be silent.",
+      "clue": "She picks up a handkerchief to please her husband, and later tells the truth about it although he threatens her.",
       "firstAppearance": "2.1",
       "relationships": [
         {
@@ -296,8 +296,8 @@
       "id": "cassio",
       "name": "Michael Cassio",
       "role": "Othello’s lieutenant",
-      "summary": "Promoted over Iago’s head and entirely unequipped to survive him. He cannot drink, he is courteous to women in a way that can be made to look like something else, and his idea of a disaster is the loss of a reputation. The play never suggests he has done anything wrong, which is why the plot works.",
-      "clue": "One cup of wine costs him his commission, and he then asks the general’s wife to get it back.",
+      "summary": "Cassio is the lieutenant whom Othello prefers to Iago. He knows that he cannot drink and lets himself be persuaded. He is dismissed for fighting on watch and is ashamed at the loss of his reputation. His manners towards Desdemona are courteous and open, but he is less respectful about Bianca, and Iago makes use of both.",
+      "clue": "He knows that he has a poor head for wine, drinks because Iago urges him to, loses his post, and asks the general’s wife to help him get it back.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -333,7 +333,7 @@
       "id": "roderigo",
       "name": "Roderigo",
       "role": "A Venetian gentleman in love with Desdemona",
-      "summary": "Iago’s purse and his rehearsal space. Every technique used on Othello is tried first on Roderigo, who is told to sell his land, follow the wars and wait, and does. He is the only character who accuses Iago to his face before Act V, and he is killed in the dark for it.",
+      "summary": "Roderigo is in love with Desdemona and gives Iago money and jewels to pass on to her. Iago keeps them. He sells his land, follows her to Cyprus, picks the fight with Cassio and later agrees to kill him. In 4.2 he tells Iago that he has been cheated. Iago stabs him before he can say so to anyone else.",
       "clue": "Told to put money in his purse, he sells his land, follows an army he has no business with and is stabbed by the man who advised him.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -361,7 +361,7 @@
       "id": "brabantio",
       "name": "Brabantio",
       "role": "A Venetian senator, Desdemona’s father",
-      "summary": "He has entertained Othello at his house for years and still cannot imagine his daughter choosing him, so he reaches for witchcraft. Defeated in the Senate, he leaves with a warning that Iago will be quoting in effect for the rest of the play: a daughter who deceived her father may deceive a husband.",
+      "summary": "Brabantio has often invited Othello to his house and liked to hear his stories. When he learns of the marriage he says that Desdemona must have been drugged or bewitched. The Senate decides against him, and he warns Othello that she may deceive him too. In the last scene we hear that he has died of grief.",
       "clue": "He calls a general a thief and a sorcerer in front of the Senate, then hands over a daughter he says has already deceived him.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -387,7 +387,7 @@
       "id": "bianca",
       "name": "Bianca",
       "role": "A woman of Cyprus, attached to Cassio",
-      "summary": "She is given the handkerchief to copy, brings it back in a jealous temper, and thereby supplies the visible object Othello has been demanding. The play lets her be openly in love and openly angry, and then uses her reputation to discredit her in front of the men who need a witness.",
+      "summary": "Bianca is in love with Cassio, who gives her the handkerchief and asks her to copy its embroidery. She thinks that it comes from another woman and gives it back to him in the street, where Othello sees it. After the attack on Cassio, Iago tries to throw suspicion on her because of her reputation.",
       "clue": "Asked to take out the work on a piece of embroidery, she throws it back in the street at exactly the wrong moment.",
       "firstAppearance": "3.4",
       "relationships": [
@@ -415,120 +415,120 @@
     {
       "id": "jealousy",
       "name": "Jealousy",
-      "summary": "The play distinguishes between suspicion and jealousy with some care. Iago names jealousy before Othello feels it, describes it as a self-feeding animal, and thereby installs the idea in advance. What follows is the working of a machine that supplies its own fuel and cannot be shown counter-evidence.",
-      "development": "Named by Iago in 3.3 before it exists, mimicked in 3.4, staged as farce with Bianca in 4.1, and finally spoken of by Othello in 5.2 as though it were a judicial cause.",
+      "summary": "Iago warns Othello against jealousy before Othello has said that he feels any. He describes it as a monster that torments the person it feeds on. Emilia later says that jealous people do not need a cause: they are ‘jealous for they are jealous’. Iago, Bianca and Roderigo are jealous as well as Othello.",
+      "development": "Iago names jealousy in 3.3. In 3.4 Emilia suspects that Othello is jealous and Desdemona does not believe it. Bianca is jealous about the handkerchief in 3.4 and 4.1. In his last speech Othello says that he was ‘not easily jealous’.",
       "evidence": [
         {
           "quote": "green-eyed-monster",
-          "note": "A warning that works as an instruction: Iago puts the word in Othello’s mind while seeming to guard him from it."
+          "note": "Iago warns Othello against the feeling he is trying to produce in him."
         },
         {
           "quote": "chaos-is-come-again",
-          "note": "Othello makes the order of the world depend on his love, minutes before Iago begins to take it apart."
+          "note": "Othello says this shortly before Iago begins to hint that something is wrong."
         },
         {
           "quote": "pontic-sea",
-          "note": "He pictures his resolve as a current that cannot turn back. Once jealous, he admits no evidence against it."
+          "note": "Othello compares his resolve with a current that never turns back. He has decided on revenge and says that he will not change his mind."
         }
       ]
     },
     {
       "id": "proof",
       "name": "Proof and evidence",
-      "summary": "Othello asks for ocular proof and is given a scene to watch with the sound arranged. The tragedy turns on a category error that anyone might make: he treats interpretation as sight. Nothing Iago produces would survive a question, and the play makes sure the audience notices that nobody asks it.",
-      "development": "Demanded in 3.3, fabricated with the handkerchief in 3.4, performed in 4.1, and dismantled by Emilia in 5.2 with a single fact about who found the cloth.",
+      "summary": "Othello asks for ‘ocular proof’, meaning something he can see. Iago says that this would be difficult and offers him reports and signs instead. Othello never sees Desdemona do anything wrong. He sees Cassio laugh and Bianca hold a handkerchief, and accepts Iago’s explanation of both.",
+      "development": "Othello demands proof in 3.3, asks Desdemona for the handkerchief in 3.4, and watches Cassio and Bianca in 4.1. In 5.2 Emilia says that she found the handkerchief and gave it to Iago, and the case against Desdemona collapses.",
       "evidence": [
         {
           "quote": "ocular-proof",
-          "note": "The demand sounds rigorous, but ‘my love a whore’ already assumes the conclusion. He asks only to be shown it."
+          "note": "Othello demands evidence, but he is already calling Desdemona a whore."
         },
         {
           "quote": "trifles-light-as-air",
-          "note": "Iago states his method aloud, and it is correct: to a jealous man any object will serve as proof."
+          "note": "Iago explains to the audience how the handkerchief will work: a jealous man will take any small thing as proof."
         },
         {
           "quote": "it-is-the-cause",
-          "note": "‘Cause’ is a legal word: Othello speaks of the murder as a sentence he must carry out as judge."
+          "note": "‘Cause’ can mean a reason or a legal case. Othello is persuading himself that he is acting as a judge."
         }
       ]
     },
     {
       "id": "reputation",
       "name": "Reputation and name",
-      "summary": "Cassio calls reputation the immortal part of himself; Iago tells him it is an idle imposition, and an act later tells Othello it is the immediate jewel of the soul. He says whatever the listener needs to hear. In a garrison, where office depends on public trust, what people say about you is your standing.",
-      "development": "Lost by Cassio in 2.3, weaponised by Iago in 3.3, and destroyed for Desdemona in 4.2, where her husband uses the language of the brothel about his own house.",
+      "summary": "Cassio is in despair at losing his reputation, and Iago tells him that it does not matter. In the next act Iago tells Othello that nothing matters more. Othello fears the scorn of others when he thinks that Desdemona is unfaithful. After the murder he asks to be reported fairly.",
+      "development": "Cassio loses his good name in 2.3. In 3.3 Othello says that his own name is now ‘begrimed and black’. In 4.2 he calls Desdemona a whore, and in 5.2 he asks Lodovico to tell the truth about him in his letters to Venice.",
       "evidence": [
         {
           "quote": "reputation-reputation",
-          "note": "Cassio calls reputation the immortal part of himself. Iago tells him it is an idle imposition."
+          "note": "Cassio calls reputation the immortal part of himself. Iago answers that it is ‘an idle and most false imposition’."
         },
         {
           "quote": "good-name",
-          "note": "The same Iago now tells Othello that a good name is the jewel of the soul. He says what each listener needs to hear."
+          "note": "Iago now tells Othello that a good name is the jewel of the soul. He had told Cassio the opposite."
         },
         {
           "quote": "farewell-the-tranquil-mind",
-          "note": "Told his marriage is false, Othello says goodbye to his career, because his occupation and his sense of himself are one thing."
+          "note": "Othello believes that his marriage is false, and says goodbye to his life as a soldier."
         }
       ]
     },
     {
       "id": "race",
       "name": "Race and belonging",
-      "summary": "Venice needs Othello and does not consider him one of its own, and the play stages that contradiction without resolving it. Iago’s most violent racial language comes before Othello has spoken a line, so the audience meets the prejudice first. Iago does not invent it; he uses material the society has already prepared.",
-      "development": "Shouted under a window in 1.1, argued in the Senate in 1.3, internalised by Othello in 3.3, and returned to by Emilia in 5.2 with the word ‘devil’.",
+      "summary": "Venice depends on Othello as a general, and Brabantio was glad to have him as a guest but not as a son-in-law. The audience hears racist insults from Iago, Roderigo and Brabantio before Othello comes on stage. Later Othello wonders whether his colour is a reason for Desdemona to leave him.",
+      "development": "Iago and Roderigo insult Othello in 1.1, and Brabantio does so to his face in 1.2. In 3.3 Othello says ‘Haply, for I am black’ when he looks for a reason for Desdemona’s supposed betrayal. In 5.2 Emilia calls him a ‘blacker devil’.",
       "evidence": [
         {
           "quote": "old-black-ram",
-          "note": "The audience hears the marriage described as two animals mating before it meets either partner. The prejudice comes first, as a voice from the dark."
+          "note": "Iago describes the marriage as two animals mating. The audience has not yet seen Othello or Desdemona."
         },
         {
           "quote": "rude-am-i",
-          "note": "Othello claims to speak roughly in perfectly balanced verse, at the start of the most persuasive speech in the play."
+          "note": "Othello apologises for speaking roughly and then tells his story in fluent verse. The Duke says that it would have won his own daughter too."
         },
         {
           "quote": "the-more-angel-she",
-          "note": "Emilia turns the play’s colour words on Othello, and says it to his face."
+          "note": "Emilia contrasts Desdemona, as an angel, with Othello, as a devil, and uses his colour as an insult."
         }
       ]
     },
     {
       "id": "marriage",
       "name": "Marriage, duty and women",
-      "summary": "Three marriages and an attachment run in parallel: Othello and Desdemona, Iago and Emilia, Cassio and Bianca. Each is a different arrangement of trust and property, and all three women are described by men as something other than what the audience has seen them be.",
-      "development": "Publicly defended in 1.3, privately corroded through Act III, and analysed by Emilia in 4.3 in the only scene where two women talk to each other at length.",
+      "summary": "There are two married couples in the play, and Cassio has a mistress. Othello and Desdemona love each other and have been married a very short time. Iago insults Emilia in public. All three women are called whores by a man, and none of them has deceived him.",
+      "development": "Desdemona explains her duty to her husband in 1.3. In 3.4 Emilia says that men tire of women: ‘They are all but stomachs, and we all but food’. In 4.3 she tells Desdemona that wives have the same feelings as their husbands.",
       "evidence": [
         {
           "quote": "she-loved-me-for-the-dangers",
-          "note": "She loves a story and he loves being listened to: a real marriage and a fragile one, open to a different story."
+          "note": "Othello says that she loved him for his history and he loved her for her sympathy."
         },
         {
           "quote": "divided-duty",
-          "note": "Desdemona answers her father with an argument about obligation, laid out like a legal case."
+          "note": "Desdemona says that she owes her father respect but now owes her first duty to her husband, as her mother did."
         },
         {
           "quote": "husbands-faults",
-          "note": "Emilia explains wives’ adultery by husbands’ conduct, without defending it, two scenes after Desdemona has been struck in front of Lodovico."
+          "note": "Emilia says that husbands who are unfaithful or cruel are to blame if their wives behave in the same way. Two scenes earlier Othello struck Desdemona in public."
         }
       ]
     },
     {
       "id": "honesty",
       "name": "Honesty",
-      "summary": "The word appears more often in this play than in any other by Shakespeare, and almost always attached to Iago. It means truthful, it means chaste when applied to women, and it means socially reliable when applied to a subordinate. The tragedy uses all three meanings together and never lets any character notice the slippage.",
-      "development": "A compliment in Acts I and II, a lever in 3.3, an accusation about Desdemona in Act IV, and in 5.2 a word Othello uses about Iago shortly before the truth arrives.",
+      "summary": "‘Honest’ and ‘honesty’ are used about fifty times in the play, most often of Iago. The words can mean truthful, loyal or, of a woman, chaste. Othello, Cassio and Desdemona all call Iago honest. Othello comes to believe that he is honest and Desdemona is not.",
+      "development": "Othello calls Iago ‘honest’ from 1.3 onwards. In 3.3 he says that Iago ‘sees and knows more’ than he says. In 4.2 he tells Desdemona that he hopes she is honest, meaning chaste. In 5.2 he is still calling Iago ‘honest, honest Iago’ when Emilia begins to tell the truth.",
       "evidence": [
         {
           "quote": "serve-my-turn",
-          "note": "The words of loyal service, ‘follow’ and ‘serve’, turned against their meaning in Iago’s first lines."
+          "note": "Iago tells Roderigo that he serves Othello only for what he can get out of it."
         },
         {
           "quote": "free-and-open-nature",
-          "note": "An accurate character reference and a plan of attack in one sentence: Othello thinks men honest who only seem so."
+          "note": "Iago says that Othello trusts people who seem honest, and that this will make him easy to lead."
         },
         {
           "quote": "demand-me-nothing",
-          "note": "Iago, who has talked more than anyone, ends in silence, so no motive can now be checked."
+          "note": "Iago refuses to explain himself and says nothing more in the play."
         }
       ]
     }
@@ -538,37 +538,37 @@
       "id": "soliloquy-and-aside",
       "name": "Soliloquy and aside",
       "definition": "Speech directed past the other characters, to the audience.",
-      "inThisBook": "Iago has more of them than anybody, and uses them to recruit: he explains the next move before making it, so the audience watches the trap being built and cannot warn anyone."
+      "inThisBook": "Iago speaks alone on stage more often than anyone else in the play. He tells the audience what he plans to do next and gives his reasons. The audience knows that Othello is being deceived and can do nothing about it."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
       "definition": "The audience knows something a character on stage does not.",
-      "inThisBook": "Sustained for four acts by the word ‘honest’. Every time Othello calls Iago honest, the phrase means one thing on stage and another in the auditorium, and the gap is the tension."
+      "inThisBook": "From the first scene the audience knows that Iago hates Othello. Every time somebody calls him honest, the audience knows better than the speaker."
     },
     {
       "id": "stage-property",
       "name": "The stage property",
       "definition": "An object handled on stage that accumulates meaning as it changes hands.",
-      "inThisBook": "The handkerchief passes through five pairs of hands, and Othello never asks any of them how it travelled. Its power is entirely a function of who is holding it and when it is seen: Iago’s argument made portable."
+      "inThisBook": "Othello gave Desdemona the handkerchief. She drops it, Emilia picks it up and gives it to Iago, Iago leaves it in Cassio’s room, and Cassio gives it to Bianca. Othello does not ask Cassio how he came by it until after the murder."
     },
     {
       "id": "verse-breakdown",
       "name": "Broken verse",
       "definition": "Metrical collapse used to register a mind losing order.",
-      "inThisBook": "Othello begins in long, balanced periods, collapses in 4.1 into broken prose (‘Noses, ears, and lips’), and recovers the grand manner one last time for his final speech."
+      "inThisBook": "Othello speaks long, regular verse sentences in Act I. In 4.1, just before his fit, he falls into broken prose: ‘Noses, ears, and lips’. In his last speech he returns to verse like that of the opening."
     },
     {
       "id": "animal-imagery",
       "name": "Animal imagery",
       "definition": "Language that reduces people to beasts and appetite.",
-      "inThisBook": "Iago introduces it under Brabantio’s window with rams and horses, and by Act IV Othello has adopted it (‘Goats and monkeys!’), which is how the play shows the infection taking."
+      "inThisBook": "Iago tells Brabantio that a black ram is mating with his white ewe, and calls Othello a ‘Barbary horse’. In Act IV Othello uses words of this kind himself: he leaves the stage crying ‘Goats and monkeys!’"
     },
     {
       "id": "double-time",
       "name": "Double time",
       "definition": "Two incompatible timescales running together, one fast enough for the plot and one long enough for the accusations to be possible.",
-      "inThisBook": "The Cyprus action takes about thirty-six hours, which leaves Desdemona no opportunity to be unfaithful; yet Othello is sure the act of shame has been committed a thousand times. Audiences do not notice, and that is the trick."
+      "inThisBook": "On stage only about two days pass in Cyprus, and there is no time for Desdemona to have had an affair. Yet Iago speaks of Cassio’s dream ‘lately’, Bianca complains that Cassio has stayed away for a week, and Othello believes that the affair has been going on for a long time. Critics have called this double time."
     }
   ],
   "quotations": [
@@ -579,7 +579,7 @@
       "reference": "1.1.42",
       "stage": "act-1",
       "context": "Explaining to Roderigo, in the street at night, why he still works for Othello.",
-      "analysis": "‘Follow’ and ‘serve’ are the vocabulary of loyal service, and he uses both against their meaning in a single line. The plan is announced in the play’s first fifty lines, so nothing Iago does later is a surprise to anyone except the people on stage.",
+      "analysis": "Iago tells Roderigo that he works for Othello only for his own advantage. ‘Serve my turn’ means suit my purposes. The audience knows this from the first scene.",
       "themes": [
         "honesty",
         "reputation"
@@ -606,7 +606,7 @@
       "reference": "1.1.64",
       "stage": "act-1",
       "context": "The end of his account of the two kinds of servant.",
-      "analysis": "The sentence is a flat contradiction that cannot be unpacked into sense, which is exactly its function: he tells the truth about himself in a form that guarantees nothing follows from it. It also inverts the formula God gives Moses, and the audience is left holding a confession no character has heard.",
+      "analysis": "To wear one’s heart on one’s sleeve is to show one’s feelings openly, where birds could peck at them. Iago says that he will not. ‘I am not what I am’ reverses God’s words to Moses in Exodus, ‘I am that I am’.",
       "themes": [
         "honesty"
       ],
@@ -630,7 +630,7 @@
       "reference": "1.1.88",
       "stage": "act-1",
       "context": "Shouted up at Brabantio’s window in the dark, before Othello has appeared.",
-      "analysis": "The audience hears the marriage described as two animals mating before it meets either partner, and the colours carry the insult. Iago shouts from the dark and never gives Brabantio his name, so the prejudice arrives as a voice from the street.",
+      "analysis": "Iago wants to shock Brabantio into getting out of bed. He describes the marriage as two animals mating and uses black and white as part of the insult. He does not give his name. Roderigo has given his.",
       "themes": [
         "race",
         "marriage"
@@ -657,7 +657,7 @@
       "reference": "1.3.84",
       "stage": "act-1",
       "context": "Beginning his defence before the Duke and the senators.",
-      "analysis": "Othello claims to be a poor speaker in perfectly balanced verse, at the opening of the most persuasive speech in the play. The modesty is a rhetorical device with a long pedigree, and its success in this scene makes Act III all the more painful: he can handle a senate but not an insinuation.",
+      "analysis": "Othello says that he is not used to making speeches, because he has spent his life as a soldier. The verse is fluent and regular. Speakers often began a formal speech by apologising for their lack of skill.",
       "themes": [
         "race",
         "reputation"
@@ -680,7 +680,7 @@
       "reference": "1.3.170",
       "stage": "act-1",
       "context": "Ending his account of how the courtship happened, over dinners at her father’s house.",
-      "analysis": "The couplet balances two lines and two verbs, and shows an imbalance: she loves a story, he loves being listened to. That is a real marriage and a fragile one, and Iago’s whole campaign consists of offering Othello a different story about himself.",
+      "analysis": "Each line begins with who loved whom and gives the reason. She admired what he had been through, and he was moved by her sympathy. The Duke says that this story would have won his own daughter.",
       "themes": [
         "marriage",
         "race"
@@ -703,7 +703,7 @@
       "reference": "1.3.184",
       "stage": "act-1",
       "context": "Asked by her father, in front of the Senate, where she owes most obedience.",
-      "analysis": "Asked where she most owes obedience, she answers with an argument about obligation: father first, then husband, with her own mother as the precedent. The speech is laid out like a legal case, and it is the most politically skilful thing anyone says in the scene.",
+      "analysis": "Brabantio expects her to say that she owes most obedience to him. She says that she is grateful to him for her life and upbringing, but that she now owes her duty to her husband, as her mother preferred Brabantio to her own father.",
       "themes": [
         "marriage",
         "reputation"
@@ -727,7 +727,7 @@
       "reference": "1.3.294",
       "stage": "act-1",
       "context": "His parting shot as the Senate breaks up.",
-      "analysis": "The father’s last piece of spite comes in a rhyming couplet so that it sticks. Iago never has to make this argument himself: it has already been said in public by a senator, and Othello recalls it in the middle of Act III as though it were evidence.",
+      "analysis": "The warning rhymes, and it is Brabantio’s last speech in the play. In 3.3 Iago reminds Othello of it: ‘She did deceive her father, marrying you’. Othello agrees: ‘And so she did.’",
       "themes": [
         "proof",
         "marriage",
@@ -754,7 +754,7 @@
       "reference": "1.3.386",
       "stage": "act-1",
       "context": "Alone at the end of Act I, working out his plan.",
-      "analysis": "It is an accurate character reference and a plan of attack in the same sentence: the quality he names is generosity, and he treats it as an exploit. The animal simile comes at the end of the thought, so the insult lands after the compliment has been accepted.",
+      "analysis": "Iago admits that Othello is generous and open, and intends to use these qualities against him. ‘Tenderly’ means easily. An ass was led by the nose, and the comparison makes Othello seem stupid as well as trusting.",
       "themes": [
         "honesty",
         "proof"
@@ -779,8 +779,8 @@
       "speaker": "Cassio",
       "reference": "2.3.243",
       "stage": "act-2",
-      "context": "Drunk and disgraced, moments after the brawl that costs him his lieutenancy.",
-      "analysis": "Cassio uses the word six times in one short speech, in prose, too drunk to vary his vocabulary, and the content is theologically serious. Iago answers by calling reputation an idle imposition, then tells Othello the opposite in 3.3, which is the clearest evidence that he believes neither.",
+      "context": "Just after Othello has dismissed him for fighting.",
+      "analysis": "Cassio says ‘reputation’ six times in this short speech. He thinks that without it he is no better than an animal. Iago tells him that reputation is ‘an idle and most false imposition’, and in 3.3 says something quite different to Othello.",
       "themes": [
         "reputation",
         "honesty"
@@ -805,7 +805,7 @@
       "reference": "3.3.90",
       "stage": "act-3",
       "context": "As Desdemona leaves the garden, seconds before Iago begins.",
-      "analysis": "He phrases his love as a condition on which the order of the world depends, and does it minutes before the world is dismantled. The construction is a hostage to fortune and the play collects: within four hundred lines he will love her not, and the noun he chose is the one that arrives.",
+      "analysis": "‘Wretch’ is affectionate here. Othello says that if he ever stopped loving her the world would return to the disorder that came before creation. Iago speaks to him as soon as she has gone.",
       "themes": [
         "marriage",
         "jealousy"
@@ -828,7 +828,7 @@
       "reference": "3.3.155",
       "stage": "act-3",
       "context": "Refusing, at length, to say what he is thinking.",
-      "analysis": "He argues for the sanctity of reputation as a reason to keep quiet, which makes the withholding look like scruple instead of technique. The same man told Cassio in 2.3 that reputation was an idle imposition; the contradiction is never noticed on stage because each speech is exactly what its hearer needs.",
+      "analysis": "Iago says that reputation is worth more than money, and uses this as a reason for not telling Othello what he is thinking. That makes Othello more anxious to know. He had told Cassio in 2.3 that reputation was worthless.",
       "themes": [
         "reputation",
         "honesty"
@@ -853,7 +853,7 @@
       "reference": "3.3.165",
       "stage": "act-3",
       "context": "Warning Othello against a feeling he has not yet described.",
-      "analysis": "A warning that functions as an instruction: the word is placed in Othello’s mind under cover of protecting him from it. The image is of something that plays with its food before eating it, a fair description of what Iago does for the rest of the scene.",
+      "analysis": "Othello has not yet said that he is jealous. Iago pretends to warn him and so puts the idea into words. ‘Mock’ may mean that the monster torments the man it is eating, as a cat plays with a mouse.",
       "themes": [
         "jealousy"
       ],
@@ -878,7 +878,7 @@
       "reference": "3.3.323",
       "stage": "act-3",
       "context": "Alone, having just taken the handkerchief from Emilia.",
-      "analysis": "He states his epistemology out loud and it is correct: once a man is jealous, weight of evidence stops mattering and any object will do. The comparison with scripture is exact: proof that cannot be questioned, because questioning it is already the offence.",
+      "analysis": "Iago has the handkerchief and is planning to leave it in Cassio’s room. He says that a jealous man will treat a trivial object as if it were as certain as the Bible. ‘Holy writ’ means scripture.",
       "themes": [
         "proof",
         "jealousy"
@@ -903,7 +903,7 @@
       "reference": "3.3.349",
       "stage": "act-3",
       "context": "Rounding on Iago, having accepted that his wife is unfaithful.",
-      "analysis": "Told that his marriage is over, he says goodbye to his career. The list is entirely military (troops, banners, drums) because his occupation and his sense of himself are the same thing, and Iago has just removed the domestic foundation the whole structure stood on.",
+      "analysis": "Othello repeats ‘farewell’ and lists the things he loved about war: the troops, the horses, the trumpet, the drum and the banner. He ends by saying that his ‘occupation’s gone’. He does not say why an unfaithful wife should end his career as a soldier.",
       "themes": [
         "jealousy",
         "reputation"
@@ -927,8 +927,8 @@
       "speaker": "Othello",
       "reference": "3.3.360",
       "stage": "act-3",
-      "context": "Seizing Iago by the throat in the middle of the garden scene.",
-      "analysis": "The demand sounds rigorous and is already a defeat: he has accepted the charge and is asking only to be shown it. The word order matters: ‘my love a whore’ assumes the conclusion inside the request. And what he is eventually given to see is a conversation about another woman.",
+      "context": "Turning on Iago and threatening him.",
+      "analysis": "‘Ocular’ means that he wants to see it with his own eyes. He tells Iago to ‘prove my love a whore’, not to find out whether she is one. Iago replies that such a sight would be hard to arrange, and offers him the story of Cassio’s dream.",
       "themes": [
         "proof",
         "jealousy"
@@ -954,7 +954,7 @@
       "reference": "3.3.454",
       "stage": "act-3",
       "context": "Rejecting Iago’s suggestion that he may change his mind.",
-      "analysis": "He describes his own resolve as a current that cannot turn, using a geographical fact about the Black Sea to make a psychological claim. The passage appears in the Folio and not in the 1622 quarto, so some early readers met an Othello who never said it.",
+      "analysis": "The Pontic Sea is the Black Sea. Its current was said to flow always in one direction, through the Bosphorus and the Dardanelles, and never to turn back. The lines are in the Folio and not in the 1622 quarto.",
       "themes": [
         "jealousy",
         "proof"
@@ -977,7 +977,7 @@
       "reference": "4.3.85",
       "stage": "act-4",
       "context": "Undressing Desdemona for bed, after a conversation about whether any woman would betray her husband.",
-      "analysis": "The argument is about causes: she explains adultery as a response to husbands’ behaviour without defending it. Coming at the end of an act in which Desdemona has been struck and called a whore, it is the play’s only sustained account of marriage from inside one, and it is spoken by the woman who found the handkerchief and gave it to Iago.",
+      "analysis": "Emilia blames husbands who neglect their wives, sleep with other women, are jealous for no reason, or hit them. She goes on to say that wives feel and desire as men do. Desdemona replies that she hopes to learn from bad treatment and not to copy it.",
       "themes": [
         "marriage",
         "reputation"
@@ -1000,7 +1000,7 @@
       "reference": "5.2.1",
       "stage": "act-5",
       "context": "Entering the bedchamber with a light, Desdemona asleep.",
-      "analysis": "He says ‘It is the cause’ three times and will not say what the cause is; he will not even name it to the stars. ‘Cause’ is a legal word, a case to be tried, and with it he talks about the murder as a sentence he must carry out as judge.",
+      "analysis": "He says ‘It is the cause’ three times and will not say what he means. ‘Cause’ can mean a reason or a legal case. Later in the speech he says that she must die ‘else she’ll betray more men’, as if he were protecting the public.",
       "themes": [
         "proof",
         "jealousy"
@@ -1023,7 +1023,7 @@
       "reference": "5.2.7",
       "stage": "act-5",
       "context": "Standing over the bed with a taper in his hand.",
-      "analysis": "The same four words twice, meaning a candle and then a life, and the difference between them is the whole of the following seven lines: the lamp can be relit, she cannot. He is working out the metaphor while holding the object, which is why the line can only be understood in performance.",
+      "analysis": "The first ‘light’ is the one he is carrying and the second is Desdemona’s life. He goes on to say that he can light the flame again if he changes his mind, but that he could not bring her back.",
       "themes": [
         "proof",
         "marriage"
@@ -1047,7 +1047,7 @@
       "reference": "5.2.121",
       "stage": "act-5",
       "context": "Asked by Emilia who has done this deed.",
-      "analysis": "Her last act is to lie to protect the man who has just killed her, and the adjective she chooses for him is ‘kind’. Whether this is love, self-abnegation or a final failure of the play to let her speak for herself has been argued for four centuries, and the text supplies no stage direction to settle it.",
+      "analysis": "Emilia has asked who has done this. Desdemona has already said that she dies guiltless. Now she takes the blame herself, and her last words are a message to her ‘kind lord’. Critics have disagreed about whether to admire this or be troubled by it.",
       "themes": [
         "marriage",
         "honesty"
@@ -1071,7 +1071,7 @@
       "reference": "5.2.127",
       "stage": "act-5",
       "context": "Hearing Othello admit that he killed Desdemona, and that she died denying it.",
-      "analysis": "She reaches for the colour vocabulary the play has been circling since the first scene, and turns it on Othello at the moment he is least able to answer. It is also the first time anyone in Cyprus contradicts him to his face, and the whole exposure of Iago follows from a servant refusing to be quiet.",
+      "analysis": "Othello has just said that Desdemona lied and that he killed her. Emilia turns his accusation round. She uses his colour as an insult, as Iago and Roderigo did in the first scene. She goes on to call him a fool to his face, and is not frightened when he threatens her.",
       "themes": [
         "race",
         "honesty"
@@ -1095,7 +1095,7 @@
       "reference": "5.2.300",
       "stage": "act-5",
       "context": "Asked why he has ensnared Othello’s soul and body.",
-      "analysis": "The one thing an audience wants at the end of this play is an explanation, and he withholds it deliberately, in a couplet, having talked more than anyone else for five acts. The silence is his last piece of control: no motive can now be checked against the deeds.",
+      "analysis": "Othello wants to know why Iago did it. Iago has explained his motives to the audience many times, and the reasons have not always agreed. He now refuses to say anything, although Gratiano tells him that torture will make him talk.",
       "themes": [
         "honesty",
         "proof"
@@ -1117,8 +1117,8 @@
       "speaker": "Othello",
       "reference": "5.2.340",
       "stage": "act-5",
-      "context": "His last speech, before the concealed dagger.",
-      "analysis": "He commissions his own obituary and then dictates it, which is not quite the same as accepting judgement. The phrase ‘loved not wisely but too well’ is a considerable piece of editing by a man who smothered his wife on the word of an ensign, and the play lets him have it without endorsing it.",
+      "context": "His last speech, before he stabs himself with a hidden weapon.",
+      "analysis": "‘Extenuate’ means make excuses for. Othello asks to be described truthfully and then suggests the description himself: he loved too much and was not easily jealous, but was deceived. Critics such as Leavis have found this too kind to himself. Others, like Bradley, accept it.",
       "themes": [
         "reputation",
         "race"
@@ -1144,13 +1144,13 @@
     {
       "year": 1571,
       "label": "Venice loses Cyprus to the Ottomans",
-      "detail": "The island Shakespeare’s garrison defends had been Ottoman for a generation by the time the play was written.",
+      "detail": "Cyprus had been in Ottoman hands for more than thirty years when the play was written.",
       "kind": "context"
     },
     {
       "year": 1603,
       "label": "Knolles’s General History of the Turks",
-      "detail": "Evidence of how current Ottoman affairs were in London when the play was taking shape.",
+      "detail": "A long English history of the Ottoman Empire, published at about the time when the play was written.",
       "kind": "context"
     },
     {
@@ -1186,13 +1186,13 @@
     {
       "year": 1881,
       "label": "Henry Irving plays Iago to Edwin Booth’s Othello",
-      "detail": "A London season that fixed the two parts as a pair of star roles for a generation.",
+      "detail": "They exchanged the two parts during the season at the Lyceum in London.",
       "kind": "reception"
     },
     {
       "year": 1952,
       "label": "Orson Welles’s film",
-      "detail": "Shot over several years and edited into a fragmented, architectural version of the tragedy.",
+      "detail": "Shot over several years in Morocco and Italy, with rapid cutting.",
       "kind": "reception"
     },
     {
@@ -1213,7 +1213,7 @@
       "name": "Venice",
       "lat": 45.4408,
       "lon": 12.3155,
-      "note": "The republic that needs Othello’s generalship and cannot quite accept his marriage."
+      "note": "The city where the play begins, and whose Senate Othello serves."
     },
     {
       "name": "Famagusta, Cyprus",
@@ -1245,7 +1245,7 @@
       "critic": "Thomas Rymer",
       "work": "A Short View of Tragedy",
       "year": "1693",
-      "summary": "Rymer judged the play by neoclassical rules and found it absurd. He suggested that its moral was a warning to wives to ‘look well to their Linnen’, and called it ‘a Bloody Farce’. His attack is remembered mainly because later critics answered it."
+      "summary": "Rymer judged the play by neoclassical rules and found it absurd. He suggested that its moral was a warning to wives to ‘look well to their Linnen’, and called it ‘a Bloody Farce’. Many later critics have replied to him."
     },
     {
       "critic": "Samuel Taylor Coleridge",

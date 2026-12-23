@@ -816,7 +816,7 @@ const editionUpdateBooks = [
     overview: [
       'Othello secretly marries Desdemona and answers Brabantio’s accusation of witchcraft before the Venetian Senate. The state sends the couple to Cyprus, where a Turkish fleet is destroyed by storm before battle.',
       'With the public war removed, Iago conducts a private campaign. He gets Cassio dismissed, makes Desdemona’s pleading for Cassio look like adultery, and builds false evidence from a stolen handkerchief, overheard talk and well-timed silence.',
-      'The play contracts from republic to island to bedroom, asking how trust is dismantled through suggestion, prejudice and the desire for certainty.'
+      'Othello asks for proof and is shown the handkerchief in another woman’s hand. He kills Desdemona, and Emilia then reveals how Iago obtained it.'
     ],
     editorial: [
       'Each scene begins with a summary, and line numbers restart in each scene. The notes on the page give the plain meaning first, then any textual or critical question.',
@@ -843,22 +843,22 @@ const editionUpdateBooks = [
     facts: [
       { label: '1623 Folio', text: 'The First Folio supplies the only authoritative early printed text.' },
       { label: 'Middleton question', text: 'Possible later contributions, especially around Hecate and song, are examined.' },
-      { label: 'Compressed action', text: 'The play’s unusual speed makes political change and psychological consequence arrive almost together.' },
+      { label: 'Compressed action', text: 'At a little over 2,000 lines it is Shakespeare’s shortest tragedy.' },
       { label: 'Paired choice', text: 'The expanded edition sits beside the standard Astor Macbeth.' }
     ],
     overview: [
       'Three witches greet Macbeth as future king. When the first prediction comes true, Lady Macbeth and Macbeth plan to murder Duncan while he is a guest in their castle.',
-      'The crown cannot contain the crime. Macbeth orders Banquo’s death, attacks Macduff’s family and returns to the witches for assurances he interprets as guarantees. Lady Macbeth, once resolute, walks in her sleep and relives the violence she believed could be washed away.',
-      'Birnam Wood and Macduff fulfil the prophecies through meanings Macbeth refused to hear. The tragedy makes equivocation effective because a listener chooses the interpretation that protects desire.'
+      'As king, Macbeth has Banquo murdered and orders the killing of Macduff’s wife and children. He goes back to the witches and takes their apparitions’ words as guarantees. Lady Macbeth, who told him on the night of the murder that a little water would clear them of it, walks in her sleep and tries to wash her hands.',
+      'The prophecies come true in ways Macbeth did not consider. Malcolm’s soldiers carry branches from Birnam wood, and Macduff was not born in the usual way. Macbeth accuses the ‘juggling fiends’ of keeping their promise to the ear and breaking it to the hope.'
     ],
     editorial: [
       'The Folio text in modern spelling, with scene summaries, line numbers by scene and commentary. Textual problems and the passages that may be Middleton’s are marked.',
       'Forty key passages join essays on Holinshed, James I, the historical Macbeth, witchcraft, prophecy, moral responsibility, marriage, masculinity, children, succession, language, chronology, criticism, theatre and film.'
     ],
     topics: [
-      { title: 'Prophecy and choice', body: 'Prediction becomes tragedy through the actions taken to secure and interpret it.' },
-      { title: 'Marriage and murder', body: 'Macbeth and Lady Macbeth share language and purpose before guilt and secrecy divide their responses.' },
-      { title: 'Equivocal text', body: 'Folio evidence, possible adaptation and Middleton’s disputed role remain part of the edition’s scholarly account.' }
+      { title: 'Prophecy and choice', body: 'What the witches say, and what Macbeth decides to do about it.' },
+      { title: 'Marriage and murder', body: 'They plan Duncan’s murder together. He conceals Banquo’s from her until it is done.' },
+      { title: 'Equivocal text', body: 'The evidence of the Folio, and the case for and against revision by Thomas Middleton.' }
     ]
   })
 ];

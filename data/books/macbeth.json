@@ -18,7 +18,7 @@
   "difficulty": 3,
   "lengthNote": "Around 2,100 lines, the shortest of the major tragedies",
   "openingLine": "When shall we three meet again In thunder, lightning, or in rain?",
-  "summary": "Three witches greet a victorious general with a prophecy that he will be king. Within a day he has murdered the king who trusts him, and the rest of the play watches him kill to keep a crown that gives him nothing. It is the shortest of Shakespeare’s tragedies and moves quickly: Macbeth is never given time to reconsider.",
+  "summary": "After a battle, Macbeth and Banquo encounter three witches who predict that Macbeth will become King of Scotland. Encouraged by Lady Macbeth, Macbeth murders King Duncan and takes the throne. His growing suspicion of Banquo and Macduff leads to further violence, while Lady Macbeth becomes increasingly troubled by their part in Duncan’s murder.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of Macbeth",
@@ -30,7 +30,7 @@
       "id": "act-1",
       "label": "Act I",
       "title": "The witches, and the plan to kill Duncan",
-      "summary": "Macbeth and Banquo meet the witches on the heath and hear that Macbeth will be thane of Cawdor and king. When the first title arrives within minutes, the second stops being an absurdity. Lady Macbeth reads his letter, judges him too decent to take the nearest way, and has the murder arranged before he reaches the door.",
+      "summary": "Macbeth and Banquo meet the witches on the heath and hear that Macbeth will be Thane of Cawdor and king. Ross brings news of the first title almost at once, and Macbeth begins to think about the second. Lady Macbeth reads his letter, fears that he is too kind ‘to catch the nearest way’, and is planning the murder before he arrives. In the last scene of the act Macbeth decides against it, and she persuades him to go on.",
       "scenes": [
         {
           "ref": "1.1",
@@ -65,7 +65,7 @@
         {
           "ref": "1.7",
           "title": "The argument",
-          "summary": "Macbeth decides against the murder; his wife changes his mind in under fifty lines."
+          "summary": "Macbeth weighs the reasons against killing Duncan and tells his wife they ‘will proceed no further’; she argues him back into the plan."
         }
       ]
     },
@@ -73,7 +73,7 @@
       "id": "act-2",
       "label": "Act II",
       "title": "Duncan’s murder, and the knocking at the gate",
-      "summary": "Macbeth sees a dagger that is not there, kills Duncan offstage, and comes back unable to say ‘Amen’. The knocking at the gate, the Porter’s drunken joke about hell and the discovery of the body make a private act a public emergency. Malcolm and Donalbain run, which conveniently makes them suspects.",
+      "summary": "Macbeth sees a dagger that is not there, kills Duncan offstage, and comes back troubled that he could not say ‘Amen’. The Porter answers a knocking at the gate, Macduff finds the body, and Macbeth kills the two grooms before they can be questioned. Malcolm and Donalbain leave the country for their own safety, which makes them the suspects.",
       "scenes": [
         {
           "ref": "2.1",
@@ -101,7 +101,7 @@
       "id": "act-3",
       "label": "Act III",
       "title": "Banquo’s murder, and the banquet",
-      "summary": "Banquo suspects and says nothing. Macbeth, who now fears the second half of the prophecy more than the first, hires murderers without telling his wife. Fleance escapes, the ghost sits in Macbeth’s chair at the banquet, and the marriage that planned Duncan’s murder starts to come apart over Banquo’s.",
+      "summary": "Banquo suspects Macbeth but says so only to himself. Macbeth fears the prophecy that Banquo’s descendants will be kings, and hires murderers without telling his wife what he intends. Banquo is killed and Fleance escapes. At the banquet Macbeth sees Banquo’s ghost in his chair, and Lady Macbeth has to send the guests away.",
       "scenes": [
         {
           "ref": "3.1",
@@ -139,7 +139,7 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "The apparitions, and the murder of Macduff’s family",
-      "summary": "Macbeth demands more prophecy and is given three riddles that sound like safety. He orders the killing of Macduff’s wife and children, an act with no strategic purpose at all. In England, Malcolm tests Macduff by pretending to be worse than the tyrant, and the news from home arrives.",
+      "summary": "Macbeth returns to the witches and is shown three apparitions, whose warnings he mostly takes as promises of safety. Told that Macduff has gone to England, he orders the killing of Macduff’s wife and children, although Macduff himself is out of his reach. In England Malcolm tests Macduff by pretending to be worse than Macbeth, and Ross brings the news from Fife.",
       "scenes": [
         {
           "ref": "4.1",
@@ -162,7 +162,7 @@
       "id": "act-5",
       "label": "Act V",
       "title": "The sleepwalking scene, and Macbeth’s death",
-      "summary": "Lady Macbeth washes hands that are clean. Macbeth, told of her death, can find no more feeling in it than a line about tomorrow. Birnam wood moves because the army carries it; the man not of woman born was delivered by caesarean section. Every guarantee holds and every one betrays him.",
+      "summary": "Lady Macbeth walks in her sleep and tries to wash blood from her hands. Macbeth, besieged at Dunsinane, relies on the apparitions’ promises until Malcolm’s soldiers advance behind branches cut from Birnam wood. The queen dies. Macduff tells Macbeth that he was ‘untimely ripp’d’ from his mother’s womb, kills him, and Malcolm is hailed as king.",
       "scenes": [
         {
           "ref": "5.1",
@@ -197,7 +197,7 @@
         {
           "ref": "5.7",
           "title": "Young Siward",
-          "summary": "Macbeth kills a man he cannot fear and begins to look for Macduff."
+          "summary": "Macbeth kills Young Siward, still trusting the promise about men born of women; Macduff searches the field for him."
         },
         {
           "ref": "5.8",
@@ -212,15 +212,15 @@
       "id": "macbeth",
       "name": "Macbeth",
       "role": "Thane of Glamis, then Cawdor, then king of Scotland",
-      "summary": "A soldier praised for a savagery the state approves of, who discovers that the same nerve is unbearable when he uses it for himself. He imagines every murder in full before he commits it and feels every consequence afterwards.",
-      "clue": "A soldier whose imagination is his conscience: he sees the dagger before he uses it and hears the voice that will not let him sleep afterwards.",
+      "summary": "In the opening scenes he is a successful and much-praised soldier, ‘brave Macbeth’ to the wounded sergeant. He sees clearly why he should not kill Duncan and lists the reasons in 1.7, then does it. As king he relies on murder to keep the crown, telling his wife less each time, and by the last act he says that he has ‘almost forgot the taste of fears’.",
+      "clue": "He sees a dagger he cannot take hold of, and after the murder hears a voice cry that he will sleep no more.",
       "firstAppearance": "1.3",
       "relationships": [
         {
           "to": "lady-macbeth",
           "label": "married to",
           "kind": "marriage",
-          "note": "Partners in the first murder, strangers by the third."
+          "note": "They plan the first murder together. He conceals the second from her until it is done."
         },
         {
           "to": "duncan",
@@ -251,7 +251,7 @@
       "id": "lady-macbeth",
       "name": "Lady Macbeth",
       "role": "Macbeth’s wife, later queen",
-      "summary": "She reads her husband accurately in a single speech and organises the murder he cannot organise himself. Her strength is a performance she has to summon, and once the crown is won she has no further part to play, which is where the sleepwalking begins.",
+      "summary": "She judges from her husband’s letter that he wants the crown but will not cheat to get it, and she takes charge of the plan: she drugs the grooms, lays out the daggers and carries them back when Macbeth will not. She also asks spirits to remove her pity, which suggests that she expects it to stop her. In the banquet scene she is still covering for him. She does not appear again until she is seen sleepwalking in 5.1.",
       "clue": "She calls on spirits to unsex her, tells her husband to look like the innocent flower, and later cannot get a spot off a clean hand.",
       "firstAppearance": "1.5",
       "relationships": [
@@ -274,7 +274,7 @@
       "id": "banquo",
       "name": "Banquo",
       "role": "A general, father of Fleance",
-      "summary": "He hears the same prophecy and does nothing with it, which sets him against Macbeth from the start. His silence after Duncan’s death is not innocence either: he suspects Macbeth of foul play and keeps quiet because the prophecy also promised something to him.",
+      "summary": "He hears the witches’ prophecies with Macbeth and warns him that such ‘instruments of darkness’ can tell the truth in order to do harm. He admits that he has dreamt of them and prays against ‘cursed thoughts’, but takes no action. After Duncan’s death he suspects that Macbeth ‘play’dst most foully’ for the crown, and says so only to himself, because the prophecy also promised something to him.",
       "clue": "Told that he will father kings though he will not be one, he is murdered on the road at dusk and comes back to sit in the king’s place at a feast.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -294,7 +294,7 @@
       "id": "duncan",
       "name": "Duncan",
       "role": "King of Scotland",
-      "summary": "Generous, trusting and a poor judge of faces: he says as much about the last thane of Cawdor moments before promoting the next traitor. Shakespeare makes him gentler than the historical king so that the murder costs the audience something.",
+      "summary": "A gracious and trusting king, who says of the traitor Cawdor that ‘he was a gentleman on whom I built an absolute trust’ just as Macbeth, the new Cawdor, comes in. Macbeth himself says that Duncan has been ‘clear in his great office’. In Holinshed’s Chronicles, Shakespeare’s source, Duncan is a younger man and a weak ruler, too lenient to keep order.",
       "clue": "He says there is no art to find the mind’s construction in the face, praises the sweet air at his host’s castle, and is murdered there that night.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -317,7 +317,7 @@
       "id": "macduff",
       "name": "Macduff",
       "role": "Thane of Fife",
-      "summary": "He discovers the body, stays away from the coronation, and leaves for England without warning his household, a decision the play does not let him off. His grief in 4.3 is the one moment where a man is allowed to feel a loss fully before acting on it.",
+      "summary": "He discovers Duncan’s body, stays away from Macbeth’s coronation, and goes to England to join Malcolm without telling his wife. She calls it desertion, and Malcolm also asks why he left his family unprotected. When Ross tells him they are dead he insists that he must ‘feel it as a man’ before he takes revenge.",
       "clue": "He finds his king murdered, stays away from the coronation at Scone, and was from his mother’s womb untimely ripped.",
       "firstAppearance": "2.3",
       "relationships": [
@@ -350,7 +350,7 @@
       "id": "malcolm",
       "name": "Malcolm",
       "role": "Duncan’s elder son, Prince of Cumberland",
-      "summary": "Named heir in 1.4, which is the political fact that makes the prophecy inconvenient. He flees, learns caution, and sounds out Macduff by describing himself as a worse tyrant than Macbeth, a scene that shows a king being made.",
+      "summary": "Named heir in 1.4, which Macbeth at once treats as an obstacle. He leaves for England after his father’s murder and becomes cautious: he tests Macduff by describing himself as a worse ruler than Macbeth, and only takes it back when Macduff despairs of Scotland. He leads the army that defeats Macbeth and speaks the last lines of the play.",
       "clue": "He flees to England after his father’s murder, tests a loyal thane by slandering himself, and has his soldiers hew down boughs to carry before them.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -374,7 +374,7 @@
       "id": "witches",
       "name": "The Weird Sisters",
       "role": "Three witches",
-      "summary": "They tell the truth in a form designed to be misheard. Nothing they say forces anybody to do anything, which is the difficulty: the play never settles whether they cause the future or only describe it accurately enough to be dangerous.",
+      "summary": "Everything they predict comes true, but they never tell Macbeth to do anything, and in 1.3 they say nothing about murder. The play does not settle whether they cause events or only foresee them. In 4.1 their apparitions speak in riddles that Macbeth takes for guarantees.",
       "clue": "They meet in thunder on a heath, hail a soldier by three titles, and leave him sure he is safe until a wood comes to a hill.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -397,7 +397,7 @@
       "id": "lady-macduff",
       "name": "Lady Macduff",
       "role": "Macduff’s wife",
-      "summary": "She gets one scene, and uses it to say the thing nobody else will: that a man who leaves his wife and children unguarded has behaved like a traitor to them, whatever his politics. Her son is killed in front of her, and she is chased off the stage crying ‘Murder!’.",
+      "summary": "She appears in one scene, in which she tells Ross that her husband’s flight was madness and that he ‘loves us not’. She then jokes with her son about finding another husband. A messenger warns her to escape, but the murderers arrive before she can: her son is killed on stage and she runs out crying ‘Murder!’.",
       "clue": "She calls her absent husband a traitor to his family, tells her son she can buy twenty husbands at any market, and is murdered in her own castle.",
       "firstAppearance": "4.2",
       "relationships": [
@@ -415,7 +415,7 @@
       "id": "fleance",
       "name": "Fleance",
       "role": "Banquo’s son",
-      "summary": "He speaks only a few lines and then escapes into the dark, and the second half of the play runs on that escape. James VI and I was held to be descended from Banquo through Fleance.",
+      "summary": "He speaks only a few lines, all of them in 2.1, and escapes when his father is attacked in 3.3. Macbeth calls the escape a return of his ‘fit’, because the witches have promised the crown to Banquo’s descendants. James VI and I was held to be descended from Banquo through Fleance.",
       "clue": "He tells his father the moon is down, carries the torch on the road at dusk, and escapes into the dark when his father is killed.",
       "firstAppearance": "2.1",
       "relationships": [
@@ -435,8 +435,8 @@
     {
       "id": "ambition",
       "name": "Ambition",
-      "summary": "The play is careful to show that ambition is not the same as wanting power. Macbeth has power already and is praised for it; what the witches give him is a way of picturing more, and the picture will not leave him alone. Shakespeare gives the desire a body (a spur, a leap, a fall) and no destination.",
-      "development": "Suggested in 1.3, argued over in 1.7, and by 3.4 it has become momentum: he is so far in blood that going back would be as tedious as going on.",
+      "summary": "Macbeth’s ambition is in place before Lady Macbeth speaks to him: he starts at the witches’ greeting in 1.3 and asks the stars to hide his ‘black and deep desires’ in 1.4. The desire alone does not decide him. In 1.7 he sets it against his duties to Duncan as kinsman, subject and host, admits that ‘vaulting ambition’ is his only motive, and gives up the plan until his wife argues him round.",
+      "development": "It is a thought in 1.3 and a matter for argument in 1.7. By 3.4 Macbeth says that he is so far ‘in blood’ that going back would be as tedious as going on, and his aim has changed from winning the crown to keeping it.",
       "evidence": [
         {
           "quote": "stars-hide-your-fires",
@@ -444,23 +444,23 @@
         },
         {
           "quote": "vaulting-ambition",
-          "note": "Here are the spur, the leap and the fall. Macbeth can name nothing that drives him except the wanting, and he pictures it as a rider who jumps too far and comes down on the other side."
+          "note": "In this image the would-be rider jumps too hard and comes down on the far side of the horse. Macbeth is giving a reason not to act: he has no motive except ambition, and expects it to end in a fall."
         },
         {
           "quote": "yellow-leaf",
-          "note": "What the leap leads to. Macbeth counts what a king should have in old age (honour, love, obedience, friends) and knows he will have none of it."
+          "note": "Macbeth lists what a king might expect in old age (honour, love, obedience, friends) and knows that he will have none of it."
         }
       ]
     },
     {
       "id": "guilt",
       "name": "Guilt and conscience",
-      "summary": "Guilt in this play is physical. It stops a man saying ‘Amen’, it will not wash off, it takes a seat at dinner, and it eventually walks the corridors at night with a candle. Nobody is punished for the murders by the state; they are punished by their own minds and bodies.",
-      "development": "Macbeth’s imagination runs ahead of his conscience in Acts I and II, and his wife’s runs behind hers: she is unshaken at the murder and destroyed by it in Act V.",
+      "summary": "Guilt often shows itself in this play as something physical. Macbeth cannot say ‘Amen’ and thinks he hears a voice; he sees Banquo’s ghost when nobody else does; Lady Macbeth, asleep, scrubs at a spot of blood that is not there. The two of them suffer at different times. He is horrified as soon as Duncan is dead, when she tells him that a little water will clear them of the deed.",
+      "development": "Macbeth’s horror is greatest in Acts II and III and has almost gone by Act V, when he says he has ‘supp’d full with horrors’. Lady Macbeth, who is practical on the night of the murder, reveals in 5.1 that she remembers all of it.",
       "evidence": [
         {
           "quote": "neptunes-ocean",
-          "note": "The blood that will not wash off. Straight after the murder Macbeth is sure that the sea would turn red before his hand came clean."
+          "note": "Straight after the murder Macbeth imagines that his hand would turn the sea red before the sea could wash it clean."
         },
         {
           "quote": "out-damned-spot",
@@ -471,8 +471,8 @@
     {
       "id": "kingship",
       "name": "Kingship and the state",
-      "summary": "Scotland is described as a body: bleeding, sick, needing a physician. Malcolm’s list of the king-becoming graces in 4.3 sets out what Macbeth is not, and the play’s interest is less in who deserves the crown than in what happens to a country when its head is afraid.",
-      "development": "Duncan’s Scotland rewards loyalty in public; Macbeth’s rewards silence; Malcolm’s begins with a promise of order that the audience has been given reason to doubt.",
+      "summary": "Scotland is repeatedly described as a sick or wounded body: it ‘weeps, it bleeds’, and it needs a physician. In 4.3 Malcolm lists the ‘king-becoming graces’, among them justice, mercy and patience, and by doing so describes what Macbeth lacks. The same scene reports that the English king heals the sick by touching them.",
+      "development": "Duncan rewards loyal service in public. Under Macbeth the thanes speak guardedly, and he keeps a paid servant in each of their houses. Malcolm ends the play by making his thanes earls and calling home the exiles.",
       "evidence": [
         {
           "quote": "fears-do-make-us-traitors",
@@ -487,8 +487,8 @@
     {
       "id": "fate",
       "name": "Fate, prophecy and equivocation",
-      "summary": "Every prophecy in the play comes true, and the ones Macbeth relies on mislead him. The apparitions promise safety in terms that are technically exact and practically worthless, which is the same trick the Jesuit doctrine of equivocation was accused of in the Gunpowder Plot trials of 1606.",
-      "development": "The prophecies move from prediction to riddle: Birnam wood does move, and the man not of woman born does exist.",
+      "summary": "The prophecies all come true, but those in Act IV mislead Macbeth by what they leave out. An apparition promises that none ‘of woman born’ shall harm him and does not mention a child delivered by surgery. In 1606 the practice of misleading by a carefully worded truth, or equivocation, was notorious in London because of the trial of the Jesuit Henry Garnet after the Gunpowder Plot. The Porter jokes about an equivocator in 2.3.",
+      "development": "In 1.3 the witches make plain statements about the future. In 4.1 the apparitions speak in conditions that sound impossible to meet, and by the end of the play each has been met.",
       "evidence": [
         {
           "quote": "all-hail",
@@ -496,7 +496,7 @@
         },
         {
           "quote": "birnam-wood",
-          "note": "By Act IV the promises come as riddles. This one is exact, and Macbeth hears it as a guarantee that he cannot lose."
+          "note": "By Act IV the promises come as riddles. The wording is exact, but Macbeth hears ‘until’ as if it meant ‘never’."
         },
         {
           "quote": "untimely-ripp-d",
@@ -507,28 +507,28 @@
     {
       "id": "appearance",
       "name": "Appearance and reality",
-      "summary": "The play opens by declaring that fair is foul, and then shows it again and again: a welcoming castle, a loyal host, an innocent flower, a safe prophecy. Characters repeatedly fail to read each other.",
-      "development": "Duncan cannot find the mind’s construction in the face; by Act IV Malcolm will not trust a face at all, and tests Macduff with a false one of his own.",
+      "summary": "The witches say that ‘fair is foul’ in the first scene, and Macbeth’s first line in the play echoes them. Several later scenes depend on a false appearance: Duncan admires the castle where he will be killed, Lady Macbeth welcomes him, and the hosts act out surprise when the body is found. Characters also misjudge one another without being deceived on purpose, as Duncan did with the first Thane of Cawdor.",
+      "development": "Duncan says in 1.4 that nobody can read a mind in a face. By 4.3 Malcolm has learned not to try: he tells Macduff lies about himself and watches how he reacts.",
       "evidence": [
         {
           "quote": "fair-is-foul",
-          "note": "The witches state the rule in the first scene, before any person in the play has told a lie."
+          "note": "The witches say it in the first scene, before any of the human characters has appeared."
         },
         {
           "quote": "innocent-flower",
-          "note": "Lady Macbeth makes the rule an instruction: when Duncan arrives, Macbeth is to look like one thing and be another."
+          "note": "Lady Macbeth’s advice on how to receive Duncan: Macbeth is to look like one thing and be another."
         },
         {
           "quote": "is-this-a-dagger",
-          "note": "Now Macbeth cannot trust his own eyes. He sees a dagger, cannot take hold of it, and goes the way it points."
+          "note": "Macbeth cannot decide whether to trust his eyes or his hands. He sees a dagger, cannot take hold of it, and follows where it points."
         }
       ]
     },
     {
       "id": "gender",
       "name": "Manhood and gender",
-      "summary": "‘When you durst do it, then you were a man’ is an argument as much as an insult, and it works. The play returns again and again to what manhood is supposed to allow: Macduff’s answer in 4.3, that he must also feel the loss as a man, is offered as a correction to everything Macbeth has been told.",
-      "development": "Lady Macbeth asks to be unsexed in 1.5; Macbeth tells his wife to bring forth men-children only in 1.7; Macduff rejects the equation in 4.3.",
+      "summary": "Lady Macbeth’s argument in 1.7 is that Macbeth was a man when he dared to plan the murder and is not one now. He has just told her that he dares do ‘all that may become a man’, and that to do more is not to be one. Macduff returns to the question in 4.3. Told to ‘dispute it like a man’, he answers that he must also ‘feel it as a man’.",
+      "development": "Lady Macbeth asks to be unsexed in 1.5. In 1.7 Macbeth tells her to bring forth men-children only, and in 3.1 he uses her argument on the murderers he has hired, asking whether they are men or only counted as men. Macduff gives a different account of manhood in 4.3.",
       "evidence": [
         {
           "quote": "unsex-me-here",
@@ -546,37 +546,37 @@
       "id": "equivocation",
       "name": "Equivocation",
       "definition": "Saying something literally true in a form designed to be understood wrongly.",
-      "inThisBook": "The witches’ apparitions and the Porter’s joke about the equivocator who could not equivocate to heaven belong to the same 1606 argument about oaths and mental reservation."
+      "inThisBook": "The apparitions in 4.1 tell the truth in words that Macbeth is bound to misunderstand. In 2.3 the Porter admits to hell an equivocator who ‘could not equivocate to heaven’, probably with the trials of 1606 in mind."
     },
     {
       "id": "blood-imagery",
       "name": "Blood imagery",
       "definition": "A repeated image used to bind separate scenes into one idea.",
-      "inThisBook": "Blood arrives as heroism in 1.2, becomes a stain in 2.2, a debt in 3.4 and a hallucination in 5.1 without ever leaving the stage."
+      "inThisBook": "Blood is a sign of courage in 1.2, where the sergeant’s wounds ‘smack of honour’. In 2.2 it marks the murderers’ hands, in 3.4 Macbeth imagines wading through it, and in 5.1 Lady Macbeth sees and smells it when there is none there."
     },
     {
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A character alone on stage, thinking aloud to the audience.",
-      "inThisBook": "Macbeth’s soliloquies are where the murders actually happen; by Act V they have thinned to a report on how little he feels."
+      "inThisBook": "Macbeth’s soliloquies in 1.7 and 2.1 let the audience hear him consider the murder while the other characters still trust him. Those in 3.1 and 4.1 announce decisions he has already made."
     },
     {
       "id": "antithesis",
       "name": "Antithesis",
       "definition": "Balancing opposed terms against each other inside one line.",
-      "inThisBook": "‘Fair is foul, and foul is fair’ sets the pattern, and the play goes on pairing terms that ought to exclude each other: lost and won, innocent flower and serpent."
+      "inThisBook": "‘Fair is foul, and foul is fair’ is the best-known example. The play often pairs opposites in this way: a battle is lost and won, and the innocent flower has a serpent under it."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
       "definition": "The audience knows something a character on stage does not.",
-      "inThisBook": "Duncan praising the sweetness of the air at Inverness is the clearest case: the audience has just heard what is waiting inside."
+      "inThisBook": "In 1.6 Duncan praises the pleasant air at Inverness. The audience has just heard Lady Macbeth say that he will never leave."
     },
     {
       "id": "pathetic-fallacy",
       "name": "Disordered nature",
       "definition": "Weather and animal behaviour made to answer human action.",
-      "inThisBook": "Horses eat each other, an owl kills a falcon and darkness strangles the day after Duncan’s murder: the killing of a king is reported as a fault in the world."
+      "inThisBook": "After Duncan’s murder Ross and the Old Man report that it is dark at midday, that an owl has killed a falcon, and that Duncan’s horses have eaten each other. They speak of these things as answers to the killing of a king."
     }
   ],
   "quotations": [
@@ -587,7 +587,7 @@
       "reference": "1.1.12",
       "stage": "act-1",
       "context": "The closing couplet of the first scene, spoken by all three witches together.",
-      "analysis": "Twelve lines into the play, the audience is handed its instructions: nothing here will be safely readable. The chiasmus makes two opposed words a closed loop, and the shift into rhymed trochaic tetrameter sets the witches apart from every other voice in the play before they have done anything at all.",
+      "analysis": "The two halves of the line repeat the same words in reverse order, a chiasmus, so that ‘fair’ and ‘foul’ each become the definition of the other. The witches speak mostly in short rhymed lines of four stresses, where the noble characters speak blank verse. Macbeth echoes the phrase in his first line, ‘So foul and fair a day I have not seen’, before he has met them.",
       "themes": [
         "appearance"
       ],
@@ -610,7 +610,7 @@
       "reference": "1.3.50",
       "stage": "act-1",
       "context": "The third of three greetings on the heath, after Glamis and Cawdor.",
-      "analysis": "The sentence does not contain an instruction, a condition or a route. It is the flat future tense that does the damage: Macbeth is told what will be, and spends the play converting a prediction into a plan while believing he is only keeping an appointment.",
+      "analysis": "Banquo notices that Macbeth ‘starts’ at this, though it is good news. The witch says what will happen and gives no reason, condition or instruction. Macbeth supplies the idea of murder himself a little later in the scene, when he speaks of a ‘suggestion’ whose image makes his hair stand on end.",
       "themes": [
         "fate"
       ],
@@ -631,7 +631,7 @@
       "reference": "1.5.14",
       "stage": "act-1",
       "context": "Reading Macbeth’s letter about the prophecy, alone.",
-      "analysis": "She diagnoses him in a single image, and the image is no insult: it grants him a nature she considers a practical obstacle. ‘The nearest way’ is the whole murder rendered as a route on a map, which is the kind of euphemism the couple will need for the next two acts.",
+      "analysis": "Milk is what an infant is fed on, so the phrase makes Macbeth’s kindness something natural to him from birth. Lady Macbeth regards it as an obstacle. ‘The nearest way’ avoids the word murder, and she goes on to say that he wants greatness but would like to win it ‘holily’.",
       "themes": [
         "ambition",
         "gender"
@@ -654,7 +654,7 @@
       "reference": "1.5.39",
       "stage": "act-1",
       "context": "Alone, after learning that Duncan will arrive that night.",
-      "analysis": "The cruelty she wants has to be sent for, which tells the audience she does not already possess it. ‘Crown to the toe’ puts the crown on her body as well as on Duncan’s head, and the request to be unsexed treats womanhood as a set of feelings (pity, remorse, the milk she later names) that would get in the way.",
+      "analysis": "She asks for cruelty because she does not think she has enough of it already. ‘Unsex me’ assumes that pity belongs to her as a woman, and a few lines later she asks the spirits to take her milk ‘for gall’. ‘Crown’ here means the top of the head, although the other sense is hard to miss in a speech about making her husband king.",
       "themes": [
         "gender",
         "ambition"
@@ -678,7 +678,7 @@
       "reference": "1.5.65",
       "stage": "act-1",
       "context": "Instructing Macbeth as Duncan approaches the castle.",
-      "analysis": "The advice is a compressed piece of stage direction: a face to wear and a thing to be. It also answers Duncan’s complaint in the previous scene that there is no art to find the mind’s construction in the face: here is the art, and it belongs to the other side.",
+      "analysis": "The serpent under the flower is a traditional image of treachery. Macbeth is told to manage his face, which his wife has just said is ‘as a book where men may read strange matters’. The previous scene has shown how well this may work on Duncan, who admits that he cannot judge a man’s mind from his face.",
       "themes": [
         "appearance"
       ],
@@ -702,7 +702,7 @@
       "reference": "1.7.1",
       "stage": "act-1",
       "context": "Alone, leaving the banquet at which Duncan is his guest.",
-      "analysis": "Three uses of ‘done’ in fourteen words, and not one of them names the act. The line goes in circles because the speaker will not let the word ‘murder’ into it, and the soliloquy goes on to reject the plan on grounds of consequence more than conscience.",
+      "analysis": "Macbeth says ‘done’ three times in fourteen words without saying what ‘it’ is. The word also shifts in sense: the first ‘done’ means finished with, the others mean carried out. He goes on to consider the likelihood of being repaid in kind, his duties as Duncan’s kinsman, subject and host, and Duncan’s virtues. All of these tell against the murder.",
       "themes": [
         "guilt",
         "ambition"
@@ -725,7 +725,7 @@
       "reference": "1.7.25",
       "stage": "act-1",
       "context": "The end of the soliloquy in which he decides not to kill Duncan.",
-      "analysis": "He can find no reason for the murder except the wanting of it, and he says so as though that settled the matter. The rider who over-leaps the saddle is a comic image for a catastrophic one, and the sentence breaks off before it lands, leaving the fall to the rest of the play.",
+      "analysis": "Macbeth has given several reasons not to kill Duncan and now finds only one motive on the other side. The image is of a rider who vaults at the saddle too hard and falls to the ground beyond it. Lady Macbeth enters before he can finish the sentence, and he tells her that they will ‘proceed no further in this business’.",
       "themes": [
         "ambition"
       ],
@@ -748,7 +748,7 @@
       "reference": "2.1.32",
       "stage": "act-2",
       "context": "Alone at night, moving towards Duncan’s chamber.",
-      "analysis": "The dagger is offered to him handle first, as a servant would offer it: the hallucination is helpfully arranging the murder. He asks a question, and goes on asking: the speech is a man running an experiment on his own mind, and losing.",
+      "analysis": "The handle points towards his hand, so that the dagger seems offered to him. He tries to grasp it, fails, and considers whether it is ‘a dagger of the mind’ produced by a ‘heat-oppressed brain’. He goes on seeing it, now with blood on it, and tells himself that ‘there’s no such thing’: the planned murder is making him see it.",
       "themes": [
         "guilt",
         "appearance"
@@ -772,7 +772,7 @@
       "reference": "2.2.34",
       "stage": "act-2",
       "context": "Immediately after the murder, still holding the daggers.",
-      "analysis": "He reports the sentence without owning it, and the voice uses his name as though he were already a story being told about someone else. Sleep is the first of the ordinary things the murder takes away, and three acts later Lady Macbeth is walking in hers.",
+      "analysis": "The play does not say whether the voice is real; Lady Macbeth asks ‘who was it that thus cried?’ and tells him he is thinking ‘brainsickly’. The voice calls him by name, and in the lines that follow by all his titles, Glamis, Cawdor and Macbeth. Sleeplessness returns later: Macbeth speaks of ‘terrible dreams’ in 3.2, and Lady Macbeth walks in her sleep in 5.1.",
       "themes": [
         "guilt"
       ],
@@ -793,7 +793,7 @@
       "reference": "2.2.60",
       "stage": "act-2",
       "context": "Looking at his hands after Duncan’s murder.",
-      "analysis": "The scale inverts inside four lines: an ocean cannot clean one hand, so the hand stains the ocean. ‘Incarnadine’ and ‘multitudinous’ are Latinate and enormous; ‘making the green one red’ is four monosyllables and a colour. Shakespeare gives the man the grand version and then the plain one, and the plain one is worse.",
+      "analysis": "He begins by asking whether an ocean could clean his hand and ends by imagining his hand colouring the ocean. ‘Multitudinous’ and ‘incarnadine’ are long Latinate words, and the next line says the same thing in short, mostly Old English ones. Lady Macbeth comes back a moment later with her own hands red and says that ‘a little water clears us of this deed’.",
       "themes": [
         "guilt"
       ],
@@ -816,7 +816,7 @@
       "reference": "3.2.38",
       "stage": "act-3",
       "context": "Speaking to Lady Macbeth while concealing the plan to kill Banquo.",
-      "analysis": "The endearment and the scorpions arrive in the same breath, and he tells her about the state of his mind so as to avoid telling her its contents. This is the scene where the marriage stops being a partnership: from here he acts and she is informed afterwards, if at all.",
+      "analysis": "Macbeth tells his wife that he is in torment because Banquo and Fleance are alive. When she asks what is to be done he will not say: ‘Be innocent of the knowledge, dearest chuck’. In Act I she directed the murder, and here she is kept out of one.",
       "themes": [
         "guilt"
       ],
@@ -837,7 +837,7 @@
       "reference": "3.4.128",
       "stage": "act-3",
       "context": "After the guests have been sent away from the ruined banquet.",
-      "analysis": "He quotes a proverb, which is the closest he now comes to a moral framework: murder is described as a creature with an appetite of its own. The grammar has no agent in it anywhere: by Act III he has stopped experiencing his killings as things he decides to do.",
+      "analysis": "The line adapts a proverb based on Genesis 9:6, that whoever sheds blood will have his own blood shed. ‘It’ is left unexplained, and seems to mean both Banquo’s murder and the ghost. Macbeth expects to be found out, and mentions stones and birds that have exposed secret murderers. By the end of the scene he has nevertheless resolved to visit the witches and to go on.",
       "themes": [
         "guilt",
         "fate"
@@ -860,7 +860,7 @@
       "reference": "4.1.97",
       "stage": "act-4",
       "context": "The third apparition, a crowned child holding a tree.",
-      "analysis": "The prophecy hands him an impossibility and he accepts the gift without examining the wrapping, though a child holding a branch has already shown him how the wood will move. Equivocation works here by offering a picture the listener would like to keep; nobody lies.",
+      "analysis": "Macbeth takes this as a promise of safety: ‘Who can impress the forest, bid the tree / Unfix his earth-bound root?’ The apparition who speaks is a crowned child with a tree in his hand, a picture of what will happen when Malcolm’s soldiers carry the boughs. Macbeth describes what he sees and does not ask what it means.",
       "themes": [
         "fate"
       ],
@@ -884,7 +884,7 @@
       "reference": "4.3.210",
       "stage": "act-4",
       "context": "To Macduff, on hearing that his wife and children are dead.",
-      "analysis": "This is the one piece of straightforwardly good advice in the play, and it is about language. Set it against Macbeth, who has spent four acts refusing to name what he is doing; the play’s cure for grief is the opposite of the habit that produced it.",
+      "analysis": "Macduff has pulled his hat over his face and said nothing. Malcolm’s advice is that silent grief breaks the heart. He moves quickly to urging revenge, and it is Macduff who insists on the grief, asking ‘All my pretty ones? Did you say all?’",
       "themes": [
         "guilt",
         "gender"
@@ -907,7 +907,7 @@
       "reference": "5.1.30",
       "stage": "act-5",
       "context": "Sleepwalking, watched by a doctor and her gentlewoman.",
-      "analysis": "She told her husband in 2.2 that a little water clears us of this deed, and she is now scrubbing a hand that has nothing on it. The speech is in prose, which for a queen at this point in a tragedy is itself a diagnosis, and it breaks into fragments that move between all three murders.",
+      "analysis": "On the night of the murder she told Macbeth that a little water would clear them of the deed. She now rubs at a mark that the Doctor and the Gentlewoman cannot see. The scene is in prose, although she has spoken verse until now, and her broken phrases run together Duncan’s blood, the death of Lady Macduff and the burial of Banquo.",
       "themes": [
         "guilt"
       ],
@@ -929,7 +929,7 @@
       "reference": "5.3.22",
       "stage": "act-5",
       "context": "Alone at Dunsinane as the English army approaches.",
-      "analysis": "He itemises exactly what he has lost, in order, and the list is entirely made of relationships. It is the most accurate self-assessment anyone makes in the play, and it changes nothing: within a few lines he is calling for his armour.",
+      "analysis": "‘Sear’ means withered, and the yellow leaf places him in the autumn of his life. The things he lists are all given by other people, and what he has instead is ‘curses, not loud but deep’ and ‘mouth-honour’. He is alone for these lines. When Seyton enters he asks for news and then for his armour.",
       "themes": [
         "ambition",
         "kingship"
@@ -953,7 +953,7 @@
       "reference": "5.5.20",
       "stage": "act-5",
       "context": "On being told that the queen is dead.",
-      "analysis": "Asked to feel something about his wife’s death, he produces a theory of time instead. The repetition flattens the future into a queue, and ‘syllable’ reduces all of history to something merely said aloud, which sets up the walking shadow and the poor player five lines later.",
+      "analysis": "Macbeth has just said that the queen ‘should have died hereafter’, which may mean that she would have died some day in any case, or that her death has come at a bad time. He then turns from her to time in general. The repeated ‘and to-morrow’ slows the line, and ‘creeps’ and ‘petty pace’ make each day as slow and small as the last.",
       "themes": [
         "ambition",
         "fate"
@@ -978,7 +978,7 @@
       "reference": "5.5.25",
       "stage": "act-5",
       "context": "The continuation of the same speech.",
-      "analysis": "The metaphor is aimed at the actor saying it, in a theatre, to people who will go home in an hour. It is the bleakest thing in the play and also the most theatrically self-aware: the man who wanted to be remembered as king describes existence as a performance nobody will recall.",
+      "analysis": "‘Shadow’ could mean an actor in Shakespeare’s time, so the two images belong together. ‘Poor’ can mean pitiable or unskilled, and ‘struts and frets’ describes overacting. An audience in the theatre hears an actor say that an actor is soon forgotten. The speech goes on to compare life to ‘a tale told by an idiot’.",
       "themes": [
         "ambition"
       ],
@@ -1001,7 +1001,7 @@
       "reference": "5.8.17",
       "stage": "act-5",
       "context": "In single combat with Macbeth, answering the claim that no man of woman born can harm him.",
-      "analysis": "The last guarantee fails on a technicality, and the technicality is a birth. Macbeth’s answer, that the word has ‘cow’d my better part of man’, admits the whole trick: he had been fighting on the strength of a sentence more than an army.",
+      "analysis": "Macduff was delivered by what is now called a caesarean section, so he was not ‘born’ in the ordinary sense. Macbeth says the news has ‘cow’d my better part of man’ and curses the ‘juggling fiends’ who have misled him by a double meaning. He refuses to fight, and changes his mind only when Macduff threatens to put him on show as a captive.",
       "themes": [
         "fate"
       ],
@@ -1024,7 +1024,7 @@
       "reference": "4.2.4",
       "stage": "act-4",
       "context": "To Ross, on learning that her husband has fled to England.",
-      "analysis": "In six words she convicts Macduff of the thing the whole play is about: acting on fear and calling it strategy. She is defending nobody, least of all herself, and the scene that follows makes her the only character permitted to be simply right.",
+      "analysis": "Lady Macduff argues that Macduff’s flight makes him look guilty although he has done nothing: ‘when our actions do not, / Our fears do make us traitors’. She can also mean that he has betrayed his family. Ross answers that she cannot know ‘whether it was his wisdom or his fear’, and the play does not say which it was.",
       "themes": [
         "kingship",
         "appearance"
@@ -1046,7 +1046,7 @@
       "reference": "5.1.64",
       "stage": "act-5",
       "context": "After watching Lady Macbeth sleepwalk.",
-      "analysis": "Medicine hands the case over: what is wrong with her is not a condition. The line pairs with Macbeth’s demand two scenes later that the same doctor pluck a rooted sorrow from the memory, and with Scotland itself, repeatedly described as a patient nobody can treat.",
+      "analysis": "The Doctor has overheard enough to know that her illness comes from what she has done, and he thinks she needs a priest, ‘the divine’. He also orders anything she might harm herself with to be removed. In 5.3 Macbeth asks him to ‘minister to a mind diseased’ and is told that ‘therein the patient / Must minister to himself’.",
       "themes": [
         "guilt",
         "kingship"
@@ -1068,7 +1068,7 @@
       "reference": "1.4.52",
       "stage": "act-1",
       "context": "Aside, immediately after Duncan names Malcolm his heir.",
-      "analysis": "The first thing he does after the obstacle appears is ask the universe to look away. Light and dark run through the whole play as a moral lighting rig, and here Macbeth is operating it himself: he wants not to be seen, even by himself.",
+      "analysis": "Macbeth speaks aside, as Duncan goes on praising him to Banquo. Asking the stars to go dark is a way of admitting that his desires are ones he would not want seen. He goes on to wish that his eye would not watch his own hand. Lady Macbeth calls for darkness in the next scene, in ‘Come, thick night’.",
       "themes": [
         "ambition",
         "appearance"
@@ -1090,7 +1090,7 @@
     {
       "year": 1040,
       "label": "The historical Macbeth becomes king of Alba",
-      "detail": "He ruled for seventeen years, a reign Shakespeare compresses to a few violent months.",
+      "detail": "He ruled for seventeen years. The play gives no dates, but its events seem to follow one another much more quickly.",
       "kind": "context"
     },
     {
@@ -1120,13 +1120,13 @@
     {
       "year": 1605,
       "label": "The Gunpowder Plot",
-      "detail": "The conspiracy and its trials put the word ‘equivocation’ into everyday London use.",
+      "detail": "The plot was discovered on 5 November. At the trials that followed, the Jesuit teaching on equivocation was used as evidence against Henry Garnet, and the word became notorious.",
       "kind": "context"
     },
     {
       "year": 1606,
       "label": "Macbeth most likely written and first performed",
-      "detail": "The Porter’s equivocator is the strongest internal evidence for the date.",
+      "detail": "There is no record of the first performance. The Porter’s joke about an equivocator is usually taken as a reference to Garnet’s trial in March 1606.",
       "kind": "work"
     },
     {

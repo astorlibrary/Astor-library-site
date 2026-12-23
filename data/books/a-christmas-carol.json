@@ -15,7 +15,7 @@
   "difficulty": 2,
   "lengthNote": "Five staves and around 30,000 words, short enough to be read aloud in an evening, which is what Dickens did with it",
   "openingLine": "Marley was dead, to begin with.",
-  "summary": "A moneylender who has organised his whole life around refusal is visited in one night by his dead partner and three spirits, and shown his own childhood, the households he has never entered and a grave nobody visits. Dickens calls the divisions staves, as if they were verses of a carol, because the book is meant to be performed, and what matters in the end is that Scrooge pays, visits and turns up the next morning; feeling sorry is not enough.",
+  "summary": "On Christmas Eve the miserly Ebenezer Scrooge turns away his nephew, two charity collectors and any suggestion that the season should cost him money. That night the ghost of his dead partner, Jacob Marley, warns him that he must change, and three spirits show him his past, the Christmas other people are keeping without him, and a future in which nobody mourns his death. On Christmas morning he begins to live differently. Dickens called the five chapters staves, as if the story were a carol.",
   "referenceStyle": "stave",
   "sourceText": {
     "label": "Standard Ebooks text of A Christmas Carol",
@@ -27,7 +27,7 @@
       "id": "stave-1",
       "label": "Stave I",
       "title": "Marley’s Ghost",
-      "summary": "Scrooge is defined entirely by what he turns away: his nephew’s invitation, two charity collectors, his clerk’s fire. Then his dead partner arrives dragging the cash-boxes and ledgers he accumulated instead of a life, and promises three more visitors.",
+      "summary": "On Christmas Eve Scrooge refuses his nephew’s invitation to dinner, sends two charity collectors away with nothing, and grudges his clerk a fire and a day’s holiday. At home he is visited by the ghost of his partner, Marley, dead seven years, who drags a chain of cash-boxes, keys and ledgers. Marley tells him that he will be visited by three spirits and that they are his only chance of escaping the same fate.",
       "scenes": [
         {
           "ref": "Counting house",
@@ -35,11 +35,11 @@
         },
         {
           "ref": "The knocker",
-          "summary": "Marley’s face appears in the door knocker, and Scrooge explains it away by arguing with his own digestion."
+          "summary": "Marley’s face appears in Scrooge’s door knocker. When the ghost itself enters, Scrooge blames his digestion."
         },
         {
           "ref": "Marley’s chain",
-          "summary": "The ghost states the book’s thesis, that mankind should have been his business, and sets out the terms of the visitations."
+          "summary": "The ghost explains the chain he forged in life, says that mankind should have been his business, and sets out when the spirits will come."
         }
       ]
     },
@@ -47,19 +47,19 @@
       "id": "stave-2",
       "label": "Stave II",
       "title": "The First of the Three Spirits",
-      "summary": "The Ghost of Christmas Past shows scenes Scrooge cannot alter and does not dispute: the boy left at school, Fezziwig’s ball, and Belle releasing him from an engagement he has already broken in everything but name. The spirit never argues; it simply declines to stop.",
+      "summary": "The Ghost of Christmas Past takes Scrooge to scenes from his own life: the school where he was left alone at Christmas, Fezziwig’s ball when he was an apprentice, and the day Belle released him from their engagement because he had come to love money more than her. He is moved by the first two and begs to be spared the last. In the end he forces the spirit’s cap down over its light.",
       "scenes": [
         {
           "ref": "The schoolroom",
-          "summary": "A solitary child left behind at the holidays, and an old man crying at the sight of himself."
+          "summary": "Scrooge sees himself as a boy left behind at school for the holidays, and weeps."
         },
         {
           "ref": "Fezziwig’s ball",
-          "summary": "An employer who spends a small sum and buys enormous happiness, which Scrooge himself points out."
+          "summary": "Fezziwig stops work and gives his apprentices and neighbours a dance. Scrooge defends him when the spirit says that it cost very little."
         },
         {
           "ref": "Belle’s release",
-          "summary": "She names the golden idol that has taken her place, and wonders whether he would choose her now."
+          "summary": "Belle says that a golden idol has displaced her, and that Scrooge would not choose a poor girl now."
         }
       ]
     },
@@ -67,19 +67,19 @@
       "id": "stave-3",
       "label": "Stave III",
       "title": "The Second of the Three Spirits",
-      "summary": "The present is shown as a series of doors opening: the Cratchits’ dinner in Camden Town, Fred’s party, miners, lighthouse keepers and sailors all keeping the day. The spirit quotes Scrooge’s own words about the surplus population back at him, and then lifts his robe on two starved children.",
+      "summary": "The Ghost of Christmas Present shows Scrooge how others are keeping the day: the Cratchits at dinner in Camden Town, miners, lighthouse keepers and sailors, and Fred’s party. When Scrooge asks whether Tiny Tim will live, the spirit answers with Scrooge’s own remark about the surplus population. At the end he shows him two starving children, Ignorance and Want, sheltering under his robe.",
       "scenes": [
         {
           "ref": "The Cratchits’ dinner",
-          "summary": "A small goose made to go round, and Tiny Tim’s blessing, immediately shadowed by the spirit’s answer about the empty seat."
+          "summary": "The Cratchits make a small goose go round eight people, Tiny Tim gives his blessing, and Scrooge learns that the boy may not live."
         },
         {
           "ref": "Fred’s party",
-          "summary": "Scrooge watches himself become a parlour game and laughs before he can stop himself."
+          "summary": "Fred’s guests play a guessing game whose answer is Scrooge. He watches unseen and begins to enjoy the party."
         },
         {
           "ref": "Ignorance and Want",
-          "summary": "Two children under the robe, named as Man’s and not the spirit’s, with a warning about which of them is the more dangerous."
+          "summary": "The spirit says that the two children are Man’s, and warns Scrooge above all against the boy, Ignorance."
         }
       ]
     },
@@ -87,19 +87,19 @@
       "id": "stave-4",
       "label": "Stave IV",
       "title": "The Last of the Spirits",
-      "summary": "The final spirit says nothing at all, so Scrooge has to do the interpreting himself: businessmen bargaining over whether to attend a cheap funeral, a charwoman selling bed-curtains stripped from a corpse, an unwatched body, and a family relieved by a death. Only at the grave is the name supplied.",
+      "summary": "The last spirit does not speak, and Scrooge has to work out what he is being shown. Businessmen joke about a cheap funeral, a pawnbroker’s customers sell a dead man’s belongings, a body lies unwatched, a couple in debt are relieved to hear of the death, and the Cratchits mourn Tiny Tim. In a churchyard he reads his own name on the neglected grave.",
       "scenes": [
         {
           "ref": "On ’Change",
-          "summary": "Merchants treat a death as a minor scheduling question, and Scrooge listens without recognising the subject."
+          "summary": "Merchants discuss whether to attend a funeral and agree to go if lunch is provided. Scrooge does not realise whose it is."
         },
         {
           "ref": "Old Joe’s shop",
-          "summary": "The dead man’s curtains, shirt and blankets are haggled over by the people who were nearest him at the end."
+          "summary": "A charwoman, a laundress and an undertaker’s man sell what they have taken from the dead man, including his bed-curtains and the shirt he was to be buried in."
         },
         {
           "ref": "The churchyard",
-          "summary": "Scrooge wants to know whether these are shadows of what will be or only of what may be, and reads his own name on the stone."
+          "summary": "Scrooge asks whether these are things that will be or only things that may be, reads his own name on the stone, and promises to change."
         }
       ]
     },
@@ -107,7 +107,7 @@
       "id": "stave-5",
       "label": "Stave V",
       "title": "The End of It",
-      "summary": "The bed-curtains are still hanging, which is the proof Scrooge wants. The last stave is made of errands: a turkey bought, a donation whispered, a dinner attended, a salary raised. Dickens will not let the change stand as a private feeling.",
+      "summary": "Scrooge wakes on Christmas morning and finds that he still has time. He sends a turkey to the Cratchits, promises the charity collector a large sum, and goes to Fred’s dinner. The next day he raises Bob’s salary. The narrator says that he kept his word, and that Tiny Tim did not die.",
       "scenes": [
         {
           "ref": "Christmas morning",
@@ -119,7 +119,7 @@
         },
         {
           "ref": "The counting house",
-          "summary": "Bob Cratchit arrives eighteen and a half minutes late, is threatened with a raise, and is told to buy more coal."
+          "summary": "Bob arrives eighteen and a half minutes late. Scrooge pretends to be angry, then raises his salary and tells him to buy another coal-scuttle."
         }
       ]
     }
@@ -129,8 +129,8 @@
       "id": "scrooge",
       "name": "Ebenezer Scrooge",
       "role": "Moneylender, surviving partner of Scrooge and Marley",
-      "summary": "A man whose coldness is described as a climate he carries about with him. Dickens gives him wit, arguing with his own hallucination about undigested beef, which is why his conversion can be believed: the intelligence was never missing, only the use he put it to.",
-      "clue": "He argues that a ghost may be a crumb of cheese, reads his own name on a headstone, and ends by buying a turkey too big for a boy to carry.",
+      "summary": "A rich and solitary man of business who will not give, lend or accept anything that might tie him to other people. He is quick-witted, and tries to joke and argue his way out of believing in Marley’s ghost. The first scenes the spirits show him, of his lonely childhood, are the first to make him weep. By the end he is generous to the people he had refused in Stave I.",
+      "clue": "He argues that a ghost may be a crumb of cheese, reads his own name on a gravestone, and sends a clerk a turkey twice the size of the clerk’s youngest son.",
       "firstAppearance": "Stave I",
       "relationships": [
         {
@@ -173,8 +173,8 @@
       "id": "marley",
       "name": "Jacob Marley",
       "role": "Scrooge’s dead partner",
-      "summary": "Seven years dead and still doing the accounts. He is punished for a narrow idea of business more than for any cruelty, and his chain is made of the objects of his trade, so we see the moral before anyone states it.",
-      "clue": "He wears cash-boxes, ledgers and keys as a chain, and corrects the meaning of one word in a way that sets up the whole book.",
+      "summary": "He has been dead for seven years and has travelled without rest since. His chain is made of the things he worked with: cash-boxes, keys, padlocks, ledgers, deeds and purses. He tells Scrooge that it was made in life and that Scrooge’s own is already longer. He gives his reason for coming as the hope of saving his partner.",
+      "clue": "He wears cash-boxes, ledgers and keys as a chain, and says that mankind should have been his business.",
       "firstAppearance": "Stave I",
       "relationships": [
         {
@@ -191,8 +191,8 @@
       "id": "bob-cratchit",
       "name": "Bob Cratchit",
       "role": "Scrooge’s clerk",
-      "summary": "Fifteen shillings a week, a white comforter instead of a greatcoat, and a coal-box he is not allowed to reach. Dickens is careful to show him sliding on the ice at Cornhill on the way home, so that his goodness reads as more than the patience of a man too tired to object.",
-      "clue": "He tries to warm himself at a candle, drinks a toast to the man who underpays him, and slides down a lane of boys on his way back to Camden Town.",
+      "summary": "He supports a wife and six children on fifteen shillings a week, works in a cold room, and has a comforter instead of a greatcoat. He is good-humoured: on Christmas Eve he goes down a slide on Cornhill twenty times on his way home. At dinner he proposes Scrooge’s health, which his wife drinks for his sake and the day’s. In the future Scrooge is shown, he breaks down over Tiny Tim’s death.",
+      "clue": "He tries to warm himself at a candle, drinks a toast to the man who underpays him, and slides down the ice with a line of boys on his way home.",
       "firstAppearance": "Stave I",
       "relationships": [
         {
@@ -211,8 +211,8 @@
       "id": "tiny-tim",
       "name": "Tiny Tim",
       "role": "Bob Cratchit’s youngest son",
-      "summary": "He has very few lines and one of them has escaped the book entirely. Dickens stops him being merely pathetic by giving him a thought of his own about being seen in church: he has decided how to use the fact that people notice him.",
-      "clue": "He is carried on his father’s shoulder, hopes the congregation notices his crutch for a reason of his own, and speaks the last four words of the book.",
+      "summary": "The youngest of the Cratchits, who walks with a crutch and is carried on his father’s shoulder. He speaks very little. His father reports that he hoped people would notice him in church, because it might remind them on Christmas Day of ‘who made lame beggars walk’. Whether he will live is the question that most troubles Scrooge in Stave III, and Stave V answers it.",
+      "clue": "He is carried on his father’s shoulder, hopes the congregation will notice his crutch, and is quoted in the last sentence of the book.",
       "firstAppearance": "Stave III",
       "relationships": [
         {
@@ -234,7 +234,7 @@
       "id": "fred",
       "name": "Fred",
       "role": "Scrooge’s nephew",
-      "summary": "He makes the case for Christmas in one long unbroken sentence and admits within it that the season has never earned him a penny, which is the strongest argument available. He keeps inviting his uncle to dinner every year and is refused every year, and goes on asking.",
+      "summary": "The cheerful son of Scrooge’s dead sister, Fan. He admits that Christmas has never put ‘a scrap of gold or silver’ in his pocket and says that it has done him good. Scrooge refuses his invitation every year, and Fred tells his guests that he means to go on asking. When Scrooge does come, Fred welcomes him at once.",
       "clue": "He comes in glowing from the frost, argues that a season which has never made him any money has still done him good, and never stops inviting his uncle to dinner.",
       "firstAppearance": "Stave I",
       "relationships": [
@@ -249,7 +249,7 @@
       "id": "belle",
       "name": "Belle",
       "role": "The woman Scrooge was engaged to",
-      "summary": "She releases him in the gentlest possible terms and the terms are final: they made their contract when they were both poor, he is a different man now, and she doubts he would choose her today. She is right, and he cannot answer.",
+      "summary": "She was engaged to Scrooge when they were both poor and releases him when money has become more important to him than she is. She makes no scene, and wishes him happiness in the life he has chosen. The spirit then shows him her later life, married and with a houseful of children.",
       "clue": "She hands back an engagement without raising her voice, naming the golden idol that has taken her place.",
       "firstAppearance": "Stave II",
       "relationships": [
@@ -267,7 +267,7 @@
       "id": "fezziwig",
       "name": "Mr Fezziwig",
       "role": "The master Scrooge was apprenticed to",
-      "summary": "An employer who spends a few pounds on a party and buys an amount of happiness that Scrooge, watching, can only describe as a fortune. He is there to prove that there is another way of doing business, inside commerce itself.",
+      "summary": "A warm-hearted employer who shuts up shop on Christmas Eve and gives a dance for his workers, family and neighbours. When the spirit remarks that he has spent only a few pounds, Scrooge answers that the happiness he gives ‘is quite as great as if it cost a fortune’. He shows that a man may be in business and treat the people he employs well.",
       "clue": "He calls a halt to work, has the shutters up in a minute, and clears a warehouse for a dance at very small expense.",
       "firstAppearance": "Stave II",
       "relationships": [
@@ -285,8 +285,8 @@
       "id": "ghost-past",
       "name": "The Ghost of Christmas Past",
       "role": "The first of the three spirits",
-      "summary": "A figure that is old and young together, with a jet of light from its head that Scrooge keeps trying to cover. It offers no interpretation of anything it shows, which is the method: the scenes are left to do their own arguing.",
-      "clue": "Its light can be put out with a cap, and it answers every protest by showing one more thing.",
+      "summary": "A figure that looks both like a child and like an old man, with a bright light springing from its head. It asks Scrooge a few pointed questions but mostly lets him look. When he tries to blame it for what he has seen, it answers that these are shadows of things that have been, and ‘that they are what they are, do not blame me!’",
+      "clue": "It looks both young and old, it carries a branch of holly, and its light can be put out with a cap.",
       "firstAppearance": "Stave II",
       "relationships": [
         {
@@ -303,7 +303,7 @@
       "id": "ghost-present",
       "name": "The Ghost of Christmas Present",
       "role": "The second of the three spirits",
-      "summary": "A giant among heaped food who greets Scrooge as a man to be known better, and then spends the stave withholding comfort. He gives Scrooge’s own words about the surplus population back to him unaltered, and finishes by opening his robe on two children he insists belong to mankind.",
+      "summary": "A giant in a green robe who sits among heaps of food and scatters good humour from his torch, especially on poor dinners. He is cheerful until Scrooge asks about Tiny Tim, when he turns Scrooge’s words about the surplus population against him. His life lasts only for the day, and he ages as Scrooge watches. Before he vanishes he shows Scrooge the children Ignorance and Want.",
       "clue": "He sits on a throne of turkeys, geese and chestnuts, ages visibly in a single night, and keeps two starved children under his skirts.",
       "firstAppearance": "Stave III",
       "relationships": [
@@ -321,7 +321,7 @@
       "id": "ghost-future",
       "name": "The Ghost of Christmas Yet to Come",
       "role": "The third and last of the spirits",
-      "summary": "A shrouded shape that never speaks and only points. Because it supplies no commentary, every conclusion in the stave has to be reached by Scrooge himself, which is why the stave frightens him more than the chained ghost did.",
+      "summary": "A tall figure in a black shroud that shows nothing of itself but one hand. It never speaks and answers questions only by pointing. Scrooge says that he fears it more than any spectre he has seen. At the grave, when he begs to be told that he can still change, the hand trembles.",
       "clue": "It is draped, silent, and does nothing throughout but extend one hand.",
       "firstAppearance": "Stave IV",
       "relationships": [
@@ -340,44 +340,44 @@
     {
       "id": "change",
       "name": "Whether a person can change",
-      "summary": "The book claims that a settled character can be remade in one night, a change most Victorian novels take hundreds of pages over. Dickens makes it believable by letting the evidence build up, and by ending with actions: the turkey, the raise, the dinner at Fred’s.",
-      "development": "Scrooge argues with Marley, weeps with the first spirit, is rebuked by the second, and by the last is on his knees asking whether what he has seen is fixed. The last stave answers with what he does.",
+      "summary": "The book has to persuade a reader that a man of Scrooge’s age and habits can change in a night. It prepares for this by showing that he was not always as he is now, and by moving him gradually: he is shaken by Marley, weeps at his own childhood, and asks about Tiny Tim ‘with an interest he had never felt before’. In the last stave the evidence of change is what he does.",
+      "development": "In Stave I Scrooge argues with Marley. By the end of Stave II he is distressed by his past, in Stave III he is ashamed to hear his own words repeated, and in Stave IV he kneels at his grave and promises to change. Stave V shows him keeping the promise.",
       "evidence": [
         {
           "quote": "gravy-than-grave",
-          "note": "Where Scrooge starts. He meets a ghost with a joke and an argument, so the change that follows cannot be put down to fright alone."
+          "note": "At first Scrooge meets the ghost with a joke and an argument."
         },
         {
           "quote": "shadows-that-may-be",
-          "note": "Scrooge puts the theme as a question: is the future fixed, or can it still be altered? The spirit gives no answer, so the answer has to come from what he does next."
+          "note": "Scrooge asks whether what he has seen is certain or can still be prevented. The spirit does not reply in words."
         },
         {
           "quote": "better-than-his-word",
-          "note": "The proof is given in deeds. The narrator reports what Scrooge did and what became of Tiny Tim, and says nothing of how Scrooge felt."
+          "note": "The narrator reports what Scrooge did and what became of Tiny Tim, and says very little about how Scrooge felt."
         }
       ]
     },
     {
       "id": "poverty",
       "name": "Poverty and responsibility",
-      "summary": "Dickens attacks a habit of thought more than wealth itself. Scrooge objects to charity because institutions already exist, and the book takes him to the places where the institutional answer runs out.",
-      "development": "The collectors are refused in Stave I; the same language is turned round on Scrooge in Stave III; Ignorance and Want make the argument visible before Stave IV shows what the refusal costs.",
+      "summary": "Scrooge’s reason for giving nothing is that the poor are already provided for: he pays for the prisons and workhouses and thinks that is enough. The spirits take him to see people for whom it is not. The Cratchits are in work and still cannot afford a doctor for Tiny Tim, and the children Ignorance and Want belong, the spirit says, to mankind as a whole.",
+      "development": "The collectors are refused in Stave I. In Stave III the Ghost of Christmas Present twice repeats Scrooge’s own phrases to him, first about Tiny Tim and then about Ignorance and Want. In Stave V Scrooge finds one of the collectors in the street and makes amends.",
       "evidence": [
         {
           "quote": "are-there-no-prisons",
-          "note": "Scrooge’s case in four words: the poor are already provided for, so nothing more can be asked of him."
+          "note": "Scrooge’s first answer to a request for money is to ask whether the prisons are still open."
         },
         {
           "quote": "own-words",
-          "note": "The spirit puts the same question back to him while Scrooge is looking at two ragged children, and the answer he gave the collectors no longer serves."
+          "note": "Scrooge has just asked whether two ragged children have any refuge. The spirit answers with the questions Scrooge put to the charity collectors."
         }
       ]
     },
     {
       "id": "memory",
       "name": "Memory and time",
-      "summary": "The three spirits are three tenses, and the book’s structure is a grammar lesson. The past gives him evidence: Scrooge weeps at the schoolboy because he has been given the one point of view he has always avoided, his own.",
-      "development": "Past explains, present accuses, future threatens; Stave V gathers all three into a single morning in which Scrooge says he will live in all of them.",
+      "summary": "The spirits show Scrooge his past, then other people’s present, then what may be to come. The past affects him first. He weeps at the sight of himself as a neglected boy, and wishes he had given something to a boy who sang at his door the night before. Remembering how he once felt makes him notice how somebody else might feel.",
+      "development": "Stave II is made of memories, Stave III takes place on the coming Christmas Day, and Stave IV shows an undated future. In Stave IV Scrooge promises to live ‘in the Past, the Present, and the Future’, and he repeats it when he wakes in Stave V.",
       "evidence": [
         {
           "quote": "solitary-child",
@@ -385,15 +385,15 @@
         },
         {
           "quote": "honour-christmas",
-          "note": "Scrooge promises to live in the past, the present and the future together, the three times the spirits have just taken him through."
+          "note": "Scrooge promises to keep the lessons of all three spirits."
         }
       ]
     },
     {
       "id": "business",
       "name": "Business and the meaning of a word",
-      "summary": "Marley’s correction of one noun is the turning point of the whole book. Scrooge and Marley have treated business as a trade; the ghost redefines it as everything a person is answerable for, and the rest of the story puts the new definition to work on a turkey, a coal-box and a salary.",
-      "development": "Stated as doctrine by Marley, dramatised by Fezziwig as something an employer may actually do, and settled in Stave V when Scrooge raises a wage.",
+      "summary": "Scrooge calls Marley ‘a good man of business’, meaning that he made money. Marley answers that mankind was his business, and that his trade was only ‘a drop of water in the comprehensive ocean’ of it. Fezziwig, in the next stave, is a man of business who already behaves as if this were true.",
+      "development": "In Stave I Scrooge tells the collectors that the state of the poor is ‘not my business’. Marley disputes the word later the same evening. In Stave V Scrooge begins to do as Marley said, starting with his own clerk.",
       "evidence": [
         {
           "quote": "mankind-was-my-business",
@@ -401,43 +401,43 @@
         },
         {
           "quote": "fezziwig-power",
-          "note": "Scrooge defends his old master and, without meaning to, describes the power he now holds over Bob Cratchit. A moment later he wishes he could say a word to his clerk."
+          "note": "Scrooge defends his old master and describes the power that he himself has over Bob Cratchit. A moment later he wishes that he could say a word to his clerk."
         }
       ]
     },
     {
       "id": "community",
       "name": "Christmas and community",
-      "summary": "Christmas in the book is a set of open doors: dinners, parties, toasts, games, the ship’s crew and the lighthouse keepers. Its power over Scrooge is that it is happening whether or not he attends, and the spirits’ argument is largely just to show him the attendance.",
-      "development": "Fred’s speech puts the case; Stave III proves it across an absurd range of places; Stave IV shows the alternative, a death nobody feels obliged to attend.",
+      "summary": "Christmas in the book means company: the Cratchits’ dinner, Fred’s party, Fezziwig’s dance, and sailors humming a tune far out at sea. Scrooge has always been free to join in and has refused. The narrator is at least as interested in food, games and dancing as he is in religion, though Tiny Tim and Fred both mention the sacred origin of the day.",
+      "development": "Fred defends Christmas in Stave I. Stave III shows it being kept in places as remote as a lighthouse and a ship. In Stave IV Scrooge sees a death that brings nobody together, and in Stave V he goes to Fred’s for dinner.",
       "evidence": [
         {
           "quote": "fred-on-christmas",
-          "note": "Fred’s case for Christmas is that it is the one time of year when people open themselves to each other. Scrooge ends the conversation by repeating ‘Good afternoon’ until Fred leaves."
+          "note": "Fred says that Christmas is the one time of year when people open their hearts to each other. Scrooge ends the conversation by repeating ‘Good afternoon’ until he leaves."
         },
         {
           "quote": "god-bless-us-every-one",
-          "note": "The Cratchits’ blessing leaves nobody out, and Scrooge is standing unseen in the room when it is said."
+          "note": "The blessing leaves nobody out, and Scrooge is standing unseen in the room when it is given."
         },
         {
           "quote": "god-bless-us-every-one-final",
-          "note": "The book ends on the same words, this time in the narrator’s voice and with Scrooge among the people they cover."
+          "note": "The narrator repeats Tiny Tim’s words at the end of the book, after Scrooge has become a friend of the family."
         }
       ]
     },
     {
       "id": "isolation",
       "name": "Isolation",
-      "summary": "Scrooge’s loneliness is presented as something he has worked at, warning human sympathy to keep its distance. The cruellest stroke is that the future he is shown is simply more of the same, with no one missing him.",
-      "development": "The solitary oyster of Stave I becomes the solitary child of Stave II and the unattended body of Stave IV; the pattern is one life shown three times.",
+      "summary": "The narrator says that Scrooge likes being avoided, and that he warns ‘all human sympathy to keep its distance’. Marley’s ghost says that a spirit which does not go out among other people in life must do so after death. The future Scrooge is shown carries on from the life he has chosen: he dies alone, and nobody grieves.",
+      "development": "He is as solitary as an oyster in Stave I. Stave II shows that he was a solitary child, although not then by choice, and Stave IV shows a body with nobody to watch over it.",
       "evidence": [
         {
           "quote": "solitary-as-an-oyster",
-          "note": "The first portrait of Scrooge is a list of ways of being shut: secret, self-contained, solitary."
+          "note": "The narrator’s first description of Scrooge: he is secret, self-contained and solitary."
         },
         {
           "quote": "walk-abroad",
-          "note": "Marley names the duty Scrooge has avoided, which is to go out among other people, and the penalty for avoiding it."
+          "note": "Marley says what a human spirit is required to do in life, and what happens to one that fails to do it."
         }
       ]
     }
@@ -447,37 +447,37 @@
       "id": "direct-address",
       "name": "Direct address",
       "definition": "A narrator who speaks openly to the reader, arguing, joking and insisting.",
-      "inThisBook": "The book opens by haggling with the reader about a simile (what exactly is dead about a doornail) and only then explains that the point must be conceded or nothing wonderful can follow."
+      "inThisBook": "The narrator talks to the reader from the first page. He wonders why a doornail should be thought particularly dead, decides that it is not for him to disturb the simile, and then insists that Marley’s death must be ‘distinctly understood’ before the story can go on."
     },
     {
       "id": "simile",
       "name": "Simile",
       "definition": "An explicit comparison using like or as.",
-      "inThisBook": "Scrooge is hard as flint, solitary as an oyster and dead as a doornail by proxy; in the last stave the same device returns inverted, as a feather, an angel, a schoolboy and a drunken man in one breath."
+      "inThisBook": "Scrooge is as hard as flint and as solitary as an oyster in Stave I. In Stave V he describes himself in four quick similes, as light as a feather, as happy as an angel, as merry as a schoolboy and as giddy as a drunken man."
     },
     {
       "id": "allegory",
       "name": "Allegory",
       "definition": "Abstractions given bodies and names so an argument can be seen.",
-      "inThisBook": "Ignorance and Want are children with names on them, and Marley’s chain is a balance sheet made wearable; the technique lets Dickens put a social argument on stage without stopping the story."
+      "inThisBook": "The children Ignorance and Want are named after what they represent, and the spirit explains them to Scrooge. Marley’s chain works in a similar way: it is made of the cash-boxes and ledgers that he cared about in life."
     },
     {
       "id": "gothic",
       "name": "Gothic machinery",
       "definition": "Bells, darkness, apparitions, graves and locked rooms used to produce dread.",
-      "inThisBook": "Every Gothic device here does moral work: the knocker, the clanking chain and the shrouded figure all produce evidence as well as atmosphere."
+      "inThisBook": "Dickens uses the properties of a ghost story: a face in a door knocker, a clanking chain, a bell that rings by itself, a shrouded figure and a churchyard. He often mixes them with comedy, as when Scrooge can see through Marley’s body to the buttons on the back of his coat."
     },
     {
       "id": "structural-repetition",
       "name": "Structural repetition",
       "definition": "The same shape repeated with variations so that changes register.",
-      "inThisBook": "Three spirits, three visitations, three refusals in Stave I answered by three acts of generosity in Stave V; the book is built so the reader can hear the rhyme."
+      "inThisBook": "Scrooge refuses his nephew, the collectors and Bob in Stave I, and is generous to each of them in Stave V. The spirits repeat his own phrases to him, and Tiny Tim’s blessing in Stave III returns as the last words of the book."
     },
     {
       "id": "cold-imagery",
       "name": "Cold imagery",
       "definition": "Weather and temperature used to describe a person.",
-      "inThisBook": "Scrooge carries his own low temperature about with him, ices his office in the dog-days and cannot be chilled by any wind. The metaphor is established before a single ghost appears."
+      "inThisBook": "Scrooge carries ‘his own low temperature’ about with him, ices his office in summer, and gives his clerk a fire of a single coal. On Christmas morning, by contrast, the weather is ‘clear, bright, jovial, stirring, cold’."
     }
   ],
   "quotations": [
@@ -487,7 +487,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "The opening sentences of the book.",
-      "analysis": "‘To begin with’ does two jobs: it dates the death, and it marks the fact as a premise the reader has to accept before anything else can follow. Dickens spends the next paragraph arguing about doornails so that the death itself slips past unexamined.",
+      "analysis": "‘To begin with’ can mean that this is where the story starts, or that Marley was dead at the start and may not stay that way. The narrator then spends a paragraph on whether a doornail is really the deadest piece of ironmongery. The joke makes him sound like someone talking to us, and it fixes in our minds the one fact on which the ghost depends.",
       "themes": [
         "change"
       ],
@@ -509,7 +509,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "The first full description of Scrooge, before any action.",
-      "analysis": "Three of the four terms are about being closed more than cruel, and the flint image admits that the fire is in there and has simply never been struck. An oyster is also something that can be opened, which is a quiet promise the book will keep in eighty pages.",
+      "analysis": "Flint gives a spark when it is struck with steel, so the comparison says that Scrooge is hard and also that nobody has ever got any warmth out of him. The oyster is shut tight. Some readers point out that an oyster may contain a pearl; the text mentions only that it is solitary.",
       "themes": [
         "isolation"
       ],
@@ -532,7 +532,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Continuing the opening portrait of Scrooge.",
-      "analysis": "He gives off the cold, so his effect on the people round him is a physical fact, whatever anyone thinks of his manners. ‘One degree’ makes the sentence a measurement, the language Scrooge himself would use.",
+      "analysis": "The narrator talks about Scrooge’s character as if it were weather. The ‘dog-days’ are the hottest part of summer, and even then he makes the office cold; at Christmas, when other people are warmer to each other, he does not thaw by one degree. The coldness is literal as well, since Bob is allowed only a very small fire.",
       "themes": [
         "isolation",
         "business"
@@ -556,7 +556,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Fred answering his uncle’s demand to know what reason he has to be merry.",
-      "analysis": "Fred’s whole defence arrives as a single unbroken sentence with the clauses piling up, which is the opposite of Scrooge’s clipped questions and refusals. He then concedes the accounting point, that Christmas has never put gold or silver in his pocket, and argues that it has done him good anyway, meeting his uncle on his own ground and declining to stay there.",
+      "analysis": "Fred’s defence of Christmas is one very long sentence, and the adjectives pile up as he warms to it. Scrooge has asked what right he has to be merry when he is poor. Fred replies that Christmas has never put any gold or silver in his pocket and that he believes in it all the same. Bob applauds from the next room and is threatened with the sack.",
       "themes": [
         "community",
         "business"
@@ -581,7 +581,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "His first reply to the two gentlemen collecting for the poor.",
-      "analysis": "He answers a request for money with a question about institutions, which moves the conversation from particular people to public provision and lets him leave without giving anything. Four words also make him sound reasonable, and the book spends three staves undoing that impression.",
+      "analysis": "The collectors have asked how much he will give. Scrooge asks in return whether the prisons are open, and then about the workhouses, the treadmill and the Poor Law. He treats the existence of these institutions as a sufficient reason to refuse, since he already helps to pay for them.",
       "themes": [
         "poverty"
       ],
@@ -603,7 +603,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Told that many would rather die than go to the workhouse.",
-      "analysis": "The phrase comes from political economy: it treats people as a quantity in excess of a total, and needs no malice to do it. Dickens stores it carefully, and in Stave III has the Ghost of Christmas Present quote it back word for word while Scrooge is looking at a child who may be the one it applies to.",
+      "analysis": "‘Surplus population’ is the language of political economy, and in particular of the followers of Thomas Malthus, who argued that population tends to outgrow the supply of food. Scrooge uses it of people he has not met. In Stave III the Ghost of Christmas Present repeats the remark when Scrooge asks about Tiny Tim, and Scrooge hangs his head.",
       "themes": [
         "poverty"
       ],
@@ -626,7 +626,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Explaining to Marley’s ghost why he will not believe in it.",
-      "analysis": "A pun under that much pressure is a sign of nerve, and it tells us the man is not stupid, only committed. Dickens needs this joke: a Scrooge with no wit could be frightened into reform, and reform by fright alone is exactly what the last stave has to disprove.",
+      "analysis": "Scrooge has been arguing that the ghost may be ‘an undigested bit of beef’ or ‘a crumb of cheese’. The narrator adds that he was not in the habit of cracking jokes and was trying to keep down his terror. The pun on ‘gravy’ and ‘grave’ is a sign of nerves as much as of wit.",
       "themes": [
         "change"
       ],
@@ -651,7 +651,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Answering Scrooge’s question about why he is fettered.",
-      "analysis": "Free will is named twice in one sentence, which removes any suggestion that this is a punishment imposed from outside. The chain is made of cash-boxes, ledgers and keys, so what he wears is his trade itself, weighed.",
+      "analysis": "‘Forged’ is the word for working metal, and ‘link by link, and yard by yard’ suggests that it took a lifetime. Marley says twice in one sentence that he did it of his own free will. He goes on to tell Scrooge that his chain was as heavy and as long as this seven Christmas Eves ago, and that he has laboured on it since.",
       "themes": [
         "business",
         "change"
@@ -676,7 +676,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "After Scrooge says that Marley was always a good man of business.",
-      "analysis": "The argument is won by repeating a single word until its meaning shifts under it: four uses of ‘business’ in three sentences, each one widening the term. Marley does not tell Scrooge to stop being a man of business; he tells him he has been doing a small part of the job and calling it the whole.",
+      "analysis": "Scrooge has offered a compliment: Marley was always ‘a good man of business’. The ghost repeats the word four times and gives it a different meaning, the things a person ought to be concerned with. Earlier the same day Scrooge had told the charity collectors that the poor were ‘not my business’.",
       "themes": [
         "business",
         "poverty"
@@ -701,7 +701,7 @@
       "reference": "Stave I",
       "stage": "stave-1",
       "context": "Explaining what kind of afterlife he is serving.",
-      "analysis": "The punishment is the neglected duty, performed under compulsion and too late: Marley’s spirit must now travel among the people it never went out to meet in life. It also explains the plot without fuss: Scrooge is about to be walked round London against his will.",
+      "analysis": "Marley explains why he has to wander. In life his spirit never went beyond the counting-house, and now it must travel the world and see what it can no longer share. ‘Walk abroad’ means to go out and about. The three spirits will shortly take Scrooge out to look at his fellow-men while he is still alive.",
       "themes": [
         "business",
         "isolation"
@@ -725,7 +725,7 @@
       "reference": "Stave II",
       "stage": "stave-2",
       "context": "Arriving at the schoolroom of Scrooge’s boyhood.",
-      "analysis": "The ghost describes the boy in the present tense and the third person, so Scrooge hears his own childhood reported as news about a stranger. ‘Solitary’ has already been used of the adult oyster, and the repetition makes loneliness his permanent condition.",
+      "analysis": "Scrooge says that he knows it, and sobs. He was described in Stave I as ‘solitary as an oyster’, and the same word is used here of a child who has been left behind by others. The scene suggests a cause for what he became, though the narrator does not insist on it.",
       "themes": [
         "memory",
         "isolation"
@@ -750,7 +750,7 @@
       "reference": "Stave II",
       "stage": "stave-2",
       "context": "Defending Fezziwig after the spirit remarks that the ball cost only a few pounds.",
-      "analysis": "Dickens notes that Scrooge says this ‘speaking unconsciously like his former, not his latter self’: the argument for decent employment comes out of Scrooge’s own mouth before he has agreed to it. It also states the case in the vocabulary of power and service, where one might expect charity, which is why it will hold in the final stave.",
+      "analysis": "The narrator says that Scrooge is ‘speaking unconsciously like his former, not his latter self’. He is defending Fezziwig from the suggestion that a party costing three or four pounds deserves no praise. The argument applies just as well to himself and Bob Cratchit, as he realises a moment later.",
       "themes": [
         "business",
         "change"
@@ -775,7 +775,7 @@
       "reference": "Stave II",
       "stage": "stave-2",
       "context": "Releasing the young Scrooge from their engagement.",
-      "analysis": "She accuses him of idolatry and then immediately withdraws her own standing to complain about it, which leaves him nothing to push against. ‘Idol’ is the strongest word in the sentence and the only religious one in a scene otherwise conducted entirely in the language of contracts.",
+      "analysis": "Asked what idol has displaced her, she answers ‘A golden one’. To worship an idol is to give a false god what is owed to the true one, so she accuses him of misplaced devotion as well as of greed. She makes the charge quietly, and says that she has no right to complain if money can comfort him.",
       "themes": [
         "memory",
         "business"
@@ -800,7 +800,7 @@
       "reference": "Stave III",
       "stage": "stave-3",
       "context": "Scrooge’s first sight of the second spirit, among heaped food.",
-      "analysis": "The spirit invites him in. In Stave I Scrooge spent the whole evening turning down invitations and sending visitors away. The word ‘man’ at the end is a greeting between equals, said with a warmth that only his nephew has shown him so far.",
+      "analysis": "Scrooge enters ‘timidly’ and does not like to look the spirit in the eye. The spirit has made Scrooge’s own room into a place full of food, light and greenery and invites him into it. In Stave I it was Scrooge who received visitors, and he wanted each of them to leave.",
       "themes": [
         "community",
         "change"
@@ -824,7 +824,7 @@
       "reference": "Stave III",
       "stage": "stave-3",
       "context": "Bob reporting what Tiny Tim said on the way back from church.",
-      "analysis": "Tim has thought about how people look at him and decided what he wants their looking to do, which makes him an agent in the scene, more than an object of pity. The thought reaches the reader at two removes: the child told his father, and the father tells his wife. The boy’s dignity is never staged for effect.",
+      "analysis": "Tim thinks of the people who will look at his crutch, and hopes that the sight will remind them of the miracles of Christ. We hear this from Bob, whose voice is described as tremulous when he tells it. Bob has just said that the boy was ‘as good as gold’ and better.",
       "themes": [
         "poverty",
         "community"
@@ -849,7 +849,7 @@
       "reference": "Stave III",
       "stage": "stave-3",
       "context": "The end of the Cratchits’ Christmas toast.",
-      "analysis": "‘The last of all’ places him at the end of a queue of speakers, the smallest voice in the room, and Dickens gives the line no emphasis whatever. It returns as the last sentence of the book, by which time the reader has been shown a future in which it was not said.",
+      "analysis": "Bob has said ‘God bless us!’ and the family has repeated it. Tim adds ‘every one’. ‘The last of all’ means that he spoke last, but Scrooge at once asks the spirit whether the boy will live, and the answer is that there will be a vacant seat if nothing changes.",
       "themes": [
         "community",
         "poverty"
@@ -873,7 +873,7 @@
       "reference": "Stave III",
       "stage": "stave-3",
       "context": "Revealing the two children clinging beneath his robe.",
-      "analysis": "The spirit has just said the children belong to Man, which places the responsibility before the allegory arrives. Ignorance is ranked above Want as the greater danger, a specific political claim about schooling, and ‘unless the writing be erased’ leaves the sentence open in a book whose whole subject is whether a foreseen end can be changed.",
+      "analysis": "The children are described as ‘wretched, abject, frightful, hideous, miserable’. The spirit warns Scrooge most strongly against Ignorance. Dickens had visited a ragged school in London that September and was campaigning for the education of poor children. ‘Unless the writing be erased’ says that the danger can still be averted.",
       "themes": [
         "poverty",
         "change"
@@ -897,7 +897,7 @@
       "reference": "Stave III",
       "stage": "stave-3",
       "context": "The spirit’s final words, immediately after showing Ignorance and Want.",
-      "analysis": "Nothing is added and nothing is explained; the whole rebuke consists of Scrooge’s own sentences handed back at the right moment. Dickens has waited two staves to use them, and the delay is what gives the repetition its force: the reader recognises the words before Scrooge does.",
+      "analysis": "Scrooge has asked whether the children have ‘no refuge or resource’. The spirit replies in the words Scrooge used to the charity collectors in Stave I, and then vanishes as the clock strikes twelve. Scrooge is given no opportunity to answer.",
       "themes": [
         "poverty"
       ],
@@ -921,7 +921,7 @@
       "reference": "Stave IV",
       "stage": "stave-4",
       "context": "At the neglected grave, before he is made to read the name on it.",
-      "analysis": "This is the question the whole book turns on, and the silent spirit will not answer it. Scrooge is asking about grammar, the difference between a future tense and a conditional, and the novella’s answer is that the difference is made entirely of what he does on Christmas morning.",
+      "analysis": "Scrooge sees a difference between what is bound to happen and what will happen if nothing changes. He goes on to argue that if people alter their conduct ‘the ends will change’. The spirit continues to point at the grave without speaking, and its hand begins to tremble only when he promises to reform.",
       "themes": [
         "change",
         "memory"
@@ -946,7 +946,7 @@
       "reference": "Stave IV",
       "stage": "stave-4",
       "context": "Clutching at the robe of the last spirit, beside his own headstone.",
-      "analysis": "He promises to keep all three tenses going together, which is what the book has just done to him. ‘Try’ is the honest word: the vow is made in terror at a graveside, and Dickens gives a whole stave to finding out whether it survives daylight.",
+      "analysis": "The three times are the ones the spirits have shown him, so he is promising not to forget any part of what he has learned. ‘Try’ admits that it may be difficult. He makes the promise while clutching the spirit’s hand. A moment later the phantom shrinks and turns into his bedpost.",
       "themes": [
         "change",
         "memory"
@@ -970,7 +970,7 @@
       "reference": "Stave V",
       "stage": "stave-5",
       "context": "Christmas morning, tangled in his own stockings.",
-      "analysis": "The similes that fixed him in Stave I, hard as flint and solitary as an oyster, come back running the other way, four of them in a row. Two of them, the schoolboy and the drunken man, restore exactly the parts of a life the earlier staves showed him losing.",
+      "analysis": "He is laughing and crying at the same time, and so excited that he has got tangled in his stockings. The four similes come one after another without a pause. In Stave I the narrator compared him to flint and an oyster, and here he compares himself to things that are light, happy, merry and giddy.",
       "themes": [
         "change"
       ],
@@ -993,7 +993,7 @@
       "reference": "Stave V",
       "stage": "stave-5",
       "context": "The narrator’s account of what followed.",
-      "analysis": "‘Who did not die’ is slipped in as a subordinate clause, as though it were incidental, and it is the single most important fact in the book. Dickens measures the conversion by what happens to other people, which is why the sentence says what Scrooge was to somebody.",
+      "analysis": "The vision in Stave III made Tiny Tim’s death depend on whether ‘these shadows remain unaltered’, and the narrator settles the matter in a clause of four words. ‘Second father’ goes beyond paying Bob more: Scrooge has become part of the family’s life.",
       "themes": [
         "change",
         "business"
@@ -1017,7 +1017,7 @@
       "reference": "Stave V",
       "stage": "stave-5",
       "context": "The last sentence of the novella.",
-      "analysis": "The book closes by handing its last words to its smallest character, and by putting them in the past tense of reported speech (‘observed’), as though the blessing were a settled matter of record. The capitals are new since Stave III: the same four words, now printed as a title.",
+      "analysis": "The narrator gives the last words to Tiny Tim, repeating what he said over the Christmas dinner in Stave III. Dickens has just wished that the knowledge of how to keep Christmas ‘be truly said of us, and all of us’, so that ‘every one’ includes the reader.",
       "themes": [
         "community",
         "change"
@@ -1039,13 +1039,13 @@
     {
       "year": 1812,
       "label": "Dickens born in Portsmouth",
-      "detail": "The family’s later collapse into debt gave him the clerk’s-eye view of London money that runs through the novella.",
+      "detail": "His father was imprisoned for debt in 1824, and Dickens, aged twelve, was sent to work in a blacking warehouse.",
       "kind": "author"
     },
     {
       "year": 1834,
       "label": "Poor Law Amendment Act",
-      "detail": "The workhouse system Scrooge names so confidently when he is asked for a donation.",
+      "detail": "The Act grouped parishes into unions, each with a workhouse, and made conditions there harsh so that people would avoid asking for relief. Scrooge asks whether the ‘Union workhouses’ are still in operation.",
       "kind": "context"
     },
     {
@@ -1081,7 +1081,7 @@
     {
       "year": 1870,
       "label": "Dickens dies at Gad’s Hill",
-      "detail": "By then the public readings had made Scrooge a role as much as a character.",
+      "detail": "He had given his last public reading, which included the Carol, in March of that year.",
       "kind": "author"
     },
     {
@@ -1141,7 +1141,7 @@
       "essay": "A Box of Novels",
       "work": "Fraser’s Magazine",
       "year": "1844",
-      "summary": "Thackeray brushed aside the objections of other reviewers and called the *Carol* ‘a national benefit, and to every man or woman who reads it a personal kindness’."
+      "summary": "Thackeray called the *Carol* ‘a national benefit, and to every man or woman who reads it a personal kindness’."
     },
     {
       "critic": "Edmund Wilson",

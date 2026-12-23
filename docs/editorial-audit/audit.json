@@ -1,0 +1,151 @@
+{
+ "title:a-christmas-carol": {
+  "changes": 190,
+  "issues": [
+   "Counted 'God bless us, every one' as four words",
+   "Said the spirit repeats Scrooge's 'surplus population' speech word for word (it is adapted)",
+   "Said the last spirit gives no sign at all (its hand trembles)"
+  ],
+  "pages": [
+   "data/books/a-christmas-carol.json",
+   "books/a-christmas-carol",
+   "study/a-christmas-carol",
+   "passage-room/christmas-carol-prisons"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
+   "https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Dickens's September 1843 ragged-school visit, the abandoned 1843 pamphlet and the film credits were not checked against a primary source"
+  ]
+ },
+ "title:frankenstein": {
+  "changes": 214,
+  "issues": [
+   "Said Victor is tried and acquitted of Clerval's murder (a grand jury rejects the bill)",
+   "Placed 'Cursed, cursed creator' after the burning of the cottage (it is before)",
+   "Said Victor finds nothing to blame in his upbringing (he blames his father over Agrippa)",
+   "Counted 'You are my creator, but I am your master' as six words",
+   "Misquoted 'spark of being' as 'spark of existence' in Victor's mouth",
+   "Attributed to Godwin an argument about capacity for feeling that could not be sourced; removed",
+   "Said 'thou' was the language of intimacy in 1818"
+  ],
+  "pages": [
+   "data/books/frankenstein.json",
+   "books/frankenstein",
+   "study/frankenstein",
+   "passage-room/frankenstein-adam"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/mary-shelley/frankenstein"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Whether Margaret Saville's maiden name is Walton is an inference and is now worded as one"
+  ]
+ },
+ "title:jekyll-and-hyde": {
+  "changes": 195,
+  "issues": [
+   "Said the other half of the cane is found in Jekyll's house (it is in Hyde's rooms in Soho)",
+   "Placed 'slowly losing hold' after the Regent's Park change",
+   "Said 'apelike' is the closest the book comes to describing Hyde (also 'troglodytic')",
+   "Said the Carew murder is the only event narrated as it happens"
+  ],
+  "pages": [
+   "data/books/jekyll-and-hyde.json",
+   "books/jekyll-and-hyde",
+   "study/jekyll-and-hyde",
+   "passage-room/jekyll-duality"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The family's account of a burned first draft rests on later testimony by Lloyd Osbourne and Fanny Stevenson",
+   "The link between the stage version and the Whitechapel murders is reported from general reference knowledge"
+  ]
+ },
+ "title:macbeth": {
+  "changes": 151,
+  "issues": [
+   "Said Macbeth is 'never given time to reconsider' (1.7 contradicts it)",
+   "Said the murder happens within a day of the prophecy (Banquo, 2.1: 'I dreamt last night of the three weird sisters')",
+   "Miscounted 'making the green one red' as four monosyllables and a colour",
+   "Said Lady Macbeth has no further part to play after the crown (she manages the banquet)",
+   "Placed the murders in the soliloquies"
+  ],
+  "pages": [
+   "data/books/macbeth.json",
+   "books/macbeth",
+   "books/macbeth-expanded-scholarly-edition",
+   "study/macbeth",
+   "passage-room/macbeth-is-this-a-dagger",
+   "passage-room/macbeth-tomorrow-and-tomorrow",
+   "passage-room/macbeth-unsex-me-here"
+  ],
+  "sources": [
+   "https://shakespeare.mit.edu/macbeth/full.html"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Holinshed's Duncan as younger and weaker, the Genesis 9:6 proverb and Polanski's ending are stated from general reference knowledge and have not been checked against the originals in this audit"
+  ]
+ },
+ "title:othello": {
+  "changes": 243,
+  "issues": [
+   "Said Iago almost never lies outright (Cassio's dream, the beard-wiping and the supposed confession are lies)",
+   "Said Emilia does not ask why Iago wants the handkerchief (she does)",
+   "Said Iago never has to use Brabantio's warning himself (3.3: 'She did deceive her father, marrying you')",
+   "Said Othello never asks how the handkerchief travelled (he asks Cassio in 5.2)",
+   "Said the handkerchief passes through five pairs of hands (six)",
+   "Said Emilia is the first person to contradict Othello in Cyprus",
+   "Called Iago's last speech a couplet"
+  ],
+  "pages": [
+   "data/books/othello.json",
+   "books/othello",
+   "books/othello-expanded-scholarly-edition",
+   "study/othello",
+   "passage-room/othello-trifles-proof"
+  ],
+  "sources": [
+   "https://shakespeare.mit.edu/othello/full.html"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Fishburne as the first Black actor in a major English-language film of the play follows standard film reference works"
+  ]
+ },
+ "title:romeo-and-juliet": {
+  "changes": 201,
+  "issues": [
+   "Said nobody speaks up for Juliet in 3.5 (the Nurse and Lady Capulet both rebuke Capulet)",
+   "Said there are three street brawls (there are two, 1.1 and 3.1)",
+   "Counted 'It is the east, and Juliet is the sun' as nine monosyllables and a name (eight)",
+   "Said Juliet makes no speech to Romeo's body",
+   "Gave 'Poor sacrifices of our enmity' to the Prince (Capulet)",
+   "Said the Nurse speaks prose in 3.5 and is on stage for 'Go, counsellor'",
+   "Said Balthasar's news is true",
+   "Called Benvolio's report the fairest account (he omits that Mercutio drew first)",
+   "Called the Queen Mab speech the longest flight of fancy Shakespeare had written"
+  ],
+  "pages": [
+   "data/books/romeo-and-juliet.json",
+   "books/romeo-and-juliet",
+   "study/romeo-and-juliet",
+   "passage-room/romeo-and-juliet-light"
+  ],
+  "sources": [
+   "https://shakespeare.mit.edu/romeo_juliet/full.html"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Date given as 1594-96 on both pages; some scholars prefer 1591"
+  ]
+ }
+}
