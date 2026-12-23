@@ -334,7 +334,7 @@ module.exports = [
     edition: [
       "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. Its guidance keeps track of the twin plot and the movement between Orsino’s court and Olivia’s household, while giving songs, jokes and shifts in address the attention they require in performance.",
       "The contextual sections explain the festive associations of Twelfth Night, the first recorded performance at the Middle Temple in 1602 and the theatrical effect of Viola’s disguise on a stage where female roles were originally played by boys. The play’s chief narrative source is set beside Shakespeare’s changes to Olivia, Malvolio, Feste and the disorderly household plot.",
-      "Close readings of desire, mourning, gender, self-knowledge and the cruelty in the festivities. The page also follows what the final recognitions do not settle: Antonio’s isolation, Malvolio’s vow of revenge and the shadows carried by Feste’s last song after the marriages have been arranged."
+      "There are close readings on love, mourning, disguise and the treatment of Malvolio, and on what happens to Antonio, Malvolio and Feste at the end."
     ],
     facts: [
       {
@@ -387,7 +387,7 @@ module.exports = [
         title: "Viola",
         paragraphs: [
           "Viola’s disguise is practical before it becomes emotional: alone in an unfamiliar country, she creates Cesario as a means of work and protection. Yet the role soon places her inside other people’s desires. Orsino trusts Cesario with an intimacy he does not offer elsewhere, while Olivia’s attraction makes the supposed boundary between male and female unstable.",
-          "Taking off the costume will not return Viola to an unchanged self. Her lines often mean more than one thing, so that she can speak as Cesario, as Viola, and as the woman she cannot safely admit to being. In performance, voice, clothing and gesture determine how much Orsino or Olivia senses before the formal recognition."
+          "Many of Viola’s lines have two meanings. When she tells Orsino about her father’s daughter, or tells Olivia ‘I am not what I am’, she is telling the truth in a way that they cannot understand. An actor has to decide how much Orsino or Olivia suspects."
         ]
       },
       {
@@ -395,7 +395,7 @@ module.exports = [
         title: "Love and imagination",
         paragraphs: [
           "Orsino delights in the experience of loving Olivia before he knows her closely. Olivia falls in love with an eloquent stranger after one interview. Malvolio reads a manufactured letter as confirmation of the future he already wants. Each character believes desire reveals a truth, while the audience can see how often it produces an attractive fiction.",
-          "Viola’s patience appears to offer a contrast, but even she imagines time solving a knot she cannot untie. The comedy works by allowing longing to circulate through messengers, tokens, costumes and mistaken bodies. Its final pairings bring social order, though they do not prove that every character has fully understood the person beside them."
+          "Viola knows Orsino well, and loves him in spite of his faults. She does nothing about it, and leaves the problem to time. The couples come together very quickly at the end. Olivia has married a man she took for someone else, and Orsino has never seen Viola in women’s clothes."
         ]
       },
       {

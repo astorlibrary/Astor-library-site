@@ -21,6 +21,102 @@
    "Dickens's September 1843 ragged-school visit, the abandoned 1843 pamphlet and the film credits were not checked against a primary source"
   ]
  },
+ "title:a-midsummer-nights-dream": {
+  "changes": "Record rewritten field by field (83 edits); 115 edits on three pages.",
+  "issues": [
+   "Record called Bottom the only character not given the drug; Hermia and Helena are not given it either.",
+   "Record said forty minutes is how long the fairies are then offstage; Puck returns within the same scene.",
+   "Record said the action covers four days and a night; Theseus speaks of four days but the action takes about two.",
+   "Record said the changeling is never mentioned again after changing hands offstage; Oberon reports the exchange in 4.1.",
+   "Record said Bottom's confusion of the senses 'is exactly right'; the note now identifies the passage in 1 Corinthians."
+  ],
+  "pages": [
+   "data/books/a-midsummer-nights-dream.json",
+   "books/a-midsummer-nights-dream/",
+   "books/a-midsummer-nights-dream-expanded-scholarly-edition/",
+   "passage-room/midsummer-nights-dream-imagination/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Folger introduction to the text (already cited on page)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Vestris as Oberon, the wet summers of 1594-96, the Potsdam production and the 2019 Bridge Theatre date: general reference knowledge, not checked."
+  ]
+ },
+ "title:antony-and-cleopatra": {
+  "changes": "Record rewritten field by field (118 edits); 94 edits on two pages.",
+  "issues": [
+   "Record said Act III changes place thirteen times; it has thirteen scenes, several in the same place.",
+   "Record said the lovers died within a year of the fall of Alexandria; both died in the same month.",
+   "Generated study page printed years before Christ as negative numbers ('-31'); fixed in the generator.",
+   "Close reading claimed that a man who has seen Cleopatra 'cannot marry Octavia and mean it' as if the text said so."
+  ],
+  "pages": [
+   "data/books/antony-and-cleopatra.json",
+   "books/antony-and-cleopatra/",
+   "study/antony-and-cleopatra/",
+   "passage-room/antony-and-cleopatra-the-barge/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Plutarch, Lives (Project Gutenberg 674)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Blount's 1608 entry and nineteenth-century staging practice: general reference knowledge, not checked."
+  ]
+ },
+ "title:as-you-like-it": {
+  "changes": "Record rewritten field by field (98 edits); 79 edits on three pages.",
+  "issues": [
+   "Record said Rosalind leaves a court 'where one of them is about to be killed'; she is banished, on pain of death if she stays.",
+   "Record said Frederick's only reason for banishing Rosalind is that she is liked; he first says that she is her father's daughter.",
+   "Record said every one of the seven ages is solitary; the infant has a nurse and the lover a mistress.",
+   "Record called two quoted lines the last sentence but one of the play; they are part of the last sentence.",
+   "Record said belief in the toadstone had been doubted for a century; no evidence was found and the claim is removed.",
+   "Close reading was organised around the idea that the play 'refutes' Jaques. It now describes what happens and asks the question."
+  ],
+  "pages": [
+   "data/books/as-you-like-it.json",
+   "books/as-you-like-it/",
+   "study/as-you-like-it/",
+   "passage-room/as-you-like-it-seven-ages/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The Globe motto is now described as reported by late evidence only.",
+   "Hannah Pritchard in 1740, Ronald Pickup in 1967 and Cheek by Jowl in 1991: general reference knowledge, not checked."
+  ]
+ },
+ "title:coriolanus": {
+  "changes": "Record rewritten field by field (115 edits); 80 edits on two pages.",
+  "issues": [
+   "Record said 'Alone I did it. Boy!' is the last thing Coriolanus says; he has another speech, wishing for Aufidius within reach of his sword.",
+   "Record gave the wrong context for 'Why did you wish me milder?': Volumnia rebukes him after he says it.",
+   "Record gave 'Bid them wash their faces' as an answer to a question; Menenius has asked him to speak to the citizens politely.",
+   "Record described Sicinius as 'organising a lynching'.",
+   "Close reading counted fourteen lines in a speech of fifteen and a half, and said there is 'no world elsewhere' as fact.",
+   "Book page did not say that in Plutarch he does show his scars; now added."
+  ],
+  "pages": [
+   "data/books/coriolanus.json",
+   "books/coriolanus/",
+   "passage-room/coriolanus-i-banish-you/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Plutarch, Life of Coriolanus, Dryden/Clough translation (Project Gutenberg 674)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The play does not say plainly whether the last scene is in Corioli or Antium; editors usually choose Corioli."
+  ]
+ },
  "title:frankenstein": {
   "changes": 214,
   "issues": [
@@ -46,6 +142,34 @@
    "Whether Margaret Saville's maiden name is Walton is an inference and is now worded as one"
   ]
  },
+ "title:hamlet": {
+  "changes": "Record rewritten field by field (90 edits); 170 edits on four pages.",
+  "issues": [
+   "Record said the Ghost had walked twice before Hamlet hears of it: the sentries saw it on two nights and then again with Horatio.",
+   "Record said 'To be, or not to be' has no first-person pronoun. It has 'we' and 'us' but no 'I' or 'me'.",
+   "Record said Hamlet wears black 'at a wedding'; 1.2 is a court scene after the marriage.",
+   "Record stated as settled that neither the Second Quarto nor the Folio is a draft of the other.",
+   "Close reading treated modern editorial punctuation as evidence of how the speech is interrupted.",
+   "Book page said every staged Hamlet is cut; full-length productions exist.",
+   "Study page presented dramatic slogans as act headings."
+  ],
+  "pages": [
+   "data/books/hamlet.json",
+   "books/hamlet/",
+   "books/hamlet-expanded-scholarly-edition/",
+   "study/hamlet/",
+   "passage-room/hamlet-to-be/"
+  ],
+  "sources": [
+   "Folger/Globe text of the play",
+   "Royal Shakespeare Company and Folger pages already cited on the book page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "George T. Wright's count of more than sixty examples of hendiadys, the lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.",
+   "Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked."
+  ]
+ },
  "title:jekyll-and-hyde": {
   "changes": 195,
   "issues": [
@@ -67,6 +191,50 @@
   "uncertain": [
    "The family's account of a burned first draft rests on later testimony by Lloyd Osbourne and Fanny Stevenson",
    "The link between the stage version and the Whitechapel murders is reported from general reference knowledge"
+  ]
+ },
+ "title:julius-caesar": {
+  "changes": "Record rewritten field by field (93 edits); 12 edits on the book page.",
+  "issues": [
+   "Record said Calpurnia makes 'the only correct prediction anybody makes' about the Ides; the soothsayer and Artemidorus also warn Caesar.",
+   "Record said Portia and Calpurnia are 'both refused'; Brutus promises to tell Portia everything and Caesar at first agrees to stay at home.",
+   "Record gave Pompey's theatre as the place of the killing without saying that Shakespeare moves it to the Capitol."
+  ],
+  "pages": [
+   "data/books/julius-caesar.json",
+   "books/julius-caesar/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Suetonius's report of Caesar's words in Greek and Welles's staging details: general reference knowledge, not checked."
+  ]
+ },
+ "title:king-lear": {
+  "changes": "Record rewritten field by field (83 edits); 93 edits on three pages.",
+  "issues": [
+   "Close reading said 3.2 is the first time Lear calls himself a poor old man; he says so in 2.4.",
+   "Record called Edmund 'the only character who tells the audience his plan'; Edgar also does.",
+   "Record presented the Fool line in 5.3 as equally likely to mean either character without explaining the usual reading.",
+   "Record said Lear says 'never' five times without noting that the quarto has three.",
+   "Book page said Edgar led the restoration of order in both texts: the last speech is given to Edgar in the Folio and to Albany in the quarto.",
+   "Book page implied Cordelia is simply hanged in Spenser; she hangs herself."
+  ],
+  "pages": [
+   "data/books/king-lear.json",
+   "books/king-lear/",
+   "books/king-lear-expanded-scholarly-edition/",
+   "passage-room/king-lear-blow-winds/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Folger introduction to the text (already cited on page)"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Macready's omission of the blinding, Granville Barker's preface answering Lamb and Bradley, and Brook's Danish location filming: general reference knowledge, not checked."
   ]
  },
  "title:macbeth": {
@@ -95,6 +263,27 @@
    "Holinshed's Duncan as younger and weaker, the Genesis 9:6 proverb and Polanski's ending are stated from general reference knowledge and have not been checked against the originals in this audit"
   ]
  },
+ "title:much-ado-about-nothing": {
+  "changes": "Record rewritten field by field (105 edits); 105 edits on two pages.",
+  "issues": [
+   "Book page used Claudio's line 'O, what men dare do!' as a pull quote for Beatrice's anger. It is now 'O God, that I were a man!', which she speaks.",
+   "Record said Claudio never speaks to Hero without an intermediary; he does in 2.1.",
+   "Record gave Claudio's 'what men dare do' the wrong context.",
+   "Record said Dogberry's men are given instructions using words he in fact says to Leonato."
+  ],
+  "pages": [
+   "data/books/much-ado-about-nothing.json",
+   "books/much-ado-about-nothing/",
+   "passage-room/much-ado-this-can-be-no-trick/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Details of the 1950, 1976, 2012 and 2019 productions, the 2025 RSC staging and Whedon's twelve-day shoot: general reference knowledge, not checked."
+  ]
+ },
  "title:othello": {
   "changes": 243,
   "issues": [
@@ -119,6 +308,28 @@
   "status": "reviewed",
   "uncertain": [
    "Fishburne as the first Black actor in a major English-language film of the play follows standard film reference works"
+  ]
+ },
+ "title:richard-ii": {
+  "changes": "Record rewritten field by field (108 edits); 133 edits on two pages.",
+  "issues": [
+   "Book page dated the performance for the Essex conspirators to 6 February 1601; the evidence is for 7 February, the day before the rising.",
+   "Close reading called the gardeners Richard's; the garden belongs to the Duke of York.",
+   "Close reading said the speech has been recited as patriotism 'for centuries' and printed on tea towels, without evidence.",
+   "Record called the prison speech 'the first honest work he does'."
+  ],
+  "pages": [
+   "data/books/richard-ii.json",
+   "books/richard-ii/",
+   "passage-room/richard-ii-sceptred-isle/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Details of Kean's 1857 procession, the 2005 Old Vic production and An Age of Kings: general reference knowledge, not checked."
   ]
  },
  "title:romeo-and-juliet": {
@@ -146,6 +357,73 @@
   "status": "reviewed",
   "uncertain": [
    "Date given as 1594-96 on both pages; some scholars prefer 1591"
+  ]
+ },
+ "title:the-merchant-of-venice": {
+  "changes": "Record rewritten field by field (102 edits); 120 edits on three pages.",
+  "issues": [
+   "Record described the trial as 'four hundred lines of courtroom prose'; the scene is mainly verse.",
+   "Record said Shylock is mentioned in Act V only as the source of a deed of gift; Lorenzo also refers to him.",
+   "Record labelled Portia's relation to Shylock 'prosecutes in the guise of defending'; she appears as a legal adviser to the court.",
+   "Book page called Leah Shylock's dead wife and Jessica's mother as fact; the play does not say so in terms.",
+   "Study page used slogans as act headings."
+  ],
+  "pages": [
+   "data/books/the-merchant-of-venice.json",
+   "books/the-merchant-of-venice/",
+   "study/the-merchant-of-venice/",
+   "passage-room/merchant-of-venice-hath-not-a-jew-eyes/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Stage history of Macklin, Kean and Irving and the Nazi use of the play: general reference knowledge, not checked."
+  ]
+ },
+ "title:the-tempest": {
+  "changes": "Record rewritten field by field (90 edits); 90 edits on two pages.",
+  "issues": [
+   "Record said Miranda has 'seen three human faces in her life'; she says Ferdinand is the third man she has seen and remembers women attending her.",
+   "Record said Miranda proposes before anyone can arrange the match; Prospero has arranged it.",
+   "Record implied that only this play keeps the unities; The Comedy of Errors does too.",
+   "Record attributed the teaching of Caliban to Prospero alone; the Folio gives that speech to Miranda.",
+   "Book page listed Strachey's account without saying it was unprinted until 1625."
+  ],
+  "pages": [
+   "data/books/the-tempest.json",
+   "books/the-tempest/",
+   "passage-room/tempest-our-revels/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Robert Johnson's surviving settings, Gielgud's four Prosperos, and details of Prospero's Books: general reference knowledge, not checked."
+  ]
+ },
+ "title:twelfth-night": {
+  "changes": "Record rewritten field by field (76 edits); 75 edits on two pages.",
+  "issues": [
+   "Record said Viola has never heard of the country; she has heard her father speak of Orsino.",
+   "Record said nobody addresses Viola as a woman again until the last scene; the Captain does so twice more in 1.2.",
+   "Record said Orsino never meets Olivia; they meet in 5.1, and he describes his first sight of her in 1.1.",
+   "Record said Maria is listening when Olivia rebukes Malvolio in 1.5; she has left the stage.",
+   "Record gave seven-line and eight-line counts for Orsino's change of mind inconsistently."
+  ],
+  "pages": [
+   "data/books/twelfth-night.json",
+   "books/twelfth-night/",
+   "passage-room/twelfth-night-food-of-love/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Dench/Sinden casting for 1969 and the date of the Italian source comedy: general reference knowledge, not checked."
   ]
  }
 }

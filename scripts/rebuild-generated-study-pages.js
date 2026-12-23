@@ -119,7 +119,7 @@ function openingPanel(book) {
   return {
     kind: 'Opening line',
     html: '<blockquote class="astor-feature-line">' + escapeHtml(book.openingLine) + '</blockquote>' +
-      '<p class="astor-feature-note">The first sentence of ' + escapeHtml(book.title) + '.</p>'
+      '<p class="astor-feature-note">How <em>' + escapeHtml(book.title) + '</em> begins.</p>'
   };
 }
 
@@ -151,9 +151,14 @@ function yearPanel(book) {
   return {
     kind: 'Dates',
     html: '<ul class="astor-feature-years">' + events.map(entry =>
-      '<li><b>' + escapeHtml(String(entry.year)) + '</b> ' + escapeHtml(entry.label) + '</li>').join('') +
+      '<li><b>' + escapeHtml(yearLabel(entry.year)) + '</b> ' + escapeHtml(entry.label) + '</li>').join('') +
       '</ul><p class="astor-feature-note"><a href="/explore/timeline/?view=events&amp;mark=' + escapeHtml(book.slug) + '">See these dates among the other books</a></p>'
   };
+}
+
+// Years before Christ are stored as negative numbers.
+function yearLabel(value) {
+  return value < 0 ? Math.abs(value) + ' BC' : String(value);
 }
 
 function featureBlock(book) {
@@ -172,11 +177,11 @@ function factCells(book) {
     escapeHtml(fact.note || fact.label) + '</span></div>');
   if (cells.length < 4 && book.readingTime) {
     cells.push('<div class="fact"><b>' + escapeHtml(readingTimeLabel(book.readingTime)) +
-      '</b><span>An unhurried first reading, without notes.</span></div>');
+      '</b><span>About how long the text takes to read.</span></div>');
   }
   if (cells.length < 4 && book.difficulty) {
     cells.push('<div class="fact"><b>' + escapeHtml(DIFFICULTY_WORDS[book.difficulty]) +
-      '</b><span>How the text reads going in cold, rated ' + book.difficulty + ' out of 5.</span></div>');
+      '</b><span>Our rating for difficulty: ' + book.difficulty + ' out of 5.</span></div>');
   }
   return cells.join('');
 }
@@ -217,7 +222,7 @@ ${HEADER}
   ${featureBlock(book)}
 
   <section class="section-title astor-marked" id="edition"><p class="kicker">Edition contents</p><h2>What the study edition contains</h2><p>The complete text, a summary of every scene or chapter, notes on the same page, essays on the context, characters and themes, passage work and essay questions.</p></section>
-  <section class="timeline"><article class="edition-card new-edition"><img src="${escapeHtml(edition.image)}" alt="${escapeHtml(book.title)} Study Edition cover"><div><p class="year">Astor Study Edition</p><h2><em>${escapeHtml(book.title)}</em>, ${escapeHtml(book.author)}</h2><p>${escapeHtml(book.summary)}</p><p>Below: the plot ${escapeHtml(stageWord)}, the characters and how they are connected, the themes, ${quotationCount} quotations, the language, the context and four essay questions with plans.</p><div class="button-row"><a class="button primary" href="${escapeHtml(edition.buyUrl)}">Buy / view the Astor Study Edition</a></div></div></article></section>
+  <section class="timeline"><article class="edition-card new-edition"><img src="${escapeHtml(edition.image)}" alt="${escapeHtml(book.title)} Study Edition cover"><div><p class="year">Astor Study Edition</p><h2><em>${escapeHtml(book.title)}</em>, ${escapeHtml(book.author)}</h2><p>Below: the plot ${escapeHtml(stageWord)}, the characters and how they are connected, the themes, ${quotationCount} quotations, the language, the context and four essay questions with plans.</p><div class="button-row"><a class="button primary" href="${escapeHtml(edition.buyUrl)}">Buy / view the Astor Study Edition</a></div></div></article></section>
 
   <section class="section-title astor-marked" id="sources"><p class="kicker">Go further</p><h2>Sources</h2><p>Quotations are taken from ${escapeHtml(sourceLabel(book.sourceText.label))}, and references give the ${escapeHtml(book.referenceStyle)}.${book.sourceText.note ? ' ' + escapeHtml(book.sourceText.note) : ''} The <a href="${escapeHtml(book.href)}">edition page</a> lists the sources for the book’s dates and publication history.</p></section>
   <section class="astor-context-grid">${relatedCards(book, titleFor)}</section>
