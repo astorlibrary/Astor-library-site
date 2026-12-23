@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const escape = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const escape = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 const files = ['book-depth-a.json', 'book-depth-b.json', 'book-depth-seasonal.json'];
 const records = files.flatMap(file => JSON.parse(fs.readFileSync(path.join(__dirname, file), 'utf8')));
 const seen = new Set();

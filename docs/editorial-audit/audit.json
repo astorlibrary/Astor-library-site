@@ -1,4 +1,217 @@
 {
+ "a-yorkshire-tragedy": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "The page did not say what happened to the real Walter Calverley."
+  ],
+  "pages": [
+   "books/a-yorkshire-tragedy/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 4255)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Calverley's death by pressing is given from general reference knowledge."
+  ]
+ },
+ "arden-of-faversham": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "The page listed 'misfiring weapons' among the failed attempts, twice. No weapon misfires in the play: the pistol is aimed when Lord Cheiny rides up.",
+   "The page said that reported punishments close the play; the sentences are given on stage in 5.5 and the epilogue reports the rest."
+  ],
+  "pages": [
+   "books/arden-of-faversham/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 43440)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "edward-iii": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "The account of the Countess left out how she stops the king (the two knives)."
+  ],
+  "pages": [
+   "books/edward-iii/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json",
+   "scripts/edition-section-overrides.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 1770)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Capell's edition of 1760 is cited from general reference knowledge."
+  ]
+ },
+ "henry-iv-parts-1-and-2": {
+  "changes": "Book page rewritten.",
+  "issues": [
+   "Formulaic contrasts removed; facts sound."
+  ],
+  "pages": [
+   "books/henry-iv-parts-1-and-2/"
+  ],
+  "sources": [
+   "Project Gutenberg texts of the plays"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Casting of the 2012 and 2024 productions is given from general reference knowledge."
+  ]
+ },
+ "henry-vi-part-1": {
+  "changes": "Book page rewritten.",
+  "issues": [
+   "Abstract claims about 'national memory' and 'political vacuum' removed.",
+   "The chronology of Joan (1431) and Talbot (1453) is now stated, since the play reverses it."
+  ],
+  "pages": [
+   "books/henry-vi-part-1/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/Henry_VI,_Part_1 (Henslowe, Nashe, Hall, Howell's set)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The attribution of Act 1 to Nashe is reported as an opinion held by many scholars."
+  ]
+ },
+ "henry-vi-part-2": {
+  "changes": "Book page rewritten.",
+  "issues": [
+   "Formulaic character and theme lists replaced by what each person does.",
+   "Compression of history now explained by example (Eleanor's disgrace in 1441; Richard aged two at St Albans)."
+  ],
+  "pages": [
+   "books/henry-vi-part-2/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/Henry_VI,_Part_2 (sources, stage history)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "henry-vi-part-3": {
+  "changes": "Book page and close reading rewritten.",
+  "issues": [
+   "Close reading: 'Every biography of Shakespeare begins here' and 'the audience of 1591 loved it' were unsupported and are removed.",
+   "Close reading: Henry Chettle's possible share in Greene's Groatsworth of Wit was not mentioned.",
+   "Page: the third portrait was labelled 'York' although it shows Edward IV."
+  ],
+  "pages": [
+   "books/henry-vi-part-3/",
+   "passage-room/henry-vi-tigers-heart/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/Henry_VI,_Part_3 (Holinshed's garland, length of the 1595 text)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "henry-vi-parts-1-2-and-3": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "A note to the page's own writer had been published in the authorship paragraph ('a responsible page should acknowledge collaboration...')."
+  ],
+  "pages": [
+   "books/henry-vi-parts-1-2-and-3/",
+   "scripts/shakespeare-additions-history.js"
+  ],
+  "sources": [
+   "Project Gutenberg texts of the plays"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "henry-viii": {
+  "changes": "Book page and close reading rewritten.",
+  "issues": [
+   "Close reading said this was the first time in the play that Wolsey is alone; he has an earlier soliloquy in the same scene.",
+   "Close reading said audiences have always found Wolsey's fall more moving than that of any of his victims; unsupported, and Johnson gave the preference to Katherine.",
+   "The Prayer Book phrase in 'vain pomp and glory of this world' was not noted."
+  ],
+  "pages": [
+   "books/henry-viii/",
+   "passage-room/henry-viii-long-farewell/",
+   "scripts/shakespeare-additions-late-comedies.js"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 100)",
+   "Book of Common Prayer (1559), baptism service",
+   "Spedding's division of the play (1850), general reference knowledge"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Wotton's letter on the Globe fire was not re-checked at source."
+  ]
+ },
+ "locrine": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "Abstract prose about dumb shows and attribution; no factual error found. The play uses both 'Huns' and 'Scythians' for the invaders, and the page now says so."
+  ],
+  "pages": [
+   "books/locrine/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 1548)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Buc's note about Charles Tilney is a disputed document; it is reported as evidence, not as proof."
+  ]
+ },
+ "pericles-prince-of-tyre": {
+  "changes": "All reader-facing copy on the book page rewritten in the source data: synopsis, edition description, plot, language, sources, characters and questions.",
+  "issues": [
+   "Abstract and formulaic prose; no substantive factual error found."
+  ],
+  "pages": [
+   "books/pericles-prince-of-tyre/",
+   "scripts/shakespeare-additions-late-comedies.js"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 100)",
+   "General reference knowledge for the RSC productions of 1969, 2003 and 2024, Wilkins's novel of 1608, and Gower's tomb in Southwark"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Stage-history details were not checked against an archive record."
+  ]
+ },
+ "sir-thomas-more": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "Abstract account of Hand D replaced by the evidence on which the attribution rests."
+  ],
+  "pages": [
+   "books/sir-thomas-more/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 1547)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The wording of Tilney's note is paraphrased, not quoted."
+  ]
+ },
  "site:shared-headings": {
   "changes": "Seven tagline-style section headings replaced with plain ones, in the pages and in the scripts that generate them.",
   "issues": [],
@@ -11,6 +224,106 @@
   ],
   "sources": [],
   "status": "corrected",
+  "uncertain": []
+ },
+ "the-london-prodigal": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "Abstract vocabulary of 'credit economy' replaced by what happens in the play."
+  ],
+  "pages": [
+   "books/the-london-prodigal/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 4031)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "the-puritan": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "The connection between Pyeboard and George Peele was not mentioned."
+  ],
+  "pages": [
+   "books/the-puritan/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 4214)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Crashaw's sermon of 1608 and the 1607 jest-book are cited from general reference knowledge."
+  ]
+ },
+ "the-rape-of-lucrece": {
+  "changes": "Book page and close reading rewritten.",
+  "issues": [
+   "Close reading glossed 'To show the beldam daughters of her daughter' as Time ageing a girl into a grandmother; it means letting an old woman live to see her granddaughters."
+  ],
+  "pages": [
+   "books/the-rape-of-lucrece/",
+   "passage-room/lucrece-times-glory/",
+   "scripts/main-additions.js"
+  ],
+  "sources": [
+   "Project Gutenberg text of the poem (ebook 100)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The proportion of the poem spoken by Lucrece (more than a third) follows the usual count of about 645 lines."
+  ]
+ },
+ "the-rape-of-lucrece-and-venus-and-adonis": {
+  "changes": "The page described the edition four times. Repeated paragraphs removed and the rest rewritten.",
+  "issues": [
+   "Repetition of the modernisation policy, the notes and the stanza forms."
+  ],
+  "pages": [
+   "books/the-rape-of-lucrece-and-venus-and-adonis/",
+   "scripts/edition-update-data.js",
+   "scripts/september-catalogue-data.json"
+  ],
+  "sources": [
+   "Project Gutenberg texts of both poems"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "the-two-noble-kinsmen": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "Abstract, formulaic prose throughout; facts sound."
+  ],
+  "pages": [
+   "books/the-two-noble-kinsmen/",
+   "scripts/shakespeare-additions-late-comedies.js"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://en.wikipedia.org/wiki/The_Two_Noble_Kinsmen (Beaumont's masque; RSC 1986)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
+ "thomas-lord-cromwell": {
+  "changes": "All copy rewritten in the source data.",
+  "issues": [
+   "The page did not say that the play makes Cromwell Lord Chancellor, an office he never held."
+  ],
+  "pages": [
+   "books/thomas-lord-cromwell/",
+   "scripts/edition-update-data.js",
+   "scripts/book-depth-b.json"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play (ebook 1736)"
+  ],
+  "status": "reviewed",
   "uncertain": []
  },
  "title:a-christmas-carol": {

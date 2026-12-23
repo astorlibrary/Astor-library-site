@@ -15,7 +15,9 @@ function escapeHtml(value) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/'/g, '&#39;')
+    // The records may mark titles with <em>; everything else is escaped.
+    .replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 }
 
 function paragraph(value) {
@@ -71,7 +73,7 @@ function bookPage(book) {
 
   return `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Performance | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck))}"><link rel="stylesheet" href="/assets/styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Performance | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck.replace(/<\/?em>/g, '')))}"><link rel="stylesheet" href="/assets/styles.css"></head>
 <body>${header()}
 <main id="main-content" class="page-wrap astor-book-record">
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="/shakespeare/">Shakespeare</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>

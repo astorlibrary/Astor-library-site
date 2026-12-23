@@ -193,66 +193,66 @@ module.exports = [
       { label: 'The Republic', text: 'Roman tradition made Lucretia’s death the event that ended Tarquin kingship and began republican government.' }
     ],
     edition: [
-      'Shakespeare’s poem begins among Roman soldiers, when Collatine praises his wife’s chastity as an incomparable treasure. Tarquin’s desire forms before he has seen her. The language of praise, possession and military competition has already made a private person into something men can display to one another.',
-      'This Astor Library edition presents the complete poem with a clear account of each movement, explanatory notes and material on rhyme royal, complaint, Roman history, Shakespeare’s sources, the Troy painting, testimony and the poem’s political ending.',
-      'The additional material treats sexual violence with care and keeps responsibility with Tarquin. It also shows how inherited codes of chastity and family honour make Lucrece carry the public burden of a crime committed against her.'
+      'Collatine tells the other Roman commanders that nobody has a wife as beautiful and faithful as his. Tarquin, the king’s son, has never seen her, and leaves the camp at once to go to her house. The narrator asks why Collatine could not have kept quiet about a treasure that he wanted to keep.',
+      'This Astor Library edition contains the complete poem with summaries of each part and explanatory notes. There are sections on the seven-line stanza, on Shakespeare’s Roman sources, on the painting of Troy that Lucrece looks at, and on the political changes that followed her death.',
+      'The poem describes a rape, although it does not describe the act itself in detail. The supporting material discusses why Lucrece, who has done nothing wrong, thinks that she must die, and how ideas of chastity and family honour affect what she decides.'
     ],
     movementTitle: 'The story.',
-    movementIntro: 'The crime occupies one part of the poem; its aftermath, interpretation and public use occupy far more.',
+    movementIntro: 'The rape takes place before the middle of the poem. Most of what follows is about Lucrece.',
     movements: [
-      { label: 'Ardea', title: 'Collatine’s boast', body: 'Collatine praises Lucrece before Roman commanders. Tarquin hears her virtue described as treasure and leaves the camp to see her.' },
-      { label: 'Collatium', title: 'Tarquin’s visit', body: 'Lucrece receives a kinsman and prince. Tarquin debates with himself, enters her chamber and uses force together with a threat to fabricate adultery.' },
-      { label: 'Morning', title: 'The morning after', body: 'Tarquin flees. Lucrece addresses Night, Opportunity and Time while trying to decide how the crime can be spoken.' },
-      { label: 'Troy', title: 'Lucrece and the painting', body: 'Lucrece studies a painting of the fall of Troy, sees her own grief in Hecuba’s and turns her anger on Sinon, whose honest face hid his lies.' },
-      { label: 'Rome', title: 'Lucrece’s testimony', body: 'She names Tarquin, demands an oath and dies. Brutus takes command of the response and leads the movement that expels the Tarquins.' }
+      { label: 'Ardea', title: 'Collatine’s boast', body: 'The Roman army is besieging Ardea. Collatine boasts about his wife to the other officers, and Tarquin rides off to see her.' },
+      { label: 'Collatium', title: 'Tarquin’s visit', body: 'Lucrece welcomes Tarquin, who is a relation of her husband. During the night he argues with himself for a long time and then goes to her room. He says that if she resists he will kill her, put a dead slave in her bed, and tell everyone that he found them together.' },
+      { label: 'Morning', title: 'The morning after', body: 'Tarquin creeps away before morning. Lucrece speaks to Night, Opportunity and Time, and blames each of them. She decides to kill herself, but to tell her husband first who has done this. She writes to ask him to come home.' },
+      { label: 'Troy', title: 'Lucrece and the painting', body: 'While she is waiting she looks at a large painting of the fall of Troy. She finds a face as sad as her own, that of Queen Hecuba. She scratches at the face of Sinon, the Greek who tricked the Trojans, because he looks as honest as Tarquin did.' },
+      { label: 'Rome', title: 'Lucrece’s testimony', body: 'She tells her husband, her father and their friends what has happened, and makes them promise to avenge her before she says who did it. Then she stabs herself. Brutus persuades them to swear that they will drive Tarquin and his family out of Rome.' }
     ],
-    readingTitle: 'Praise, consent and storytelling.',
+    readingTitle: 'Critical reading',
     readings: [
       {
         label: 'Possession',
-        title: 'Praise',
+        title: 'Collatine’s boast',
         paragraphs: [
-          'Collatine’s praise seems to honour Lucrece, but the narrator gives it the language of wealth and display. Tarquin wants what another man has described as incomparable. The first danger lies in a culture of comparison, ownership and competitive boasting.',
-          'The imagery of siege continues that culture. Tarquin approaches a body as another city to be entered. Rome’s soldiers claim to defend the state abroad, yet the habits of conquest return with him into a Roman household.'
+          'Collatine talks about his wife as a rich man might talk about a jewel. The poem suggests that this was dangerous, because it made other men want to take her from him. After her death he and her father argue about which of them has lost more, and each of them says that she was his.',
+          'Tarquin’s attack is described as if it were a siege. His hand marches to her breast and leaves its ‘round turrets’ pale, and he says that he has come to climb her ‘never-conquered fort’. He has just left a real siege at Ardea.'
         ]
       },
       {
         label: 'Responsibility',
         title: 'Tarquin',
         paragraphs: [
-          'Before entering the chamber, Tarquin supplies almost every argument against the crime. He knows the claims of kinship, hospitality, law and reputation. He is not unable to distinguish right from wrong; he keeps reasoning until reason serves the decision he wants.',
-          'His threat to stage evidence of adultery joins sexual violence to narrative violence. He means to assault Lucrece and also to decide what other people will think the assault means.'
+          'Tarquin knows that what he is going to do is wrong. He lights a torch and walks through the house, telling himself that he is her husband’s friend and relation, that she is his hostess, and that his family will be ashamed of him. He finds an answer to each of these arguments and goes on.',
+          'Lucrece begs him to think of his rank and of the kind of king that he will be. He interrupts her. When it is over he hates himself. The narrator says that he leaves with nothing except a guilty conscience.'
         ]
       },
       {
         label: 'Testimony',
         title: 'The Troy painting',
         paragraphs: [
-          'The painting gives Lucrece a field of faces when her own grief exceeds language. She finds Hecuba’s sorrow and studies Sinon, whose credible appearance concealed betrayal. She wonders how a picture can make suffering visible, and how a face can hide what a man intends.',
-          'Soon she has to find words for what happened, for her family. Her naming of Tarquin is clear, but Brutus then converts testimony and body into a political emblem. Justice begins, yet control of the story moves quickly back to men.'
+          'The description of the painting takes up about two hundred lines. Lucrece notices how much the painter can suggest with a little: only the spear of Achilles is shown, held in a hand, and we have to imagine the rest of him. She is sorry that Hecuba has been given so much grief and no voice, and says that she will speak for her.',
+          'She has been wondering how she can tell her own story. Sinon worries her most, because the painter has made him look like a good man, and she could not have known that Tarquin was not one either. When she does speak to her family she uses very few words to describe what happened.'
         ]
       }
     ],
     contextTitle: 'Stanza, history and reputation.',
     contexts: [
-      { label: 'Form', title: 'Rhyme royal and complaint', body: 'The seven-line stanza carries serious narrative and complaint. Its couplet can sound conclusive, but Shakespeare often makes one argument spill into the next, fitting a mind unable to settle imposed injury.' },
-      { label: 'History', title: 'A Roman founding story', body: 'Livy and Ovid connect Lucretia’s death with the overthrow of the Tarquins. Shakespeare delays that political end for hundreds of lines in order to remain with Lucrece.' },
-      { label: 'Code', title: 'Chastity and family honour', body: 'Lucrece insists that her mind did not consent, yet fears Tarquin’s act will attach to her name. The poem shows a system in which innocence can be inwardly certain and publicly fragile.' }
+      { label: 'Form', title: 'The stanza', body: 'Each stanza has seven lines, rhyming <em>ababbcc</em>. This form is called rhyme royal. Chaucer had used it for <em>Troilus and Criseyde</em>, and it was thought to be suitable for serious subjects. Samuel Daniel used it for <em>The Complaint of Rosamond</em> (1592), in which the ghost of a dead woman tells her own story.' },
+      { label: 'History', title: 'A Roman founding story', body: 'The story is told by Livy and by Ovid, and was part of the traditional history of Rome. The kings were driven out, and Rome became a republic. Shakespeare gives this only a few lines at the end. The prose ‘Argument’ printed before the poem tells the story in its usual form.' },
+      { label: 'Code', title: 'Chastity and family honour', body: 'Lucrece says that her mind was never unfaithful. The men who are with her agree that she is innocent. She answers that if she lived, other women might use her as an excuse. St Augustine had argued in <em>The City of God</em> that she was wrong to kill herself if she was innocent, and people were still discussing the question when Shakespeare wrote.' }
     ],
     figuresTitle: 'Characters.',
     figures: [
-      { name: 'Lucrece', body: 'The poem’s central consciousness, separating bodily violation from inward consent and making suffering public.' },
-      { name: 'Sextus Tarquinius', body: 'The king’s son, who understands the obligations he breaks and threatens to control the evidence.' },
-      { name: 'Collatine', body: 'Lucrece’s husband, whose praise sets the action in motion and whose grief later claims its place.' },
-      { name: 'Lucretius', body: 'Lucrece’s father, who receives her testimony within the family language of possession and loss.' },
-      { name: 'Brutus', body: 'Brutus, who has hidden his intelligence, leads the oath over her body and starts the rebellion.' },
-      { name: 'The narrator', body: 'A narrator who is compassionate, rhetorical and intrusive, and makes us wonder who has the right to make poetry out of suffering.' }
+      { name: 'Lucrece', body: 'Collatine’s wife. She speaks more than a third of the poem, and most of her lines are spoken when she is alone.' },
+      { name: 'Sextus Tarquinius', body: 'The son of the king of Rome. He tries to talk himself out of the crime and fails.' },
+      { name: 'Collatine', body: 'Lucrece’s husband. His boasting is the beginning of the story, and he comes home too late.' },
+      { name: 'Lucretius', body: 'Lucrece’s father, an old man, who sees his daughter die.' },
+      { name: 'Brutus', body: 'A Roman lord who has pretended to be stupid so that the king would not be afraid of him. He takes the knife from Lucrece’s body and calls for revenge.' },
+      { name: 'The narrator', body: 'The narrator pities Lucrece and condemns Tarquin. He often interrupts the story to make a general comment.' }
     ],
     questions: [
-      { title: 'What does the poem do with chastity?', body: 'Does it challenge the code that drives Lucrece towards death, or finally preserve that code?' },
-      { title: 'Why the language of war?', body: 'What changes when Tarquin’s crime is described through siege, property and heraldry?' },
-      { title: 'Can the painting speak?', body: 'Does Troy help Lucrece recover language, or show how experience is mediated by inherited stories?' },
-      { title: 'Who owns the ending?', body: 'What is gained and lost when Brutus makes one woman’s testimony into the founding story of a republic?' }
+      { title: 'What does the poem do with chastity?', body: 'Does the poem suggest that Lucrece is right to kill herself? Look at what her husband and father say to her, and at what Brutus says to Collatine afterwards.' },
+      { title: 'Why the language of war?', body: 'Find some of the military words that are used about Lucrece’s body and about Tarquin’s walk through the house. What do they suggest about the way in which he thinks of her?' },
+      { title: 'What does Lucrece see in the painting?', body: 'Why does she choose Hecuba and Sinon from so many figures? What does she learn, or decide, from looking at them?' },
+      { title: 'What is the effect of the ending?', body: 'The last stanza is about the banishment of the Tarquins. Why do you think that Shakespeare deals with it so briefly?' }
     ],
     sources: [
       { href: 'https://www.folger.edu/explore/shakespeares-works/lucrece/', label: 'Folger: complete Lucrece text and collection' },
@@ -280,18 +280,18 @@ module.exports = [
       { label: 'Ten editions', text: 'Its frequent reprinting by 1616 shows a substantial readership beyond the public theatres.' }
     ],
     edition: [
-      'Venus is the goddess of love but cannot command another person’s desire. Her language is inexhaustible; Adonis often answers with silence, brief objection or an attempt to leave. Comedy grows from that mismatch without making pursuit harmless.',
-      'This Astor Library edition presents the complete poem with summaries and notes, then follows Shakespeare’s Ovidian source, the six-line stanza, the 1590s minor epic, arguments about procreation, animal appetite, hunting, metamorphosis and reception.',
-      'The study material keeps the gender reversal and consent in view together. It looks at how changing the usual pursuer alters our response, why it does not cancel the coercion, and what Venus does with her grief after the boar ends a courtship Adonis never wanted.'
+      'Venus is the goddess of love, and cannot make Adonis love her. She talks for hundreds of lines, and he answers briefly or tries to leave. Much of the poem is funny. She also holds him down and kisses him against his will.',
+      'This Astor Library edition contains the complete poem with summaries and notes. There is material on Ovid, on the six-line stanza, on other love poems of the 1590s based on classical myths, and on what readers have thought of the poem since it was published.',
+      'The study material considers how the poem would seem if a man behaved to a woman as Venus does to Adonis. It also discusses her argument that beautiful people have a duty to have children, the poem’s many comparisons with animals, and the change of tone when Adonis is killed.'
     ],
     movementTitle: 'The hunt interrupted.',
-    movementIntro: 'Five movements carry the poem from comic pursuit to death, flower and prophecy.',
+    movementIntro: 'The poem in five parts.',
     movements: [
-      { label: 'Interruption', title: 'Venus stops the hunt', body: 'She seizes Adonis’s horse, pulls him down, praises his beauty and tries to keep him with her.' },
-      { label: 'Refusal', title: 'Adonis refuses', body: 'Venus moves through command, flattery, tears, fainting and procreation. Adonis tries to distinguish love from appetite.' },
-      { label: 'Animals', title: 'The horses', body: 'The stallion follows a jennet. Venus says that instant attraction is proof of what nature wants; Adonis does not accept the argument.' },
-      { label: 'Warning', title: 'The boar', body: 'Adonis plans the dangerous hunt. Venus urges the harmless hare and imagines wounds the boar may inflict.' },
-      { label: 'Metamorphosis', title: 'The flower', body: 'Venus finds Adonis killed. A purple-and-white flower rises in his place, and she prophesies pain in future love.' }
+      { label: 'Venus stops the hunt', title: 'Venus stops the hunt', body: 'She seizes Adonis’s horse, pulls him down, praises his beauty and tries to keep him with her.' },
+      { label: 'Refusal', title: 'Adonis refuses', body: 'Venus orders, flatters, weeps, faints and argues. Adonis says that he is too young, and that what she feels is not love but lust.' },
+      { label: 'Animals', title: 'The horses', body: 'Adonis’s stallion breaks loose and goes after a mare, a ‘jennet’. Venus says that Adonis ought to follow his horse’s example. He says that he is only interested in getting it back.' },
+      { label: 'Warning', title: 'The boar', body: 'Adonis says that he is going to hunt the boar the next morning. Venus is terrified. She describes how dangerous it is, and tries to persuade him to hunt hares instead.' },
+      { label: 'Metamorphosis', title: 'The flower', body: 'Venus finds Adonis dead. His body disappears, and a purple and white flower grows from his blood. She says that from now on love will always bring sorrow with it.' }
     ],
     readingTitle: 'Pursuit, analogy and the wound.',
     readings: [
@@ -299,47 +299,47 @@ module.exports = [
         label: 'Consent',
         title: 'Reversal and coercion',
         paragraphs: [
-          'The desiring speaker is an older, powerful woman and the beautiful reluctant object a young man. The reversal can be comic, especially when the goddess of love cannot secure love. Her verbal abundance makes his refusal small on the page without making it less real.',
-          'Venus removes Adonis from his horse, pins him, steals kisses and treats resistance as an invitation to try again. Changing the expected gender pattern does not cancel the pursued person’s repeated no.'
+          'In most love poems of the time a man pleads with a woman who refuses him. Here a goddess pleads with a boy. She is stronger than he is, and carries him under one arm. The narrator plainly finds this funny, and Elizabethan readers seem to have done so too.',
+          'Adonis tells her to stop several times. She pulls him off his horse, pins him to the ground and kisses him while he is trying to speak. A modern reader may find that it is less funny than the narrator thinks. The poem gives Adonis good arguments, and at the end of his longest speech he walks away.'
         ]
       },
       {
         label: 'Nature',
-        title: 'The horses as argument',
+        title: 'The horses',
         paragraphs: [
-          'The stallion and jennet enact the spontaneous appetite Venus wants Adonis to accept. She points to the horses as proof that beautiful creatures owe their beauty to breeding.',
-          'Adonis is not persuaded because analogy is not consent. The animals show appetite exists; they cannot decide what one human owes another person’s desire. Her language of use and waste makes beauty sound like capital that must be invested.'
+          'The stallion sees the mare, breaks his reins and runs after her. At first she kicks him, and then she lets him come with her into the wood. Venus tells Adonis that his horse has shown him how to behave.',
+          'Adonis does not agree that he should behave as an animal does. She has also told him that beauty is wasted if it is not passed on to children, an argument that Shakespeare uses in the first seventeen sonnets. Adonis answers later that this is an excuse for lust.'
         ]
       },
       {
         label: 'Death',
         title: 'The boar and the change of tone',
         paragraphs: [
-          'Venus has imagined Adonis’s body as something to kiss, possess and preserve. When she finds it wounded, the tusk is described through the language of a fatal kiss. The image makes final violence answer earlier pursuit.',
-          'Her prophecy enlarges one frustrated desire into a history of love itself: affection will be unstable, jealous and liable to loss. At the end her prophecy that love will always bring sorrow sounds partly like wisdom and partly like her own disappointment.'
+          'When Venus finds the body she says that the boar must have wanted to kiss Adonis, and killed him by accident with its tusk. She says that if she had had tusks she would have done the same. It is a disturbing thing for her to say, as she has spent the first half of the poem kissing him when he did not want her to.',
+          'She then prophesies that love will always be mixed with jealousy, deceit and grief. Stories of this kind often end by explaining how something in the world began. Ovid’s version explains the origin of the flower. Shakespeare’s explains why people in love are unhappy.'
         ]
       }
     ],
     contextTitle: 'Ovid, print and the six-line stanza.',
     contexts: [
-      { label: 'Source', title: 'Ovid', body: 'In the Metamorphoses, Venus and Adonis are lovers before the fatal hunt. Shakespeare puts Adonis’s refusal at the centre, so the poem is a love story with only one willing lover.' },
-      { label: 'Genre', title: 'The Elizabethan minor epic', body: 'The fashionable 1590s form joins classical erotic narrative to worked rhetoric and changing tone. The poem appeared during prolonged closures of London’s theatres.' },
-      { label: 'Stanza', title: 'The stanza', body: 'Alternating rhyme creates movement and counterargument; the couplet clinches a joke or sharpens an image. Venus repeatedly believes her case is complete, only for refusal to begin it again.' }
+      { label: 'Source', title: 'Ovid', body: 'In Book 10 of the <em>Metamorphoses</em> Venus and Adonis go hunting together and are apparently both in love. Shakespeare may have taken the idea of a boy who refuses from another of Ovid’s stories, about Hermaphroditus and the nymph Salmacis.' },
+      { label: 'Genre', title: 'Love poems from Ovid', body: 'Long poems about the loves of gods and mortals were in fashion in the 1590s. Christopher Marlowe’s <em>Hero and Leander</em> is the best known of the others. Shakespeare wrote his while the London theatres were closed because of plague.' },
+      { label: 'Stanza', title: 'The stanza', body: 'Each stanza has six lines, rhyming <em>ababcc</em>. The couplet at the end often makes a joke or sums up what has been said. Thomas Lodge had used the same stanza for a poem on a similar subject in 1589.' }
     ],
     figuresTitle: 'Characters.',
     figures: [
-      { name: 'Venus', body: 'Goddess of love, but not master of another person’s desire; witty, forceful, inventive and finally grief-stricken.' },
-      { name: 'Adonis', body: 'A beautiful young hunter whose brief responses remain a consistent refusal of Venus and the future she proposes.' },
-      { name: 'The narrator', body: 'Alternately amused, sensuous, sympathetic and ominous, delighting in rhetoric while exposing self-interest.' },
-      { name: 'The stallion', body: 'An image of appetite escaping restraint, treated by Venus as a natural law Adonis should imitate.' },
-      { name: 'The jennet', body: 'The mare whose reciprocal desire makes the animal episode a poor model for the human pursuit.' },
-      { name: 'The boar', body: 'The creature Venus fears and Adonis chooses, joining the poem’s erotic and violent imagery.' }
+      { name: 'Venus', body: 'The goddess of love. She is used to being loved, and has never been refused before. She tries everything that she can think of.' },
+      { name: 'Adonis', body: 'A handsome boy who likes hunting and is not interested in love. He says that he is too young for it.' },
+      { name: 'The narrator', body: 'The narrator is amused by Venus and is often sorry for her. He makes long comparisons, many of them about animals and birds.' },
+      { name: 'The stallion', body: 'Adonis’s horse, which breaks loose to follow a mare. He is described in more detail than his master.' },
+      { name: 'The jennet', body: 'The mare. She pretends not to be interested at first, and then runs away with the stallion.' },
+      { name: 'The boar', body: 'The animal that kills Adonis. Venus describes it in detail before we see it.' }
     ],
     questions: [
-      { title: 'What does reversal reveal?', body: 'How does the gender reversal alter our response without removing the problem of coercion?' },
-      { title: 'What is Adonis refusing?', body: 'Is he rejecting love, sexual desire, Venus in particular or the adult future she imposes?' },
-      { title: 'Why so many animals?', body: 'What work do horses, hare and boar perform in arguments about human appetite?' },
-      { title: 'What does Venus learn?', body: 'Does the prophecy offer hard-earned knowledge, or impose her private loss upon everyone else?' }
+      { title: 'What does reversal reveal?', body: 'Would the poem be funny if Venus were a man and Adonis a girl? Does it help to know that she is a goddess?' },
+      { title: 'What is Adonis refusing?', body: 'Does Adonis dislike love, or Venus, or being told what to do? Look at what he says about himself, and at his speech on love and lust.' },
+      { title: 'Why so many animals?', body: 'Choose the horses, the hare or the boar. What does Venus want Adonis to learn from it, and what does he say?' },
+      { title: 'What does Venus learn?', body: 'Why does Venus say that all lovers will be unhappy? Is she predicting this, or wishing it on them?' }
     ],
     sources: [
       { href: 'https://www.folger.edu/explore/shakespeares-works/venus-and-adonis/', label: 'Folger: complete Venus and Adonis text and collection' },

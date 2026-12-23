@@ -390,18 +390,18 @@ const editionUpdateBooks = [
       { label: 'Two final myths', text: 'Sonnets 153 and 154 retell a classical story about Cupid and a healing spring.' }
     ],
     overview: [
-      'From Sonnet 18, poetry becomes another defence against age and death. The central sequence follows an unequal relationship through admiration, absence, jealousy, betrayal, forgiveness and rivalry with another poet.',
-      'The poems examine love, beauty, mortality, rank, desire and the claim that verse may outlast the people it represents. Even the best-known sonnets are parts of a sequence that changes as it goes.',
-      'One sonnet appears complete on every page. A short headnote explains the direction of its argument; notes at the foot of that page define difficult words, clarify passages and identify real textual uncertainty.'
+      'The first seventeen sonnets advise a young man to marry and have children. From Sonnet 18 the poet promises that his verse will keep the young man’s beauty alive. The poems that follow are about absence, jealousy, betrayal and forgiveness, and some are about a rival poet who is writing in the young man’s praise.',
+      'Sonnets 127 to 152 are mostly about a dark-haired woman. The poet desires her, laughs with her, and is often angry with her and with himself. The last two sonnets are versions of an old Greek poem about Cupid.',
+      'Each page has one complete sonnet. A short headnote says what it is about, and notes at the foot of the page explain difficult words and passages and point out places where the text is uncertain.'
     ],
     editorial: [
-      'The introduction covers Shakespeare’s life, the 1609 quarto, Thomas Thorpe’s dedication to Mr W. H., the probable dating of the poems, the development of the English sonnet and Shakespeare’s formal choices.',
+      'The introduction covers Shakespeare’s life, the quarto of 1609, Thomas Thorpe’s dedication to Mr W. H., the likely dates of the poems, and the history of the English sonnet.',
       'Each sonnet is printed whole on the page, with line numbers and its notes, and there is an index of first lines.'
     ],
     topics: [
-      { title: 'Sequence and change', body: 'The meaning of a single sonnet shifts when it is read beside the arguments, absences and betrayals surrounding it.' },
-      { title: 'Time and verse', body: 'Repeated promises of poetic survival are tested by ageing, loss and the material history of print.' },
-      { title: 'Address and uncertainty', body: 'The poems create powerful speakers and addressees without supplying a secure biography for every relationship.' }
+      { title: 'Sonnets in groups', body: 'Many of the sonnets continue the thought of the one before. Sonnet 116, which is often read alone at weddings, comes just before a poem in which the poet apologises for having neglected his friend.' },
+      { title: 'Time and verse', body: 'The poet says again and again that his verse will outlast Time. In other places, such as Sonnets 65 and 76, he is less confident about it.' },
+      { title: 'Who are the people?', body: 'Nobody has proved who the young man, the woman and the rival poet were, or whether they were real people. The poems give very few facts about them.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -425,19 +425,18 @@ const editionUpdateBooks = [
       { label: 'Modern spelling', text: 'Spelling and punctuation are modernised while wording, stanza forms and rhyme schemes remain.' }
     ],
     overview: [
-      'In Venus and Adonis, the goddess of love pursues a young hunter who repeatedly refuses her. Shakespeare moves between erotic comedy, rhetorical display, physical coercion and the grief that follows Adonis’s fatal hunt.',
-      'The Rape of Lucrece follows Tarquin’s assault and its aftermath through power, shame, testimony and the language by which Lucrece tries to understand a crime committed against her. Her public naming of Tarquin and death become the catalyst for the overthrow of the Roman monarchy.',
-      'Shakespeare dedicated both poems to the Earl of Southampton, and the dedication of Venus and Adonis (1593) promises him “some graver labour”, which Lucrece (1594) supplied. Each is about a desire that will not listen to reason, and about trying to possess another person through words and description. Each ends in death and transformation, but Venus and Adonis ends with a flower and Lucrece with the fall of the Roman kings.',
-      'Every difficult word, image and allusion is explained on the same page as the relevant line, allowing the poetry and commentary to remain in continuous relation.'
+      'In <em>Venus and Adonis</em> the goddess of love pulls a young hunter off his horse and spends most of a day trying to persuade him to kiss her. He would rather go hunting, and says so. The next morning he is killed by a boar, and Venus turns him into a flower.',
+      '<em>The Rape of Lucrece</em> begins with Tarquin riding through the night to the house of a friend’s wife. The rape takes place before the middle of the poem. The rest is about Lucrece: what she says to herself, how she decides to tell her husband, and how her death leads to the banishment of the Roman kings.',
+      'Both poems are dedicated to the Earl of Southampton. The dedication of <em>Venus and Adonis</em> (1593) promises him ‘some graver labour’, which is usually taken to mean <em>Lucrece</em> (1594). In each of them one person tries to force another, by argument or by violence. In the first the pursuer is a goddess and much of the poem is comic, while in the second there is very little comedy.'
     ],
     editorial: [
-      'The text is based on the quartos of 1593 and 1594. Spelling and punctuation are modernised; Shakespeare’s wording, stanzas and rhymes are not changed.',
-      'Introductions and essays cover the classical sources, the language and style of the poems, their critics and their reception. A long glossary explains words that recur.'
+      'The text is based on the first quartos of 1593 and 1594. Spelling and punctuation are modernised. Shakespeare’s wording, stanzas and rhymes are not changed.',
+      'Notes on the same page as the poem explain difficult words and references to classical stories. The introductions and essays discuss the sources, the language of the poems, and what critics have said about them, and there is a long glossary at the back.'
     ],
     topics: [
-      { title: 'Desire and refusal', body: 'The poems place persuasion beside resistance and expose the danger of treating another person as an object to be possessed.' },
-      { title: 'Violence and testimony', body: 'Lucrece’s struggle to speak shows how social codes can transfer the burden of a crime onto its victim.' },
-      { title: 'Print and reputation', body: 'The two dedications and early quartos belong to the period when Shakespeare first established his literary name in print.' }
+      { title: 'Desire and refusal', body: 'Venus and Tarquin both compare the person they want to something that can be taken or eaten. Compare what Adonis and Lucrece say in reply.' },
+      { title: 'Violence and testimony', body: 'Lucrece believes that her husband’s honour has been damaged, although she has done nothing wrong. Look at how she decides what to tell him, and when.' },
+      { title: 'Print and reputation', body: 'The dedications are the first places where Shakespeare’s name appeared in print. Both poems were reprinted many times during his life.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -458,18 +457,18 @@ const editionUpdateBooks = [
       { label: 'Volume I', text: 'The first volume in the Astor Shakespeare Apocrypha sequence.' }
     ],
     overview: [
-      'Edward asserts a claim to the French crown, but a Scottish invasion first takes him north to relieve the Countess of Salisbury at Roxborough Castle. After driving away the Scots, he becomes consumed by desire for the Countess, commissions poetry in her praise and even orders her father to support his suit.',
-      'The Countess appeals to marriage, conscience and kingship, forcing Edward to confront whether a ruler capable of commanding a country can command himself. The later French campaigns test discipline in public warfare as the Black Prince faces battle and the expectations passed from father to son.',
-      'The romantic and military halves are sharply different, yet both ask what mastery means. Private appetite and public command place different pressures on the king’s ability to govern himself.'
+      'Edward III is preparing to invade France, because he believes that he is the rightful king of that country as well. The Scots attack first, and he goes north to rescue the Countess of Salisbury, whose castle they are besieging. He falls in love with her at once, although both of them are married. He has a poem written in her praise, and orders her own father to persuade her to give in.',
+      'The Countess refuses. When the king will not stop, she shows him two knives. One of them, she says, is for him to kill his wife with, who lives in her heart, and with the other she will kill her husband in her own. He understands that she would sooner die, and is ashamed of himself. The rest of the play is about his campaigns in France, where his son, the Black Prince, wins his reputation at Crécy and Poitiers.',
+      'The Countess is not mentioned after the second act. Critics who defend the play’s construction point out that the king has to learn to keep his word and control his temper in both halves. Others think that the two parts were written by different people who did not take much trouble to join them.'
     ],
     editorial: [
       'The complete text of the first quarto, in modernised spelling and punctuation. Each scene opens with a short summary, and the notes are at the foot of the page.',
-      'Introductions cover the authorship question, possible collaboration, chronicle and novella sources, early Shakespearean verse, textual history and modern revival.'
+      'The introductions discuss who may have written the play, the chronicles and the prose tale from which the story was taken, the play’s verse, the early text, and modern productions.'
     ],
     topics: [
-      { title: 'Kingship and self-command', body: 'The Countess episode measures political authority against the king’s ability to restrain private desire.' },
-      { title: 'Father and prince', body: 'The battle scenes are about how honour is earned, and how far a father should keep his heir out of danger.' },
-      { title: 'A disputed canon', body: 'The play’s changing attribution reveals how evidence, style and collaboration complicate the boundary of Shakespeare’s works.' }
+      { title: 'The king and the Countess', body: 'How does the Countess manage to refuse a king without being disloyal to him? Look at the way in which she uses the word ‘lend’.' },
+      { title: 'Father and prince', body: 'At Crécy the king refuses three times to send help to his son, who is surrounded. He says that the prince must win his own reputation. Is he right?' },
+      { title: 'A disputed canon', body: 'The line ‘Lilies that fester smell far worse than weeds’ appears both in the play and in Shakespeare’s Sonnet 94. Nobody knows which came first.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -490,18 +489,18 @@ const editionUpdateBooks = [
       { label: 'Volume II', text: 'The second Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'Alice Arden is in love with Mosbie and plots the death of her husband Thomas. The conspiracy expands through the servant Michael, Clarke the painter, the dispossessed Greene and the hired killers Black Will and Shakebag.',
-      'Attempts fail through detected poison, interruption, locked doors, misfiring weapons and fog. Suspense repeatedly collides with black comedy while each escape can look like providential warning.',
-      'Alice directs the conspiracy but moves between determination, fear, repentance and renewed commitment. Her quarrel with Mosbie is the psychological centre of the play and a central passage in the authorship debate.'
+      'Alice Arden is in love with Mosbie, a steward who used to mend clothes for a living, and wants her husband dead so that she can marry him. She and Mosbie draw other people into the plot. They promise Mosbie’s sister Susan both to Michael, the Ardens’ servant, and to Clarke, a painter who knows about poisons. Greene, who has lost land to Arden, hires two criminals called Black Will and Shakebag.',
+      'Arden tastes the poison in his broth and stops eating. In London a shop shutter falls on Black Will’s head just as he is about to strike. Michael, who is supposed to leave a door unlocked, is too frightened to do it. A nobleman rides up on Rainham Down when the pistol is already aimed, and in the marshes the murderers lose their way in a fog. The audience is never sure whether to laugh.',
+      'Alice is the most determined of them and also the first to have doubts. In the middle of the play she tells Mosbie that she wants to be an honest wife again, and they abuse each other bitterly before they make it up. This quarrel is the scene that has most often been claimed for Shakespeare. Arden is finally killed at home, while he is playing a game of backgammon with Mosbie.'
     ],
     editorial: [
       'The edition follows the first quarto in modernised spelling and punctuation, with scene summaries, line numbering and notes on the same page.',
-      'The introduction examines the historical murder, Holinshed, the three quartos, domestic tragedy, performance and the competing attribution evidence for Shakespeare, Kyd and other hands.'
+      'The introduction describes the real murder and Holinshed’s account of it, the three early editions, other plays about crimes in ordinary families, the history of the play on the stage, and the arguments for Shakespeare, Kyd and other possible authors.'
     ],
     topics: [
-      { title: 'Crime at home', body: 'Domestic tragedy relocates catastrophic action from the court or battlefield to an ordinary household.' },
-      { title: 'Providence and accident', body: 'The repeated failures can look comic, practical or morally deserved, and the play leaves the balance open.' },
-      { title: 'Attribution and evidence', body: 'The quarrel scene has become a test case for the possibilities and limits of stylistic authorship study.' }
+      { title: 'Crime at home', body: 'Most tragedies of the time were about kings and nobles. This one is about a landowner in a small Kentish town. How much do we learn about the way in which people in the house live?' },
+      { title: 'Luck or judgement?', body: 'Shakebag says that Arden has ‘wondrous holy luck’. Is God protecting him, or are the murderers simply bad at their job?' },
+      { title: 'Attribution and evidence', body: 'Compare the quarrel between Alice and Mosbie with a scene between Macbeth and Lady Macbeth. What would count as evidence that the same person wrote both?' }
     ]
   }),
   inCollection('shakespeare', {
@@ -522,18 +521,18 @@ const editionUpdateBooks = [
       { label: 'Volume III', text: 'The third Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'Brutus divides Britain among his sons Locrine, Camber and Albanact. An invasion by Humber destroys Albanact, and the surviving brothers defeat the invaders and capture Humber’s wife Estrild.',
-      'Locrine, already married to Gwendoline, hides Estrild underground for seven years. After Gwendoline’s father dies, he repudiates his wife and publicly declares Estrild queen. Gwendoline raises a Cornish army, and civil war carries the legendary history towards the naming of the River Severn.',
-      'The royal tragedy runs beside the comic career of Strumbo, a boasting cobbler who writes love letters, avoids battle and survives by pretending to be dead. Five dumb shows connect the play to Senecan and emblematic traditions.'
+      'Brutus is dying, and divides Britain between his three sons, Locrine, Camber and Albanact. Humber, king of the Scythians (whom the play also calls Huns), lands in the north and defeats Albanact, who kills himself. The other two brothers defeat the invaders in turn. Among the prisoners is Humber’s wife, Estrild, and Locrine falls in love with her.',
+      'Locrine is married to his cousin Gwendoline and is afraid of her father, the old soldier Corineus. He keeps Estrild hidden under the ground for seven years. When Corineus dies he sends his wife away and brings Estrild out as his queen. Gwendoline raises an army in Cornwall and defeats him. Locrine and Estrild kill themselves, and their daughter Sabren drowns herself in the river that is named after her, the Severn.',
+      'The comic scenes are about Strumbo, a cobbler who writes absurd love letters and is made to join the army against his will. He lives through one battle by lying down and saying that he is dead. Before each act Ate, the goddess of revenge, comes in with thunder and lightning and explains a short scene in mime.'
     ],
     editorial: [
       'The complete play appears in modern spelling with line numbers, summaries and same-page commentary.',
-      'The introduction sets the old claim that Shakespeare wrote the play against the evidence now available, and discusses the initials W. S., Charles Tilney, the cases made for Greene and Peele, the sources, the signs of revision and the play’s few performances.'
+      'The introduction explains why the play was once thought to be Shakespeare’s, and why it is not now. It discusses the initials W. S., the claims that have been made for Charles Tilney, Robert Greene and George Peele, the sources, the signs that the text has been revised, and the few productions.'
     ],
     topics: [
-      { title: 'Legendary Britain', body: 'Dynastic division, invasion and civil war make the story of Britain’s founding a story of broken settlements.' },
-      { title: 'Dumb show and tragedy', body: 'Ate’s classical emblems forecast ruin and frame the action through inherited dramatic forms.' },
-      { title: 'Initials and attribution', body: 'Two letters on a title page became the basis for centuries of inclusion, doubt and rejection.' }
+      { title: 'Legendary Britain', body: '<em>King Lear</em> also begins with a king who divides Britain between his three children. What goes wrong in each play?' },
+      { title: 'The dumb shows', body: 'In the first dumb show a lion is killed by an archer, and in another a crocodile is stung by a snake. How does Ate explain what they mean?' },
+      { title: 'Initials and attribution', body: 'Several writers of the time had the initials W. S. What else would you want to know before deciding what they mean here?' }
     ]
   }),
   inCollection('shakespeare', {
@@ -554,18 +553,18 @@ const editionUpdateBooks = [
       { label: 'Volume IV', text: 'The fourth Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'The play follows More from Sheriff of London to Lord Chancellor, imprisonment and execution. Its opening dramatises the Ill May Day rising of 1517, when hostility towards foreign residents develops into armed revolt.',
-      'More asks the citizens to imagine strangers driven from their homes and then to imagine themselves denied refuge abroad. The surviving version of this speech is written by Hand D, the hand most scholars accept as Shakespeare’s.',
-      'Later scenes present wit, scholarship, hospitality and conscience before More refuses articles required by the king. Arrest and execution turn the play from civic comedy towards tragedy.'
+      'More begins the play as a sheriff of London, becomes Lord Chancellor, and is beheaded. The first part is about the riot known as Ill May Day, when Londoners attacked the foreign craftsmen who had settled in the city. The leaders complain that the strangers insult them and take their work.',
+      'More persuades the rioters to give up. He asks them to picture the foreigners walking to the coast with their children and their luggage, and then asks which country would take them in if they were banished for rebellion themselves. This speech is in the handwriting known as Hand D, which most scholars believe to be Shakespeare’s. A pardon arrives too late to save John Lincoln, one of the leaders, who has already been hanged.',
+      'The middle of the play shows More at home as a cheerful host. He dresses a servant in his own clothes to see whether Erasmus can tell the difference, and takes over a part in a play when one of the actors is late. When the king sends him some articles to sign he refuses, although the play never says what they are. He goes on making jokes on the scaffold.'
     ],
     editorial: [
-      'The modernised text includes the additions, the damaged passages and the unfinished material, so the manuscript can be seen as the working document it was.',
-      'Introductions cover the six hands, Hand D, Edmund Tilney’s censorship, the historical More, sources, verse and prose, textual problems and modern performance.'
+      'The spelling is modernised. The later additions, the damaged passages and the unfinished parts are all included.',
+      'The introductions discuss the six handwritings, the evidence about Hand D, the censor Edmund Tilney, the real Thomas More, the sources, the verse and prose, and modern productions.'
     ],
     topics: [
-      { title: 'Strangers and civic order', body: 'In the Ill May Day scene More stops a riot by asking the rioters to imagine themselves as foreigners.' },
-      { title: 'Conscience and office', body: 'More’s rise and fall show how far public service can answer to private conscience.' },
-      { title: 'The manuscript', body: 'Revision, censorship and multiple hands make the physical document part of the play’s meaning.' }
+      { title: 'More and the rioters', body: 'More uses two arguments, one about pity and the other about obedience to the king. Which of them persuades the crowd?' },
+      { title: 'More’s refusal', body: 'The play says very little about why More will not sign. Why might the authors have thought it safer to leave this out?' },
+      { title: 'The manuscript', body: 'Several writers worked on the manuscript, and the Master of the Revels has written his orders on it. What can we learn from it about how plays were made?' }
     ]
   }),
   inCollection('shakespeare', {
@@ -586,18 +585,18 @@ const editionUpdateBooks = [
       { label: 'Volume V', text: 'The fifth Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'Young Cromwell will not accept the limits of his birth, and goes after learning, travel and advancement. Service with English merchants at Antwerp begins a European journey that eventually leads through Wolsey’s household into royal government.',
-      'As his influence grows, Cromwell repays earlier generosity: Friskiball, an innkeeper and the Banister family receive help in return for help once given. Debts and gifts become the play’s measure of character.',
-      'Gardiner arranges false testimony, and Cromwell is condemned without trial. The royal reprieve arrives too late. The play changes offices, leaves things out and alters events to make Cromwell’s career a model rise and fall.'
+      'Thomas Cromwell studies in his father’s smithy in Putney, and annoys the workmen by asking them to hammer more quietly. He goes to Antwerp as a clerk to some English merchants, and then travels in Italy with Hodge, one of his father’s men. At Bologna he helps the Earl of Bedford to escape from his enemies by making him change clothes with Hodge.',
+      'In England he works for Cardinal Wolsey and then for the king, and is made Lord Chancellor. He does not forget the people who helped him when he was poor. He finds Friskiball, a merchant from Florence who once gave him money and is now a beggar himself, and pays him back many times over.',
+      'Stephen Gardiner, the Bishop of Winchester, hates Cromwell for closing the monasteries. He pays two witnesses to swear that they have heard Cromwell threaten the king. The Earl of Bedford tries to warn him, but Cromwell puts the letter in his pocket and does not read it in time. He is beheaded, and a messenger arrives just afterwards with a reprieve.'
     ],
     editorial: [
       'The complete play is modernised and supplied with scene summaries, lineation and same-page commentary.',
-      'The introduction separates what the play invents from what happened to Cromwell, and covers the quartos, the disputed authorship, religion, trade, the sources and performance.'
+      'The introduction compares the play with what is known about the real Cromwell. It also discusses the two early editions, the question of who wrote the play, its treatment of religion and trade, the sources, and its performance.'
     ],
     topics: [
-      { title: 'Fortune and advancement', body: 'Cromwell travels through Europe and rises at court, and his merit carries him only so far.' },
-      { title: 'Debt and gratitude', body: 'Money, hospitality and repayment provide the moral structure that official history cannot.' },
-      { title: 'History reshaped', body: 'The invented conspiracy and reprieve show the difference between a chronicle drama and a reliable biography.' }
+      { title: 'Fortune and advancement', body: 'At the height of his success Cromwell meets several people from his past. Does the play suggest that he deserved his good fortune, or that he was lucky?' },
+      { title: 'Debt and gratitude', body: 'Friskiball, a hostess and the Banisters are all helped by Cromwell, or by one another. What does the author want us to think of him?' },
+      { title: 'History reshaped', body: 'There were no hired witnesses and no late reprieve in the life of the real Cromwell. Why might a dramatist have added them?' }
     ]
   }),
   inCollection('shakespeare', {
@@ -618,18 +617,18 @@ const editionUpdateBooks = [
       { label: 'Volume VI', text: 'The sixth Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'A merchant returns from Venice disguised as Kester and lets his son Flowerdale believe him dead. He watches the young man lie about cargoes, gamble, borrow and exploit friends who stand surety for him.',
-      'Flowerdale invents wealth to marry Luce but is arrested for debt at the church door. Luce refuses to abandon him, yet he takes her money and rejects her. Disguised as the Dutch servant Tanikin, she follows his descent towards robbery and disgrace.',
-      'The biblical Prodigal Son becomes a commercial London story in which ruin is measured through credit, forged documents and the arrival of officers.'
+      'A merchant comes home from Venice disguised as a sailor called Kester. He arranges for his son Flowerdale to be told that he is dead, and goes to work for him as a servant, to see how he behaves. The son gambles, fights, swears and borrows money that he cannot repay. His father is shocked, and also seems to enjoy it.',
+      'Flowerdale pretends to be rich by means of a false will, and is chosen by Sir Lancelot Spurcock as a husband for his daughter Luce. He is arrested for debt as he comes out of the church. Luce’s father turns against him, but she refuses to leave the man she has married. Flowerdale takes her money and tells her to earn her living as a prostitute. She disguises herself as a Dutch servant called Tanikin and watches what becomes of him.',
+      'Flowerdale loses the money at dice, tries to rob his wife’s sister on the road, and is reduced to begging. When he is accused of murdering his wife, she takes off her disguise and says that she still loves him. He is ashamed at last. His father then reveals who he is, and forgives him.'
     ],
     editorial: [
       'The complete 1605 text is modernised, with summaries, line numbers and explanatory notes on the page.',
-      'The introduction covers attribution, the performance claim, Jacobean London, the prodigal tradition, dialect, Luce and the patient-wife tradition, verse, prose and textual problems.'
+      'The introduction discusses who wrote the play, and whether Shakespeare’s company acted it. It also has sections on London in 1605, on other plays about prodigal sons and patient wives, and on the dialects that some of the characters speak.'
     ],
     topics: [
-      { title: 'Credit and identity', body: 'Flowerdale manufactures status through claims that remain believable only while other people underwrite them.' },
-      { title: 'Marriage and patience', body: 'Luce’s loyalty keeps the possibility of reform visible while exposing the unequal demands placed upon a wife.' },
-      { title: 'A name on the title page', body: 'The credible company claim and rejected author claim show why performance and authorship evidence must be separated.' }
+      { title: 'Credit and identity', body: 'People go on lending to Flowerdale because others have done so before them. Make a list of the lies that he tells about money, and note who believes each of them.' },
+      { title: 'Marriage and patience', body: 'Luce hardly knows Flowerdale when she is made to marry him. Why does she stay with him? Would a modern audience admire her for it?' },
+      { title: 'A name on the title page', body: 'Most scholars believe the title page when it says that the King’s Men acted the play, and do not believe it when it says that Shakespeare wrote it. Is it reasonable to accept one statement and not the other?' }
     ]
   }),
   inCollection('shakespeare', {
@@ -650,18 +649,18 @@ const editionUpdateBooks = [
       { label: 'Volume VII', text: 'The seventh Astor Shakespeare Apocrypha volume.' }
     ],
     overview: [
-      'A wealthy widow vows never to remarry, her elder daughter Frances follows, and the younger Moll privately decides to find a husband quickly. The expelled scholar Pyeboard overhears and designs a profitable fraud with Skirmish, Captain Idle and Corporal Oath.',
-      'A stolen chain, false prophecy, staged quarrel, sleeping draught and counterfeit conjuring allow the men to appear useful, desirable and supernatural. The widow chooses Idle and Frances chooses Pyeboard before exposure at the church door overturns the expected ending.',
-      'The comedy depends on performance and the precise geography of London while targeting wealth, gullibility, pretended piety and the precarious lives of those who survive by invention.'
+      'Lady Plus has just lost her husband, and swears that she will never marry again. Her elder daughter Frances makes the same promise. The younger one, Moll, thinks that they are being ridiculous. George Pyeboard, who has been expelled from his university for stealing a cheese and lives by his wits, overhears them with his friend Skirmish, an old soldier.',
+      'Pyeboard tells the widow’s fortune. He says that her husband is in purgatory for his dishonest dealings, and that her family will be struck by disasters unless she and Frances marry. To prove it he stages a sword fight in front of her house, and pretends to bring a dead man back to life. The gold chain belonging to her brother-in-law, Sir Godfrey, has disappeared, and Captain Idle, who pretends to be a magician, finds it.',
+      'The widow agrees to marry Idle and Frances agrees to marry Pyeboard. They are on their way to the church when a nobleman stops them, and Skirmish, who has been left out of the profits, tells him everything. The two women marry the rich men who had been courting them before.'
     ],
     editorial: [
       'The modern-spelling text includes summaries, line numbers and notes on satire, language and London life.',
-      'The introduction covers the W. S. claim, Middleton attribution, Children of Paul’s, Jacobean city comedy, Puritan representation, structure, prose, verse and performance.'
+      'The introduction explains why the play was once printed among Shakespeare’s works, and why it is now given to Thomas Middleton. It also discusses the boy actors who first performed it, comedies about London life, and the way in which Puritans were shown on the stage.'
     ],
     topics: [
-      { title: 'Fraud as theatre', body: 'Prophecy, death and conjuring succeed because the conspirators understand how an audience completes a performance.' },
-      { title: 'London on stage', body: 'Named streets and institutions make social mobility, credit and confinement part of the joke.' },
-      { title: 'From Shakespeare to Middleton', body: 'The history of attribution shows how initials, folio inclusion and stylistic evidence produce different canons.' }
+      { title: 'Tricks', body: 'Pyeboard and his friends rehearse their parts and arrange an audience. In what ways do they behave like a company of actors?' },
+      { title: 'London on stage', body: 'The play mentions Watling Street, the Marshalsea prison, the Bear tavern at the foot of London Bridge and St Antholin’s church. Find some of these places on a map of London in 1600.' },
+      { title: 'W. S. and Middleton', body: 'The nobleman in the last scene brings the tricks to light and puts everything right. Compare the ending with that of a comedy by Shakespeare.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -682,18 +681,18 @@ const editionUpdateBooks = [
       { label: 'Volume VIII', text: 'The final current volume in the Astor Shakespeare Apocrypha sequence.' }
     ],
     overview: [
-      'An unnamed gentleman has squandered land and money through gambling. His wife conceals his cruelty, protects the household and secures him a court position, but he reads help as humiliation and control.',
-      'He murders his eldest son, attacks another child and wounds his wife before riding towards the third. A fall from his horse leads to capture and a return past the house where he finally confronts the bodies and the logic of his violence collapses.',
-      'The play’s speed comes from its compressed form and proximity to the real case. No one has a personal name, so a notorious crime is reduced to its parts: Husband, Wife, children, debt and inheritance.'
+      'A gentleman has gambled away nearly all his land. His wife goes to London to ask her uncle for help, and does not tell him how badly her husband treats her. The uncle offers to find the husband a place at court. He is furious, because he wanted her to sell the land that she brought with her when they married.',
+      'The master of a college comes to tell him that his brother, a student, has been put in prison because of his debts. He seems to be sorry. Then he picks up his eldest son, who is playing with a top, and stabs him. He throws a maid downstairs, stabs a second boy while his wife is holding him, wounds her as well, and rides off to find the youngest, who is with a wet-nurse. His horse falls, and he is caught.',
+      'The play is only fewer than eight hundred lines long. Nobody in the family has a name. They are called Husband, Wife and Son. On his way to prison the Husband is taken past his own house, and his wife is carried out to him. She forgives him, and he asks to see the bodies of his children.'
     ],
     editorial: [
       'The edition follows the 1608 quarto in its original spelling, correcting obvious errors and saying where the reading is uncertain. Verse and prose are kept distinct, with notes on the page.',
-      'The introduction covers the Calverley case, title-page attribution, Middleton’s claim, Globe performance, debt, landed inheritance, domestic tragedy and the missing companion plays.'
+      'The introduction describes the real murders, the reasons for thinking that Middleton wrote the play, its performance at the Globe, the law about debt and inherited land, other plays about murders in ordinary families, and what is known about the three short plays that were acted with it.'
     ],
     topics: [
-      { title: 'Debt and family', body: 'Economic ruin becomes an excuse for violence against the very people the Husband claims to protect from poverty.' },
-      { title: 'Compression', body: 'Ten short scenes allow almost no relief, giving choice and consequence a relentless proximity.' },
-      { title: 'True crime and drama', body: 'The play transforms recent reportage while apparently ending before the historical murderer’s punishment.' }
+      { title: 'Debt and family', body: 'The Husband says that he is killing his sons to save them from being beggars. Does he believe this?' },
+      { title: 'A short play', body: 'How would the effect be different if the play were as long as <em>Macbeth</em>? What have we not been told?' },
+      { title: 'True crime and drama', body: 'The first audiences would have read about the case in a pamphlet. Would they have watched the play in the same way as we watch a drama about a recent murder?' }
     ]
   }),
   inCollection('shakespeare', {

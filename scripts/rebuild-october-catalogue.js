@@ -5,7 +5,7 @@ const { coverFormat } = require('./book-edition-schema');
 
 const start = '<!-- ASTOR OCTOBER CATALOGUE START -->';
 const end = '<!-- ASTOR OCTOBER CATALOGUE END -->';
-const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 const asset = name => '/' + encodeURIComponent(name).replace(/'/g, '%27');
 // Titles marked *like this* in the history paragraphs are set in italics.
 const prose = text => esc(text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
