@@ -64,7 +64,7 @@
         {
           "ref": "2.3",
           "title": "The choice",
-          "summary": "Lafew and Parolles marvel at the cure. Helena chooses Bertram, the King lectures him on virtue and title and then threatens him into consent, and Lafew picks a quarrel with Parolles that exposes him as all scarves and no substance."
+          "summary": "Lafew and Parolles marvel at the cure. Helena chooses Bertram, who refuses her, and the King lectures him on virtue and title before threatening him into consent. Lafew then tells Parolles that he has seen through him."
         },
         {
           "ref": "2.4–2.5",
@@ -158,12 +158,12 @@
         {
           "ref": "5.3",
           "title": "The reckoning at Rossillon",
-          "summary": "The ring, Bertram’s arrest, Diana’s petition, Parolles as a witness, the riddle of one that’s dead is quick, and Helena’s entrance."
+          "summary": "The ring, Bertram’s arrest, Diana’s petition, the evidence of Parolles, Diana’s riddle that ‘one that’s dead is quick’, and Helena’s entrance."
         },
         {
           "ref": "Epilogue",
           "title": "The king’s a beggar",
-          "summary": "The actor who has played the King steps out of the play to ask the audience for applause, in the same rhymed couplets the play has used for its bargains."
+          "summary": "The actor who has played the King steps out of the part, says that he is now a beggar, and asks the audience for applause in six lines of rhymed verse."
         }
       ]
     }
@@ -173,7 +173,7 @@
       "id": "helena",
       "name": "Helena",
       "role": "Daughter of the physician Gerard de Narbon, brought up by the Countess",
-      "summary": "She drives every turn of the plot, and she keeps describing herself as low, poor and unworthy while she does it. She stakes her life on a cure the King’s doctors have abandoned, chooses her husband in front of the court, obeys his order to go home, and then slips away from it by night. The bed trick is her design, paid for with her own gold. She speaks the play’s title twice, each time as a way of carrying on.",
+      "summary": "Helena sets most of the plot in motion, and describes herself as low, poor and unworthy while she does it. She stakes her life on a cure the King’s doctors have abandoned, chooses her husband in front of the court, obeys his order to go home, and then slips away from it by night. The bed trick is her design, paid for with her own gold. She speaks the play’s title twice, in 4.4 and 5.1, each time to encourage companions who are tired or anxious.",
       "clue": "She takes a dead man’s prescription to a dying king and asks to be paid in a husband.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -374,7 +374,7 @@
       "id": "parolles",
       "name": "Parolles",
       "role": "Bertram’s companion, a self-styled captain",
-      "summary": "His name is French for words, and he is mostly made of them. Helena knows him for a liar and a coward in the first scene, and Lafew sees through his scarves at their first meeting. He urges Bertram to the war, swears he will recover a lost drum, and when his own comrades take him blindfold he betrays the army and slanders everyone in it. Stripped of his captaincy, he decides to live as the thing he is, and the man who first exposed him ends up feeding him.",
+      "summary": "His name is the French for ‘words’, and he has plenty of them. Helena knows him for a liar and a coward in the first scene, and Lafew sees through his scarves at their second meeting. He urges Bertram to go to the war and swears that he will recover a lost drum. When his own comrades capture him and blindfold him, he betrays the army and slanders everyone in it. Stripped of his captaincy, he decides to live as the thing he is, and Lafew, who was the first to expose him, ends by feeding him.",
       "clue": "He promises to bring back a lost drum, and is himself brought in blindfold instead.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -534,7 +534,7 @@
       "id": "clown",
       "name": "The Clown (Lavache)",
       "role": "The Countess’s fool",
-      "summary": "He wants to marry Isbel because the flesh drives him, loses interest after a trip to court, and entertains the Countess with an answer for every question at court. His jokes about cuckolds, the devil and the broad gate to the great fire run close to the play’s darker matter. Parolles alone gives his name, Lavache, when he comes begging in the last act and the Clown will not stand downwind of him.",
+      "summary": "He wants to marry Isbel because, he says, the flesh drives him to it, and loses interest after a trip to court. He entertains the Countess with an answer that will fit any question. Many of his jokes are about cuckolds and damnation, and he calls himself a man who likes ‘the house with the narrow gate’ better than ‘the broad gate and the great fire’. Only Parolles uses his name, Lavache, when he comes begging in the last act and the Clown refuses to stand downwind of him.",
       "clue": "He has one answer that fits every question at court, and the answer is O Lord, sir.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -566,7 +566,7 @@
       "id": "french-lords",
       "name": "The two French lords (the Dumaine brothers)",
       "role": "Brothers serving with Bertram in the Florentine war",
-      "summary": "They leave the court for the war in 2.1, carry letters between Florence and Rossillon, and set the trap for Parolles because they know him better than Bertram does. One leads the ambush in a language of his own invention. Waiting for Bertram in 4.3 they judge his seduction of Diana with a frankness nobody uses to his face, and one of them sums the whole play up in a sentence about a mingled yarn.",
+      "summary": "They leave the court for the war in 2.1, carry letters between Florence and Rossillon, and set the trap for Parolles because they know him better than Bertram does. One of them leads the ambush, using a made-up language. While they wait for Bertram in 4.3 they judge his seduction of Diana with a frankness that nobody uses to his face, and one of them observes that ‘the web of our life is of a mingled yarn, good and ill together’.",
       "clue": "Asked about the Dumaine brothers, Parolles slanders both of them while both stand in the room.",
       "firstAppearance": "2.1",
       "relationships": [
@@ -602,19 +602,19 @@
       "id": "marriage",
       "name": "Forced marriage",
       "summary": "The central marriage is ordered by a king, performed within hours and abandoned the same night. For the rest of the play Helena works to make a legal bond into a real marriage, on the terms her husband wrote to be impossible.",
-      "development": "The last scene is a second wedding in all but form, and it closes on Bertram’s conditional promise and the King’s offer to arrange another marriage for Diana."
+      "development": "The marriage is performed in 2.3 and Bertram has left by the end of 2.5. In 5.3 he promises to love Helena if she can explain what has happened, and the King, who arranged the first marriage, offers to pay for Diana’s."
     },
     {
       "id": "honour",
       "name": "Honour",
-      "summary": "Bertram’s ring is the honour of his house, Diana’s chastity is hers, Parolles’s lost drum is an instrument of honour, and the King says honour grows from acts. Each version is tested and several are traded away.",
-      "development": "Bertram wins honour in the field and loses it in bed and at court, and the First Lord’s mingled yarn describes the mix."
+      "summary": "The word is used for several different things. Bertram calls his ring the honour of his house, Diana says that her chastity is the honour of hers, the lost drum is called an instrument of honour, and the King says that honour comes from what people do. In 4.2 Bertram gives up one kind of honour because he believes that Diana will give up another.",
+      "development": "Bertram wins honour in the field in 3.3 and 3.5. By 4.3 the French lords think that he has disgraced himself by the way he has treated Helena and Diana, and in 5.3 his lies are exposed in front of the King."
     },
     {
       "id": "performance",
       "name": "Words, clothes and courage",
-      "summary": "Parolles lives by scarves, garters and big talk, and Lafew says the soul of the man is his clothes. His exposure in 4.3 strips off each layer until only a frightened man who wants to live is left.",
-      "development": "Bertram trusts the performance and learns what it covers only when he hears himself described by it, and he goes on performing at court in the last act."
+      "summary": "Parolles dresses as a soldier and talks like one. Lafew says that ‘the soul of this man is his clothes’. In 4.3 he thinks that he is going to be killed, and offers to tell the enemy anything they want to know if they will let him live.",
+      "development": "Lafew warns Bertram in 2.5, and Bertram does not believe him until he hears Parolles describe him as ‘a foolish idle boy’ in 4.3. In 5.3 Bertram is questioned in public himself, and he lies as Parolles did."
     },
     {
       "id": "evidence",
@@ -631,8 +631,8 @@
     {
       "id": "desire",
       "name": "Pursuit in love",
-      "summary": "Helena chooses and pursues, which reverses the usual pattern of comedy, and Bertram flees her while pursuing another woman. The play makes both kinds of wanting uncomfortable to watch.",
-      "development": "Helena says in 4.4 that men can make sweet use of what they hate. The bed trick joins his lust and her love in one act that neither of them sees in the same way."
+      "summary": "Helena chooses a husband and goes after him, where most comedies of the time have a man pursuing a woman. Bertram runs away from her and tries to seduce another woman, who does not want him. Neither pursuit begins with the consent of the person pursued.",
+      "development": "Helena admits in 1.3 that she follows Bertram ‘not by any token of presumptuous suit’, and chooses him in 2.3. After the bed trick she remarks in 4.4 on how strange men are, ‘that can such sweet use make of what they hate’."
     }
   ],
   "techniques": [
@@ -670,13 +670,13 @@
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A speech delivered by a character alone on stage, giving the audience direct access to thoughts hidden from others.",
-      "inThisBook": "Helena has two in 1.1, which take her from hopeless adoration to a plan, and a third in 3.2, where she decides to leave France so that Bertram can come home. Parolles’s short soliloquy after his exposure is the most honest thing he says."
+      "inThisBook": "Helena has two in 1.1, which take her from hopeless adoration to a plan, and a third in 3.2, where she decides to leave France so that Bertram can come home. Parolles has a short one in 4.3, after he has been exposed, in which he describes himself truthfully for the first time."
     },
     {
       "id": "prose-and-verse",
       "name": "Prose against verse",
       "definition": "The switch between prose and verse within a play, used to mark changes of class, mood or seriousness.",
-      "inThisBook": "Parolles, the Clown, Lafew in his quarrels and the soldiers of the camp speak prose, while the court and Helena speak verse. The lords’ sober judgement of Bertram in 4.3 comes in prose, which strips it of ceremony."
+      "inThisBook": "Parolles, the Clown, Lafew in his quarrels and the soldiers of the camp speak prose, while the court and Helena mostly speak verse. The conversation in which the French lords judge Bertram, at the beginning of 4.3, is in prose."
     }
   ],
   "quotations": [
@@ -687,7 +687,7 @@
       "reference": "1.1.53",
       "stage": "act-1",
       "context": "Blessing Bertram as he leaves Rossillon to become the King’s ward in Paris.",
-      "analysis": "Nine words of a mother’s advice, and the rest of the play shows her son getting every clause wrong. He trusts Parolles, the one companion everyone warns him about, and before the end he has wronged his wife and lied to the King. The same speech hopes his goodness will share with his birthright, which is what Bertram fails to manage.",
+      "analysis": "The Countess’s advice covers three kinds of conduct in nine words, and Bertram goes wrong in all three. He does not love the wife he is given, he trusts Parolles, whom Helena and Lafew both see through, and he wrongs Helena and Diana. In the same speech she hopes that his goodness will ‘share with’ his birthright, meaning that he will be as good as his family is noble.",
       "themes": [
         "inheritance",
         "honour"
@@ -735,7 +735,7 @@
       "reference": "1.1.118",
       "stage": "act-1",
       "context": "Bantering with Helena, who has asked how a virgin might defend herself against men.",
-      "analysis": "Parolles talks about virginity the way a merchant talks about hoarding: goods kept lose value and goods spent multiply. The paradox is glib, and the play then carries it out in earnest, since Helena’s virginity is given up in a dark room in Florence and comes back as a child and a husband. His prose joke turns into her method.",
+      "analysis": "Parolles talks about virginity as a merchant might talk about money: it breeds only if it is spent, because a virgin who loses her virginity can bear ten more. He is trying to shock Helena, who answers him calmly. The joke anticipates the plot. She gives up her virginity in Florence on her own terms, and comes back with a child and a husband.",
       "themes": [
         "desire"
       ],
@@ -833,7 +833,7 @@
       "reference": "2.3.121",
       "stage": "act-2",
       "context": "Answering Bertram’s refusal of Helena.",
-      "analysis": "Worth lies in what people do and titles are only words, the King argues, and he puts it in rhymed couplets that give it the finish of a proverb. When Bertram is still unpersuaded, the King drops the argument and threatens to throw him into the staggers. Merit is defended in principle and enforced by royal command, which leaves the audience unsure which of the two has won.",
+      "analysis": "Titles are only words, the King argues, and a person’s worth depends on what he or she does. He offers to supply the rank and wealth that Helena lacks. The rhymed couplets make the argument sound like a proverb. When Bertram still says that he cannot love her, the King stops reasoning with him and threatens him with ‘my revenge and hate’.",
       "themes": [
         "class",
         "honour"
@@ -885,7 +885,7 @@
       "reference": "2.5.38",
       "stage": "act-2",
       "context": "Warning Bertram about Parolles on the day of his departure.",
-      "analysis": "Lafew has spent two scenes mocking Parolles’s scarves and garters, and here he reduces the man to an empty shell and a wardrobe. The drum plot proves him right in 4.3, when the blindfold comes off and nothing is left under the costume. Bertram hears the warning and ignores it, which tells the audience as much about his judgement as about Parolles.",
+      "analysis": "Lafew has already mocked Parolles’s scarves and garters. Here he compares him to a nut with nothing inside, and says that his clothes are all there is of him. The drum plot proves him right in 4.3. Bertram answers that he believes Parolles to be ‘very valiant’, and takes him to the war.",
       "themes": [
         "performance",
         "honour"
@@ -1014,7 +1014,7 @@
       "reference": "4.3.62",
       "stage": "act-4",
       "context": "The two French lords, waiting for Bertram in the camp, have been discussing his seduction of Diana and the news of Helena’s death.",
-      "analysis": "Plain prose from a minor character at the edge of the plot gives the play’s summary of itself. Bertram has won honour in battle and disgrace at home in the same weeks, and the image of one cloth woven from two threads declines to sort him into good or bad. The sentence goes on to say that our virtues would be proud if our faults did not whip them, a fair description of the scene about to follow.",
+      "analysis": "A ‘web’ is a piece of woven cloth. The First Lord is thinking of Bertram, who has won honour in battle and disgraced himself with Diana within the same few weeks. He goes on to say that our virtues would be proud if our faults did not whip them, and our crimes would despair if our virtues did not comfort them. The remark is made in prose, by a minor character, and it is often quoted as a description of the play.",
       "themes": [
         "honour"
       ],
@@ -1038,7 +1038,7 @@
       "reference": "4.3.289",
       "stage": "act-4",
       "context": "Alone, after the blindfold is removed and his captors have each taken leave of him in mockery.",
-      "analysis": "Exposed as a coward, a liar and a traitor, Parolles neither apologises nor collapses. He gives up the title of captain and resolves to eat, drink and sleep as the thing he is. The line is comic and oddly dignified, and it gives the plain account of himself that Bertram never gives, even in the last scene.",
+      "analysis": "Parolles has been exposed as a coward, a liar and a traitor. He does not apologise. He gives up the title of captain, resolves to eat, drink and sleep like anyone else, and says that there is ‘place and means for every man alive’. Bertram, who is exposed in the next act, never speaks as plainly about himself.",
       "themes": [
         "performance",
         "honour"
@@ -1089,7 +1089,7 @@
       "reference": "5.3.306",
       "stage": "act-5",
       "context": "Entering at the end of Diana’s riddle, when the King wonders whether what he sees is real.",
-      "analysis": "Calling herself a shadow, as if she were a ghost, Helena then sums up her marriage in six words: she has been Bertram’s wife in title only. His answer, Both, both, grants her the thing as well as the name. How much he means by it the text leaves to the actor, since it gives him two words and no stage direction.",
+      "analysis": "The King has asked for an exorcist because he thinks that he is seeing a ghost. Helena says that she is a shadow in a different sense, since she has had the name of a wife and nothing else. Bertram answers ‘Both, both. O, pardon!’, which grants her the thing as well as the name. How much he means by it is left to the actor.",
       "themes": [
         "marriage",
         "evidence"

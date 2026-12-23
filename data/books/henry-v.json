@@ -15,7 +15,7 @@
   "difficulty": 4,
   "lengthNote": "Around 3,200 lines in the Folio; the quarto of 1600 is barely half that",
   "openingLine": "O for a Muse of fire, that would ascend The brightest heaven of invention",
-  "summary": "A king takes an army across the Channel on a claim that churchmen have built for him, takes a town by threatening its children, and wins a battle he had no business winning. Shakespeare frames it with a Chorus who describes a national epic, and then writes scenes that will not quite fit inside it: a soldier who asks whose fault it will be if the cause is bad, a boy who would trade his fame for a pot of ale, an epilogue that hands the conquest straight back.",
+  "summary": "Henry V has not been king for long. The Archbishop of Canterbury tells him that he has a right to the crown of France, and he invades. He captures the town of Harfleur. His army is ill and far smaller than the French army, and he defeats the French at Agincourt. He then marries the French king’s daughter. A narrator, called the Chorus, praises him before each act.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of Henry V",
@@ -27,22 +27,22 @@
       "id": "act-1",
       "label": "Act I",
       "title": "The bishops, and the claim to France",
-      "summary": "Two bishops discuss a bill that would strip the Church of its land and agree that a French war would be a useful distraction. Canterbury then delivers a sixty-line genealogy proving Henry’s right to France, and takes the sin of it on his own head when the king asks. The Dauphin’s gift of tennis balls makes a legal argument personal.",
+      "summary": "Two bishops are worried about a bill that would take away much of the Church’s land. The Archbishop explains to Henry, at great length, why he is the rightful king of France. The Dauphin sends Henry a present of tennis balls, which is meant as an insult. Henry decides to go to war.",
       "scenes": [
         {
           "ref": "Prologue",
           "title": "Prologue",
-          "summary": "The Chorus apologises for the stage and invites the audience to supply the horses, the fleet and the two kingdoms."
+          "summary": "The Chorus apologises for the small stage and asks the audience to imagine horses and armies."
         },
         {
           "ref": "1.1",
           "title": "The bishops",
-          "summary": "Canterbury and Ely count what a parliamentary bill would take from them, and what the king’s new piety is worth."
+          "summary": "Canterbury and Ely talk about the bill, and about how much the King has changed since he was a prince."
         },
         {
           "ref": "1.2",
           "title": "Salic law and tennis balls",
-          "summary": "The claim is argued at length; the French ambassadors deliver an insult; Henry promises widows."
+          "summary": "Canterbury explains the claim to France. The Dauphin’s ambassadors bring tennis balls."
         }
       ]
     },
@@ -50,32 +50,32 @@
       "id": "act-2",
       "label": "Act II",
       "title": "The traitors, and the death of Falstaff",
-      "summary": "Henry traps Cambridge, Scroop and Grey into demanding severity for a drunkard and then hands them their own arrest warrants. In Eastcheap, Falstaff dies offstage and is given an obituary by a hostess who cannot manage the word. The men who knew the king when he was a prince pack up and follow the army to France as looters.",
+      "summary": "Three lords have taken money from the French to kill Henry. He finds out, and has them executed. In London Falstaff dies. His friends Pistol, Nym and Bardolph go to France with the army, hoping to steal something. The French king is worried about the invasion, and his son the Dauphin is not.",
       "scenes": [
         {
           "ref": "Chorus",
           "title": "Prologue",
-          "summary": "The Chorus reports a country arming, and warns of treason paid for by France."
+          "summary": "The Chorus says that everyone in England is preparing for war, and that there is a plot against Henry."
         },
         {
           "ref": "2.1",
           "title": "Eastcheap",
-          "summary": "Nym and Pistol quarrel over the hostess; word comes that Falstaff is dying."
+          "summary": "Nym and Pistol quarrel, because Pistol has married the Hostess. Falstaff is said to be very ill."
         },
         {
           "ref": "2.2",
           "title": "Southampton",
-          "summary": "The three conspirators argue for harshness and are condemned out of their own mouths."
+          "summary": "Henry asks three lords whether he should pardon a man. They tell him to be severe, and he then accuses them of treason."
         },
         {
           "ref": "2.3",
           "title": "Falstaff’s death",
-          "summary": "The Hostess describes the death; Pistol, Nym and Bardolph leave for France."
+          "summary": "The Hostess describes how Falstaff died. Pistol, Nym and Bardolph leave for France."
         },
         {
           "ref": "2.4",
           "title": "The French court",
-          "summary": "The French king takes the invasion seriously; the Dauphin does not; Exeter delivers the ultimatum."
+          "summary": "Exeter tells the French king that he must give up his crown. The Dauphin says that Henry is not to be feared."
         }
       ]
     },
@@ -83,47 +83,47 @@
       "id": "act-3",
       "label": "Act III",
       "title": "The siege of Harfleur",
-      "summary": "The breach speech makes an exhausted army into a company of fathers and sons. When the town still holds, Henry stands at the gates and describes in detail the rape and infanticide that will follow if he has to attack again. The town surrenders, so the audience never learns whether he meant it. Katharine begins learning English; the army begins to get sick.",
+      "summary": "Henry urges his soldiers to attack Harfleur again. He tells the Governor what his men will do to the people if the town does not surrender, and it surrenders. In the French court Princess Katharine has an English lesson. The English army is ill and marches towards Calais. Bardolph is hanged for robbing a church.",
       "scenes": [
         {
           "ref": "Chorus",
           "title": "Prologue",
-          "summary": "The fleet crosses; the Chorus tells the audience to imagine the siege guns."
+          "summary": "The Chorus describes the fleet crossing the Channel, and the guns at Harfleur."
         },
         {
           "ref": "3.1",
           "title": "The breach",
-          "summary": "‘Once more unto the breach’: the most famous exhortation in English drama."
+          "summary": "Henry urges his men to attack the gap in the walls of Harfleur."
         },
         {
           "ref": "3.2",
           "title": "Behind the breach",
-          "summary": "Bardolph, Nym and Pistol hang back; the Boy sizes them up; four captains of four nations argue."
+          "summary": "Bardolph, Nym and Pistol stay behind, and their servant, the Boy, despises them. Four captains argue."
         },
         {
           "ref": "3.3",
           "title": "The gates",
-          "summary": "Henry threatens the townspeople of Harfleur; the governor yields."
+          "summary": "Henry threatens the people of Harfleur, and the Governor surrenders."
         },
         {
           "ref": "3.4",
           "title": "The English lesson",
-          "summary": "Katharine learns the parts of the body from Alice, and finds two of the words obscene."
+          "summary": "Katharine learns the English for parts of the body from Alice. Two of the words sound rude in French."
         },
         {
           "ref": "3.5",
           "title": "The French react",
-          "summary": "The French nobility are appalled that an army they despise has crossed the Somme unopposed."
+          "summary": "The French lords are ashamed that Henry has got so far, and want to fight him."
         },
         {
           "ref": "3.6",
           "title": "Bardolph hanged",
-          "summary": "Fluellen reports the execution of a thief; Henry confirms it without a pause."
+          "summary": "Henry hears that Bardolph is to be hanged, and agrees with the sentence. A French herald tells him to surrender."
         },
         {
           "ref": "3.7",
           "title": "The French camp",
-          "summary": "Noblemen pass the night before the battle praising their own horses."
+          "summary": "The French lords are impatient for the battle. The Dauphin praises his horse."
         }
       ]
     },
@@ -131,52 +131,52 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "The night before Agincourt, and the battle",
-      "summary": "Disguised in a borrowed cloak, Henry argues with two soldiers about whether a king answers for the souls of the men he leads, loses the argument in substance, and prays alone about his father’s usurpation. In the morning he answers the shortage of men with the Crispin’s Day speech. Before the victory is certain, he orders the prisoners killed.",
+      "summary": "On the night before the battle Henry walks about in disguise. Two of his soldiers say that the king will have a lot to answer for if his cause is not good. In the morning he makes a speech about St Crispin’s Day. During the battle he orders his men to kill their prisoners. The French attack the baggage and kill the boys who are guarding it. The English win.",
       "scenes": [
         {
           "ref": "Chorus",
           "title": "Prologue",
-          "summary": "The Chorus’s night-piece: two camps, the hum of either army, and a little touch of Harry in the night."
+          "summary": "The Chorus describes the two camps at night, and Henry visiting his men."
         },
         {
           "ref": "4.1",
           "title": "The argument in the dark",
-          "summary": "Henry in disguise debates responsibility with Bates and Williams, quarrels over a glove, and prays."
+          "summary": "Henry argues with Williams and Bates, who do not recognise him. When he is alone he prays."
         },
         {
           "ref": "4.2",
           "title": "The French mount",
-          "summary": "The French ride out confident of an easy morning."
+          "summary": "The French lords get ready. They think that the English will be easy to beat."
         },
         {
           "ref": "4.3",
           "title": "Saint Crispin’s Day",
-          "summary": "Answering a wish for more men, Henry makes scarcity the point of the speech."
+          "summary": "Westmoreland wishes that they had more men, and Henry says that he does not want any more."
         },
         {
           "ref": "4.4",
           "title": "Pistol takes a prisoner",
-          "summary": "A Frenchman is ransomed through a boy interpreter; the comedy runs beside the killing."
+          "summary": "Pistol captures a Frenchman and makes him promise to pay for his life. The Boy translates."
         },
         {
           "ref": "4.5",
           "title": "French despair",
-          "summary": "The French lords resolve to die sooner than live shamed."
+          "summary": "The French are losing, and decide to go back and die in the battle."
         },
         {
           "ref": "4.6",
           "title": "The order",
-          "summary": "Told the French have rallied, Henry commands that every soldier kill his prisoners."
+          "summary": "Exeter describes the deaths of York and Suffolk. Henry hears an alarm and orders the prisoners to be killed."
         },
         {
           "ref": "4.7",
           "title": "The boys in the camp",
-          "summary": "Fluellen and Gower report the killing of the luggage-boys; Henry says he was not angry until this instant."
+          "summary": "The boys who were guarding the baggage have been killed, and Henry is angry. The French herald says that the English have won."
         },
         {
           "ref": "4.8",
           "title": "The reckoning",
-          "summary": "The dead are counted, the disparity is enormous, and Henry credits God."
+          "summary": "Williams finds out who it was that he quarrelled with. Henry reads the lists of the dead and gives thanks to God."
         }
       ]
     },
@@ -184,22 +184,22 @@
       "id": "act-5",
       "label": "Act V",
       "title": "A leek, a treaty and a marriage",
-      "summary": "Fluellen makes Pistol eat a leek, which is the last the play sees of Eastcheap. Burgundy describes a France gone to weeds while the two courts negotiate, and Henry courts Katharine in the plain-soldier manner of a man who has already been promised her in the treaty. The Chorus then returns to say that their son lost everything.",
+      "summary": "Fluellen makes Pistol eat a leek because he has insulted the Welsh. In France the two kings make peace. Henry asks Katharine to marry him, and she says that it depends on her father. He is to be king of France after her father’s death. The Chorus ends the play by saying that Henry’s son lost everything that he had won.",
       "scenes": [
         {
           "ref": "Chorus",
           "title": "Prologue",
-          "summary": "London greets the king; the Chorus glances at a general expected home from Ireland."
+          "summary": "The Chorus says that Henry was welcomed in London, and has now gone back to France."
         },
         {
           "ref": "5.1",
           "title": "The leek",
-          "summary": "Fluellen beats Pistol and makes him eat the leek he mocked."
+          "summary": "Fluellen hits Pistol and makes him eat a leek. Pistol decides to go home and be a thief."
         },
         {
           "ref": "5.2",
           "title": "Troyes",
-          "summary": "Burgundy pleads for peace; Henry woos Katharine; the treaty makes him heir of France. The Epilogue reminds the audience that Henry’s son lost it all."
+          "summary": "The Duke of Burgundy asks for peace. Henry asks Katharine to marry him. In the Epilogue the Chorus says that France was lost again."
         }
       ]
     }
@@ -209,8 +209,8 @@
       "id": "henry",
       "name": "King Henry V",
       "role": "King of England",
-      "summary": "He can produce whatever voice a situation needs, legal, terrifying, brotherly, awkwardly amorous, and the play never lets the audience behind all of them. The one scene in which nobody knows he is the king is the one in which he is contradicted and cannot answer, and it is followed immediately by a prayer about his father’s stolen crown.",
-      "clue": "He asks a bishop whether his claim is lawful, threatens a town with the murder of its infants, and borrows a cloak so that he can hear what his soldiers really think.",
+      "summary": "Henry was a wild young man, and has become serious now that he is king. He is a very good speaker. He can encourage his soldiers, frighten a town into surrendering and make a princess laugh. He is brave, religious and sometimes merciless. He lets an old friend be hanged, and orders prisoners to be killed. When he is alone he worries about how his father came to be king.",
+      "clue": "He is sent tennis balls, threatens a town, and walks about his own camp in disguise.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -248,8 +248,8 @@
       "id": "chorus",
       "name": "The Chorus",
       "role": "The play’s narrator and apologist",
-      "summary": "It appears before every act to apologise for the theatre and to recruit the audience into supplying what the stage cannot. Its Henry is a mirror of all Christian kings moving through a clean epic; the scenes that follow are consistently more complicated, and the gap between the two is the play’s method.",
-      "clue": "It begs pardon for the wooden stage, tells the audience to imagine the horses, and promises a king the following scenes do not quite deliver.",
+      "summary": "The Chorus is an actor who speaks to the audience before each act. He tells us what has happened since the last one, and asks us to use our imaginations. He always praises Henry, and calls him ‘the mirror of all Christian kings’. The scenes that follow sometimes make Henry seem less admirable than this.",
+      "clue": "He is sorry that the stage is so small, and asks us to imagine the horses.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -263,8 +263,8 @@
       "id": "canterbury",
       "name": "The Archbishop of Canterbury",
       "role": "Archbishop of Canterbury",
-      "summary": "He opens the play worrying about a bill that would confiscate Church lands and closes his first scene proposing to fund a French war. His genealogical argument takes sixty-two lines, and when Henry asks whether the claim is honest he offers to carry the sin himself, which is not the same as saying yes.",
-      "clue": "He fears a bill that would strip the Church of the better half of its lands, and answers it with sixty lines on the Salic law and the largest sum the clergy ever gave a king.",
+      "summary": "The Archbishop is afraid that Parliament will take away the Church’s land. He offers Henry a large sum of money for a war in France. He proves by a long and complicated argument that Henry is the heir to the French throne. When Henry asks whether it would be right to claim it, he says that he will take the blame if it is a sin.",
+      "clue": "He is afraid of losing half the Church’s property, and tells the King that he ought to be fighting in France.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -281,13 +281,13 @@
       "id": "katharine",
       "name": "Katharine",
       "role": "Princess of France, later Queen of England",
-      "summary": "She learns English from her waiting-woman in the scene after Harfleur falls, and the lesson collapses into laughter at two words that sound obscene in French: a comic scene about a woman preparing to be handed over with a country. In the last scene she wonders whether it is possible to love the enemy of France, and never gives an answer.",
-      "clue": "She learns the English for hand, fingers, nails and neck from her waiting-woman, and is shocked by the words for foot and gown.",
+      "summary": "Katharine is the French king’s daughter. She is offered to Henry with some land before the siege of Harfleur, and he refuses. She has begun to learn English. When he asks her to marry him she says that she cannot love an enemy of France, and that her father must decide. She understands more of what he says than she pretends.",
+      "clue": "She learns the English for ‘hand’ and ‘elbow’, and is shocked by ‘foot’ and ‘gown’.",
       "firstAppearance": "3.4",
       "relationships": [
         {
           "to": "henry",
-          "label": "courted and married by treaty",
+          "label": "marries",
           "kind": "marriage",
           "stages": [
             "act-5"
@@ -299,8 +299,8 @@
       "id": "fluellen",
       "name": "Fluellen",
       "role": "A Welsh captain",
-      "summary": "He talks constantly about the disciplines of the wars and tests every event against a classical precedent, which makes him funny; he is also the only officer who reports the killing of the boys as a breach of the law of arms. The comic accent and the moral accuracy belong to the same character and the play does not separate them.",
-      "clue": "A captain who compares Monmouth to Macedon because both have a river, and who makes a braggart eat a leek.",
+      "summary": "Fluellen is a Welsh captain. He has read a great deal about Roman wars, and thinks that modern ones should be fought in the same way. He has a strong accent and says ‘look you’ very often. People laugh at him, but he is brave and honest, and Henry likes him. He is very proud of being Welsh.",
+      "clue": "He compares Henry with Alexander the Great, because there is a river in Monmouth and a river in Macedon.",
       "firstAppearance": "3.2",
       "relationships": [
         {
@@ -327,8 +327,8 @@
       "id": "williams",
       "name": "Michael Williams",
       "role": "A common soldier",
-      "summary": "He states the case against the war more clearly than anyone else in the play: if the cause is bad, the reckoning belongs to the man who ordered it. Henry answers him at length about the souls of individual soldiers, which is not the question he asked, and the disguise means he never knows he has been debating the king.",
-      "clue": "He tells a stranger by the fire that legs and arms chopped off in battle will cry out at the latter day, and exchanges gloves with him.",
+      "summary": "Williams is an ordinary soldier. He says that if the war is not just, the king will have to answer for all the men who are killed in it. He does not know that he is speaking to Henry. They quarrel, and agree to fight after the battle. When he learns the truth he says that it was the King’s own fault for being in disguise.",
+      "clue": "He exchanges gloves with a stranger, who is the King, and promises to hit him.",
       "firstAppearance": "4.1",
       "relationships": [
         {
@@ -345,8 +345,8 @@
       "id": "pistol",
       "name": "Pistol",
       "role": "An ancient, formerly of Eastcheap",
-      "summary": "He speaks in fragments of old plays and treats the campaign as a business opportunity, ransoming a terrified Frenchman he cannot understand. What is left of Falstaff’s world goes to France and comes back as a man planning to pass off his beating as war wounds.",
-      "clue": "He takes a Frenchman prisoner for two hundred crowns without understanding a word he says, is made to eat a leek, and means to pass off his cudgelled scars as wounds from the French wars.",
+      "summary": "Pistol was one of Falstaff’s companions and has married the Hostess. He uses long words from old plays. He boasts, and is really a coward and a thief. After the battle he hears that his wife has died. He says that he will go home and steal, and pretend that he was wounded in the war.",
+      "clue": "He gets two hundred crowns from a Frenchman whom he cannot understand, and is made to eat a leek.",
       "firstAppearance": "2.1",
       "relationships": [
         {
@@ -373,8 +373,8 @@
       "id": "the-boy",
       "name": "The Boy",
       "role": "Servant to Pistol, Bardolph and Nym",
-      "summary": "He gives a clear-eyed account of the three men he works for, decides that their swaggering is not for him, and would trade all his fame for a pot of ale and safety. He is with the luggage when the French attack the camp, and the play does not show his death.",
-      "clue": "He would give all his fame for a pot of ale and safety, and is left minding the baggage.",
+      "summary": "The Boy was Falstaff’s page. He is now servant to Bardolph, Nym and Pistol, and he sees that they are cowards and thieves. He wants to leave them. He speaks French, and translates for Pistol during the battle. He is guarding the baggage when the French attack it, and he must be one of the boys who are killed.",
+      "clue": "He wishes that he were in an alehouse in London.",
       "firstAppearance": "2.1",
       "relationships": [
         {
@@ -392,8 +392,8 @@
       "id": "exeter",
       "name": "Exeter",
       "role": "The king’s uncle",
-      "summary": "He carries the ultimatum to Paris, answers the Dauphin’s tennis balls with a threat, and it is he who tells the French king that the coming widows and orphans will be laid at his door. He functions as the war’s clear voice: no argument about the claim, only a statement of what refusing it will cost.",
-      "clue": "The king’s uncle, who warns the Dauphin that the caves and womby vaultages of France will answer his mock, and weeps when he tells how two earls died together on the field.",
+      "summary": "Exeter is Henry’s uncle. He goes to France as an ambassador and tells the French king to give up his crown. He tells the Dauphin that Henry despises him. At Agincourt he sees the Duke of York and the Earl of Suffolk die together, and weeps when he describes it.",
+      "clue": "He threatens the Dauphin in his own father’s court, and weeps for two friends after the battle.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -415,8 +415,8 @@
       "id": "dauphin",
       "name": "The Dauphin",
       "role": "Heir to the French throne",
-      "summary": "He sends the tennis balls, spends the night before Agincourt praising his own horse, and is the play’s argument that aristocratic confidence is a military weakness. His contempt for the English is the engine of the first act and the reason the French lose the fourth.",
-      "clue": "He answers a claim on France with a tun of tennis balls, and on the eve of battle boasts of the sonnet he once wrote to his horse.",
+      "summary": "The Dauphin is the French king’s eldest son. He sends Henry the tennis balls. He thinks that Henry is still the idle young man that he used to be, and will not listen to his father or the Constable. The other French lords laugh at him because he is so proud of his horse. They doubt whether he is as brave as he says.",
+      "clue": "He sends a king a box of tennis balls, and has written a poem to his horse.",
       "firstAppearance": "2.4",
       "relationships": [
         {
@@ -440,38 +440,38 @@
     {
       "id": "kingship",
       "name": "Kingship",
-      "summary": "Again and again the play comes back to what the crown actually consists of, and the answer Henry reaches alone at night is ceremony: forms that buy obedience and cost sleep. Nothing in the victory revises that answer; it is simply not spoken of again once there are people watching.",
-      "development": "Set out in the bishops’ account of the reformed prince in 1.1, tested in the dark in 4.1, and closed off by an Epilogue that reduces the whole reign to a short time greatly lived."
+      "summary": "The bishops say that Henry has changed completely since he became king. He no longer sees his old friends. In 4.1 he says that a king has the same feelings as other men. All that he has in addition is ceremony, and it does not make him sleep any better.",
+      "development": "The bishops discuss Henry’s character in 1.1. He condemns three friends in 2.2, and allows Bardolph to be hanged in 3.6. He talks about being a king in 4.1."
     },
     {
       "id": "just-war",
       "name": "The justice of the war",
-      "summary": "The claim is manufactured in Act I by men with a financial motive, blessed by a churchman who offers to bear the sin, and never examined again by anyone at court. It is a common soldier, in the dark, who asks the question the archbishop had a financial interest in settling.",
-      "development": "Canterbury’s genealogy in 1.2; Williams’s objection in 4.1; the order to kill the prisoners in 4.6, which nobody on stage condemns."
+      "summary": "Henry asks the Archbishop whether his claim to France is right. The Archbishop has a reason of his own for wanting a war. In 4.1 Williams says that the king will have a lot to answer for ‘if the cause be not good’. Henry replies that a king is not responsible for his soldiers’ sins. He does not say whether the cause is good.",
+      "development": "The Archbishop explains the claim in 1.2. Henry threatens Harfleur in 3.3. The soldiers discuss the war in 4.1. The prisoners are killed in 4.6, and the boys in 4.7."
     },
     {
       "id": "nation",
       "name": "England, Wales, Scotland and Ireland",
-      "summary": "The English army contains a Welshman, an Irishman and a Scot who quarrel among themselves while they fight the French, and the play laughs at their accents and takes their professionalism seriously. On the French side, Katharine’s English lesson makes the conquest audible as a problem of language.",
-      "development": "The captains’ quarrel in 3.2, the lesson in 3.4, Fluellen’s leek in 5.1 and Henry’s claim in 4.7 that he is Welsh himself."
+      "summary": "There are captains from England, Wales, Ireland and Scotland in Henry’s army, and they argue with one another. Shakespeare spells their words so as to show how they speak. Fluellen is proud that Henry was born in Wales. Katharine has to learn a new language because of the war.",
+      "development": "The captains quarrel in 3.2. Katharine has her lesson in 3.4. Henry says in 4.7 that he is Welsh. Fluellen punishes Pistol for insulting the leek in 5.1."
     },
     {
       "id": "rhetoric",
       "name": "Persuasion",
-      "summary": "Henry’s speeches do practical work: they are how a tired, outnumbered army comes to agree to fight. The play stages the same skill turned in four directions (law, terror, fellowship and courtship), so that the audience can see it working and notice that it is a technique.",
-      "development": "Legal argument in 1.2, terror at Harfleur in 3.3, fellowship at Agincourt in 4.3, and a deliberately clumsy plainness at Troyes in 5.2."
+      "summary": "Henry persuades people by speaking to them. He tells his men at Harfleur to behave like tigers. He frightens the Governor. At Agincourt he makes his men feel lucky to be there. He tells Katharine that he is no good at making speeches.",
+      "development": "Henry replies to the ambassadors in 1.2. He speaks to his army in 3.1 and to the Governor in 3.3. The speech about St Crispin’s Day is in 4.3. He talks to Katharine in 5.2."
     },
     {
       "id": "ceremony",
       "name": "Ceremony and the private man",
-      "summary": "Stripped of recognition by a borrowed cloak, Henry discovers that the difference between a king and a soldier is a set of observances that cannot cure a fever or buy an hour’s sleep. The speech is delivered to nobody, and the play never returns to it in company.",
-      "development": "4.1: the disguise, the argument, the soliloquy on ceremony and the prayer about his father’s crown, all in one unbroken scene."
+      "summary": "In 4.1 Henry borrows a cloak and talks to his soldiers without telling them who he is. He says to them that the king is only a man, and feels fear as they do. When they have gone he says that a poor man sleeps better than a king.",
+      "development": "Nearly all of this is in 4.1: the disguise, the argument, the speech about ceremony and the prayer. Henry explains himself to Williams in 4.8."
     },
     {
       "id": "memory",
       "name": "Memory and fame",
-      "summary": "The Crispin’s Day speech is about the future tense: old men forgetting, feats remembered with advantages, a story taught to a son. The play is interested in the making of the legend as much as in the battle, which is why it ends by pointing out that everything won here was lost within a generation.",
-      "development": "The Chorus builds the legend across five acts; 4.3 predicts its transmission; the Epilogue’s sonnet takes it all back in fourteen lines."
+      "summary": "Henry tells his men that they will be remembered for ever if they win. He says that when they are old they will make the story a little better than it was. The Chorus tells the story as well as he can. At the end he says that Henry’s son lost France.",
+      "development": "The Chorus speaks before each act. Henry talks about how the battle will be remembered in 4.3. The Epilogue is about what happened later."
     }
   ],
   "techniques": [
@@ -479,37 +479,37 @@
       "id": "chorus",
       "name": "The Chorus",
       "definition": "A narrator who addresses the audience directly between the acts.",
-      "inThisBook": "A Chorus appears before every act and returns to speak the Epilogue. It supplies scale, apologises for the stage, and consistently describes a more heroic play than the one being performed."
+      "inThisBook": "The Chorus speaks before each act and at the end of the play. He tells us where we are, and how much time has passed."
     },
     {
       "id": "anaphora",
       "name": "Anaphora",
       "definition": "Beginning successive clauses with the same word.",
-      "inThisBook": "Henry’s speeches run on it (‘Once more… once more’, ‘mock out of their dear husbands; Mock mothers from their sons, mock castles down’), and the repetition stands in for an argument the speeches never actually make."
+      "inThisBook": "In 1.2 Henry says that the Dauphin’s joke will ‘mock out of their dear husbands; / Mock mothers from their sons, mock castles down’. In 4.3 he says ‘We few, we happy few, we band of brothers’."
     },
     {
       "id": "juxtaposition",
       "name": "Juxtaposition of scenes",
       "definition": "Placing two scenes side by side so that each comments on the other.",
-      "inThisBook": "The breach speech at 3.1 is followed straight away by Bardolph echoing it, and by Nym, Pistol and the Boy staying where they are until Fluellen drives them on; the reckoning of the dead at 4.8 comes minutes after the order to kill the prisoners."
+      "inThisBook": "Henry urges his men to attack in 3.1. In 3.2 Bardolph repeats his words, and Nym, Pistol and the Boy stay where they are."
     },
     {
       "id": "dialect",
       "name": "Dialect and broken English",
       "definition": "Representing national or foreign speech in the spelling of the line.",
-      "inThisBook": "Fluellen, Macmorris and Jamy are written phonetically, and in Katharine’s lesson English is a set of sounds to be got wrong. The nation the play assembles is audibly made of several."
+      "inThisBook": "Fluellen says ‘p’ for ‘b’, as in ‘poys’. Macmorris and Jamy also have their words spelt as they are spoken. Katharine and Alice speak French, and later broken English."
     },
     {
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A character alone on stage, thinking aloud.",
-      "inThisBook": "Henry has only one of real substance, and it comes in the small hours, after an argument with a private soldier. Everything else he says is performed for somebody."
+      "inThisBook": "Henry has only one long one. It is in 4.1, after his argument with the soldiers. It is followed by his prayer."
     },
     {
       "id": "sonnet",
       "name": "The sonnet epilogue",
       "definition": "A fourteen-line rhymed poem used to close a play.",
-      "inThisBook": "The Epilogue is a sonnet, and it spends its last six lines on Henry’s infant son, whose many managers lost France and made England bleed. Fourteen lines are enough to cancel five acts of triumph."
+      "inThisBook": "The Epilogue is a sonnet. It praises Henry, and then says that he died young and that his son lost France."
     }
   ],
   "quotations": [
@@ -520,7 +520,7 @@
       "reference": "Prologue.1",
       "stage": "act-1",
       "context": "The opening lines of the play.",
-      "analysis": "The play begins by wishing it were a different play, performed by real kings in a real kingdom. ‘A kingdom for a stage’ reverses Richard III’s famous bargain, and the wish is impossible by design: everything the Chorus asks for is exactly what the theatre cannot supply, and that is how the audience gets recruited.",
+      "analysis": "‘Invention’ means imagination, and ‘swelling’ means splendid. Fire was believed to be the highest of the four elements. The Chorus wishes that there were a whole kingdom to act in, with real kings and princes. The theatre has only a stage and some actors.",
       "themes": [
         "memory",
         "rhetoric"
@@ -544,7 +544,7 @@
       "reference": "Prologue.11",
       "stage": "act-1",
       "context": "The Prologue, apologising for the theatre.",
-      "analysis": "The question is rhetorical and the answer is no, but the play will do it anyway, and the audience will have agreed to let it. ‘Wooden O’ describes the playhouse the first spectators were standing in, and the word for helmets, casques, has to stand for an entire army.",
+      "analysis": "A cockpit was a small ring for cock-fighting. ‘Vasty’ means huge, and ‘casques’ are helmets. The ‘wooden O’ is the theatre, which was round and built of wood. The Chorus says that it is too small for a battle.",
       "themes": [
         "memory"
       ],
@@ -567,7 +567,7 @@
       "reference": "Prologue.17",
       "stage": "act-1",
       "context": "Asking the audience to supply what the stage cannot.",
-      "analysis": "A cipher is a zero, worth nothing alone and everything in the right column, and the actors are cheerfully calling themselves nothings. ‘Forces’ is the play’s first use of a military word, and it is applied to the audience: the invasion of France begins by conscripting the people watching.",
+      "analysis": "A ‘cipher’ is a nought. ‘Accompt’ means both account and story. A nought is worth nothing by itself, but it can turn a thousand into ten thousand. In the same way a few actors can stand for an army if the audience will imagine it.",
       "themes": [
         "memory",
         "rhetoric"
@@ -591,7 +591,7 @@
       "reference": "1.2.96",
       "stage": "act-1",
       "context": "After Canterbury’s long genealogical argument for the French crown.",
-      "analysis": "It is the right question, asked of the one man in England with a financial interest in the answer. Canterbury does not say yes: he says ‘The sin upon my head, dread sovereign’, offering to take the blame without removing it, and Henry accepts the offer without pressing further.",
+      "analysis": "Henry has listened to a very long explanation, and asks a short question. Canterbury answers, ‘The sin upon my head, dread sovereign!’ He means that he will take the blame if it is wrong. We know from the scene before that he wants the war for his own reasons.",
       "themes": [
         "just-war",
         "kingship"
@@ -614,7 +614,7 @@
       "reference": "1.2.286",
       "stage": "act-1",
       "context": "Replying to the Dauphin’s present of tennis balls.",
-      "analysis": "He is answering an insult, and he answers it by itemising the dead in advance: widows, then mothers, then buildings, in descending order of grief. ‘Mock’ is used four times in three lines, so a joke about tennis becomes the word for the whole war, and the responsibility is carefully assigned to the man who made the joke.",
+      "analysis": "The Dauphin has sent tennis balls to suggest that Henry is only fit for playing games. Henry repeats the word ‘mock’ four times. He says that thousands of French people will suffer because of this joke, and that it will be the Dauphin’s fault.",
       "themes": [
         "just-war",
         "rhetoric"
@@ -639,7 +639,7 @@
       "reference": "2.3.12",
       "stage": "act-2",
       "context": "Describing Falstaff’s death to Pistol, Bardolph and Nym.",
-      "analysis": "The greatest comic character in English drama dies offstage, between scenes, in a hostess’s muddled prose, and is given one unforgettable image by a woman who is not trying to be eloquent. Eastcheap is being closed down: within forty lines the survivors are on their way to France to steal what they can.",
+      "analysis": "‘A’’ means he. The Hostess is describing Falstaff’s last hours. A sharp nose was thought to be a sign of approaching death. The Folio has ‘a Table of greene fields’, which does not make sense. ‘A’ babbled’ is a guess by an eighteenth-century editor, Lewis Theobald, and most editors have accepted it.",
       "themes": [
         "memory"
       ],
@@ -660,7 +660,7 @@
       "reference": "3.1.1",
       "stage": "act-3",
       "context": "At Harfleur, rallying an assault that has already failed once.",
-      "analysis": "The two alternatives offered are to go forward or to become masonry, and the second is presented as an equally good outcome. ‘Once more’ admits that this has already been tried and failed, and the speech has to make that fact into a reason. The rest of it is about ancestry, because the present tense is not helping.",
+      "analysis": "A ‘breach’ is a gap that the guns have made in the wall of the town. Henry’s men have attacked it before and been driven back. He says that they must go forward again, or fill the gap with their own bodies.",
       "themes": [
         "rhetoric",
         "just-war"
@@ -684,7 +684,7 @@
       "reference": "3.1.5",
       "stage": "act-3",
       "context": "The continuation of the breach speech.",
-      "analysis": "‘Imitate’ and ‘disguise’ are theatre words: he is asking his soldiers to act ferocity, whether or not they feel it, and giving them stage directions for the face. The speech assumes that fair nature is what men are actually made of, which makes the ferocity a costume, and leaves the question of what is underneath Henry’s own.",
+      "analysis": "‘Sinews’ are muscles, and ‘hard-favour’d’ means ugly. Henry says that men ought to be gentle in peacetime. In war they should behave like wild animals, and make their faces look fierce.",
       "themes": [
         "rhetoric",
         "kingship"
@@ -708,7 +708,7 @@
       "reference": "3.1.32",
       "stage": "act-3",
       "context": "The last lines of the breach speech.",
-      "analysis": "The order of the three names is worth noticing: the king comes before the country, and the saint comes last. ‘The game’s afoot’ makes a siege into a hunt, the register the whole speech has been reaching for, greyhounds in the slips, straining at the start.",
+      "analysis": "‘Game’ means the animals that people hunt, and ‘afoot’ means moving. Henry has just compared his men to greyhounds that are waiting to run. St George is the patron saint of England, and his name was used as a battle cry.",
       "themes": [
         "rhetoric",
         "nation"
@@ -732,7 +732,7 @@
       "reference": "3.2.10",
       "stage": "act-3",
       "context": "Behind the breach, with Pistol declining to advance.",
-      "analysis": "Ten lines after the most famous call to arms in the language, a child says he would sell the whole thing for a drink and not being killed. The play puts the two speeches in consecutive scenes on purpose, and gives the honest one to the youngest person on stage.",
+      "analysis": "Bardolph has just shouted ‘On, on, on, on, on! to the breach’. The Boy does not want to be famous. He would rather be alive. This comes a few lines after the end of Henry’s speech.",
       "themes": [
         "just-war",
         "memory"
@@ -757,7 +757,7 @@
       "reference": "3.3.10",
       "stage": "act-3",
       "context": "At the gates of Harfleur, demanding surrender.",
-      "analysis": "The threat is put grammatically as something that will happen, more than something he will do: the soldiers range, the hand is bloody, and the king stands by while his own army acts. He then tells the townspeople the fault will be theirs, which is the same transfer of blame Canterbury performed for him in Act I.",
+      "analysis": "‘Flesh’d’ means used to killing. Henry says that if he has to attack again he will not be able to control his soldiers, and that the people of Harfleur will be to blame. The Governor surrenders. We do not find out whether Henry would have let this happen.",
       "themes": [
         "just-war",
         "rhetoric"
@@ -781,7 +781,7 @@
       "reference": "Act 4 Chorus.22",
       "stage": "act-4",
       "context": "The night before Agincourt.",
-      "analysis": "‘Condemned’ and ‘sacrifices’ are the Chorus’s own words for an army it otherwise celebrates, and the tone of the fourth Prologue is quite unlike the first. It is the one place where the narrator’s version and the play’s version agree, and the scene that follows puts the king among those fires in a borrowed cloak.",
+      "analysis": "‘Inly ruminate’ means think about silently. The Chorus says that the English look as if they are about to be sacrificed. They are ill, tired and hungry. The French are playing dice for the prisoners that they expect to take.",
       "themes": [
         "memory",
         "just-war"
@@ -805,7 +805,7 @@
       "reference": "4.1.126",
       "stage": "act-4",
       "context": "To a stranger by the fire, who is the king.",
-      "analysis": "Williams objects to dying unprepared, which in 1599 was a real and specific fear; the politics of the claim do not concern him. ‘Blood is their argument’ compresses the case: men killing cannot also be settling their affairs, and someone has put them in that position. Henry spends the next forty lines not answering that sentence.",
+      "analysis": "‘Charitably dispose of’ means settle in a Christian way, and ‘argument’ means business. Williams is worried that men who are killed in a battle have no time to repent. If the war is wrong, he says, the king who led them into it will be to blame.",
       "themes": [
         "just-war",
         "kingship"
@@ -828,7 +828,7 @@
       "reference": "4.1.156",
       "stage": "act-4",
       "context": "The conclusion of his long reply to Williams and Bates.",
-      "analysis": "It is a clean and quotable separation, and it answers a question nobody asked: Williams had raised the guilt of the man who ordered the battle; the state of each soldier’s conscience is Henry’s change of subject. The neatness is the evasion, and the prayer that follows a hundred lines later shows that Henry knows it.",
+      "analysis": "Henry says that soldiers must obey the king, but that the king is not to blame for the sins that they have committed. Williams and Bates agree. They had also asked whether the war is just, and he does not answer that.",
       "themes": [
         "kingship",
         "just-war"
@@ -851,7 +851,7 @@
       "reference": "4.1.202",
       "stage": "act-4",
       "context": "Alone, immediately after the soldiers leave.",
-      "analysis": "He is mimicking his subjects’ voices, piling their possessions onto himself in a list that starts with lives and ends with sins. The pronoun slips from ‘us’ to ‘we’ without settling whose side he is arguing from, which is the closest the play comes to showing the man inside the office losing track of the boundary.",
+      "analysis": "‘Careful’ means full of care, or worried. Henry is repeating, bitterly, what he thinks the soldiers have just said. They want the king to be responsible for everything. He goes on to say that nobody thinks about how hard this is for him.",
       "themes": [
         "kingship",
         "ceremony"
@@ -876,7 +876,7 @@
       "reference": "4.1.212",
       "stage": "act-4",
       "context": "The centre of the soliloquy on what a king has that a private man has not.",
-      "analysis": "He addresses ceremony as a person and then as a deity, and finds it a god that suffers more than the people who pray to it. The speech is an audit: rents, comings in, place, degree and form on one side, and a slave’s untroubled sleep on the other, with the balance clearly against the crown.",
+      "analysis": "‘Idle’ means useless, and ‘mortal griefs’ are the sufferings of human beings. Henry says that ceremony, which means robes, titles and people kneeling, is all that a king has more than other men. It cannot cure him when he is ill.",
       "themes": [
         "ceremony",
         "kingship"
@@ -900,7 +900,7 @@
       "reference": "4.1.265",
       "stage": "act-4",
       "context": "Praying alone before the battle.",
-      "analysis": "He prays for a postponement more than for victory, and the fault he names is his father’s deposition of Richard II, the event that makes his own title questionable. He then lists the chantries and the tears and the five hundred poor on his payroll, and ends by admitting that all of it is worth nothing, which is the most honest sentence he speaks.",
+      "analysis": "‘Compassing’ means getting. Henry’s father took the crown from Richard II, who was then murdered. Henry is afraid that God will punish him for it by letting him lose the battle. He says that he has had Richard buried again, and has paid for prayers for his soul.",
       "themes": [
         "kingship",
         "just-war"
@@ -924,7 +924,7 @@
       "reference": "4.3.36",
       "stage": "act-4",
       "context": "Answering Westmoreland’s wish for ten thousand more men from England.",
-      "analysis": "The offer of a passport and travelling money is safe to make because nobody can now accept it, which is the trick of the whole speech: he presents a shortage as a privilege before naming the day. He does not call such a man a coward, only poor company to die with.",
+      "analysis": "‘Stomach’ means appetite or courage. A ‘convoy’ is a journey. Henry says that he will pay the fare of anyone who wants to go home. He does not expect that anyone will accept.",
       "themes": [
         "rhetoric",
         "memory"
@@ -946,7 +946,7 @@
       "reference": "4.3.60",
       "stage": "act-4",
       "context": "The Saint Crispin’s Day speech, before the battle.",
-      "analysis": "The tense is the engine: almost the whole speech is in the future, describing old men in flowing cups remembering a day that has not happened. Brotherhood is offered as payment, and the play checks it straight away: Williams, who was promised gentling, spends the next scenes in a quarrel over a glove with the man who promised it.",
+      "analysis": "The whole army is made up of a few thousand men. Henry says that they will always be remembered, and that anyone who fights beside him will be his brother. He goes on to say that even a man of low birth will become a gentleman.",
       "themes": [
         "memory",
         "rhetoric",
@@ -971,7 +971,7 @@
       "reference": "4.6.36",
       "stage": "act-4",
       "context": "In the middle of the battle, on hearing an alarm.",
-      "analysis": "Three lines, no argument, no soliloquy, and the audience is given no chance to decide what it thinks before the next scene starts. Shakespeare puts the order before the report of the murdered luggage-boys, so it cannot be read as retaliation, a sequence the 1600 quarto and several famous productions have rearranged or cut.",
+      "analysis": "Henry has heard a trumpet and thinks that the French are attacking again. The prisoners might join in. He has not yet been told that the boys have been killed. In the next scene Gower says that he gave the order because of the boys, and adds, ‘O, ’tis a gallant king!’",
       "themes": [
         "just-war",
         "kingship"
@@ -995,7 +995,7 @@
       "reference": "4.8.108",
       "stage": "act-4",
       "context": "Permitting Fluellen to announce the casualty figures.",
-      "analysis": "The numbers just read out are wildly lopsided, and the king’s response is to forbid any English explanation of them. It is real piety and excellent policy together: giving the victory to God puts it beyond the reach of anyone who might ask harder questions about the campaign that produced it.",
+      "analysis": "Fluellen has asked whether they are allowed to say how many have been killed. Henry has read out that there are ten thousand French dead, and fewer than thirty English. He says that God deserves the credit, and that anyone who boasts about it will be put to death.",
       "themes": [
         "kingship",
         "memory"
@@ -1018,7 +1018,7 @@
       "reference": "5.2.143",
       "stage": "act-5",
       "context": "Courting Katharine at Troyes, in prose.",
-      "analysis": "The man who has produced perfect verse on demand for four acts spends the courtship insisting he has no eloquence, which is itself the most calculated performance in the play. The honesty is real in one respect: he will not claim he would die for her, and the sentence about love arrives after the treaty has already awarded her to him.",
+      "analysis": "Henry is speaking in prose. He tells Katharine that he is a soldier and does not know how to talk about love. He will not say that he would die for her. Her father has already agreed to most of the terms of peace, and she is part of them.",
       "themes": [
         "rhetoric",
         "nation"
@@ -1041,7 +1041,7 @@
       "reference": "Epilogue.5",
       "stage": "act-5",
       "context": "The Epilogue, spoken after the betrothal.",
-      "analysis": "‘Fortune made his sword’ withdraws, without comment, the credit that Act IV gave to God and Act III to Henry’s own rhetoric. The Epilogue is a sonnet, and it uses its turn to move from the garden won to the garden lost, the tightest possible form in which to take back five acts.",
+      "analysis": "‘This star of England’ is Henry, who was thirty-five when he died. ‘The world’s best garden’ is France. The Chorus says that Fortune helped him to win it, and that he left it to his son.",
       "themes": [
         "memory",
         "kingship"
@@ -1066,8 +1066,8 @@
       "speaker": "Chorus",
       "reference": "Epilogue.9",
       "stage": "act-5",
-      "context": "The last four lines before the appeal to the audience.",
-      "analysis": "The final word on the conquest is that it did not last, and the audience is reminded that they have already seen the sequel, since the Henry VI plays were written and staged years earlier. The play ends by pointing backwards in the theatre and forwards in the history, which leaves the victory suspended between the two.",
+      "context": "Lines 9 to 12 of the Epilogue.",
+      "analysis": "‘Infant bands’ are baby clothes: Henry VI became king before he was a year old. ‘Whose state so many had the managing’ means that too many people were governing for him. The Chorus says that this has often been shown on the stage. Shakespeare’s plays about Henry VI were written several years earlier.",
       "themes": [
         "memory"
       ],
@@ -1089,67 +1089,67 @@
     {
       "year": 1413,
       "label": "Henry V succeeds his father",
-      "detail": "Henry IV had taken the crown from Richard II in 1399, which is the fault the king prays about before Agincourt.",
+      "detail": "Henry IV took the crown from Richard II in 1399. Henry V prays about this before the battle.",
       "kind": "context"
     },
     {
       "year": 1415,
       "label": "The Battle of Agincourt, 25 October",
-      "detail": "Fought on Saint Crispin’s Day after the siege of Harfleur and a long, sick march towards Calais.",
+      "detail": "Fought on St Crispin’s Day, after the siege of Harfleur. Henry’s army was on its way to Calais.",
       "kind": "context"
     },
     {
       "year": 1420,
       "label": "The Treaty of Troyes",
-      "detail": "Henry was recognised as heir to the French crown and married Katharine of Valois.",
+      "detail": "Henry was recognised as the next king of France, and married Catherine of Valois.",
       "kind": "context"
     },
     {
       "year": 1422,
       "label": "Henry dies; his infant son succeeds",
-      "detail": "Henry VI was not yet a year old, which is the fact the Epilogue closes on.",
+      "detail": "Henry VI was nine months old.",
       "kind": "context"
     },
     {
       "year": 1587,
       "label": "Holinshed’s Chronicles reissued",
-      "detail": "Shakespeare’s principal source for the campaign, alongside Edward Hall.",
+      "detail": "Shakespeare’s main source. He also used Edward Hall’s history.",
       "kind": "context"
     },
     {
       "year": 1598,
       "label": "The Famous Victories of Henry the Fifth printed",
-      "detail": "An anonymous earlier play covering the same career, which had already made the wild prince and the tennis balls familiar.",
+      "detail": "An older play, which already had the tennis balls and the courtship in it.",
       "kind": "context"
     },
     {
       "year": 1599,
       "label": "Henry V written and first performed",
-      "detail": "The fifth Chorus’s general returning from Ireland is almost certainly the Earl of Essex, who left in March and came home disgraced in September.",
+      "detail": "The Chorus speaks in Act V of a general who may soon come home from Ireland. This was probably the Earl of Essex, who went there in March and came back in September.",
       "kind": "work"
     },
     {
       "year": 1600,
       "label": "The first quarto",
-      "detail": "About half the length of the Folio text, with no Chorus speeches and far less of the night-time debate among the soldiers.",
+      "detail": "It is about half as long as the Folio text, and has no Chorus.",
       "kind": "work"
     },
     {
       "year": 1623,
       "label": "First Folio",
-      "detail": "The fuller text, and the basis of modern editions.",
+      "detail": "The full text, on which modern editions are based.",
       "kind": "work"
     },
     {
       "year": 1944,
       "label": "Laurence Olivier’s film",
-      "detail": "Made during the Second World War, and shaped throughout by that purpose: the Harfleur threat and the order to kill the prisoners are not in it.",
+      "detail": "Made during the Second World War. Olivier left out Henry’s threats at Harfleur and the killing of the prisoners.",
       "kind": "reception"
     },
     {
       "year": 1989,
       "label": "Kenneth Branagh’s film",
-      "detail": "A muddier, more exhausted Agincourt, which restored much of what the 1944 version had removed.",
+      "detail": "The battle is muddy and bloody. Branagh put back many of the lines that Olivier had cut, but not the order to kill the prisoners.",
       "kind": "reception"
     }
   ],
@@ -1158,43 +1158,43 @@
       "name": "London",
       "lat": 51.5074,
       "lon": -0.1278,
-      "note": "The council chamber of Act I, the Eastcheap of Act II, and the city that welcomes the king home in the fifth Prologue."
+      "note": "The first scenes are set in the palace. Falstaff dies in a tavern in Eastcheap."
     },
     {
       "name": "Southampton",
       "lat": 50.9097,
       "lon": -1.4044,
-      "note": "Where the fleet gathers and the three conspirators are exposed and executed."
+      "note": "The army sails from here. The three traitors are arrested here in 2.2."
     },
     {
       "name": "Harfleur",
       "lat": 49.5064,
       "lon": 0.1969,
-      "note": "The town besieged in Act III, and the gates at which Henry describes what a sack would look like."
+      "note": "A port in Normandy. Henry besieges it in Act III."
     },
     {
       "name": "Azincourt",
       "lat": 50.4639,
       "lon": 2.1319,
-      "note": "The village in Picardy that gave its name to the battle of 25 October 1415."
+      "note": "The village near which the battle was fought. The English called it Agincourt."
     },
     {
       "name": "Calais",
       "lat": 50.9513,
       "lon": 1.8587,
-      "note": "The English-held port the exhausted army was marching towards when the French cut them off."
+      "note": "It belonged to England. Henry’s army was marching towards it when the French stopped him."
     },
     {
       "name": "Troyes",
       "lat": 48.2973,
       "lon": 4.0744,
-      "note": "Where the treaty of Act V was made and the marriage agreed."
+      "note": "In north-eastern France. The treaty was made here in 1420, and the last scene shows it."
     },
     {
       "name": "Monmouth",
       "lat": 51.8117,
       "lon": -2.7167,
-      "note": "Henry’s birthplace, and the town Fluellen compares to Macedon on the grounds that both have a river."
+      "note": "Henry was born here, in Wales. Fluellen is proud of this."
     }
   ],
   "criticalViews": [
@@ -1202,14 +1202,14 @@
       "critic": "William Hazlitt",
       "work": "Characters of Shakespear’s Plays",
       "year": "1817",
-      "summary": "Hazlitt admired the play’s poetry but not its king. Henry, he wrote, was a favourite with the English nation and with Shakespeare, and hardly deserved it: a conqueror who made war on a neighbour for the glory of it, whom we can admire on the stage only because there he does no harm."
+      "summary": "Hazlitt admired the poetry of the play and disliked the King. He said that Henry was a favourite with the English and with Shakespeare, and that ‘he scarcely deserves this honour’. Henry made war on his neighbours because he did not know how to govern his own kingdom. In the play we can like him, as ‘a very amiable monster’, in the way that we enjoy looking at a lion in a cage."
     },
     {
       "critic": "Norman Rabkin",
       "essay": "Rabbits, Ducks, and *Henry V*",
       "work": "Shakespeare Quarterly",
       "year": "1977",
-      "summary": "Rabkin compared the play to the drawing that can be seen as a rabbit or a duck but not both at once. Henry is an ideal Christian king or a ruthless politician, and the play supports each reading so fully that it will not let the audience settle on one."
+      "summary": "Rabkin compared the play to a well-known drawing that can be seen as either a rabbit or a duck, but not as both at once. Henry can be seen as an ideal king or as a ruthless politician. Rabkin argued that the play supports both views, and does not tell us which of them is right."
     }
   ]
 }

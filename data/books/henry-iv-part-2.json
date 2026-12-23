@@ -41,7 +41,7 @@
         {
           "ref": "1.2",
           "title": "Falstaff and the Chief Justice",
-          "summary": "A duel of insults about age and illness, a refused loan of a thousand pounds, and Falstaff’s plan to turn diseases to commodity."
+          "summary": "Falstaff and the Chief Justice exchange insults about age and illness. Falstaff asks to borrow a thousand pounds and is refused."
         },
         {
           "ref": "1.3",
@@ -74,7 +74,7 @@
         {
           "ref": "2.4",
           "title": "The Boar’s Head",
-          "summary": "Pistol’s swaggering, Doll’s tenderness to an old man, the disguised Prince, and the knock at the door that ends the night."
+          "summary": "Pistol starts a fight and is thrown out. Hal and Poins, in disguise, hear what Falstaff says about them. The Prince and Falstaff are called away to the war."
         }
       ]
     },
@@ -87,12 +87,12 @@
         {
           "ref": "3.1",
           "title": "Uneasy lies the head",
-          "summary": "The King’s address to sleep, his memory of Richard’s prophecy, and Warwick’s reply that history has a pattern."
+          "summary": "The King cannot sleep. He remembers what Richard II said about Northumberland, and Warwick tries to comfort him."
         },
         {
           "ref": "3.2",
           "title": "Shallow’s recruits",
-          "summary": "Old Double is dead, the chimes at midnight are remembered, Feeble says a man can die but once, and money changes hands."
+          "summary": "Shallow and Falstaff talk about their youth. Falstaff chooses his recruits, and lets the best ones pay to go home."
         }
       ]
     },
@@ -110,7 +110,7 @@
         {
           "ref": "4.2",
           "title": "Colevile and sack",
-          "summary": "A rebel yields to Falstaff’s reputation; John is unimpressed; Falstaff explains why sober young men never come to anything."
+          "summary": "Colevile surrenders as soon as he hears Falstaff’s name. Falstaff says that wine makes men brave and clever."
         },
         {
           "ref": "4.3.1–138",
@@ -120,7 +120,7 @@
         {
           "ref": "4.3.139–380",
           "title": "The crown",
-          "summary": "Hal takes the crown from the pillow; the King’s rebuke, Hal’s defence, and the last advice of a man who knows how he came by the crown."
+          "summary": "Hal takes the crown from his father’s pillow. The King is angry, and then forgives him and gives him advice."
         }
       ]
     },
@@ -148,7 +148,7 @@
         {
           "ref": "5.4–5.5",
           "title": "The rejection",
-          "summary": "The beadles take away the Hostess and Doll; the procession passes; I know thee not, old man."
+          "summary": "The Hostess and Doll are taken to prison. Falstaff calls out to the new King, who says that he does not know him."
         }
       ]
     }
@@ -158,7 +158,7 @@
       "id": "hal",
       "name": "Prince Hal",
       "role": "Prince of Wales, then King Henry V",
-      "summary": "Less often on stage than in Part 1, and less easy in the tavern. He tells Poins his heart bleeds for his father but that weeping would look like hypocrisy, spies on Falstaff in disguise, and leaves the moment the news of war arrives. At his father’s bedside he takes the crown too soon and has to explain himself. As king he keeps the justice who once imprisoned him and turns away Falstaff in public.",
+      "summary": "Hal appears less often than he does in Part 1, and is less at ease in the tavern. He tells Poins that he is sad about his father’s illness, but that people would call him a hypocrite if he wept. When he thinks that his father is dead he takes the crown, and then has to explain himself. As king he keeps the judge who once sent him to prison, and turns Falstaff away in public.",
       "clue": "He speaks to a crown on a pillow as if it could hear him, and puts it on because he thinks the man beside it is dead.",
       "firstAppearance": "2.2",
       "relationships": [
@@ -202,7 +202,7 @@
       "id": "falstaff",
       "name": "Sir John Falstaff",
       "role": "An old knight, Hal’s companion",
-      "summary": "Older, poorer and more often ill than in Part 1. He owes the Hostess a hundred marks and borrows more, is refused a thousand pounds by the Chief Justice and gets one from Shallow, lets the fittest recruits buy their way out, and claims a knight who surrenders to his reputation. He still talks better than anyone, but the play reminds him of his age again and again: Doll’s death’s-head, Shallow’s dead friends, the chimes at midnight. He expects the new king to make his fortune, and is sent to prison.",
+      "summary": "Falstaff is older, poorer and more often ill than in Part 1. He owes money to the Hostess and borrows more. The Chief Justice refuses to lend him a thousand pounds, and Shallow lends it to him. He lets his best recruits pay to be released. He is still very funny, but other people keep reminding him of his age. He expects the new king to make him rich, and is sent to prison.",
       "clue": "He sends his water to a doctor, and his page with letters to the Prince and to an old woman he has sworn weekly to marry.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -256,7 +256,7 @@
       "id": "king-henry",
       "name": "King Henry IV",
       "role": "The dying king",
-      "summary": "He does not appear until the third act, awake at one in the morning and sick. He remembers Richard II’s prophecy that Northumberland would turn on him, fears the reign his son will lead, and on his deathbed admits that he met the crown by ‘by-paths and indirect crook’d ways’. His last advice is to keep restless minds busy with wars abroad.",
+      "summary": "The King does not appear until the third act, when he is ill and cannot sleep. He is afraid of what will happen when Hal is king. On his deathbed he says that he came to the crown by ‘by-paths and indirect crook’d ways’. He advises Hal to go to war abroad, so that his lords will have something else to think about.",
       "clue": "He envies the ship-boy asleep on the mast, and learns too late that the Jerusalem he was to die in is a room in his own palace.",
       "firstAppearance": "3.1",
       "relationships": [
@@ -310,7 +310,7 @@
       "id": "lancaster",
       "name": "Prince John of Lancaster",
       "role": "The King’s younger son, general at Gaultree",
-      "summary": "Cold, capable and sober. He promises the rebels at Gaultree that their grievances will be redressed, and once their army has scattered he arrests their leaders, keeping to the letter of his word and giving God the credit. Falstaff says he drinks no wine and cannot be made to laugh.",
+      "summary": "Prince John is cold and very capable. At Gaultree he promises the rebels that their complaints will be dealt with. When their army has gone home he arrests their leaders. He says that he did not promise to spare their lives. Falstaff says that he drinks no wine and cannot be made to laugh.",
       "clue": "He tells an archbishop that he pawned him no faith, only a promise about grievances.",
       "firstAppearance": "4.1",
       "relationships": [
@@ -508,7 +508,7 @@
       "id": "rumour",
       "name": "Rumour",
       "role": "The speaker of the induction",
-      "summary": "A figure painted full of tongues who announces that he has spread false news of a rebel victory at Shrewsbury. The play that follows is full of wrong reports, exaggerated numbers and people who believe what they fear.",
+      "summary": "Rumour wears a costume painted with tongues. He says that he has spread false news of a rebel victory at Shrewsbury. In the next scene Northumberland is told first the false story and then the true one.",
       "clue": "He calls himself a pipe that the many-headed crowd can play upon.",
       "firstAppearance": "Induction",
       "relationships": [
@@ -527,38 +527,38 @@
     {
       "id": "time",
       "name": "Age, sickness and time",
-      "summary": "The play is full of old and ill men: a dying king, a gouty knight, a thin justice counting his dead friends. The Chief Justice tells Falstaff his age to his face in the first act, and others go on reminding him of it until the new king’s rejection in the last scene.",
-      "development": "It moves from Falstaff’s jokes about his youth in 1.2 to Shallow’s list of the dead, the King’s deathbed and the new king’s order to fall to his prayers."
+      "summary": "Many of the characters are old or ill. The King is dying, Falstaff has gout and Shallow counts his dead friends. The Chief Justice tells Falstaff to behave like an old man, and so does the new king in the last scene.",
+      "development": "Falstaff says in 1.2 that he is young. Shallow talks about the dead in 3.2. The King dies between Acts IV and V. Falstaff is told to say his prayers in 5.5."
     },
     {
       "id": "legitimacy",
       "name": "Legitimacy",
-      "summary": "Henry IV took the throne from Richard II, and the play sends in the bill again and again: rebels invoke Richard’s blood, the King remembers Richard’s prophecy, and on his deathbed he admits to ‘by-paths and indirect crook’d ways’.",
-      "development": "The crown passes to Hal with, as his father says, better quiet; Hal’s answer is that his possession must be plain and right because his father won it and gave it him."
+      "summary": "Henry IV took the throne from Richard II. The Archbishop shows people Richard’s blood in order to win their support. The King remembers that Richard warned him about Northumberland. When he is dying he admits that he came to the crown by ‘by-paths and indirect crook’d ways’.",
+      "development": "Henry says in 4.3 that Hal will have a better right to the crown, because he inherits it. Hal says that his father won it and gave it to him, and that it is therefore his."
     },
     {
       "id": "fathers-and-sons",
       "name": "Fathers and sons",
-      "summary": "Northumberland failed his son, the King fears his son, and the Chief Justice once punished the King’s son on his father’s behalf. Hal has to choose between a real father, a false one in Falstaff, and a legal one in the Chief Justice.",
-      "development": "The choice is made in two scenes: Hal names the Chief Justice a father to his youth in 5.2, and turns away Falstaff in 5.5."
+      "summary": "Northumberland did not help his son at Shrewsbury. The King is afraid of what his son will do. The Chief Justice once sent the King’s son to prison. Falstaff hopes that Hal will look after him.",
+      "development": "The King and Hal are reconciled in 4.3. Hal says in 5.2 that the Chief Justice will be like a father to him. He sends Falstaff away in 5.5."
     },
     {
       "id": "justice",
       "name": "The law and the tavern",
-      "summary": "The Lord Chief Justice stands for the law that Falstaff expects the new reign to set aside. Falstaff’s cry that the laws of England are at his commandment meets the justice who sends him to the Fleet.",
-      "development": "Justice is tested in the middle too: at Gaultree Prince John keeps the letter of his promise and breaks its meaning."
+      "summary": "The Lord Chief Justice wants to punish Falstaff, and is told that he is busy with the war. Falstaff thinks that when Hal is king he will be able to do as he likes: ‘the laws of England are at my commandment’. The new king supports the Chief Justice, who sends Falstaff to prison.",
+      "development": "The Chief Justice questions Falstaff in 1.2 and 2.1. In 4.1 Prince John keeps his promise to the rebels in a way that they did not expect. Hal confirms the Chief Justice in office in 5.2."
     },
     {
       "id": "reputation",
       "name": "Rumour and report",
-      "summary": "Rumour opens the play with false news, and false or exaggerated reports keep arriving: Northumberland’s messengers contradict each other, Warwick says rumour doubles the rebels’ numbers, Colevile surrenders to Falstaff’s name.",
-      "development": "By the end the question is Hal’s reputation, and he promises to frustrate the prophecies and raze out rotten opinion."
+      "summary": "Rumour tells the audience that he has spread false news. Northumberland’s messengers contradict each other. Warwick says that the number of the rebels has been exaggerated. Colevile surrenders because he believes what he has heard about Falstaff.",
+      "development": "In 5.2 the new king says that people have had a wrong opinion of him, and that he will prove it."
     },
     {
       "id": "memory",
       "name": "Remembering the past",
-      "summary": "Shallow lives in his memories of Clement’s Inn, the King in his memory of Richard, Lady Percy in her memory of Hotspur. Falstaff says Shallow’s are lies.",
-      "development": "The new king asks whether the wrongs done to him can be washed in Lethe and forgotten, and decides instead to keep the man who did them."
+      "summary": "Shallow likes to talk about his student days at Clement’s Inn. The King remembers Richard, and Lady Percy remembers Hotspur. Falstaff says that Shallow’s stories are lies.",
+      "development": "Lady Percy describes Hotspur in 2.3, and the King talks about Richard in 3.1. In 5.2 the new king asks the Chief Justice how he could forget being sent to prison."
     }
   ],
   "techniques": [
@@ -572,31 +572,31 @@
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A character alone on stage speaking thoughts aloud.",
-      "inThisBook": "The King’s address to sleep, Hal’s speech to the crown, and Falstaff’s prose soliloquies, among them those on Shallow and on sherris-sack, give each of the three men a private voice."
+      "inThisBook": "The King has a speech about sleep in 3.1, and Hal speaks to the crown in 4.3. Falstaff has several, in prose. In one of them he praises wine."
     },
     {
       "id": "foils",
       "name": "Foils",
       "definition": "Characters placed side by side so that each shows up the other.",
-      "inThisBook": "Falstaff and the Chief Justice, Falstaff and Prince John, Shallow and Falstaff: each pairing shows a different side of the old knight, and the Chief Justice wins in the end."
+      "inThisBook": "Falstaff is seen beside the Chief Justice, who is about the same age and leads a very different life. He is also contrasted with Prince John, who never laughs."
     },
     {
       "id": "personification",
-      "name": "Rumour and other abstractions",
+      "name": "Personification",
       "definition": "Giving human form to an idea.",
-      "inThisBook": "Rumour appears in person to open the play, and the King speaks to sleep as a god who prefers the poor, while Hal addresses the crown as polished perturbation and golden care."
+      "inThisBook": "Rumour is a character, and speaks the first lines of the play. The King speaks to sleep as if it were a god. Hal speaks to the crown."
     },
     {
       "id": "disease-imagery",
       "name": "Disease imagery",
       "definition": "Imagery of illness and medicine applied to politics.",
-      "inThisBook": "The commonwealth is sick, the rebels will purge it, the King’s body mirrors the kingdom’s. Falstaff makes the idea a business: a good wit will turn diseases to commodity."
+      "inThisBook": "The Archbishop says that the country is ill and needs to be bled. The King is ill too. Falstaff says that he will make money out of his own illnesses."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
       "definition": "The audience knowing more than a character does.",
-      "inThisBook": "Falstaff talks about the Prince to Doll while the Prince listens in disguise, and rides to London certain of favour while the audience has just heard Hal promise the Chief Justice the opposite."
+      "inThisBook": "In 2.4 Falstaff insults the Prince, who is listening in disguise. In 5.3 he sets out for London expecting to be rewarded. We have just heard Hal promise to support the Chief Justice."
     }
   ],
   "quotations": [
@@ -607,7 +607,7 @@
       "reference": "Induction.15",
       "stage": "act-1",
       "context": "The induction, as Rumour explains how easily he is played.",
-      "analysis": "The image makes rumour an instrument that anyone can blow and the crowd can play upon. The list of three nouns says where false news comes from: guesses, suspicions and fears, with no facts among them.",
+      "analysis": "‘Surmises’ are guesses, and ‘jealousies’ are suspicions. Rumour says that he is like a pipe that is easy to play, so that even a crowd can make a tune on it.",
       "themes": [
         "reputation"
       ],
@@ -630,7 +630,7 @@
       "reference": "1.1.65",
       "stage": "act-1",
       "context": "Morton arrives from Shrewsbury, and Northumberland reads the news in his face.",
-      "analysis": "Northumberland already knows his son is dead, and says so through a simile from a bookshop. He reads the news in Morton’s face and still tells him, ‘say not that Percy’s dead’: the play’s first case of someone believing and disbelieving a report in the same breath.",
+      "analysis": "A ‘title-leaf’ is the first page of a book. Northumberland can see from Morton’s face that his son is dead. He goes on talking so that Morton will not be able to say so.",
       "themes": [
         "reputation",
         "fathers-and-sons"
@@ -654,7 +654,7 @@
       "reference": "1.2.7",
       "stage": "act-1",
       "context": "To his page, after complaining that men of all sorts gird at him.",
-      "analysis": "It is a boast, and an accurate description of the character. Falstaff’s jokes provoke jokes, and the play is full of people, including the Prince, who are funniest when they are talking about him.",
+      "analysis": "Falstaff means that he is funny, and that he also gives other people something to joke about. ‘Gird at’ means make fun of. In both plays Hal’s best jokes are about Falstaff.",
       "themes": [
         "reputation"
       ],
@@ -677,7 +677,7 @@
       "reference": "1.2.138",
       "stage": "act-1",
       "context": "The Chief Justice says every white hair in Falstaff’s face should have its effect of gravity.",
-      "analysis": "Falstaff reduces dignity to dripping with one pun. Falstaff’s answer to every mention of his age is to change the subject to his body and his appetite.",
+      "analysis": "‘Gravity’ means seriousness. Falstaff changes it to ‘gravy’, which here means sweat or grease. He goes on to tell the Chief Justice that he himself is young.",
       "themes": [
         "time"
       ],
@@ -701,7 +701,7 @@
       "reference": "1.2.209",
       "stage": "act-1",
       "context": "Alone, after the Chief Justice has refused him a thousand pounds, planning to pass off his gout as a war wound.",
-      "analysis": "Commodity means profit. The play treats sickness as the condition of England; Falstaff treats it as a business opportunity, and says so in a line that sums up his method.",
+      "analysis": "‘Wit’ means mind, and ‘commodity’ means profit. Falstaff has gout, or the pox, and has to limp. He will say that he was wounded in the war, so that he can ask for a bigger pension.",
       "themes": [
         "time"
       ],
@@ -725,7 +725,7 @@
       "reference": "1.3.109",
       "stage": "act-1",
       "context": "Ending his attack on the crowd that cheered Bolingbroke and now longs for Richard.",
-      "analysis": "Both halves of the line balance, and together they describe a country that cannot be satisfied with its present king. The Archbishop is describing the crowd, but the sentiment runs through the play: Shallow’s past, the King’s fear of the future.",
+      "analysis": "The Archbishop is complaining about ordinary people. They hated Richard when he was king and cheered Bolingbroke. Now they are tired of Bolingbroke and wish that they had Richard back.",
       "themes": [
         "memory",
         "legitimacy"
@@ -749,7 +749,7 @@
       "reference": "2.1.58",
       "stage": "act-2",
       "context": "Explaining to the Chief Justice why she has had Falstaff arrested.",
-      "analysis": "The phrase became proverbial. Here it is literal: she means the money he owes her for years of food and drink, and within the scene she agrees to lend him more.",
+      "analysis": "The Hostess means that Falstaff has eaten so much without paying that she is nearly ruined. She agrees before the end of the scene to lend him more.",
       "themes": [
         "justice"
       ],
@@ -773,7 +773,7 @@
       "reference": "2.2.38",
       "stage": "act-2",
       "context": "Talking to Poins, who assumes the Prince cares nothing for his father.",
-      "analysis": "He admits real grief, then explains why he cannot show it: in his company, weeping would look like hypocrisy. The line shows how much his reputation now weighs on him.",
+      "analysis": "Hal says that he is grieving secretly. If he wept, people who know what company he keeps would think that he was pretending. Poins agrees that he would have thought so.",
       "themes": [
         "fathers-and-sons",
         "reputation"
@@ -797,7 +797,7 @@
       "reference": "2.3.21",
       "stage": "act-2",
       "context": "Reproaching Northumberland for leaving Hotspur to fight alone at Shrewsbury.",
-      "analysis": "The dead man is remembered as a mirror of fashion that others copied, down to his stammer. The praise is also an accusation: this is the son his father failed to support.",
+      "analysis": "‘Glass’ means mirror. Lady Percy says that the young men copied everything Hotspur did, even the way he spoke. She is telling his father that he ought to have gone to help him.",
       "themes": [
         "memory",
         "fathers-and-sons"
@@ -822,7 +822,7 @@
       "reference": "2.4.189",
       "stage": "act-2",
       "context": "Doll has asked him when he will patch up his old body for heaven.",
-      "analysis": "A death’s-head is a skull kept as a reminder of mortality. Falstaff begs the one person who loves him not to remind him of the one thing the whole play keeps reminding him of.",
+      "analysis": "A death’s-head is a skull, or a ring with a skull on it, which people kept to remind them that they would die. Doll has asked Falstaff when he will stop fighting and prepare himself for heaven.",
       "themes": [
         "time"
       ],
@@ -846,7 +846,7 @@
       "reference": "2.4.213",
       "stage": "act-2",
       "context": "Watching Falstaff with Doll, in disguise beside the Prince.",
-      "analysis": "Poins whispers a cruel joke that is also a true observation about age. The audience sees the tenderness between the old man and Doll at the same moment as the young men mock it.",
+      "analysis": "Poins is making fun of Falstaff, who is kissing Doll. He means that old men still want to make love when they are no longer able to.",
       "themes": [
         "time"
       ],
@@ -870,7 +870,7 @@
       "reference": "3.1.31",
       "stage": "act-3",
       "context": "The end of the King’s soliloquy on sleep, at one in the morning.",
-      "analysis": "The line closes a long speech envying the poor and the ship-boy their sleep. The crown the King has won keeps him awake: that is the price of how he won it.",
+      "analysis": "This is the last line of a long speech. The King has said that poor people and a boy on a ship can sleep, and that he cannot. It is often misquoted as ‘Uneasy lies the head that wears the crown.’",
       "themes": [
         "legitimacy",
         "time"
@@ -895,7 +895,7 @@
       "reference": "3.1.80",
       "stage": "act-3",
       "context": "Answering the King’s memory of Richard’s prophecy about Northumberland.",
-      "analysis": "Warwick explains prophecy away as pattern: a man who knows the past can guess the future. It is the play’s view of history, and the new king will later use the same idea to promise he can change.",
+      "analysis": "The King has remembered that Richard II said that Northumberland would betray him. Warwick says that this was not magic. If we look at what a man has done before, we can guess what he will do next.",
       "themes": [
         "memory",
         "legitimacy"
@@ -919,7 +919,7 @@
       "reference": "3.2.180",
       "stage": "act-3",
       "context": "Shallow has been remembering the nights they spent together as young men at the Inns of Court.",
-      "analysis": "It sounds like shared nostalgia, and Falstaff’s soliloquy a few minutes later calls most of Shallow’s memories lies. The line was used as the title of Orson Welles’s film about Falstaff.",
+      "analysis": "Shallow has been talking about their nights out when they were students. Falstaff agrees with him here. When he is alone he says that Shallow has told him nothing but lies. Orson Welles took the title of his film Chimes at Midnight from this line.",
       "themes": [
         "memory",
         "time"
@@ -944,7 +944,7 @@
       "reference": "3.2.197",
       "stage": "act-3",
       "context": "The recruits bribe Bardolph to be let off; Feeble will not.",
-      "analysis": "The weakest-named man in the scene has the plainest courage. His fatalism answers Falstaff’s own joke in Part 1 that he did not want to pay death before it was due.",
+      "analysis": "Two of the other recruits have paid to be let off. Feeble, whose name means weak, says that he does not mind going. Hal says the same thing to Falstaff in Part 1: ‘thou owest God a death.’",
       "themes": [
         "time"
       ],
@@ -967,7 +967,7 @@
       "reference": "3.2.254",
       "stage": "act-3",
       "context": "Alone, after Shallow has gone in.",
-      "analysis": "He means Shallow, and says we old men. The line is funny because the audience has watched Falstaff lie for two plays, and sad because it is the first time he has put himself among the old.",
+      "analysis": "Falstaff is talking about Shallow, who has been boasting about his youth. He says ‘we old men’, although he tells more lies than Shallow does.",
       "themes": [
         "time",
         "memory"
@@ -992,7 +992,7 @@
       "reference": "4.1.357",
       "stage": "act-4",
       "context": "Having arrested the rebel leaders after their army has gone home.",
-      "analysis": "Rhyme and piety dress up a trick. John has kept to the words of his promise and broken its sense, and he gives the credit to God.",
+      "analysis": "There has been no battle. Prince John promised to deal with the rebels’ complaints, and they sent their army home. Then he arrested their leaders, who will be executed. He says that God won the victory.",
       "themes": [
         "justice",
         "legitimacy"
@@ -1017,7 +1017,7 @@
       "reference": "4.2.104",
       "stage": "act-4",
       "context": "The end of his speech in praise of sherris-sack, after Prince John has left.",
-      "analysis": "Falstaff ends his mock sermon with a mock moral. Falstaff credits sack for Hal’s courage, which is his way of claiming a share in the Prince’s future.",
+      "analysis": "‘Humane’ means suitable for a man, and ‘potations’ are drinks. ‘Sack’ is a strong white wine. Falstaff says that Prince John is cold because he drinks no wine, and that Hal is brave because he drinks a great deal.",
       "themes": [
         "fathers-and-sons"
       ],
@@ -1041,7 +1041,7 @@
       "reference": "4.3.161",
       "stage": "act-4",
       "context": "Alone with his sleeping father and the crown on the pillow.",
-      "analysis": "Two oxymorons: the crown is bright and troubling, precious and a burden. Hal’s first words to the crown already know what his father learned by wearing it.",
+      "analysis": "‘Perturbation’ means disturbance or trouble. Hal has noticed the crown on his father’s pillow. He says that it keeps the person who owns it awake.",
       "themes": [
         "legitimacy"
       ],
@@ -1066,7 +1066,7 @@
       "reference": "4.3.230",
       "stage": "act-4",
       "context": "Hal says he never thought to hear his father speak again.",
-      "analysis": "In one line the King makes a son’s grief into a son’s ambition. The phrase has become proverbial for believing what we want to believe.",
+      "analysis": "The King means that Hal thought he was dead because he wanted him to be. The saying ‘the wish is father to the thought’ comes from this line.",
       "themes": [
         "fathers-and-sons"
       ],
@@ -1090,7 +1090,7 @@
       "reference": "4.3.352",
       "stage": "act-4",
       "context": "The last advice of the dying King to his son.",
-      "analysis": "Politics at its plainest: keep the nobles occupied abroad so they do not look too closely at the crown. The advice prepares for the war with France in Henry V.",
+      "analysis": "‘Giddy’ means restless. The King says that if the lords are fighting abroad they will not have time to think about how he became king. In Henry V Hal goes to war with France.",
       "themes": [
         "legitimacy"
       ],
@@ -1114,7 +1114,7 @@
       "reference": "5.2.49",
       "stage": "act-5",
       "context": "To his brothers, who fear the new reign.",
-      "analysis": "Amurath was a Turkish sultan whose successor had his brothers killed. Hal promises an English succession instead, and the doubled name insists on continuity with his father.",
+      "analysis": "‘Amurath’ is an English form of Murad. The Turkish sultan Murad III had his brothers killed when he came to the throne in 1574. Hal is telling his brothers that they have nothing to fear from him.",
       "themes": [
         "legitimacy",
         "fathers-and-sons"
@@ -1139,7 +1139,7 @@
       "reference": "5.5.39",
       "stage": "act-5",
       "context": "Falstaff calls out to the new king in the street after the coronation.",
-      "analysis": "These are the new reign’s first words to its old companion. It picks up the Chief Justice’s list of Falstaff’s signs of age in the first act, and Hal now speaks as the law.",
+      "analysis": "These are the first words that Hal speaks to Falstaff after he has become king. He goes on to say that he has changed. He forbids Falstaff to come within ten miles of him, and promises him enough money to live on.",
       "themes": [
         "time",
         "justice"
@@ -1162,13 +1162,13 @@
     {
       "year": 1399,
       "label": "Richard II deposed",
-      "detail": "Henry Bolingbroke took the throne as Henry IV with the help of the Percys, the debt the rebels of this play keep recalling.",
+      "detail": "Henry Bolingbroke became Henry IV with the help of the Percy family.",
       "kind": "context"
     },
     {
       "year": 1403,
       "label": "Battle of Shrewsbury",
-      "detail": "Hotspur was killed. The play opens with the false and true reports of the battle.",
+      "detail": "Hotspur was killed. The play begins just after the battle.",
       "kind": "context"
     },
     {
@@ -1276,7 +1276,7 @@
       "essay": "The Rejection of Falstaff",
       "work": "Oxford Lectures on Poetry",
       "year": "1909",
-      "summary": "Bradley asked why the new king’s rejection of Falstaff leaves so many readers uncomfortable. His answer was that Shakespeare had made Falstaff too free and too delightful, a figure of the bliss of freedom gained in humour, for the play’s moral design to absorb his dismissal."
+      "summary": "Bradley asked why so many readers are uncomfortable when the new king rejects Falstaff. His answer was that Shakespeare had made Falstaff too attractive. We enjoy the freedom that his humour gives him, and we cannot be glad when he is punished, although the plot requires it."
     }
   ]
 }

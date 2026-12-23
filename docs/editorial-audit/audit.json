@@ -1,4 +1,18 @@
 {
+ "site:shared-headings": {
+  "changes": "Seven tagline-style section headings replaced with plain ones, in the pages and in the scripts that generate them.",
+  "issues": [],
+  "pages": [
+   "77 book pages",
+   "scripts/rebuild-edition-update.js",
+   "scripts/rebuild-main-additions.js",
+   "scripts/rebuild-october-catalogue.js",
+   "scripts/rebuild-shakespeare-additions.js"
+  ],
+  "sources": [],
+  "status": "corrected",
+  "uncertain": []
+ },
  "title:a-christmas-carol": {
   "changes": 190,
   "issues": [
@@ -40,9 +54,35 @@
    "MIT/Globe text of the play",
    "Folger introduction to the text (already cited on page)"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Vestris as Oberon, the wet summers of 1594-96, the Potsdam production and the 2019 Bridge Theatre date: general reference knowledge, not checked."
+  ]
+ },
+ "title:alls-well-that-ends-well": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Record said Bertram has only two words when Helena returns; he also says ‘O, pardon!’.",
+   "Book page gave Drury Lane a share in the first recorded performance, which was at Goodman’s Fields in 1741.",
+   "Book page implied that part of the 1968 television recording survives."
+  ],
+  "pages": [
+   "data/books/alls-well-that-ends-well.json",
+   "books/alls-well-that-ends-well/",
+   "passage-room/alls-well-our-remedies/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play",
+   "https://londonstagedatabase.uoregon.edu/event.php?id=21030",
+   "https://londonstagedatabase.uoregon.edu/event.php?id=20734",
+   "https://internetshakespeare.uvic.ca/Theater/production/recorded/1/index.html",
+   "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av36617",
+   "https://en.wikipedia.org/wiki/National_Theatre_Live"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Casting details for Bridges-Adams’s 1922 and Willman’s 1955 productions could not be confirmed online.",
+   "Shaw’s remark about the Countess is quoted everywhere without a primary reference."
   ]
  },
  "title:antony-and-cleopatra": {
@@ -63,7 +103,7 @@
    "MIT/Globe text of the play",
    "Plutarch, Lives (Project Gutenberg 674)"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Blount's 1608 entry and nineteenth-century staging practice: general reference knowledge, not checked."
   ]
@@ -87,10 +127,35 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "The Globe motto is now described as reported by late evidence only.",
    "Hannah Pritchard in 1740, Ronald Pickup in 1967 and Cheek by Jowl in 1991: general reference knowledge, not checked."
+  ]
+ },
+ "title:comedy-of-errors": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Book page said the Egeon and Emilia frame was Shakespeare’s invention; it comes from the story of Apollonius of Tyre.",
+   "Performance entries dated 2005 (Globe) and 2012 (National Theatre) did not match real productions.",
+   "Philip Breen’s RSC production was described as Mediterranean.",
+   "Unsupported claims about Hull’s 1762 version and Phelps’s reviewers removed."
+  ],
+  "pages": [
+   "data/books/comedy-of-errors.json",
+   "books/comedy-of-errors/",
+   "passage-room/comedy-of-errors-drop-of-water/"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Comedy_of_Errors",
+   "https://home.hiwaay.net/~paul/bacon/devices/gestaintro.html",
+   "https://player.shakespearesglobe.com/productions/the-comedy-of-errors-2014/",
+   "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av73759",
+   "https://rsc.org.uk/shakespeare-learning-zone/the-comedy-of-errors/staging/productions"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "FOR THE PUBLISHER: the close reading prints ‘falling there’ (the Folio reading) but names Project Gutenberg, which has ‘failing there’, as its text. The wording was left alone and a note added. Please say which the Astor edition prints."
   ]
  },
  "title:coriolanus": {
@@ -112,10 +177,31 @@
    "MIT/Globe text of the play",
    "Plutarch, Life of Coriolanus, Dryden/Clough translation (Project Gutenberg 674)"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "The play does not say plainly whether the last scene is in Corioli or Antium; editors usually choose Corioli."
   ]
+ },
+ "title:cymbeline": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Record misquoted Johnson, who allowed ‘many’ just sentiments, not ‘some’.",
+   "Record said the play punishes only the two characters who never ask for anything; unsupported.",
+   "Close reading presented the dandelion explanation of ‘golden lads’ as Warwickshire dialect. It rests on an anecdote published in 1971."
+  ],
+  "pages": [
+   "data/books/cymbeline.json",
+   "books/cymbeline/",
+   "passage-room/cymbeline-fear-no-more/"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cymbeline",
+   "https://eprints.goldsmiths.ac.uk/16936/1/Shakespeare%20and%20Warwickshire%20Dialect%20-%20GRO.pdf",
+   "https://hcmc.uvic.ca/eol/internetshakespeare.uvic.ca/doc/Cym_GenIntro/section/Sources, related texts, and analogues/index.html",
+   "https://www.timeout.com/london/theatre/cymbeline-6"
+  ],
+  "status": "reviewed",
+  "uncertain": []
  },
  "title:frankenstein": {
   "changes": 214,
@@ -164,11 +250,67 @@
    "Folger/Globe text of the play",
    "Royal Shakespeare Company and Folger pages already cited on the book page"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "George T. Wright's count of more than sixty examples of hendiadys, the lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.",
    "Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked."
   ]
+ },
+ "title:henry-iv-part-1": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "A paraphrase of Johnson was inaccurate.",
+   "Close reading placed a scene on the eve of Shrewsbury when it comes earlier."
+  ],
+  "pages": [
+   "data/books/henry-iv-part-1.json",
+   "books/henry-iv-part-1/",
+   "passage-room/henry-iv-what-is-honour/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Hal’s arrow wound at sixteen, the Oldcastle/Cobham account, court performances and the Folger quarto fragment were not independently checked."
+  ]
+ },
+ "title:henry-iv-part-2": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "The note on ‘Amurath’ gave the wrong background (Murad III succeeded in 1574 and had his brothers killed)."
+  ],
+  "pages": [
+   "data/books/henry-iv-part-2.json",
+   "books/henry-iv-part-2/",
+   "passage-room/henry-iv-part-2-uneasy-lies-the-head/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The count of eight passages found in the Folio and not in the quarto is general knowledge."
+  ]
+ },
+ "title:henry-v": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.",
+  "issues": [
+   "Record said that nobody on stage comments on the order to kill the prisoners; Gower does.",
+   "Claim about ‘forces’ as the first military word removed."
+  ],
+  "pages": [
+   "data/books/henry-v.json",
+   "books/henry-v/",
+   "study/henry-v/",
+   "passage-room/henry-v-band-of-brothers/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "Hazlitt, Characters of Shakespear’s Plays (Project Gutenberg 5085)"
+  ],
+  "status": "reviewed",
+  "uncertain": []
  },
  "title:jekyll-and-hyde": {
   "changes": 195,
@@ -207,9 +349,30 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Suetonius's report of Caesar's words in Greek and Welles's staging details: general reference knowledge, not checked."
+  ]
+ },
+ "title:king-john": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Record said the prophet was hanged; his hanging is only ordered.",
+   "Record said Arthur climbs down from the wall; he leaps.",
+   "Prince Henry was given an age that is not in the play.",
+   "Hubert was stated to be the Citizen of Angiers; this depends on Folio speech prefixes."
+  ],
+  "pages": [
+   "data/books/king-john.json",
+   "books/king-john/",
+   "passage-room/king-john-grief-fills-the-room/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Whether Constance’s speech reflects the death of Hamnet Shakespeare is presented only as speculation."
   ]
  },
  "title:king-lear": {
@@ -232,9 +395,30 @@
    "MIT/Globe text of the play",
    "Folger introduction to the text (already cited on page)"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Macready's omission of the blinding, Granville Barker's preface answering Lamb and Bradley, and Brook's Danish location filming: general reference knowledge, not checked."
+  ]
+ },
+ "title:loves-labours-lost": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Book page said that Rosaline answers ‘Our wooing doth not end like an old play’; it is the King.",
+   "Book page said that all the men’s sonnets go to the wrong people; only Berowne’s and Armado’s letters do.",
+   "Dates of composition differed between pages.",
+   "A note claimed a century of neglect that conflicted with the 1839 revival."
+  ],
+  "pages": [
+   "data/books/loves-labours-lost.json",
+   "books/loves-labours-lost/",
+   "passage-room/loves-labours-lost-womens-eyes/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Details of Brook’s 1946 production, Cope’s letter and Tofte’s Alba are general knowledge."
   ]
  },
  "title:macbeth": {
@@ -263,6 +447,50 @@
    "Holinshed's Duncan as younger and weaker, the Genesis 9:6 proverb and Polanski's ending are stated from general reference knowledge and have not been checked against the originals in this audit"
   ]
  },
+ "title:measure-for-measure": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "The context note for Isabella’s ‘If he, which is the top of judgement’ misdescribed the argument.",
+   "Record said that four marriages are ordered.",
+   "Record said that the Duke announces he is going to Poland."
+  ],
+  "pages": [
+   "data/books/measure-for-measure.json",
+   "books/measure-for-measure/",
+   "passage-room/measure-for-measure-to-die/"
+  ],
+  "sources": [
+   "Globe/Moby text of the play",
+   "https://college.holycross.edu/projects/isp/measure/essays/5_1_measuredendings.html",
+   "https://www.bloomsburyonlineresources.com/rsc-shakespeare/article_measure-for-measure"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The Folio gives both fourteen and nineteen years for the lapse of the law; the page avoids choosing."
+  ]
+ },
+ "title:merry-wives-of-windsor": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Anne Page’s lines about three hundred pounds a year were called a rhymed couplet; they do not rhyme.",
+   "Record said that Mistress Ford receives her letter first.",
+   "Record gave Mistress Page the invention of the fat-woman disguise.",
+   "Wording about the 1619 title page corrected."
+  ],
+  "pages": [
+   "data/books/merry-wives-of-windsor.json",
+   "books/merry-wives-of-windsor/"
+  ],
+  "sources": [
+   "https://gutenberg.org/cache/epub/23044/pg23044-images.html (1602 quarto text)",
+   "https://en.wikipedia.org/wiki/Bad_quarto",
+   "https://en.wikipedia.org/wiki/Memorial_reconstruction",
+   "https://en.wikipedia.org/wiki/False_Folio",
+   "https://www.folger.edu/explore/shakespeares-works/the-merry-wives-of-windsor/an-introduction-to-this-text/"
+  ],
+  "status": "reviewed",
+  "uncertain": []
+ },
  "title:much-ado-about-nothing": {
   "changes": "Record rewritten field by field (105 edits); 105 edits on two pages.",
   "issues": [
@@ -279,7 +507,7 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Details of the 1950, 1976, 2012 and 2019 productions, the 2025 RSC staging and Whedon's twelve-day shoot: general reference knowledge, not checked."
   ]
@@ -327,9 +555,32 @@
    "MIT/Globe text of the play",
    "Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Details of Kean's 1857 procession, the 2005 Old Vic production and An Age of Kings: general reference knowledge, not checked."
+  ]
+ },
+ "title:richard-iii": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Record said Margaret’s curses come true one by one, in order.",
+   "Record said Richard speaks for two hundred lines at the opening.",
+   "Close reading claimed that no other character confides in the audience so completely."
+  ],
+  "pages": [
+   "data/books/richard-iii.json",
+   "books/richard-iii/",
+   "passage-room/richard-iii-winter-of-our-discontent/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "https://en.wikipedia.org/wiki/Arthur_Hughes_(British_actor)",
+   "https://en.wikipedia.org/wiki/Richard_III_(1699_play)",
+   "https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Manningham’s anecdote about Burbage, the RSC Dudley set, and the 1990 Eyre/McKellen details are from general knowledge and were not checked."
   ]
  },
  "title:romeo-and-juliet": {
@@ -359,6 +610,29 @@
    "Date given as 1594-96 on both pages; some scholars prefer 1591"
   ]
  },
+ "title:taming-of-the-shrew": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.",
+  "issues": [
+   "Record said the phrase ‘kill a wife with kindness’ was invented here; it was already proverbial.",
+   "Several unsupported details about productions and films removed."
+  ],
+  "pages": [
+   "data/books/taming-of-the-shrew.json",
+   "books/taming-of-the-shrew/",
+   "study/the-taming-of-the-shrew/",
+   "passage-room/taming-of-the-shrew-thy-husband-is-thy-lord/"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew_in_performance",
+   "https://www.rsc.org.uk/the-taming-of-the-shrew/about-the-play/stage-history",
+   "https://en.wikipedia.org/wiki/Catharine_and_Petruchio",
+   "https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew_(1929_film)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Shaw’s 1888 letter under a pseudonym and Pope’s use of A Shrew are general knowledge."
+  ]
+ },
  "title:the-merchant-of-venice": {
   "changes": "Record rewritten field by field (102 edits); 120 edits on three pages.",
   "issues": [
@@ -377,7 +651,7 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Stage history of Macklin, Kean and Irving and the Nazi use of the play: general reference knowledge, not checked."
   ]
@@ -399,9 +673,51 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Robert Johnson's surviving settings, Gielgud's four Prosperos, and details of Prospero's Books: general reference knowledge, not checked."
+  ]
+ },
+ "title:the-two-gentlemen-of-verona": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Close reading called Launce’s speech the first great comic monologue in Shakespeare and the prototype of Bottom and Dogberry; unsupported.",
+   "Record said that almost every letter in the play goes astray."
+  ],
+  "pages": [
+   "data/books/the-two-gentlemen-of-verona.json",
+   "books/the-two-gentlemen-of-verona/",
+   "passage-room/two-gentlemen-launce-and-crab/"
+  ],
+  "sources": [
+   "Project Gutenberg text of the play"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The site’s page uses the spelling Launce and the quoted text uses Lance. Both are explained.",
+   "‘Welcome to Padua’ is the Folio reading; the text used here has Milan."
+  ]
+ },
+ "title:the-winters-tale": {
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "issues": [
+   "Record said that Polixenes forbids his son’s marriage within forty lines of defending grafting; it is several hundred lines later.",
+   "Record said that Homer makes Autolycus the son of Mercury; that is Ovid.",
+   "Record said that the Shepherd says the first kind thing in three acts.",
+   "Record compared Florizel’s disguise with Rosalind’s and Viola’s."
+  ],
+  "pages": [
+   "data/books/the-winters-tale.json",
+   "books/the-winters-tale/",
+   "passage-room/winters-tale-she-is-warm/"
+  ],
+  "sources": [
+   "MIT/Globe text of the play",
+   "https://en.wikipedia.org/wiki/The_Winter%27s_Tale"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "The bear made of book pages in David Farr’s 2009 RSC production and Kemble’s 1802 revival are general knowledge."
   ]
  },
  "title:twelfth-night": {
@@ -421,7 +737,7 @@
   "sources": [
    "MIT/Globe text of the play"
   ],
-  "status": "reviewed and corrected",
+  "status": "reviewed",
   "uncertain": [
    "Dench/Sinden casting for 1969 and the date of the Italian source comedy: general reference knowledge, not checked."
   ]
