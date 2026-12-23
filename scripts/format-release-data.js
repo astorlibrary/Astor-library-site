@@ -108,9 +108,9 @@ const books = [
       'Where the texts differ, or a story told about the stories cannot be proved, the notes say so.'
     ],
     topics: [
-      { title: 'Domestic authority', body: 'Marriage, medical advice and the organisation of the home shape how each story’s events can be read.' },
-      { title: 'Periodical publication', body: 'Their appearance in the same magazine within seven months gives the paired edition a precise historical basis.' },
-      { title: 'Text and repetition', body: 'Variant texts and frequently repeated claims show how a story’s public history can change after publication.' }
+      { title: 'Domestic authority', body: 'In both stories a woman is shut up by her own family, who believe that they know what is best for her.' },
+      { title: 'Periodical publication', body: 'Both came out in *The New England Magazine* within seven months.' },
+      { title: 'Text and repetition', body: 'The printed texts of *The Yellow Wall-Paper* differ from the manuscript and from one another, and some well-known statements about the story cannot be proved.' }
     ]
   }),
   inCollection('restoration', {
@@ -647,12 +647,12 @@ const remainingBooks = [
     ],
     editorial: [
       'The text is Collins’s revised version of 1861. Short footnotes supply what a nineteenth-century reader would have known without being told.',
-      'The essays connect the serial publication and the many narrators to the legal, social and institutional pressures the conspiracy depends on.'
+      'The essays deal with the serial publication, the many narrators, and the law and institutions on which the plot depends.'
     ],
     topics: [
-      { title: 'Evidence and narration', body: 'Each witness controls part of the record, and the investigation consists of putting their accounts together.' },
-      { title: 'Marriage and property', body: 'Legal identity and financial control give the conspiracy its practical means.' },
-      { title: 'Institutions and power', body: 'The asylum and the law can preserve a false identity when authority accepts the wrong account.' }
+      { title: 'Evidence and narration', body: 'Each witness knows only a part of what happened, and Walter puts their accounts together.' },
+      { title: 'Marriage and property', body: 'Sir Percival marries Laura for her money, and her marriage settlement gives him a reason to want her dead.' },
+      { title: 'Institutions and power', body: 'Laura is kept in the asylum because everybody there believes what is written on her papers.' }
     ]
   }),
   inCollection('modern', {
@@ -682,13 +682,13 @@ const remainingBooks = [
       'Chapter recaps support the sequence of events, while original essays introduce Grahame, the book’s publication history and the Edwardian background to its landscapes and machines.'
     ],
     editorial: [
-      'Grahame’s spelling and punctuation are left as they were in 1908. The notes concentrate on details that have become less familiar since then.',
-      'Chapter summaries and essays connect the animals’ adventures to the history of river travel, roads, motor cars, railways, money and the law.'
+      'Grahame’s spelling and punctuation are left as they were in 1908. The notes explain words, customs and machines that were familiar then and are not now.',
+      'There are chapter summaries, and essays on river travel, roads, motor cars, railways, money and the law.'
     ],
     topics: [
-      { title: 'Home and wandering', body: 'The riverbank and Toad Hall provide centres of belonging against repeated departures and returns.' },
-      { title: 'Old roads and new machines', body: 'Boats, carts, trains and motor cars place the story inside a changing transport culture.' },
-      { title: 'Friendship and correction', body: 'Mole, Rat and Badger repeatedly try to contain the consequences of Toad’s enthusiasms.' }
+      { title: 'Home and wandering', body: 'Rat, Mole and Badger all have homes that they are glad to come back to. Toad values his only when he has lost it.' },
+      { title: 'Old roads and new machines', body: 'Boats, carts, trains and motor cars are all in use at once, and the motor car is the newest and the most dangerous.' },
+      { title: 'Friendship and correction', body: 'Mole, Rat and Badger try reasoning with Toad, locking him up and scolding him.' }
     ]
   }),
   inCollection('victorian', {

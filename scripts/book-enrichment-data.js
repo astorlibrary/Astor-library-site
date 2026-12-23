@@ -489,39 +489,39 @@ module.exports = {
   },
 
   'the-woman-in-white': {
-    heading: 'A sensation novel told by many witnesses.',
+    heading: 'A story told by many witnesses',
     introduction: [
-      'The Woman in White begins when Walter Hartright meets a distressed woman on the road to London and helps her shortly before learning that she has escaped from an asylum. At Limmeridge House he encounters Laura Fairlie, whose resemblance to the stranger joins romance to investigation. The novel’s conspiracy depends on that likeness, but also on contracts, money, medical authority and the willingness of respectable people to accept an official identity over a woman’s own account.',
-      'Collins tells the story through statements arranged after the events, as though evidence were being prepared for a legal case. That design produces suspense while showing that no testimony is neutral. Walter controls the completed record; Marian Halcombe supplies the most daring observation but is excluded from several forms of power; Count Fosco writes with theatrical self-command; servants and minor witnesses reveal details unavailable to the principals. The reader solves the case by comparing voices, dates, omissions and material traces.'
+      'Walter Hartright meets a distressed woman on the road to London at night and helps her into a cab, and then learns that she has escaped from an asylum. At Limmeridge House in Cumberland he finds that his new pupil, Laura Fairlie, is very like her. He falls in love with Laura, who is already engaged to Sir Percival Glyde. Sir Percival wants her money. He and his friend Count Fosco plan to get it by exchanging the two women, with the help of a doctor’s certificate, a gravestone and the good faith of a number of respectable people.',
+      'The story is arranged as a series of statements, as though it were being prepared for a court of law. Walter has collected them, and writes most of the first and third parts himself. The diary of Marian Halcombe, Laura’s half-sister, fills the middle of the book. There are shorter statements by a family solicitor, a housekeeper, a cook, a selfish invalid and Count Fosco, who is delighted to have been asked. None of them knows everything, and the reader has to put together what they say.'
     ],
-    movementHeading: 'Encounter, substitution and the recovery of a name.',
-    movementDeck: 'The plot moves from Gothic warning to legal conspiracy and finally to a reconstructed public record.',
-    archiveHeading: 'Collins and the edition of 1861.',
-    archiveDeck: 'The author’s portrait and an early frontispiece place the documentary narrative beside the visual identity it acquired in print.',
-    closeReadingHeading: 'Evidence, identity and the terms of confinement.',
-    closeReadingDeck: 'The novel’s own language reveals how testimony becomes public fact and how institutions can make a false name legally persuasive.',
-    sourcesHeading: 'The serial, the revised text and the law.',
-    sourcesDeck: 'Library records, Collins scholarship and the public-domain text support the dates, textual history and short phrases used on this page.',
+    movementHeading: 'From the midnight meeting to Laura’s return',
+    movementDeck: 'The novel is divided into three parts, which Collins calls Epochs.',
+    archiveHeading: 'Collins and the edition of 1861',
+    archiveDeck: 'A portrait of Collins, and the frontispiece of the first one-volume edition.',
+    closeReadingHeading: 'Three phrases from the opening chapters',
+    closeReadingDeck: 'Walter’s promise that the story will be told by several people, his remark about patience and resolution, and his name for the stranger on the road.',
+    sourcesHeading: 'The serial, the revised text and the law',
+    sourcesDeck: 'Sources for the dates of composition and publication, the revision of the text and the quotations on this page.',
     movements: [
       {
         title: 'The road, Limmeridge and a warning',
         body: [
-          'Walter’s midnight meeting with Anne Catherick establishes the pattern of partial knowledge. He sees fear and hears a warning about a baronet without yet knowing the family into which he is travelling. At Limmeridge, Laura’s likeness to Anne makes Anne’s warning personal, and Laura’s engagement to Sir Percival Glyde is a legal contract that cannot easily be broken.',
-          'Marian’s investigation begins before the formal conspiracy is visible. Her intelligence does not free Laura from the marriage settlement, and Walter’s departure shows how feeling can be acknowledged yet made subordinate to class expectation and promise.'
+          'Anne Catherick tells Walter that she is afraid of a certain baronet, and will not name him. At Limmeridge he finds out who she is. An anonymous letter comes, warning Laura against Sir Percival, and he traces it to Anne. Laura is not free to break her engagement, or does not feel that she is, because her father approved of it on his deathbed.',
+          'Marian tells Walter that he must go away, and helps him to do it. She makes inquiries about Sir Percival, and he has an answer to all of them. Laura tells him that she loves another man, hoping that he will release her, and he says that he admires her all the more for it. They are married in December.'
         ]
       },
       {
         title: 'Blackwater Park and the stolen identity',
         body: [
-          'Marriage gives Sir Percival access to Laura while failing to secure the money he wants without her consent. At Blackwater Park, Count Fosco uses charm, spying and control of who goes where to keep Laura and Marian apart and uninformed. Marian’s rooftop eavesdropping briefly reverses that power before illness removes her from the scene.',
-          'The scheme uses the resemblance between Laura and Anne to substitute one identity for another: Anne dies under Laura’s name, while Laura is confined under Anne’s. The crime succeeds because documents, medical certification and male testimony can outweigh embodied self-knowledge.'
+          'At Blackwater Park Sir Percival tries to make Laura sign a document without telling her what is in it, and she refuses. Letters are opened and followed. Count Fosco, who is staying in the house, is always polite and always knows what the sisters are doing. Marian goes out on the roof at night to hear what the two men are planning. She is caught in the rain and becomes dangerously ill.',
+          'While she is ill Laura is persuaded to go to London. Anne, who has a disease of the heart, dies in Fosco’s house and is buried as Lady Glyde. Laura is taken to the asylum as Anne Catherick. The doctor, the housekeeper and the keepers of the asylum all act in good faith, and she cannot make anybody believe her.'
         ]
       },
       {
         title: 'Reconstruction and public restoration',
         body: [
-          'Walter returns to find a grave bearing Laura’s name and a living woman whom the public record identifies as Anne. So he and Marian have to prove who Laura is, as well as what happened to her. Dates, journeys, letters and household testimony rebuild the interval the conspiracy tried to erase.',
-          'The exposure of Sir Percival’s secret and the confrontation with Fosco bring different forms of hidden identity together. Laura’s eventual recognition and inheritance offer restoration, but the narrative never lets readers forget how dependent that outcome is on allies with time, mobility and access to evidence.'
+          'Walter comes home from Central America and visits Laura’s grave, and there he meets Laura herself. Marian has bribed a nurse to let her out. They live in hiding in London while he tries to prove who she is. The certificate gives 25 July as the date of her death, and he is sure that she travelled to London on the 26th.',
+          'Walter discovers that Sir Percival forged an entry in a marriage register to conceal his illegitimate birth, and Sir Percival is burnt to death in the church where it is kept. Fosco has betrayed a secret society, and is afraid of being found by it. In return for time to escape he writes a full confession, and with this Walter is able to have Laura acknowledged by her uncle and the tenants of Limmeridge.'
         ]
       }
     ],
@@ -530,29 +530,29 @@ module.exports = {
         phrase: 'told by more than one pen',
         title: 'The opening statement',
         body: [
-          'Walter’s preamble presents the narrative as a sequence of contributions by those best placed to describe each event. The phrase promises breadth, yet one person still selects and orders the pens. The novel is made of many witnesses’ accounts, and Walter, who collects them, decides how the case is presented.',
-          'Handwriting, diaries, letters and copied statements remain physical parts of the plot. Writing reports action after the fact, and it can also preserve what surveillance attempted to suppress.'
+          'Walter says that the story will be told ‘by more than one pen’, as a crime is described in court by more than one witness. Everyone is to tell only what he or she knows at first hand. He does not say very much about his own part in choosing the witnesses and deciding where each of them is to stop.',
+          'A good many of these papers have a history of their own. Marian’s diary has been read by Fosco, who writes his compliments in it. Mr Fairlie has been made to write his statement and grumbles about it. One of the ‘narratives’ is an inscription on a tomb.'
         ]
       },
       {
         phrase: 'a Woman’s patience',
         title: 'A woman’s patience',
         body: [
-          'The preamble pairs a woman’s endurance with a man’s resolution, apparently assigning passive and active virtues by gender. The story that follows immediately complicates that formula. Marian investigates, climbs, travels and organises; Walter also waits, listens and depends on records made by others.',
-          'The phrase is worth holding up against the story that follows. Restoration may be narrated as male achievement, but it cannot occur without women’s observation, memory and care.'
+          'This is the first sentence of the book: ‘This is the story of what a Woman’s patience can endure, and what a Man’s resolution can achieve.’ It would do well enough for Laura and Walter. It does not describe Marian at all, though she is the one who climbs out on the roof, and who gets Laura out of the asylum before Walter has come home.',
+          'Marian herself says that a woman is ‘condemned to patience, propriety, and petticoats for life’. In the last part of the book Walter goes out to investigate and she keeps house for him and Laura, and she seems to be content with it.'
         ]
       },
       {
         phrase: 'the Woman in White',
         title: 'The woman in white',
         body: [
-          'Walter first knows Anne through appearance and mystery. The descriptive label is memorable enough to title the novel, but it also demonstrates the danger of seeing a figure before hearing a history. White clothing makes Anne conspicuous while her legal and social identity remains vulnerable.',
-          'Laura’s resemblance allows the label to move between women. Clothes, names and documents can all be swapped or forged in this plot, and so can a person’s identity.'
+          'Walter does not know her name, and he goes on calling her ‘the woman in white’ long after he has found it out. White is what everybody remembers about her. The man from the asylum gives the policeman no other description.',
+          'On Walter’s first evening at Limmeridge he sees Laura walking on the terrace in the moonlight in a white dress, and the likeness gives him a shock. At that time it is only a coincidence. By the end of the Second Epoch it has cost her her name.'
         ]
       }
     ],
-    contextHeading: 'Weekly parts, a revised text and the law.',
-    contextDeck: 'The sensation plot works because its shocks are attached to recognisable Victorian institutions and documents.',
+    contextHeading: 'Weekly parts, a revised text and the law',
+    contextDeck: 'How the novel was written and published, and what the law then allowed a husband to do.',
     contexts: [
       {
         label: 'Serial publication',
@@ -574,8 +574,8 @@ module.exports = {
         label: 'Law and confinement',
         title: 'Asylums, registers and the law',
         body: [
-          'Laura is not at Sir Percival’s mercy only because he is a villain. Her marriage settlement decides who controls her money; a married woman had few legal or economic powers of her own; and admission to a private asylum depended on certificates and statements that could be abused when the patient’s own account was ignored.',
-          'Collins exaggerates for effect, but he did not invent the imbalance. Laura can be shut away under another woman’s name because the people who certify names, property and sanity take the word of her husband and his friend over hers.'
+          'Before the Married Women’s Property Acts a wife had very little control over her own money unless it was protected by a settlement, and Laura’s does not protect her. Patients could be admitted to a private asylum on certificates signed by two medical men, and what the patient said was easily put down to madness.',
+          'The plot is an unlikely one, though each of the things on which it depends could happen. Laura can be shut away under another woman’s name because a doctor, a housekeeper and the keepers of an asylum accept what a gentleman tells them.'
         ]
       }
     ],
@@ -589,14 +589,14 @@ module.exports = {
       {
         src: '/assets/book-context/wilkie-collins-1880.jpg', width: 797, height: 1000,
         alt: 'Portrait of Wilkie Collins by Rudolph Lehmann in 1880',
-        caption: 'Wilkie Collins in a formal studio portrait.',
+        caption: 'Wilkie Collins, painted by Rudolph Lehmann in 1880.',
         credit: 'Rudolph Lehmann, 1880; National Portrait Gallery image via Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:(William)_Wilkie_Collins_by_Rudolph_Lehmann.jpg', license: 'Public domain'
       },
       {
         src: '/assets/book-context/woman-in-white-frontispiece-1861.jpg', width: 442, height: 531,
         alt: 'John Gilbert’s frontispiece for the 1861 one-volume edition of The Woman in White',
-        caption: 'John Gilbert’s frontispiece accompanied the revised 1861 one-volume edition in which Collins repaired the plot’s central chronology.',
+        caption: 'John Gilbert’s frontispiece to the one-volume edition of 1861, for which Collins corrected the dates.',
         credit: 'John Gilbert, 1861; Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:The_Woman_In_White_-_Illustration.jpg', license: 'Public domain'
       }
@@ -611,39 +611,39 @@ module.exports = {
   },
 
   'the-wind-in-the-willows': {
-    heading: 'Home, travel and appetite.',
+    heading: 'Home, travel and Toad',
     introduction: [
-      'The Wind in the Willows joins several kinds of book without forcing them into one tone. Mole’s discovery of the river is pastoral and comic; Toad’s motor-car career becomes farce, crime story and escape narrative; “Dulce Domum” turns towards the ache of remembered domestic detail; “The Piper at the Gates of Dawn” enters a numinous register unlike the courtroom or banquet scenes around it. The variety is structural. Friendship has to work across different appetites for safety, movement, excitement and wonder.',
-      'The landscape has changed since Grahame’s day. Boats, horse-drawn vehicles, trains and motor cars occupy the same Edwardian world, and the new machine changes how older road users experience distance and danger. Toad treats transport as fashion and self-display; Rat treats the river as a practised way of life; Mole gradually learns that exploration and attachment need not cancel one another. Retaking Toad Hall defeats the stoats and weasels; whether Toad has learned anything is another matter.'
+      'Grahame wrote about Toad in one way and about Mole and Rat in another. Toad’s chapters are farce: he steals a car, is sent to prison, escapes in a washerwoman’s clothes and is chased across the country. In between come chapters in which very little happens, about a winter walk, a smell that reminds Mole of his old home, a voice from the sea, and a meeting with the god Pan. ‘Dulce Domum’ and ‘The Piper at the Gates of Dawn’ do not read as if they belonged to the same book as the trial and the railway chase, and many readers have liked one half much better than the other.',
+      'It is an Edwardian book, with boats, carts, trains, a canal barge and the first motor cars. Rat is content with his boat. Toad takes up each new way of travelling because it is new, and drops it as soon as he has seen another. Mole likes to explore, and finds out on a snowy night how much he had cared for the home he left. When Toad has lost Toad Hall to the stoats and weasels, his friends win it back for him, though they are not sure that he has learned anything.'
     ],
-    movementHeading: 'The River Bank, the Wild Wood and Toad Hall.',
-    movementDeck: 'The twelve chapters alternate outward adventure with increasingly exact accounts of home.',
-    archiveHeading: 'Grahame and the book as it first appeared.',
-    archiveDeck: 'Frederick Hollyer’s portrait and the restrained 1908 cover keep the book’s author and first material form distinct from its later illustrated afterlife.',
-    closeReadingHeading: 'Mole leaves his spring-cleaning, Toad hears a motor car, and the animals meet Pan.',
-    closeReadingDeck: 'Mole’s rebellion, Toad’s motor-car cry and the riverbank revelation show how sharply the novel changes register without losing its world.',
-    sourcesHeading: 'From family letters to the first edition.',
-    sourcesDeck: 'Manuscript catalogues, the Bank of England archive and early-edition records trace the book from private storytelling into print.',
+    movementHeading: 'The River Bank, the Wild Wood and Toad Hall',
+    movementDeck: 'The story is told in twelve chapters, in which the adventures of Toad alternate with those of Rat and Mole.',
+    archiveHeading: 'Grahame and the book as it first appeared',
+    archiveDeck: 'A photograph of Grahame by Frederick Hollyer, and the cover of the first edition of 1908.',
+    closeReadingHeading: 'Rat’s boat, Toad’s motor car and the god Pan',
+    closeReadingDeck: 'Three short passages, from the first, second and seventh chapters.',
+    sourcesHeading: 'From family letters to the first edition',
+    sourcesDeck: 'Records of Grahame’s manuscripts, of his career at the Bank of England and of the first edition.',
     movements: [
       {
         title: 'The River Bank',
         body: [
-          'Mole abandons spring-cleaning, reaches the river and meets Rat. The picnic establishes a life organised by water, weather and competent routine. Toad immediately offers a rival ideal, the open road in a canary-yellow caravan, then abandons it when the motor car passes in dust and noise.',
-          'The sequence distinguishes curiosity from mere novelty. Mole wants to learn a world and its practices; Toad wants the next object intensely enough to forget the previous one. Their different forms of desire shape everything that follows.'
+          'Mole gives up his spring-cleaning, comes to the river and meets the Water Rat, who takes him for a picnic and invites him to stay. A few months later they visit Toad at Toad Hall. He has given up boats, and carries them off with him in a canary-yellow caravan. On the third day a motor car runs it into the ditch, and Toad has no more use for caravans.',
+          'Mole and Toad are both fond of new things. Mole is modest about it, and is willing to be taught by Rat how to row and swim. Toad wants to have whatever he has just seen, and has soon forgotten what he had before.'
         ]
       },
       {
         title: 'Wild Wood, Mole End and the hidden river',
         body: [
-          'Mole’s attempt to find Badger alone leads to snow, fear and rescue. Badger’s underground house shows that even the Wild Wood can hold a home, if you know the way and are welcome. On the way home Mole smells his own neglected house, and Rat turns back to help him find it.',
-          'The search for the lost Portly carries Rat and Mole farther into the landscape at dawn. “The Piper at the Gates of Dawn” does not supply information they can keep; awe, protection and merciful forgetting make the river briefly larger than the social world of the animals.'
+          'Mole sets out alone to call on Badger, and is lost in the Wild Wood in the snow. Rat comes to look for him, and they stumble on Badger’s front door. Badger is surly to strangers and very kind to his friends, and they stay the night. In December, on another walk, Mole smells the house that he left in the spring. He breaks down in tears, and Rat turns back with him to find it.',
+          'In the summer Otter’s small son Portly is lost, and Rat and Mole search for him all night in their boat. At dawn they follow the sound of piping to an island, and find him asleep at the feet of Pan. In a moment they have forgotten what they saw, and take him home to his father.'
         ]
       },
       {
         title: 'Toad’s fall, escape and homecoming',
         body: [
-          'The friends’ attempts to restrain Toad fail because he converts every warning into another performance. Theft and dangerous driving lead to trial and prison; disguise, train travel, a barge and a stolen horse make his escape a rapid tour through the transport culture he has disrupted.',
-          'Badger, Rat and Mole have meanwhile lost Toad Hall to the Wild Wooders. The secret-passage recovery demands cooperation and planning, qualities Toad normally resists. His modesty at the end is partly real and partly another act, and the reform stays comic.'
+          'Badger, Rat and Mole try to cure Toad of motor cars, and lock him in his bedroom. He escapes, steals a car, and is sent to prison for twenty years. The gaoler’s daughter helps him to get away in the clothes of her aunt, who is a washerwoman. He travels home by railway engine and canal barge, and on a horse that he has stolen, and boasts all the way.',
+          'While he was away the stoats and weasels have driven out Badger and Mole and taken possession of Toad Hall. The four friends go in by a secret passage while the weasels are at dinner, and drive them out. At the banquet afterwards Toad is so modest that his guests are astonished, and he notices with pleasure how much they are astonished.'
         ]
       }
     ],
@@ -652,29 +652,29 @@ module.exports = {
         phrase: 'simply messing about in boats',
         title: 'Messing about in boats',
         body: [
-          'Rat’s sentence stretches and circles as though language itself were drifting on the water. “Messing about” dignifies activity without a productive goal: handling the boat, watching weather and sharing food are enough. The speech is affectionate but not solemn, because distraction promptly sends the boat into the bank.',
-          'That interruption keeps the river ideal practical. Rat’s love of the river involves skill, accidents and upkeep.'
+          'Rat has been told that Mole has never been in a boat, and can hardly believe it. He tries to explain, and goes on repeating the words ‘messing about in boats’ more and more dreamily, until he has forgotten that he is rowing. The boat runs into the bank, and he falls on his back with his heels in the air.',
+          'He gets up again laughing. ‘Messing about’ means doing nothing in particular, and Rat thinks that it does not matter whether you get to where you were going. He is nevertheless a very good boatman, and will not let Mole have the sculls until he has learned to use them.'
         ]
       },
       {
         phrase: 'Poop-poop!',
         title: 'Toad and the motor car',
         body: [
-          'The motor car first arrives as sound: a rising hum and brazen warning that displaces the caravan. Toad repeats its horn-call until imitation becomes possession. Before he can drive responsibly, the machine has already reorganised his attention and speech.',
-          'The childish syllables make the obsession funny, yet the plot records material consequences: damaged vehicles, frightened road users, court proceedings and prison. Sound bridges fantasy and danger.'
+          'They hear the car before they see it, first as a faint hum in the distance and then as a blast of the horn, and it has gone by almost before they have got out of the way. Toad sits in the road and says ‘Poop-poop!’ He is already pretending to be a motor car. It is like the noise that a small child would make.',
+          'Rat is shaking his fists and shouting about the law, and Mole is trying to quiet the horse. The caravan has been wrecked and will never go again. Toad’s own driving does a good deal more damage in later chapters. He says ‘Poop-poop!’ again when he is asked to promise that he will never touch a car.'
         ]
       },
       {
         phrase: 'the Friend and Helper',
         title: 'The Piper at the Gates of Dawn',
         body: [
-          'In the Piper chapter the animals meet a presence that frightens them and makes them feel safe. The title avoids a fixed proper name inside the scene, allowing the experience to remain larger than a single explanatory system.',
-          'They find Portly, but cannot retain the revelation as a usable story. Forgetfulness protects them from longing that ordinary life could not satisfy. Afterwards Pan lets them forget what they saw.'
+          'The animals have followed the sound of the pipes, and are afraid to look up. When they do they see horns and hooves, and kindly eyes, and the baby otter asleep. Grahame never uses the name Pan, and calls him ‘the Friend and Helper’.',
+          'A breeze blows in their faces and they forget. Grahame says that this is the last and best gift of the god, because if they remembered they could never be light-hearted again. Rat is puzzled to find hoof-marks in the grass.'
         ]
       }
     ],
-    contextHeading: 'Family letters, a banking career and the Edwardian road.',
-    contextDeck: 'The book grew from intimate storytelling but was revised into a formally varied novel at a moment of rapid transport change.',
+    contextHeading: 'Family letters, the Bank of England and the Motor Car Act',
+    contextDeck: 'Grahame told stories about Toad to his son, and then wrote them in letters, before he made a book of them.',
     contexts: [
       {
         label: 'Composition',
@@ -689,7 +689,7 @@ module.exports = {
         title: 'The Bank of England and retirement in 1908',
         body: [
           'Grahame entered the Bank of England in 1879 and rose to become its Secretary in 1898. He resigned in June 1908, and the novel appeared on 8 October.',
-          'It is tempting to read the river as Grahame’s escape from the Bank. But he knew regular work well, and his animals value habit, home and loyal friends as much as freedom.'
+          'It has often been said that the river was his escape from the Bank. There may be some truth in it. His animals certainly do no work, though they are very fond of regular habits.'
         ]
       },
       {
@@ -697,7 +697,7 @@ module.exports = {
         title: 'Road law, speed and the first edition',
         body: [
           'The Motor Car Act 1903 introduced national registration and driving licences and set a twenty-mile-per-hour maximum. Toad’s offences are exaggerated for comedy, but arguments about speed and road danger were already current in 1908.',
-          'The 1908 Methuen edition had only a frontispiece, by W. Graham Robertson. E. H. Shepard’s drawings of 1931 fixed how most readers now picture the animals, but the first readers met them without pictures.'
+          'The only picture inside the Methuen edition of 1908 was a frontispiece by W. Graham Robertson. Most readers now think of the animals as E. H. Shepard drew them in 1931.'
         ]
       }
     ],
@@ -705,7 +705,7 @@ module.exports = {
       { date: 'Spring 1907', title: 'Letters to Mouse', body: 'Grahame begins sending the surviving animal-story letters to his son Alastair.' },
       { date: 'June 1908', title: 'Retirement', body: 'He resigns as Secretary of the Bank of England after a long career.' },
       { date: '8 October 1908', title: 'First publication', body: 'Methuen publishes The Wind in the Willows in London.' },
-      { date: '1931', title: 'Shepard’s illustrations', body: 'E. H. Shepard’s drawings begin the most influential illustrated afterlife of the book.' }
+      { date: '1931', title: 'Shepard’s illustrations', body: 'E. H. Shepard illustrates the book. His drawings have been reprinted ever since.' }
     ],
     gallery: [
       {
@@ -733,39 +733,39 @@ module.exports = {
   },
 
   'the-yellow-wallpaper-and-the-giant-wistaria': {
-    heading: 'Two stories about houses and what they hide.',
+    heading: 'Two stories set in old houses',
     introduction: [
-      'The Yellow Wall-Paper and The Giant Wistaria have a precise reason to share a volume. They appeared in The New England Magazine seven months apart, under Gilman’s married byline, Charlotte Perkins Stetson. Each puts a woman’s hidden suffering inside a house; each has a confident male doctor who misses the truth; and in each, the decoration is part of the evidence. Wallpaper, vine, well, barred window, damaged floor and hidden writing are not interchangeable symbols. They are material things through which power leaves a trace.',
-      'The stories use very different forms. The Yellow Wall-Paper is a secret first-person record whose gaps mark interruption and surveillance. As the narrator’s world contracts, her reading of the room becomes more intricate. The Giant Wistaria begins in colonial New England, jumps forward more than a century and briefly adopts the sociable manner of a summer house-party ghost story. Its characters receive separate fragments of a buried history, and physical repair finally becomes excavation. Reading the pair together reveals two ways a house can function as an archive.'
+      'Both stories came out in *The New England Magazine* within seven months of each other, under the name that Gilman used during her first marriage. In each of them an old house has been let for the summer, and in each a young mother has been shut up in it by people who say that they are acting for her good. *The Giant Wistaria* is a ghost story of a fairly traditional kind. *The Yellow Wall-Paper* begins with the narrator hoping that hers will be one too.',
+      'They are told in very different ways. *The Yellow Wall-Paper* is a secret journal, and we know only what the narrator tells us, though we often understand it better than she does. *The Giant Wistaria* is told from the outside, with a short scene in colonial times followed by a house-party about a hundred years later. The visitors joke about ghosts, compare their dreams and look down the well. What they find there and under the porch is not explained to them, and the reader, who has overheard the family on the night before they were to sail, can only guess at the rest.'
     ],
-    movementHeading: 'A hidden journal and a buried household history.',
-    movementDeck: 'One story follows consciousness from the inside; the other distributes clues across time, witnesses and objects.',
-    archiveHeading: 'Gilman, the paper and the magazine page.',
-    archiveDeck: 'The portrait, period wallpaper and illustrated New England Magazine page recover the people and printed surfaces surrounding both stories.',
-    closeReadingHeading: 'Writing, pattern and the well.',
-    closeReadingDeck: 'The paired phrases show the paper as a refuge and a trap, and a joking proverb leading to the discovery of a household’s history.',
-    sourcesHeading: 'The stories, the medical record and Gilman’s account.',
-    sourcesDeck: 'Periodical text, manuscript comparison and institutional histories keep direct evidence separate from anecdotes repeated after publication.',
+    movementHeading: 'What happens in the two stories',
+    movementDeck: 'Two of these sections deal with *The Yellow Wall-Paper* and the third with *The Giant Wistaria*.',
+    archiveHeading: 'Gilman, wallpaper and the magazine',
+    archiveDeck: 'A portrait of Gilman, a wallpaper of the 1890s and a page from *The New England Magazine*.',
+    closeReadingHeading: 'Three phrases from the stories',
+    closeReadingDeck: 'Two phrases from *The Yellow Wall-Paper*, one about each of its two kinds of paper, and a joke from *The Giant Wistaria*.',
+    sourcesHeading: 'The stories, the rest cure and Gilman’s own account',
+    sourcesDeck: 'Sources for the texts of the stories, the rest cure and the history of their publication.',
     movements: [
       {
         title: 'Prescription, room and secret page',
         body: [
-          'The narrator of The Yellow Wall-Paper introduces the rented estate, John’s combined authority as husband and physician, and her own need to write without being discovered. She prefers another room, but John selects the former nursery. The bars, rings and damaged surfaces can be explained as features of children’s use, yet confinement teaches her to read them differently.',
-          'Journal breaks coincide with possible discovery. The form makes pressure visible: the narrator must stop when John or Jennie approaches, so readers receive the evidence that domestic supervision allows her to preserve.'
+          'The narrator describes the house, her husband’s opinion of her health and the treatment that he has ordered. She is not to work or write until she is well. She would like a pretty room downstairs, and John chooses the old nursery at the top of the house, which has barred windows, rings in the walls and a paper that she detests. She supposes that the bars were put there for little children.',
+          'She writes when she is alone, and stops when John or his sister Jennie is coming. She asks for the paper to be changed, for a visit to her cousins, and at last to be taken away, and John refuses her each time with great affection.'
         ]
       },
       {
         title: 'Pattern, figure and identification',
         body: [
-          'The wallpaper first appears as offensive colour and failed design. Prolonged attention gives it depth: a dim shape becomes a woman, the outer pattern becomes bars, and changing light alters what can be seen. Smell and touch join sight as the paper seems to follow the narrator beyond the room.',
-          'By the final day she is no longer simply observing the woman behind the pattern. Tearing the paper becomes collaboration and identification. When she says she has ‘got out’, she is resisting and she is breaking down, and the ending does not separate the two.'
+          'At first she dislikes the paper for its colour and for the badness of its design. She begins to follow the pattern for something to do. A second pattern appears behind the first, and becomes a woman; at night the front pattern turns to bars. The paper has a smell, which goes with her about the house and even out of doors.',
+          'On the last night she helps the woman to pull down the paper, and the next day she locks the door in order to finish it. By the time John gets in she speaks as though she were the woman herself. She tells him that she has got out, and it is true in the only sense that she now cares about. The room has been cleared, the door has been opened, and she is creeping round the wall and does not want to leave it.'
         ]
       },
       {
         title: 'Prelude, house party and excavation',
         body: [
-          'The Giant Wistaria opens with an unmarried young mother imprisoned by her family, denied her child and threatened with a forced marriage. The story then leaps to a modern group renting the decayed house for summer amusement. Their jokes about haunting do not prepare them for evidence that belongs to a specific woman and child.',
-          'Dreams and discoveries are distributed: a hurried figure, a red cross, a chain, the well and the cellar do not yield one complete supernatural explanation. Workmen expose the infant’s remains and a woman’s bones held among the vine’s roots. The conclusion recovers material truth while leaving parts of the sequence untold.'
+          'In the prelude a young woman begs her mother to give her back her baby. Her father has decided that the child is to be left behind in the town, and that she must marry a cousin whom she dislikes before they sail for England. Otherwise she will never leave her room. About a century later George and Jenny rent the house for the summer with two other couples, and Jenny is sure that it must be haunted.',
+          'Jenny hears a chain rattling in the night. Jack dreams of a frightened woman with a red cross at her neck, and George sees her by the well in the cellar. They draw up the bucket for a joke and find the body of a very young baby. At the same moment the workmen who are mending the porch uncover the bones of a woman, still wearing the cross, in the roots of the vine. We are not told how either of them died.'
         ]
       }
     ],
@@ -774,35 +774,35 @@ module.exports = {
         phrase: 'dead paper and a great relief',
         title: 'Two kinds of reading',
         body: [
-          'The narrator can confide in writing because the page cannot diagnose, contradict or report her. “Dead” paper temporarily protects a living account. The room contains another paper that appears increasingly animate, until the narrator spends more energy deciphering the wall than recording herself.',
-          'As John’s watching and her exhaustion shorten the journal entries, the story she reads in the wallpaper grows, until it has taken over the journal.'
+          'The narrator calls her journal ‘dead paper’ because it will not repeat what she says. She can tell it that she disagrees with her husband, and that he may be one of the reasons why she does not get well. She puts this second opinion in a bracket and prefaces it with ‘perhaps’.',
+          'There is another paper in the room, and it is far from dead. It has eyes, it creeps and laughs, and it smells. After a few weeks she finds that writing in the journal costs her more effort than it is worth, while she can watch the wall for hours.'
         ]
       },
       {
         phrase: 'The faint figure behind',
         title: 'Front pattern and sub-pattern',
         body: [
-          'Gilman borrows the language of wallpaper design to describe who controls the narrator. The conspicuous front pattern seems incoherent yet functions as bars; the faint shape behind carries an experience John cannot recognise because his explanation has already classified it as unreal.',
-          'The figure changes from one woman to many, and the narrator begins seeing creeping women outside. The room has not created a single neat allegory. It has concentrated attention until a private condition appears connected to a wider social pattern.'
+          'She knows something of design, and writes about breadths, a frieze and a sub-pattern. This precision makes it harder to dismiss what she sees. The front pattern is meaningless and will not keep still. The figure behind it ‘seemed to shake the pattern, just as if she wanted to get out’.',
+          'There is sometimes one woman and sometimes ‘a great many’, and before long the narrator is watching them creep about the garden. Many readers have taken this to mean that other wives are in the same position as she is. She does not say so herself, and by this time she is more concerned to prevent John and Jennie from finding out.'
         ]
       },
       {
         phrase: 'Truth lies hid in a well',
         title: 'The opening joke',
         body: [
-          'In The Giant Wistaria, George’s proverb begins as playful Gothic talk. “Truth” is grammatically female before the household discovers the child in the well and the woman in the roots. The sentence thus predicts evidence the speaker does not yet take seriously.',
-          'The vine at the end is a handsome ornament with a “strangling” grip. Gilman makes inherited beauty depend on a concealed domestic history, then uses repair work (opening, clearing and dismantling) to bring that history back into view.'
+          '‘Truth lies hid in a well, and we must get her out,’ says George, taking hold of the chain. It is an old proverb, and the pronoun is only the customary one for Truth, who was usually shown as a woman. They have all been making jokes about the ghost. A minute later the bucket comes up, and nobody makes any more.',
+          'The wistaria was a present from the father to the mother, and in the first line of the story the mother scolds her daughter for having broken one of its shoots. When we see it again it has grown over the whole front of the house and pulled the pillars out of their places. Jenny thinks it worth the rent by itself. Its roots are holding the bones of the girl who damaged it.'
         ]
       }
     ],
-    contextHeading: 'The magazine, medical history and the text.',
-    contextDeck: 'The paired edition can separate surviving evidence from anecdotes that have hardened into certainty.',
+    contextHeading: 'The magazine, the rest cure and the text',
+    contextDeck: 'What is known about the writing of the stories, and what has only been repeated.',
     contexts: [
       {
         label: 'Publication',
         title: 'Seven months in The New England Magazine',
         body: [
-          'The Giant Wistaria appeared in June 1891; The Yellow Wall-Paper followed in January 1892. Both used forms of Gilman’s married name. In the magazine the stories sat among essays, fiction, illustrations and local history.',
+          '*The Giant Wistaria* appeared in June 1891 and *The Yellow Wall-Paper* in January 1892, both under forms of Gilman’s married name. She had written a ghost story some years earlier, and told a friend in 1890 that it had been given a prelude and was now called *The Giant Wistaria*. The magazine, whose editor was her uncle Edward Everett Hale, paid her fourteen dollars for it.',
           'The magazine pages are the first printed texts of both stories, and they settle the dates, bylines and spelling.'
         ]
       },
@@ -810,16 +810,16 @@ module.exports = {
         label: 'Medicine and memory',
         title: 'Gilman’s 1913 account',
         body: [
-          'Gilman connected The Yellow Wall-Paper with her experience of S. Weir Mitchell’s rest cure. In a 1913 essay she recalled instructions to restrict intellectual work and avoid pen, brush or pencil, and described abandoning that regimen after her condition worsened. She also insisted that the fiction contained embellishment and that she had not experienced its hallucinations.',
-          'Her claim that Mitchell later changed his treatment after reading the story was something she said she had been told. The essay, written twenty years on, is good evidence of what she meant the story to do, and weaker evidence for that anecdote.'
+          'In 1887 Gilman was treated for depression by S. Weir Mitchell of Philadelphia, whose rest cure was famous. In an essay of 1913 she recalled that he had sent her home with instructions to live as domestic a life as possible, to have two hours’ intellectual life a day, and never to touch pen, brush or pencil again. She obeyed him for about three months and came, she says, very near to losing her reason. She adds that she never had hallucinations, and that the story has its ‘embellishments and additions’.',
+          'She says in the same essay that she sent Mitchell a copy, and that she heard many years later that he had altered his treatment because of it. This is often repeated as a fact. It rests on her word alone, and she was reporting what somebody else had told her.'
         ]
       },
       {
         label: 'Textual history',
         title: 'The Wall-Paper and the Wistaria',
         body: [
-          'The magazine heading of January 1892 prints The Yellow Wall-Paper with a hyphen; later editions often print Wallpaper. Gilman’s surviving manuscript and the magazine text differ in places, and the edition notes where.',
-          'The Giant Wistaria is set in two periods: a colonial prelude in which a young mother is hidden away in disgrace, and a present-day summer in which visitors to the same house find what was left of her.'
+          'The magazine printed the title as *The Yellow Wall-Paper*, with a hyphen. Later editions often leave it out, and the magazine itself was not consistent about the word inside the story. Gilman’s manuscript also survives and differs from the printed text in places, and the edition notes where.',
+          'The prelude of *The Giant Wistaria* is in the English of the seventeenth or eighteenth century, or an imitation of it, with ‘thou’ and ‘thee’, and the rest is in the slang of 1890. There is a mistake in it that a gardener would notice, since the plant was not brought to Europe or America until the nineteenth century.'
         ]
       }
     ],
@@ -827,7 +827,7 @@ module.exports = {
       { date: 'Summer 1890', title: 'The Wall-Paper written', body: 'The National Library of Medicine dates composition to a Pasadena heat wave after Gilman’s separation.' },
       { date: 'June 1891', title: 'The Giant Wistaria', body: 'The New England Magazine prints the story under the name Charlotte P. Stetson.' },
       { date: 'January 1892', title: 'The Yellow Wall-Paper', body: 'The same magazine publishes the illustrated periodical text.' },
-      { date: 'October 1913', title: 'Gilman looks back', body: 'The Forerunner prints “Why I Wrote The Yellow Wallpaper,” her retrospective account of purpose and treatment.' }
+      { date: 'October 1913', title: 'Gilman looks back', body: 'Her essay ‘Why I Wrote The Yellow Wallpaper’ is printed in her own magazine, *The Forerunner*.' }
     ],
     gallery: [
       {
@@ -847,7 +847,7 @@ module.exports = {
       {
         src: '/assets/book-context/giant-wistaria-new-england-magazine-1891.jpg', width: 1000, height: 974,
         alt: 'Illustrated page from the 1891 New England Magazine publication of The Giant Wistaria',
-        caption: 'An illustrated page from The Giant Wistaria in The New England Magazine, preserving the story’s first periodical setting.',
+        caption: 'An illustrated page from *The Giant Wistaria* in *The New England Magazine* for June 1891.',
         credit: 'The New England Magazine, June 1891; Internet Archive Book Images via Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:The_New_England_magazine_(1891)_(14763778805).jpg', license: 'No known copyright restrictions'
       }

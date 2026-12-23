@@ -14,7 +14,7 @@
   "difficulty": 4,
   "lengthNote": "A prologue and twenty-four short chapters; the governess who writes most of it is never named",
   "openingLine": "The story had held us, round the fire, sufficiently breathless, but except the obvious remark that it was gruesome, as, on Christmas Eve in an old house, a strange tale should essentially be, I remember no comment uttered till somebody happened to say that it was the only case he had met in which such a visitation had fallen on a child.",
-  "summary": "A young woman takes charge of two orphaned children in a country house on the condition that she never trouble their guardian about anything. She begins to see a man on a tower and a woman by a lake, learns from the housekeeper that both are dead, and concludes that they have come back for the children. Whether that conclusion is a rescue or the thing the children need rescuing from is a question James never answers in twenty-four chapters.",
+  "summary": "A young woman takes charge of two orphaned children in a country house, on the condition that she never troubles their guardian about anything. She begins to see a man and a woman about the place, learns from the housekeeper that both are dead, and concludes that they have come back for the children. She sets out to save them. By the end the little girl has been sent away in terror of her and the boy is dead, and James never says whether the ghosts were there.",
   "referenceStyle": "chapter, with the frame narrative given as Prologue",
   "sourceText": {
     "label": "Standard Ebooks text of The Turn of the Screw",
@@ -70,7 +70,7 @@
       "id": "naming",
       "label": "Chapters V–VIII",
       "title": "Mrs Grose names Quint and Miss Jessel",
-      "summary": "From the governess’s description, Mrs Grose identifies Peter Quint, a former valet who is dead, and then Miss Jessel, the previous governess, also dead. What Mrs Grose actually says about the pair is much less than what the governess takes from it, and the difference between the two is the engine of the rest of the book.",
+      "summary": "From the governess’s description, Mrs Grose identifies Peter Quint, a former valet who is dead, and then Miss Jessel, the previous governess, also dead. What Mrs Grose actually says about the pair is much less than what the governess takes from it, and everything that she does afterwards depends on it.",
       "scenes": [
         {
           "ref": "Chapter V",
@@ -94,7 +94,7 @@
       "id": "watching",
       "label": "Chapters IX–XIV",
       "title": "Night watches, and the children’s explanations",
-      "summary": "The governess keeps watch by night and finds Quint on the staircase, Miss Jessel on the stair below, Flora at the window and Miles on the lawn looking up. Every incident is explained away charmingly by one child or the other, and she begins to read the charm itself as the proof.",
+      "summary": "The governess keeps watch by night and finds Quint on the staircase, Miss Jessel on the stair below, Flora at the window and Miles on the lawn looking up. Every incident is explained away charmingly by one child or the other, and she begins to think that their charm is part of the deception.",
       "scenes": [
         {
           "ref": "Chapter IX",
@@ -126,7 +126,7 @@
       "id": "crisis",
       "label": "Chapters XV–XXI",
       "title": "A letter, a lake, and Flora sent away",
-      "summary": "The governess writes to the guardian at last, finds Miss Jessel at her own schoolroom desk, and takes Mrs Grose to the lake to force Flora into an admission. Flora sees nothing, turns on her, and is taken to London the next morning; the letter never left the house.",
+      "summary": "The governess writes to the guardian at last, finds Miss Jessel at her own schoolroom desk, and takes Mrs Grose to the lake to force Flora into an admission. Flora says that she sees nothing, turns on her, and is taken to London the next morning. The letter has been stolen before it could be posted.",
       "scenes": [
         {
           "ref": "Chapter XV",
@@ -166,7 +166,7 @@
       "scenes": [
         {
           "ref": "Chapter XXII",
-          "summary": "The house’s servants stare, and dinner is served downstairs like a trial."
+          "summary": "The servants stare, and she and Miles sit down to dinner alone together."
         },
         {
           "ref": "Chapter XXIII",
@@ -184,8 +184,8 @@
       "id": "governess",
       "name": "The governess",
       "role": "Twenty years old, a country parson’s youngest daughter, in her first post",
-      "summary": "She writes the account, so every fact in it has already passed through her. She is brave, observant and entirely alone with a responsibility she has promised not to share, and the novella gives the reader no instrument for telling her courage apart from her certainty.",
-      "clue": "She takes a post on condition that she never write to her employer, and then never does, even when she has a reason that would justify it.",
+      "summary": "The youngest daughter of a country parson, twenty years old and in her first post. She writes the account, so that we know only what she tells us. She is brave and observant, she is fond of the children, and she has promised not to ask for help from the only person who has authority over her. She becomes more and more certain of what she believes, and never finds anybody who can confirm it.",
+      "clue": "She accepts a post on condition that she never writes to her employer. When she does at last write to him, the letter is stolen before it can be sent.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -238,7 +238,7 @@
       "id": "mrs-grose",
       "name": "Mrs Grose",
       "role": "The housekeeper at Bly",
-      "summary": "She cannot read, which means every written thing at Bly passes through the governess, and she knows the household’s history but volunteers almost none of it. Her agreement is usually a repetition of what she has just been told, and the governess treats each repetition as independent evidence.",
+      "summary": "She has kept the house for years and knew both Quint and Miss Jessel, and she does not tell the governess what she knows until she is asked. She cannot read, so that letters have to be read to her. She is kind and easily frightened, and she looks up to the governess, who takes her agreement as proof. At the lake she does not see Miss Jessel.",
       "clue": "She keeps the keys and the past of the house, and has to ask somebody else to read her letters.",
       "firstAppearance": "Chapter I",
       "relationships": [
@@ -273,7 +273,7 @@
       "id": "miles",
       "name": "Miles",
       "role": "Ten years old, sent down from school",
-      "summary": "Expelled for something the school will not put in writing and he will not put into words, he is courteous, oddly adult and perfectly capable of managing the woman in charge of him. The single thing he finally admits, that he said things to boys he liked, is small enough to be anything at all.",
+      "summary": "Expelled for something the school will not put in writing and he will not put into words, he is courteous, oddly adult and perfectly capable of managing the woman in charge of him. The single thing he finally admits, that he said things to boys he liked, could mean almost anything.",
       "clue": "A boy of ten who cannot go back to school, plays the piano to cover his sister’s escape, and dies at the moment he gives up a name.",
       "firstAppearance": "Chapter III",
       "relationships": [
@@ -306,7 +306,7 @@
       "id": "flora",
       "name": "Flora",
       "role": "Eight years old, Miles’s sister",
-      "summary": "For half the book she is all charm, and for one page she is something else, refusing to look where she is told to look and turning a face on the governess that the narrative calls hard. She is removed to London and never gets to give her account.",
+      "summary": "For most of the book she is a charming little girl. At the lake the governess tells her that Miss Jessel is there, and she says that she sees nobody and that the governess is cruel. The governess thinks that her face has turned hard and almost ugly. She is removed to London and never gets to give her account.",
       "clue": "She shows a new governess round a house like a small chatelaine, and later begs to be taken away from her.",
       "firstAppearance": "Chapter I",
       "relationships": [
@@ -338,7 +338,7 @@
       "id": "peter-quint",
       "name": "Peter Quint",
       "role": "The master’s former valet, dead before the story begins",
-      "summary": "Described before he is named, in a passage of clothes and hair and a habit of going bareheaded, and identified by a housekeeper who has heard the description but not seen the man. He died on the ice coming back from a public house, and everything else said about him at Bly is inference.",
+      "summary": "The governess describes a man with red hair, no hat and somebody else’s clothes, and Mrs Grose says at once who it must be. He died on the ice coming back from a public house, and everything else said about him at Bly is inference.",
       "clue": "He wore his master’s waistcoats without permission and was found dead on a road one winter morning.",
       "firstAppearance": "Chapter III",
       "relationships": [
@@ -365,8 +365,8 @@
       "id": "miss-jessel",
       "name": "Miss Jessel",
       "role": "The previous governess, dead before the story begins",
-      "summary": "She left Bly and died, and the reason is given only in hints that the present governess completes for herself. Seen in black across the lake and at the schoolroom desk, she is the position the narrator currently occupies, which is a large part of why she is so frightening.",
-      "clue": "She sat at this desk before, left in the middle of a summer, and is seen again on the other side of the water.",
+      "summary": "She left Bly at the end of a year, to go home for a holiday, and she never came back. Mrs Grose hints at a love affair with Quint, and says that she does not know how Miss Jessel died. The governess sees her in black on the other side of the lake, and later sitting at the desk in the schoolroom, where she herself has a right to sit.",
+      "clue": "She used to teach at the desk in the schoolroom. She went home for a holiday and did not come back, and she is seen again on the far side of the water.",
       "firstAppearance": "Chapter VI",
       "relationships": [
         {
@@ -392,7 +392,7 @@
       "id": "the-master",
       "name": "The master",
       "role": "The children’s uncle, in Harley Street",
-      "summary": "Handsome, busy and entirely offstage after the prologue, he creates the conditions of the story by declining any part in it. His prohibition removes the one person who could confirm or dismiss anything the governess believes, and she keeps to it long after keeping to it has stopped making sense.",
+      "summary": "He is a bachelor, handsome and rich, and he charms the governess in two interviews. He is the children’s uncle, and does not want to be bothered with them. His one condition removes the only person who might have told her whether she was right. She thinks about him a good deal.",
       "clue": "He is handsome, lives in London, and requires only that nobody ever tell him anything.",
       "firstAppearance": "Prologue",
       "relationships": [
@@ -415,8 +415,8 @@
       "id": "douglas",
       "name": "Douglas",
       "role": "The reader of the manuscript, in the frame",
-      "summary": "He knew the governess when he was an undergraduate and she was his sister’s governess, kept her manuscript in a locked drawer for years, and admits she was in love with her employer before he begins. He dies soon afterwards and sends the papers to the narrator, so the text arrives with its witness already gone.",
-      "clue": "He has kept a dead woman’s story to himself for forty years, and has to send to town for it before he can tell it.",
+      "summary": "When he was a student she was governess to his sister, and he liked her very much. She sent him the manuscript before she died, and he has kept it locked up ever since. Before he begins to read he agrees that she had been in love, and will not say with whom. Before his own death he gives the papers to the narrator.",
+      "clue": "The woman who wrote the story has been dead for twenty years, and he has never told it to anyone. He has to send to London for the manuscript before he can begin.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -434,38 +434,38 @@
     {
       "id": "evidence",
       "name": "Evidence and the single witness",
-      "summary": "Nobody else in the story ever sees an apparition. The governess’s proof is that Mrs Grose recognises a description, and Mrs Grose is being asked to recognise it after being told what to expect. James keeps the reader in exactly the position of a juror with one witness and no corroboration, and then stops.",
-      "development": "Corroboration in Chapter V feels total; by Chapter XX, when Flora looks at an empty stretch of water, the same procedure produces nothing at all."
+      "summary": "Nobody else in the story ever says that they have seen an apparition. The governess’s best evidence is in Chapter V, where she describes the man at the window and Mrs Grose recognises him as Quint, whom the governess has never heard of. It is hard to explain that away, and many have tried. On the other side there is the scene at the lake, where Mrs Grose and Flora are standing beside her and see nothing.",
+      "development": "Mrs Grose recognises the description in Chapter V. In Chapter XX she looks where the governess is pointing and says that there is nobody there."
     },
     {
       "id": "innocence",
       "name": "Innocence",
-      "summary": "The children’s beauty is described in religious terms and then read as a disguise, and the reading comes first: the governess decides what she is looking for and then finds the children charming in a way that confirms it. Whatever is wrong at Bly, the adults’ certainty about it is doing measurable harm by the last chapter.",
+      "summary": "The governess is delighted by the children when she meets them, and calls Miles ‘incredibly beautiful’. When she has made up her mind that they are secretly meeting the dead, she decides that such perfect behaviour must be a pretence. After that nothing they do can count in their favour. Whether or not there is anything wrong with them, they are both ill or dead by the end.",
       "development": "A passion of tenderness in Chapter III, a theory of possession in Chapter XII, and a boy held to his confession until his heart stops in Chapter XXIV."
     },
     {
       "id": "silence",
       "name": "Silence",
-      "summary": "Nothing in this book is ever specified. The school will not state Miles’s offence, Mrs Grose will not describe what Quint did, and the governess repeatedly decides that naming a thing would be worse than leaving it. James makes the reader supply the content, which is why no two readers frighten themselves in quite the same way.",
-      "development": "A letter that gives no reason, a housekeeper who says only that Quint was too free, and a confession that amounts to saying things to boys who liked him."
+      "summary": "We are never told exactly what anyone has done. The school does not say why it has expelled Miles, Mrs Grose does not say what Quint did, and the governess thinks it would be wrong to ask the children outright. James said that he had left the evil vague on purpose, so that each reader would imagine the worst that he could.",
+      "development": "The headmaster’s letter gives no reason; Mrs Grose says only that Quint was ‘much too free’; and Miles, at the end, says that he ‘said things’ to people he liked."
     },
     {
       "id": "service",
       "name": "Class and service",
-      "summary": "Everyone at Bly is somebody’s employee, and the horror is organised by rank: a valet who wore his master’s waistcoats, a governess who is neither family nor servant, a housekeeper who cannot read, and a master who has purchased the right not to be told. Quint’s real offence, as Bly describes it, is a matter of position before it is anything else.",
+      "summary": "Everyone who lives at Bly, apart from the children, is paid to be there. The governess is neither a servant nor one of the family, and has to manage people who know the house better than she does. Mrs Grose is shocked that Quint, who was only a valet, should have been so familiar with a lady and with a gentleman’s son. The master is rich enough to pay other people to look after his responsibilities and not to tell him about them.",
       "development": "The prohibition in the Prologue, the too-free valet in Chapter VI, and the schoolroom desk that two women occupy in turn."
     },
     {
       "id": "possession",
       "name": "Possession, influence and rescue",
-      "summary": "The governess understands herself as standing between the children and the dead, a screen, a shield, the one person who will act. That self-description is heroic and also exactly what a frightening adult would say, and the story ends with the rescue and the fatality being the same gesture.",
-      "development": "The screen in Chapter VI, the demons in Chapter XII, and the embrace in Chapter XXIV, which is meant to save and is the thing that kills."
+      "summary": "The governess thinks of herself as a screen between the children and the dead. It is a brave idea, and it also means that she will watch them all the time and trust nobody else. In the last scene she holds Miles in her arms so that Quint shall not have him, and he dies there.",
+      "development": "In Chapter VI she decides to be a screen; in Chapter XII she tells Mrs Grose that the children belong to the dead; and in Chapter XXIV she holds Miles until his heart stops."
     },
     {
       "id": "frame",
       "name": "The frame narrative",
-      "summary": "Three narrators and a forty-year delay stand between the reader and Bly. The manuscript is in a locked drawer, its keeper is in love with its author, and by the time it is copied out both of them are dead, so the text arrives with every route back to a fact closed off.",
-      "development": "Douglas promises a second turn of the screw in the Prologue and then dies; the novella never returns to the fire, and no outer narrator comments at the end."
+      "summary": "We hear the story at third hand. The governess wrote it years after it happened; she gave it to Douglas, who was fond of her; and Douglas gave it to the narrator, who has copied it out. By that time she and Douglas are both dead, and nobody can be asked about it.",
+      "development": "In the Prologue Douglas reads the manuscript aloud over several evenings. At the end we do not go back to the people round the fire, and nobody says what they thought of it."
     }
   ],
   "techniques": [
@@ -473,37 +473,37 @@
       "id": "frame-narrative",
       "name": "Frame narrative",
       "definition": "A story told inside another story, by a narrator with his own interests.",
-      "inThisBook": "The Christmas-Eve frame gives the story a title, a delay, a champion for the governess and no way of checking her: it closes without returning to the fireside."
+      "inThisBook": "The story is told at Christmas by Douglas, who thinks the governess the most agreeable woman he ever knew. He vouches for her character, and he cannot vouch for her story. James does not return to him at the end."
     },
     {
       "id": "withheld-specifics",
       "name": "Withheld specifics",
       "definition": "Withholding the act, the word or the offence that the plot turns on.",
-      "inThisBook": "Miles’s expulsion, Quint’s freedom and Miss Jessel’s disgrace are all left as gaps, and readers fill them with material James never supplied."
+      "inThisBook": "Miles’s expulsion, Quint’s freedom and Miss Jessel’s disgrace are all left as gaps, and readers have supplied a great many explanations of their own."
     },
     {
       "id": "suspended-syntax",
       "name": "Suspended syntax",
       "definition": "Sentences that qualify themselves clause by clause before reaching the verb that matters.",
-      "inThisBook": "The governess’s prose delays its own conclusions with dashes and parentheses, so that the reader experiences her habit of thought as much as her account of events."
+      "inThisBook": "The governess’s prose delays its own conclusions with dashes and parentheses, and she often corrects or qualifies what she has just said. Sometimes a reader has to go back to find out whether a thing happened or was only thought of."
     },
     {
       "id": "reported-sighting",
       "name": "The reported sighting",
       "definition": "An apparition given only as one person’s report, never as an event the narrative confirms.",
-      "inThisBook": "James never writes that Quint is there; he writes that she saw him, and the difference is the whole argument between a century of readings."
+      "inThisBook": "The governess writes that she saw Quint, and nobody else in the story says so. A reader who trusts her will believe in the ghosts, and one who does not will not."
     },
     {
       "id": "leading-questions",
       "name": "Leading questions",
       "definition": "Producing testimony by supplying the answer inside the question.",
-      "inThisBook": "Mrs Grose is asked whether the man had no hat, and Flora is asked where Miss Jessel is; one witness agrees and one does not, by the same method."
+      "inThisBook": "The governess often tells people what she thinks they know, and waits for them to agree. Mrs Grose usually does. Flora is asked, without any warning, ‘Where, my pet, is Miss Jessel?’, and Miles is questioned until he says a name."
     },
     {
       "id": "doubling",
       "name": "Doubling",
       "definition": "Pairing characters so that one occupies another’s position.",
-      "inThisBook": "Two governesses at one desk, two children, two dead servants, and a title that promises a second turn of a screw already turned once."
+      "inThisBook": "There are two governesses, two children and two ghosts. The governess more than once finds herself in the place where a ghost has been: she looks in through the window as Quint did, and she sinks down on the stair where Miss Jessel had been sitting."
     }
   ],
   "quotations": [
@@ -513,7 +513,7 @@
       "reference": "Prologue",
       "stage": "prologue",
       "context": "The opening sentence, in the voice of the outermost narrator.",
-      "analysis": "The sentence is sixty-two words long and arrives at its subject, a child, only at the very end, which is how the whole book proceeds. And the first thing we are told about the story we are about to read is that it is not the one being told.",
+      "analysis": "The sentence is sixty-two words long, and we do not learn until the last of them that the story just told was about a child. That story is never told to us. It is a ghost story told at Christmas in an old house, and the narrator remarks that such stories ought to be gruesome, so that we know what kind of company we are in. Nobody has much to say about it. They are waiting for a better one, and Douglas has one that he has never told to anybody.",
       "themes": [
         "frame"
       ],
@@ -537,7 +537,7 @@
       "reference": "Prologue",
       "stage": "prologue",
       "context": "Offering his story in answer to one about a single haunted child.",
-      "analysis": "The title is produced as a piece of after-dinner arithmetic: horror treated as a quantity that can be doubled. It also sets the terms on which everything that follows will be judged, because a story introduced as an intensification has to deliver one.",
+      "analysis": "If one child makes a ghost story more horrible, two will make it more horrible still. Douglas is boasting a little. A thumbscrew was an instrument of torture that could be tightened by degrees, and this may be what he is thinking of, or it may be only an ordinary screw. The guests are delighted. One of them answers that two children give two turns, and nobody seems to feel that there is anything wrong in enjoying it.",
       "themes": [
         "frame"
       ],
@@ -562,7 +562,7 @@
       "reference": "Prologue",
       "stage": "prologue",
       "context": "Asked whether the story will say what the governess felt for her employer.",
-      "analysis": "He is answering a question about the governess’s feelings, and he makes the manuscript the one that will not tell. James establishes in the frame that the document is capable of keeping things back, and readers are warned before the first chapter that omission here is deliberate.",
+      "analysis": "Mrs Griffin has asked with whom the governess was in love, and the narrator tells her that the story will tell. ‘The story won’t tell,’ says Douglas, ‘not in any literal, vulgar way.’ He is speaking of one small point, and he is protecting a woman whom he admired. Readers have taken it as a warning about a good deal else that the story does not tell. It is certainly true that the governess never says outright that she was in love with her employer.",
       "themes": [
         "silence",
         "frame"
@@ -586,7 +586,7 @@
       "reference": "Prologue",
       "stage": "prologue",
       "context": "Describing the one condition attached to the post, which several other applicants had refused.",
-      "analysis": "Every verb in the list is one the governess is forbidden to perform, and the accumulation makes the prohibition sound like a courtesy. The plot that follows is simply this sentence being kept: there is no adult she is permitted to consult, and she never breaks it.",
+      "analysis": "The condition is given as a list. She must not appeal, complain or write; she must meet all questions, receive the money, take everything over and leave him alone. Nothing is said about the children. ‘But never, never’ is how the uncle must have put it, half laughing, and she finds it charming, since he holds her hand and thanks her for the sacrifice. Later, when anyone else would have sent for him, she keeps her promise until it is too late.",
       "themes": [
         "service",
         "evidence"
@@ -608,7 +608,7 @@
       "reference": "Chapter III",
       "stage": "arrival",
       "context": "Meeting Miles at the inn, the day after the school’s letter arrives.",
-      "analysis": "She decides the charge against him is impossible on the evidence of his face, and says so before she has asked him a single question. Notice ‘swept away’: from the start her judgement of Miles is described as something that happens to her.",
+      "analysis": "Miles has been expelled, and she has been wondering what he can have done. She sees him, and is sure that he can have done nothing. A few lines later she tells Mrs Grose that the charge is grotesque: ‘look at him!’ ‘Swept away’ makes it clear that this is a feeling and not a conclusion. She will afterwards be just as certain of the opposite, and that will be a feeling too.",
       "themes": [
         "innocence",
         "evidence"
@@ -631,7 +631,7 @@
       "reference": "Chapter III",
       "stage": "arrival",
       "context": "Her habitual daydream during the free hour she takes in the grounds before dark.",
-      "analysis": "This is the wish that the first apparition answers, and James puts it on the page a paragraph before Quint appears. The man she wants is the employer she has promised not to write to, so the figure on the tower arrives in a space her own longing has already prepared.",
+      "analysis": "She has been imagining this as she walks in the grounds after the children have gone to bed. She does not say who the ‘someone’ is, though a few lines later she mentions ‘his handsome face’, and it is not hard to guess. Almost at once she looks up and sees a man on the tower. Those who think that she imagines the ghosts have made a great deal of the passage. It is only fair to add that the man she sees is not at all like the one she was hoping for.",
       "themes": [
         "evidence",
         "possession"
@@ -655,7 +655,7 @@
       "reference": "Chapter III",
       "stage": "arrival",
       "context": "The instant she catches sight of a man at the top of the tower.",
-      "analysis": "The phrasing is doing two incompatible jobs: an imagination turning real is either a ghost or a symptom, and the sentence commits to neither. Almost every sighting in the book is worded with the same care.",
+      "analysis": "She has been imagining that a man might appear, and a man appears. Her first idea is that her fancy has come true, and she is about to be pleased, when she sees that it is not the man she had in mind. The sentence could be used by either side in the argument about the ghosts. ‘My imagination had turned real’ may mean that there was somebody there, or that she could no longer tell the difference.",
       "themes": [
         "evidence"
       ],
@@ -679,7 +679,7 @@
       "reference": "Chapter III",
       "stage": "arrival",
       "context": "Insisting on the clarity of the first sighting.",
-      "analysis": "She guarantees the apparition by comparing it with her own handwriting, which is the only thing the reader actually has. The comparison is meant as proof and works as a warning: everything we can see is the writing.",
+      "analysis": "She means that she saw him as clearly as she can see her own handwriting. It is the nearest and plainest thing that she can think of, for she is writing at the time. We are looking at the same words in print, and it reminds us that this is all we have. There are many places in which she says how distinctly she saw something, and she seems to expect that she will not be believed.",
       "themes": [
         "evidence",
         "frame"
@@ -704,7 +704,7 @@
       "reference": "Chapter VI",
       "stage": "naming",
       "context": "Explaining why the valet was so often with the boy.",
-      "analysis": "Five words, and they are the entire documented case against Peter Quint. ‘Free’ is a word about rank as much as conduct, and the governess converts it into something much larger over the following chapters without ever being given more.",
+      "analysis": "‘Free’ means familiar, or taking liberties, and it was a word used of servants who did not know their place. ‘Too free with my boy?’ asks the governess. ‘Too free with everyone!’ says Mrs Grose. She will not explain further, and she blames herself for not having spoken to the master about it when Quint was alive. The governess has felt ‘a sudden sickness of disgust’, and she fills in the rest for herself.",
       "themes": [
         "silence",
         "service"
@@ -729,7 +729,7 @@
       "reference": "Chapter VI",
       "stage": "naming",
       "context": "Concluding what Quint wanted when he looked in at the window.",
-      "analysis": "She calls this a portentous clearness, and for the first time she states a motive for an apparition, where before she stated facts about them. From here the sightings stop being events to be explained and become moves in a campaign she believes she has understood.",
+      "analysis": "Mrs Grose has reminded her that the man seemed to be looking for somebody else. The governess says that it was Miles. When she is asked how she knows she answers, ‘I know, I know, I know!’ Up to this point she has been trying to find out who the man was. Now she knows what he wants as well, and she has no evidence for it at all. ‘My exaltation grew’, she writes.",
       "themes": [
         "possession",
         "evidence"
@@ -754,7 +754,7 @@
       "reference": "Chapter VI",
       "stage": "naming",
       "context": "Working out what her role in the household now is.",
-      "analysis": "The image makes her heroism and her monopoly the same thing: standing in front of the children means standing between them and any other account of what is happening. The arithmetic in the second sentence is stated as a certainty and never once tested.",
+      "analysis": "She has found something to do, and it makes her almost happy. She will stand in front of the children, and whatever there is to be seen, she will see it and they will not. It is a generous idea. It takes for granted that the ghosts can be kept off in this way, and that the children have not seen them already. Before long she will come to believe that they have, and the screen will have been of no use.",
       "themes": [
         "possession",
         "evidence"
@@ -778,7 +778,7 @@
       "reference": "Chapter XII",
       "stage": "watching",
       "context": "Telling Mrs Grose what she has concluded about the children’s good behaviour.",
-      "analysis": "The children’s goodness has been reinterpreted as evidence against them, which means no conduct of theirs can now count in their favour. Possession is stated grammatically, in four possessive pronouns, and the sentence takes them away from Mrs Grose as well.",
+      "analysis": "She has been praising the children for being so good, and now she says that their goodness is ‘a policy and a fraud’. ‘Mine’, ‘ours’, ‘his’ and ‘hers’ divide them up between two pairs of adults, one living and one dead, as if they were property. Mrs Grose is included in ‘ours’ and has not been asked. She is horrified, and wants to know what the dead could want with them.",
       "themes": [
         "possession",
         "innocence"
@@ -803,7 +803,7 @@
       "reference": "Chapter XII",
       "stage": "watching",
       "context": "Answering Mrs Grose’s question about why the dead should return.",
-      "analysis": "With ‘demons’ her vocabulary leaves the household and enters theology, and ‘the others’ is the phrase she now uses for people she has named. Once the case is put in these terms, any intervention at all can be justified as rescue.",
+      "analysis": "Mrs Grose has asked a sensible question, and the governess has an answer ready. The dead taught the children evil while they were alive, and have come back to go on with it. ‘Demons’ is a word that a clergyman’s daughter might well use. She has no doubt that she is right. If it is demons that she is fighting, she may do things to save the children which would otherwise seem very hard on them.",
       "themes": [
         "possession",
         "innocence"
@@ -827,7 +827,7 @@
       "reference": "Chapter XV",
       "stage": "crisis",
       "context": "Finding a figure seated at her own desk in the schoolroom.",
-      "analysis": "She has just recorded the extraordinary chill of feeling that she was the intruder, and the outburst is what that feeling turns into. Both women have sat at this desk in charge of these children, which is why the insult lands so close to home.",
+      "analysis": "A moment ago the figure at the desk seemed to be saying that she had as much right to be there as the governess. For an instant the governess thought it was true, and that she was the intruder. She shouts in order to break the spell. ‘Terrible’ and ‘miserable’ are not quite the same kind of insult, and there is some pity in the second. Miss Jessel had been a governess too, and had been unhappy in this house.",
       "themes": [
         "service",
         "evidence"
@@ -853,7 +853,7 @@
       "reference": "Chapter XX",
       "stage": "crisis",
       "context": "At the lake, seizing Mrs Grose’s arm and pointing across the water at Flora’s back.",
-      "analysis": "This is the one moment when the apparition is put to a public test, in daylight, with two other people present. Neither of them sees anything, and the governess responds by insisting more loudly, which tells the reader what kind of proof she is now capable of accepting.",
+      "analysis": "This is the first time that she has pointed out one of the figures to anybody else. She is delighted, because she thinks that everyone will now have to believe her. ‘She was there, and I was justified’, she writes. Mrs Grose looks where she is pointing and sees nothing, and Flora does not even look round. The governess does not think that she may have been mistaken. She thinks that her friend’s eyes must be ‘sealed’.",
       "themes": [
         "evidence"
       ],
@@ -877,8 +877,8 @@
       "speaker": "Flora",
       "reference": "Chapter XX",
       "stage": "crisis",
-      "context": "Buried in Mrs Grose’s skirts, moments after being asked where Miss Jessel is.",
-      "analysis": "The child’s only sustained utterance in the book is a plea to be removed from her protector, and the pronoun at the end is unambiguous. Whatever else is at Bly, this is the sentence the reader has to place any reading of the governess against.",
+      "context": "At the lake, with her face hidden in Mrs Grose’s skirts, after the governess has told her that Miss Jessel is standing there.",
+      "analysis": "Flora has just said, ‘I see nobody. I see nothing. I never have. I think you’re cruel.’ The governess is sure that she is lying. A reader who does not believe in the ghosts will see a child of eight who has been frightened out of her wits by a grown-up person. One who does may think that she has been taught what to say. ‘From her’ can only mean the governess, who asks, ‘From me?’, and is told, ‘From you’.",
       "themes": [
         "innocence",
         "possession"
@@ -901,7 +901,7 @@
       "reference": "Chapter XXII",
       "stage": "alone",
       "context": "Steadying herself before dinner on the first day alone with Miles.",
-      "analysis": "She reaches for the title herself and applies it to her own endurance, as though virtue were a thing that could be tightened. The phrase admits that what she is about to do to a ten-year-old goes beyond ordinary duty.",
+      "analysis": "The title comes back, and this time it is applied to the governess. She tells herself that what she has to do is quite natural, only a little more difficult than what is usually asked of people. ‘For a fair front’ means in order to keep up appearances. She is about to sit down to dinner with a boy of ten whom she believes to be in the power of a demon, and nobody else is there to say whether she is behaving sensibly.",
       "themes": [
         "possession",
         "frame"
@@ -925,7 +925,7 @@
       "reference": "Chapter XXIV",
       "stage": "alone",
       "context": "The figure appears at the window just as Miles begins to answer her.",
-      "analysis": "The apparition arrives just as a confession is about to be completed, which is convenient for the reading that it is a projection and equally convenient for the reading that it is a rival. James supplies no third possibility and no narrator to adjudicate.",
+      "analysis": "Miles has begun to tell her what he said at school, and at that moment she sees Quint at the window. ‘Again’ refers to the first time she saw him there, in Chapter IV. She thinks that he has come to stop the boy from confessing. ‘The hideous author of our woe’ sounds like a phrase used of the Devil. She does not tell us that Miles sees anything. She holds him with his back to the glass.",
       "themes": [
         "evidence",
         "possession"
@@ -951,7 +951,7 @@
       "reference": "Chapter XXIV",
       "stage": "alone",
       "context": "His answer when asked whom he means by ‘he’.",
-      "analysis": "The line can be read two ways with no change of wording: the devil is either Quint at the window or the woman holding him. The governess takes it as her triumph and calls it ‘his supreme surrender of the name’, which is the language of an interrogation.",
+      "analysis": "Miles is asked whom he means by ‘he’, and gives this answer. It has been understood in two ways. He may be calling Quint a devil, because he can feel or guess that he is there. He may be answering ‘Peter Quint’, and calling the governess a devil because she has made him say it. She has no doubt. She writes of ‘his supreme surrender of the name and his tribute to my devotion’, and goes on to say that she was proud.",
       "themes": [
         "evidence",
         "innocence"
@@ -975,7 +975,7 @@
       "reference": "Chapter XXIV",
       "stage": "alone",
       "context": "The last sentence of the novella.",
-      "analysis": "Dispossessed is the governess’s word and it claims a success: the demon has been evicted. Placed between two commas in a sentence that ends with stopped, it also reads as the cause of death, and James lets both meanings stand without a syllable of comment from anyone outside her account.",
+      "analysis": "‘Dispossessed’ was the word used of a person from whom an evil spirit had been driven out. She believes that she has done it, and that the boy has died at the moment when he was set free. The word can also mean that something has been taken away from him. ‘Quiet day’ comes from the sentence before, in which Miles stares at the window and sees nothing else. There is no comment by Douglas or anyone else, and the book stops here.",
       "themes": [
         "possession",
         "innocence",
@@ -1011,7 +1011,7 @@
     {
       "year": 1895,
       "label": "Guy Domville fails at the St James’s Theatre",
-      "detail": "James was booed at his own curtain call and abandoned writing for the stage; the fiction of the following years is markedly more compressed and dramatic.",
+      "detail": "James was booed at his own curtain call and abandoned writing for the stage; he said that he would use in his fiction what he had learned about constructing scenes.",
       "kind": "author"
     },
     {
@@ -1053,7 +1053,7 @@
     {
       "year": 1961,
       "label": "Jack Clayton’s film The Innocents",
-      "detail": "Deborah Kerr plays the governess, and the screenplay deliberately leaves the ambiguity open.",
+      "detail": "Deborah Kerr plays the governess, and the film leaves it uncertain whether the ghosts are real.",
       "kind": "reception"
     }
   ],
@@ -1108,7 +1108,7 @@
       "essay": "Turning the Screw of Interpretation",
       "work": "Yale French Studies",
       "year": "1977",
-      "summary": "Felman argued that the story is built so that any reading of it, Wilson’s included, repeats the governess’s own effort to find a hidden meaning and pin it down. The critics’ quarrel is part of what the story does."
+      "summary": "Felman argued that the story is built so that any reading of it, Wilson’s included, repeats the governess’s own effort to find a hidden meaning and pin it down. She thought that the critics who quarrelled over it were behaving like the characters."
     }
   ]
 }

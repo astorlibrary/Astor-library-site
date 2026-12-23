@@ -1423,6 +1423,27 @@
   "status": "reviewed and corrected",
   "uncertain": []
  },
+ "the-prince": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",
+  "issues": [
+   "The summary said that Borgia ‘did everything right and lost anyway’; Machiavelli blames him for allowing the election of Julius II.",
+   "A note placed Chapter 18 ‘a few chapters’ after Chapter 8.",
+   "The page and close reading spoke of Machiavelli’s ‘exile’; he was dismissed, imprisoned and released, and lived on his farm near Florence."
+  ],
+  "pages": [
+   "data/books/the-prince.json",
+   "books/the-prince",
+   "study/the-prince",
+   "passage-room/the-prince-feared-or-loved"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1232"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "First intended for Giuliano de’ Medici; Nifo’s borrowing of 1523; the commission for the Florentine Histories; Gentillet (1576); Isaiah Berlin (1972); the Arno diversion: stated from general knowledge."
+  ]
+ },
  "the-puritan": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -1440,6 +1461,20 @@
   "uncertain": [
    "Crashaw's sermon of 1608 and the 1607 jest-book are cited from general reference knowledge."
   ]
+ },
+ "the-railway-children": {
+  "changes": "Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found.",
+  "issues": [],
+  "pages": [
+   "data/books/the-railway-children.json",
+   "books/the-railway-children",
+   "study/the-railway-children"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1874"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
  },
  "the-rape-of-lucrece": {
   "changes": "Book page and close reading rewritten.",
@@ -1475,6 +1510,80 @@
   "status": "reviewed",
   "uncertain": []
  },
+ "the-rape-of-the-lock-and-an-essay-on-criticism": {
+  "changes": "Record and page read against the text. No correction needed to the record.",
+  "issues": [],
+  "pages": [
+   "data/books/the-rape-of-the-lock-and-an-essay-on-criticism.json",
+   "books/the-rape-of-the-lock-and-an-essay-on-criticism",
+   "study/the-rape-of-the-lock-and-an-essay-on-criticism"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/9800"
+  ],
+  "status": "reviewed, no correction needed",
+  "uncertain": []
+ },
+ "the-rime-of-the-ancient-mariner": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy, the hand-written study page and the close reading rewritten.",
+  "issues": [
+   "The study page said that the edition ‘walks the poem stanza by stanza’; removed because it could not be verified."
+  ],
+  "pages": [
+   "data/books/the-rime-of-the-ancient-mariner.json",
+   "books/the-rime-of-the-ancient-mariner",
+   "study/the-rime-of-the-ancient-mariner",
+   "passage-room/ancient-mariner-water-water"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/151"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "the-scarlet-letter": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy and close reading rewritten.",
+  "issues": [
+   "A note said that Hester does not answer Dimmesdale and that Hawthorne withholds her reply; she answers him.",
+   "Hester and Dimmesdale were said not to have spoken in seven years before the forest scene; they speak on the scaffold in Chapter 12.",
+   "The crowd was said to gather at the scaffold three times and to be always unanimous.",
+   "Two clauses were called ‘grammatically identical’, and another sentence was said to ‘balance on the same verb’; neither is so.",
+   "The place where Hester kneels in the last scaffold scene was wrongly described."
+  ],
+  "pages": [
+   "data/books/the-scarlet-letter.json",
+   "books/the-scarlet-letter",
+   "study/the-scarlet-letter",
+   "passage-room/scarlet-letter-rose-bush"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter/text/single-page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The record calls the sketch ‘The Customhouse’, as Standard Ebooks does; the page uses ‘The Custom-House’, as in 1850."
+  ]
+ },
+ "the-turn-of-the-screw": {
+  "changes": "Record rewritten where aphoristic or inaccurate. Book page read and left as it was.",
+  "issues": [
+   "A note said that the governess never breaks the rule about writing to her employer; she writes in Chapter XVI to XVII, and Miles steals the letter.",
+   "The manuscript was said to have been kept for forty years; Douglas says that the governess has been dead ‘these twenty years’.",
+   "Mrs Grose was said to recognise the description of Quint ‘after being told what to expect’; the governess describes him and Mrs Grose supplies the name."
+  ],
+  "pages": [
+   "data/books/the-turn-of-the-screw.json",
+   "books/the-turn-of-the-screw",
+   "study/the-turn-of-the-screw"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The revisions for the New York Edition and James’s Preface are described from general knowledge."
+  ]
+ },
  "the-two-noble-kinsmen": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -1491,6 +1600,130 @@
   "status": "reviewed",
   "uncertain": []
  },
+ "the-wendigo": {
+  "changes": "Record rewritten where aphoristic or inaccurate. Book page read and left as it was.",
+  "issues": [
+   "A speech of Défago’s to Simpson was given to Hank.",
+   "A phrase about lions was said to occur three times; it occurs twice.",
+   "Two quotations were placed after the wrong events: one before the figure arrives, not after it has gone, and one concerning the real Défago.",
+   "Hank was said to swear at the figure until it leaves; he collapses in tears.",
+   "The last phrase was said to be left unexplained; Hank has explained it."
+  ],
+  "pages": [
+   "data/books/the-wendigo.json",
+   "books/the-wendigo",
+   "study/the-wendigo"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/10897"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Lovecraft’s remark about the story is quoted from general knowledge."
+  ]
+ },
+ "the-willows": {
+  "changes": "Record rewritten where aphoristic or inaccurate. Book page read and left as it was.",
+  "issues": [
+   "The loss of the paddle, the tear in the canoe and the hollows in the sand were placed in Section III; they are in Section IV.",
+   "The wind was said to have torn the canoe.",
+   "The opening was described as ‘fifty paragraphs of landscape before a single event’.",
+   "The peasant was said to shout a word; what he shouts is not heard.",
+   "The date 1900 for the canoe journey was given as certain; it is given now as 1900 or 1901."
+  ],
+  "pages": [
+   "data/books/the-willows.json",
+   "books/the-willows",
+   "study/the-willows"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/11438"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Blackwood’s other books and the interest in a fourth dimension about 1900 are from general knowledge."
+  ]
+ },
+ "the-wind-in-the-willows": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy and close reading rewritten.",
+  "issues": [
+   "A list in Chapter 1 was called ‘a sixteen-item catalogue’; it has eleven items.",
+   "Toad was said to sing his last song in front of a mirror; he sings it to empty chairs.",
+   "Only six chapters were said to concern Toad.",
+   "Mole was said to plan the recovery of Toad Hall; the plan is Badger’s.",
+   "The weasels and stoats were said never to speak or to be distinguished.",
+   "The page called the cover of 1908 ‘restrained’."
+  ],
+  "pages": [
+   "data/books/the-wind-in-the-willows.json",
+   "books/the-wind-in-the-willows",
+   "study/the-wind-in-the-willows",
+   "passage-room/wind-in-the-willows-piper"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/kenneth-grahame/the-wind-in-the-willows/text/single-page",
+   "https://en.wikipedia.org/wiki/Toad_of_Toad_Hall"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The references to Pan in Stevenson, Machen and Saki are from general knowledge."
+  ]
+ },
+ "the-woman-in-white": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy and close reading rewritten.",
+  "issues": [
+   "Marian was said to take off her shoes to listen on the roof; she takes off her silk gown.",
+   "A remark made to Count Fosco was said to be made to a servant.",
+   "Two conversations were placed at the wrong time: the talk about the lake is in the morning at the boat-house, and Marian’s remark about men is spoken to Laura, not written.",
+   "Fosco’s confession was quoted as if the passage opened it; it comes in the middle.",
+   "The page gave ‘eleven separate narratives by nine hands’, ‘passenger lists’ and a body ‘identified by a mark’.",
+   "Marian’s diary was said to stop in the middle of a sentence.",
+   "The close reading called the woman’s gesture a warning; Collins does not explain it."
+  ],
+  "pages": [
+   "data/books/the-woman-in-white.json",
+   "books/the-woman-in-white",
+   "study/the-woman-in-white",
+   "passage-room/woman-in-white-midnight-touch"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white/text/single-page",
+   "https://www.gutenberg.org/ebooks/583"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The first sentence follows Standard Ebooks (‘a woman’s patience’); the original has ‘a Woman’s patience’.",
+   "The Olympic Theatre play of 1871 and the television versions of 1982 and 1997 are from general knowledge."
+  ]
+ },
+ "the-yellow-wallpaper-and-the-giant-wistaria": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy and close reading rewritten.",
+  "issues": [
+   "The narrator was said to be glad that her case is not like John’s patients; she says she is glad that it is not serious.",
+   "She was said to be shut in a locked room at the end; John has unlocked it.",
+   "John was said to faint in the doorway; he falls across her path by the wall.",
+   "Seven quotations were given the wrong diary entry.",
+   "Three quotations were given the wrong occasion, among them one said to follow John’s refusal to leave; she is alone on the last day.",
+   "A remark to Jennie was invented.",
+   "Gilman’s last note was misquoted.",
+   "In The Giant Wistaria the visitors were said to leave cheerful theories standing; they fall silent."
+  ],
+  "pages": [
+   "data/books/the-yellow-wallpaper-and-the-giant-wistaria.json",
+   "books/the-yellow-wallpaper-and-the-giant-wistaria",
+   "study/the-yellow-wallpaper-and-the-giant-wistaria",
+   "passage-room/yellow-wallpaper-got-out-at-last"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/1952",
+   "https://storyoftheweek.loa.org/2022/10/the-giant-wistaria.html",
+   "http://www.loa.org/images/pdf/Gilman-Giant-Wistaria.pdf",
+   "https://www.nlm.nih.gov/exhibition/theliteratureofprescription/education/materials/WhyIWroteYellowWallPaper.pdf",
+   "https://en.wikipedia.org/wiki/Charlotte_Perkins_Gilman"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "thomas-lord-cromwell": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -1505,6 +1738,23 @@
    "Project Gutenberg text of the play (ebook 1736)"
   ],
   "status": "reviewed",
+  "uncertain": []
+ },
+ "three-men-in-a-boat": {
+  "changes": "Newer record, accurate against the text. Targeted edits to about forty sentences and three passages of page copy.",
+  "issues": [
+   "Jerome was said to decline to say whether Magna Carta was signed on the island; he inclines to the island.",
+   "The joke about the smoking carriage was muddled."
+  ],
+  "pages": [
+   "data/books/three-men-in-a-boat.json",
+   "books/three-men-in-a-boat",
+   "study/three-men-in-a-boat"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/308"
+  ],
+  "status": "reviewed and corrected",
   "uncertain": []
  },
  "title:a-christmas-carol": {
@@ -2342,6 +2592,111 @@
    "Coleridge, Biographia Literaria, chapter 15 (Project Gutenberg 6081)"
   ],
   "status": "reviewed",
+  "uncertain": []
+ },
+ "uncle-toms-cabin": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",
+  "issues": [
+   "The page said in three places that Senator Bird had supported the federal Fugitive Slave Act; in the novel it is a law of the state of Ohio against helping fugitives from Kentucky.",
+   "A baby was said to be sold ‘off her lap’; he is taken while he is asleep among the boxes.",
+   "Maysville was given as the setting of the Shelby farm; Stowe names only ‘P——’.",
+   "Tom was said to be about forty; no age is given.",
+   "Two quotations were given the wrong occasion or place.",
+   "One sentence was called the most quoted in the book, and one character the only one to out-think a white man; neither could be supported."
+  ],
+  "pages": [
+   "data/books/uncle-toms-cabin.json",
+   "books/uncle-toms-cabin",
+   "study/uncle-toms-cabin",
+   "passage-room/uncle-toms-cabin-ice"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The history of the stage versions, the death of Stowe’s son, Delany’s criticism and the story of the crossing at Ripley are from general knowledge."
+  ]
+ },
+ "utopia": {
+  "changes": "Newer record, accurate against the text. About fifty targeted edits to notes and themes that ended in epigrams. Book page (mostly bullet fragments) and close reading rewritten. The close reading now adds that in More’s Latin the enclosers keep the churches as sheepfolds, which Burnet omits.",
+  "issues": [],
+  "pages": [
+   "data/books/utopia.json",
+   "books/utopia",
+   "study/utopia",
+   "passage-room/utopia-sheep-devour-men"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/2130",
+   "https://www.thelatinlibrary.com/more.html"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The account of the four early editions and of More’s share in them is from general knowledge."
+  ]
+ },
+ "war-of-the-worlds": {
+  "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",
+  "issues": [
+   "A note said that the narrator’s ‘sense of dethronement’ is caused by the sight of workmen building a house; the workmen are in a comparison, in which he is a rabbit returning to its burrow.",
+   "The curate was said to be met among the ruins of Weybridge; he is met near Walton.",
+   "The artilleryman was said to hold the narrator’s belief for a night; it is for a morning.",
+   "London was said to read a short paragraph on the first night; the evening papers have enormous headlines, and later one of them takes the news for a hoax.",
+   "The narrator’s wife was said to have the signal lights pointed out to her; she points them out to him.",
+   "The milking stool was said to come a page after the first description of a fighting-machine; it follows at once.",
+   "The first Martian was called the first alien in English fiction to be described so closely; unsupported."
+  ],
+  "pages": [
+   "data/books/war-of-the-worlds.json",
+   "books/war-of-the-worlds",
+   "study/war-of-the-worlds",
+   "passage-room/war-of-the-worlds-opening"
+  ],
+  "sources": [
+   "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/text/single-page",
+   "https://en.wikipedia.org/wiki/The_War_of_the_Worlds"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Wells’s revisions for the book, his brother Frank’s remark about Tasmania and the details of the film and television versions are from general knowledge."
+  ]
+ },
+ "white-fang": {
+  "changes": "Newer record, detailed and mostly accurate. About thirty-five targeted edits. Page copy rewritten.",
+  "issues": [
+   "The page said that White Fang is born in the Yukon wild; he is born near the Mackenzie River.",
+   "Weedon Scott was called a mining engineer; London calls him a mining expert.",
+   "Jim Hall was said to enter five chapters from the end; he appears only in the last chapter.",
+   "The page said that White Fang’s nature changes with each owner; London’s argument is that it does not."
+  ],
+  "pages": [
+   "data/books/white-fang.json",
+   "books/white-fang",
+   "study/white-fang"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/910"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The dispute about the first edition’s title leaves is stated as the page had it."
+  ]
+ },
+ "white-nights": {
+  "changes": "Newer record, accurate against the text. About twenty targeted edits and two to the page.",
+  "issues": [
+   "A sentence of eleven words was said to consist of eight."
+  ],
+  "pages": [
+   "data/books/white-nights.json",
+   "books/white-nights",
+   "study/white-nights"
+  ],
+  "sources": [
+   "https://www.gutenberg.org/ebooks/36034"
+  ],
+  "status": "reviewed and corrected",
   "uncertain": []
  },
  "wuthering-heights": {

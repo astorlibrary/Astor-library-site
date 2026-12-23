@@ -7,14 +7,14 @@
   "form": "story collection",
   "genre": "Gothic",
   "period": "American Classics",
-  "written": "The Yellow Wall-Paper in two days at Pasadena in June 1890; The Giant Wistaria a little earlier",
+  "written": "The Yellow Wall-Paper in June 1890, in Pasadena; The Giant Wistaria from an earlier ghost story, revised by the spring of 1890",
   "firstPublished": 1892,
   "setting": "A colonial mansion rented for the summer, and one upstairs room with barred windows, a nailed-down bed and paper the narrator is told not to mind",
   "readingTime": 55,
   "difficulty": 3,
   "lengthNote": "Two short stories: about 6,000 words and 3,000 words, the first told in undated journal entries that get shorter as they go",
   "openingLine": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer.",
-  "summary": "A woman is brought to a rented country house to recover from what her husband, a physician, calls a slight hysterical tendency. She is forbidden to work or write, put in a top-floor room with barred windows, and left with nothing to look at but the wallpaper. She looks at it. What begins as irritation becomes study, then a pattern, then a figure behind the pattern, then a plan. The companion story in this volume, The Giant Wistaria, puts a second silenced woman in a second old house and lets a party of summer tenants find what is left of her.",
+  "summary": "A woman is brought to a rented country house to recover from what her husband, a physician, calls a slight hysterical tendency. She is forbidden to work or to write, and sleeps in an old nursery at the top of the house, where the windows are barred and the wallpaper revolts her. She keeps a secret journal, and as the weeks go by it is given over more and more to the paper, until she can see a woman behind the pattern who is trying to get out. In The Giant Wistaria a party of summer visitors rent an old house, joke about its ghosts, and come upon the remains of a mother and her baby.",
   "referenceStyle": "journal entry, identified by the phase of the story",
   "sourceText": {
     "label": "Project Gutenberg text of The Yellow Wallpaper (eBook 1952)",
@@ -26,22 +26,22 @@
       "id": "arrival",
       "label": "The house",
       "title": "A rented mansion, and a diagnosis",
-      "summary": "The narrator arrives at a house she likes and distrusts, with a husband who has decided what is wrong with her and what she may do about it. The rules are set out early: no work, no writing, phosphates, air, and the top-floor room, when she wanted the pretty one downstairs. Everything the story will need is established before anything happens.",
+      "summary": "The narrator describes the house, which she thinks beautiful and a little strange, and the treatment that her husband has laid down for her. She is to have tonics, food, air and rest, and she is not to write. She would have liked a room on the ground floor with roses round the window. John has chosen the nursery at the top of the house, and she gives his reasons for it conscientiously, as she does whenever she disagrees with him.",
       "scenes": [
         {
           "ref": "First entries",
           "title": "Ancestral halls",
-          "summary": "Delight in the house, a joke about ghosts, and the first admission that something is wrong that nobody will name."
+          "summary": "She is delighted with the house, and half hopes that it is haunted, since it has been let so cheaply. John laughs at her."
         },
         {
           "ref": "The diagnosis",
           "title": "Temporary nervous depression",
-          "summary": "Her husband and her brother, both physicians of high standing, agree there is nothing much the matter. The story’s central problem is that she half agrees with them."
+          "summary": "Her husband and her brother are both physicians, and both say that there is nothing much the matter with her. She disagrees with their treatment, and does not see what she can do about it."
         },
         {
           "ref": "The room",
           "title": "Barred windows, a nailed bed",
-          "summary": "She wanted the downstairs room with roses at the window; she is given the old nursery at the top of the house, with rings in the wall and a gate at the stairs."
+          "summary": "The nursery is large and airy, with bars at the windows and rings in the walls. The paper has been stripped off in great patches, and she has never seen a worse one."
         }
       ]
     },
@@ -49,22 +49,22 @@
       "id": "the-paper",
       "label": "The pattern",
       "title": "Studying the wallpaper",
-      "summary": "Deprived of company and of writing, she gives the paper the attention she would have given a book. The description sharpens as her boredom deepens: colour, then smell, then a sub-pattern visible only in certain light. Reading the wall is the only intellectual work she is allowed to do, and she does it well.",
+      "summary": "Two weeks later she writes again. She asks John to have the room repapered, and he decides that it would be bad for her to give way to such fancies. With nothing else to occupy her she begins to study the pattern seriously, trying to follow it to a conclusion, and she notices a second pattern behind the first, which can be seen only in certain lights.",
       "scenes": [
         {
           "ref": "Colour and pattern",
           "title": "Repellant, almost revolting",
-          "summary": "The yellow is described with a precision nobody in the house will listen to. Her eye is exact; her authority is nil."
+          "summary": "She describes the colour and the design as a trained eye would see them, and says that the paper commits ‘every artistic sin’."
         },
         {
           "ref": "Small talk",
           "title": "John laughs at me",
-          "summary": "Affection and dismissal arrive in the same sentences, so the marriage is hard to argue with."
+          "summary": "John is affectionate, calls her a blessed little goose, and treats everything that she asks for as a joke or a symptom."
         },
         {
           "ref": "Night",
           "title": "By moonlight it becomes bars",
-          "summary": "The sub-pattern resolves. What she sees at night is a cage, and something inside it."
+          "summary": "By moonlight the outside pattern turns into bars, and the dim shape behind it is quite plainly a woman."
         }
       ]
     },
@@ -72,22 +72,22 @@
       "id": "the-woman",
       "label": "The figure",
       "title": "The woman behind the paper",
-      "summary": "The figure becomes a woman, then women, then a woman who creeps outside in daylight. The journal entries shorten and speed up, secrecy grows (she hides the writing, then hides her interest in the paper), and Jennie and John are recast as rivals who want the paper for themselves.",
+      "summary": "She now sleeps by day and watches the paper at night. She suspects John and Jennie of studying it too, and is determined that nobody shall find out its secret but herself. She has seen the woman shake the bars, and has seen her out of doors in the daytime, creeping along the lane and hiding from the carriages.",
       "scenes": [
         {
           "ref": "The shaking pattern",
           "title": "The woman behind shakes it",
-          "summary": "The narrator stops describing a design and starts describing an act. The front pattern moves because someone is trying to get through it."
+          "summary": "She has been puzzled because the front pattern seems to move, and the explanation, when she finds it, strikes her as perfectly reasonable."
         },
         {
           "ref": "Daylight",
           "title": "Creeping women",
-          "summary": "She sees the woman outside, on the road and in the arbours, and says she always locks the door when she creeps by daylight herself."
+          "summary": "She sees the woman creeping in the lane, in the arbours and on the road. She mentions that she locks the door when she creeps by daylight herself."
         },
         {
           "ref": "Suspicion",
           "title": "They are watching it too",
-          "summary": "John and Jennie are found looking at the paper. The narrator resolves that nobody else shall find it out."
+          "summary": "She has caught them both looking at the paper, and Jennie with her hand on it. Jennie says that it has stained all their clothes."
         }
       ]
     },
@@ -95,22 +95,22 @@
       "id": "the-escape",
       "label": "The last day",
       "title": "Tearing down the paper",
-      "summary": "On the last day of the tenancy she locks herself in, throws the key into the path and strips the room. The final entries are almost without hesitation: the voice that has apologised for itself throughout announces that it has got out. John faints on the threshold, and she creeps over him.",
+      "summary": "On the last night the narrator and the woman behind the paper pull it down between them. In the morning the furniture is taken away. She locks the door, throws the key out of the window and strips the wall as high as she can reach. When John gets in at last she is creeping round the room, and she tells him that she has got out. He faints, and she goes on creeping, over him.",
       "scenes": [
         {
           "ref": "The stripping",
           "title": "All around the room",
-          "summary": "She peels what she can reach and rages at what she cannot, having first made sure the door is locked and the rope is ready."
+          "summary": "She peels off everything that she can reach from the floor. The bed is nailed down, so that she cannot stand on it to reach the rest."
         },
         {
           "ref": "The announcement",
           "title": "I’ve got out at last",
-          "summary": "Her last words to John have divided readers for a century (an escape, a breakdown, or both), and they contain the name Jane, which appears nowhere else in the story."
+          "summary": "She tells John that she has got out ‘in spite of you and Jane’. No Jane has been mentioned before, and readers have never agreed about who she is."
         },
         {
           "ref": "The threshold",
           "title": "Creeping over him",
-          "summary": "The doctor faints in the doorway, the patient keeps moving, and the story ends on the floor."
+          "summary": "John has fallen across her path beside the wall, and each time she comes round the room she has to creep over him."
         }
       ]
     },
@@ -118,22 +118,22 @@
       "id": "wistaria",
       "label": "The Giant Wistaria",
       "title": "The companion story, seven months earlier",
-      "summary": "A colonial family disposes of a daughter’s disgrace and sails for England; a century later a party of summer tenants rent the abandoned house, joke about ghosts, and find a body beneath the wistaria root and a small skeleton in the well. The two stories are paired for a reason: the same silencing, told once from inside the room and once from the future, after everyone has stopped listening.",
+      "summary": "In the prologue, set in colonial times, a young unmarried mother begs for her baby. Her father tells her mother that she must marry her cousin before they sail for England the next day, or stay for ever in her room. About a century later a party of young friends rent the house for the summer. Two of the men have seen a woman with a red cross at her neck, one in a dream and the other by candlelight in the cellar. A baby’s body is brought up from the well, and workmen find the bones of a woman among the roots of the wistaria.",
       "scenes": [
         {
           "ref": "The prologue",
           "title": "The family leaves",
-          "summary": "A father, a mother and an unnamed daughter, whose child is not to be spoken of, sail for England and leave the house shut up."
+          "summary": "The parents talk on the porch about the ship, the shame and the cousin, while their daughter listens at a window among the leaves. We are not told what she did that night."
         },
         {
           "ref": "The tenants",
           "title": "A ghost story for the summer",
-          "summary": "The new party competes to invent the house’s history, which is the story’s joke: they narrate over the woman whose remains are under them."
+          "summary": "The visitors are disappointed that nobody can tell them a ghost story about the house, and they do their best to make one up."
         },
         {
           "ref": "The discovery",
           "title": "Under the root, in the well",
-          "summary": "The evidence arrives without commentary. The story stops as soon as it is found, and leaves the tenants’ cheerful theories standing."
+          "summary": "The jokes stop when the bucket is emptied. The story ends with the bones under the porch, and nobody offers an explanation."
         }
       ]
     }
@@ -143,8 +143,8 @@
       "id": "narrator",
       "name": "The narrator",
       "role": "A young wife and new mother, under treatment in her husband’s care",
-      "summary": "Observant, funny in the early entries, and systematically disbelieved. She is a good reader (her account of the paper is the most precise description in the story), and every skill she has is turned on the only object she is allowed. She is never named, unless Jane in the last line is her.",
-      "clue": "Writes in secret because writing is forbidden, and calls the journal dead paper and a great relief to her mind.",
+      "summary": "She is a young wife who has lately had a baby, and she has been used to writing. She is quick, humorous and very observant, and she knows something about design. She thinks that work and company would do her good, and has been told by two doctors that they would not. She blames herself for being ungrateful. We never learn her name, unless it is the Jane of her last speech.",
+      "clue": "She writes in secret, and puts the journal away whenever she hears John or his sister coming.",
       "firstAppearance": "First entry",
       "relationships": [
         {
@@ -192,8 +192,8 @@
       "id": "john",
       "name": "John",
       "role": "Her husband, a physician of high standing",
-      "summary": "Kind in his own account and immovable in practice. He laughs, calls her a blessed little goose, carries her upstairs, schedules her hours and will not hear of a change of room. Nothing he does is cruel by the standards he holds, which is the story’s argument: the harm is in the standards.",
-      "clue": "Faints at the sight of what his treatment has produced, and is stepped over.",
+      "summary": "He is a successful doctor, practical, hard-working and fond of his wife. He laughs at her, carries her upstairs, reads to her and has a rule for every hour of her day. When she tells him that she is no better he replies that he is a doctor and knows. He is not a cruel man, and it is part of Gilman’s case against him that he could hardly be kinder, or do her more harm.",
+      "clue": "When she suggests that she may be better only in body, he gives her such a stern look that she cannot go on.",
       "firstAppearance": "First entry",
       "relationships": [
         {
@@ -230,8 +230,8 @@
       "id": "jennie",
       "name": "Jennie",
       "role": "John’s sister, keeping house",
-      "summary": "A perfect housekeeper who hopes for no better profession, and the narrator’s warder by default. She is not unkind; she simply belongs to the arrangement. When she is found studying the paper, the narrator treats her as a competitor, which shows what the isolation has done.",
-      "clue": "Caught with her hand on the wallpaper, and afterwards told that the narrator can read it better alone.",
+      "summary": "John’s sister keeps house for them and looks after the narrator while he is in town. She is ‘a perfect, and enthusiastic housekeeper, and hopes for no better profession’. The narrator calls her a dear girl, and hides her writing from her, and later comes to think of her as a spy and a rival. As far as we can tell she is anxious, good-natured and quite unaware of what is happening.",
+      "clue": "She is found with her hand on the wallpaper, and says that it has left yellow marks on everybody’s clothes.",
       "firstAppearance": "Early entries",
       "relationships": [
         {
@@ -258,8 +258,8 @@
       "id": "woman-in-paper",
       "name": "The woman in the paper",
       "role": "The figure behind the front pattern",
-      "summary": "First a shape, then a woman stooping and creeping, then many women, then one who gets out into the garden by daylight. Whether she is a hallucination, a self-portrait or the story’s one honest witness is the question every reading has to answer.",
-      "clue": "Shakes the bars from the inside; is last seen creeping outside, fast, in the open.",
+      "summary": "At first she is only a shape without a form, sulking behind the pattern. Then she is a woman stooping and creeping, and sometimes a great many women. The narrator feels sorry for her and helps her to get out. By the last day it is no longer possible to say which of them is which, for the narrator is wondering whether the women in the garden came out of the wallpaper ‘as I did’.",
+      "clue": "She takes hold of the bars of the pattern and shakes them, and in the daytime she creeps about the garden and hides when a carriage goes by.",
       "firstAppearance": "Early entries",
       "relationships": [
         {
@@ -277,8 +277,8 @@
       "id": "baby",
       "name": "The baby",
       "role": "The narrator’s child, kept downstairs with Mary",
-      "summary": "Mentioned rarely and always with relief that someone else has charge of him. The relief is the most painful thing in the story: she cannot be with her child, cannot say so plainly, and is grateful for a separation she never chose.",
-      "clue": "She is glad his case is not hers, and cannot be with him without getting nervous.",
+      "summary": "He is looked after by Mary, and we hear of him only twice. His mother calls him ‘such a dear baby’, and says that she cannot be with him because it makes her so nervous. Later she is thankful that he does not have to sleep in the room with the wallpaper. She does not connect him with her illness, and leaves us to do it.",
+      "clue": "His mother says that she can put up with the room more easily than a baby could.",
       "firstAppearance": "First entry",
       "relationships": [
         {
@@ -296,8 +296,8 @@
       "id": "mitchell",
       "name": "Weir Mitchell",
       "role": "The physician named in the story, and the one who treated Gilman",
-      "summary": "He appears only as a threat: if she does not improve, John will send her to him in the autumn. Naming a living, famous doctor inside a piece of fiction was the story’s sharpest move, and the reason its first readers took it as an accusation more than a ghost story.",
-      "clue": "A name used to end an argument, invoked but never met.",
+      "summary": "Mitchell was a real physician, very eminent, and still in practice when the story was published. John says that he will send his wife to him in the fall if she does not get better more quickly. She has a friend who has been his patient, and who says that ‘he is just like John and my brother, only more so’. Gilman had been treated by him herself in 1887.",
+      "clue": "She does not want to go to him, and gives the long journey as one of her reasons.",
       "firstAppearance": "Early entries",
       "relationships": [
         {
@@ -315,44 +315,44 @@
     {
       "id": "confinement",
       "name": "The rest cure",
-      "summary": "Rest is prescribed and enforced: a top-floor nursery with barred windows, a bed that will not move, a gate at the stairs and a schedule for every hour. The cure and the imprisonment are the same arrangement, described by the patient in the tone of someone being looked after.",
-      "development": "She asks for the downstairs room and is refused; she asks to go home and is refused; by the last day she has locked the door herself and thrown the key into the path, which is the first time confinement is her own decision."
+      "summary": "The bars at the windows, the gate at the head of the stairs, the rings in the walls and the bed nailed to the floor are all accounted for by the children who once used the room. The narrator accepts the explanation. She lives there for three months with a rule for every hour of the day, and never describes herself as a prisoner. It is in the wallpaper that she sees a woman behind bars.",
+      "development": "She asks for another room, and then for a visit to her cousins, and then to be taken away, and is refused each time. On the last day the door is locked, and it is she who has locked it."
     },
     {
       "id": "authority",
       "name": "Medicine",
-      "summary": "Her husband is her doctor, her brother is a doctor, and the specialist is held in reserve as a threat. Disagreement is reclassified as a symptom, so there is no position from which she can be believed.",
-      "development": "The story opens with her half-accepting the diagnosis and ends with the doctor unconscious in the doorway, the only way the narrative can get him to stop talking."
+      "summary": "John is both her doctor and her husband, and when he has given an opinion in one capacity there is no use in her appealing to him in the other. Whatever she says about her illness is taken as part of it. Her brother agrees with him, and Weir Mitchell is kept in reserve. Gilman does not suggest that these men are ignorant or unkind. They have simply left the patient’s own evidence out of the case.",
+      "development": "At first she privately disagrees with her doctors, and thinks that she must be wrong. Later she becomes ‘a little afraid of John’, and stops telling him anything. He is pleased with her progress until he opens the door."
     },
     {
       "id": "work",
       "name": "Work",
-      "summary": "She believes congenial work would do her good and is not allowed any. The story is unusually specific about what the ban costs: company, air, occupation and the right to write down what is happening to her.",
-      "development": "Writing goes underground in the first entries, becomes exhausting by the middle, and is replaced by the only intellectual task the room offers: reading the paper."
+      "summary": "She believes that ‘congenial work, with excitement and change’ would do her good, and her work is writing. John calls it a habit of story-making, and says that it leads to excited fancies. She is allowed to do nothing, and the household is so well managed that nothing is left for her to do. The paper is the only thing in the house that needs any thought, and she gives it the whole of her attention.",
+      "development": "She says at first that she has written ‘in spite of them’, and that hiding it tires her. Soon the effort is greater than the relief. In the end, tearing the paper from the wall is what she calls her work."
     },
     {
       "id": "gender",
       "name": "Speech and silence",
-      "summary": "Every complaint has to be softened, and the softening is audible. She calls herself unreasonably angry, blames her nervousness, praises John’s care and then records the facts that contradict it, leaving the reader to do the arithmetic.",
-      "development": "The apologetic manner thins as the entries shorten, and disappears entirely in the last two pages, where the sentences are short, declarative and unhedged."
+      "summary": "She finds it very hard to say anything against John. Each complaint is followed by a tribute to his kindness, or by an apology for being unreasonable. When she does speak plainly to him she is called a little goose or a little girl, or bursts into tears before she has finished. In her journal she can say what she likes, and it takes her a long time to do so even there.",
+      "development": "‘Dear John’ and ‘of course’ appear less often as the entries go on. On the last day she speaks to him gently and slowly, as he has always spoken to her, and will not be put off."
     },
     {
       "id": "narration",
       "name": "The unreliable journal",
-      "summary": "Everything comes through one voice, written in secret, in gaps between visits. The form supplies both the intimacy and the doubt: there is no outside account of the room, the paper or the woman in it.",
-      "development": "Early entries are dated by events and hedged with qualifications; later ones lose their frame, until the final pages are written in the present tense with the door locked."
+      "summary": "We have only her account of the room, and she does not always understand what she sees. She believes that children gnawed the bedstead and rubbed a long mark round the wall. By the end of the story she has bitten the bed herself, and her shoulder fits the mark. A reader who goes back to the first description of the room may wonder how much of the damage was already done, and who did it.",
+      "development": "The early entries describe events that are over by the time she writes. In the last one she tells us what is happening while it happens, and it is hard to imagine her stopping to write it down."
     },
     {
       "id": "secrecy",
       "name": "Secrecy",
-      "summary": "The journal is hidden, the interest in the paper is hidden, and by the end the discovery is hoarded like property. Secrecy starts as self-defence and becomes the shape of her thinking.",
-      "development": "She hides the writing from John, then hides the paper from Jennie, then locks the door and refuses to admit anyone, protecting a secret that has become the only thing that is hers."
+      "summary": "Nobody in the house tells anybody else what he or she is thinking. She hides her writing, and pretends to be asleep. John asks Jennie questions about her behind her back. When she finds out the secret of the wallpaper she keeps that to herself as well, and is a good deal happier for having something to conceal.",
+      "development": "She begins by hiding the journal because she would be scolded. By the last week she is watching the others, and will not tell even the journal everything that she has discovered."
     },
     {
       "id": "identity",
       "name": "Escape",
-      "summary": "The figure in the paper begins as an object of study and ends as a first person. The last entries move from watching a woman creep to reporting her own creeping without marking the join.",
-      "development": "The name Jane in the final speech has no other use in the story; whether she has escaped her keepers, her role or herself is the question the ending deliberately leaves open."
+      "summary": "The woman behind the paper wants to get out, and the narrator wants to help her. She has also a rope to tie her up with if she tries to get away. When she says ‘I’ve got out at last’ she is speaking as the woman from the paper, and she has locked herself into the room and does not wish to leave it. It is not much of a freedom, and it is all that she has been able to find.",
+      "development": "At first she would like to leave the house, and John will not take her. By the last day she says that she will not go out, ‘even if Jennie asks me to’."
     }
   ],
   "techniques": [
@@ -360,43 +360,43 @@
       "id": "journal",
       "name": "The secret journal",
       "definition": "A first-person narrative written in entries, in the present tense, with gaps the reader must fill.",
-      "inThisBook": "The diary form takes the place of an omniscient narrator. Entries stop when she is watched and resume when she is alone, so the silences mark the surveillance; and because writing is forbidden, the existence of the text is itself an act of disobedience."
+      "inThisBook": "There are no dates, and we discover how much time has passed from remarks about the Fourth of July or the end of the lease. Several entries break off because somebody is coming. We learn from this, without being told, how closely she is watched."
     },
     {
       "id": "unreliable-narrator",
       "name": "Unreliable narrator",
       "definition": "A first-person account the reader has reason to doubt, with no corroborating voice in the text.",
-      "inThisBook": "The doubt is unusually double-edged: she is wrong about the paper and right about the marriage. Readers who dismiss her testimony end up agreeing with John, which is the trap the story sets."
+      "inThisBook": "She is often mistaken about what she sees and seldom mistaken about how she is being treated. John is mistaken about both. If we decide that her word is not to be trusted because she is ill, we have made the same decision as he did."
     },
     {
       "id": "symbolic-objects",
       "name": "Symbolic objects",
       "definition": "Ordinary objects that accumulate meaning by repetition, without explanation.",
-      "inThisBook": "The nailed-down bed, the barred windows, the gate at the stairs and the rings in the wall are introduced as the fittings of a nursery and are never glossed. The story lets the reader notice that they are also the fittings of a cell."
+      "inThisBook": "The bars, the gate, the rings and the nailed-down bed belong to a nursery, as she says. They would do equally well for a prison or a madhouse. Gilman never points this out, and the narrator’s cheerful explanations make it the more noticeable."
     },
     {
       "id": "gothic",
       "name": "Gothic conventions",
       "definition": "Old house, isolated setting, a locked room and a figure that may or may not be there.",
-      "inThisBook": "Every gothic expectation is raised and then declined: the house is not haunted, the ghost is wallpaper, and the horror is a medical arrangement everybody in the story considers reasonable. The Giant Wistaria supplies the conventional version for comparison."
+      "inThisBook": "The narrator hopes on the first page for a haunted house, and mentions the low rent, the broken greenhouses and the quarrel about the inheritance. No ghost comes. The Giant Wistaria has a real one, with a rusty chain in a cellar, and it too turns out to be concerned with what a respectable family has done to a young woman."
     },
     {
       "id": "thresholds",
       "name": "Doors and windows",
       "definition": "Boundaries that mark who may pass and who may not.",
-      "inThisBook": "She is carried up the stairs, kept behind a gate, and looks out of barred windows at a garden she is not in. The last scene puts the doctor across the doorway and makes her get past him on the floor."
+      "inThisBook": "She sees the garden, the lane and the bay through barred windows, and there is a gate at the top of the stairs. In the last scene she has thrown away the key, and John has to beg her to let him in."
     },
     {
       "id": "irony",
       "name": "Irony",
       "definition": "Saying one thing in terms that let the reader hear another.",
-      "inThisBook": "‘He is very careful and loving, and hardly lets me stir without special direction’: the sentence means both things, and the story is made of sentences like it."
+      "inThisBook": "‘He is very careful and loving, and hardly lets me stir without special direction.’ She means it as praise. The second half of the sentence describes what a prisoner might say of his keeper."
     },
     {
       "id": "ellipsis",
       "name": "Omission",
       "definition": "Gaps in the telling that the reader has to bridge.",
-      "inThisBook": "Nothing is said about the birth, little about the baby, and the worst days are represented by their absence from the journal. The most important events in the story are the ones no entry covers."
+      "inThisBook": "She mentions the baby twice and the birth not at all. When she says that she cries at nothing she leaves us to wonder what it is. In The Giant Wistaria nobody says how the mother and the child died, and the story ends without a guess."
     }
   ],
   "quotations": [
@@ -406,7 +406,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "The opening sentence of the journal.",
-      "analysis": "It is a social joke, told by someone pleased with her luck. It establishes the voice the story will use throughout (light, self-deprecating, interested in appearances), and the gothic set-up is delivered as a piece of good fortune.",
+      "analysis": "She is pleased with her good luck, and makes fun of it, and of herself and John for being so ordinary. ‘Ancestral halls’ is a phrase out of the kind of novel in which the heroine would be in danger as soon as she had crossed the doorstep. It is the first of several hints that she knows what sort of story she might be in, and does not expect anybody to take it seriously.",
       "themes": [
         "narration"
       ],
@@ -430,7 +430,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "A few lines into the journal, explaining why she is not improving.",
-      "analysis": "The most important sentence in the story is delivered in a parenthesis, in a whisper, and immediately hedged with ‘perhaps’. She knows the cause, cannot say it aloud, and says it to paper, which is why the paper has to be dead before it is safe.",
+      "analysis": "The first ‘perhaps’ is interrupted by a parenthesis, and has to be said again before she can bring herself to finish. What she has to say is that her husband’s profession may be making her worse. ‘Dead paper’ is paper that will not repeat it. By the end of the story there will be another paper in the room which is not dead at all, and she will have a great deal more to do with that than with this one.",
       "themes": [
         "authority",
         "secrecy",
@@ -455,7 +455,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "After quoting the diagnosis her husband and brother agree on.",
-      "analysis": "The exclamation mark stands in for an argument she is not allowed to make. The story is about being disbelieved more than about being ill, and the condition is stated plainly on the first page and never taken seriously by anyone in the house.",
+      "analysis": "The sentence stands in a paragraph by itself. ‘Believe’ is the important word, for a doctor might be expected to find out whether his patient was ill, and John has decided it as a matter of opinion. The exclamation mark makes light of it, as she makes light of most things on the first page. She has no other symptom to complain of yet, except that nobody will believe her.",
       "themes": [
         "authority",
         "gender"
@@ -479,7 +479,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "Explaining why her own account of herself carries no weight.",
-      "analysis": "The shift to the impersonal ‘one’ is the sound of someone arguing in a register that might be listened to. The two roles, physician and husband, are stacked deliberately, because each is used to settle what the other cannot.",
+      "analysis": "She sets it out like a problem in logic: if this, and this, then what? The word ‘one’ keeps it general, as though it might happen to anybody. A doctor alone might be contradicted by a second opinion, and a husband alone might be argued with. John is both, and he has told the ‘friends and relatives’ to whom she could have turned. She asks the question three times in the first few paragraphs, and does not answer it.",
       "themes": [
         "authority",
         "gender"
@@ -503,7 +503,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "Listing the treatment.",
-      "analysis": "The list runs on as though the items were equivalent, then arrives at the one that matters, with ‘work’ in quotation marks: his word, handed back. Her uncertainty about the medicine is comic; her certainty about the ban is not.",
+      "analysis": "Medicine, travel, air and exercise are run together with ‘and’, as if she were reciting them, and she cannot remember whether the first is phosphates or phosphites. Then comes the prohibition, about which she is in no doubt. She puts ‘work’ in inverted commas because it is John’s word for what she does, or because he does not think that it deserves the name. He has work, and so has her brother, and so has Jennie.",
       "themes": [
         "work",
         "authority"
@@ -526,7 +526,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "Her own view of what would help, offered once.",
-      "analysis": "‘Personally’ marks the opinion as her own, offered against two doctors. Her prescription is the opposite of his in every particular, and the story’s ending shows she was right.",
+      "analysis": "She has just said, ‘Personally, I disagree with their ideas,’ and the repeated ‘personally’ admits that her opinion has no standing. All the same, she has written a prescription. It is short, sensible and exactly contrary to theirs, since ‘excitement’ and ‘change’ are the very things from which a nervous patient was to be protected. The next sentence is ‘But what is one to do?’ and nobody ever finds out whether she was right.",
       "themes": [
         "work"
       ],
@@ -548,7 +548,7 @@
       "reference": "First entry",
       "stage": "arrival",
       "context": "After admitting she believes the house is haunted.",
-      "analysis": "Twelve words that describe a marriage and excuse it in the same breath. ‘Of course’ and ‘one expects’ are the story’s method: the narrator supplies the defence before the reader can object, and the defence is the evidence.",
+      "analysis": "John has laughed at her for thinking that there is something queer about the house. She does not mind, or says that she does not. ‘Of course’ excuses him before anybody has accused him, and ‘one expects that in marriage’ makes it a general rule. It is possible to hear a wry joke in this, made by a clever woman to amuse herself. If so, she is the only person in the house who would laugh at it.",
       "themes": [
         "gender",
         "authority"
@@ -569,10 +569,10 @@
     {
       "id": "special-direction",
       "text": "He is very careful and loving, and hardly lets me stir without special direction.",
-      "reference": "Early entry",
+      "reference": "First entry",
       "stage": "arrival",
       "context": "Describing the daily regime.",
-      "analysis": "Care and control are stated as one thing, because in this house they are. The sentence can be read as gratitude or as a description of custody, and the story never chooses; it keeps producing examples.",
+      "analysis": "‘Careful and loving’ is joined by a plain ‘and’ to a statement that he will hardly let her move, and she sees no contradiction between them. She goes on to say that she feels ‘basely ungrateful’ for not valuing it more. A reader may hear the irony. It is much less certain that she does, and her uneasiness shows itself only in the word ‘hardly’, which lets out how far his care extends.",
       "themes": [
         "confinement",
         "authority"
@@ -593,10 +593,10 @@
     {
       "id": "our-room",
       "text": "I don’t like our room a bit. I wanted one downstairs that opened on the piazza and had roses all over the window, and such pretty old-fashioned chintz hangings! but John would not hear of it.",
-      "reference": "Early entry",
+      "reference": "First entry",
       "stage": "arrival",
       "context": "On being given the top-floor nursery instead.",
-      "analysis": "The only choice she asks to make in the whole story, and it is refused with a reason about windows and beds. Everything that follows happens because she is in this room and not that one.",
+      "analysis": "The room that she wanted had flowers, pretty curtains and a door on to the verandah, by which she might have gone out when she pleased. John’s objection is that it has only one window and is too small for two beds. He is thinking of air, and of being near her at night. ‘Would not hear of it’ is an ordinary phrase, and in this story it is almost literally true.",
       "themes": [
         "confinement"
       ],
@@ -616,10 +616,10 @@
     {
       "id": "repellant",
       "text": "The color is repellant, almost revolting; a smouldering, unclean yellow, strangely faded by the slow-turning sunlight.",
-      "reference": "Early entry",
+      "reference": "First entry",
       "stage": "the-paper",
       "context": "Her first sustained description of the wallpaper.",
-      "analysis": "This is expert writing, and the story knows it: rhythm, three adjectives that pull in different directions, and a last clause in which light itself becomes a stain. The woman who is not fit to hold a pen produces the best prose in the house.",
+      "analysis": "A person who has been forbidden to write has written this. The adjectives belong to different senses and even to different kinds of judgement: the colour smoulders like a fire, it is ‘unclean’, and it is faded. She looks at it as a designer would, and is disgusted as she might be by an illness. ‘Slow-turning sunlight’ tells us how long she has been watching it, though she has only just arrived.",
       "themes": [
         "work",
         "narration"
@@ -639,10 +639,10 @@
     {
       "id": "confuse-the-eye",
       "text": "It is dull enough to confuse the eye in following, pronounced enough to constantly irritate and provoke study",
-      "reference": "Early entry",
+      "reference": "First entry",
       "stage": "the-paper",
       "context": "On the pattern itself.",
-      "analysis": "One clause describes the paper and her situation: dull enough to be maddening, marked enough to demand attention. ‘Provoke study’ gives her away: she has been forbidden intellectual work and has found some anyway.",
+      "analysis": "The sentence is built like the pattern, each phrase leading on to another that contradicts it. The paper is not interesting and will not let her alone. ‘Provoke study’ is perhaps the most important thing that she says about it. John has forbidden her to write because study would tire her, and he has left her in a room where there is something that has to be studied.",
       "themes": [
         "work",
         "confinement"
@@ -662,10 +662,10 @@
     {
       "id": "broken-neck",
       "text": "There is a recurrent spot where the pattern lolls like a broken neck and two bulbous eyes stare at you upside-down.",
-      "reference": "Middle entry",
+      "reference": "Second entry",
       "stage": "the-paper",
       "context": "Cataloguing the pattern’s features.",
-      "analysis": "The first body in the paper is a corpse, seen upside down and looking back. The observation is offered in the same matter-of-fact tone as the colour, which is how the story moves from decoration to horror without changing register.",
+      "analysis": "She has been making a joke about the paper’s ‘vicious influence’, and goes on to describe what she sees in it. The comparison is exact, and worse than she seems to notice. Something is hanging there with its neck broken, and it is looking at her. Later she will say that the pattern strangles the women who try to climb through it, and turns them upside down and makes their eyes white. The idea is already present here in what she takes to be only a fault in the design.",
       "themes": [
         "narration"
       ],
@@ -685,10 +685,10 @@
     {
       "id": "self-control",
       "text": "But John says if I feel so I shall neglect proper self-control; so I take pains to control myself—before him, at least, and that makes me very tired.",
-      "reference": "Middle entry",
+      "reference": "First entry",
       "stage": "the-paper",
-      "context": "After admitting she cries at nothing.",
-      "analysis": "The performance of wellness is itself exhausting, and she is the only person who can see what it takes out of her. ‘Before him, at least’ announces that there are now two versions of her: the one in the room and the one in the journal.",
+      "context": "After admitting that she sometimes gets unreasonably angry with John.",
+      "analysis": "John thinks that her anger is a symptom, and that she can cure it by an effort of will. She makes the effort. ‘Before him, at least’ shows that it is a performance, which he will take for an improvement in her health. It is the first evidence we have that his treatment is making her ill, for the only thing that has tired her so far, apart from hiding her journal, is behaving well.",
       "themes": [
         "gender",
         "secrecy"
@@ -712,7 +712,7 @@
       "reference": "Middle entry",
       "stage": "the-paper",
       "context": "On what the sub-pattern looks like after dark.",
-      "analysis": "She lists four kinds of light in the order they fall on the wall, and then the word the room has been asking for. The bars are real (the windows have them), so the paper is not inventing the cage, only repeating it.",
+      "analysis": "Every kind of light is named, as if she had made the experiment under each, and moonlight is kept to the end because it is ‘worst of all’. In fact there are bars on the windows, and by moonlight they would throw their shadow across the wall. She does not say so. She sees the bars in the pattern, and a woman behind them, and remarks only on how plain it is.",
       "themes": [
         "confinement"
       ],
@@ -735,7 +735,7 @@
       "reference": "Middle entry",
       "stage": "the-woman",
       "context": "As her interest in the paper becomes private property.",
-      "analysis": "Knowledge is the one thing the household has not taken, so she hoards it. The sentence is triumphant and also isolating, and from here on the secrecy in the story is hers.",
+      "analysis": "Up to this point it has troubled her that nobody would listen to her. Now she has something that she does not mean to tell. ‘Or ever will’ could be a boast or a promise. For a woman whose food, sleep and exercise are all known to her husband and entered on a timetable, it must be a satisfaction to possess any knowledge that he has not got, even if it is only about wallpaper.",
       "themes": [
         "secrecy",
         "identity"
@@ -758,7 +758,7 @@
       "reference": "Late entry",
       "stage": "the-woman",
       "context": "The moment the pattern is explained.",
-      "analysis": "A design becomes an event: something is behind it and is trying to get out. ‘No wonder’ is the tone of a problem solved, which is why the sentence is frightening: she is not raving, she is concluding.",
+      "analysis": "She announces it as a discovery. She has been observing the paper for weeks, at all hours, and has noted that the front pattern moves. Now she has found the cause. ‘And no wonder!’ is what a sensible person says when a small mystery has been cleared up. The reasoning is quite sound if we grant that there is a woman there, and it is the reasonable tone that makes the sentence alarming.",
       "themes": [
         "identity",
         "confinement"
@@ -781,8 +781,8 @@
       "text": "Sometimes I think there are a great many women behind, and sometimes only one, and she crawls around fast, and her crawling shakes it all over.",
       "reference": "Late entry",
       "stage": "the-woman",
-      "context": "Watching the paper by daylight.",
-      "analysis": "The figure multiplies and the story widens: one woman behind a pattern is a haunting, a great many is a social fact. The sentence is the closest the story comes to naming who else is in rooms like this.",
+      "context": "After weeks of watching the paper at night.",
+      "analysis": "She is a careful observer and records that her results do not agree. It has usually been taken as a sign that the story is about more women than one: if there are many of them behind the pattern, the narrator’s case is a common one. Gilman said that she had written it to help others who were being treated in the same way. The narrator draws no such conclusion, and is chiefly interested in what makes the paper shake.",
       "themes": [
         "gender",
         "identity"
@@ -806,7 +806,7 @@
       "reference": "Late entry",
       "stage": "the-woman",
       "context": "Immediately after describing the woman creeping outside.",
-      "analysis": "The two figures merge here, in a subordinate clause, without announcement. The narrator has begun doing what she has been describing, and the journal records it as a sensible precaution.",
+      "analysis": "The sentence before it is about the other woman, who must find it ‘very humiliating to be caught creeping by daylight’. Then the pronoun changes, and we learn that the narrator creeps too, that she does it regularly, and that she has thought about how not to be seen. She does not appear to think that she has told us anything new. It is as though we ought to have known.",
       "themes": [
         "identity",
         "secrecy"
@@ -830,8 +830,8 @@
       "text": "I am getting angry enough to do something desperate.",
       "reference": "Late entry",
       "stage": "the-woman",
-      "context": "After John refuses again to leave the house early.",
-      "analysis": "The word ‘angry’ arrives late, and what follows it is a plan. The story’s last movement begins here: everything after this sentence is action.",
+      "context": "On the last day, alone in the locked room, when she has peeled off all the paper that she can reach.",
+      "analysis": "The bed will not move, she has bitten a piece out of it in her rage, and the heads in the pattern seem to be laughing at her. The desperate thing that she has in mind is jumping out of the window. She calls it ‘admirable exercise’, in the language of her husband’s prescriptions, and decides against it because it would be ‘improper and might be misconstrued’. She is still anxious, at such a time, about what people would think.",
       "themes": [
         "gender",
         "work"
@@ -854,7 +854,7 @@
       "reference": "Late entry",
       "stage": "the-woman",
       "context": "On the change in her days since the paper began to move.",
-      "analysis": "She was told that excitement and change would harm her and has found both by herself, in a locked room, with a wall. The sentence is cheerful, and the cheerfulness is the most alarming thing in the story.",
+      "analysis": "On the first page she said that excitement would do her good, and now she has it. John notices that she is eating better and is quieter, and he is delighted with her progress. She is careful not to tell him that it is ‘because of the wallpaper’. In a sense both of them are right, for she has been given something to do, and it has made her much more cheerful and quite mad.",
       "themes": [
         "work",
         "narration"
@@ -876,8 +876,8 @@
       "text": "“I’ve got out at last,” said I, “in spite of you and Jane! And I’ve pulled off most of the paper, so you can’t put me back!”",
       "reference": "Final entry",
       "stage": "the-escape",
-      "context": "Spoken to John through the door he has just opened.",
-      "analysis": "The only speech she makes in the story, and the first sentence in it without a hedge. ‘Jane’ appears nowhere else. It may be her own name, a misprint for Jennie, or the self she has just left behind. The victory and the disaster are the same act.",
+      "context": "Spoken to John, over her shoulder, after he has unlocked the door.",
+      "analysis": "It is the woman from behind the paper who has got out, and by this time she and the narrator are one. ‘In spite of you’ is a thing that the narrator could never have said to her husband. ‘Jane’ is a puzzle. It may be a slip for Jennie. If it is the narrator’s own name, then the speaker is somebody else, who has escaped from the obedient wife as well as from the doctor. Gilman is not known to have explained it.",
       "themes": [
         "identity",
         "confinement"
@@ -902,7 +902,7 @@
       "reference": "Final entry",
       "stage": "the-escape",
       "context": "The last lines of the story.",
-      "analysis": "The doctor is unconscious on the floor and the patient is still moving. Calling him ‘that man’ completes the reversal, and the mild puzzlement of the question makes the ending land: she has got past him, and does not much wonder why.",
+      "analysis": "She has been calling him ‘dear John’, and now he is ‘that man’, who is in the way. The question is a real one, as she sees no reason why anybody should faint. In fiction of the time it was the wife who might be expected to do so, on finding her husband mad. ‘Every time’ tells us that she has already gone round the room more than once since he fell, and that she has not stopped.",
       "themes": [
         "authority",
         "identity"
@@ -962,7 +962,7 @@
     {
       "year": 1891,
       "label": "The Giant Wistaria printed",
-      "detail": "Published in The New England Magazine in June, seven months before its companion piece.",
+      "detail": "Published in The New England Magazine in June, under the name of Charlotte P. Stetson. She was paid fourteen dollars for it.",
       "kind": "work"
     },
     {
@@ -986,7 +986,7 @@
     {
       "year": 1935,
       "label": "Gilman dies in Pasadena",
-      "detail": "Facing inoperable cancer, she ended her own life, having written that a last duty is to choose one’s own way out.",
+      "detail": "She had inoperable cancer and ended her own life with chloroform, leaving a note in which she defended her right to do so.",
       "kind": "author"
     },
     {

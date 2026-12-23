@@ -213,17 +213,17 @@ const editionUpdateBooks = [
     overview: [
       'An Ancient Mariner stops a wedding guest and describes a voyage southwards beyond the equator into mist, snow and ice. When an albatross appears through the fog, the crew welcomes and feeds it. Without explaining why, the Mariner shoots the bird.',
       'The ship escapes the ice but becomes trapped beneath a burning sun. The dead bird is hung around the Mariner’s neck, and a spectral vessel arrives carrying Death and Life-in-Death. He survives the loss of the crew and watches their bodies rise to work the ship.',
-      'His return does not end the punishment. At unpredictable moments he must find another person and tell the story. The poem therefore presents narration itself as burden, penance and uncertain contact.',
-      'Coleridge’s later marginal gloss tries to explain the crime and the supernatural powers pursuing the ship. Its confident statements do not always agree with the verse, creating a second interpretive voice on the same page.'
+      'He comes home, and his punishment does not end. At uncertain times a pain comes over him, and he has to find another person and tell the story before he can be free of it.',
+      'In 1817 Coleridge added notes in the margin, in the manner of an old commentator, which explain the crime and the powers that pursue the ship. They are more confident than the verse, and do not always agree with it.'
     ],
     editorial: [
       'Notes at the foot of the page explain unfamiliar words and nautical and historical references, and record the main changes between the printings made in Coleridge’s lifetime.',
       'The introduction covers Coleridge’s work with William and Dorothy Wordsworth, voyage narratives and ballad sources, the 1798 publication, the gloss, the unusual verse form and the long history of revision.'
     ],
     topics: [
-      { title: 'Crime without motive', body: 'The unexplained killing makes guilt and interpretation more difficult than a simple moral fable would allow.' },
-      { title: 'Verse and gloss', body: 'Poem and commentary occupy the page together but do not always tell exactly the same story.' },
-      { title: 'Compelled narration', body: 'The Mariner survives by telling his story again and again, as a punishment and as a way of reaching other people.' }
+      { title: 'Crime without motive', body: 'The Mariner never says why he shot the bird, and nobody asks him. The gloss says only that he did it ‘inhospitably’.' },
+      { title: 'Verse and gloss', body: 'The verse and the gloss are printed side by side, and do not always tell quite the same story.' },
+      { title: 'Compelled narration', body: 'The Mariner has to tell his story again and again. It relieves his pain for a time, and it leaves his listener ‘like one that hath been stunned’.' }
     ]
   }),
   inCollection('romantic', {

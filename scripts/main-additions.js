@@ -361,72 +361,72 @@ module.exports = [
     editionKind: 'Complete novel with chapter summaries, notes, historical context and material for further study.',
     deck: 'In Puritan Boston in the 1640s, Hester Prynne is made to stand on the scaffold with her baby and to wear a scarlet A on her dress for the rest of her life. She will not say who the father is. The minister who urges her to name him is Arthur Dimmesdale, and her husband, who has arrived in the town that day under a false name, is watching from the crowd.',
     facts: [
-      { label: '1850', text: 'Ticknor, Reed and Fields published the novel in Boston; Hawthorne called it “A Romance”.' },
-      { label: '24 chapters', text: 'The main narrative follows the long introductory sketch “The Custom-House”.' },
-      { label: 'Three scaffolds', text: 'Public exposure, a secret night vigil and a daylight confession organise the book.' },
-      { label: 'Seven years', text: 'The central action follows Hester and Pearl from infancy to the Election Day conclusion.' }
+      { label: '1850', text: 'Ticknor, Reed and Fields published the novel in Boston, with the subtitle ‘A Romance’.' },
+      { label: '24 chapters', text: 'The story is preceded by a long introductory sketch, ‘The Custom-House’.' },
+      { label: 'Three scaffolds', text: 'There are three scenes at the scaffold, one near the beginning of the book, one in the middle and one at the end.' },
+      { label: 'Seven years', text: 'Pearl is a baby in the first scene and seven years old in the last.' }
     ],
     edition: [
-      'The book begins twice. “The Custom-House” claims an embroidered letter and old papers as the source of the romance; the main story opens in Puritan Boston as Hester emerges from prison. Archive and invention are placed beside each other before the reader can treat any sign as self-explanatory.',
-      'This Astor Library edition presents the complete novel with chapter summaries and contextual notes. Longer material follows the Custom House, Puritan Boston, romance, the three scaffold scenes, the unstable A, symbolism, narration, character and reception.',
-      'Hawthorne’s ambiguity is left open; no object in the book is given a single meaning. Evidence is kept apart from interpretation, which matters in a book where public certainty is one of the most dangerous forms of power.'
+      'In ‘The Custom-House’ Hawthorne describes the office in Salem where he was employed, and says that he found an old embroidered letter there with some papers about the woman who had worn it. The letter and the papers are invented. The story itself begins in Boston two hundred years earlier, as Hester Prynne comes out of prison with her child in her arms.',
+      'This Astor Library edition has the complete novel with chapter summaries and notes. There are longer sections on the Custom House, Puritan Boston, what Hawthorne meant by a romance, the three scaffold scenes, the letter, the narrator, the characters and the book’s reception.',
+      'Hawthorne often gives two or three explanations of the same event and does not choose between them. The notes explain what the choices are, and leave them to the reader.'
     ],
-    movementTitle: 'Seven years in Boston.',
-    movementIntro: 'The scaffold returns each time the relation between secrecy and public knowledge changes.',
+    movementTitle: 'The story',
+    movementIntro: 'Hester and Dimmesdale in Boston, from her punishment to his confession seven years later.',
     movements: [
-      { label: 'Exposure', title: 'Prison door and first scaffold', body: 'Hester emerges with Pearl and the A. She refuses to name the father and recognises her absent husband in the crowd.' },
-      { label: 'Edge', title: 'Hester at the edge of town', body: 'Hester supports herself through needlework. Chillingworth assumes a new name and binds her to secrecy while seeking Pearl’s father.' },
-      { label: 'Surveillance', title: 'Physician and minister', body: 'Chillingworth moves into Dimmesdale’s household. A midnight scaffold vigil imitates confession without accepting daylight.' },
-      { label: 'Forest', title: 'The forest meeting', body: 'Hester reveals Chillingworth’s identity to Dimmesdale and plans Europe. Pearl will not cross the brook until the A is restored.' },
-      { label: 'Confession', title: 'The last scaffold', body: 'After the Election Sermon, Dimmesdale acknowledges Hester and Pearl, confesses and dies. Hester later returns and resumes the letter.' }
+      { label: 'Exposure', title: 'Prison door and first scaffold', body: 'Hester is made to stand on the scaffold for three hours with her baby and the letter. She refuses to name the father. In the crowd she sees her husband, who was thought to have been lost at sea.' },
+      { label: 'Edge', title: 'Hester at the edge of town', body: 'Her husband calls himself Roger Chillingworth, and makes her promise not to tell anyone who he is. He means to find out the father’s name. Hester lives on the edge of the town and supports herself and Pearl by sewing.' },
+      { label: 'Surveillance', title: 'Physician and minister', body: 'Dimmesdale falls ill, and Chillingworth comes to live with him as his doctor. One night the minister goes and stands on the scaffold, where nobody can see him. Hester and Pearl pass by, and he calls them up to stand beside him.' },
+      { label: 'Forest', title: 'The forest meeting', body: 'Hester meets Dimmesdale in the forest and tells him who his doctor is. They agree to take a ship to Europe. She throws away the letter, and Pearl will not come to her until she has put it on again.' },
+      { label: 'Confession', title: 'The last scaffold', body: 'Dimmesdale preaches the Election Sermon, and then climbs the scaffold with Hester and Pearl, confesses and dies. Hester takes Pearl abroad. Many years later she comes back alone, and wears the letter again.' }
     ],
-    readingTitle: 'The letter, the scaffold and Pearl.',
+    readingTitle: 'The letter, the scaffold and Pearl',
     readings: [
       {
         label: 'The A',
         title: 'The letter',
         paragraphs: [
-          'The authorities intend the A as a fixed public sentence. Hester’s elaborate embroidery changes it before she reaches the scaffold. Later neighbours read “Able”, while an A-shaped light is interpreted as “Angel” and Dimmesdale sees judgement.',
-          'The letter still governs where Hester lives and how strangers see her. Meaning is not limitless; it is disputed. The book shows communities and individuals forcing stories onto marks, bodies and events.'
+          'The magistrates order Hester to wear the letter, and she embroiders it in gold thread. Years later, when she has nursed the sick and helped the poor, people say that it stands for ‘Able’. On the night of Governor Winthrop’s death a great letter A is seen in the sky. Dimmesdale thinks that it is meant for him, and the sexton tells him the next day that the town has taken it to mean ‘Angel’.',
+          'None of this alters her position very much. Strangers still stare at her, and she still lives by herself outside the town. When she takes the letter off in the forest she looks young again, and before she goes home she has had to put it on again.'
         ]
       },
       {
         label: 'The scaffold',
         title: 'The scaffold',
         paragraphs: [
-          'The first scaffold makes Hester visible, protects Dimmesdale behind his office and lets Chillingworth watch without disclosure. The midnight return gives Dimmesdale the form of confession without its public cost.',
-          'The final scene occurs in daylight, yet witnesses later disagree about what appeared on Dimmesdale’s chest and some deny confession. Revelation ends his secrecy but cannot control the accounts made from it.'
+          'In the first scene Hester stands on the scaffold alone with her child, while Dimmesdale is on the balcony above with the governor and the clergy. He is told to persuade her to give the father’s name. In the second he stands where she stood, but it is midnight and the town is asleep. Pearl asks him if he will stand there with them tomorrow at noon, and he says that he will not.',
+          'In the third scene he does what Pearl asked. Afterwards the people who were there cannot agree about what they saw on his breast. Some of them say that there was nothing at all, and that he did not confess to anything.'
         ]
       },
       {
         label: 'Pearl',
         title: 'Pearl',
         paragraphs: [
-          'Adults repeatedly make Pearl carry meanings she did not choose. She is called the living scarlet letter, treated as evidence of sin and examined to see whether Hester may keep her. Her questions expose what the adults will not say.',
-          'The ending partly releases her from that work. Dimmesdale’s recognition, Chillingworth’s inheritance and a life only inferred elsewhere allow the child once treated as a symbol to possess a future beyond the narrator’s interpretation.'
+          'Hester dresses Pearl in crimson and gold to match the letter, and some of the townspeople think that she is the child of a demon. The magistrates consider taking her away from her mother. She is clever and wild, and has no friends of her own age. She asks why the minister keeps his hand over his heart, and nobody will tell her.',
+          'On the scaffold Dimmesdale asks her to kiss him, and she does, and cries. The narrator says that her tears were a promise that she would not always be at odds with the world. Chillingworth leaves her his money. She seems to marry and live abroad, though we hear of it only through rumours and through the letters and presents that come to her mother.'
         ]
       }
     ],
-    contextTitle: 'Puritan Boston.',
+    contextTitle: 'Hawthorne and Puritan Boston',
     contexts: [
-      { label: 'History', title: 'Hawthorne and the 1640s', body: 'Historical figures appear, but the romance is not a documentary reconstruction. Hawthorne uses Puritan Boston to examine punishment, authority and inherited guilt from nineteenth-century America.' },
-      { label: 'Form', title: 'Romance and uncertainty', body: 'The Custom-House invents archival origins. Within the story, the narrator offers natural and supernatural explanations without deciding between them, making readers experience the desire for verdicts.' },
-      { label: 'Inheritance', title: 'Ancestry and office', body: 'Hawthorne’s ancestors included a Salem witch-trial judge. His own Custom House employment adds another history of institutions, patronage and judgement to the frame.' }
+      { label: 'History', title: 'Hawthorne and the 1640s', body: 'Governor Bellingham, John Wilson and Mistress Hibbins were real people. Hester, Dimmesdale and Chillingworth were not. Hawthorne had read a good deal about early New England, and altered dates and details when it suited him.' },
+      { label: 'Form', title: 'Romance and uncertainty', body: 'By calling the book a romance Hawthorne claimed the right to include things that would be out of place in a novel about ordinary life. When something strange happens the narrator generally gives a natural explanation and a supernatural one, and leaves the choice to us.' },
+      { label: 'Inheritance', title: 'Ancestry and office', body: 'One of Hawthorne’s ancestors was remembered for his harshness to a Quaker woman, and another was a judge at the Salem witch trials. In ‘The Custom-House’ he says that he takes the shame of it upon himself. He had lost his own post there in 1849, when the government changed.' }
     ],
-    figuresTitle: 'Characters.',
+    figuresTitle: 'Characters',
     figures: [
-      { name: 'Hester Prynne', body: 'A skilled needleworker, mother and object of discipline who develops an independent life without escaping the letter’s history.' },
-      { name: 'Pearl', body: 'Hester’s observant daughter, repeatedly made to serve as a symbol while asking the clearest questions.' },
-      { name: 'Arthur Dimmesdale', body: 'A revered minister whose public eloquence grows as secrecy damages his body and freedom.' },
-      { name: 'Roger Chillingworth', body: 'Hester’s husband, who comes to Boston under a false name and makes revenge his life’s work.' },
-      { name: 'The Custom-House narrator', body: 'A version of Hawthorne whose irony and uncertainty make evidence and authorship part of the story.' },
-      { name: 'Puritan Boston', body: 'A collective judging voice whose verdict on Hester changes without ever becoming harmless.' }
+      { name: 'Hester Prynne', body: 'A needlewoman, condemned to wear the letter. She brings up her child alone, and will not say who the father is.' },
+      { name: 'Pearl', body: 'Hester’s daughter, a lively and difficult child who asks questions that nobody wants to answer.' },
+      { name: 'Arthur Dimmesdale', body: 'A young minister, greatly admired for his sermons. He is Pearl’s father, and cannot bring himself to say so.' },
+      { name: 'Roger Chillingworth', body: 'Hester’s husband, a scholar who comes to Boston under a false name and lives for revenge.' },
+      { name: 'The Custom-House narrator', body: 'The narrator of the introductory sketch, who is very like Hawthorne himself.' },
+      { name: 'Puritan Boston', body: 'The people of the town, who are harsh to Hester at first and become proud of her.' }
     ],
     questions: [
-      { title: 'Why does Hester return?', body: 'Is resuming the letter an act of reclamation, acceptance or recognition that the past cannot be cleanly left?' },
-      { title: 'What does confession repair?', body: 'What changes when Dimmesdale speaks, and what remains beyond repair after he has spoken?' },
-      { title: 'Why is revenge worse than discovery?', body: 'Why does the romance condemn Chillingworth’s chosen purpose even when he discovers a factual truth?' },
-      { title: 'Where does Pearl go?', body: 'Does her uncertain life beyond Boston free her from symbolism or place her outside the narrator’s interest?' }
+      { title: 'Why does Hester return?', body: 'Hester was free to stay abroad with Pearl. Why does she come back, and why does she put on the letter again?' },
+      { title: 'What does the confession change?', body: 'What difference does Dimmesdale’s confession make to Hester, to Pearl and to the people who hear it?' },
+      { title: 'Is Chillingworth worse than the lovers?', body: 'Chillingworth is right about Dimmesdale. Why does the book blame him more than it blames the lovers?' },
+      { title: 'Where does Pearl go?', body: 'We are not told for certain what became of Pearl. Why might Hawthorne have left it uncertain?' }
     ],
     sources: [
       { href: 'https://www.gutenberg.org/ebooks/25344', label: 'Project Gutenberg: complete text of The Scarlet Letter' },
