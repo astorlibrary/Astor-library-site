@@ -367,101 +367,101 @@ module.exports = {
   },
 
   'oroonoko': {
-    heading: 'A “true history”',
+    heading: 'A ‘true history’',
     introduction: [
-      'Oroonoko: or, The Royal Slave moves between Coramantien on the West African coast and the English colony of Surinam. Its hero, a prince and a general, loses Imoinda to his grandfather the king, finds her again as a slave in Surinam, and leads a rising when the promises of freedom made to him come to nothing. The story moves as fast as a romance, and the narrator keeps telling us that she saw much of it herself.',
-      'That claim is the difficulty. The book names real colonists and real places, but it also idealises its hero in the European language of rank and honour. It condemns the treachery and cruelty done to Oroonoko without condemning slavery itself. Behn attacks the dishonesty of the colonists, but the book is not an abolitionist work; organised British abolitionism came a century later.'
+      'The first half of Oroonoko: or, The Royal Slave takes place in Coramantien, on the coast of West Africa, and the second in the English colony of Surinam. The hero is a prince and a general. He loses Imoinda to his grandfather, the king, finds her again as a slave in Surinam, and leads a rising when he realises that nobody means to set him free. Behn tells the story as if it were a romance, and says several times that she saw much of it herself.',
+      'Some of the colonists whom she names are known to have lived in Surinam. Oroonoko himself speaks and behaves like the hero of a French romance, and no other record of him has been found. Behn is angry at the way in which he is cheated and killed. She does not say that slavery is wrong, and there was no organised movement against it in Britain until a century later.'
     ],
     movementHeading: 'The story.',
-    movementDeck: 'The narrative’s two geographies are joined by commerce, broken oaths and competing ideas of honour.',
-    archiveHeading: 'Behn beside a map of English Guiana.',
-    archiveDeck: 'The portrait and seventeenth-century map restore a writer and colonial geography that the narrator’s confident first-person account cannot by itself verify.',
-    closeReadingHeading: 'Witness and rank.',
-    closeReadingDeck: 'Three phrases show how the narrative talks about truth, trade and the promises made again and again to Oroonoko and Imoinda.',
-    sourcesHeading: 'The narrative and the colonial record.',
-    sourcesDeck: 'First-edition text, archive catalogues and histories of Surinam help separate Behn’s literary authority from claims that remain disputed.',
+    movementDeck: 'In Africa and in Surinam Oroonoko deals with Englishmen who give him their word and break it.',
+    archiveHeading: 'A portrait of Behn and a map of Guiana',
+    archiveDeck: 'The portrait is usually said to be of Behn. The map was published in Paris in 1656, a few years after the English had settled in Surinam.',
+    closeReadingHeading: 'Three phrases',
+    closeReadingDeck: 'Two come from the title page and one from the opening of the story.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'The text of the first edition, and histories of Behn and of Surinam.',
     movements: [
       {
         title: 'Coramantien: love under royal power',
         body: [
-          'Oroonoko loves Imoinda, the daughter of the general who died saving his life, but his grandfather the king wants her and takes her into the Otan, his household of women. When the lovers are discovered, the king sells Imoinda into slavery and lets Oroonoko believe she has been put to death.',
-          'Coramantien is not a world without slavery. Captives taken in war are sold to European traders, and Oroonoko sells them himself. The book treats his own enslavement as a betrayal; it does not object to the trade he took part in.'
+          'Imoinda is the daughter of the general who died saving Oroonoko’s life. Oroonoko has promised to marry her, but his grandfather, who is over a hundred, sends her the royal veil and takes her into the Otan, his household of women. The lovers meet in secret and are discovered. The king sells Imoinda as a slave, and tells Oroonoko that she is dead.',
+          'Slavery exists in Coramantien already. Prisoners taken in war are sold to European ships, and Oroonoko himself has sold a great many of them to the captain who will later kidnap him.'
         ]
       },
       {
-        title: 'The captain’s invitation and the middle passage',
+        title: 'The captain’s invitation and the voyage to Surinam',
         body: [
-          'An English captain who has traded with Oroonoko invites him and his companions aboard to dine, then puts them in chains. Oroonoko refuses food until the captain gives his word to free him when they reach land. The captain breaks it and sells him.',
-          'In Surinam he is bought by Trefry and renamed Caesar, and he finds Imoinda, now called Clemene, among the slaves. She becomes pregnant, and the freedom he has been promised keeps being put off.'
+          'An English captain who has often bought slaves from Oroonoko invites him and his friends to dinner on board, makes them drunk and puts them in irons. They refuse to eat until the captain promises to free them when they reach land. He breaks the promise and sells them in Surinam.',
+          'Oroonoko is bought by a Cornishman named Trefry, who admires him and gives him the name of Caesar. On the plantation he finds Imoinda, who is now called Clemene, and they are married. She becomes pregnant. He is told again and again that he will be freed when the governor arrives.'
         ]
       },
       {
         title: 'Broken promises, rising and execution',
         body: [
-          'Oroonoko persuades the enslaved men to escape with him. When the deputy governor, Byam, offers terms, Oroonoko surrenders, and is then seized and whipped.',
-          'Rather than leave Imoinda and their child to slavery, he kills her, with her consent, and is found beside her body. He is executed by being cut to pieces, and the narrator reports that he smoked his pipe until he died. Her horror is directed at the colonists, but she does not ask us to approve everything Oroonoko does.'
+          'Oroonoko persuades the other slaves to run away with him, and is pursued by the militia. When most of the others have given up he surrenders, because Byam, the deputy governor, has promised in writing that he will not be punished. He is tied to a post and whipped.',
+          'He decides to kill Byam, and knows that he will die for it. So that Imoinda will not be left to his enemies he kills her first, with her consent, and then cannot bring himself to leave her body. He is found there some days later. He is put to death by being cut to pieces, and the narrator says that he went on smoking his pipe until his second arm was cut off.'
         ]
       }
     ],
     closeReadings: [
       {
-        phrase: 'A True History',
+        phrase: '‘A True History’',
         title: 'The claim to truth',
         body: [
-          'The title page calls the book a true history. In the 1680s “history” could mean almost any narrative of events, so the word promises less than it seems to, and the narrator’s confidence is no reason to stop checking her account against other records.',
-          'Behn was by then an established playwright, and the book is built like a play, with set speeches and staged recognitions.'
+          'In the 1680s a great many works of fiction were called histories, and some of them were called true ones, so the words on the title page would not have told a buyer whether the story had really happened.',
+          'Behn had been writing plays for nearly twenty years. The set speeches and the scene in which Oroonoko finds Imoinda alive are all of the kind that she used on the stage.'
         ]
       },
       {
-        phrase: 'The Royal Slave',
+        phrase: '‘The Royal Slave’',
         title: 'The title',
         body: [
-          '“The Royal Slave” joins two conditions the book treats as incompatible. Oroonoko’s enslavement shocks the narrator because he was born to rule, and the book never settles whether it objects to slavery or to the enslavement of a prince.',
-          'Imoinda and the other enslaved people, most of them unnamed, keep the question open, though the narrator’s language keeps returning to nobility.'
+          'The title puts together two words that Behn’s readers would have expected to be opposites. What shocks the narrator is that a prince has been made a slave. She is much less troubled by the slavery of the people whom he sold.',
+          'Oroonoko thinks in the same way at first. In the speech before the rising he asks the others why they should be slaves to such people as the colonists, and when they give in he says that they were born to be slaves.'
         ]
       },
       {
-        phrase: 'an eye-witness',
+        phrase: '‘an eye-witness’',
         title: 'The narrator’s voice',
         body: [
-          'The narrator says she saw much of what happened in Surinam, and explains why she was absent at the worst moments. Those explanations place her inside the colonial society that could watch Oroonoko without freeing him.',
-          'How long Behn was in Surinam, and the details of her life there, are disputed by her biographers. The book’s claim to be an eyewitness account is part of its design, and it cannot prove itself.'
+          '‘I was myself an eye-witness to a great part of what you will find here set down,’ the narrator says, and adds that Oroonoko told her the rest. She was away from the plantation when he was whipped and again when he died, and explains why each time. She had also been asked by the other colonists to keep him talking, and to find out what he meant to do.',
+          'Most biographers now believe that Behn was in Surinam in the early 1660s, though they disagree about how long she stayed and what she was doing there. If so, she could have known the places and some of the people. It does not follow that the story is true.'
         ]
       }
     ],
-    contextHeading: 'English Surinam, Atlantic slavery and a disputed eyewitness.',
-    contextDeck: 'The work belongs to colonial history while resisting any simple conversion into documentary testimony.',
+    contextHeading: 'Surinam and the slave trade',
+    contextDeck: 'The colony, the trade that supplied it with slaves, and what later writers did with the story.',
     contexts: [
       {
         label: 'Colony',
         title: 'Willoughbyland before Dutch rule',
         body: [
-          'English settlement in Surinam expanded under Francis, Lord Willoughby, and depended on plantation production and enslaved labour. The colony passed to Dutch control in 1667, though territorial arrangements continued to be negotiated. Behn published Oroonoko in 1688, writing about an earlier English colonial world from Restoration London.',
-          'The story names real colonists and describes rivers, plants, animals and Indigenous communities. The detail gives the setting weight, but a European narrator chose it and arranged it to serve the plot.'
+          'Francis, Lord Willoughby, founded an English colony in Surinam in 1650, and it was known as Willoughbyland. It grew sugar, and depended on the labour of slaves. The Dutch captured it in 1667 and were allowed to keep it at the peace. When Behn published the book in 1688 the colony had been Dutch for twenty years, and her narrator says that the late king would never have parted with it so easily if he had known what it was worth.',
+          'The narrator describes an armadillo, an electric eel, the orange groves and a visit to an Indian village, in the manner of the travel books that were popular at the time. Some of the details could have been taken from those books.'
         ]
       },
       {
         label: 'Atlantic systems',
         title: 'Coramantien and the trade in captives',
         body: [
-          '“Coramantien” points towards the English trading world around Kormantin on the Gold Coast. The narrative joins warfare and captive sale in West Africa to European shipping and American plantation slavery. Oroonoko can occupy both sides of that commerce before betrayal makes him its victim.',
-          'The book condemns the cruelty done to Oroonoko while keeping its assumptions about rank and conquest, and about who deserves to be free.'
+          '‘Coramantien’ is Kormantin, on the coast of what is now Ghana, where the English had a trading fort. Behn’s account of the war there, the sale of the prisoners and the captain who comes to buy them describes, in outline, how the trade worked.',
+          'The author says plainly that the captain and Byam have behaved badly. She takes it for granted that there will be plantations, and that somebody will be bought to work on them.'
         ]
       },
       {
         label: 'Afterlife',
         title: 'From prose history to stage tragedy',
         body: [
-          'Thomas Southerne adapted the story for the stage in 1695, changing its characters and plot; in his version Imoinda is white. The play was revived throughout the eighteenth century, and for much of it the story was better known from Southerne than from Behn.',
-          'Later opponents of slavery drew on the story’s broken oaths, sale and torture. That later use does not make Behn’s narrative of 1688 an abolitionist work.'
+          'Thomas Southerne turned the story into a tragedy in 1695, and added a comic plot about two sisters looking for husbands. In his version Imoinda is white. The play was revived throughout the eighteenth century, and many people knew the story only from that.',
+          'In the second half of the eighteenth century, new versions of the play cut the comedy and turned the tragedy into an argument against slavery. That argument is not in Behn.'
         ]
       }
     ],
     chronology: [
-      { date: 'Early 1660s', title: 'The claimed Surinam setting', body: 'The narrative points back to the period of English colonial rule associated with Willoughbyland.' },
-      { date: '1667', title: 'Dutch control', body: 'Surinam passes from English to Dutch rule in the settlements following the Second Anglo-Dutch War.' },
+      { date: 'Early 1660s', title: 'The claimed Surinam setting', body: 'The years in which the story is set, when Surinam was an English colony.' },
+      { date: '1667', title: 'Dutch control', body: 'Surinam becomes Dutch at the end of the Second Anglo-Dutch War.' },
       { date: '1688', title: 'First publication', body: 'William Canning publishes Oroonoko: or, The Royal Slave in London.' },
-      { date: '1695', title: 'Southerne’s adaptation', body: 'Thomas Southerne’s tragedy, with a changed plot and a white Imoinda, is staged in London.' }
+      { date: '1695', title: 'Southerne’s adaptation', body: 'Thomas Southerne’s tragedy is staged in London. Imoinda is white in it.' }
     ],
     gallery: [
       {

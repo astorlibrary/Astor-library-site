@@ -738,11 +738,13 @@ for (const book of editionUpdateData) {
   const overrides = editionSectionOverrides[book.slug];
   for (const id of ['work', 'editorial', 'reading']) {
     const section = overrides?.[id];
-    if (!section?.heading || !section?.note) {
-      failures.push(href + ' is missing its ' + id + ' section heading or note override');
+    // The note under a heading is optional: it is left out where it would
+    // only repeat the paragraphs below it.
+    if (!section?.heading || ('note' in section && !section.note)) {
+      failures.push(href + ' is missing its ' + id + ' section heading, or has an empty note');
       continue;
     }
-    if (!html.includes('<h2>' + section.heading + '</h2>') || !html.includes('<p>' + section.note + '</p>') && !html.includes('<p class="book-editorial-note">' + section.note + '</p>')) {
+    if (!html.includes('<h2>' + section.heading + '</h2>') || section.note && !html.includes('<p>' + section.note + '</p>') && !html.includes('<p class="book-editorial-note">' + section.note + '</p>')) {
       failures.push(href + ' does not preserve its exact ' + id + ' heading and note');
     }
   }

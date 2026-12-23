@@ -112,9 +112,7 @@ function passageRoutes(html, context) {
     }
 
     if (bookHref) {
-      const own = /^(?:The full (?:Astor|reading) page|Read the full Astor page)/.test(paragraph)
-        ? paragraph.replace(/^Read the full Astor page for (\S)/, (match, letter) => letter.toUpperCase())
-        : '';
+      const own = paragraph.replace(/^Read the full Astor page for (\S)/, (match, letter) => letter.toUpperCase());
       items.push(item(bookHref, 'The Astor edition', own));
     }
     if (studyHref) {

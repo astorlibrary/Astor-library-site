@@ -2214,6 +2214,20 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   width: fit-content;
 }
 
+/* Sources that carry a note: one to a line, with the note under the name. */
+.al-work-sources .book-source-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.al-work-sources .book-source-grid a {
+  width: fit-content;
+}
+
+.al-work-sources .book-source-grid :is(strong, span) {
+  display: block;
+}
+
 .al-work-foot {
   padding-top: 8px;
   padding-bottom: 72px;

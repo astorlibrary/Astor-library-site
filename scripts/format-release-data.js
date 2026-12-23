@@ -56,25 +56,25 @@ const books = [
       'Documents on spiritualism and psychical research'
     ],
     facts: [
-      { label: 'Eight stories', text: 'The collection runs from The Old Nurse’s Story to The Judge’s House.' },
-      { label: 'Four poems', text: 'Complete poems sit beside the prose.' },
-      { label: '1844–1901', text: 'The collection brings together stories, poems and documents across these years.' },
-      { label: 'Documentary context', text: 'Spiritualism and psychical research are represented through historical documents.' }
+      { label: 'Eight stories', text: 'From Elizabeth Gaskell’s ‘The Old Nurse’s Story’ (1852) to Bram Stoker’s ‘The Judge’s House’ (1891).' },
+      { label: 'Four poems', text: 'The poets are Thomas Hood, Dante Gabriel Rossetti and Christina Rossetti.' },
+      { label: '1844–1901', text: 'The dates of the earliest and latest pieces in the book.' },
+      { label: 'Documentary context', text: 'Contemporary accounts of séances and of psychical research are printed in a separate section.' }
     ],
     overview: [
-      'Victorian Ghost Stories follows the supernatural across the second half of the nineteenth century. Haunted rooms, uncanny journeys and disturbed domestic spaces are placed beside the historical conditions in which Victorian readers encountered them.',
-      'The eight complete stories are ‘The Old Nurse’s Story’, ‘The Haunted and the Haunters’, ‘The Cold Embrace’, ‘The Phantom Coach’, ‘The Signal-Man’, ‘The Open Door’, ‘Man-Size in Marble’ and ‘The Judge’s House’.',
-      'Four complete poems extend the collection beyond short fiction. Together, the poetry and prose show how apparitions, warnings, haunted houses, railway danger and the return of the dead moved between literary forms.',
-      'A chronology and documentary material on spiritualism and psychical research place the stories beside changing efforts to investigate, report and explain supernatural experience.'
+      'In the second half of the nineteenth century nearly every magazine wanted a ghost story for its Christmas number, and many of the best-known novelists wrote them. This collection prints eight, with four poems and a selection of documents about spiritualism.',
+      'The stories are ‘The Old Nurse’s Story’, ‘The Haunted and the Haunters’, ‘The Cold Embrace’, ‘The Phantom Coach’, ‘The Signal-Man’, ‘The Open Door’, ‘Man-Size in Marble’ and ‘The Judge’s House’.',
+      'Three of them are about haunted houses. In others the ghost is met on a railway line, on a moorland road, in a ruin and near a country church, and in ‘The Cold Embrace’ it follows a man across Europe.',
+      'The documents show that many people at the time thought ghosts could be investigated. Some of them held séances, and others tried to catch the mediums cheating.'
     ],
     editorial: [
-      'The stories and poems are printed complete. Notes explain unfamiliar references and give the historical background without breaking into the texts.',
-      'The fiction, the poetry and the documents are kept apart, so the literary ghosts can be read beside what people were writing about séances and psychical research at the same time.'
+      'The stories and poems are complete. Notes explain unfamiliar references and customs, and a chronology shows when each piece was first published.',
+      'The documents are kept in a section of their own, so that nobody need take a story for a report or a report for a story.'
     ],
     topics: [
-      { title: 'Haunted places', body: 'Houses, roads and railway lines, the most familiar Victorian places, are where the danger comes from.' },
-      { title: 'Seeing and believing', body: 'The stories test testimony and perception while the documents show how supernatural claims were discussed outside fiction.' },
-      { title: 'A changing tradition', body: 'The chronology makes it possible to follow the ghost story across more than half a century of Victorian publishing.' }
+      { title: 'Haunted places', body: 'Most of the ghosts appear in places that a Victorian reader knew well, such as a rented house or a railway cutting.' },
+      { title: 'Seeing and believing', body: 'In several of the stories the person who has seen the ghost is not believed. The documents show real investigators asking the same questions.' },
+      { title: 'A changing tradition', body: 'The stories were published between 1852 and 1891, and the chronology places them among other ghost stories of the time.' }
     ]
   }),
   inCollection('american', {
@@ -129,9 +129,9 @@ const books = [
     ],
     facts: [
       { label: '1688', text: 'Oroonoko was first published in this year.' },
-      { label: 'First-edition basis', text: 'Substantive wording is retained while spelling, punctuation and capitalisation are modernised.' },
-      { label: 'Fourteen parts', text: 'Editorial divisions make Behn’s continuous narrative easier to navigate.' },
-      { label: 'Evidence tested', text: 'The supporting material examines the disputed evidence for Behn’s visit to Surinam.' }
+      { label: 'First-edition basis', text: 'Behn’s words are kept. Spelling, punctuation and capitals are modernised.' },
+      { label: 'Fourteen parts', text: 'Behn wrote the story without chapters. The editor has divided it into fourteen parts.' },
+      { label: 'Evidence tested', text: 'The essays examine the evidence that Behn had been to Surinam.' }
     ],
     overview: [
       'Published in 1688, Oroonoko tells the story of an African prince betrayed by an English slave-trading captain and transported to the colony of Surinam.',
@@ -140,13 +140,13 @@ const books = [
       'The edition follows the first edition in substantive wording while modernising spelling, punctuation and capitalisation. Fourteen editorial parts provide reference points in the otherwise continuous narrative.'
     ],
     editorial: [
-      'The text is modernised, with notes and summaries, a chronology, a glossary and sources for the history.',
-      'The essays cover Behn’s disputed visit to Surinam, the real colonists named in the book, Willoughbyland, the seventeenth-century slave trade, Coramantien, and the later life of the story on the stage and in print.'
+      'The text is modernised and has footnotes and a summary of each part. There are also a chronology, a glossary and a list of sources.',
+      'The essays deal with Behn’s visit to Surinam, the real colonists named in the book, Willoughbyland, the slave trade in the seventeenth century, Coramantien, and the later history of the story on the stage and in print.'
     ],
     topics: [
-      { title: 'Promise and betrayal', body: 'Commercial and colonial authority repeatedly makes promises of freedom that it has the power to break.' },
-      { title: 'Narrative and evidence', body: 'The edition distinguishes the story’s claim to witnessed history from the disputed record of Behn’s life.' },
-      { title: 'Surinam and Coramantien', body: 'The geographical contexts connect the narrative to English colonisation and Atlantic slave trading.' }
+      { title: 'Promise and betrayal', body: 'Oroonoko is promised his freedom by the captain, by Trefry and by the governor’s deputy, and none of them gives it to him.' },
+      { title: 'Narrative and evidence', body: 'What Behn says that she saw is compared with what is known about her life.' },
+      { title: 'Surinam and Coramantien', body: 'The notes describe the English fort in West Africa and the English colony in South America.' }
     ]
   }),
   inCollection('modern', {
@@ -164,25 +164,25 @@ const books = [
       'A table of first-edition and later readings'
     ],
     facts: [
-      { label: 'Fifteen poems', text: 'The collection includes Easter, 1916, The Second Coming and A Prayer for My Daughter.' },
+      { label: 'Fifteen poems', text: 'Among them are ‘Easter, 1916’, ‘The Second Coming’ and ‘A Prayer for My Daughter’.' },
       { label: 'Cuala Press', text: 'It was printed in 1920 and published in 1921.' },
       { label: 'Four hundred copies', text: 'The original Cuala edition was limited to this number.' },
-      { label: 'Original readings', text: 'The Cuala wording is retained where Yeats later revised the poems.' }
+      { label: 'Original readings', text: 'The poems are printed as they stood in 1921, before Yeats revised some of them.' }
     ],
     overview: [
-      'Printed by the Cuala Press in 1920 and published in 1921, Michael Robartes and the Dancer contains fifteen poems from a decisive period in Yeats’s work.',
-      'The collection includes Easter, 1916, The Second Coming, The Rose Tree, On a Political Prisoner and A Prayer for My Daughter.',
-      'The original Cuala edition was limited to four hundred copies. The National Library of Ireland confirms both the size of the printing and the All Souls’ Day 1920 colophon.',
-      'This edition follows the Cuala text without modernising spelling or punctuation. Yeats’s Preface and two Notes are preserved, while a table records significant readings that he later changed.'
+      'Yeats wrote most of these fifteen poems between 1916 and 1920, in the years of the Easter Rising, his marriage, the birth of his daughter and the war with Britain.',
+      'The best known are ‘Easter, 1916’, ‘The Second Coming’ and ‘A Prayer for My Daughter’. Four shorter poems, ‘Sixteen Dead Men’, ‘The Rose Tree’, ‘On a Political Prisoner’ and ‘The Leaders of the Crowd’, also deal with Irish politics.',
+      'The book was printed by hand at the Cuala Press in Dublin. The printing was finished on All Souls’ Day, 1920, and four hundred copies were published in the following year.',
+      'This edition follows that text, in its original spelling and punctuation, and includes Yeats’s own Preface and two Notes. A table lists the more important changes that he made to the poems afterwards.'
     ],
     editorial: [
-      'The poems keep the wording of the Cuala Press edition, including the early readings in “The Second Coming”, with line numbers, summaries and explanatory notes.',
+      '‘The Second Coming’ is printed as it was in 1921, with ‘a waste of desert sand’ where later editions have ‘somewhere in sands of the desert’. The lines are numbered, and each poem has a summary and explanatory notes.',
       'The historical material covers the Easter Rising and Irish politics, Yeats’s marriage and the automatic writing, the figure of Michael Robartes, A Vision, Ballylee and the making of the collection.'
     ],
     topics: [
-      { title: 'Poems in their first book', body: 'The edition restores readings later altered by Yeats and records their subsequent history openly.' },
-      { title: 'Ireland and revolution', body: 'The Easter Rising and its political aftermath provide necessary contexts for several poems.' },
-      { title: 'Private systems', body: 'Marriage, automatic writing, Michael Robartes and A Vision connect personal history to Yeats’s developing symbolic thought.' }
+      { title: 'Poems in their first book', body: 'Yeats revised his poems all his life. Here they can be read as his first readers read them, and the later changes are listed.' },
+      { title: 'Ireland and revolution', body: 'Five poems deal with the Rising, the executions that followed it, and the politics of the next few years.' },
+      { title: 'Private systems', body: 'Yeats’s wife, George, produced pages of automatic writing in a kind of trance, and he built a theory of history out of them. Some of the poems make use of it.' }
     ]
   }),
   inCollection('romantic', {
@@ -272,25 +272,25 @@ const books = [
       'Notes, glossary, chronology and further reading'
     ],
     facts: [
-      { label: '1843–48', text: 'Dickens published five short Christmas books during these years.' },
-      { label: 'Four books', text: 'This collection reprints four of the five complete and unabridged.' },
-      { label: 'Begins with Scrooge', text: 'A Christmas Carol opens the volume.' },
-      { label: 'Ends with memory', text: 'The Haunted Man closes it with Redlaw’s bargain to forget sorrow.' }
+      { label: '1843–48', text: 'The years in which Dickens published his five Christmas books.' },
+      { label: 'Four books', text: 'Four of the five are printed here, complete.' },
+      { label: 'Begins with Scrooge', text: 'A Christmas Carol, the first and best known, opens the volume.' },
+      { label: 'Ends with memory', text: 'The Haunted Man, in which a chemist asks to forget his sorrows, closes it.' }
     ],
     overview: [
-      'Between 1843 and 1848, Dickens published five short books for the Christmas market. This collection brings together four of them as complete, unabridged texts.',
-      'A Christmas Carol follows Scrooge through memory, present responsibility and a possible future; The Chimes shows Trotty Veck the consequences of treating poverty as moral failure.',
-      'The Cricket on the Hearth turns on marriage, trust, misunderstanding and reconciliation around the Peerybingle household.',
-      'The Haunted Man and the Ghost’s Bargain gives Redlaw the power to forget sorrow, only for the loss of painful memory to destroy sympathy for other people.'
+      'In A Christmas Carol, a rich man who hates to part with his money is visited on Christmas Eve by the ghost of his partner and by three spirits. In The Chimes, a poor messenger has come to believe what the newspapers say about the poor, and the goblins of the church bells show him where that belief would lead.',
+      'The Cricket on the Hearth is about a carrier who is persuaded that his young wife is deceiving him. He sits up all night deciding what to do, and the cricket on his hearth reminds him what she is like.',
+      'In The Haunted Man, a chemist accepts a phantom’s offer to take away his painful memories. He loses his kindness with them, and so does everyone he meets.',
+      'The fifth book, The Battle of Life, is not included.'
     ],
     editorial: [
       'An introduction, and a headnote before each book, say when and how it first appeared. Each book is then printed complete.',
-      'Chapter summaries, notes and historical context make it easy to compare how four supernatural and domestic plots keep returning to poverty, family, memory and what people owe one another.'
+      'There are chapter summaries, footnotes and notes on the history behind each story.'
     ],
     topics: [
-      { title: 'Four Christmas forms', body: 'The volume makes it possible to compare structures and supernatural devices across Dickens’s short seasonal books.' },
+      { title: 'Four Christmas forms', body: 'Three spirits, the goblins of the bells, a cricket and a phantom each make somebody change his mind.' },
       { title: 'Poverty and judgement', body: 'A Christmas Carol and The Chimes show respectable people blaming the poor for being poor.' },
-      { title: 'Memory and sympathy', body: 'Recollection supports change in Scrooge’s story and becomes the explicit subject of Redlaw’s bargain.' }
+      { title: 'Memory and sympathy', body: 'Scrooge is improved by being made to remember. Redlaw is allowed to forget, and becomes worse.' }
     ]
   }),
   inCollection('renaissance', {
@@ -308,25 +308,25 @@ const books = [
       'Clear authorship and provenance for every document'
     ],
     facts: [
-      { label: 'Seventeen documents', text: 'The selection reaches from private letters to the scaffold speech.' },
-      { label: '1620s–1649', text: 'The sequence follows conflict through the king’s execution.' },
-      { label: 'Naseby papers', text: 'Confidential instructions captured after the battle are included.' },
-      { label: 'Disputed authorship', text: 'A final section examines the attribution of Eikon Basilike.' }
+      { label: 'Seventeen documents', text: 'Letters, speeches, instructions, answers to Parliament and the death warrant.' },
+      { label: '1620s–1649', text: 'The documents are in order of date and end with the king’s execution.' },
+      { label: 'Naseby papers', text: 'Private papers that Parliament captured after the battle, and published.' },
+      { label: 'Disputed authorship', text: 'A final section asks who wrote Eikon Basilike.' }
     ],
     overview: [
-      'Charles I: Selected Writings presents a documentary history of a contested reign from the disputes of the 1620s to the king’s execution in 1649.',
-      'The seventeen selections include private letters to Henrietta Maria, two royal answers to the Petition of Right and the Declaration of Sports.',
-      'Later documents include the Answer to the Nineteen Propositions, instructions captured at Naseby, exchanges from the High Court of Justice, the death warrant and the scaffold speech.',
-      'A final section looks at the disputed authorship of Eikon Basilike.'
+      'The seventeen documents begin with the disputes of the 1620s and end with the king’s execution in 1649.',
+      'Among the earlier ones are private letters to his wife, Henrietta Maria, his two answers to the Petition of Right, and the Declaration of Sports, which told his subjects which games they might play on a Sunday.',
+      'The later ones include the Answer to the Nineteen Propositions of 1642, instructions captured at Naseby, exchanges at his trial, the death warrant and the speech on the scaffold.',
+      'The last section deals with Eikon Basilike, which was published as the king’s own book and may have been written for him.'
     ],
     editorial: [
       'Each document is labelled as the king’s own writing, a formal text drafted for him, a report of what he said, or a doubtful attribution, and its source is given.',
-      'Notes explain people, places, law, Parliament, religion and seventeenth-century terms. The wording of the sources is kept.'
+      'The wording of the sources is kept. Notes explain the people, the law, the religious disputes and the seventeenth-century vocabulary.'
     ],
     topics: [
-      { title: 'Royal voice and drafting', body: 'The edition distinguishes what Charles wrote personally from official texts composed in his name.' },
-      { title: 'Crown and Parliament', body: 'The sequence records constitutional and religious conflict through the documents produced by it.' },
-      { title: 'Trial and memory', body: 'Court exchanges, execution papers and Eikon Basilike show the struggle to define Charles at the end of the reign.' }
+      { title: 'Royal voice and drafting', body: 'The letters are the king’s own. The formal answers to Parliament were drafted by his advisers and issued in his name.' },
+      { title: 'Crown and Parliament', body: 'Parliament and the king disagreed about taxation, imprisonment without trial and the government of the Church.' },
+      { title: 'Trial and memory', body: 'Charles refused to plead at his trial, and defended himself again on the scaffold. Eikon Basilike did the same for him after his death.' }
     ]
   }),
   inCollection('modern', {
@@ -416,25 +416,25 @@ const books = [
       'Source notes on fireworks, riots, food and popular custom'
     ],
     facts: [
-      { label: 'Nineteenth century', text: 'The collection follows the changing Fifth of November across the Victorian period.' },
-      { label: '1859', text: 'The edition explains the repeal of the 1606 statutory observance.' },
-      { label: 'Mixed sources', text: 'Fiction, essays, folklore and an 1888 newspaper survey are included.' },
-      { label: 'Regional customs', text: 'Lewes, Guildford, food, policing and carnival traditions receive documented treatment.' }
+      { label: 'Nineteenth century', text: 'Stories, essays, folklore and newspaper reports, from Victoria’s reign.' },
+      { label: '1859', text: 'Parliament repealed the Act of 1606 that had made the day a public thanksgiving.' },
+      { label: 'Mixed sources', text: 'Fiction, essays, collections of folklore and a newspaper’s survey of the customs in 1888.' },
+      { label: 'Regional customs', text: 'There are chapters on Lewes and Guildford, on what people ate, on the police and on the carnivals.' }
     ],
     overview: [
-      'A Victorian Bonfire Night traces the Fifth of November through the nineteenth century, as statutory Protestant observance increasingly gave way to children’s customs, organised bonfire societies, commercial fireworks and public entertainment.',
-      'The primary texts include James Orchard Halliwell’s Fifth of November rhyme, Douglas Jerrold’s recollections, four chapters from William Harrison Ainsworth’s Guy Fawkes, Francis Edward Paget’s The Bonfire and Robert Chambers’s account of Guy Fawkes’s Day.',
-      'T. F. Thiselton-Dyer’s regional customs, Thomas Hardy’s Egdon Heath bonfire chapter from The Return of the Native and an 1888 provincial newspaper survey extend the record across genre and place.',
-      'Original chapters examine the Plot, legislation and repeal, pope-burning, the Guy, fuel gathering, firework manufacture, the Papal Aggression, disturbances, parkin, bonfire toffee, policing and regional carnival.'
+      'At the beginning of the nineteenth century the Fifth of November was still, in law, a Protestant day of thanksgiving. By the end of it the day belonged to children with guys, bonfire societies, firework makers and crowds.',
+      'The book reprints James Orchard Halliwell’s Fifth of November rhyme, Douglas Jerrold’s recollections, four chapters of William Harrison Ainsworth’s Guy Fawkes, Francis Edward Paget’s The Bonfire and Robert Chambers’s account of Guy Fawkes’s Day.',
+      'It also has T. F. Thiselton-Dyer on the customs of different counties, the chapter of The Return of the Native in which Thomas Hardy describes the bonfires on Egdon Heath, and a survey made by a provincial newspaper in 1888.',
+      'New chapters deal with the Plot, the Act and its repeal, the burning of the Pope in effigy, the Guy, the gathering of fuel, the making of fireworks, the ‘Papal Aggression’, riots and policing, parkin and bonfire toffee, and the carnivals.'
     ],
     editorial: [
-      'Notes and source statements make clear which pieces are reprinted Victorian writing and which are new chapters on the law, manufacture, food and public order.',
-      'The chronology and glossary show what stayed the same and what changed. The nineteenth-century festival was not kept the same way everywhere, and the book does not pretend it was.'
+      'Each piece is marked as reprinted Victorian writing or as a new chapter, and the sources are given.',
+      'There is a chronology and a glossary. The notes say which part of the country each custom comes from, because the night was not kept in the same way everywhere.'
     ],
     topics: [
-      { title: 'Observance and entertainment', body: 'Religious commemoration changes as children’s customs, fireworks and organised public celebration become more prominent.' },
-      { title: 'Regional Bonfire Night', body: 'Local customs and disturbances show that the Fifth of November did not develop identically across Britain.' },
-      { title: 'Fire, food and regulation', body: 'Manufacture, policing, parkin and bonfire toffee connect spectacle to work, law and local economy.' }
+      { title: 'Observance and entertainment', body: 'In 1800 there was a church service for the day. By 1900 most people thought of it as a night for children and fireworks.' },
+      { title: 'Regional Bonfire Night', body: 'Lewes had its societies and Guildford its riots. Many other towns had neither.' },
+      { title: 'Fire, food and regulation', body: 'The new chapters describe who made the fireworks, how the police dealt with the crowds, and what was baked for the night.' }
     ]
   }),
   inCollection('modern', {
@@ -452,25 +452,25 @@ const books = [
       'Glossary, chronology and documented sources'
     ],
     facts: [
-      { label: 'October 1928', text: 'The book grew from papers delivered to women students at Newnham and Girton Colleges, Cambridge.' },
-      { label: 'Six parts', text: 'Woolf develops the argument through a deliberately mixed form.' },
-      { label: 'Five hundred a year', text: 'Independent income and private space become practical conditions of intellectual freedom.' },
-      { label: 'Notes distinguished', text: 'Woolf’s own notes remain separate from the additional editorial annotations.' }
+      { label: 'October 1928', text: 'Woolf spoke to women students at Newnham and Girton Colleges, Cambridge.' },
+      { label: 'Six parts', text: 'The essay has six chapters. It opens in ‘Oxbridge’ and ends in London.' },
+      { label: 'Five hundred a year', text: 'The income that an aunt leaves to the narrator. She says that it mattered more to her than getting the vote.' },
+      { label: 'Notes distinguished', text: 'Woolf’s own footnotes are printed separately from the editor’s.' }
     ],
     overview: [
-      'A Room of One’s Own is about the conditions a woman needs in order to write. It grew from papers Woolf delivered to women students at Cambridge in October 1928.',
-      'An unnamed narrator moves through the invented Oxbridge, the women’s college of Fernham, the British Museum and English literary history. Fact, fiction, biography and speculation are deliberately combined.',
-      'The argument joins intellectual freedom to material circumstances: independent income and private space. It considers women’s exclusion from universities, libraries, property, earnings and much of the historical record.',
-      'Woolf invents Judith Shakespeare and turns to Aphra Behn, Austen, the Brontës, George Eliot and contemporary women novelists before ending with the androgynous mind and an appeal to her student audience to write.'
+      'Woolf had been asked to speak about women and fiction. She replied that a woman needs money and a room of her own if she is to write fiction, and gave up most of the essay to explaining how she had come to think so.',
+      'Her narrator is an invented woman who says that it does not matter what she is called. She is turned off the grass and out of the library at Oxbridge, has a poor dinner at Fernham, a women’s college, and goes to the British Museum to find out why women are poor.',
+      'There she finds hundreds of books about women, nearly all of them by men, and many of them angry. She thinks about the centuries in which women could not go to university or keep the money they earned, and about how little the history books say of them.',
+      'Woolf then imagines a sister for Shakespeare, as gifted as he was, and follows her to London and her death. The later chapters discuss Aphra Behn, Jane Austen, the Brontës, George Eliot and the novelists of the 1920s, and end with an appeal to the students to write.'
     ],
     editorial: [
       'Woolf’s spelling, punctuation and italics are kept, and her own notes are marked off from the new ones. Each of the essay’s six chapters is followed by a summary and contextual notes.',
       'Notes and essays identify the people, books, laws, institutions and sums of money Woolf mentions, and say where she invents or combines figures and places. The supporting material follows her lectures at Newnham and Girton, the writing of the book and its publication by the Hogarth Press, women’s access to universities, marriage, property, work and the vote, and what five hundred a year meant.'
     ],
     topics: [
-      { title: 'Material freedom', body: 'Money, rooms, education and legal rights determine who has time, privacy and authority to write.' },
-      { title: 'Fact mixed with fiction', body: 'The unnamed narrator and invented figures let Woolf go beyond the limits of an ordinary academic argument.' },
-      { title: 'Women in literary history', body: 'Libraries, historical records and publishing structures shape which lives and works can be recovered.' }
+      { title: 'Material freedom', body: 'Woolf says that a woman who is to write needs five hundred pounds a year and a room with a lock on the door.' },
+      { title: 'Fact mixed with fiction', body: 'Oxbridge, Fernham, the narrator, Judith Shakespeare and the novelist Mary Carmichael are all invented. Aphra Behn and Jane Austen are not.' },
+      { title: 'Women in literary history', body: 'Woolf looks for an Elizabethan woman in Trevelyan’s History of England and finds that women are hardly mentioned, except when they are being beaten or married.' }
     ]
   })
 ];
@@ -742,25 +742,25 @@ const remainingBooks = [
       'Glossary, chronology and translation history'
     ],
     facts: [
-      { label: 'Twenty-one days', text: 'Kafka wrote Die Verwandlung in 1912.' },
-      { label: '1915', text: 'The work was first published three years after it was written.' },
-      { label: 'Ian Johnston', text: 'The edition uses his student translation, released into the public domain in January 1999.' },
-      { label: 'Sixteen corrections', text: 'Evident typographical errors were checked against Kafka’s German and corrected.' }
+      { label: 'Twenty-one days', text: 'Kafka wrote the story between 17 November and 7 December 1912.' },
+      { label: '1915', text: 'It appeared in a magazine in October 1915, and as a book soon afterwards.' },
+      { label: 'Ian Johnston', text: 'Johnston made his translation for students, and released it into the public domain in January 1999.' },
+      { label: 'Sixteen corrections', text: 'Sixteen misprints in the translation have been corrected after comparison with Kafka’s German.' }
     ],
     overview: [
-      'Gregor Samsa wakes from uneasy dreams and finds that he has been transformed into what Ian Johnston translates as a “monstrous verminous bug”. His immediate concern is missing work as a commercial traveller.',
-      'Gregor supports his parents and younger sister through a job he despises because the family is indebted to his employer. When he misses his train, a senior representative of the firm comes to the flat to investigate.',
-      'As Gregor is confined to his room, the household’s economic structure changes. His father returns to work, his mother takes in sewing, Grete becomes a shop assistant, servants leave and three paying lodgers arrive.',
-      'Written in twenty-one days in 1912 and first published in 1915, Die Verwandlung is the longest work of fiction Kafka completed and published during his lifetime.'
+      'Gregor Samsa wakes one morning to find that he has become what Ian Johnston calls ‘a monstrous verminous bug’. He lies on his back, looks at his new legs, and thinks about his job. He is a commercial traveller, and has missed the five o’clock train.',
+      'He dislikes the work, but his parents owe money to his employer, and he has been supporting them and his sister Grete. Before he can get out of bed the chief clerk has come from the firm to ask where he is. When Gregor manages to open the door, the clerk runs away and Gregor’s father drives him back into his room.',
+      'From then on he lives in his room. Grete feeds him and cleans up after him. The family now has to earn a living: his father becomes a bank messenger, his mother sews at home, and Grete works in a shop. They dismiss the servant and let a room to three lodgers.',
+      'They grow tired of Gregor, and at last Grete says that they must get rid of him. He dies the same night. Die Verwandlung is the longest story that Kafka finished and published.'
     ],
     editorial: [
-      'The text is Ian Johnston’s translation, made for students at Malaspina University-College and released into the public domain in January 1999, with sixteen obvious misprints corrected against Kafka’s German. The notes explain Gregor’s place in the commercial world, the authority of the Prokurist (the chief clerk), Austro-Hungarian money, servants, compulsory sickness insurance, trains and trams, and the German words behind Johnston’s English.',
-      'The essays cover German-speaking Prague, work and bureaucracy, the Samsa household, illness and disability, the story’s publication, Kafka’s instruction that the insect itself must not be drawn on the first cover, and the history of translating ungeheueres Ungeziefer.'
+      'Johnston made the translation for his students at Malaspina University-College. The notes explain Gregor’s position in the firm and that of the Prokurist, or chief clerk, Austro-Hungarian money, domestic servants, compulsory sickness insurance, trains and trams, and the German words behind some of Johnston’s English.',
+      'The essays deal with German-speaking Prague, office work, the Samsa household, illness and disability, and the publication of the story. Kafka asked that the insect should not be drawn on the cover of the first edition. Another essay describes how translators have dealt with ungeheueres Ungeziefer, the two words that he used for Gregor’s new body.'
     ],
     topics: [
-      { title: 'Work', body: 'Gregor responds to transformation through timetables, debt and the disciplinary reach of his employer.' },
-      { title: 'A household economy', body: 'The family’s roles and judgements change as Gregor moves from sole provider to financial burden.' },
-      { title: 'Translation', body: 'The German phrase behind Gregor’s new body has produced a difficult and revealing English translation history.' }
+      { title: 'Work', body: 'Gregor wakes up as an insect and works out which train he can still catch.' },
+      { title: 'A household economy', body: 'As long as he earned the money his family lived on it. When he cannot, all three of them find that they are able to work.' },
+      { title: 'Translation', body: 'Ungeziefer means vermin, and not any particular insect. Translators have used ‘insect’, ‘vermin’, ‘bug’ and ‘cockroach’.' }
     ]
   }),
   inCollection('american', {
@@ -815,24 +815,24 @@ const remainingBooks = [
     ],
     facts: [
       { label: 'Ten works', text: 'The selection contains six complete stories and four unfinished pieces.' },
-      { label: '1923', text: 'The original collection appeared shortly after Mansfield’s death.' },
-      { label: 'Final writing', text: 'Several works were written during the last eighteen months of Mansfield’s life, while she was seriously ill with tuberculosis.' },
-      { label: 'A selection', text: 'This edition contains ten of the original collection’s twenty-one items.' }
+      { label: '1923', text: 'Murry published the collection a few months after Mansfield’s death.' },
+      { label: 'Final writing', text: 'The finished stories were written in the last eighteen months of Mansfield’s life, when she was seriously ill with tuberculosis.' },
+      { label: 'A selection', text: 'The collection of 1923 had twenty-one pieces. This edition has ten of them.' }
     ],
     overview: [
-      'The Doves’ Nest and Other Stories appeared shortly after Katherine Mansfield’s death in 1923, bringing completed stories together with work she left unfinished.',
-      'This edition contains all six completed stories from the original collection: ‘The Doll’s House’, ‘Honeymoon’, ‘A Cup of Tea’, ‘Taking the Veil’, ‘The Fly’ and ‘The Canary’.',
-      'It also includes four significant unfinished pieces: ‘A Married Man’s Story’, ‘The Doves’ Nest’, ‘Six Years After’ and ‘Weak Heart’. The edition says which pieces are unfinished.',
-      'The selection moves between New Zealand childhood, European domestic life, marriage, class, bereavement and illness, with context on Mansfield’s final years and John Middleton Murry’s assembly of the posthumous book.'
+      'Katherine Mansfield had been planning a new book of stories, and had chosen its title, when she died in January 1923. Her husband, John Middleton Murry, made up the volume from the stories that she had finished and from others that she had begun.',
+      'All six of the finished stories are here: ‘The Doll’s House’, ‘Honeymoon’, ‘A Cup of Tea’, ‘Taking the Veil’, ‘The Fly’ and ‘The Canary’.',
+      'There are also four of the unfinished ones: ‘A Married Man’s Story’, ‘The Doves’ Nest’, ‘Six Years After’ and ‘Weak Heart’. Each is marked as unfinished.',
+      '‘The Doll’s House’ and ‘Weak Heart’ are set in New Zealand, where Mansfield grew up. ‘Honeymoon’ and ‘The Doves’ Nest’ take place in the south of France, and ‘The Fly’ in an office in the City of London.'
     ],
     editorial: [
-      'The editorial material says which pieces Mansfield finished and which survive only as fragments. This is a selection of ten, not a reprint of the whole 1923 book.',
-      'Notes, a chronology and the publication history connect the stories to Wellington and Karori, domestic service, money, the First World War, her brother Leslie Beauchamp and the treatment of tuberculosis in her lifetime.'
+      'The edition says what state each piece was in when Mansfield left it, and how Murry put the book together.',
+      'The notes and the chronology deal with Wellington and Karori, domestic service, money, the First World War, the death of Mansfield’s brother Leslie Beauchamp, and the treatment of tuberculosis at the time.'
     ],
     topics: [
-      { title: 'Completion and fragment', body: 'The volume preserves the formal difference between stories Mansfield finished and writing left incomplete at her death.' },
-      { title: 'Childhood and class', body: 'New Zealand settings and domestic service bring social division into closely observed rooms and encounters.' },
-      { title: 'A posthumous book', body: 'Murry’s role as husband and literary executor is part of the history through which these works reached readers.' }
+      { title: 'Completion and fragment', body: 'The four unfinished pieces stop where Mansfield stopped writing, sometimes in the middle of a scene.' },
+      { title: 'Childhood and class', body: 'In ‘The Doll’s House’ a washerwoman’s daughters are the only girls at school who have not been asked to see the new toy.' },
+      { title: 'A posthumous book', body: 'Mansfield’s will asked Murry to publish as little as possible. He published a great deal, and has been both thanked and blamed for it.' }
     ]
   }),
   inCollection('victorian', {

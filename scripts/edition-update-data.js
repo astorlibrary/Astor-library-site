@@ -61,25 +61,25 @@ const editionUpdateBooks = [
       'Christmas literature, workhouses, servants, charity, food and music'
     ],
     facts: [
-      { label: 'Before Victoria', text: 'Kissing boughs, Twelfth Night, wassailing and New Year gifts were already changing before 1837.' },
-      { label: 'New networks', text: 'Cheaper postage, railways and mass publishing made Christmas more visible and more widely shared.' },
-      { label: 'Domestic focus', text: 'The period increasingly presented Christmas as a family-centred celebration organised around the home.' },
-      { label: 'Dickens in full', text: 'Three Christmas pieces by Charles Dickens are reproduced, including A Christmas Tree and A Child’s Dream of a Star.' }
+      { label: 'Before Victoria', text: 'Kissing boughs, Twelfth Night parties, wassailing and New Year gifts were already becoming less common before 1837.' },
+      { label: 'New networks', text: 'The penny post, the railways and cheap printing carried cards, presents and Christmas stories all over the country.' },
+      { label: 'Domestic focus', text: 'By the end of the reign Christmas was thought of as a day to be spent at home with one’s family.' },
+      { label: 'Dickens in full', text: 'Three pieces by Dickens are printed complete, among them A Christmas Tree and A Child’s Dream of a Star.' }
     ],
     overview: [
-      'People often talk about the British Christmas as a set of ancient traditions. This book traces where they came from, and shows that many began with nineteenth-century changes in transport, print, shopping and family life.',
-      'The history begins before Victoria’s accession with customs already becoming less common: kissing boughs, Twelfth Night celebrations, New Year gift-giving, wassailing and seasonal charity. It then follows the rapid Victorian reshaping of the festival through cheaper postage, railway travel, mass publishing and a growing consumer culture.',
-      'Individual chapters examine the Christmas tree, the first commercial card, Tom Smith and the cracker, goose clubs and dinner, familiar carols, urban and rural celebration, servants below stairs and Christmas inside the workhouse. Christmas charity is set beside the New Poor Law and the workhouse.',
-      'Literature is part of this social history. The book reproduces three Dickens pieces and discusses A Christmas Carol, The Chimes, Trollope’s Christmas at Thompson Hall and Gabriel Grub in The Pickwick Papers, as well as the Victorian Christmas number and ghost-story tradition.'
+      'Many of the things that people think of as ancient Christmas traditions began in the nineteenth century. This book shows when each of them appeared, and how much they owed to the railways, the penny post, cheap printing and the growth of shops.',
+      'It begins before Victoria came to the throne, with customs that were becoming less common even then: kissing boughs, Twelfth Night parties, presents at New Year, wassailing and gifts to the poor.',
+      'There are chapters on the Christmas tree, the first commercial card, Tom Smith and the cracker, goose clubs and the dinner, carols, Christmas in the town and in the country, the servants’ Christmas, and Christmas in the workhouse under the New Poor Law.',
+      'Three pieces by Dickens are reprinted in full. The book also discusses A Christmas Carol, The Chimes, the story of Gabriel Grub in The Pickwick Papers, Trollope’s Christmas at Thompson Hall, and the ghost stories that magazines published every December.'
     ],
     editorial: [
-      'The book puts objects, laws, work and writing into one chronology. Familiar things have histories of their own, and their meanings changed as the royal household, the factories and ordinary homes took them up.',
-      'A single custom can be followed through the century, or the whole period read through, as Christmas became more domestic, more commercial and more public.'
+      'Each custom has a chapter to itself, so that the history of the tree, the card or the cracker can be read separately.',
+      'Read in order, the chapters show Christmas becoming more domestic, and at the same time more commercial.'
     ],
     topics: [
-      { title: 'Tradition and invention', body: 'The book distinguishes older seasonal customs from nineteenth-century practices that quickly acquired the authority of tradition.' },
-      { title: 'Home and labour', body: 'Family celebration is read beside the work performed by servants, traders, postal workers and people living under the Poor Law.' },
-      { title: 'Print and imagination', body: 'Cards, periodicals, carols and ghost stories helped make Christmas a shared national image as well as a private celebration.' }
+      { title: 'Tradition and invention', body: 'Some customs, such as wassailing, are centuries old. The card and the cracker were both invented in the 1840s.' },
+      { title: 'Home and labour', body: 'The family’s Christmas depended on the work of cooks, housemaids, shop assistants and postmen. There are chapters on servants and on the workhouse.' },
+      { title: 'Print and imagination', body: 'Magazines, cards and printed carols helped to spread the same customs through the whole country.' }
     ]
   }),
   inCollection('victorian', {
@@ -233,7 +233,7 @@ const editionUpdateBooks = [
     image: 'The Sorrows of Young Werther Main Cover.png',
     purchaseUrl: 'https://astorlibrary.com/go/the-sorrows-of-young-werther',
     label: 'Novel · 1774 / 1787',
-    deck: 'Werther writes to his friend Wilhelm about Lotte, whom he meets at a country dance already knowing that she is engaged to Albert. Goethe was twenty-four when he wrote the novel in 1774, and it made him famous across Europe.',
+    deck: 'Werther writes to his friend Wilhelm about Charlotte, whom he meets at a country dance already knowing that she is engaged to Albert. Goethe was twenty-four when he wrote the novel in 1774, and it made him famous across Europe.',
     editionIncludes: [
       'Original explanatory notes throughout',
       'Chapter summaries and historical context',
@@ -241,25 +241,25 @@ const editionUpdateBooks = [
       'Glossary, sources and reception history'
     ],
     facts: [
-      { label: '1774', text: 'The anonymous first edition became an immediate European sensation.' },
-      { label: '1787', text: 'Goethe substantially revised the novel and expanded its closing narrative.' },
-      { label: 'Eighty-eight', text: 'The dated letters and fragments remain in sequence but are grouped into thirty editorial chapters.' },
-      { label: '1854', text: 'The English reading text is R. Dillon Boylan’s translation of the later version.' }
+      { label: '1774', text: 'The first edition appeared without Goethe’s name. It was soon translated into French and English.' },
+      { label: '1787', text: 'Goethe published a revised version, with new letters and a longer ending.' },
+      { label: 'Eighty-eight', text: 'There are eighty-eight dated letters and fragments, grouped by the editor into thirty chapters.' },
+      { label: '1854', text: 'R. Dillon Boylan’s English translation, made from the later version, is printed here.' }
     ],
     overview: [
-      'Werther retreats to the countryside and finds temporary peace in nature, drawing and Homer. He falls in love with Charlotte, the eldest daughter of a widowed official, who cares for her younger siblings and is already promised to Albert.',
-      'Told mostly through letters to Wilhelm, the novel stays close to Werther’s intense and increasingly unreliable view of things. Love becomes fixation, admiration becomes despair, and a period in government service fails to loosen the attachment.',
-      'Goethe drew on events from 1772: his own love for Charlotte Buff, who was engaged to Johann Christian Kestner, and the death of Karl Wilhelm Jerusalem with pistols borrowed from Kestner. Details from both experiences entered the fiction.',
-      'Near the end, a fictional editor takes over to reconstruct events Werther can no longer narrate. That formal change makes the limits of his letters newly visible.'
+      'Werther has come to a small country town to settle some family business, and is happier there than he has ever been. He draws, reads Homer and makes friends with children. At a dance he meets Charlotte, who has brought up her eight brothers and sisters since their mother died. She is engaged to Albert, who is away.',
+      'Albert comes back, and Werther likes him. He tries to leave, and takes a post with an ambassador, whom he dislikes. After he has been humiliated at a party for being a commoner he resigns, and returns to Charlotte, who is now married. By this time he can think of nothing else.',
+      'Goethe had been in love with Charlotte Buff, who was engaged to a friend of his, Johann Christian Kestner. In 1772 another acquaintance, Karl Wilhelm Jerusalem, shot himself with pistols that he had borrowed from Kestner. Goethe used both stories.',
+      'Towards the end the letters are interrupted by an ‘editor’, who has talked to the people concerned and describes what Werther could not have written himself.'
     ],
     editorial: [
-      'The edition keeps the dates and order of the eighty-eight letters and fragments, and groups them into thirty chapters for reference. Footnotes explain literature, vocabulary, history and eighteenth-century culture.',
-      'Supporting material covers the two versions, epistolary form, Homer, Ossian, Klopstock, Sturm und Drang, class convention, censorship, imitation, the disputed Werther effect and the international afterlife of the book.'
+      'The letters are printed in their original order, with their dates. Footnotes explain the books that Werther mentions, difficult words and eighteenth-century customs.',
+      'The essays compare the versions of 1774 and 1787, and deal with Homer, Ossian and Klopstock, Sturm und Drang, class, the banning and imitation of the book, and the disputed ‘Werther effect’, by which it is supposed to have caused suicides.'
     ],
     topics: [
-      { title: 'Feeling and perspective', body: 'The letters make Werther’s intensity immediate while limiting what the reader can know beyond his interpretation.' },
-      { title: 'Life and fiction', body: 'Goethe combined events from his own life with the suicide of a young man he had known.' },
-      { title: 'A European phenomenon', body: 'Translation, imitation, fashion, criticism and censorship made Werther a cultural event as well as a novel.' }
+      { title: 'Feeling and perspective', body: 'Until the editor appears we have only Werther’s account, and he seldom doubts his own feelings.' },
+      { title: 'Life and fiction', body: 'Goethe gave Werther his own love for Charlotte Buff, and Jerusalem’s death.' },
+      { title: 'A European phenomenon', body: 'Some young men are said to have dressed like Werther, in a blue coat and a yellow waistcoat. The book was imitated, parodied, and banned in Leipzig.' }
     ]
   }),
   inCollection('restoration', {
@@ -305,7 +305,7 @@ const editionUpdateBooks = [
     image: 'Skelton Main Cover.png',
     purchaseUrl: 'https://astorlibrary.com/go/selected-poems-of-john-skelton',
     label: 'Early Tudor poetry',
-    deck: 'John Skelton, priest and tutor to the young Henry VIII, wrote in short, tumbling rhymed lines that are still called Skeltonics. The fourteen poems here run from his elegy on the Earl of Northumberland to ‘Philip Sparrow’, a schoolgirl’s lament for her pet bird, and his attacks on Cardinal Wolsey. The text is Alexander Dyce’s of 1843, and every cut is marked.',
+    deck: 'John Skelton, priest and tutor to the young Henry VIII, is best known for the short, tumbling rhymed lines that are still called Skeltonics. The fourteen poems here run from elegies on Edward IV and the Earl of Northumberland to ‘Philip Sparrow’, a schoolgirl’s lament for her pet bird, and his attacks on Cardinal Wolsey. The text is Alexander Dyce’s of 1843, and every cut is marked.',
     editionIncludes: [
       'Original footnotes and poem-by-poem headnotes',
       'Historical and literary context throughout',
@@ -313,24 +313,24 @@ const editionUpdateBooks = [
       'Critical essays, glossary and reader’s companion'
     ],
     facts: [
-      { label: 'Fourteen works', text: 'The selection spans elegy, lyric, devotion, satire, portraiture and Skeltonic verse.' },
+      { label: 'Fourteen works', text: 'Elegies, songs, a religious meditation, a portrait of an alehouse, and satires on the court and the Church.' },
       { label: '1843 text', text: 'The reading text follows Alexander Dyce’s Poetical Works of John Skelton.' },
       { label: 'Original spelling', text: 'Spelling is preserved, with u/v and i/j regularised and yogh and thorn transliterated.' },
-      { label: 'Five extracts', text: 'Longer poems are cut only at declared section or stanza boundaries.' }
+      { label: 'Five extracts', text: 'Extracts begin and end at a section or a stanza, and the headnotes say what has been left out.' }
     ],
     overview: [
-      'Skelton was a poet, priest, royal tutor and satirist at the early Tudor court. His short, heavily rhymed lines became so recognisable that they are now called Skeltonics, but the selection also shows his command of formal elegy, devotional writing and longer courtly structures.',
-      'The volume includes On the Death of King Edward the Fourth, Upon the Dolorous Death of the Earl of Northumberland, Upon a Dead Man’s Head, Womanhood, Wanton, Ye Want, Mannerly Margery Milk and Ale, The Bowge of Court, Philip Sparrow, The Tunning of Elinour Rumming, Speak, Parrot, Colin Clout and Why Come Ye Not to Court?, with lyrics from The Garland of Laurel.',
-      'Philip Sparrow, Speak, Parrot, Colin Clout, Why Come Ye Not to Court? and the Garland lyrics are presented as clearly identified extracts. The headnotes state every cut and keep selection from masquerading as completeness.'
+      'Oxford gave Skelton the title of laureate, and Henry VII chose him to teach his second son. He became rector of Diss in Norfolk. In the 1520s he attacked Cardinal Wolsey, who was then the most powerful man in England after the king.',
+      'The volume contains ‘On the Death of King Edward the Fourth’, ‘Upon the Dolorous Death of the Earl of Northumberland’, ‘Upon a Dead Man’s Head’, ‘Womanhood, Wanton, Ye Want’, ‘Mannerly Margery Milk and Ale’, ‘The Bowge of Court’, ‘Philip Sparrow’, ‘The Tunning of Elinour Rumming’, ‘Speak, Parrot’, ‘Colin Clout’ and ‘Why Come Ye Not to Court?’, with lyrics from ‘The Garland of Laurel’.',
+      '‘Philip Sparrow’, ‘Speak, Parrot’, ‘Colin Clout’, ‘Why Come Ye Not to Court?’ and the ‘Garland’ lyrics are extracts. The others are complete.'
     ],
     editorial: [
-      'Dyce’s textual apparatus is removed and line numbers are added. The original spelling is kept, because so much of Skelton’s voice is in it, and a glossary and footnotes explain it.',
-      'The critical material covers Skelton’s life, Henry VIII, Cardinal Wolsey, the Tudor court, religious and political satire, the short rhyming Skeltonic line, and the poems’ reception.'
+      'Dyce’s own notes on the text have been left out and line numbers added. The old spelling is kept, because modern spelling would spoil many of the rhymes, and a glossary and footnotes explain it.',
+      'The essays deal with Skelton’s life, Henry VIII, Wolsey and the Tudor court, satire on the Church and the government, the Skeltonic line, and what later readers have thought of him.'
     ],
     topics: [
-      { title: 'The Skeltonic line', body: 'Short lines and accumulating rhyme create speed, insistence, interruption and comic or satirical pressure.' },
-      { title: 'Court and danger', body: 'Praise, patronage and attack are written within a world where proximity to political power could both enable and endanger a poet.' },
-      { title: 'Selection and text', body: 'Headnotes identify extracts and editorial choices so that readers can distinguish the historical text from this volume’s design.' }
+      { title: 'The Skeltonic line', body: 'The lines have two or three stresses, and Skelton goes on using the same rhyme until he runs out of words.' },
+      { title: 'Court and danger', body: 'Skelton depended on the court for his living. In 1521 and 1522 he was writing against the man who controlled it.' },
+      { title: 'Selection and text', body: 'A headnote to each poem says whether it is complete and how the text has been treated.' }
     ]
   }),
   inCollection('ancient', {
