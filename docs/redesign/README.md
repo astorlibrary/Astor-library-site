@@ -64,6 +64,6 @@ on any day.
 
 `REFINEMENT.md` records the refinement of the Folger-led redesign. It covers
 the changes in order of priority, the homepage schedule for one editor, the
-catalogue information still needed, the artwork audit, the Astor Pro
+withdrawn hardbacks, the artwork audit, the Astor Pro
 compatibility notes, the study-guide points for editorial review and what
 was tested.

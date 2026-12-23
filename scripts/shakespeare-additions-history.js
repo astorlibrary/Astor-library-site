@@ -81,6 +81,7 @@ module.exports = [
   {
     slug: "henry-vi-parts-1-2-and-3",
     title: "Henry VI, Parts 1, 2 and 3",
+    contains: "the three complete plays",
     author: "William Shakespeare",
     image: "/Henry%20VI%20-%201%2C2%2C3%20Main%20Cover.jpg",
     url: "https://astorlibrary.com/go/henry-vi-parts-1-2-and-3",

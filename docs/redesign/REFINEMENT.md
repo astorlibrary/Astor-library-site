@@ -128,12 +128,14 @@ A short routine, about once a quarter:
   and autumn windows. Taking each out of one window would spread the
   readings more evenly.
 
-## Catalogue information needed
+## Withdrawn hardbacks
 
-Five hardbacks have Amazon links in `worker/book-links.json` and covers in
-the repository, but no entry in `scripts/book-formats.json`. As a result they
-have no publication date, page count or ISBN and are not shown on their
-books' pages. They were added in commit `8d01008`.
+Five hardbacks were withdrawn from the site in the catalogue update of
+25 October 2026 (see `docs/COVER-AND-FORMAT-UPDATES.md`). Their Amazon links
+stay in `worker/book-links.json` so that existing bookmarks work, and their
+covers are kept, but they are not listed. An earlier version of this section
+said, wrongly, that they were waiting for details. On 23 December 2026 Haydn
+confirmed that they stay withdrawn. Do not list them unless asked.
 
 | Hardback | ASIN |
 |---|---|
@@ -141,10 +143,7 @@ books' pages. They were added in commit `8d01008`.
 | The Cricket on the Hearth | B0HHSBG4Q4 |
 | The Chimes | B0HHSV1LFY |
 | The Haunted Man and the Ghost's Bargain | B0HHSN48F1 |
-| The War of the Worlds (not sold in the UK) | B0HH8XFQKB |
-
-Their dates, page counts and ISBNs are needed before they can be listed.
-They have not been guessed.
+| The War of the Worlds | B0HH8XFQKB |
 
 ## Artwork audit
 
@@ -385,9 +384,10 @@ underlined.
   the Study Edition. On *Frankenstein*, a line repeating what the rows say is
   no longer shown.
 
-**For editorial review.** The standard edition's text on *Henry IV, Part 2*
-reads as a list of the back matter, not as a description of the edition. It
-is unchanged.
+**Edition texts.** The texts on *Henry IV, Part 2*, *Henry IV, Parts 1 and 2*
+and *Henry VI, Part 1* invited the reader in without saying what the book
+contains, and the one on *Henry VI, Parts 1, 2 and 3* described three plays as
+one. Haydn approved new wording for all four on 23 December 2026.
 
 ## Seasonal collections
 
