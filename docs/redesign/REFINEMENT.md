@@ -384,9 +384,10 @@ underlined.
   the Study Edition. On *Frankenstein*, a line repeating what the rows say is
   no longer shown.
 
-**For editorial review.** The standard edition's text on *Henry IV, Part 2*
-reads as a list of the back matter, not as a description of the edition. It
-is unchanged.
+**Edition texts.** The texts on *Henry IV, Part 2*, *Henry IV, Parts 1 and 2*
+and *Henry VI, Part 1* invited the reader in without saying what the book
+contains, and the one on *Henry VI, Parts 1, 2 and 3* described three plays as
+one. Haydn approved new wording for all four on 23 December 2026.
 
 ## Seasonal collections
 
