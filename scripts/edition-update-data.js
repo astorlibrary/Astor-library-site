@@ -714,18 +714,18 @@ const editionUpdateBooks = [
       { label: 'Paired choice', text: 'This expanded edition sits beside the standard Astor Hamlet.' }
     ],
     overview: [
-      'Hamlet returns to Denmark after his father’s death and finds Claudius on the throne and married to Gertrude. A Ghost resembling the dead king claims that Claudius murdered him and commands revenge.',
-      'Hamlet adopts an antic disposition, tests the court and uses travelling actors to stage a murder resembling the Ghost’s account. Claudius’s reaction appears to confirm guilt, but action continues to produce uncertainty, accidental killing and wider revenge.',
-      'By Hamlet’s return from England, Ophelia is dead, Laertes seeks vengeance and Claudius has prepared a poisoned fencing match. A son’s grief for his father becomes a question of evidence, spying, acting and who should be king.'
+      'Hamlet’s father is dead, and his uncle Claudius has become king and married Gertrude, Hamlet’s mother. A Ghost that looks like the dead king tells Hamlet that Claudius poisoned him, and orders him to take revenge.',
+      'Hamlet pretends to be mad, and is not sure that he can trust the Ghost. When some actors come to Elsinore he has them perform a play about a similar murder, and Claudius stops it. Hamlet then has a chance to kill the king and does not take it. A few minutes later he kills Polonius by mistake.',
+      'Claudius sends Hamlet to England with secret orders that he is to be executed there. He escapes and comes home to find that Ophelia has drowned. Her brother, Laertes, wants revenge for his father, and agrees to kill Hamlet with a poisoned sword in a fencing match. Gertrude, Laertes, Claudius and Hamlet all die, and Fortinbras of Norway takes the crown.'
     ],
     editorial: [
       'The main textual disputes are pointed out where they occur. Line numbers restart in each scene, and summaries and footnotes deal with difficult language and staging on the page where they come up.',
       'Extended essays cover Shakespeare, sources, Denmark, Elizabethan politics, ghosts and Purgatory, the Reformation, delay, Hamlet’s age, Claudius, Gertrude, Ophelia, language, criticism, theatre and cinema.'
     ],
     topics: [
-      { title: 'Evidence and action', body: 'Ghost, play, confession and intercepted documents never make knowledge independent of interpretation.' },
-      { title: 'Text and version', body: 'The differences between Quarto and Folio are treated as a central part of the play’s history.' },
-      { title: 'Four centuries on stage', body: 'Performance history records how actors, theatres and films make fresh choices about motive, age, politics and ending.' }
+      { title: 'Evidence and action', body: 'How Hamlet tries to find out whether the Ghost is telling the truth, and when the audience finds out.' },
+      { title: 'Text and version', body: 'What each of the three early texts contains, and what is lost or gained by combining them.' },
+      { title: 'Four centuries on stage', body: 'How actors and directors have cut the play, and how they have interpreted Hamlet, Ophelia and the king and queen.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -747,18 +747,18 @@ const editionUpdateBooks = [
       { label: 'Paired choice', text: 'The expanded edition remains an additional choice beside the standard Astor Lear.' }
     ],
     overview: [
-      'Lear divides Britain according to public declarations of love. Goneril and Regan provide the performance he expects; Cordelia refuses and is disinherited. Having surrendered territory and authority, Lear attempts to retain the title, household and obedience of a king.',
-      'Gloucester is deceived by Edmund into rejecting Edgar. The two family tragedies meet in the storm, civil war, the blinding and madness, and the play puts authority, inheritance, nature and justice through all of them.',
-      'The Quarto and Folio are substantially different works as well as witnesses to a shared play. This edition follows the received conflated tradition while identifying important version-specific material.'
+      'Lear divides his kingdom among his daughters, and asks each of them to say how much she loves him. Goneril and Regan flatter him. Cordelia will not, and he disinherits her and banishes the Earl of Kent for defending her. He expects to go on being treated as a king, with a hundred knights to attend him, and his two elder daughters soon refuse to have them in their houses.',
+      'The Earl of Gloucester believes his illegitimate son Edmund, who tells him that his other son, Edgar, is plotting to murder him. When Gloucester helps Lear in the storm, Edmund betrays him and Regan’s husband puts out his eyes. Edgar, disguised as a mad beggar, looks after him. Cordelia comes back with a French army to rescue her father. They are defeated, and she is hanged in prison.',
+      'The Quarto and the Folio differ in many places, including the last lines of the play. This edition prints a conflated text, as most editions have done since the eighteenth century, and marks the passages that are found in only one of the two.'
     ],
     editorial: [
       'The complete text in modern spelling, with line numbers by scene, summaries and notes on the page. Passages found only in the Quarto or only in the Folio are marked.',
       'Forty key passages sit within essays on a divided Britain, revision, Lear, Edmund, Edgar, the Fool, the three daughters, madness, blindness, social justice, dramatic form, criticism and performance.'
     ],
     topics: [
-      { title: 'Authority', body: 'Lear discovers that title and command cannot be retained unchanged after territory and power are given away.' },
-      { title: 'Two texts', body: 'The possibility of Shakespearean revision changes how editors and theatres understand the play’s shape.' },
-      { title: 'Sight and justice', body: 'Physical blindness and moral recognition do not produce a simple providential order.' }
+      { title: 'Authority', body: 'What Lear thinks he is giving away in the first scene, and what he thinks he is keeping.' },
+      { title: 'Two texts', body: 'The evidence that Shakespeare revised the play, and what the Folio adds and leaves out.' },
+      { title: 'Sight and justice', body: 'Gloucester says, ‘I stumbled when I saw.’ The essays discuss his blinding, and what characters say about the justice of the gods.' }
     ]
   }),
   inCollection('shakespeare', {
@@ -780,17 +780,17 @@ const editionUpdateBooks = [
       { label: 'Paired choice', text: 'The expanded volume appears beside the standard Astor edition.' }
     ],
     overview: [
-      'Hermia is ordered to marry Demetrius or face death or permanent chastity. Her escape with Lysander draws Demetrius and Helena into a wood already disturbed by Oberon and Titania’s dispute over a changeling child.',
-      'Puck misapplies the flower that causes love at first sight, while Bottom receives an ass’s head and becomes the enchanted Titania’s beloved. The confusion joins desire, coercion, theatre and metamorphosis before dawn rearranges the lovers.',
-      'Back in Athens, the mechanicals perform Pyramus and Thisbe. Their play within the play gives the court a chance to show how badly it can behave as an audience, and puts amateur theatre at the centre of the comedy.'
+      'Hermia’s father wants her to marry Demetrius. If she refuses, she must be put to death or become a nun. She loves Lysander, and runs away with him to a wood outside Athens. Demetrius follows her, and Helena, who is in love with Demetrius, follows him. In the wood Oberon and Titania, the king and queen of the fairies, have quarrelled over a little Indian boy.',
+      'Oberon has a flower whose juice makes people fall in love with the first creature that they see. Puck puts it on the wrong man’s eyes, and both Lysander and Demetrius begin to chase Helena. Titania wakes and falls in love with Bottom the weaver, to whom Puck has given the head of an ass. By morning the lovers have been sorted into couples. Demetrius is still under the spell.',
+      'At the end Bottom and his friends act the story of Pyramus and Thisbe at Theseus’s wedding. They do it very badly, and the rich people in the audience talk all the way through.'
     ],
     editorial: [
       'The complete text in modern spelling, with scene summaries, line numbers by scene and footnotes. Differences between the Quarto and the Folio are recorded in the notes, not in the text.',
       'Essays cover Athens, the English wood, seasonal custom, fairies, folklore, marriage law, paternal authority, lovers, rulers, mechanicals, the changeling, verse, music, criticism, theatre, film and ballet.'
     ],
     topics: [
-      { title: 'Desire and control', body: 'Law, magic and theatrical direction repeatedly attempt to organise attachments that remain unstable.' },
-      { title: 'Fairy disturbance', body: 'The quarrel over the changeling links private possession to weather, season and ecological disorder.' },
+      { title: 'Desire and control', body: 'Who decides whom Hermia, Helena and Titania will love, and how.' },
+      { title: 'Fairy disturbance', body: 'Why Oberon and Titania are quarrelling, and what Titania says that it has done to the weather and the crops.' },
       { title: 'Watching a play', body: 'The performance of Pyramus and Thisbe, and how the court behaves as an audience.' }
     ]
   }),
@@ -813,8 +813,8 @@ const editionUpdateBooks = [
       { label: 'Paired choice', text: 'The standard and expanded Astor Othello editions remain distinct.' }
     ],
     overview: [
-      'Othello secretly marries Desdemona and answers Brabantio’s accusation of witchcraft before the Venetian Senate. The state sends the couple to Cyprus, where a Turkish fleet is destroyed by storm before battle.',
-      'With the public war removed, Iago conducts a private campaign. He gets Cassio dismissed, makes Desdemona’s pleading for Cassio look like adultery, and builds false evidence from a stolen handkerchief, overheard talk and well-timed silence.',
+      'Othello, a black general in the service of Venice, has secretly married Desdemona. Her father accuses him of having won her by witchcraft, and Othello tells the Senate how they fell in love. He is sent to defend Cyprus from the Turks, and she goes with him. The Turkish fleet is wrecked in a storm before they arrive.',
+      'Iago hates Othello and is jealous of Cassio, who has been promoted above him. He makes Cassio drunk and has him dismissed, and then advises him to ask Desdemona for help. When she speaks for Cassio, Iago hints that she is in love with him. He uses her lost handkerchief as evidence.',
       'Othello asks for proof and is shown the handkerchief in another woman’s hand. He kills Desdemona, and Emilia then reveals how Iago obtained it.'
     ],
     editorial: [
@@ -822,9 +822,9 @@ const editionUpdateBooks = [
       'The extended introduction covers source, Quarto and Folio, Venice, Cyprus, Ottoman conflict, race and blackness, Iago’s motives, Desdemona, Emilia, Bianca, imagery, double time, key passages, criticism and stage and screen history.'
     ],
     topics: [
-      { title: 'Manufactured proof', body: 'Iago converts ordinary contact and a displaced object into evidence by controlling what Othello expects to see.' },
-      { title: 'Race and service', body: 'Othello’s authority in Venice depends on military value while prejudice remains available to redefine him.' },
-      { title: 'Text and performance', body: 'Quarto and Folio choices alter speech, pace and the distribution of sympathy in production.' }
+      { title: 'Manufactured proof', body: 'How Iago persuades Othello without ever showing him any real evidence.' },
+      { title: 'Race and service', body: 'How the Venetians speak about Othello when they need him, and when they do not.' },
+      { title: 'Text and performance', body: 'What is different in the two early texts, including the willow song, which is only in the Folio.' }
     ]
   }),
   inCollection('shakespeare', {

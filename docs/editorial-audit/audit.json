@@ -34,6 +34,25 @@
   "status": "reviewed",
   "uncertain": []
  },
+ "depth-pass-shakespeare": {
+  "changes": [
+   "Second pass over about 580 quotation notes. The first pass had removed unsupported claims but left many notes too short. Accurate observations about wording, grammar and staging from the original notes were restored in plainer prose."
+  ],
+  "issues": [
+   "1 Henry IV: the note on 'The better part of valour is discretion' said that Falstaff reverses an existing proverb; the modern proverb comes from this line.",
+   "Othello: an early draft said Emilia saw Othello strike Desdemona; she is not on stage in that scene (corrected before publication)."
+  ],
+  "pages": [
+   "data/books: quotation notes for 24 Shakespeare plays and Frankenstein"
+  ],
+  "sources": [
+   "Play texts"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Proverb history for 'discretion is the better part of valour': a comparable sentence is recorded in Caxton (1477) by proverb dictionaries, so the note says only that the modern saying comes from this line."
+  ]
+ },
  "edward-iii": {
   "changes": "All copy rewritten in the source data.",
   "issues": [
@@ -193,6 +212,49 @@
   "uncertain": [
    "Stage-history details were not checked against an archive record."
   ]
+ },
+ "scholarly-editions": {
+  "changes": [
+   "Five expanded scholarly edition pages: story sections rewritten to say what happens; tagline headings made plain; abstract sentences removed; textual history of quartos and Folio kept and tightened.",
+   "Statements about what each edition contains were left exactly as the page already gave them."
+  ],
+  "issues": [
+   "Lear: the page did not say that the ending differs between Quarto and Folio, or that the mock trial is absent from the Folio.",
+   "Othello: sentence implied the Willow Song and the longer passages without saying which text has them."
+  ],
+  "pages": [
+   "books/hamlet-expanded-scholarly-edition",
+   "books/king-lear-expanded-scholarly-edition",
+   "books/othello-expanded-scholarly-edition",
+   "books/a-midsummer-nights-dream-expanded-scholarly-edition",
+   "books/macbeth-expanded-scholarly-edition",
+   "shakespeare/expanded-scholarly-editions"
+  ],
+  "sources": [
+   "Folger introductions to each play's text (already cited on the pages)",
+   "Play texts (Folger/Gutenberg)"
+  ],
+  "status": "reviewed",
+  "uncertain": [
+   "Contents of each edition were not checked against the printed books, which are not in the repository."
+  ]
+ },
+ "shakespeare-catalogue": {
+  "changes": [
+   "Shrew blurb: 'The First Folio text comes with the related A Shrew and stories by Gascoigne and Ariosto' (which read as a statement about the edition's contents) replaced by an accurate account of the sources.",
+   "Empty linking sentences under the poems removed."
+  ],
+  "issues": [
+   "Shrew blurb misdescribed sources as contents."
+  ],
+  "pages": [
+   "shakespeare/index.html",
+   "shakespeare/apocrypha/index.html",
+   "shakespeare/expanded-scholarly-editions/index.html"
+  ],
+  "sources": [],
+  "status": "reviewed",
+  "uncertain": []
  },
  "sir-thomas-more": {
   "changes": "All copy rewritten in the source data.",

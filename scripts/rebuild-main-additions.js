@@ -165,7 +165,7 @@ function updateCollection(relative, books) {
   }
 
   const divider = relative === 'shakespeare/index.html'
-    ? '<div class="section-title shakespeare-poem-divider"><p class="kicker">Shakespeare in print</p><h2>Two poems that made his name in print.</h2><p><em>Venus and Adonis</em> and <em>The Rape of Lucrece</em> were among Shakespeare&rsquo;s first named appearances in print. Read beside the plays, they open a different scale of voice, argument and classical story.</p></div>\n'
+    ? '<div class="section-title shakespeare-poem-divider"><p class="kicker">Shakespeare in print</p><h2>Two poems that made his name in print.</h2><p><em>Venus and Adonis</em> and <em>The Rape of Lucrece</em> were among Shakespeare&rsquo;s first named appearances in print.</p></div>\n'
     : '';
   const block = blockStart + '\n' + divider + books.map(catalogueCard).join('\n') + '\n' + blockEnd + '\n';
   const mainClose = html.lastIndexOf('</main>');

@@ -273,7 +273,7 @@ function updateCollection(relative, additions) {
   if (relative === 'shakespeare/index.html') {
     const standard = additions.filter(book => !book.range);
     const standardCount = (html.match(/<article class="edition-card">/g) || []).length + standard.length;
-    body = '<div class="section-title shakespeare-standard-divider"><p class="kicker">More standard editions</p><h2>Shakespeare&rsquo;s poems.</h2><p>The poems remain part of the standard shelf, beside the complete dramatic works.</p></div>' + standard.map(catalogueCard).join('\n');
+    body = '<div class="section-title shakespeare-standard-divider"><p class="kicker">More standard editions</p><h2>Shakespeare&rsquo;s poems.</h2><p>The Sonnets, and the two narrative poems in one volume.</p></div>' + standard.map(catalogueCard).join('\n');
     html = html
       .replace(/<main(?: id="main-content")? class="page-wrap(?: [^"]*)?">/, '<main id="main-content" class="page-wrap shakespeare-collection-page shakespeare-standard-page">')
       .replace(/<strong>\d+(?: standard)? editions<\/strong><span>[^<]*<\/span>/, '<strong>' + standardCount + ' standard editions</strong><span>all 37 plays + poetry</span>');
