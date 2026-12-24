@@ -18,7 +18,7 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Other pages | 16 | 3 |
 | Collection pages | 12 | 11 |
 | Index and search pages | 11 | 5 |
-| Author pages | 45 | 30 |
+| Author pages | 45 | 31 |
 | Book pages | 161 | 161 |
 | Study guides (overview) | 109 | 99 |
 | Study guide sections | 654 | 613 |
@@ -26,9 +26,9 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Quiz and revision pages | 12 | 2 |
 | Seasonal collections | 9 | 9 |
 | Study edition pages | 36 | 36 |
-| **Total** | **1,156** | **1,060** |
+| **Total** | **1,156** | **1,061** |
 
-1,037 of these changed by more than ten words. The site had 1,323,179 words before and has 1,417,173 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+1,038 of these changed by more than ten words. The site had 1,323,179 words before and has 1,417,211 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
@@ -51,13 +51,13 @@ Counting each of these once, with the 175 daily questions and every page that is
 - Every page belongs to one of 252 audit entries, and the writing behind every entry was read.
 - Quotations in the guides are checked against the public-domain texts by `scripts/verify-quotations.js`. Claims about plot, speaker, order and place were checked against the texts named in each entry.
 - Claims about publication, performance, film and biography were checked against reference sources where a source could be reached. Many were not, and those are listed as uncertain.
-- An author page whose entry names no source was read against general knowledge, and no reference work was consulted. That is the case for 25 of the 45.
+- Every author page has now been compared with at least one reference work, usually an encyclopaedia. The *Oxford Dictionary of National Biography* needs a subscription and was not used.
 - “Reviewed” does not mean that every sentence was checked against a source. It means that every sentence was read, and that the ones which looked wrong, vague or too sure of themselves were followed up.
 - The printed books are not in the repository. Descriptions of what an edition contains were read for sense and consistency, and could not be checked against the books.
 
 ## What was found
 
-490 problems are recorded in `BY-TITLE.md`. About twenty concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+494 problems are recorded in `BY-TITLE.md`. About twenty concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -104,8 +104,7 @@ In eleven guides the lists of evidence quoted the author without quotation marks
 ## Not covered
 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
-- The dates and appointments on the 45 author pages were not all checked against the *Oxford Dictionary of National Biography*.
-- 210 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- 134 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
 - Picture credits were read for sense, and were not checked with each library that holds a picture.
 

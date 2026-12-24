@@ -17,11 +17,14 @@ Status: reviewed and corrected.
 - Jim was said to be able to walk out of an unlocked door; he is chained to a bed-leg in a padlocked hut.
 - The apology was called the hardest thing Huck ever did, which he does not say.
 
-**Checked against:** Text of the novel (Standard Ebooks)
+**Checked against:**
+
+- Text of the novel (Standard Ebooks)
+- https://americanheritage.com/missing-huck-and-jim
 
 **Still uncertain:**
 
-- Twain's remark about 'a sound heart and a deformed conscience', and the discovery of the first half of the manuscript in 1990, are from general knowledge.
+- Twain’s remark about ‘a sound heart and a deformed conscience’ is from general knowledge.
 
 ### The Adventures of Sherlock Holmes
 
@@ -57,12 +60,17 @@ Status: reviewed and corrected.
 - Huck was called the one of the three with a murder on his mind; Tom saw it too.
 - Chapter 23 was said to leave Tom terrified for months; his fear belongs to Chapter 24.
 - The trial was said to happen because two children signed a shingle; it does not.
+- The book page said that the novel appeared in London before New York. The American edition came from Hartford, Connecticut, six months after the London one.
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://www.abaa.org/book/1564627454
+- https://openbook.lib.utah.edu/?p=1951
 
 **Still uncertain:**
 
-- Publication history, Hannibal, Howells's advice and the film of 1938 are from general knowledge.
+- Howells's advice and the film of 1938 are from general knowledge.
 
 ### The Aeneid
 
@@ -171,10 +179,13 @@ Status: reviewed and corrected.
 - Orwell, Animal Farm (text)
 - https://en.wikipedia.org/wiki/Animal_Farm
 - https://en.wikipedia.org/wiki/Animal_Farm_(2025_film)
+- https://en.wikipedia.org/wiki/Animal_Farm_(1954_film)
+- https://en.wikipedia.org/wiki/Peter_Smolka
+- https://www.cityam.com/on-this-day-animal-farm-is-published/
 
 **Still uncertain:**
 
-- The size of the first printing, Peter Smollett’s part in Cape’s refusal and the CIA’s funding of the 1954 film are well documented but were not checked against a source here.
+- The size of the first printing (4,500 copies) was not found in a source. Smollett’s part in Cape’s refusal is probable, not proved, and the page says so.
 
 ### Anne of Green Gables
 
@@ -195,11 +206,13 @@ Status: reviewed and corrected.
 - Project Gutenberg eBook 45
 - https://annemanuscript.ca/
 - https://en.wikipedia.org/wiki/Anne_of_Green_Gables
+- https://lmmonline.org/books/anne-of-green-gables/
+- https://annemanuscript.ca/stories/life-and-work/
 
 **Still uncertain:**
 
-- Contract date of 22 April 1907, the reset edition of 1925, and the original of the Lake of Shining Waters are not traced to a primary source.
 - Quotations on the site follow Standard Ebooks (British spelling) while the Astor edition keeps the American spelling of 1908. This is for the publisher to decide.
+- The original of the Lake of Shining Waters is not traced to a primary source.
 
 ### Antony and Cleopatra
 
@@ -251,12 +264,15 @@ Status: reviewed.
 - Record said belief in the toadstone had been doubted for a century; no evidence was found and the claim is removed.
 - Close reading was organised around the idea that the play 'refutes' Jaques. It now describes what happens and asks the question.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://internetshakespeare.uvic.ca/doc/AYL_StageHistory/
+- https://www.cheekbyjowl.com/productions/as-you-like-it/
 
 **Still uncertain:**
 
 - The Globe motto is now described as reported by late evidence only.
-- Hannah Pritchard in 1740, Ronald Pickup in 1967 and Cheek by Jowl in 1991: general reference knowledge, not checked.
 
 ### The Awakening
 
@@ -295,11 +311,10 @@ Status: reviewed and corrected.
 
 **What was done:** Stiff or repeated sentences rewritten; plot checked against the novel.
 
-**Checked against:** https://www.gutenberg.org/ebooks/67979
+**Checked against:**
 
-**Still uncertain:**
-
-- The statement that Montgomery reused earlier magazine articles for the Foster passages is from general knowledge.
+- https://www.gutenberg.org/ebooks/67979
+- https://lmmonline.org/texts-and-contexts/a-note-on-john-fosters-thistle-harvest/
 
 ### The Brothers Karamazov
 
@@ -311,11 +326,15 @@ Status: reviewed and corrected.
 
 - The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered.
 
-**Checked against:** https://www.gutenberg.org/ebooks/28054
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/28054
+- https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)
+- https://en.wikipedia.org/wiki/The_Brothers_Karamazov
 
 **Still uncertain:**
 
-- Freud, Bakhtin, the Ilyinsky case, the visit to Optina and the letters are paraphrased from general knowledge.
+- Bakhtin, the letters to Lyubimov and the date of the visit to Optina are from general knowledge.
 
 ### The Call of the Wild
 
@@ -449,11 +468,14 @@ Status: reviewed and corrected.
 
 **What was done:** Record rewritten where aphoristic or abstract. Book page read and left as it was.
 
-**Checked against:** Project Gutenberg eBooks 147 and 3741
+**Checked against:**
+
+- Project Gutenberg eBooks 147 and 3741
+- https://www.gutenberg.org/ebooks/37701
 
 **Still uncertain:**
 
-- Sales figures, the parts played by Rush and Bell, and the 1772 pamphlet on the Excise are from general knowledge.
+- The pamphlet of 1772 on the Excise is from general knowledge.
 
 ### A Connecticut Yankee in King Arthur’s Court
 
@@ -543,11 +565,15 @@ Status: reviewed and corrected.
 - 'It's only a bruise' was called the last carefree thing that he says; unsupported.
 - His recognition that his life was a deception was placed at the end; it comes after communion in Chapter XI.
 
-**Checked against:** Maude translation (Internet Archive transcription)
+**Checked against:**
+
+- Maude translation (Internet Archive transcription)
+- https://open.lib.umn.edu/ivanilich/chapter/the-writing-and-publication-of-the-novel/
+- https://en.tchaikovsky-research.net/pages/Tolstoy
 
 **Still uncertain:**
 
-- Mechnikov, diary dates, Stasov, Tchaikovsky, Heidegger and Nabokov are from general knowledge.
+- Stasov’s letter, Heidegger’s footnote and Nabokov’s opinion are from general knowledge.
 
 ### Depth pass shakespeare
 
@@ -631,11 +657,14 @@ Status: reviewed and corrected.
 - The secret was said to have been kept for eight years; that is the length of the marriage, and the loan came later.
 - Claim that three words caused the play to be banned removed; no evidence found.
 
-**Checked against:** Standard Ebooks text (translated by R. Farquharson Sharp)
+**Checked against:**
+
+- Standard Ebooks text (translated by R. Farquharson Sharp)
+- https://en.wikipedia.org/wiki/A_Doll%27s_House
 
 **Still uncertain:**
 
-- The German actress's refusal of the ending, the sense of 'dukkehjem' and the Ibsens' move outside Skien are from general knowledge.
+- The sense of ‘dukkehjem’ and the Ibsens’ move outside Skien are from general knowledge.
 
 ### The Doves’ Nest and Other Stories
 
@@ -664,11 +693,15 @@ Status: reviewed and corrected.
 - The welcome at the door was explained by the rule that a vampire must be invited; that rule applies to the vampire entering a house.
 - Harker was called a solicitor's clerk; he has qualified.
 
-**Checked against:** Text of the novel (Standard Ebooks)
+**Checked against:**
+
+- Text of the novel (Standard Ebooks)
+- https://www.sothebys.com/en/auctions/ecatalogue/2014/books-manuscripts-n09237/lot.264.html
+- https://rosenbach.org/?p=16460
 
 **Still uncertain:**
 
-- Details of the Rosenbach notes, the first edition's binding and price, the stage versions and the films are from general knowledge and were checked for plausibility only.
+- Details of the stage versions and the films are from general knowledge.
 
 ### Dubliners
 
@@ -810,11 +843,12 @@ Status: reviewed and corrected.
 
 - Text of the novel (Standard Ebooks)
 - https://en.wikipedia.org/wiki/Great_Expectations
+- https://en.wikipedia.org/wiki/Restoration_House
+- https://en.wikipedia.org/wiki/Robert_William_Buss
 
 **Still uncertain:**
 
 - Sources disagree on whether the altered last sentence first appeared in 1862 or 1868; the page says 'a later edition'.
-- Restoration House as the model for Satis House, and Buss's Pickwick plates, are from general knowledge and were not looked up.
 
 ### The Great Gatsby
 
@@ -856,11 +890,14 @@ Status: reviewed and corrected.
 - Thackeray was said to have softened his view later; unsupported and removed.
 - A Modest Proposal was tied to a famine; reworded.
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://www.gutenberg.org/ebooks/29363
 
 **Still uncertain:**
 
-- Publication history (Motte 1726, Faulkner 1735), Swift's letter to Pope, Orwell's and Thackeray's remarks, and the political identifications are from general knowledge.
+- Swift’s letter to Pope, Orwell’s remarks and the political identifications are from general knowledge.
 
 ### Hamlet
 
@@ -882,10 +919,11 @@ Status: reviewed.
 
 - Folger/Globe text of the play
 - Royal Shakespeare Company and Folger pages already cited on the book page
+- https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB
 
 **Still uncertain:**
 
-- George T. Wright's count of more than sixty examples of hendiadys, the lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.
+- The lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.
 - Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked.
 
 ### The Haunted Man and the Ghost’s Bargain
@@ -964,11 +1002,11 @@ Status: reviewed.
 
 - Formulaic contrasts removed; facts sound.
 
-**Checked against:** Project Gutenberg texts of the plays
+**Checked against:**
 
-**Still uncertain:**
-
-- Casting of the 2012 and 2024 productions is given from general reference knowledge.
+- Project Gutenberg texts of the plays
+- https://www.mckellen.com/stage/24-player-kings/index.html
+- https://en.wikipedia.org/wiki/The_Hollow_Crown_(TV_series)
 
 ### Henry V
 
@@ -1168,11 +1206,14 @@ Status: reviewed.
 - Record said Portia and Calpurnia are 'both refused'; Brutus promises to tell Portia everything and Caesar at first agrees to stay at home.
 - Record gave Pompey's theatre as the place of the killing without saying that Shakespeare moves it to the Capitol.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://www.gutenberg.org/ebooks/6400
 
 **Still uncertain:**
 
-- Suetonius's report of Caesar's words in Greek and Welles's staging details: general reference knowledge, not checked.
+- Welles’s staging details are from general knowledge.
 
 ### King John
 
@@ -1385,11 +1426,16 @@ Status: reviewed.
 - Book page called Leah Shylock's dead wife and Jessica's mother as fact; the play does not say so in terms.
 - Study page used slogans as act headings.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://www.shakespearesglobe.com/learn/secondary-schools/playing-shakespeare-with-deutsche-bank/the-merchant-of-venice-playing-shakespeare/context-and-themes/shylock-a-history/
+- https://en.wikipedia.org/wiki/Charles_Macklin
+- https://www.gutenberg.org/ebooks/5085
 
 **Still uncertain:**
 
-- Stage history of Macklin, Kean and Irving and the Nazi use of the play: general reference knowledge, not checked.
+- Irving’s production of 1879 and the Nazi use of the play are from general knowledge.
 
 ### The Merry Wives of Windsor
 
@@ -1422,11 +1468,10 @@ Status: reviewed and corrected.
 
 - The page said that Part III ends with the family deciding to be rid of Gregor; it ends after his death, with their journey out of the city.
 
-**Checked against:** https://www.gutenberg.org/ebooks/5200
+**Checked against:**
 
-**Still uncertain:**
-
-- Kafka’s letter asking that the insect should not be drawn on the cover is described from general knowledge.
+- https://www.gutenberg.org/ebooks/5200
+- https://goethe.de/resources/files/pdf328/komplett-kafka_texte-englisch.pdf
 
 ### Michael Robartes and the Dancer
 
@@ -1438,7 +1483,7 @@ Status: reviewed and corrected.
 
 **Still uncertain:**
 
-- Yeats’s early drafts of “The Second Coming” (references to the Germans, Russia and Marie Antoinette) are described from general knowledge of the published manuscripts.
+- That the drafts name Marie Antoinette is from general knowledge; the references to Germany and Russia are confirmed at second hand.
 
 ### A Midsummer Night’s Dream
 
@@ -1458,10 +1503,11 @@ Status: reviewed.
 
 - MIT/Globe text of the play
 - Folger introduction to the text (already cited on page)
+- https://en.wikipedia.org/wiki/Lucia_Elizabeth_Vestris
 
 **Still uncertain:**
 
-- Vestris as Oberon, the wet summers of 1594-96, the Potsdam production and the 2019 Bridge Theatre date: general reference knowledge, not checked.
+- The wet summers of 1594–96, the Potsdam production and the 2019 Bridge Theatre date are from general knowledge.
 
 ### Moby-Dick
 
@@ -1542,11 +1588,15 @@ Status: reviewed.
 - Record gave Claudio's 'what men dare do' the wrong context.
 - Record said Dogberry's men are given instructions using words he in fact says to Leonato.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://www.rsc.org.uk/much-ado-about-nothing/past-productions
+- https://archive.spectator.co.uk/article/17th-april-1976/27/theatre
 
 **Still uncertain:**
 
-- Details of the 1950, 1976, 2012 and 2019 productions, the 2025 RSC staging and Whedon's twelve-day shoot: general reference knowledge, not checked.
+- Details of the 2012 and 2019 productions, the 2025 RSC staging and Whedon’s twelve-day shoot are from general knowledge.
 
 ### Narrative of the Life of Frederick Douglass
 
@@ -1688,11 +1738,15 @@ Status: reviewed and corrected.
 - The poem was said to be near completion at Chalfont; Ellwood was given a complete manuscript there.
 - The folio of 1688 was said to have made the poem a national monument; unsupported.
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://www.gutenberg.org/ebooks/5098
+- https://www.gutenberg.org/ebooks/5428
 
 **Still uncertain:**
 
-- Ellwood's account, the contract, the note on the verse, and the paraphrases of Johnson, Lewis, Fish, Blake, Shelley and Eliot are from general knowledge.
+- The paraphrases of Lewis, Fish and Eliot are from general knowledge.
 
 ### Pericles, Prince of Tyre
 
@@ -1782,11 +1836,11 @@ Status: reviewed.
 
 - The connection between Pyeboard and George Peele was not mentioned.
 
-**Checked against:** Project Gutenberg text of the play (ebook 4214)
+**Checked against:**
 
-**Still uncertain:**
-
-- Crashaw's sermon of 1608 and the 1607 jest-book are cited from general reference knowledge.
+- Project Gutenberg text of the play (ebook 4214)
+- https://en.wikipedia.org/wiki/The_Puritan
+- https://en.wikipedia.org/wiki/William_Crashaw
 
 ### Pygmalion
 
@@ -1867,15 +1921,17 @@ Status: reviewed and corrected.
 
 - The context of the flag quotation said that Henry was taking the colours from a dying sergeant; the sentence comes just before the sergeant is hit, and he is dead when they seize it.
 - The close reading said that Jim Conklin dies by the roadside; he dies in a field.
+- The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece.
 
 **Checked against:**
 
 - Standard Ebooks text
 - https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage
+- https://www.poetryfoundation.org/poets/stephen-crane
 
 **Still uncertain:**
 
-- Crane's remark to Conrad, Wells's and Conrad's comments and the history of the 1951 film are from general knowledge.
+- The history of the 1951 film is from general knowledge.
 
 ### Richard II
 
@@ -1947,11 +2003,15 @@ Status: reviewed and corrected.
 - The last chapter was said to end with wolves, and Crusoe to finish with a fleet of settlers; it ends with a later visit to the island.
 - Several superlatives removed ('the most frightening moment in eighteenth-century English fiction').
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://www.gutenberg.org/ebooks/5427
+- https://www.gutenberg.org/ebooks/381
 
 **Still uncertain:**
 
-- Selkirk, Defoe's pillory, Rousseau, Joyce's lecture, Watt and Stevenson are from general knowledge.
+- Defoe’s pillory, Joyce’s lecture and Watt are from general knowledge.
 
 ### Romeo and Juliet
 
@@ -2212,14 +2272,20 @@ Status: reviewed and corrected.
 
 **What was done:** Record rewritten where aphoristic or abstract. Book page read and left as it was.
 
+**Found:**
+
+- The edition of 1839 was said to leave out ‘The Little Vagabond’. Most copies do, and some do not.
+
 **Checked against:**
 
 - Sampson's edition of 1905
 - Project Gutenberg text
+- https://www.gutenberg.org/ebooks/10851
+- https://www.themorgan.org/printed-books/77600
 
 **Still uncertain:**
 
-- Notebook drafts, the ages of climbing boys, Lamb's letter of 1824 and the edition of 1839 are from general knowledge.
+- The ages of climbing boys are from general knowledge.
 
 ### The Sorrows of Young Werther
 
@@ -2363,11 +2429,11 @@ Status: reviewed.
 - https://en.wikipedia.org/wiki/Timon_of_Athens
 - https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av66359
 - https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2
+- https://www.rsc.org.uk/timon-of-athens/past-productions/timon-of-athens-timeline
 
 **Still uncertain:**
 
 - Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963.
-- Casts of the 1965 and 1980 RSC productions are general knowledge.
 
 ### Titus Andronicus
 
@@ -2387,10 +2453,11 @@ Status: reviewed.
 - https://en.wikipedia.org/wiki/Titus_Andronicus
 - https://www.whatsonstage.com/news/titus-andronicus-with-simon-russell-beale-at-the-rscs-swan-theatre-review_1675670
 - https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre
+- https://www.folger.edu/explore/shakespeares-works/titus-andronicus/an-introduction-to-this-text/
 
 **Still uncertain:**
 
-- The discovery of the first quarto in Sweden in 1904 is general knowledge.
+- One reference gives 1902, not 1904, for the discovery of the quarto in Sweden. The date of its sale to Folger is from general knowledge.
 
 ### To the Lighthouse
 
@@ -2398,11 +2465,11 @@ Status: reviewed and corrected.
 
 **What was done:** Three overlapping descriptions merged.
 
-**Checked against:** https://en.wikipedia.org/wiki/To_the_Lighthouse
+**Checked against:**
 
-**Still uncertain:**
-
-- The date of the Prix Femina–Vie Heureuse and the years of the summers at Talland House are from general knowledge.
+- https://en.wikipedia.org/wiki/To_the_Lighthouse
+- https://uah.edu/woolf/lightpubhistory.html
+- https://en.wikipedia.org/wiki/Prix_Femina
 
 ### The Tower
 
@@ -2491,11 +2558,14 @@ Status: reviewed.
 - Record said Maria is listening when Olivia rebukes Malvolio in 1.5; she has left the stage.
 - Record gave seven-line and eight-line counts for Orsino's change of mind inconsistently.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av70172
 
 **Still uncertain:**
 
-- Dench/Sinden casting for 1969 and the date of the Italian source comedy: general reference knowledge, not checked.
+- The date of the Italian source comedy is from general knowledge.
 
 ### The Two Gentlemen of Verona
 
@@ -2665,11 +2735,10 @@ Status: reviewed and corrected.
 - Hank was said to swear at the figure until it leaves; he collapses in tears.
 - The last phrase was said to be left unexplained; Hank has explained it.
 
-**Checked against:** https://www.gutenberg.org/ebooks/10897
+**Checked against:**
 
-**Still uncertain:**
-
-- Lovecraft’s remark about the story is quoted from general knowledge.
+- https://www.gutenberg.org/ebooks/10897
+- https://www.hplovecraft.com/writings/texts/essays/shil.aspx
 
 ### White Fang
 
@@ -2862,10 +2931,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Alexander_Pope
 
 ### Author page: Algernon Blackwood
 
@@ -2879,21 +2945,16 @@ Status: reviewed and corrected.
 
 **Checked against:** https://en.wikipedia.org/wiki/Algernon_Blackwood
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-
 ### Author page: Arthur Conan Doyle
 
 Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Arthur_Conan_Doyle
 
 ### Author page: Bram Stoker
 
@@ -2901,11 +2962,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Bram_Stoker
 
 ### Author page: Charles Dickens
 
@@ -2913,11 +2973,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Charles_Dickens
 
 ### Author page: Christopher Marlowe
 
@@ -2925,11 +2984,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Christopher_Marlowe
 
 ### Author page: E. F. Benson
 
@@ -2937,10 +2995,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.encyclopedia.com/people/literature-and-arts/english-literature-20th-cent-present-biographies/edward-frederic-benson
 
 ### Author page: E. Nesbit
 
@@ -2948,10 +3003,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Edith_Nesbit
 
 ### Author page: Edgar Allan Poe
 
@@ -2959,10 +3011,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://www.newworldencyclopedia.org/entry/Edgar_Allan_Poe
+- https://www.eapoe.org/geninfo/poechron.htm
 
 ### Author page: Frederick Douglass
 
@@ -2970,11 +3022,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Frederick_Douglass
 
 ### Author page: Fyodor Dostoevsky
 
@@ -2982,10 +3033,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Fyodor_Dostoevsky
 
 ### Author page: George Grossmith
 
@@ -2993,10 +3041,11 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
+**Checked against:** https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm
+
 **Still uncertain:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- His work as a reporter at Bow Street is from general knowledge.
 
 ### Author page: George Orwell
 
@@ -3004,11 +3053,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/George_Orwell
 
 ### Author page: H. G. Wells
 
@@ -3016,11 +3064,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/H._G._Wells
 
 ### Author page: Harriet Beecher Stowe
 
@@ -3028,11 +3075,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Harriet_Beecher_Stowe
 
 ### Author page: Henrik Ibsen
 
@@ -3040,10 +3086,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Henrik_Ibsen
 
 ### Author page: Henry James
 
@@ -3051,10 +3094,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Henry_James
 
 ### Author page: Herman Melville
 
@@ -3062,11 +3102,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Herman_Melville
 
 ### Author page: Jack London
 
@@ -3074,10 +3113,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Jack_London
 
 ### Author page: Jane Austen
 
@@ -3085,11 +3121,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Jane_Austen
 
 ### Author page: Jerome K. Jerome
 
@@ -3097,10 +3132,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://en.wikipedia.org/wiki/Jerome_K._Jerome
+- https://en.wikipedia.org/wiki/Three_Men_in_a_Boat
 
 ### Author page: John Milton
 
@@ -3108,11 +3143,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/John_Milton
 
 ### Author page: John Webster
 
@@ -3120,11 +3154,15 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
+
+- The Astor text or the public-domain text of the works discussed
+- https://en.wikipedia.org/wiki/John_Webster
+- https://www.rsc.org.uk/the-duchess-of-malfi/about-the-play/who-was-john-webster
 
 **Still uncertain:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- Reference works date his marriage to 1605 or 1606. Heywood’s poem of 1635 is from general knowledge.
 
 ### Author page: Joseph Conrad
 
@@ -3132,10 +3170,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Joseph_Conrad
 
 ### Author page: Kate Chopin
 
@@ -3143,10 +3178,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://www.newworldencyclopedia.org/entry/Kate_Chopin
+- https://www.katechopin.org/biography/
 
 ### Author page: L. M. Montgomery
 
@@ -3158,10 +3193,10 @@ Status: reviewed and corrected.
 
 - She was said to have written seven more Anne books in Ontario. There are seven more in all, but Anne of Avonlea (1909) was written before she moved.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://www.newworldencyclopedia.org/entry/Lucy_Maud_Montgomery
+- https://lmmontgomery.ca/about/lmm/her-life
 
 ### Author page: Leo Tolstoy
 
@@ -3169,10 +3204,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Leo_Tolstoy
 
 ### Author page: M. R. James
 
@@ -3180,10 +3212,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/james-montague-rhodes
+- https://en.wikipedia.org/wiki/M._R._James
 
 ### Author page: Mark Twain
 
@@ -3191,11 +3223,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Mark_Twain
 
 ### Author page: Mary Shelley
 
@@ -3203,11 +3234,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Mary_Shelley
 
 ### Author page: Nathaniel Hawthorne
 
@@ -3215,11 +3245,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Nathaniel_Hawthorne
 
 ### Author page: Nikolai Gogol
 
@@ -3227,10 +3256,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Nikolai_Gogol
 
 ### Author page: Oscar Wilde
 
@@ -3238,11 +3264,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Oscar_Wilde
 
 ### Author page: Robert Louis Stevenson
 
@@ -3250,11 +3275,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Robert_Louis_Stevenson
 
 ### Author page: Samuel Taylor Coleridge
 
@@ -3264,20 +3288,20 @@ Status: reviewed, minor or no change.
 
 **Checked against:** https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-
 ### Author page: Sheridan Le Fanu
 
-Status: reviewed, minor or no change.
+Status: reviewed and corrected.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Found:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- He was said to have studied law at Trinity. Reference works disagree about his subject, and he was called to the bar through the Inns of Court.
+
+**Checked against:**
+
+- https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/le-fanu-joseph-thomas-sheridan
+- https://victorianweb.org/victorian/authors/lefanu/intro.html
 
 ### Author page: Stephen Crane
 
@@ -3285,10 +3309,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Stephen_Crane
 
 ### Author page: T. E. Lawrence
 
@@ -3300,10 +3321,7 @@ Status: reviewed and corrected.
 
 - Feisal was spelled two ways.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/T._E._Lawrence
 
 ### Author page: Thomas Hardy
 
@@ -3311,11 +3329,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
-**Checked against:** The Astor text or the public-domain text of the works discussed
+**Checked against:**
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
+- The Astor text or the public-domain text of the works discussed
+- https://www.newworldencyclopedia.org/entry/Thomas_Hardy
 
 ### Author page: Thomas Paine
 
@@ -3327,10 +3344,7 @@ Status: reviewed and corrected.
 
 - The reading of The American Crisis to Washington’s troops was stated as fact; it is a tradition.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/Thomas_Paine
 
 ### Author page: Weedon Grossmith
 
@@ -3338,10 +3352,11 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
+**Checked against:** https://en.wikipedia.org/wiki/Weedon_Grossmith
+
 **Still uncertain:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- Reference works give his birth as 1852 or 1854. His management of the Vaudeville Theatre is from general knowledge.
 
 ### Author page: Wilkie Collins
 
@@ -3349,10 +3364,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://www.newworldencyclopedia.org/entry/Wilkie_Collins
+- https://victorianweb.org/authors/collins/bio.html
 
 ### Author page: William Blake
 
@@ -3360,10 +3375,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/William_Blake
 
 ### Author page: William Hope Hodgson
 
@@ -3371,10 +3383,11 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
+**Checked against:**
 
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+- https://sf-encyclopedia.com/entry/hodgson_william_hope
+- https://en.wikipedia.org/wiki/William_Hope_Hodgson
+- https://www.cottontown.org/Culture and Leisure/Theatre/Pages/Houdini.aspx
 
 ### Author page: William Wordsworth
 
@@ -3382,10 +3395,7 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Still uncertain:**
-
-- Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.
-- Dates and events were read against general knowledge, and no reference work was consulted for this page.
+**Checked against:** https://www.newworldencyclopedia.org/entry/William_Wordsworth
 
 ## Collections
 

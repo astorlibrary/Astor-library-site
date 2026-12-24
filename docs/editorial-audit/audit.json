@@ -30,11 +30,12 @@
    "books/a-dolls-house"
   ],
   "sources": [
-   "Standard Ebooks text (translated by R. Farquharson Sharp)"
+   "Standard Ebooks text (translated by R. Farquharson Sharp)",
+   "https://en.wikipedia.org/wiki/A_Doll%27s_House"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The German actress's refusal of the ending, the sense of 'dukkehjem' and the Ibsens' move outside Skien are from general knowledge."
+   "The sense of ‘dukkehjem’ and the Ibsens’ move outside Skien are from general knowledge."
   ]
  },
  "a-room-of-ones-own": {
@@ -113,11 +114,12 @@
    "passage-room/huckleberry-finn-apology"
   ],
   "sources": [
-   "Text of the novel (Standard Ebooks)"
+   "Text of the novel (Standard Ebooks)",
+   "https://americanheritage.com/missing-huck-and-jim"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Twain's remark about 'a sound heart and a deformed conscience', and the discovery of the first half of the manuscript in 1990, are from general knowledge."
+   "Twain’s remark about ‘a sound heart and a deformed conscience’ is from general knowledge."
   ]
  },
  "adventures-of-sherlock-holmes": {
@@ -212,11 +214,14 @@
   "sources": [
    "Orwell, Animal Farm (text)",
    "https://en.wikipedia.org/wiki/Animal_Farm",
-   "https://en.wikipedia.org/wiki/Animal_Farm_(2025_film)"
+   "https://en.wikipedia.org/wiki/Animal_Farm_(2025_film)",
+   "https://en.wikipedia.org/wiki/Animal_Farm_(1954_film)",
+   "https://en.wikipedia.org/wiki/Peter_Smolka",
+   "https://www.cityam.com/on-this-day-animal-farm-is-published/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The size of the first printing, Peter Smollett’s part in Cape’s refusal and the CIA’s funding of the 1954 film are well documented but were not checked against a source here."
+   "The size of the first printing (4,500 copies) was not found in a source. Smollett’s part in Cape’s refusal is probable, not proved, and the page says so."
   ]
  },
  "anne-of-green-gables": {
@@ -236,12 +241,14 @@
    "Standard Ebooks text",
    "Project Gutenberg eBook 45",
    "https://annemanuscript.ca/",
-   "https://en.wikipedia.org/wiki/Anne_of_Green_Gables"
+   "https://en.wikipedia.org/wiki/Anne_of_Green_Gables",
+   "https://lmmonline.org/books/anne-of-green-gables/",
+   "https://annemanuscript.ca/stories/life-and-work/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Contract date of 22 April 1907, the reset edition of 1925, and the original of the Lake of Shining Waters are not traced to a primary source.",
-   "Quotations on the site follow Standard Ebooks (British spelling) while the Astor edition keeps the American spelling of 1908. This is for the publisher to decide."
+   "Quotations on the site follow Standard Ebooks (British spelling) while the Astor edition keeps the American spelling of 1908. This is for the publisher to decide.",
+   "The original of the Lake of Shining Waters is not traced to a primary source."
   ]
  },
  "arden-of-faversham": {
@@ -269,12 +276,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Alexander_Pope"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-algernon-blackwood": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -290,9 +296,7 @@
    "https://en.wikipedia.org/wiki/Algernon_Blackwood"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-arthur-conan-doyle": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -301,12 +305,11 @@
    "authors/arthur-conan-doyle"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Arthur_Conan_Doyle"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-bram-stoker": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -315,12 +318,11 @@
    "authors/bram-stoker"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Bram_Stoker"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-charles-dickens": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -329,12 +331,11 @@
    "authors/charles-dickens"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Charles_Dickens"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-christopher-marlowe": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -343,12 +344,11 @@
    "authors/christopher-marlowe"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Christopher_Marlowe"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-e-f-benson": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -358,12 +358,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.encyclopedia.com/people/literature-and-arts/english-literature-20th-cent-present-biographies/edward-frederic-benson"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-e-nesbit": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -373,12 +372,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Edith_Nesbit"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-edgar-allan-poe": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -388,12 +386,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Edgar_Allan_Poe",
+   "https://www.eapoe.org/geninfo/poechron.htm"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-frederick-douglass": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -402,12 +400,11 @@
    "authors/frederick-douglass"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Frederick_Douglass"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-fyodor-dostoevsky": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -417,12 +414,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Fyodor_Dostoevsky"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-george-grossmith": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -432,11 +428,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm"
+  ],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
+   "His work as a reporter at Bow Street is from general knowledge."
   ]
  },
  "author-george-orwell": {
@@ -446,12 +443,11 @@
    "authors/george-orwell"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/George_Orwell"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-h-g-wells": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -460,12 +456,11 @@
    "authors/h-g-wells"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/H._G._Wells"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-harriet-beecher-stowe": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -474,12 +469,11 @@
    "authors/harriet-beecher-stowe"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Harriet_Beecher_Stowe"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-henrik-ibsen": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -489,12 +483,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Henrik_Ibsen"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-henry-james": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -504,12 +497,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Henry_James"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-herman-melville": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -518,12 +510,11 @@
    "authors/herman-melville"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Herman_Melville"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-jack-london": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -533,12 +524,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Jack_London"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-jane-austen": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -547,12 +537,11 @@
    "authors/jane-austen"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Jane_Austen"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-jerome-k-jerome": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -562,12 +551,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Jerome_K._Jerome",
+   "https://en.wikipedia.org/wiki/Three_Men_in_a_Boat"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-john-milton": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -576,12 +565,11 @@
    "authors/john-milton"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/John_Milton"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-john-webster": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -590,11 +578,13 @@
    "authors/john-webster"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://en.wikipedia.org/wiki/John_Webster",
+   "https://www.rsc.org.uk/the-duchess-of-malfi/about-the-play/who-was-john-webster"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Reference works date his marriage to 1605 or 1606. Heywood’s poem of 1635 is from general knowledge."
   ]
  },
  "author-joseph-conrad": {
@@ -605,12 +595,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Joseph_Conrad"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-kate-chopin": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -620,12 +609,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Kate_Chopin",
+   "https://www.katechopin.org/biography/"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-l-m-montgomery": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -637,12 +626,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Lucy_Maud_Montgomery",
+   "https://lmmontgomery.ca/about/lmm/her-life"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-leo-tolstoy": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -652,12 +641,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Leo_Tolstoy"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-m-r-james": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -667,12 +655,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/james-montague-rhodes",
+   "https://en.wikipedia.org/wiki/M._R._James"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-mark-twain": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -681,12 +669,11 @@
    "authors/mark-twain"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Mark_Twain"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-mary-shelley": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -695,12 +682,11 @@
    "authors/mary-shelley"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Mary_Shelley"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-nathaniel-hawthorne": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -709,12 +695,11 @@
    "authors/nathaniel-hawthorne"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Nathaniel_Hawthorne"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-nikolai-gogol": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -724,12 +709,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Nikolai_Gogol"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-oscar-wilde": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -738,12 +722,11 @@
    "authors/oscar-wilde"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Oscar_Wilde"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-robert-louis-stevenson": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -752,12 +735,11 @@
    "authors/robert-louis-stevenson"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Robert_Louis_Stevenson"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-samuel-taylor-coleridge": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -771,24 +753,24 @@
    "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
   ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-sheridan-le-fanu": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
-  "issues": [],
+  "issues": [
+   "He was said to have studied law at Trinity. Reference works disagree about his subject, and he was called to the bar through the Inns of Court."
+  ],
   "pages": [
    "authors/sheridan-le-fanu",
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
-  "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "sources": [
+   "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/le-fanu-joseph-thomas-sheridan",
+   "https://victorianweb.org/victorian/authors/lefanu/intro.html"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
  },
  "author-stephen-crane": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -798,12 +780,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Stephen_Crane"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-t-e-lawrence": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -815,12 +796,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/T._E._Lawrence"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-thomas-hardy": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -829,12 +809,11 @@
    "authors/thomas-hardy"
   ],
   "sources": [
-   "The Astor text or the public-domain text of the works discussed"
+   "The Astor text or the public-domain text of the works discussed",
+   "https://www.newworldencyclopedia.org/entry/Thomas_Hardy"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
-  ]
+  "uncertain": []
  },
  "author-thomas-paine": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -846,12 +825,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Thomas_Paine"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-weedon-grossmith": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -861,11 +839,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Weedon_Grossmith"
+  ],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
+   "Reference works give his birth as 1852 or 1854. His management of the Vaudeville Theatre is from general knowledge."
   ]
  },
  "author-wilkie-collins": {
@@ -876,12 +855,12 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/Wilkie_Collins",
+   "https://victorianweb.org/authors/collins/bio.html"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-william-blake": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -891,12 +870,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/William_Blake"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-william-hope-hodgson": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -906,12 +884,13 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://sf-encyclopedia.com/entry/hodgson_william_hope",
+   "https://en.wikipedia.org/wiki/William_Hope_Hodgson",
+   "https://www.cottontown.org/Culture and Leisure/Theatre/Pages/Houdini.aspx"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "author-william-wordsworth": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
@@ -921,12 +900,11 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.newworldencyclopedia.org/entry/William_Wordsworth"
+  ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
-   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
-  ]
+  "uncertain": []
  },
  "bartleby-the-scrivener": {
   "changes": "Three overlapping descriptions merged.",
@@ -1157,11 +1135,12 @@
    "books/common-sense-and-the-american-crisis"
   ],
   "sources": [
-   "Project Gutenberg eBooks 147 and 3741"
+   "Project Gutenberg eBooks 147 and 3741",
+   "https://www.gutenberg.org/ebooks/37701"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Sales figures, the parts played by Rush and Bell, and the 1772 pamphlet on the Excise are from general knowledge."
+   "The pamphlet of 1772 on the Excise is from general knowledge."
   ]
  },
  "cricket-on-the-hearth": {
@@ -1275,11 +1254,13 @@
    "passage-room/dracula-children-of-the-night"
   ],
   "sources": [
-   "Text of the novel (Standard Ebooks)"
+   "Text of the novel (Standard Ebooks)",
+   "https://www.sothebys.com/en/auctions/ecatalogue/2014/books-manuscripts-n09237/lot.264.html",
+   "https://rosenbach.org/?p=16460"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Details of the Rosenbach notes, the first edition's binding and price, the stage versions and the films are from general knowledge and were checked for plausibility only."
+   "Details of the stage versions and the films are from general knowledge."
   ]
  },
  "dubliners": {
@@ -1398,12 +1379,13 @@
   ],
   "sources": [
    "Text of the novel (Standard Ebooks)",
-   "https://en.wikipedia.org/wiki/Great_Expectations"
+   "https://en.wikipedia.org/wiki/Great_Expectations",
+   "https://en.wikipedia.org/wiki/Restoration_House",
+   "https://en.wikipedia.org/wiki/Robert_William_Buss"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Sources disagree on whether the altered last sentence first appeared in 1862 or 1868; the page says 'a later edition'.",
-   "Restoration House as the model for Satis House, and Buss's Pickwick plates, are from general knowledge and were not looked up."
+   "Sources disagree on whether the altered last sentence first appeared in 1862 or 1868; the page says 'a later edition'."
   ]
  },
  "gullivers-travels": {
@@ -1424,11 +1406,12 @@
    "passage-room/gullivers-travels-odious-vermin"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://www.gutenberg.org/ebooks/29363"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Publication history (Motte 1726, Faulkner 1735), Swift's letter to Pope, Orwell's and Thackeray's remarks, and the political identifications are from general knowledge."
+   "Swift’s letter to Pope, Orwell’s remarks and the political identifications are from general knowledge."
   ]
  },
  "heart-of-darkness": {
@@ -1457,12 +1440,12 @@
    "books/henry-iv-parts-1-and-2/"
   ],
   "sources": [
-   "Project Gutenberg texts of the plays"
+   "Project Gutenberg texts of the plays",
+   "https://www.mckellen.com/stage/24-player-kings/index.html",
+   "https://en.wikipedia.org/wiki/The_Hollow_Crown_(TV_series)"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Casting of the 2012 and 2024 productions is given from general reference knowledge."
-  ]
+  "uncertain": []
  },
  "henry-vi-part-1": {
   "changes": "Book page rewritten.",
@@ -1671,7 +1654,7 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Yeats’s early drafts of “The Second Coming” (references to the Germans, Russia and Marie Antoinette) are described from general knowledge of the published manuscripts."
+   "That the drafts name Marie Antoinette is from general knowledge; the references to Germany and Russia are confirmed at second hand."
   ]
  },
  "moby-dick": {
@@ -1811,11 +1794,13 @@
    "passage-room/paradise-lost-mind-its-own-place"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://www.gutenberg.org/ebooks/5098",
+   "https://www.gutenberg.org/ebooks/5428"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Ellwood's account, the contract, the note on the verse, and the paraphrases of Johnson, Lewis, Fish, Blake, Shelley and Eliot are from general knowledge."
+   "The paraphrases of Lewis, Fish and Eliot are from general knowledge."
   ]
  },
  "passage-room-index": {
@@ -1906,7 +1891,8 @@
   "changes": "Record, book page and close reading rewritten.",
   "issues": [
    "The context of the flag quotation said that Henry was taking the colours from a dying sergeant; the sentence comes just before the sergeant is hit, and he is dead when they seize it.",
-   "The close reading said that Jim Conklin dies by the roadside; he dies in a field."
+   "The close reading said that Jim Conklin dies by the roadside; he dies in a field.",
+   "The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece."
   ],
   "pages": [
    "data/books/red-badge-of-courage.json",
@@ -1915,11 +1901,12 @@
   ],
   "sources": [
    "Standard Ebooks text",
-   "https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage"
+   "https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage",
+   "https://www.poetryfoundation.org/poets/stephen-crane"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Crane's remark to Conrad, Wells's and Conrad's comments and the history of the 1951 film are from general knowledge."
+   "The history of the 1951 film is from general knowledge."
   ]
  },
  "robinson-crusoe": {
@@ -1936,11 +1923,13 @@
    "passage-room/robinson-crusoe-footprint"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://www.gutenberg.org/ebooks/5427",
+   "https://www.gutenberg.org/ebooks/381"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Selkirk, Defoe's pillory, Rousseau, Joyce's lecture, Watt and Stevenson are from general knowledge."
+   "Defoe’s pillory, Joyce’s lecture and Watt are from general knowledge."
   ]
  },
  "scholarly-editions": {
@@ -2560,18 +2549,22 @@
  },
  "songs-of-innocence-and-of-experience": {
   "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
-  "issues": [],
+  "issues": [
+   "The edition of 1839 was said to leave out ‘The Little Vagabond’. Most copies do, and some do not."
+  ],
   "pages": [
    "data/books/songs-of-innocence-and-of-experience.json",
    "books/songs-of-innocence-and-of-experience"
   ],
   "sources": [
    "Sampson's edition of 1905",
-   "Project Gutenberg text"
+   "Project Gutenberg text",
+   "https://www.gutenberg.org/ebooks/10851",
+   "https://www.themorgan.org/printed-books/77600"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Notebook drafts, the ages of climbing boys, Lamb's letter of 1824 and the edition of 1839 are from general knowledge."
+   "The ages of climbing boys are from general knowledge."
   ]
  },
  "study-edition-index": {
@@ -2638,18 +2631,21 @@
    "Huck was said to get no share of the welcome at the funeral; Tom protests, and Aunt Polly welcomes him.",
    "Huck was called the one of the three with a murder on his mind; Tom saw it too.",
    "Chapter 23 was said to leave Tom terrified for months; his fear belongs to Chapter 24.",
-   "The trial was said to happen because two children signed a shingle; it does not."
+   "The trial was said to happen because two children signed a shingle; it does not.",
+   "The book page said that the novel appeared in London before New York. The American edition came from Hartford, Connecticut, six months after the London one."
   ],
   "pages": [
    "data/books/the-adventures-of-tom-sawyer.json",
    "books/the-adventures-of-tom-sawyer"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://www.abaa.org/book/1564627454",
+   "https://openbook.lib.utah.edu/?p=1951"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Publication history, Hannibal, Howells's advice and the film of 1938 are from general knowledge."
+   "Howells's advice and the film of 1938 are from general knowledge."
   ]
  },
  "the-aeneid": {
@@ -2695,12 +2691,11 @@
    "books/the-blue-castle"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/67979"
+   "https://www.gutenberg.org/ebooks/67979",
+   "https://lmmonline.org/texts-and-contexts/a-note-on-john-fosters-thistle-harvest/"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The statement that Montgomery reused earlier magazine articles for the Foster passages is from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-brothers-karamazov": {
   "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
@@ -2712,11 +2707,13 @@
    "books/the-brothers-karamazov"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/28054"
+   "https://www.gutenberg.org/ebooks/28054",
+   "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)",
+   "https://en.wikipedia.org/wiki/The_Brothers_Karamazov"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Freud, Bakhtin, the Ilyinsky case, the visit to Optina and the letters are paraphrased from general knowledge."
+   "Bakhtin, the letters to Lyubimov and the date of the visit to Optina are from general knowledge."
   ]
  },
  "the-chimes": {
@@ -2746,11 +2743,13 @@
    "books/the-death-of-ivan-ilyich"
   ],
   "sources": [
-   "Maude translation (Internet Archive transcription)"
+   "Maude translation (Internet Archive transcription)",
+   "https://open.lib.umn.edu/ivanilich/chapter/the-writing-and-publication-of-the-novel/",
+   "https://en.tchaikovsky-research.net/pages/Tolstoy"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Mechnikov, diary dates, Stasov, Tchaikovsky, Heidegger and Nabokov are from general knowledge."
+   "Stasov’s letter, Heidegger’s footnote and Nabokov’s opinion are from general knowledge."
   ]
  },
  "the-diary-of-a-nobody": {
@@ -2977,12 +2976,11 @@
    "passage-room/metamorphosis-vermin"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/5200"
+   "https://www.gutenberg.org/ebooks/5200",
+   "https://goethe.de/resources/files/pdf328/komplett-kafka_texte-englisch.pdf"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Kafka’s letter asking that the insect should not be drawn on the cover is described from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-moonstone": {
   "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and every quotation note. Page copy rewritten in the generator data; close reading rewritten.",
@@ -3088,12 +3086,12 @@
    "scripts/book-depth-b.json"
   ],
   "sources": [
-   "Project Gutenberg text of the play (ebook 4214)"
+   "Project Gutenberg text of the play (ebook 4214)",
+   "https://en.wikipedia.org/wiki/The_Puritan",
+   "https://en.wikipedia.org/wiki/William_Crashaw"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Crashaw's sermon of 1608 and the 1607 jest-book are cited from general reference knowledge."
-  ]
+  "uncertain": []
  },
  "the-railway-children": {
   "changes": "Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found.",
@@ -3289,12 +3287,11 @@
    "study/the-wendigo"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/10897"
+   "https://www.gutenberg.org/ebooks/10897",
+   "https://www.hplovecraft.com/writings/texts/essays/shil.aspx"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Lovecraft’s remark about the story is quoted from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-willows": {
   "changes": "Record rewritten where aphoristic or inaccurate. Book page read and left as it was.",
@@ -3470,11 +3467,12 @@
   ],
   "sources": [
    "MIT/Globe text of the play",
-   "Folger introduction to the text (already cited on page)"
+   "Folger introduction to the text (already cited on page)",
+   "https://en.wikipedia.org/wiki/Lucia_Elizabeth_Vestris"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Vestris as Oberon, the wet summers of 1594-96, the Potsdam production and the 2019 Bridge Theatre date: general reference knowledge, not checked."
+   "The wet summers of 1594–96, the Potsdam production and the 2019 Bridge Theatre date are from general knowledge."
   ]
  },
  "title:alls-well-that-ends-well": {
@@ -3543,12 +3541,13 @@
    "passage-room/as-you-like-it-seven-ages/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://internetshakespeare.uvic.ca/doc/AYL_StageHistory/",
+   "https://www.cheekbyjowl.com/productions/as-you-like-it/"
   ],
   "status": "reviewed",
   "uncertain": [
-   "The Globe motto is now described as reported by late evidence only.",
-   "Hannah Pritchard in 1740, Ronald Pickup in 1967 and Cheek by Jowl in 1991: general reference knowledge, not checked."
+   "The Globe motto is now described as reported by late evidence only."
   ]
  },
  "title:comedy-of-errors": {
@@ -3666,11 +3665,12 @@
   ],
   "sources": [
    "Folger/Globe text of the play",
-   "Royal Shakespeare Company and Folger pages already cited on the book page"
+   "Royal Shakespeare Company and Folger pages already cited on the book page",
+   "https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB"
   ],
   "status": "reviewed",
   "uncertain": [
-   "George T. Wright's count of more than sixty examples of hendiadys, the lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.",
+   "The lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.",
    "Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked."
   ]
  },
@@ -3765,11 +3765,12 @@
    "books/julius-caesar/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://www.gutenberg.org/ebooks/6400"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Suetonius's report of Caesar's words in Greek and Welles's staging details: general reference knowledge, not checked."
+   "Welles’s staging details are from general knowledge."
   ]
  },
  "title:king-john": {
@@ -3923,11 +3924,13 @@
    "passage-room/much-ado-this-can-be-no-trick/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://www.rsc.org.uk/much-ado-about-nothing/past-productions",
+   "https://archive.spectator.co.uk/article/17th-april-1976/27/theatre"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Details of the 1950, 1976, 2012 and 2019 productions, the 2025 RSC staging and Whedon's twelve-day shoot: general reference knowledge, not checked."
+   "Details of the 2012 and 2019 productions, the 2025 RSC staging and Whedon’s twelve-day shoot are from general knowledge."
   ]
  },
  "title:othello": {
@@ -4090,11 +4093,14 @@
    "passage-room/merchant-of-venice-hath-not-a-jew-eyes/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://www.shakespearesglobe.com/learn/secondary-schools/playing-shakespeare-with-deutsche-bank/the-merchant-of-venice-playing-shakespeare/context-and-themes/shylock-a-history/",
+   "https://en.wikipedia.org/wiki/Charles_Macklin",
+   "https://www.gutenberg.org/ebooks/5085"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Stage history of Macklin, Kean and Irving and the Nazi use of the play: general reference knowledge, not checked."
+   "Irving’s production of 1879 and the Nazi use of the play are from general knowledge."
   ]
  },
  "title:the-tempest": {
@@ -4175,12 +4181,12 @@
    "Project Gutenberg text of the play",
    "https://en.wikipedia.org/wiki/Timon_of_Athens",
    "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av66359",
-   "https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2"
+   "https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2",
+   "https://www.rsc.org.uk/timon-of-athens/past-productions/timon-of-athens-timeline"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963.",
-   "Casts of the 1965 and 1980 RSC productions are general knowledge."
+   "Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963."
   ]
  },
  "title:titus-andronicus": {
@@ -4199,11 +4205,12 @@
    "Project Gutenberg text of the play",
    "https://en.wikipedia.org/wiki/Titus_Andronicus",
    "https://www.whatsonstage.com/news/titus-andronicus-with-simon-russell-beale-at-the-rscs-swan-theatre-review_1675670",
-   "https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre"
+   "https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre",
+   "https://www.folger.edu/explore/shakespeares-works/titus-andronicus/an-introduction-to-this-text/"
   ],
   "status": "reviewed",
   "uncertain": [
-   "The discovery of the first quarto in Sweden in 1904 is general knowledge."
+   "One reference gives 1902, not 1904, for the discovery of the quarto in Sweden. The date of its sale to Folger is from general knowledge."
   ]
  },
  "title:troilus-and-cressida": {
@@ -4244,11 +4251,12 @@
    "passage-room/twelfth-night-food-of-love/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av70172"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Dench/Sinden casting for 1969 and the date of the Italian source comedy: general reference knowledge, not checked."
+   "The date of the Italian source comedy is from general knowledge."
   ]
  },
  "title:venus-and-adonis": {
@@ -4275,12 +4283,12 @@
    "books/to-the-lighthouse"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/To_the_Lighthouse"
+   "https://en.wikipedia.org/wiki/To_the_Lighthouse",
+   "https://uah.edu/woolf/lightpubhistory.html",
+   "https://en.wikipedia.org/wiki/Prix_Femina"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The date of the Prix Femina–Vie Heureuse and the years of the summers at Talland House are from general knowledge."
-  ]
+  "uncertain": []
  },
  "uncle-toms-cabin": {
   "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",
