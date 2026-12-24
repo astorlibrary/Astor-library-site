@@ -21,10 +21,10 @@ module.exports = [
       { label: "Chronicles and theatre", text: "Shakespeare drew on Holinshed, Edward Hall and the anonymous play The Famous Victories of Henry the Fifth." },
     ],
     movements: [
-      { label: "Claim", title: "The claim to France", body: "The French say that nobody can inherit their throne through a woman. This is called the Salic law. The Archbishop of Canterbury argues that it does not apply, and that Henry is the heir. In the scene before he has been worrying about a bill that would take away the Church’s lands. The Dauphin sends Henry a present of tennis balls, as an insult." },
+      { label: "Claim", title: "The claim to France", body: "The French say that nobody can inherit their throne through a woman, a rule called the Salic law. The Archbishop of Canterbury argues that it does not apply, and that Henry is the heir. We have just heard him worrying about a bill that would take away the Church’s lands. The Dauphin sends Henry a present of tennis balls, as an insult." },
       { label: "Departure", title: "The traitors and Falstaff’s death", body: "Cambridge, Scroop and Grey have been paid by the French to kill Henry. He finds out and has them executed. In Eastcheap Falstaff dies. Pistol, Nym and Bardolph leave for France." },
       { label: "Harfleur", title: "Harfleur", body: "Henry urges his tired soldiers to attack the town again, in the speech that begins ‘Once more unto the breach’. Then he tells the Governor that, if he does not surrender, the soldiers will rape the women and kill the children. The Governor surrenders." },
-      { label: "Agincourt", title: "The night before Agincourt", body: "Henry walks round his camp in disguise. Bates and Williams tell him that the king will be to blame if the war is wrong. In the morning he makes his speech about St Crispin’s Day. During the battle he orders his men to kill their prisoners. The English win." },
+      { label: "Agincourt", title: "The night before Agincourt", body: "Henry walks round his camp in disguise, and Bates and Williams tell him that the king will be to blame if the war is wrong. In the morning he makes his speech about St Crispin’s Day. During the battle he orders his men to kill their prisoners. The English win." },
       { label: "Settlement", title: "The wooing of Katherine", body: "Henry asks Katherine to marry him. By the Treaty of Troyes he will be the next king of France. The Epilogue says that he died young, and that France was lost when his son was king." },
     ],
     readings: [
@@ -49,13 +49,13 @@ module.exports = [
         title: "Four nations",
         paragraphs: [
           "In 3.2 we meet four captains: Gower, who is English, Fluellen, who is Welsh, Macmorris, who is Irish, and Jamy, who is a Scot. Shakespeare spells their words to show their accents, and makes jokes about them. Fluellen is a better soldier than Pistol, who laughs at him. When the play was written there was a war in Ireland, and Scotland was still a separate kingdom.",
-          "Katherine’s first scene is almost entirely in French. She is learning English from her waiting-woman, Alice. In the last scene Henry tries to speak French to her, and does it badly. She answers in broken English, or lets Alice translate. She does not say that she loves him. She says that the marriage will please her if it pleases her father.",
+          "Katherine’s first scene is almost entirely in French, and in it she learns some English from her waiting-woman, Alice. In the last scene Henry tries to speak French to her, and does it badly, and she answers in broken English or lets Alice translate. She does not say that she loves him. She says that the marriage will please her if it pleases her father.",
         ],
       },
     ],
     contexts: [
       { label: "1599", title: "Essex in Ireland", body: "The Chorus before Act V imagines a general coming home from Ireland, with the people of London running out to welcome him. This is almost certainly the Earl of Essex. He went to Ireland in March 1599 to put down a rebellion, and came back in disgrace in September. The play was probably written between those dates." },
-      { label: "Text", title: "Quarto and Folio", body: "The quarto of 1600 is much shorter than the Folio text of 1623. It has no Chorus, no opening scene for the bishops and no ‘Once more unto the breach’. It does have the argument with the soldiers before Agincourt. Editors disagree about how it was put together. Modern editions are based on the Folio." },
+      { label: "Text", title: "Quarto and Folio", body: "The quarto of 1600 is much shorter than the Folio text of 1623. It has no Chorus, no opening scene for the bishops and no ‘Once more unto the breach’, though it does have the argument with the soldiers before Agincourt. Editors disagree about how it was put together. Modern editions are based on the Folio." },
       { label: "Performance", title: "Productions", body: "The play has often been performed in wartime. Laurence Olivier’s film was made in 1944, and he left out the lines that make Henry seem cruel. Kenneth Branagh’s film of 1989 shows more of the mud and the suffering." },
     ],
     characters: [
@@ -260,7 +260,7 @@ module.exports = [
       { label: "Angers", title: "A marriage at Angers", body: "The armies fight outside Angers, and neither side wins. The citizens suggest that John’s niece, Blanche of Castile, should marry the French king’s son, Louis. John gives them a large part of his land in France, and the French give up Arthur’s cause." },
       { label: "Rome", title: "Pandulph breaks the wedding-day peace", body: "Cardinal Pandulph, the Pope’s ambassador, excommunicates John because he will not accept the Pope’s choice of Archbishop of Canterbury. He makes the French king break the peace. It is Blanche’s wedding day, and her husband and her uncle are now at war." },
       { label: "Arthur", title: "Arthur’s death", body: "John hints to Hubert that Arthur should be killed. Hubert cannot do it. Arthur jumps from the castle wall to escape, and dies. The English lords find his body and think that John has had him murdered." },
-      { label: "Invasion", title: "John’s death", body: "The English lords join Louis, who has invaded England. John submits to the Pope, and the Bastard leads the army. The lords learn that Louis means to kill them, and come back. John is poisoned, and his son Henry becomes king. The French go home." },
+      { label: "Invasion", title: "John’s death", body: "The English lords join Louis, who has invaded England. John submits to the Pope, and leaves the Bastard to lead the army. When the lords learn that Louis means to kill them they come back. John is poisoned, his son Henry becomes king, and the French go home." },
     ],
     readings: [
       {
@@ -346,8 +346,8 @@ module.exports = [
         label: "Language",
         title: "Wordplay",
         paragraphs: [
-          "Holofernes puts Latin words into his sentences and corrects the way other people speak. Armado has a long and splendid way of saying everything. The lords write poems like the ones that were in fashion in the 1590s. Moth and Costard make fun of them. Moth says that the scholars have ‘been at a great feast of languages and stolen the scraps’.",
-          "The play enjoys clever talk as well as laughing at it. Berowne and Rosaline compete to see which of them can be the wittier. In 5.2 Berowne promises to give up ‘taffeta phrases’ and speak plainly. He uses a French word as he says it, and Rosaline tells him not to. The songs at the end use very simple words.",
+          "Holofernes puts Latin words into his sentences and corrects the way other people speak. Armado has a long and splendid way of saying everything, and the lords write poems like the ones that were in fashion in the 1590s. Moth and Costard make fun of them. The scholars, says Moth, have ‘been at a great feast of languages and stolen the scraps’.",
+          "The play enjoys clever talk as well as laughing at it, and Berowne and Rosaline compete to see which of them can be the wittier. In 5.2 Berowne promises to give up ‘taffeta phrases’ and speak plainly. He uses a French word as he says it, and Rosaline tells him not to. The songs at the end use very simple words.",
         ],
       },
       {
@@ -370,7 +370,7 @@ module.exports = [
     contexts: [
       { label: "Date and print", title: "The 1598 quarto", body: "The first edition that has survived was printed in 1598. The title page says that the play had been acted for Queen Elizabeth ‘this last Christmas’. In the same year Robert Tofte wrote a poem about going to see it. It was probably written in about 1595." },
       { label: "Culture", title: "Sources", body: "No story has been found that Shakespeare could have copied. There was a real King of Navarre, who later became Henri IV of France, and his friends included men called Biron and Longueville. Catherine de’ Medici and her daughter visited him in 1578. Entertainments with people dressed as Russians had been put on at the English court." },
-      { label: "Performance", title: "Language", body: "For about two hundred years nobody seems to have acted the play. People thought that the jokes were too old and too difficult. It was put on at Covent Garden in 1839. Peter Brook’s production at Stratford in 1946 was a success, and it is now acted quite often. Kenneth Branagh made a film of it as a musical in 2000." },
+      { label: "Performance", title: "Language", body: "For about two hundred years nobody seems to have acted the play, and people thought that its jokes were too old and too difficult. It was put on at Covent Garden in 1839. Peter Brook’s production at Stratford in 1946 was a success, and it is now acted quite often. Kenneth Branagh made a film of it as a musical in 2000." },
     ],
     characters: [
       { name: "Berowne", body: "One of the King’s friends. He is always making jokes. He says that the oath will be broken, and is one of those who break it." },

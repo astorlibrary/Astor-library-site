@@ -10,7 +10,7 @@ module.exports = [
     date: "c. 1603–1604",
     deck: "The Duke of Vienna hands power to his deputy, Angelo, and stays in the city disguised as a friar. Angelo revives an old law and sentences Claudio to death for getting his fiancée pregnant. When Claudio’s sister Isabella, about to become a nun, pleads for him, Angelo offers to spare him if she will sleep with him.",
     edition: [
-      "The Duke has not enforced the laws of Vienna for many years. He gives his power to Angelo, who is known to be very strict, and says that he is going away. In fact he disguises himself as a friar and stays to watch. Angelo condemns Claudio to death because Claudio’s fiancée, Juliet, is pregnant. Claudio’s sister Isabella asks Angelo to be merciful, and he tells her what he wants in return.",
+      "The Duke has not enforced the laws of Vienna for many years. He gives his power to Angelo, who is known to be very strict, and says that he is going away. In fact he disguises himself as a friar and stays to watch. Angelo condemns Claudio to death because Claudio’s fiancée, Juliet, is pregnant. When Claudio’s sister Isabella asks him to be merciful, he tells her what he wants in return.",
       "The Duke arranges for Mariana, who was once engaged to Angelo, to go to his bed in the dark in Isabella’s place. He also has another man’s head sent to Angelo as Claudio’s. In the last scene he returns as himself, and Isabella and Mariana accuse Angelo in public. He pardons nearly everybody, and asks Isabella to marry him. Shakespeare gives her no answer.",
       "This Astor Library edition contains the complete play with scene summaries, line numbers and explanatory notes. There is also material on the sources, James I, the law on marriage, the characters and the play in performance."
     ],
@@ -21,41 +21,41 @@ module.exports = [
       { label: "Problem comedy", text: "The First Folio calls it a comedy, while the later term “problem play” describes its unresolved moral and tonal strain." }
     ],
     movements: [
-      { label: "Movement I", title: "The Duke hands Vienna to Angelo", body: "The Duke says that people laugh at the laws because he has not enforced them. He leaves Angelo in charge. Angelo begins at once to enforce an old law against sex outside marriage, and has Claudio arrested." },
+      { label: "Movement I", title: "The Duke hands Vienna to Angelo", body: "The Duke says that people laugh at the laws because he has not enforced them, and he leaves Angelo in charge. Angelo begins at once to enforce an old law against sex outside marriage, and has Claudio arrested." },
       { label: "Movement II", title: "Isabella and Angelo", body: "Lucio goes to the convent to tell Isabella. She does not want to defend what her brother has done, but she argues well for mercy. Angelo refuses, and then finds that he wants her. At their second meeting he offers to let Claudio live if she will sleep with him." },
-      { label: "Movement III", title: "The bargain and the prison", body: "Isabella says that she will tell everyone. Angelo says that nobody will believe her. She goes to the prison and tells Claudio, who is frightened and begs her to agree. The Duke has overheard them. He tells her that Mariana could go to Angelo in her place." },
-      { label: "Movement IV", title: "The bed-trick and the head", body: "Mariana sleeps with Angelo, who thinks that she is Isabella. He still orders Claudio to be killed. The Provost of the prison helps the Duke to hide Claudio. A pirate called Ragozine has just died, and they send his head to Angelo." },
-      { label: "Movement V", title: "The last scene", body: "The Duke comes back as himself. Isabella and Mariana accuse Angelo, and he pretends not to believe them. Then he shows everyone that he was the friar. Angelo has to marry Mariana. Lucio has to marry a prostitute who has had his child. Claudio is alive. The Duke asks Isabella to marry him, and she does not answer." }
+      { label: "Movement III", title: "The bargain and the prison", body: "Isabella threatens to tell everyone, and Angelo says that nobody will believe her. She goes to the prison and tells Claudio, who is frightened and begs her to agree. The Duke, who has overheard them, tells her that Mariana could go to Angelo in her place." },
+      { label: "Movement IV", title: "The bed-trick and the head", body: "Mariana sleeps with Angelo, who thinks that she is Isabella and still orders Claudio to be killed. The Provost of the prison helps the Duke to hide Claudio. A pirate called Ragozine has just died, and they send his head to Angelo." },
+      { label: "Movement V", title: "The last scene", body: "The Duke comes back as himself. Isabella and Mariana accuse Angelo, and the Duke pretends not to believe them until he shows everyone that he was the friar. Angelo has to marry Mariana, and Lucio a prostitute who has had his child. Claudio is found to be alive. The Duke asks Isabella to marry him, and she does not answer." }
     ],
     readings: [
       {
         label: "Act 2, Scene 2",
         title: "Isabella pleads for Claudio",
         paragraphs: [
-          "Isabella says at first that Angelo should condemn her brother’s crime and not her brother. He tells her that this is nonsense, and she is ready to leave. Lucio tells her to try again. She says that nobody would be saved if God judged us as strictly as this. Then she talks about ‘man, proud man’, who is given a little power and behaves like an angry monkey.",
-          "When she has gone Angelo is alone, and says that he wants her. He is horrified. He has been tempted by immoral women before and has not cared for them, and now he is tempted by a good one. He says that he is to blame and not she."
+          "Isabella says at first that Angelo should condemn her brother’s crime and not her brother. He tells her that this is nonsense, and she is ready to leave until Lucio urges her to try again. Nobody would be saved, she says, if God judged us as strictly as this. Then she talks about ‘man, proud man’, who is given a little power and behaves like an angry monkey.",
+          "When she has gone Angelo admits that he wants her, and is horrified. He has been tempted by immoral women before and has not cared for them, and now he is tempted by a good one. He says that he is to blame and not she."
         ]
       },
       {
         label: "Act 2, Scene 4",
         title: "“Who will believe thee, Isabel?”",
         paragraphs: [
-          "At first Angelo asks Isabella what she would do ‘if’ somebody offered to save her brother. She does not understand, or pretends not to. In the end he says it plainly. She threatens to tell the world. He answers, ‘Who will believe thee, Isabel?’",
-          "Angelo is a powerful man with a good reputation. Nobody else has heard what he said. He is right to think that she will not be believed: in the last act the Duke says that she must be mad, although he knows that she is telling the truth. Many modern productions have made audiences think of recent cases in which powerful men have been accused of abuse."
+          "At first Angelo asks Isabella what she would do ‘if’ somebody offered to save her brother. She does not understand, or pretends not to, and in the end he has to say it plainly. When she threatens to tell the world he answers, ‘Who will believe thee, Isabel?’",
+          "Angelo is a powerful man with a good reputation, and nobody else has heard what he said. He is right to think that she will not be believed: in the last act the Duke says that she must be mad, although he knows that she is telling the truth. Many modern productions have made audiences think of recent cases in which powerful men have been accused of abuse."
         ]
       },
       {
         label: "Act 5, Scene 1",
         title: "The last scene",
         paragraphs: [
-          "The last scene is like a trial. The Duke is the judge, and he already knows everything. He does not tell Isabella that her brother is alive until he has condemned Angelo and she has begged for Angelo’s life. He has often been criticised for letting her suffer for so long.",
-          "Isabella believes that Angelo has killed Claudio. She kneels beside Mariana and asks the Duke to spare him, and gives a reason. A few lines later Claudio is brought in, and the Duke asks her to marry him. She has no more lines in the play. Some productions have shown her accepting him happily, and others have shown her turning away."
+          "The last scene is like a trial in which the judge already knows everything. The Duke does not tell Isabella that her brother is alive until he has condemned Angelo and she has begged for Angelo’s life. He has often been criticised for letting her suffer for so long.",
+          "Isabella believes that Angelo has killed Claudio. All the same she kneels beside Mariana, asks the Duke to spare him, and gives a reason. A few lines later Claudio is brought in, and the Duke asks her to marry him. She has no more lines in the play. Some productions have shown her accepting him happily, and others have shown her turning away."
         ]
       }
     ],
     contexts: [
-      { label: "1604", title: "Date", body: "The play was acted before James I in December 1604. He had been king of England since March 1603. He had written a book about how a king should behave, <em>Basilikon Doron</em>, which was reprinted in London when he became king. He did not like crowds, and neither does the Duke. Some scholars have thought that Shakespeare meant to flatter him. There is no proof of this." },
-      { label: "Sources", title: "Sources", body: "In the older versions, by Cinthio and George Whetstone, the woman sleeps with the judge in order to save her brother. He breaks his promise. The ruler makes him marry her, and she then begs for his life. Shakespeare made Isabella refuse. He added Mariana, and he made the Duke stay in the city in disguise. In the other versions the ruler hears about it only at the end." },
+      { label: "1604", title: "Date", body: "The play was acted before James I in December 1604. He had been king of England since March 1603, and his book about how a king should behave, <em>Basilikon Doron</em>, had been reprinted in London when he came to the throne. He did not like crowds, and neither does the Duke. Some scholars have thought that Shakespeare meant to flatter him, though there is no proof of this." },
+      { label: "Sources", title: "Sources", body: "In the older versions, by Cinthio and George Whetstone, the woman sleeps with the judge in order to save her brother, and he breaks his promise. The ruler, who hears about it only at the end, makes him marry her, and she then begs for his life. Shakespeare made Isabella refuse. He added Mariana, and he made the Duke stay in the city in disguise." },
       { label: "On stage", title: "The play on stage", body: "The play was not often performed in its original form until the twentieth century, because people thought it indecent. In 1970 John Barton directed it for the Royal Shakespeare Company, and at the end Isabella was left alone on stage without accepting the Duke. Since then many directors have made her refuse him or leave the question open." }
     ],
     characters: [

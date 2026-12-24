@@ -64,7 +64,7 @@ module.exports = [
         title: "The cousins’ friendship",
         paragraphs: [
           "In prison the cousins say that they do not mind being there, because they have each other. Palamon says that he does not think their friendship can ever end. A few lines later he looks out of the window and sees Emilia, and within a hundred lines they are threatening to kill each other. The change is so quick that it is often played for laughs.",
-          "When they meet again in the forest they are extremely polite. Arcite brings food, wine and a file to cut Palamon’s chains. They help each other to put on their armour and talk about old battles. Then they fight. Their good manners do not make them any less determined."
+          "When they meet again in the forest they are extremely polite. Arcite brings food, wine and a file to cut Palamon’s chains, and they help each other to put on their armour and talk about old battles. Then they fight. Their good manners do not make them any less determined."
         ]
       },
       {
@@ -519,7 +519,7 @@ module.exports = [
       {
         label: "Movement one",
         title: "The friends divide",
-        body: "Valentine leaves Verona to see the world. Proteus stays because he loves Julia. She tears up a letter from him in front of her maid, and then tries to put it together again. Proteus’s father sends him to follow Valentine. He and Julia exchange rings and promise to be faithful."
+        body: "Valentine leaves Verona to see the world, and Proteus stays because he loves Julia. She tears up a letter from him in front of her maid, and then tries to put it together again. Proteus’s father sends him to follow Valentine, and he and Julia exchange rings and promise to be faithful."
       },
       {
         label: "Movement two",
@@ -539,7 +539,7 @@ module.exports = [
       {
         label: "Movement five",
         title: "An uneasy reconciliation",
-        body: "Silvia runs away to find Valentine, and is caught by the outlaws. Proteus rescues her, and then tries to rape her. Valentine stops him. Proteus says that he is sorry, and Valentine seems to offer him Silvia. Julia faints, and Proteus finds out who she is. The Duke agrees that Valentine may marry Silvia."
+        body: "Silvia runs away to find Valentine, and is caught by the outlaws. Proteus rescues her and then tries to rape her, and Valentine stops him. When Proteus says that he is sorry, Valentine seems to offer him Silvia. Julia faints, and Proteus finds out who she is. The Duke agrees that Valentine may marry Silvia."
       }
     ],
     readings: [
@@ -547,7 +547,7 @@ module.exports = [
         label: "Close reading",
         title: "Proteus",
         paragraphs: [
-          "In Greek stories Proteus was a sea god who could change his shape. Shakespeare’s Proteus changes his mind. In 2.6 he counts the three promises that he will break if he goes after Silvia. He knows that it is wrong. By the end of the speech he has found reasons for doing it, and has decided to go to the Duke.",
+          "In Greek stories Proteus was a sea god who could change his shape. Shakespeare’s Proteus changes his mind. In 2.6 he counts the three promises that he will break if he goes after Silvia, and knows that it is wrong. By the end of the speech he has found reasons for doing it, and has decided to go to the Duke.",
           "St Valentine is the saint of lovers, and Valentine is faithful to Silvia. In the last scene, though, he forgives the man who has attacked her, and says, ‘All that was mine in Silvia I give thee.’ He does not ask her about it. Both men are called gentlemen, which meant that they came from good families. It was also supposed to mean that they behaved well."
         ]
       },
@@ -563,7 +563,7 @@ module.exports = [
         label: "Close reading",
         title: "Launce and Crab",
         paragraphs: [
-          "Launce comes on twice with his dog, and talks to the audience. The first time he complains that Crab did not cry when he left home. The second time he explains that Crab made a mess under the Duke’s table. He said that he had done it himself, and was whipped for it. He has done the same sort of thing before.",
+          "Launce comes on twice with his dog, and talks to the audience. The first time he complains that Crab did not cry when he left home. The second time he explains that Crab made a mess under the Duke’s table, and that he said he had done it himself and was whipped for it. It is not the first punishment that he has taken for the dog.",
           "Proteus comes in just after this. He would not suffer anything for his friend, or for Julia. The dog is usually a real one. It may go to sleep or look at the audience, and the actor playing Launce has to be ready for anything."
         ]
       }
