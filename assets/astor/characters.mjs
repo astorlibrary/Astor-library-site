@@ -439,7 +439,7 @@ function renderGraph(mount, book, state, onToggle) {
     class: 'astor-inline-note',
     text: edges.length
       ? 'Tap a name to see their connections.'
-      : 'No connections in this part. Try “The whole book”.'
+      : 'No connections in this part. Try ‘The whole book’.'
   }));
 
   // Selecting redraws the whole map, so hand focus back to the node that was

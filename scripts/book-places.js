@@ -81,12 +81,14 @@ function quoteOpening(text) {
   } else {
     cut = line.replace(/[,;:]$/, '');
   }
-  if (!/[“”"]/.test(cut)) return '“' + cut + '”';
+  // House style: single marks outside, double inside. A pair of single marks
+  // within the line becomes double; an apostrophe or an elision is left alone.
+  if (!/[“”"]/.test(cut)) return '‘' + cut.replace(/‘([^‘]*?)’(?!\p{L})/gu, '“$1”') + '’';
   // Speech marks of its own: close any the cut left open, open any it closes.
   const opened = (cut.match(/“/g) || []).length - (cut.match(/”/g) || []).length;
-  if (opened > 0) return cut + '”';
-  if (opened < 0) return '“' + cut;
-  return cut;
+  if (opened > 0) cut += '”';
+  if (opened < 0) cut = '“' + cut;
+  return '‘' + cut + '’';
 }
 
 module.exports = { toNumber, placeOf, inScene, quoteOpening };

@@ -149,17 +149,17 @@ function render() {
 
   if (!found.length) {
     list.append(el('li', {}, [el('p', { class: 'astor-palette-hint', text: 'No matches. Try one word from a title or a line.' })]));
-    list.append(row({ k: 'Search', t: 'Search the catalogue for “' + typed + '”', h: '/explore/?q=' + encodeURIComponent(typed), n: '' }));
+    list.append(row({ k: 'Search', t: 'Search the catalogue for ‘' + typed + '’', h: '/explore/?q=' + encodeURIComponent(typed), n: '' }));
     paintSelection([...list.querySelectorAll('[role=option]')]);
     return;
   }
 
   // A misspelling put right: say what was searched for instead.
-  if (found.note) list.append(el('li', {}, [el('p', { class: 'astor-palette-hint is-note', text: 'Showing results for “' + found.note + '”.' })]));
+  if (found.note) list.append(el('li', {}, [el('p', { class: 'astor-palette-hint is-note', text: 'Showing results for ‘' + found.note + '’.' })]));
   for (const entry of found) list.append(row(entry));
   if (allLink) {
     allLink.hidden = false;
-    allLink.textContent = 'All results for “' + typed + '”';
+    allLink.textContent = 'All results for ‘' + typed + '’';
     allLink.setAttribute('href', '/explore/?q=' + encodeURIComponent(typed));
   }
   paintSelection([...list.querySelectorAll('[role=option]')]);

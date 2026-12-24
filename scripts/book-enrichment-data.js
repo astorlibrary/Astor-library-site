@@ -85,7 +85,7 @@ module.exports = {
         label: 'First readers',
         title: 'The poems Alice gets wrong',
         body: [
-          'When Alice tries to recite the poems she learned by heart, they come out wrong. “How doth the little crocodile” replaces Isaac Watts’s “How doth the little busy bee”, and “You are old, Father William” turns Robert Southey’s sober old man into one who stands on his head. Carroll’s first readers had learned the originals in the schoolroom and heard the joke at once.',
+          'When Alice tries to recite the poems she learned by heart, they come out wrong. ‘How doth the little crocodile’ replaces Isaac Watts’s ‘How doth the little busy bee’, and ‘You are old, Father William’ turns Robert Southey’s sober old man into one who stands on his head. Carroll’s first readers had learned the originals in the schoolroom and heard the joke at once.',
           'Most of the originals are forgotten now, and the parodies are better known than the poems they make fun of. Alice does not think them funny. She is trying to repeat what she has learned, and is distressed when it comes out wrong.'
         ]
       }
@@ -359,7 +359,7 @@ module.exports = {
     ],
     sources: [
       { label: 'Anne of Green Gables Manuscript', url: 'https://annemanuscript.ca/', note: 'A university facsimile and research project on Montgomery’s working manuscript.' },
-      { label: 'The manuscript: imagining and planning', url: 'https://annemanuscript.ca/stories/montgomerys-processes-for-imagining-and-planning/', note: 'Evidence for the notebook premise, “spade work” and 1905 composition.' },
+      { label: 'The manuscript: imagining and planning', url: 'https://annemanuscript.ca/stories/montgomerys-processes-for-imagining-and-planning/', note: 'Evidence for the notebook premise, ‘spade work’ and 1905 composition.' },
       { label: 'L. M. Montgomery Online: L. C. Page editions', url: 'https://lmmonline.org/editions/lc-page-and-company/', note: 'Bibliographical account of the 1908 and reset 1925 texts.' },
       { label: 'Parks Canada: Green Gables culture and history', url: 'https://parks.canada.ca/lhn-nhs/pe/greengables/culture', note: 'The Macneill farm, Cavendish landscape and distinction between source and fiction.' },
       { label: 'Project Gutenberg: Anne of Green Gables', url: 'https://www.gutenberg.org/ebooks/45', note: 'Searchable public-domain reading text used to verify short phrases.' }
@@ -941,7 +941,7 @@ module.exports = {
         title: 'From pencil manuscript to Trimalchio galleys',
         body: [
           'Fitzgerald began planning a third novel in 1922 and wrote most of it in France in 1924. The manuscript and proofs at Princeton show that his corrections went far beyond proofreading: in the galley proofs, set under the title Trimalchio and revised over the winter of 1924–25, he moved whole passages and changed when the reader learns about Gatsby’s past.',
-          'Before the novel was finished he wrote to his editor, Maxwell Perkins, asking him to keep Francis Cugat’s jacket design for him: “I’ve written it into the book.” Readers have usually taken him to mean the eyes of Doctor T. J. Eckleburg.'
+          'Before the novel was finished he wrote to his editor, Maxwell Perkins, asking him to keep Francis Cugat’s jacket design for him: ‘I’ve written it into the book.’ Readers have usually taken him to mean the eyes of Doctor T. J. Eckleburg.'
         ]
       },
       {
