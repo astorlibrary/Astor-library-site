@@ -6,6 +6,11 @@ This is the summary of an audit of the site's reader-facing writing. Three files
 - `inventory.csv`: every published page, its audit entry, and how many words changed.
 - `audit.json`: the same record as `BY-TITLE.md`, as data.
 
+Two more are for the comparison with the printed books, which has not been done yet:
+
+- `BOOK-CHECKLIST.md`: what the site says about each Astor edition, title by title, to be checked against the book.
+- `book-quotations.csv`: the quotations that give the Astor edition's line numbers, with room for what the book prints and the page.
+
 The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been deployed.
 
 ## What was counted
