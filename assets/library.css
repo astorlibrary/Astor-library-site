@@ -1122,6 +1122,17 @@ main[data-design="library"] em {
   }
 }
 
+/* The narrowest phones: "Enlightenment" and "Renaissance" stay whole. */
+@media (max-width: 359px) {
+  .al-browse-index a {
+    padding: 14px 12px;
+  }
+
+  .al-browse-index strong {
+    font-size: 16px;
+  }
+}
+
 @media (max-width: 359px) {
   .al-library-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1995,6 +2006,15 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px 32px;
+}
+
+/* One group of cards after another keeps the space between two cards. */
+.al-history > :is(.timeline, .catalogue-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) + :is(.timeline, .catalogue-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) {
+  margin-top: 20px;
+}
+
+.al-history h2 + .book-details {
+  margin-top: 16px;
 }
 
 /* The other shapes a book's own history sections take: grids of short
@@ -2964,6 +2984,11 @@ main[data-design="library"] .al-guide-band:not(.is-home) h1 {
   scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
 }
 
+/* A name ("Supernumerary", "The churchyard") needs more room than "1.1". */
+.al-guide .guide-scenes.is-named > div {
+  grid-template-columns: 150px minmax(0, 1fr);
+}
+
 .al-guide .guide-scenes dt {
   color: var(--al-accent);
   font: 700 17px/1.6 var(--al-sans);
@@ -3722,6 +3747,12 @@ main[data-design="library"] .al-guide-band:not(.is-home) h1 {
   .al-guide .guide-scenes > div {
     grid-template-columns: 48px minmax(0, 1fr);
     gap: 10px;
+  }
+
+  /* On a phone the name sits above its summary. */
+  .al-guide .guide-scenes.is-named > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
   }
 
   .al-guide .guide-dates dl > div {
@@ -7261,6 +7292,10 @@ main.al-hub-passages .passage-card p {
   main.al-passage .passage-classroom article {
     grid-column: 1;
     grid-row: auto;
+  }
+
+  main.al-passage .passage-classroom > h2 {
+    margin-bottom: 24px;
   }
 }
 

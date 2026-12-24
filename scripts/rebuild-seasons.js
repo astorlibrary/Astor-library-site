@@ -265,7 +265,7 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
 function cover(b, extra = '') {
   const src = thumbnails[b.image] || b.image;
   const small = src.replace(/\.jpg$/, '-360.jpg');
-  const srcset = src.startsWith('/assets/book-thumbs/') && fs.existsSync(small.slice(1)) ? ' srcset="' + e(small) + ' 360w, ' + e(src) + ' 720w" sizes="240px"' : '';
+  const srcset = src.startsWith('/assets/book-thumbs/') && fs.existsSync(small.slice(1)) ? ' srcset="' + e(small) + ' 320w, ' + e(src) + ' 640w" sizes="240px"' : '';
   return '<img' + srcset + ' src="' + e(src) + '" alt="' + e(b.imageAlt) + '" width="240" height="360" loading="lazy"' + extra + '>';
 }
 // The title as the calendar gives it, without the old emphasis markers, and

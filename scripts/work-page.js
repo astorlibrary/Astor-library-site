@@ -53,6 +53,17 @@ function formLine(record) {
   return parts.filter(Boolean).join(' · ');
 }
 
+// How the guide takes a reader through the work: a play goes scene by scene, A
+// Christmas Carol stave by stave, and a book divided more freely part by part.
+function stepByStep(record) {
+  if (record.form === 'play') return 'scene by scene';
+  if (record.form === 'story collection') return 'story by story';
+  const names = [...new Set(record.structure.map(stage => stage.label.split(/[ ,]/)[0]))];
+  const step = names.length === 1 && ['Book', 'Chapter', 'Chirp', 'Phase', 'Stave'].includes(names[0]) ? names[0].toLowerCase() : 'part';
+  return step + ' by ' + step;
+}
+const sentenceCase = text => text.charAt(0).toUpperCase() + text.slice(1);
+
 // Verse quotations mark their line ends with " / ".
 function verse(text, isVerse) {
   return isVerse ? esc(text).split(' / ').join('<br>') : esc(text.replace(/ \/ /g, ' '));
@@ -106,7 +117,7 @@ function workPage(parts) {
   // --- introduction and the edition ---------------------------------------------
   const intro = decks.map(deck => '<p>' + deck + '</p>').join('');
   const introLinks = [];
-  if (record && (record.structure || []).length) introLinks.push('<a class="al-button" href="' + guide(guideSlug, 'what-happens') + '">What happens, scene by scene</a>');
+  if (record && (record.structure || []).length) introLinks.push('<a class="al-button" href="' + guide(guideSlug, 'what-happens') + '">What happens, ' + stepByStep(record) + '</a>');
   if (guideSlug) introLinks.push('<a class="al-arrow" href="' + guide(guideSlug) + '">The study guide</a>');
   const cover = coverSrc && !heroCover
     ? '<figure class="book-cover al-work-cover"><img src="' + esc(coverSrc) + '" alt="' + esc(short) + ', Astor Library edition" width="400" height="600"></figure>'
@@ -145,7 +156,7 @@ function workPage(parts) {
     }).join('');
     nav.push(['what-happens', 'What happens']);
     out.push(section('what-happens', 'What happens', '<p class="al-work-summary">' + esc(record.summary) + '</p><ol class="al-acts">' + acts + '</ol>',
-      { head: '<a class="al-arrow" href="' + guide(guideSlug, 'what-happens') + '">Scene by scene</a>' }));
+      { head: '<a class="al-arrow" href="' + guide(guideSlug, 'what-happens') + '">' + sentenceCase(stepByStep(record)) + '</a>' }));
   }
 
   if (record && (record.characters || []).length) {

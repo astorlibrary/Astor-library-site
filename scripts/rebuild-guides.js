@@ -243,13 +243,16 @@ function themeRow(book) {
     themes.map(theme => '<a href="?theme=' + escapeHtml(theme.id) + '" data-theme="' + escapeHtml(theme.id) + '">' + escapeHtml(theme.name) + '</a>').join('') + '</p>';
 }
 
+const namesScenes = book => book.structure.some(stage => (stage.scenes || []).some(scene => !/^[\d.–-]+$/.test(scene.ref)));
+
 function whatHappens(book) {
   const anchors = sceneAnchors(book);
   const sceneId = (stage, scene) => anchors.get(scene);
   const byScene = linesByScene(book);
   const stages = book.structure.map(stage => {
     const scenes = (stage.scenes || []).length
-      ? '<dl class="guide-scenes">' + stage.scenes.map(scene =>
+      // Scenes known by name rather than number need a wider label column.
+      ? '<dl class="guide-scenes' + (namesScenes(book) ? ' is-named' : '') + '">' + stage.scenes.map(scene =>
         '<div id="' + escapeHtml(sceneId(stage, scene)) + '"><dt>' + escapeHtml(scene.ref) + '</dt><dd>' + escapeHtml(scene.summary) + sceneLines(book, byScene.get(scene)) + '</dd></div>').join('') + '</dl>'
       : '';
     const lines = book.quotations.filter(quotation => quotation.stage === stage.id).length;
@@ -490,6 +493,15 @@ function quotations(book) {
       groups.push(group);
     }
     group.items.push(quotation);
+  }
+  // Act, scene and line numbers put the lines in the order they are spoken.
+  const place = quotation => (String(quotation.reference).match(/^(\d+)\.(\d+)\.(\d+)/) || []).slice(1).map(Number);
+  for (const group of groups) {
+    if (!group.items.every(quotation => place(quotation).length)) continue;
+    group.items.sort((a, b) => {
+      const x = place(a), y = place(b);
+      return x[0] - y[0] || x[1] - y[1] || x[2] - y[2];
+    });
   }
   const order = new Map(book.structure.map((stage, index) => [stage.id, index]));
   groups.sort((a, b) => (order.has(a.key) ? order.get(a.key) : 999) - (order.has(b.key) ? order.get(b.key) : 999));

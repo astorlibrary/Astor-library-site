@@ -1519,7 +1519,8 @@ const PROSE_TITLES = [
   'A Yankee at the Court of King Arthur', 'The Drapier’s Letters', 'Essay on the Principle of Population',
   'A Discovery of the Barmudas', 'A Voyage Round the World', 'General History of the Turks',
   'The History of Timon of Athens, the Man-Hater', 'The Woman’s Prize, or The Tamer Tamed',
-  'Poems by Currer, Ellis and Acton Bell'
+  'Poems by Currer, Ellis and Acton Bell',
+  'Lamia, Isabella, The Eve of St. Agnes, and Other Poems', 'Troy Sentinel', 'Illustrated London News'
 ];
 // After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
 // these can only be the work, though elsewhere they also name a place or thing.
