@@ -3,7 +3,7 @@
 // Each opens on a band in the colour of its book's cover (as the book's own
 // page does), with the line or phrase as its title, what the reading argues,
 // and the cover. The passage follows as a page of type with its notes beside
-// it; then the discussion, the question to take away, the classroom prompts
+// it; then the discussion, the question to consider, the classroom prompts
 // and the ways on. The markup site.js and the checks rely on (.passage-spread,
 // data-passage-mark, data-passage-note, .passage-question, .passage-context)
 // is kept as it is; only the opening is rebuilt.

@@ -352,548 +352,467 @@ books.forEach(function (book) {
     .map(function (subject) { return { title: subject.title }; });
 });
 
+// The title and description of each close reading are those of its card in
+// scripts/passage-cards.json, so the copy is kept in one place.
+const passageCards = require('./passage-cards.json');
 const passages = [
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“To be, or not to be”',
-    description: 'A speech that sounds private and never once says “I”: the sea of troubles, the sleep of death and the conscience that makes cowards of us all.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/hamlet-to-be/', image: '/Hamlet.png', imageAlt: 'Astor Library Hamlet cover',
     relatedBooks: ['/books/hamlet/'], search: 'Hamlet Shakespeare to be or not to be soliloquy death sleep dream close reading language tragedy'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“man is not truly one”',
-    description: 'Jekyll’s theory of two selves, and the sentence where he guesses there may be many more.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/jekyll-duality/', image: '/Jekyll%20and%20Hyde.png', imageAlt: 'Astor Library Jekyll and Hyde cover',
     relatedBooks: ['/books/jekyll-and-hyde/'], search: 'Jekyll Hyde Stevenson duality divided self truly two confession Gothic close reading language'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“but I done it”',
-    description: 'Huck’s apology to Jim: the fifteen-minute delay, the unheroic action and the racist language Huck has not left behind.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/huckleberry-finn-apology/', image: '/Huckleberry%20Finn.png', imageAlt: 'Astor Library Huckleberry Finn cover',
     relatedBooks: ['/books/adventures-of-huckleberry-finn/'], search: 'Huckleberry Finn Mark Twain Huck apologises Jim Chapter 15 conscience racism freedom close reading language'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“always the woman”',
-    description: 'Watson’s opening account of Irene Adler, the woman who outwitted Holmes, and of Holmes as a reasoning machine.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/sherlock-holmes-scandal/', image: '/Adventures%20of%20Sherlock%20Holmes.png', imageAlt: 'Astor Library Adventures of Sherlock Holmes cover',
     relatedBooks: ['/books/adventures-of-sherlock-holmes/'], search: 'Sherlock Holmes Irene Adler the woman Watson machine Scandal in Bohemia detective fiction close reading narration'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I never knew myself”',
-    description: 'Follow Elizabeth Bennet as she unfolds Darcy’s letter again, tests its evidence and discovers how vanity has shaped her judgement.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/pride-prejudice-self-knowledge/', image: '/Pride%20and%20Prejudice.png', imageAlt: 'Astor Library Pride and Prejudice cover',
     relatedBooks: ['/books/pride-and-prejudice/'], search: 'Pride and Prejudice Jane Austen Elizabeth Bennet Darcy letter Chapter 36 rereading self knowledge judgement vanity close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the pathway from slavery to freedom”',
-    description: 'Hugh Auld’s attempt to forbid literacy gives Frederick Douglass a new understanding of power and a fixed purpose to learn.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/douglass-pathway-freedom/', image: '/Frederick%20Douglass.png', imageAlt: 'Astor Library Narrative of the Life of Frederick Douglass cover',
     relatedBooks: ['/books/narrative-of-the-life-of-frederick-douglass/'], search: 'Frederick Douglass Narrative literacy education slavery freedom Hugh Auld Chapter 6 close reading abolition power'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I ought to be thy Adam”',
-    description: 'The creature’s appeal to Victor: creation, abandonment, Adam, the fallen angel and the disputed duties of each.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/frankenstein-adam/', image: '/Frankenstein.png', imageAlt: 'Astor Library Frankenstein cover',
     relatedBooks: ['/books/frankenstein/'], search: 'Frankenstein Mary Shelley creature Adam fallen angel Paradise Lost creator responsibility abandonment Gothic close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Who has been taking my bed?”',
-    description: 'Penelope’s last test: she tells Euryclea to move the bed, which only Odysseus knows he built around a living olive tree.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/odyssey-olive-bed/', image: '/The%20Odyssey.png', imageAlt: 'Astor Library Odyssey cover',
     relatedBooks: ['/books/the-odyssey/'], search: 'Odyssey Homer Penelope Odysseus Ulysses bed olive tree Book 23 recognition homecoming craft close reading epic'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Are there no prisons?”',
-    description: 'The charity collectors visit Scrooge: “Are there no prisons?”, the workhouses and the Poor Law.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/christmas-carol-prisons/', image: '/A%20Christmas%20Carol.png', imageAlt: 'Astor Library A Christmas Carol cover',
     relatedBooks: ['/books/a-christmas-carol/'], search: 'Christmas Carol Dickens Scrooge prisons workhouses Poor Law poverty charity Stave One close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Trifles light as air”',
-    description: 'Iago explains why a dropped handkerchief will be proof enough for a jealous man.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/othello-trifles-proof/', image: '/Othello.png', imageAlt: 'Astor Library Othello cover',
     relatedBooks: ['/books/othello/'], search: 'Othello Shakespeare Iago handkerchief jealousy evidence proof trifles light as air Act 3 Scene 3 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“one wild cry and flying leap”',
-    description: 'Eliza crosses the Ohio on broken ice with her child in her arms and the trader close behind.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/uncle-toms-cabin-ice/', image: '/Uncle%20Tom%27s%20Cabin.png', imageAlt: 'Astor Library Uncle Tom’s Cabin cover',
     relatedBooks: ['/books/uncle-toms-cabin/'], search: 'Uncle Toms Cabin Stowe Eliza Harry Ohio River ice escape slavery mother child Chapter 7 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Call me Ishmael.”',
-    description: 'Melville opens with a name, an invitation and a narrator who presents the sea as a way of surviving life on shore.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/moby-dick-call-me-ishmael/', image: '/Moby%20Dick.png', imageAlt: 'Astor Library Moby-Dick cover',
     relatedBooks: ['/books/moby-dick/'], search: 'Moby Dick Melville Ishmael call me opening narrator voice sea spleen Loomings Chapter 1 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“unsex me here”',
-    description: 'Lady Macbeth’s invocation: command, bodily imagery and the gap between the hardness she imagines and what the play later shows.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/macbeth-unsex-me-here/', image: '/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png', imageAlt: 'Astor Library Macbeth cover',
     relatedBooks: ['/books/macbeth/'], search: 'Macbeth Shakespeare Lady Macbeth unsex me here Act 1 Scene 5 gender body spirits close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Is this a dagger”',
-    description: 'Follow Macbeth’s question as sight, touch and intention pull apart on the walk towards Duncan’s chamber.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/macbeth-is-this-a-dagger/', image: '/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png', imageAlt: 'Astor Library Macbeth cover',
     relatedBooks: ['/books/macbeth/'], search: 'Macbeth Shakespeare dagger soliloquy Act 2 Scene 1 hallucination murder close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Tomorrow, and tomorrow, and tomorrow”',
-    description: 'Macbeth’s final meditation: repetition, measured time and the theatrical images with which he empties life of meaning.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/macbeth-tomorrow-and-tomorrow/', image: '/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png', imageAlt: 'Astor Library Macbeth cover',
     relatedBooks: ['/books/macbeth/'], search: 'Macbeth Shakespeare tomorrow tomorrow tomorrow Act 5 Scene 5 time candle player tale close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Juliet is the sun”',
-    description: 'Romeo beneath the window: sun and moon, green-sickness, Ptolemaic stars and the love rhetoric Juliet is about to answer.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/romeo-and-juliet-light/', image: '/Romeo%20and%20Juliet.png', imageAlt: 'Astor Library Romeo and Juliet cover',
     relatedBooks: ['/books/romeo-and-juliet/'], search: 'Romeo and Juliet Shakespeare balcony scene Act 2 Scene 2 east sun light moon Petrarchan close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Blow, winds, and crack your cheeks!”',
-    description: 'Lear’s speech to the storm: impossible commands, legal language and the first true description he gives of himself.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/king-lear-blow-winds/', image: '/King%20Lear.png', imageAlt: 'Astor Library King Lear cover',
     relatedBooks: ['/books/king-lear/'], search: 'King Lear Shakespeare storm scene Act 3 Scene 2 blow winds cataracts hurricanoes germens Fool close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Our revels now are ended”',
-    description: 'Prospero’s revels speech: the interrupted masque, the great globe, the rack of cloud and the troubled mind behind the calm.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/tempest-our-revels/', image: '/The%20Tempest.png', imageAlt: 'Astor Library Tempest cover',
     relatedBooks: ['/books/the-tempest/'], search: 'Tempest Shakespeare Prospero revels ended Act 4 masque spirits great globe dreams rounded with a sleep close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Was this the face that launch’d a thousand ships”',
-    description: 'Faustus’s address to Helen: its burning imagery, the demonic kiss and the myths of mortals destroyed by divine lovers.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/doctor-faustus-thousand-ships/', image: '/Doctor%20Faustus%20Cover.png', imageAlt: 'Astor Library Doctor Faustus cover',
     relatedBooks: ['/books/doctor-faustus/'], search: 'Doctor Faustus Marlowe Helen of Troy thousand ships topless towers Ilium kiss damnation close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“My mistress’ eyes are nothing like the sun”',
-    description: 'Shakespeare takes the blazon apart comparison by comparison (wires, reeks, coral), and the couplet says that this is the real compliment.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/sonnet-130-false-compare/', image: '/Shakespeare%27s%20Sonnets%20Main%20Cover.png', imageAlt: 'Astor Library Shakespeare’s Sonnets cover',
     relatedBooks: ['/books/shakespeares-sonnets/'], search: 'Shakespeare Sonnet 130 mistress eyes blazon dark lady false compare anti-Petrarchan close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“The mind is its own place”',
-    description: 'Satan builds his case out of antitheses and a politics of reigning and serving, and Book IV takes the best line back.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/paradise-lost-mind-its-own-place/', image: '/Paradise%20Lost%20Main%20Cover.png', imageAlt: 'Astor Library Paradise Lost cover',
     relatedBooks: ['/books/paradise-lost/'], search: 'Paradise Lost Milton Satan mind its own place better to reign in hell Book 1 epic close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Water, water, every where”',
-    description: 'Copper sky, painted ocean, and a sea that rots until the Mariner blesses the water-snakes.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/ancient-mariner-water-water/', image: '/Rime%20of%20the%20Ancient%20Mariner%20Main%20Cover.png', imageAlt: 'Astor Library Rime of the Ancient Mariner cover',
     relatedBooks: ['/books/the-rime-of-the-ancient-mariner/'], search: 'Rime of the Ancient Mariner Coleridge water water everywhere painted ship painted ocean albatross ballad close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I am no bird; and no net ensnares me”',
-    description: 'Jane tells Rochester she is no automaton, concedes four small adjectives, claims equality at God’s feet and says she is no bird.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/jane-eyre-i-am-no-bird/', image: '/Jane%20Eyre%20Main%20Cover.png', imageAlt: 'Astor Library Jane Eyre cover',
     relatedBooks: ['/books/jane-eyre/'], search: 'Jane Eyre Charlotte Bronte Rochester proposal Chapter 23 equal souls no bird free human being close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Nelly, I am Heathcliff!”',
-    description: 'Catherine compares her love to foliage and to eternal rocks, the simile collapses into identity, and Heathcliff leaves before the half that matters.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/wuthering-heights-i-am-heathcliff/', image: '/Wuthering%20Heights.png', imageAlt: 'Astor Library Wuthering Heights cover',
     relatedBooks: ['/books/wuthering-heights/'], search: 'Wuthering Heights Emily Bronte Catherine Heathcliff Chapter 9 foliage eternal rocks identity Nelly close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the small bundle of shivers … was Pip”',
-    description: 'One enormous sentence gives Pip the identity of things, and then a voice out of the graves interrupts it.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/great-expectations-marsh-country/', image: '/Great%20Expectations.png', imageAlt: 'Astor Library Great Expectations cover',
     relatedBooks: ['/books/great-expectations/'], search: 'Great Expectations Dickens Pip churchyard opening marsh country Magwitch identity Chapter 1 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“‘Justice’ was done”',
-    description: 'A black flag goes up, Hardy puts “Justice” in quotation marks and borrows a phrase from Aeschylus, and two people walk on.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/tess-president-of-the-immortals/', image: '/Tess%20of%20the%20D%27urbervilles.png', imageAlt: 'Astor Library Tess of the d’Urbervilles cover',
     relatedBooks: ['/books/tess-of-the-durbervilles/'], search: 'Tess of the dUrbervilles Hardy ending President of the Immortals black flag Wintoncester justice close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I’ve got out at last”',
-    description: 'The ending of The Yellow Wallpaper: the reversal of power, the mystery of Jane and the man fainting across the creeping path.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/yellow-wallpaper-got-out-at-last/', image: '/The%20Yellow%20Paper%20and%20The%20Giant%20Wistaria%20Main%20Cover.png', imageAlt: 'Astor Library Yellow Wall-Paper cover',
     relatedBooks: ['/books/the-yellow-wallpaper-and-the-giant-wistaria/'], search: 'Yellow Wallpaper Gilman ending got out at last Jane rest cure creeping John fainted close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the children of the night. What music they make!”',
-    description: 'Wolves outside, courtesy inside, and a modern young man writing everything down to keep hold of his reason.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/dracula-children-of-the-night/', image: '/0194_1_like-the-one-attached-match-background-c_8YvDNXceV1S2geaPKOSiFg_oMVpLDveSW6UbY4s9hlomg_cover.png', imageAlt: 'Astor Library Dracula cover',
     relatedBooks: ['/books/dracula/'], search: 'Dracula Stoker children of the night wolves music Harker journal castle Chapter 2 Gothic close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“So we beat on, boats against the current”',
-    description: 'Fitzgerald ends on the green breast of the new world, a future that recedes as you reach it, and a boat rowing against the current.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/great-gatsby-boats-against-the-current/', image: '/The%20Great%20Gatsby%20Main%20Cover.png', imageAlt: 'Astor Library Great Gatsby cover',
     relatedBooks: ['/books/the-great-gatsby/'], search: 'Great Gatsby Fitzgerald ending boats against the current green light Dutch sailors orgiastic future close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“a woman must have money and a room of her own”',
-    description: 'The opening argument of A Room of One’s Own: the famous minor point, the fictional I and truth told through lies.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/room-of-ones-own-money-and-a-room/', image: '/A%20Room%20of%20One%27s%20Own%20Main%20COver.png', imageAlt: 'Astor Library A Room of One’s Own cover',
     relatedBooks: ['/books/a-room-of-ones-own/'], search: 'A Room of Ones Own Virginia Woolf money and a room lecture women and fiction Judith Shakespeare essay close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“If music be the food of love, play on”',
-    description: 'Orsino’s opening speech: appetite and excess, the dying fall, and a lover who has had enough of the music within seven lines.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/twelfth-night-food-of-love/', image: '/Twelfth%20Night%20Main%20Cover.jpg', imageAlt: 'Astor Library Twelfth Night cover',
     relatedBooks: ['/books/twelfth-night/'], search: 'Twelfth Night Shakespeare Orsino if music be the food of love Act 1 Scene 1 appetite melancholy Illyria close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“The lunatic, the lover, and the poet”',
-    description: 'Theseus on imagination: airy nothing, the bush supposed a bear, and Hippolyta’s rebuttal.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/midsummer-nights-dream-imagination/', image: '/4A5A73B5-A856-4507-94DD-FC862EC2F9A7.png', imageAlt: 'Astor Library A Midsummer Night’s Dream cover',
     relatedBooks: ['/books/a-midsummer-nights-dream/'], search: 'Midsummer Nights Dream Shakespeare Theseus Hippolyta lunatic lover poet imagination airy nothing Act 5 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“This royal throne of kings, this sceptered isle”',
-    description: 'Gaunt’s deathbed speech: its suspended grammar and the accusation the famous catalogue exists to deliver.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/richard-ii-sceptred-isle/', image: '/Richard%20II.png', imageAlt: 'Astor Library Richard II cover',
     relatedBooks: ['/books/richard-ii/'], search: 'Richard II Shakespeare John of Gaunt sceptred isle this England Act 2 Scene 1 leased out history play close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“We few, we happy few, we band of brothers”',
-    description: 'Henry says that the fewer men, the greater share of honour, offers any man who wants it a passport home, and promises the day will be remembered with advantages.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/henry-v-band-of-brothers/', image: '/Henry%20V%20Main%20Cover.jpg', imageAlt: 'Astor Library Henry V cover',
     relatedBooks: ['/books/henry-v/'], search: 'Henry V Shakespeare band of brothers St Crispin Crispian Agincourt Act 4 Scene 3 rhetoric honour close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Hath not a Jew eyes?”',
-    description: 'Shylock reads out a ledger of injuries, argues for common humanity from the body, and turns at the end to the revenge the questions were preparing.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/merchant-of-venice-hath-not-a-jew-eyes/', image: '/The%20Merchant%20of%20Venice%20Main%20Cover.jpg', imageAlt: 'Astor Library Merchant of Venice cover',
     relatedBooks: ['/books/the-merchant-of-venice/'], search: 'Merchant of Venice Shakespeare Shylock hath not a Jew eyes prick us bleed revenge Act 3 Scene 1 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I am Duchess of Malfi still.”',
-    description: 'The Duchess’s exchange with the disguised Bosola: worm-seed, the caged lark and one of the most debated lines in Jacobean tragedy.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/duchess-of-malfi-still/', image: '/Duchess%20of%20Malfi%20Cover.png', imageAlt: 'Astor Library Duchess of Malfi cover',
     relatedBooks: ['/books/the-duchess-of-malfi/'], search: 'Duchess of Malfi Webster Bosola I am Duchess of Malfi still Act 4 Scene 2 identity Jacobean tragedy close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the print of a man’s naked foot”',
-    description: 'The footprint scene: Defoe’s matter-of-fact style, Crusoe’s careful checking of the evidence and the fear that sends him running to his castle.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/robinson-crusoe-footprint/', image: '/Robinson%20Crusoe.png', imageAlt: 'Astor Library Robinson Crusoe cover',
     relatedBooks: ['/books/robinson-crusoe/'], search: 'Robinson Crusoe Defoe footprint naked foot on the shore thunderstruck island fear castle close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“a wild rose-bush”',
-    description: 'The opening of The Scarlet Letter: the black flower of society, the rose at the prison door and a narrator who hands the reader a flower.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/scarlet-letter-rose-bush/', image: '/The%20Scarlet%20Letter%20%28Main%20Cover%29%20.png', imageAlt: 'Astor Library Scarlet Letter cover',
     relatedBooks: ['/books/the-scarlet-letter/'], search: 'Scarlet Letter Hawthorne prison door rose-bush Ann Hutchinson black flower Chapter 1 symbolism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“a sense sublime”',
-    description: 'The central movement of ‘Tintern Abbey’: the sounding cataract, the still sad music of humanity and what the eye half-creates.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/tintern-abbey-sense-sublime/', image: '/Lyrical%20Ballads%20Main%20Cover.png', imageAlt: 'Astor Library Lyrical Ballads cover',
     relatedBooks: ['/books/lyrical-ballads/'], search: 'Tintern Abbey Wordsworth Lyrical Ballads sense sublime deeply interfused still sad music of humanity Romantic close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Who are you?”',
-    description: 'Alice and the Caterpillar: “Who are YOU?”, the puns, and the argument about chrysalises that Alice wins.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/alice-in-wonderland-who-are-you/', image: '/Alice%27s%20Adventures%20in%20Wonderland%20Main%20Cover.png', imageAlt: 'Astor Library Alice in Wonderland cover',
     relatedBooks: ['/books/alices-adventures-in-wonderland/'], search: 'Alice in Wonderland Carroll Caterpillar who are you identity chrysalis explain yourself Chapter 5 nonsense logic close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“All art is quite useless.”',
-    description: 'Wilde’s preface: the rage of Caliban, surface and symbol, and aphorisms written as a defence and tested by their own novel.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/dorian-gray-preface/', image: '/Picture%20of%20Dorian%20Gray.png', imageAlt: 'Astor Library Picture of Dorian Gray cover',
     relatedBooks: ['/books/dorian-gray/'], search: 'Picture of Dorian Gray Wilde preface all art is quite useless no moral or immoral book Caliban aestheticism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“intellects vast and cool and unsympathetic”',
-    description: 'The opening of The War of the Worlds: the reversed microscope, infinite complacency and the empire over matter.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/war-of-the-worlds-opening/', image: '/War%20of%20the%20Worlds.png', imageAlt: 'Astor Library War of the Worlds cover',
     relatedBooks: ['/books/war-of-the-worlds/'], search: 'War of the Worlds Wells opening intellects vast and cool unsympathetic Mars microscope invasion close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“safer to be feared than loved”',
-    description: 'Machiavelli on whether a prince should be loved or feared: the careful hedges and the dark view of human nature beneath them.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/the-prince-feared-or-loved/', image: '/The%20Prince.png', imageAlt: 'Astor Library The Prince cover',
     relatedBooks: ['/books/the-prince/'], search: 'The Prince Machiavelli feared or loved Chapter 17 fear love human nature politics realism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“a perfect ebony, or polished jet”',
-    description: 'Aphra Behn’s first portrait of Oroonoko: the European standard of beauty it applies and the contradiction at the book’s heart.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/oroonoko-royal-slave/', image: '/Oroonoko%20Main%20Cover.png', imageAlt: 'Astor Library Oroonoko cover',
     relatedBooks: ['/books/oroonoko/'], search: 'Oroonoko Aphra Behn royal slave ebony Roman nose beauty race slavery Surinam close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the most pernicious race of little odious vermin”',
-    description: 'The King of Brobdingnag’s verdict on mankind: the mock-panegyric and the satire Swift builds by changing the scale.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/gullivers-travels-odious-vermin/', image: '/Gulliver%27s%20Travels%20Replacement.jpg', imageAlt: 'Astor Library Gulliver’s Travels cover',
     relatedBooks: ['/books/gullivers-travels/'], search: 'Gullivers Travels Swift Brobdingnag odious vermin king satire scale panegyric close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“transformed… into a horrible vermin”',
-    description: 'The first sentence of Kafka’s Metamorphosis: the untranslatable Ungeziefer and the flatness with which the miracle is met.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/metamorphosis-vermin/', image: '/The%20Metamorphosis%20Main%20Cover.png', imageAlt: 'Astor Library The Metamorphosis cover',
     relatedBooks: ['/books/the-metamorphosis/'], search: 'Metamorphosis Kafka Gregor Samsa vermin Ungeziefer transformed insect opening translation close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“scared… at the horse-hair plume”',
-    description: 'Hector, Andromache and the frightened child in Iliad Book VI: the plume that scares the baby and the tenderness inside the war poem.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/iliad-hectors-helmet/', image: '/The%20Iliad.png', imageAlt: 'Astor Library The Iliad cover',
     relatedBooks: ['/books/the-iliad/'], search: 'Iliad Homer Hector Andromache Astyanax helmet plume Book 6 farewell war tenderness Butler close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the touch of a hand… from behind”',
-    description: 'Walter Hartright’s midnight meeting with the woman in white: the stopped blood and the dread a sensation novel builds from a single touch.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/woman-in-white-midnight-touch/', image: '/The%20Woman%20in%20White%20Main%20Cover.png', imageAlt: 'Astor Library The Woman in White cover',
     relatedBooks: ['/books/the-woman-in-white/'], search: 'Woman in White Wilkie Collins Hartright woman in white midnight road touch sensation novel Anne Catherick close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“pasted in the sky like a wafer”',
-    description: 'The death of Jim Conklin, Henry’s fist shaken at the battlefield, and the red sun “pasted in the sky like a wafer”.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/red-badge-sun-like-a-wafer/', image: '/Red%20Badge%20of%20Courage.png', imageAlt: 'Astor Library The Red Badge of Courage cover',
     relatedBooks: ['/books/red-badge-of-courage/'], search: 'Red Badge of Courage Stephen Crane red sun wafer Jim Conklin death naturalism indifferent universe close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“There is an ecstasy that marks the summit of life”',
-    description: 'Buck running down the rabbit: London stops the chase to describe the ecstasy of being fully alive.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/call-of-the-wild-ecstasy/', image: '/Call%20of%20the%20Wild.png', imageAlt: 'Astor Library The Call of the Wild cover',
     relatedBooks: ['/books/call-of-the-wild/'], search: 'Call of the Wild Jack London Buck ecstasy summit of life hunt atavism womb of Time naturalism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“such a book as Robinson Crusoe never was written”',
-    description: 'Gabriel Betteredge and his Robinson Crusoe at the opening of The Moonstone: a comic narrator, and a detective novel told in voices.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/moonstone-robinson-crusoe/', image: '/The%20Moonstone%20Main%20Cover.png', imageAlt: 'Astor Library The Moonstone cover',
     relatedBooks: ['/books/the-moonstone/'], search: 'Moonstone Wilkie Collins Betteredge Robinson Crusoe detective novel voice narrator testimony close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Afraid! Of Him?”',
-    description: 'The vision of Pan in The Wind in the Willows: awe and love together, and the strange gift of forgetfulness.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/wind-in-the-willows-piper/', image: '/The%20Wind%20in%20the%20Willows%20-%20Main%20Cover.png', imageAlt: 'Astor Library The Wind in the Willows cover',
     relatedBooks: ['/books/the-wind-in-the-willows/'], search: 'Wind in the Willows Grahame Pan Piper at the Gates of Dawn Rat Mole awe forgetfulness close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the White Way of Delight”',
-    description: 'Anne renames the Avenue and Barry’s pond on the drive to Green Gables, and asks Matthew whether things ever give him a thrill.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/anne-of-green-gables-naming/', image: '/Anne%20of%20Green%20Gables%20Main%20Cover.png', imageAlt: 'Astor Library Anne of Green Gables cover',
     relatedBooks: ['/books/anne-of-green-gables/'], search: 'Anne of Green Gables Montgomery White Way of Delight Lake of Shining Waters renaming imagination Matthew close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“buy the flowers herself”',
-    description: 'The opening of Mrs Dalloway: the errand, the plunge into the memory of Bourton, and free indirect style.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/mrs-dalloway-flowers-herself/', image: '/Mrs%20Dalloway%20Main%20Cover.png', imageAlt: 'Astor Library Mrs Dalloway cover',
     relatedBooks: ['/books/mrs-dalloway/'], search: 'Mrs Dalloway Virginia Woolf buy the flowers herself Clarissa Bourton Peter Walsh free indirect style memory close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Now is the winter of our discontent”',
-    description: 'Richard’s opening soliloquy: the sun/son pun, the body he blames and the villain who makes the audience his confidant.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/richard-iii-winter-of-our-discontent/', image: '/Richard%20III.png', imageAlt: 'Astor Library Richard III cover',
     relatedBooks: ['/books/richard-iii/'], search: 'Richard III Shakespeare winter of our discontent soliloquy Act 1 Scene 1 villain deformity determined close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“All the world’s a stage”',
-    description: 'Jaques’s seven ages: the satirist’s eye, the sans that strips everything, and the old man carried on stage to refute him.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/as-you-like-it-seven-ages/', image: '/As%20you%20like%20it.png', imageAlt: 'Astor Library As You Like It cover',
     relatedBooks: ['/books/as-you-like-it/'], search: 'As You Like It Shakespeare Jaques all the worlds a stage seven ages of man Act 2 Scene 7 Adam Orlando close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Ay, but to die, and go we know not where”',
-    description: 'Claudio’s speech on death and Isabella’s fury: the kneaded clod, the thick-ribbed ice and the plea that darkens a comedy.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/measure-for-measure-to-die/', image: '/Measure%20for%20Measure%20Main%20Cover.png', imageAlt: 'Astor Library Measure for Measure cover',
     relatedBooks: ['/books/measure-for-measure/'], search: 'Measure for Measure Shakespeare Claudio Isabella ay but to die Act 3 Scene 1 death prison problem play close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“The barge she sat in, like a burnished throne”',
-    description: 'Enobarbus on Cleopatra at the Cydnus: love-sick winds, fans that heat what they cool, and a cynic who cannot stop describing her.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/antony-and-cleopatra-the-barge/', image: '/Antony%20and%20Cleopatra.png', imageAlt: 'Astor Library Antony and Cleopatra cover',
     relatedBooks: ['/books/antony-and-cleopatra/'], search: 'Antony and Cleopatra Shakespeare Enobarbus barge burnished throne Cydnus Act 2 Scene 2 Plutarch description close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Things fall apart; the centre cannot hold”',
-    description: 'Yeats’s The Second Coming as printed in 1921: the gyre, the ceremony of innocence, Spiritus Mundi and the rough beast.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/yeats-the-second-coming/', image: '/Michael%20Robartes%20Main%20Cover.png', imageAlt: 'Astor Library Michael Robartes and the Dancer cover',
     relatedBooks: ['/books/michael-robartes-and-the-dancer/'], search: 'Yeats Second Coming things fall apart centre cannot hold gyre rough beast Bethlehem Michael Robartes 1921 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Arms, and the man I sing”',
-    description: 'The opening of the Aeneid in Dryden’s translation: the first three words, Juno’s hatred and the question about heavenly spite.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/aeneid-arms-and-the-man/', image: '/The%20Aeneid.png', imageAlt: 'Astor Library The Aeneid cover',
     relatedBooks: ['/books/the-aeneid/'], search: 'Aeneid Virgil Dryden arms and the man I sing Book 1 opening Juno Rome epic invocation close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“your sheep… may be said now to devour men”',
-    description: 'More on enclosure: the mild sheep turned man-eaters, the abbots in the dock and a Tudor argument about who makes the poor.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/utopia-sheep-devour-men/', image: '/Utopia.png', imageAlt: 'Astor Library Utopia cover',
     relatedBooks: ['/books/utopia/'], search: 'Utopia Thomas More sheep devour men enclosure Hythloday Book 1 Cardinal Morton theft Tudor social criticism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“A wonderful serenity has taken possession of my entire soul”',
-    description: 'Werther’s letter of 10 May: the artist who cannot draw, nature as sanctuary and the longing that already contains the ending.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/werther-wonderful-serenity/', image: '/The%20Sorrows%20of%20Young%20Werther%20Main%20Cover.png', imageAlt: 'Astor Library The Sorrows of Young Werther cover',
     relatedBooks: ['/books/the-sorrows-of-young-werther/'], search: 'Sorrows of Young Werther Goethe letter May 10 wonderful serenity nature artist Romantic epistolary close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Don’t wonder to see the paper so blotted”',
-    description: 'The first letter of Pamela: trouble and comfort, a servant qualified above her degree, the blotted page and the master who takes her hand.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/pamela-dear-father-and-mother/', image: '/Pamela.png', imageAlt: 'Astor Library Pamela cover',
     relatedBooks: ['/books/pamela/'], search: 'Pamela Richardson Letter 1 dear father and mother blotted paper epistolary writing to the moment Shamela close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“people always live for ever when there is an annuity”',
-    description: 'John and Fanny Dashwood talk three thousand pounds down to nothing: the arithmetic of selfishness in Austen’s first published novel.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/sense-and-sensibility-annuity/', image: '/0002_1_use-the-don-juan-cover-as-an-exact-colou_sMgaBHLlUme1jzOdjH5LaA_aUz8n_6YSzut1qW8z3QwNg_cover.png', imageAlt: 'Astor Library Sense and Sensibility cover',
     relatedBooks: ['/books/sense-and-sensibility/'], search: 'Sense and Sensibility Austen John Dashwood Fanny annuity Chapter 2 three thousand pounds money comedy close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“each time it was a different story”',
-    description: 'The opening of Ethan Frome: a story told in pieces, the ruin of a man, the lameness like a chain and a frame narrator who admits his doubts.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/ethan-frome-bit-by-bit/', image: '/Ethan%20Frome%20Main%20Cover.png', imageAlt: 'Astor Library Ethan Frome cover',
     relatedBooks: ['/books/ethan-frome/'], search: 'Ethan Frome Wharton opening bit by bit Starkfield frame narrator lameness chain close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“For the life of him he could not remember”',
-    description: 'The ending of Mansfield’s The Fly: the boss and the inkpot, the grinding wretchedness and the forgetting that closes the story.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/the-fly-he-could-not-remember/', image: '/The%20Doves%27%20Nest%20and%20Other%20Stories%20Main%20COver.png', imageAlt: 'Astor Library The Doves’ Nest cover',
     relatedBooks: ['/books/the-doves-nest-and-other-stories/'], search: 'The Fly Katherine Mansfield Doves Nest boss inkpot son war grief forgetting ending short story close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“What is honour? A word.”',
-    description: 'Falstaff’s catechism on honour before Shrewsbury: the question-and-answer form, the man who died a Wednesday and the scutcheon that ends the argument.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/henry-iv-what-is-honour/', image: '/Henry%20IV,%20Part%201.png', imageAlt: 'Astor Library Henry IV Part 1 cover',
     relatedBooks: ['/books/henry-iv-part-1/', '/books/henry-iv-parts-1-and-2/'], search: 'Henry IV Part 1 Shakespeare Falstaff what is honour a word catechism Shrewsbury Act 5 Scene 1 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“O, she’s warm!”',
-    description: 'The statue scene of The Winter’s Tale: awakened faith, Paulina’s spell and a resurrection the play calls an art lawful as eating.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/winters-tale-she-is-warm/', image: '/The%20Winter%27s%20Tale%20Main%20COver.png', imageAlt: 'Astor Library The Winter’s Tale cover',
     relatedBooks: ['/books/the-winters-tale/'], search: 'Winters Tale Shakespeare statue scene Hermione Paulina awake your faith O shes warm Act 5 Scene 3 romance close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“This can be no trick”',
-    description: 'Benedick talking himself into love: the overheard trick, the appetite that alters, paper bullets of the brain and the world that must be peopled.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/much-ado-this-can-be-no-trick/', image: '/Much%20Ado%20About%20Nothing.png', imageAlt: 'Astor Library Much Ado About Nothing cover',
     relatedBooks: ['/books/much-ado-about-nothing/'], search: 'Much Ado About Nothing Shakespeare Benedick this can be no trick world must be peopled gulling Act 2 Scene 3 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I banish you!”',
-    description: 'Coriolanus’s reply to his banishment: the common cry of curs, the reversal that banishes Rome and the exit line “There is a world elsewhere”.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/coriolanus-i-banish-you/', image: '/Coriolanus.png', imageAlt: 'Astor Library Coriolanus cover',
     relatedBooks: ['/books/coriolanus/'], search: 'Coriolanus Shakespeare I banish you world elsewhere common cry of curs Act 3 Scene 3 banishment tribunes close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Golden lads and girls all must, / As chimney-sweepers, come to dust”',
-    description: 'The dirge from Cymbeline: the wages of a worldly task, the reed and the oak, and a funeral song spoken over someone who is not dead.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/cymbeline-fear-no-more/', image: '/Cymbeline%20Main%20Cover.png', imageAlt: 'Astor Library Cymbeline cover',
     relatedBooks: ['/books/cymbeline/'], search: 'Cymbeline Shakespeare fear no more the heat of the sun dirge golden lads chimney-sweepers Imogen Act 4 Scene 2 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“O tiger’s heart wrapped in a woman’s hide!”',
-    description: 'York’s speech to Queen Margaret: the she-wolf of France, the bloody handkerchief and the line Robert Greene turned against Shakespeare.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/henry-vi-tigers-heart/', image: '/Henry%20VI%2C%20Part%203.png', imageAlt: 'Astor Library Henry VI Part 3 cover',
     relatedBooks: ['/books/henry-vi-part-3/', '/books/henry-vi-parts-1-2-and-3/'], search: 'Henry VI Part 3 Shakespeare York Margaret tigers heart womans hide Rutland Greene upstart crow Act 1 Scene 4 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Time’s glory is to calm contending kings”',
-    description: 'Lucrece’s apostrophe to Time: the catalogue of Time’s offices, worm-holes in monuments, and a woman arguing with an abstraction because no one else will listen.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/lucrece-times-glory/', image: '/The%20Rape%20of%20Lucrece%20Main%20Cover.png', imageAlt: 'Astor Library The Rape of Lucrece cover',
     relatedBooks: ['/books/the-rape-of-lucrece/', '/books/the-rape-of-lucrece-and-venus-and-adonis/'], search: 'Rape of Lucrece Shakespeare Times glory calm contending kings apostrophe rhyme royal narrative poem close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Grief fills the room up of my absent child”',
-    description: 'Constance’s speech on grief: the empty garments stuffed out with form, the men who call her too fond of sorrow, and the unbound hair.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/king-john-grief-fills-the-room/', image: '/King%20John%20Main%20Cover.jpg', imageAlt: 'Astor Library King John cover',
     relatedBooks: ['/books/king-john/'], search: 'King John Shakespeare Constance grief fills the room up absent child Arthur Act 3 Scene 4 mourning close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Morphine or cocaine?”',
-    description: 'The opening of The Sign of Four: Holmes’s cocaine, Watson’s medical protest and a detective who takes drugs against the dull routine of existence.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/sign-of-four-seven-per-cent/', image: '/The%20SIgn%20Of%20Four.png', imageAlt: 'Astor Library The Sign of Four cover',
     relatedBooks: ['/books/sign-of-four/'], search: 'Sign of Four Sign of the Four Conan Doyle Holmes cocaine seven per cent solution Watson opening Chapter 1 detective close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“The cognomen of Crane was not inapplicable”',
-    description: 'Irving’s portrait of Ichabod Crane: the weather-cock head, the genius of famine and the scarecrow eloped from a cornfield.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/sleepy-hollow-ichabod-crane/', image: '/Sleepy%20Hollow%20Main%20Cover.png', imageAlt: 'Astor Library Sleepy Hollow cover',
     relatedBooks: ['/books/sleepy-hollow-and-other-stories/'], search: 'Legend of Sleepy Hollow Washington Irving Ichabod Crane portrait scarecrow weather-cock caricature close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“he does say Victoria, and lo! it is Victoria”',
-    description: 'Syme’s defence of the railway timetable: the poetry of order, the wild arrow and the wild engine, and chaos as dullness.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/man-who-was-thursday-victoria/', image: '/The%20Man%20Who%20Was%20Thursday.png', imageAlt: 'Astor Library The Man Who Was Thursday cover',
     relatedBooks: ['/books/the-man-who-was-thursday/'], search: 'Man Who Was Thursday Chesterton Syme Gregory Victoria timetable Bradshaw paradox order anarchy Chapter 1 close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Lord keep my Memory green.”',
-    description: 'The ending of Dickens’s last Christmas book: a narrator who says nothing, the shadows that change the room, and the portrait under holly.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/haunted-man-memory-green/', image: '/The%20Haunted%20Man%20and%20the%20Ghost%27s%20Bargain%20Main%20Cover.png', imageAlt: 'Astor Library The Haunted Man cover',
     relatedBooks: ['/books/the-haunted-man-and-the-ghosts-bargain/', '/books/dickens-at-christmas/'], search: 'Haunted Man Ghosts Bargain Dickens Christmas book ending Lord keep my memory green Redlaw Milly portrait holly close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Uneasy lies the head that wears a crown”',
-    description: 'The sleepless king’s apostrophe to sleep: the ship-boy on the mast, the watch-case and a usurper’s guilt.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/henry-iv-part-2-uneasy-lies-the-head/', image: '/Henry%20IV%20part%202%20Main.jpeg', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/henry-iv-part-2/'], search: 'Henry IV Part 2 Shakespeare uneasy lies the head sleep Act 3 Scene 1 ship-boy insomnia king close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Farewell? A long farewell to all my greatness!”',
-    description: 'Wolsey’s fall: the three-day plant, boys on bladders, the sea of glory and the fall like Lucifer.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/henry-viii-long-farewell/', image: '/Henry%20VIII%20Main%20Cover.jpg', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/henry-viii/'], search: 'Henry VIII Shakespeare Fletcher Wolsey long farewell greatness Act 3 Scene 2 fall Lucifer close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Take but degree away, untune that string”',
-    description: 'Ulysses on degree: the untuned string, the universal wolf and the schemer who preaches order.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/troilus-and-cressida-degree/', image: '/Troilus%20and%20Cressida%20Main.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/troilus-and-cressida/'], search: 'Troilus and Cressida Shakespeare Ulysses degree untune the string universal wolf Act 1 Scene 3 hierarchy close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Thus much of this will make black white, foul fair”',
-    description: 'Timon and the gold: the yellow slave, the inversions money performs and the speech Marx quoted.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/timon-of-athens-gold/', image: '/Timon%20of%20Athens%20Main.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/timon-of-athens/'], search: 'Timon of Athens Shakespeare Middleton gold yellow slave black white Act 4 Scene 3 money Marx close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I am the sea. Hark how her sighs doth flow!”',
-    description: 'Titus refusing reason: bottomless grief, the weeping welkin and a messenger with two heads and a hand.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/titus-andronicus-i-am-the-sea/', image: '/Titus%20Andronicus.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/titus-andronicus/'], search: 'Titus Andronicus Shakespeare I am the sea reason grief Act 3 Scene 1 Lavinia revenge close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Thy husband is thy lord, thy life, thy keeper”',
-    description: 'Katherina’s last speech: the troubled fountain, subject and prince, and four centuries of argument about whether she means it.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/taming-of-the-shrew-thy-husband-is-thy-lord/', image: '/The%20Taming%20of%20the%20Shrew%20Main%20Cover.jpg', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/taming-of-the-shrew/'], search: 'Taming of the Shrew Shakespeare Katherina obedience husband is thy lord Act 5 Scene 2 Kate wager close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“I to the world am like a drop of water”',
-    description: 'Antipholus alone in Ephesus: the drop that seeks another drop, and a farce that opens on lost identity.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/comedy-of-errors-drop-of-water/', image: '/Comedy%20of%20Errors%20%28Main%20Page%29.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/comedy-of-errors/'], search: 'Comedy of Errors Shakespeare Antipholus drop of water identity twins Act 1 Scene 2 Ephesus close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“From women’s eyes this doctrine I derive”',
-    description: 'Berowne’s defence of breaking the oath: Promethean fire, women as academes and a play that will not let him win.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/loves-labours-lost-womens-eyes/', image: '/Love%27s%20Labour%27s%20Lost%20Main%20Cover.jpg', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/loves-labours-lost/'], search: 'Loves Labours Lost Shakespeare Berowne from womens eyes oath Promethean fire Act 4 Scene 3 sophistry close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Our remedies oft in ourselves do lie”',
-    description: 'Helena resolving to act: the fated sky that gives free scope, and one of the most self-reliant heroines in the comedies.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/alls-well-our-remedies/', image: '/Alls%20Well%20That%20Ends%20Well%20Main%20Cover.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/alls-well-that-ends-well/'], search: 'Alls Well That Ends Well Shakespeare Helena our remedies in ourselves Act 1 Scene 1 king project close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“the sourest-natured dog that lives”',
-    description: 'Launce’s farewell with his dog Crab: the shoes that are parents, “I am the dog”, and the first great clown speech.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/two-gentlemen-launce-and-crab/', image: '/Two%20Gentleman%20of%20Verona%20Main%20Cover.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/the-two-gentlemen-of-verona/'], search: 'Two Gentlemen of Verona Shakespeare Launce Crab dog Act 2 Scene 3 clown malapropism close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“Hunting he lov’d, but love he laugh’d to scorn”',
-    description: 'The opening of Venus and Adonis: the sun taking leave, the goddess as bold-faced suitor and the poem that made Shakespeare’s name in print.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/venus-and-adonis-purple-coloured-face/', image: '/Venus%20and%20Adonis%20Main%20Cover.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/venus-and-adonis/'], search: 'Venus and Adonis Shakespeare narrative poem opening Adonis goddess suitor 1593 Southampton close reading'
   },
   {
-    type: 'passage', typeLabel: 'Close reading', title: '“The kettle began it!”',
-    description: 'The opening of Dickens’s third Christmas book: a narrator who argues with a character about a kettle and the Dutch clock.',
+    type: 'passage', typeLabel: 'Close reading',
     href: '/passage-room/cricket-on-the-hearth-the-kettle-began-it/', image: '/Cricket%20on%20the%20Hearth.png', imageAlt: 'Astor Library cover',
     relatedBooks: ['/books/cricket-on-the-hearth/'], search: 'Cricket on the Hearth Dickens kettle began it Christmas book narrator Peerybingle Dutch clock close reading'
   },
-];
+].map(passage => {
+  const card = passageCards[passage.href.split('/')[2]];
+  if (!card) throw new Error('No card copy in scripts/passage-cards.json for ' + passage.href);
+  const plain = text => text.replace(/<[^>]+>/g, '');
+  const { type, typeLabel, ...rest } = passage;
+  return { type, typeLabel, title: plain(card.quote), description: plain(card.blurb), ...rest };
+});
 
 if (!books.length || !authors.length || !studyEditions.length || !collections.length || !subjects.length || !passages.length) {
   throw new Error('Discovery could not find every kind of content: ' + JSON.stringify({

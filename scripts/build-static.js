@@ -565,7 +565,7 @@ function addPassageRelated(html, source) {
   const byRoom = others.filter(item => passageRooms.get(item.href).room === self.room && !byAuthor.includes(item));
   const picks = byAuthor.concat(byRoom).slice(0, 3);
   if (picks.length < 3) picks.push(...others.filter(item => !picks.includes(item)).slice(0, 3 - picks.length));
-  const heading = byAuthor.length >= 2 ? 'More from ' + escapeHtml(self.author.split(' ').slice(-1)[0]) + '.' : 'Also in ' + { playhouse: 'the playhouse', verse: 'the verse room', manuscripts: 'the manuscript room', openings: 'the openings', endings: 'the endings', prose: 'the prose room' }[self.room] + '.';
+  const heading = byAuthor.length >= 2 ? 'More from ' + escapeHtml(self.author.split(' ').slice(-1)[0]) + '.' : 'More ' + { playhouse: 'passages from plays', verse: 'poems', manuscripts: 'letters, journals and documents', openings: 'openings', endings: 'endings', prose: 'passages of prose' }[self.room];
   const cards = picks.map(item => {
     const info = passageRooms.get(item.href);
     return '<a href="' + item.href + '"><small>' + escapeHtml(info.label) + '</small><strong>' + item.title + '</strong><em>' + escapeHtml(info.bookTitle) + '</em></a>';

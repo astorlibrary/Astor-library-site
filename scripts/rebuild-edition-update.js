@@ -41,45 +41,45 @@ const collectionFiles = [
 const collectionCopy = {
   'ancient-epic/index.html': {
     title: 'Ancient and Epic Literature | Astor Library',
-    description: 'Astor editions of the Iliad, Odyssey and Aeneid, with material on epic form, oral tradition, war, homecoming, exile, translation and empire.',
+    description: 'Annotated editions of the Iliad and the Odyssey in Samuel Butler’s translations, and of the Aeneid in John Dryden’s.',
     kicker: 'Period',
-    heading: 'Ancient &amp; Epic.'
+    heading: 'Ancient &amp; Epic'
   },
   'renaissance-early-modern/index.html': {
     title: 'Renaissance and Early Modern Literature | Astor Library',
-    description: 'Astor editions of Skelton, More, Machiavelli, Marlowe, Webster and Milton, with material on Tudor poetry, humanism, drama, epic, print and political power.',
+    description: 'Annotated editions of Skelton, More, Machiavelli, Marlowe, Webster and Milton, with a selection of Charles I’s own writings.',
     kicker: 'Period',
-    heading: 'Renaissance &amp; Early Modern.'
+    heading: 'Renaissance &amp; Early Modern'
   },
   'shakespeare/index.html': {
     title: 'Shakespeare Standard Editions, Scholarly Editions and Apocrypha | Astor Library',
-    description: 'Browse Astor standard editions of all 37 Shakespeare plays and the poetry, with separate collections for The Astor Shakespeare scholarly editions and Shakespeare Apocrypha.',
+    description: 'All 37 plays, the Sonnets and the narrative poems in Astor editions, with the larger scholarly editions and the plays once attributed to Shakespeare.',
     kicker: 'Shakespeare',
-    heading: 'Shakespeare.'
+    heading: 'Shakespeare'
   },
   'restoration-enlightenment/index.html': {
     title: 'Restoration and Enlightenment Literature | Astor Library',
-    description: 'Astor editions of Defoe, Swift and Richardson, with material on travel, survival, satire, letters, print culture, commerce and the developing English novel.',
+    description: 'Annotated editions of Behn, Defoe, Swift, Pope and Richardson, from Oroonoko in 1688 to Pamela in 1740.',
     kicker: 'Period',
-    heading: 'Restoration &amp; Enlightenment.'
+    heading: 'Restoration &amp; Enlightenment'
   },
   'romantic-regency/index.html': {
     title: 'Romantic and Regency Literature | Astor Library',
-    description: 'Astor editions of Goethe, Coleridge, Keats, Austen and Shelley, with material on Romantic poetry and fiction, courtship, inheritance, nature, guilt, science and the Gothic.',
+    description: 'Annotated editions of Goethe, Paine, Blake, Wordsworth, Coleridge, Austen, Mary Shelley and Keats.',
     kicker: 'Period',
-    heading: 'Romantic &amp; Regency.'
+    heading: 'Romantic &amp; Regency'
   },
   'victorian/index.html': {
     title: 'Victorian Literature | Astor Library',
-    description: 'Victorian editions by Dickens, the Brontës, Hardy, Stevenson, Stoker, Wilde, Wells, Conan Doyle, Henry James and Ibsen, including Jane Eyre and Christmas writing, with notes and context.',
+    description: 'Annotated editions of Dickens, the Brontës, Wilkie Collins, Lewis Carroll, Hardy, Stevenson, Stoker, Wilde, Wells, Conan Doyle, Henry James and Ibsen.',
     kicker: 'Period',
-    heading: 'Victorian.'
+    heading: 'Victorian'
   },
   'modern/index.html': {
     title: 'Modern Classic Literature | Astor Library',
-    description: 'Astor editions of Joyce, Shaw, Virginia Woolf, Yeats, Wilfred Owen, G. K. Chesterton and George Orwell, with material on modernism, London, consciousness, political language, conspiracy and revolution.',
+    description: 'Annotated editions of Conrad, Joyce, Shaw, Virginia Woolf, Yeats, Wilfred Owen, Kafka, Mansfield, Chesterton and Orwell.',
     kicker: 'Period',
-    heading: 'Modern.'
+    heading: 'Modern'
   }
 };
 

@@ -21,6 +21,7 @@ const { readingTimeLabel, sourceLabel, DIFFICULTY_WORDS } = require('./study-too
 const { searchDescription } = require('./text-excerpt');
 
 const root = process.cwd();
+const LISTED = new Map(require('./study-editions.json').list.map(edition => [edition.page, edition]));
 
 // Pages written by hand, which this script must never overwrite.
 const HAND_WRITTEN = new Set([
@@ -196,8 +197,10 @@ function relatedCards(book, titleFor) {
 function buildPage(book, edition, titleFor) {
   const stageWord = book.form === 'play' ? 'act by act' : 'section by section';
   const quotationCount = book.quotations.length;
-  // Whole sentences, so a results page never shows a sentence cut off mid-way.
-  const description = searchDescription(book.summary.replace(/\s+/g, ' ').trim());
+  // A results page says what the edition contains, in the words the list of
+  // Study Editions uses for it.
+  const listed = LISTED.get('/study/' + book.slug + '/');
+  const description = listed ? 'The Astor Study Edition of ' + book.title + '. ' + listed.summary : searchDescription(book.summary.replace(/\s+/g, ' ').trim());
 
   return `<!doctype html>
 <html lang="en-GB">
