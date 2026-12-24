@@ -683,7 +683,7 @@ const editionUpdateBooks = [
     overview: [
       'A gentleman has gambled away nearly all his land. His wife goes to London to ask her uncle for help, and does not tell him how badly her husband treats her. The uncle offers to find the husband a place at court. He is furious, because he wanted her to sell the land that she brought with her when they married.',
       'The master of a college comes to tell him that his brother, a student, has been put in prison because of his debts. He seems to be sorry. Then he picks up his eldest son, who is playing with a top, and stabs him. He throws a maid downstairs, stabs a second boy while his wife is holding him, wounds her as well, and rides off to find the youngest, who is with a wet-nurse. His horse falls, and he is caught.',
-      'The play is only fewer than eight hundred lines long. Nobody in the family has a name. They are called Husband, Wife and Son. On his way to prison the Husband is taken past his own house, and his wife is carried out to him. She forgives him, and he asks to see the bodies of his children.'
+      'The play has fewer than eight hundred lines. Nobody in the family has a name. They are called Husband, Wife and Son. On his way to prison the Husband is taken past his own house, and his wife is carried out to him. She forgives him, and he asks to see the bodies of his children.'
     ],
     editorial: [
       'The edition follows the 1608 quarto in its original spelling, correcting obvious errors and saying where the reading is uncertain. Verse and prose are kept distinct, with notes on the page.',
