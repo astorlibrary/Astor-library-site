@@ -10,7 +10,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /ancient-epic/,collection page,collection-ancient-epic,"reviewed, wording changed",223,232,52,61
 /authors/,index or search page,explore-and-search,"reviewed, no change",1305,1305,0,0
 /authors/alexander-pope/,author page,author-alexander-pope,"reviewed, no change",388,388,0,0
-/authors/algernon-blackwood/,author page,author-algernon-blackwood,"reviewed, no change",330,330,0,0
+/authors/algernon-blackwood/,author page,author-algernon-blackwood,"reviewed, wording changed",330,335,8,13
 /authors/arthur-conan-doyle/,author page,author-arthur-conan-doyle,"reviewed, wording changed",764,760,205,201
 /authors/bram-stoker/,author page,author-bram-stoker,"reviewed, wording changed",1119,1087,236,204
 /authors/charles-dickens/,author page,author-charles-dickens,"reviewed, wording changed",1032,1045,200,213
@@ -34,7 +34,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /authors/john-webster/,author page,author-john-webster,"reviewed, wording changed",1357,1189,410,242
 /authors/joseph-conrad/,author page,author-joseph-conrad,"reviewed, no change",361,361,0,0
 /authors/kate-chopin/,author page,author-kate-chopin,"reviewed, no change",270,270,0,0
-/authors/l-m-montgomery/,author page,author-l-m-montgomery,"reviewed, wording changed",383,375,20,12
+/authors/l-m-montgomery/,author page,author-l-m-montgomery,"reviewed, wording changed",383,375,21,13
 /authors/leo-tolstoy/,author page,author-leo-tolstoy,"reviewed, no change",326,326,0,0
 /authors/m-r-james/,author page,author-m-r-james,"reviewed, no change",275,275,0,0
 /authors/mark-twain/,author page,author-mark-twain,"reviewed, wording changed",1173,1182,179,188
@@ -46,9 +46,9 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /authors/samuel-taylor-coleridge/,author page,author-samuel-taylor-coleridge,"reviewed, wording changed",428,431,26,29
 /authors/sheridan-le-fanu/,author page,author-sheridan-le-fanu,"reviewed, no change",314,314,0,0
 /authors/stephen-crane/,author page,author-stephen-crane,"reviewed, wording changed",369,355,21,7
-/authors/t-e-lawrence/,author page,author-t-e-lawrence,"reviewed, no change",293,293,0,0
+/authors/t-e-lawrence/,author page,author-t-e-lawrence,"reviewed, wording changed",293,293,1,1
 /authors/thomas-hardy/,author page,author-thomas-hardy,"reviewed, wording changed",1369,1323,252,206
-/authors/thomas-paine/,author page,author-thomas-paine,"reviewed, no change",362,362,0,0
+/authors/thomas-paine/,author page,author-thomas-paine,"reviewed, wording changed",362,364,0,2
 /authors/weedon-grossmith/,author page,author-weedon-grossmith,"reviewed, no change",257,257,0,0
 /authors/wilkie-collins/,author page,author-wilkie-collins,"reviewed, wording changed",348,330,39,21
 /authors/william-blake/,author page,author-william-blake,"reviewed, no change",320,320,0,0
@@ -58,7 +58,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/a-connecticut-yankee-in-king-arthurs-court/,book page,a-connecticut-yankee-in-king-arthurs-court,"reviewed, wording changed",1943,1933,244,234
 /books/a-dolls-house/,book page,a-dolls-house,"reviewed, wording changed",1724,1685,236,197
 /books/a-midsummer-nights-dream/,book page,a-midsummer-nights-dream,"reviewed, wording changed",2593,2401,638,446
-/books/a-midsummer-nights-dream-expanded-scholarly-edition/,book page,scholarly-editions,"reviewed, wording changed",785,722,239,176
+/books/a-midsummer-nights-dream-expanded-scholarly-edition/,book page,scholarly-editions,"reviewed, wording changed",785,722,241,178
 /books/a-room-of-ones-own/,book page,a-room-of-ones-own,"reviewed, wording changed",873,894,276,297
 /books/a-victorian-bonfire-night/,book page,a-victorian-bonfire-night,"reviewed, wording changed",814,770,268,224
 /books/a-victorian-christmas/,book page,a-victorian-christmas,"reviewed, wording changed",868,721,333,186
@@ -67,8 +67,8 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/adventures-of-sherlock-holmes/,book page,adventures-of-sherlock-holmes,"reviewed, wording changed",1988,2200,451,663
 /books/alices-adventures-in-wonderland/,book page,alices-adventures-in-wonderland,"reviewed, wording changed",1845,1872,421,448
 /books/alls-well-that-ends-well/,book page,alls-well-that-ends-well,"reviewed, wording changed",3101,3466,431,796
-/books/american-christmas-stories/,book page,american-christmas-stories,"reviewed, wording changed",881,820,237,176
-/books/american-ghost-stories/,book page,american-ghost-stories,"reviewed, wording changed",1875,1875,35,35
+/books/american-christmas-stories/,book page,american-christmas-stories,"reviewed, wording changed",881,822,239,180
+/books/american-ghost-stories/,book page,american-ghost-stories,"reviewed, wording changed",1875,1875,36,36
 /books/animal-farm/,book page,animal-farm,"reviewed, wording changed",1977,2734,684,1441
 /books/anne-of-green-gables/,book page,anne-of-green-gables,"reviewed, wording changed",1924,1757,495,328
 /books/antony-and-cleopatra/,book page,antony-and-cleopatra,"reviewed, wording changed",1564,1805,454,695
@@ -76,11 +76,11 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/as-you-like-it/,book page,as-you-like-it,"reviewed, wording changed",1777,1845,549,617
 /books/bartleby-the-scrivener/,book page,bartleby-the-scrivener,"reviewed, wording changed",308,301,96,89
 /books/call-of-the-wild/,book page,call-of-the-wild,"reviewed, wording changed",2176,2130,482,436
-/books/carmilla/,book page,carmilla,"reviewed, wording changed",2717,2715,54,52
+/books/carmilla/,book page,carmilla,"reviewed, wording changed",2717,2715,55,53
 /books/carnacki-the-ghost-finder/,book page,carnacki-the-ghost-finder,"reviewed, wording changed",1694,1634,329,269
-/books/charles-i-selected-writings/,book page,charles-i-selected-writings,"reviewed, wording changed",760,758,240,238
+/books/charles-i-selected-writings/,book page,charles-i-selected-writings,"reviewed, wording changed",760,761,241,242
 /books/comedy-of-errors/,book page,comedy-of-errors,"reviewed, wording changed",2964,2915,926,877
-/books/common-sense-and-the-american-crisis/,book page,common-sense-and-the-american-crisis,"reviewed, wording changed",3500,3500,4,4
+/books/common-sense-and-the-american-crisis/,book page,common-sense-and-the-american-crisis,"reviewed, wording changed",3500,3501,8,9
 /books/coriolanus/,book page,coriolanus,"reviewed, wording changed",1473,1629,426,582
 /books/cricket-on-the-hearth/,book page,cricket-on-the-hearth,"reviewed, wording changed",1823,1852,224,253
 /books/cymbeline/,book page,cymbeline,"reviewed, wording changed",1813,1954,295,436
@@ -90,7 +90,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/dracula/,book page,dracula,"reviewed, wording changed",2521,2708,750,937
 /books/dubliners/,book page,dubliners,"reviewed, wording changed",417,417,90,90
 /books/e-f-benson-ghost-stories/,book page,e-f-benson-ghost-stories,"reviewed, wording changed",3925,3911,58,44
-/books/edgar-allan-poe-selected-tales/,book page,edgar-allan-poe-selected-tales,"reviewed, wording changed",902,851,250,199
+/books/edgar-allan-poe-selected-tales/,book page,edgar-allan-poe-selected-tales,"reviewed, wording changed",902,876,243,217
 /books/edward-iii/,book page,edward-iii,"reviewed, wording changed",779,885,281,387
 /books/ethan-frome/,book page,ethan-frome,"reviewed, wording changed",1793,1690,509,406
 /books/frankenstein/,book page,frankenstein,"reviewed, wording changed",2335,2316,464,445
@@ -98,7 +98,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/gullivers-travels/,book page,gullivers-travels,"reviewed, wording changed",2072,2284,543,755
 /books/hamlet/,book page,hamlet,"reviewed, wording changed",2453,2352,644,543
 /books/hamlet-expanded-scholarly-edition/,book page,scholarly-editions,"reviewed, wording changed",720,722,140,142
-/books/heart-of-darkness/,book page,heart-of-darkness,"reviewed, wording changed",2723,2741,82,100
+/books/heart-of-darkness/,book page,heart-of-darkness,"reviewed, wording changed",2723,2741,83,101
 /books/henry-iv-part-1/,book page,henry-iv-part-1,"reviewed, wording changed",2197,2121,638,562
 /books/henry-iv-part-2/,book page,henry-iv-part-2,"reviewed, wording changed",2034,1855,399,220
 /books/henry-iv-parts-1-and-2/,book page,henry-iv-parts-1-and-2,"reviewed, wording changed",1074,1297,363,586
@@ -127,11 +127,11 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/moby-dick/,book page,moby-dick,"reviewed, wording changed",2298,2240,610,552
 /books/mrs-dalloway/,book page,mrs-dalloway,"reviewed, wording changed",2025,2011,558,544
 /books/much-ado-about-nothing/,book page,much-ado-about-nothing,"reviewed, wording changed",2075,1945,546,416
-/books/narrative-of-the-life-of-frederick-douglass/,book page,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",1745,1681,585,521
+/books/narrative-of-the-life-of-frederick-douglass/,book page,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",1745,1681,586,522
 /books/notes-from-underground/,book page,notes-from-underground,"reviewed, wording changed",2659,2639,94,74
 /books/oroonoko/,book page,oroonoko,"reviewed, wording changed",1323,1545,344,566
 /books/othello/,book page,othello,"reviewed, wording changed",2228,2135,574,481
-/books/othello-expanded-scholarly-edition/,book page,scholarly-editions,"reviewed, wording changed",754,702,208,156
+/books/othello-expanded-scholarly-edition/,book page,scholarly-editions,"reviewed, wording changed",754,703,209,158
 /books/pamela/,book page,pamela,"reviewed, wording changed",1436,1961,494,1019
 /books/paradise-lost/,book page,paradise-lost,"reviewed, wording changed",1722,1828,482,588
 /books/pericles-prince-of-tyre/,book page,pericles-prince-of-tyre,"reviewed, wording changed",1489,1398,638,547
@@ -147,13 +147,13 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/selected-poems-of-john-skelton/,book page,selected-poems-of-john-skelton,"reviewed, wording changed",799,781,291,273
 /books/selected-poems-of-samuel-taylor-coleridge/,book page,selected-poems-of-samuel-taylor-coleridge,"reviewed, wording changed",821,736,252,167
 /books/selected-war-poems-of-wilfred-owen/,book page,selected-war-poems-of-wilfred-owen,"reviewed, wording changed",360,358,105,103
-/books/sense-and-sensibility/,book page,sense-and-sensibility,"reviewed, wording changed",2040,2122,498,580
-/books/seven-pillars-of-wisdom/,book page,seven-pillars-of-wisdom,"reviewed, wording changed",821,849,257,285
+/books/sense-and-sensibility/,book page,sense-and-sensibility,"reviewed, wording changed",2040,2123,498,581
+/books/seven-pillars-of-wisdom/,book page,seven-pillars-of-wisdom,"reviewed, wording changed",821,851,257,287
 /books/shakespeares-sonnets/,book page,shakespeares-sonnets,"reviewed, wording changed",1648,1651,487,490
 /books/sign-of-four/,book page,sign-of-four,"reviewed, wording changed",2668,2680,338,350
 /books/sir-thomas-more/,book page,sir-thomas-more,"reviewed, wording changed",765,864,279,378
 /books/sleepy-hollow-and-other-stories/,book page,sleepy-hollow-and-other-stories,"reviewed, wording changed",1808,1803,347,342
-/books/songs-of-innocence-and-of-experience/,book page,songs-of-innocence-and-of-experience,"reviewed, wording changed",2518,2520,32,34
+/books/songs-of-innocence-and-of-experience/,book page,songs-of-innocence-and-of-experience,"reviewed, wording changed",2518,2525,34,41
 /books/taming-of-the-shrew/,book page,taming-of-the-shrew,"reviewed, wording changed",3034,2813,954,733
 /books/tess-of-the-durbervilles/,book page,tess-of-the-durbervilles,"reviewed, wording changed",1891,2234,449,792
 /books/the-adventures-of-tom-sawyer/,book page,the-adventures-of-tom-sawyer,"reviewed, wording changed",2210,2048,398,236
@@ -163,7 +163,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/the-brothers-karamazov/,book page,the-brothers-karamazov,"reviewed, wording changed",3941,3967,91,117
 /books/the-chimes/,book page,the-chimes,"reviewed, wording changed",1473,1476,44,47
 /books/the-death-of-ivan-ilyich/,book page,the-death-of-ivan-ilyich,"reviewed, wording changed",2536,2547,12,23
-/books/the-diary-of-a-nobody/,book page,the-diary-of-a-nobody,"reviewed, wording changed",2201,2003,370,172
+/books/the-diary-of-a-nobody/,book page,the-diary-of-a-nobody,"reviewed, wording changed",2201,2003,371,173
 /books/the-doves-nest-and-other-stories/,book page,the-doves-nest-and-other-stories,"reviewed, wording changed",779,781,285,287
 /books/the-duchess-of-malfi/,book page,the-duchess-of-malfi,"reviewed, wording changed",1515,1576,153,214
 /books/the-great-gatsby/,book page,the-great-gatsby,"reviewed, wording changed",2228,2280,436,488
@@ -179,13 +179,13 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/the-moonstone/,book page,the-moonstone,"reviewed, wording changed",2159,2029,495,365
 /books/the-odyssey/,book page,the-odyssey,"reviewed, wording changed",1624,1701,195,272
 /books/the-open-boat-and-other-stories/,book page,the-open-boat-and-other-stories,"reviewed, wording changed",819,803,240,224
-/books/the-overcoat/,book page,the-overcoat,"reviewed, wording changed",2367,2402,23,58
+/books/the-overcoat/,book page,the-overcoat,"reviewed, wording changed",2367,2403,24,60
 /books/the-prince/,book page,the-prince,"reviewed, wording changed",2917,3354,569,1006
 /books/the-puritan/,book page,the-puritan,"reviewed, wording changed",717,856,273,412
 /books/the-railway-children/,book page,the-railway-children,"reviewed, wording changed",2252,2209,131,88
 /books/the-rape-of-lucrece/,book page,the-rape-of-lucrece,"reviewed, wording changed",820,1091,277,548
 /books/the-rape-of-lucrece-and-venus-and-adonis/,book page,the-rape-of-lucrece-and-venus-and-adonis,"reviewed, wording changed",457,463,117,123
-/books/the-rape-of-the-lock-and-an-essay-on-criticism/,book page,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",3594,3594,4,4
+/books/the-rape-of-the-lock-and-an-essay-on-criticism/,book page,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",3594,3602,32,40
 /books/the-rime-of-the-ancient-mariner/,book page,the-rime-of-the-ancient-mariner,"reviewed, wording changed",1687,1683,93,89
 /books/the-scarlet-letter/,book page,the-scarlet-letter,"reviewed, wording changed",2054,2029,374,349
 /books/the-sorrows-of-young-werther/,book page,the-sorrows-of-young-werther,"reviewed, wording changed",801,798,328,325
@@ -215,7 +215,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /books/white-fang/,book page,white-fang,"reviewed, wording changed",2119,2066,333,280
 /books/white-nights/,book page,white-nights,"reviewed, wording changed",2292,2268,66,42
 /books/wuthering-heights/,book page,wuthering-heights,"reviewed, wording changed",2295,2265,600,570
-/classic-literature/,other page,,NOT MAPPED,347,324,108,85
+/classic-literature/,collection page,collection-classic-literature,"reviewed, wording changed",347,324,108,85
 /explore/,index or search page,explore-and-search,"reviewed, wording changed",2700,2742,8,50
 /explore/characters/,index or search page,explore-and-search,"reviewed, no change",37,37,0,0
 /explore/compare/,index or search page,explore-and-search,"reviewed, no change",67,67,0,0
@@ -225,7 +225,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /explore/themes/,index or search page,explore-and-search,"reviewed, wording changed",33,29,5,1
 /explore/timeline/,index or search page,explore-and-search,"reviewed, no change",59,59,0,0
 /gone/,other page,site:account-and-system-pages,"reviewed, no change",37,37,0,0
-/guides/,index or search page,explore-and-search,"reviewed, no change",1268,1268,0,0
+/guides/,index or search page,explore-and-search,"reviewed, wording changed",1268,1267,3,2
 /guides/a-christmas-carol/,study guide,a-christmas-carol,"reviewed, wording changed",196,200,52,56
 /guides/a-christmas-carol/characters/,study guide section,a-christmas-carol,"reviewed, wording changed",840,1025,198,383
 /guides/a-christmas-carol/context/,study guide section,a-christmas-carol,"reviewed, wording changed",534,547,40,53
@@ -288,7 +288,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/american-ghost-stories/form-and-language/,study guide section,american-ghost-stories,"reviewed, wording changed",398,444,43,89
 /guides/american-ghost-stories/quotations/,study guide section,american-ghost-stories,"reviewed, wording changed",1267,1484,195,412
 /guides/american-ghost-stories/themes/,study guide section,american-ghost-stories,"reviewed, wording changed",1115,1324,225,434
-/guides/american-ghost-stories/what-happens/,study guide section,american-ghost-stories,"reviewed, wording changed",679,671,8,0
+/guides/american-ghost-stories/what-happens/,study guide section,american-ghost-stories,"reviewed, wording changed",679,671,9,1
 /guides/anne-of-green-gables/,study guide,anne-of-green-gables,"reviewed, wording changed",221,208,66,53
 /guides/anne-of-green-gables/characters/,study guide section,anne-of-green-gables,"reviewed, wording changed",769,875,206,312
 /guides/anne-of-green-gables/context/,study guide section,anne-of-green-gables,"reviewed, wording changed",411,382,59,30
@@ -318,11 +318,11 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/call-of-the-wild/themes/,study guide section,call-of-the-wild,"reviewed, wording changed",1580,1961,377,758
 /guides/call-of-the-wild/what-happens/,study guide section,call-of-the-wild,"reviewed, wording changed",517,526,107,116
 /guides/carmilla/,study guide,carmilla,"reviewed, wording changed",259,260,7,8
-/guides/carmilla/characters/,study guide section,carmilla,"reviewed, wording changed",1141,1139,11,9
+/guides/carmilla/characters/,study guide section,carmilla,"reviewed, wording changed",1141,1139,12,10
 /guides/carmilla/context/,study guide section,carmilla,"reviewed, no change",550,550,0,0
 /guides/carmilla/form-and-language/,study guide section,carmilla,"reviewed, wording changed",853,850,42,39
 /guides/carmilla/quotations/,study guide section,carmilla,"reviewed, wording changed",2965,3158,317,510
-/guides/carmilla/themes/,study guide section,carmilla,"reviewed, wording changed",1847,1975,237,365
+/guides/carmilla/themes/,study guide section,carmilla,"reviewed, wording changed",1847,1976,239,368
 /guides/carmilla/what-happens/,study guide section,carmilla,"reviewed, no change",1136,1136,0,0
 /guides/carnacki-the-ghost-finder/,study guide,carnacki-the-ghost-finder,"reviewed, wording changed",213,217,41,45
 /guides/carnacki-the-ghost-finder/characters/,study guide section,carnacki-the-ghost-finder,"reviewed, wording changed",480,438,149,107
@@ -339,12 +339,12 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/comedy-of-errors/themes/,study guide section,comedy-of-errors,"reviewed, wording changed",1974,1901,745,672
 /guides/comedy-of-errors/what-happens/,study guide section,comedy-of-errors,"reviewed, wording changed",1092,984,368,260
 /guides/common-sense-and-the-american-crisis/,study guide,common-sense-and-the-american-crisis,"reviewed, no change",376,376,0,0
-/guides/common-sense-and-the-american-crisis/characters/,study guide section,common-sense-and-the-american-crisis,"reviewed, no change",1401,1401,0,0
+/guides/common-sense-and-the-american-crisis/characters/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",1401,1402,1,2
 /guides/common-sense-and-the-american-crisis/context/,study guide section,common-sense-and-the-american-crisis,"reviewed, no change",466,466,0,0
-/guides/common-sense-and-the-american-crisis/form-and-language/,study guide section,common-sense-and-the-american-crisis,"reviewed, no change",1084,1084,0,0
-/guides/common-sense-and-the-american-crisis/quotations/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",4765,4840,137,212
-/guides/common-sense-and-the-american-crisis/themes/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",2754,2775,64,85
-/guides/common-sense-and-the-american-crisis/what-happens/,study guide section,common-sense-and-the-american-crisis,"reviewed, no change",1973,1973,0,0
+/guides/common-sense-and-the-american-crisis/form-and-language/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",1084,1085,2,3
+/guides/common-sense-and-the-american-crisis/quotations/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",4765,4846,145,226
+/guides/common-sense-and-the-american-crisis/themes/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",2754,2780,72,98
+/guides/common-sense-and-the-american-crisis/what-happens/,study guide section,common-sense-and-the-american-crisis,"reviewed, wording changed",1973,1973,2,2
 /guides/coriolanus/,study guide,coriolanus,"reviewed, wording changed",195,188,53,46
 /guides/coriolanus/characters/,study guide section,coriolanus,"reviewed, wording changed",866,924,249,307
 /guides/coriolanus/context/,study guide section,coriolanus,"reviewed, wording changed",451,425,161,135
@@ -356,7 +356,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/cricket-on-the-hearth/characters/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",1081,1078,31,28
 /guides/cricket-on-the-hearth/context/,study guide section,cricket-on-the-hearth,"reviewed, no change",440,440,0,0
 /guides/cricket-on-the-hearth/form-and-language/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",752,762,39,49
-/guides/cricket-on-the-hearth/quotations/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",2363,2413,349,399
+/guides/cricket-on-the-hearth/quotations/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",2363,2413,350,400
 /guides/cricket-on-the-hearth/themes/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",1892,1955,348,411
 /guides/cricket-on-the-hearth/what-happens/,study guide section,cricket-on-the-hearth,"reviewed, wording changed",1176,1158,25,7
 /guides/cymbeline/,study guide,cymbeline,"reviewed, wording changed",200,221,28,49
@@ -392,7 +392,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/e-f-benson-ghost-stories/context/,study guide section,e-f-benson-ghost-stories,"reviewed, no change",657,657,0,0
 /guides/e-f-benson-ghost-stories/form-and-language/,study guide section,e-f-benson-ghost-stories,"reviewed, wording changed",1444,1436,36,28
 /guides/e-f-benson-ghost-stories/quotations/,study guide section,e-f-benson-ghost-stories,"reviewed, wording changed",5333,5417,243,327
-/guides/e-f-benson-ghost-stories/themes/,study guide section,e-f-benson-ghost-stories,"reviewed, wording changed",3621,3706,180,265
+/guides/e-f-benson-ghost-stories/themes/,study guide section,e-f-benson-ghost-stories,"reviewed, wording changed",3621,3704,184,267
 /guides/e-f-benson-ghost-stories/what-happens/,study guide section,e-f-benson-ghost-stories,"reviewed, wording changed",2188,2186,4,2
 /guides/ethan-frome/,study guide,ethan-frome,"reviewed, wording changed",210,254,37,81
 /guides/ethan-frome/characters/,study guide section,ethan-frome,"reviewed, wording changed",792,922,191,321
@@ -432,9 +432,9 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/heart-of-darkness/,study guide,heart-of-darkness,"reviewed, no change",276,276,0,0
 /guides/heart-of-darkness/characters/,study guide section,heart-of-darkness,"reviewed, wording changed",1357,1373,42,58
 /guides/heart-of-darkness/context/,study guide section,heart-of-darkness,"reviewed, no change",714,714,0,0
-/guides/heart-of-darkness/form-and-language/,study guide section,heart-of-darkness,"reviewed, wording changed",927,936,90,99
+/guides/heart-of-darkness/form-and-language/,study guide section,heart-of-darkness,"reviewed, wording changed",927,937,93,103
 /guides/heart-of-darkness/quotations/,study guide section,heart-of-darkness,"reviewed, wording changed",3572,4327,645,1400
-/guides/heart-of-darkness/themes/,study guide section,heart-of-darkness,"reviewed, wording changed",1920,2188,421,689
+/guides/heart-of-darkness/themes/,study guide section,heart-of-darkness,"reviewed, wording changed",1920,2192,426,698
 /guides/heart-of-darkness/what-happens/,study guide section,heart-of-darkness,"reviewed, no change",1163,1163,0,0
 /guides/henry-iv-part-1/,study guide,henry-iv-part-1,"reviewed, wording changed",213,206,59,52
 /guides/henry-iv-part-1/characters/,study guide section,henry-iv-part-1,"reviewed, wording changed",825,895,257,327
@@ -519,7 +519,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/macbeth/form-and-language/,study guide section,macbeth,"reviewed, wording changed",384,440,73,129
 /guides/macbeth/quotations/,study guide section,macbeth,"reviewed, wording changed",2125,2356,487,718
 /guides/macbeth/themes/,study guide section,macbeth,"reviewed, wording changed",1289,1481,226,418
-/guides/macbeth/what-happens/,study guide section,macbeth,"reviewed, wording changed",963,1032,115,184
+/guides/macbeth/what-happens/,study guide section,macbeth,"reviewed, wording changed",963,1033,116,186
 /guides/measure-for-measure/,study guide,measure-for-measure,"reviewed, wording changed",217,218,61,62
 /guides/measure-for-measure/characters/,study guide section,measure-for-measure,"reviewed, wording changed",897,988,288,379
 /guides/measure-for-measure/context/,study guide section,measure-for-measure,"reviewed, wording changed",482,480,191,189
@@ -556,7 +556,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/much-ado-about-nothing/themes/,study guide section,much-ado-about-nothing,"reviewed, wording changed",1357,1295,489,427
 /guides/much-ado-about-nothing/what-happens/,study guide section,much-ado-about-nothing,"reviewed, wording changed",877,933,204,260
 /guides/narrative-of-the-life-of-frederick-douglass/,study guide,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",230,249,55,74
-/guides/narrative-of-the-life-of-frederick-douglass/characters/,study guide section,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",838,952,234,348
+/guides/narrative-of-the-life-of-frederick-douglass/characters/,study guide section,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",838,952,235,349
 /guides/narrative-of-the-life-of-frederick-douglass/context/,study guide section,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",590,595,167,172
 /guides/narrative-of-the-life-of-frederick-douglass/form-and-language/,study guide section,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",493,535,109,151
 /guides/narrative-of-the-life-of-frederick-douglass/quotations/,study guide section,narrative-of-the-life-of-frederick-douglass,"reviewed, wording changed",2644,3369,478,1203
@@ -565,9 +565,9 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/notes-from-underground/,study guide,notes-from-underground,"reviewed, wording changed",275,271,7,3
 /guides/notes-from-underground/characters/,study guide section,notes-from-underground,"reviewed, wording changed",875,869,16,10
 /guides/notes-from-underground/context/,study guide section,notes-from-underground,"reviewed, no change",655,655,0,0
-/guides/notes-from-underground/form-and-language/,study guide section,notes-from-underground,"reviewed, wording changed",811,810,31,30
+/guides/notes-from-underground/form-and-language/,study guide section,notes-from-underground,"reviewed, wording changed",811,820,37,46
 /guides/notes-from-underground/quotations/,study guide section,notes-from-underground,"reviewed, wording changed",3524,4126,544,1146
-/guides/notes-from-underground/themes/,study guide section,notes-from-underground,"reviewed, wording changed",2297,2584,382,669
+/guides/notes-from-underground/themes/,study guide section,notes-from-underground,"reviewed, wording changed",2297,2589,387,679
 /guides/notes-from-underground/what-happens/,study guide section,notes-from-underground,"reviewed, no change",1456,1456,0,0
 /guides/othello/,study guide,othello,"reviewed, wording changed",182,183,48,49
 /guides/othello/characters/,study guide section,othello,"reviewed, wording changed",771,821,246,296
@@ -633,7 +633,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/romeo-and-juliet/themes/,study guide section,romeo-and-juliet,"reviewed, wording changed",1349,1561,244,456
 /guides/romeo-and-juliet/what-happens/,study guide section,romeo-and-juliet,"reviewed, wording changed",998,1026,64,92
 /guides/sense-and-sensibility/,study guide,sense-and-sensibility,"reviewed, wording changed",204,211,53,60
-/guides/sense-and-sensibility/characters/,study guide section,sense-and-sensibility,"reviewed, wording changed",842,1142,241,541
+/guides/sense-and-sensibility/characters/,study guide section,sense-and-sensibility,"reviewed, wording changed",842,1143,241,542
 /guides/sense-and-sensibility/context/,study guide section,sense-and-sensibility,"reviewed, wording changed",637,608,130,101
 /guides/sense-and-sensibility/form-and-language/,study guide section,sense-and-sensibility,"reviewed, wording changed",519,544,158,183
 /guides/sense-and-sensibility/quotations/,study guide section,sense-and-sensibility,"reviewed, wording changed",2369,3012,399,1042
@@ -661,11 +661,11 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/sleepy-hollow-and-other-stories/themes/,study guide section,sleepy-hollow-and-other-stories,"reviewed, wording changed",979,1566,277,864
 /guides/sleepy-hollow-and-other-stories/what-happens/,study guide section,sleepy-hollow-and-other-stories,"reviewed, wording changed",804,887,220,303
 /guides/songs-of-innocence-and-of-experience/,study guide,songs-of-innocence-and-of-experience,"reviewed, no change",286,286,0,0
-/guides/songs-of-innocence-and-of-experience/characters/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",1401,1429,46,74
+/guides/songs-of-innocence-and-of-experience/characters/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",1401,1431,49,79
 /guides/songs-of-innocence-and-of-experience/context/,study guide section,songs-of-innocence-and-of-experience,"reviewed, no change",503,503,0,0
 /guides/songs-of-innocence-and-of-experience/form-and-language/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",747,786,68,107
 /guides/songs-of-innocence-and-of-experience/quotations/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",3401,4762,493,1854
-/guides/songs-of-innocence-and-of-experience/themes/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",1880,2634,294,1048
+/guides/songs-of-innocence-and-of-experience/themes/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",1880,2638,294,1052
 /guides/songs-of-innocence-and-of-experience/what-happens/,study guide section,songs-of-innocence-and-of-experience,"reviewed, wording changed",1353,1355,28,30
 /guides/taming-of-the-shrew/,study guide,taming-of-the-shrew,"reviewed, wording changed",214,216,55,57
 /guides/taming-of-the-shrew/characters/,study guide section,taming-of-the-shrew,"reviewed, wording changed",909,998,278,367
@@ -698,9 +698,9 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-brothers-karamazov/,study guide,the-brothers-karamazov,"reviewed, wording changed",313,303,63,53
 /guides/the-brothers-karamazov/characters/,study guide section,the-brothers-karamazov,"reviewed, wording changed",2009,2015,24,30
 /guides/the-brothers-karamazov/context/,study guide section,the-brothers-karamazov,"reviewed, no change",611,611,0,0
-/guides/the-brothers-karamazov/form-and-language/,study guide section,the-brothers-karamazov,"reviewed, wording changed",1165,1207,46,88
-/guides/the-brothers-karamazov/quotations/,study guide section,the-brothers-karamazov,"reviewed, wording changed",4969,7022,595,2648
-/guides/the-brothers-karamazov/themes/,study guide section,the-brothers-karamazov,"reviewed, wording changed",2839,3944,442,1547
+/guides/the-brothers-karamazov/form-and-language/,study guide section,the-brothers-karamazov,"reviewed, wording changed",1165,1208,46,89
+/guides/the-brothers-karamazov/quotations/,study guide section,the-brothers-karamazov,"reviewed, wording changed",4969,7023,596,2650
+/guides/the-brothers-karamazov/themes/,study guide section,the-brothers-karamazov,"reviewed, wording changed",2839,3951,443,1555
 /guides/the-brothers-karamazov/what-happens/,study guide section,the-brothers-karamazov,"reviewed, wording changed",2857,2859,0,2
 /guides/the-chimes/,study guide,the-chimes,"reviewed, wording changed",209,206,9,6
 /guides/the-chimes/characters/,study guide section,the-chimes,"reviewed, wording changed",1032,1038,42,48
@@ -710,14 +710,14 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-chimes/themes/,study guide section,the-chimes,"reviewed, wording changed",2261,2269,140,148
 /guides/the-chimes/what-happens/,study guide section,the-chimes,"reviewed, wording changed",953,949,7,3
 /guides/the-death-of-ivan-ilyich/,study guide,the-death-of-ivan-ilyich,"reviewed, wording changed",265,271,5,11
-/guides/the-death-of-ivan-ilyich/characters/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",966,971,5,10
+/guides/the-death-of-ivan-ilyich/characters/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",966,973,9,16
 /guides/the-death-of-ivan-ilyich/context/,study guide section,the-death-of-ivan-ilyich,"reviewed, no change",502,502,0,0
-/guides/the-death-of-ivan-ilyich/form-and-language/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",791,804,39,52
+/guides/the-death-of-ivan-ilyich/form-and-language/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",791,809,40,58
 /guides/the-death-of-ivan-ilyich/quotations/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",3408,4626,556,1774
-/guides/the-death-of-ivan-ilyich/themes/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",2027,2612,355,940
+/guides/the-death-of-ivan-ilyich/themes/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",2027,2614,356,943
 /guides/the-death-of-ivan-ilyich/what-happens/,study guide section,the-death-of-ivan-ilyich,"reviewed, wording changed",1046,1051,3,8
 /guides/the-diary-of-a-nobody/,study guide,the-diary-of-a-nobody,"reviewed, wording changed",281,290,65,74
-/guides/the-diary-of-a-nobody/characters/,study guide section,the-diary-of-a-nobody,"reviewed, wording changed",1571,1547,423,399
+/guides/the-diary-of-a-nobody/characters/,study guide section,the-diary-of-a-nobody,"reviewed, wording changed",1571,1547,425,401
 /guides/the-diary-of-a-nobody/context/,study guide section,the-diary-of-a-nobody,"reviewed, no change",842,842,0,0
 /guides/the-diary-of-a-nobody/form-and-language/,study guide section,the-diary-of-a-nobody,"reviewed, wording changed",1116,872,402,158
 /guides/the-diary-of-a-nobody/quotations/,study guide section,the-diary-of-a-nobody,"reviewed, wording changed",5028,5003,1156,1131
@@ -740,7 +740,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-haunted-man-and-the-ghosts-bargain/,study guide,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",264,244,52,32
 /guides/the-haunted-man-and-the-ghosts-bargain/characters/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",1163,1160,13,10
 /guides/the-haunted-man-and-the-ghosts-bargain/context/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, no change",337,337,0,0
-/guides/the-haunted-man-and-the-ghosts-bargain/form-and-language/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",590,613,29,52
+/guides/the-haunted-man-and-the-ghosts-bargain/form-and-language/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",590,613,31,54
 /guides/the-haunted-man-and-the-ghosts-bargain/quotations/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",1527,1771,208,452
 /guides/the-haunted-man-and-the-ghosts-bargain/themes/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",1255,1447,208,400
 /guides/the-haunted-man-and-the-ghosts-bargain/what-happens/,study guide section,the-haunted-man-and-the-ghosts-bargain,"reviewed, wording changed",862,866,4,8
@@ -802,7 +802,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-odyssey/what-happens/,study guide section,the-odyssey,"reviewed, wording changed",1300,1318,96,114
 /guides/the-overcoat/,study guide,the-overcoat,"reviewed, no change",248,248,0,0
 /guides/the-overcoat/characters/,study guide section,the-overcoat,"reviewed, wording changed",999,1005,7,13
-/guides/the-overcoat/context/,study guide section,the-overcoat,"reviewed, no change",724,724,0,0
+/guides/the-overcoat/context/,study guide section,the-overcoat,"reviewed, wording changed",724,725,1,2
 /guides/the-overcoat/form-and-language/,study guide section,the-overcoat,"reviewed, wording changed",908,909,15,16
 /guides/the-overcoat/quotations/,study guide section,the-overcoat,"reviewed, wording changed",3244,3269,208,233
 /guides/the-overcoat/themes/,study guide section,the-overcoat,"reviewed, wording changed",2239,2260,173,194
@@ -822,18 +822,18 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-railway-children/themes/,study guide section,the-railway-children,"reviewed, wording changed",2541,2708,429,596
 /guides/the-railway-children/what-happens/,study guide section,the-railway-children,"reviewed, wording changed",1148,1144,34,30
 /guides/the-rape-of-the-lock-and-an-essay-on-criticism/,study guide,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",360,360,0,0
-/guides/the-rape-of-the-lock-and-an-essay-on-criticism/characters/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",1631,1631,0,0
-/guides/the-rape-of-the-lock-and-an-essay-on-criticism/context/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",625,625,0,0
-/guides/the-rape-of-the-lock-and-an-essay-on-criticism/form-and-language/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",1169,1169,0,0
-/guides/the-rape-of-the-lock-and-an-essay-on-criticism/quotations/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",4153,4153,0,0
-/guides/the-rape-of-the-lock-and-an-essay-on-criticism/themes/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",2772,2772,0,0
+/guides/the-rape-of-the-lock-and-an-essay-on-criticism/characters/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",1631,1637,6,12
+/guides/the-rape-of-the-lock-and-an-essay-on-criticism/context/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",625,624,11,10
+/guides/the-rape-of-the-lock-and-an-essay-on-criticism/form-and-language/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",1169,1191,52,74
+/guides/the-rape-of-the-lock-and-an-essay-on-criticism/quotations/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",4153,4153,2,2
+/guides/the-rape-of-the-lock-and-an-essay-on-criticism/themes/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, wording changed",2772,2781,20,29
 /guides/the-rape-of-the-lock-and-an-essay-on-criticism/what-happens/,study guide section,the-rape-of-the-lock-and-an-essay-on-criticism,"reviewed, no change",1621,1621,0,0
 /guides/the-rime-of-the-ancient-mariner/,study guide,the-rime-of-the-ancient-mariner,"reviewed, wording changed",251,280,47,76
 /guides/the-rime-of-the-ancient-mariner/characters/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",1145,1130,57,42
 /guides/the-rime-of-the-ancient-mariner/context/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, no change",720,720,0,0
 /guides/the-rime-of-the-ancient-mariner/form-and-language/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",829,831,43,45
-/guides/the-rime-of-the-ancient-mariner/quotations/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",3388,3619,436,667
-/guides/the-rime-of-the-ancient-mariner/themes/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",2004,2132,243,371
+/guides/the-rime-of-the-ancient-mariner/quotations/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",3388,3620,436,668
+/guides/the-rime-of-the-ancient-mariner/themes/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, wording changed",2004,2133,242,371
 /guides/the-rime-of-the-ancient-mariner/what-happens/,study guide section,the-rime-of-the-ancient-mariner,"reviewed, no change",670,670,0,0
 /guides/the-scarlet-letter/,study guide,the-scarlet-letter,"reviewed, wording changed",203,210,34,41
 /guides/the-scarlet-letter/characters/,study guide section,the-scarlet-letter,"reviewed, wording changed",737,758,71,92
@@ -902,8 +902,8 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/the-yellow-wallpaper-and-the-giant-wistaria/characters/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",573,716,140,283
 /guides/the-yellow-wallpaper-and-the-giant-wistaria/context/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",595,605,20,30
 /guides/the-yellow-wallpaper-and-the-giant-wistaria/form-and-language/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",597,652,147,202
-/guides/the-yellow-wallpaper-and-the-giant-wistaria/quotations/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",1996,2843,316,1163
-/guides/the-yellow-wallpaper-and-the-giant-wistaria/themes/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",1550,2360,393,1203
+/guides/the-yellow-wallpaper-and-the-giant-wistaria/quotations/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",1996,2842,318,1164
+/guides/the-yellow-wallpaper-and-the-giant-wistaria/themes/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",1550,2359,395,1204
 /guides/the-yellow-wallpaper-and-the-giant-wistaria/what-happens/,study guide section,the-yellow-wallpaper-and-the-giant-wistaria,"reviewed, wording changed",807,958,281,432
 /guides/three-men-in-a-boat/,study guide,three-men-in-a-boat,"reviewed, wording changed",246,241,5,0
 /guides/three-men-in-a-boat/characters/,study guide section,three-men-in-a-boat,"reviewed, wording changed",1104,1106,35,37
@@ -980,7 +980,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/white-nights/context/,study guide section,white-nights,"reviewed, no change",535,535,0,0
 /guides/white-nights/form-and-language/,study guide section,white-nights,"reviewed, wording changed",818,821,11,14
 /guides/white-nights/quotations/,study guide section,white-nights,"reviewed, wording changed",3074,3094,212,232
-/guides/white-nights/themes/,study guide section,white-nights,"reviewed, wording changed",2137,2135,168,166
+/guides/white-nights/themes/,study guide section,white-nights,"reviewed, wording changed",2137,2137,168,168
 /guides/white-nights/what-happens/,study guide section,white-nights,"reviewed, no change",787,787,0,0
 /guides/wuthering-heights/,study guide,wuthering-heights,"reviewed, wording changed",181,197,47,63
 /guides/wuthering-heights/characters/,study guide section,wuthering-heights,"reviewed, wording changed",910,1082,261,433
@@ -990,9 +990,9 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /guides/wuthering-heights/themes/,study guide section,wuthering-heights,"reviewed, wording changed",1482,1806,343,667
 /guides/wuthering-heights/what-happens/,study guide section,wuthering-heights,"reviewed, wording changed",999,1195,272,468
 /hardbacks/,other page,site:book-formats,"reviewed, no change",619,619,0,0
-/library/,index or search page,explore-and-search,"reviewed, wording changed",5885,5882,200,197
+/library/,index or search page,explore-and-search,"reviewed, wording changed",5885,5883,202,200
 /modern/,collection page,collection-modern,"reviewed, wording changed",1419,1466,116,163
-/my-library/,other page,,NOT MAPPED,125,125,0,0
+/my-library/,other page,site:my-library,"reviewed, no change",125,125,0,0
 /offline/,other page,site:account-and-system-pages,"reviewed, no change",50,50,0,0
 /passage-room/,other page,passage-room-index,"reviewed, wording changed",2639,2740,688,789
 /passage-room/aeneid-arms-and-the-man/,close reading,the-aeneid,"reviewed, wording changed",1376,1356,472,452
@@ -1038,7 +1038,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /passage-room/macbeth-unsex-me-here/,close reading,macbeth,"reviewed, wording changed",941,973,103,135
 /passage-room/man-who-was-thursday-victoria/,close reading,the-man-who-was-thursday,"reviewed, wording changed",1331,1424,458,551
 /passage-room/measure-for-measure-to-die/,close reading,measure-for-measure,"reviewed, wording changed",1441,1188,609,356
-/passage-room/merchant-of-venice-hath-not-a-jew-eyes/,close reading,the-merchant-of-venice,"reviewed, wording changed",1494,1281,537,324
+/passage-room/merchant-of-venice-hath-not-a-jew-eyes/,close reading,the-merchant-of-venice,"reviewed, wording changed",1494,1282,537,325
 /passage-room/metamorphosis-vermin/,close reading,the-metamorphosis,"reviewed, wording changed",1263,1267,478,482
 /passage-room/midsummer-nights-dream-imagination/,close reading,a-midsummer-nights-dream,"reviewed, wording changed",1349,1130,454,235
 /passage-room/moby-dick-call-me-ishmael/,close reading,moby-dick,"reviewed, wording changed",1003,1112,332,441
@@ -1099,7 +1099,7 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /play/which-book/,quiz or revision page,site:revision-interface,"reviewed, no change",44,44,0,0
 /play/who-said-it/,quiz or revision page,site:revision-interface,"reviewed, no change",44,44,0,0
 /privacy/,other page,site:account-and-system-pages,"reviewed, no change",551,551,0,0
-/renaissance-early-modern/,collection page,collection-renaissance-early-modern,"reviewed, wording changed",486,487,15,16
+/renaissance-early-modern/,collection page,collection-renaissance-early-modern,"reviewed, wording changed",486,488,16,18
 /restoration-enlightenment/,collection page,collection-restoration-enlightenment,"reviewed, wording changed",346,341,17,12
 /romantic-regency/,collection page,collection-romantic-regency,"reviewed, wording changed",666,682,56,72
 /russian/,collection page,collection-russian,"reviewed, wording changed",345,343,26,24
@@ -1110,12 +1110,12 @@ page,type,audit entry,status,words before,words now,words removed,words added
 /seasons/fourth-of-july/,seasonal collection,season-fourth-of-july,"reviewed, wording changed",908,873,210,175
 /seasons/halloween/,seasonal collection,season-halloween,"reviewed, wording changed",1311,1270,269,228
 /seasons/spring/,seasonal collection,season-spring,"reviewed, wording changed",1280,1189,308,217
-/seasons/summer/,seasonal collection,season-summer,"reviewed, wording changed",1021,997,229,205
+/seasons/summer/,seasonal collection,season-summer,"reviewed, wording changed",1021,997,230,206
 /seasons/valentines-day/,seasonal collection,season-valentines-day,"reviewed, wording changed",1451,1373,410,332
 /seasons/winter/,seasonal collection,season-winter,"reviewed, wording changed",928,890,240,202
 /shakespeare/,collection page,collection-shakespeare,"reviewed, wording changed",2930,3038,250,358
 /shakespeare/apocrypha/,collection page,collection-shakespeare-apocrypha,"reviewed, no change",560,560,0,0
-/shakespeare/expanded-scholarly-editions/,collection page,collection-shakespeare-expanded-scholarly-editions,"reviewed, no change",357,357,0,0
+/shakespeare/expanded-scholarly-editions/,collection page,collection-shakespeare-expanded-scholarly-editions,"reviewed, wording changed",357,358,2,3
 /study/,other page,study-edition-index,"reviewed, wording changed",1059,966,613,520
 /study/a-christmas-carol/,study edition,a-christmas-carol,"reviewed, wording changed",119,120,19,20
 /study/a-midsummer-nights-dream/,study edition,a-midsummer-nights-dream,"reviewed, wording changed",108,103,25,20

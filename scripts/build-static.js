@@ -1439,6 +1439,8 @@ function curlApostrophes(html) {
 // prose it is set in italics. Quotations, headings, links, labels and anything
 // already styled keep the styling they were written with.
 const PROSE_TITLES = [
+  'A Journey in Search of Christmas', 'Dead Souls', 'Eikon Basilike', 'Revolt in the Desert',
+  'The Birds’ Christmas Carol', 'The Jew of Malta', 'The King’s Cabinet Opened', 'The Return of the Native',
   'A Christmas Carol', 'A Connecticut Yankee in King Arthur’s Court', 'A Doll’s House',
   'A Midsummer Night’s Dream', 'A Room of One’s Own', 'A Study in Scarlet', 'A Yorkshire Tragedy',
   'Adventures of Huckleberry Finn', 'Alice’s Adventures in Wonderland', 'All’s Well That Ends Well',
@@ -1546,6 +1548,12 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
 // written, and the parts in braces are the titles.
 const TITLE_PHRASES = [
   '{Hamlet} survives in three early texts',
+  'as a series in {Punch}',
+  'called in {The Spectator}',
+  'praised it in {The Spectator}',
+  'Ainsworth called {Guy Fawkes}',
+  'Paget’s {The Bonfire}',
+  'complete {Pudd’nhead Wilson} novel',
   '{Macbeth} survives only in the 1623 Folio',
   'The larger Astor {Othello}',
   'In the older play of {King Leir}',

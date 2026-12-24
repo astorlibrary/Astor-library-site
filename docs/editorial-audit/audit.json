@@ -52,23 +52,34 @@
  },
  "a-victorian-bonfire-night": {
   "changes": "Page copy rewritten in plain prose; section notes that repeated the paragraphs below them removed.",
-  "issues": [],
+  "issues": [
+   "The titles of Hardy’s, Ainsworth’s and Paget’s books were in roman type."
+  ],
   "pages": [
    "books/a-victorian-bonfire-night"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Observance_of_5th_November_Act_1605",
+   "https://en.wikipedia.org/wiki/Guy_Fawkes_(novel)"
+  ],
   "status": "reviewed and corrected",
   "uncertain": []
  },
  "a-victorian-christmas": {
   "changes": "Page copy rewritten in plain prose; repeated section notes removed.",
-  "issues": [],
+  "issues": [
+   "The title of Dickens’s essay ‘A Christmas Tree’ had no quotation marks."
+  ],
   "pages": [
    "books/a-victorian-christmas"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Christmas_card"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "The figures for the first card, a thousand copies at a shilling, are the V&A’s as reported."
+  ]
  },
  "a-yorkshire-tragedy": {
   "changes": "All copy rewritten in the source data.",
@@ -159,30 +170,38 @@
  },
  "american-christmas-stories": {
   "changes": "Stiff or repeated sentences rewritten.",
-  "issues": [],
+  "issues": [
+   "Three book titles were in roman type."
+  ],
   "pages": [
    "books/american-christmas-stories"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
+   "https://en.wikipedia.org/wiki/The_Birds%27_Christmas_Carol"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "Louisiana’s law of 1837 is given in many accounts; the statute was not seen."
+  ]
  },
  "american-ghost-stories": {
   "changes": "Targeted edits to the record. Book page read and left as it was.",
   "issues": [
-   "A note claimed that 'shell of sense' occurs earlier in the story as a line of verse; it occurs once."
+   "A note claimed that 'shell of sense' occurs earlier in the story as a line of verse; it occurs once.",
+   "White's motorist was said to crash at dusk; he says 'I smashed up about sunset'."
   ],
   "pages": [
    "data/books/american-ghost-stories.json",
    "books/american-ghost-stories"
   ],
   "sources": [
-   "Dorothy Scarborough's anthology, Project Gutenberg eBook 15143"
+   "Dorothy Scarborough's anthology, Project Gutenberg eBook 15143",
+   "Project Gutenberg eBooks 22246 (Crawford), 75827 (White), 58855 (Wynne), 1876 (Peattie), 59015 (Glasgow) and 74742 (Wharton)",
+   "Emma Frances Dawson, An Itinerant House and Other Stories (1897), Internet Archive"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Plot details of the stories by Glasgow, Wharton, Crawford, White, Peattie, Dawson and Wynne were not checked against their texts."
-  ]
+  "uncertain": []
  },
  "animal-farm": {
   "changes": "Whole page rewritten. Aphorisms (“a grammatical trap”, “propaganda as character”) replaced by what happens in the story.",
@@ -253,19 +272,24 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-algernon-blackwood": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
-  "issues": [],
+  "issues": [
+   "He was said to have begun publishing ghost stories in his late thirties; that is when the first book of them appeared."
+  ],
   "pages": [
    "authors/algernon-blackwood",
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
-  "status": "reviewed, minor or no change",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Algernon_Blackwood"
+  ],
+  "status": "reviewed and corrected",
   "uncertain": [
    "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
   ]
@@ -337,7 +361,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-e-nesbit": {
@@ -351,7 +376,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-edgar-allan-poe": {
@@ -365,7 +391,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-frederick-douglass": {
@@ -393,7 +420,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-george-grossmith": {
@@ -407,7 +435,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-george-orwell": {
@@ -463,7 +492,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-henry-james": {
@@ -477,7 +507,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-herman-melville": {
@@ -505,7 +536,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-jane-austen": {
@@ -533,7 +565,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-john-milton": {
@@ -575,7 +608,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-kate-chopin": {
@@ -589,21 +623,25 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-l-m-montgomery": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
-  "issues": [],
+  "issues": [
+   "She was said to have written seven more Anne books in Ontario. There are seven more in all, but Anne of Avonlea (1909) was written before she moved."
+  ],
   "pages": [
    "authors/l-m-montgomery",
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
   "sources": [],
-  "status": "reviewed, minor or no change",
+  "status": "reviewed and corrected",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-leo-tolstoy": {
@@ -617,7 +655,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-m-r-james": {
@@ -631,7 +670,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-mark-twain": {
@@ -687,7 +727,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-oscar-wilde": {
@@ -726,7 +767,9 @@
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
+  ],
   "status": "reviewed, minor or no change",
   "uncertain": [
    "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
@@ -743,7 +786,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-stephen-crane": {
@@ -757,21 +801,25 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-t-e-lawrence": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
-  "issues": [],
+  "issues": [
+   "Feisal was spelled two ways."
+  ],
   "pages": [
    "authors/t-e-lawrence",
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
   "sources": [],
-  "status": "reviewed, minor or no change",
+  "status": "reviewed and corrected",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-thomas-hardy": {
@@ -790,16 +838,19 @@
  },
  "author-thomas-paine": {
   "changes": "Life and description read in full. Quotation marks made consistent where needed; no rewriting required.",
-  "issues": [],
+  "issues": [
+   "The reading of The American Crisis to Washington’s troops was stated as fact; it is a tradition."
+  ],
   "pages": [
    "authors/thomas-paine",
    "scripts/author-lives.json",
    "scripts/author-profiles.js"
   ],
   "sources": [],
-  "status": "reviewed, minor or no change",
+  "status": "reviewed and corrected",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-weedon-grossmith": {
@@ -813,7 +864,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-wilkie-collins": {
@@ -827,7 +879,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-william-blake": {
@@ -841,7 +894,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-william-hope-hodgson": {
@@ -855,7 +909,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "author-william-wordsworth": {
@@ -869,7 +924,8 @@
   "sources": [],
   "status": "reviewed, minor or no change",
   "uncertain": [
-   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription."
+   "Biographical dates were read for consistency across the site. They were not all checked against the ODNB, which needs a subscription.",
+   "Dates and events were read against general knowledge, and no reference work was consulted for this page."
   ]
  },
  "bartleby-the-scrivener": {
@@ -878,7 +934,10 @@
   "pages": [
    "books/bartleby-the-scrivener"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bartleby,_the_Scrivener",
+   "https://en.wikipedia.org/wiki/The_Piazza_Tales"
+  ],
   "status": "reviewed and corrected",
   "uncertain": []
  },
@@ -940,11 +999,17 @@
  },
  "charles-i-selected-writings": {
   "changes": "Page copy rewritten; repeated section notes removed.",
-  "issues": [],
+  "issues": [
+   "Titles of books and pamphlets were in roman type."
+  ],
   "pages": [
    "books/charles-i-selected-writings"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Petition_of_Right",
+   "https://en.wikipedia.org/wiki/The_King%27s_Cabinet_Opened",
+   "https://en.wikipedia.org/wiki/Eikon_Basilike"
+  ],
   "status": "reviewed and corrected",
   "uncertain": [
    "Statements about how historians explain the outbreak of war are kept general."
@@ -1230,29 +1295,33 @@
   "uncertain": []
  },
  "e-f-benson-ghost-stories": {
-  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
-  "issues": [],
+  "changes": "Record rewritten where aphoristic or abstract. Quoted phrases in the theme lists and notes, which had no quotation marks, now have them. Book page read and left as it was.",
+  "issues": [
+   "Mr Tilly was said to take his ticket out of a policeman's fingers; Benson says only 'the man who had picked it up'."
+  ],
   "pages": [
    "data/books/e-f-benson-ghost-stories.json",
    "books/e-f-benson-ghost-stories"
   ],
   "sources": [
-   "Project Gutenberg eBooks 72421 and 60339"
+   "Project Gutenberg eBooks 72421 and 60339 (about eighty names, dates, places and plot details checked against the two books)"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Stories were sampled against the texts and not checked line by line."
-  ]
+  "uncertain": []
  },
  "edgar-allan-poe-selected-tales": {
   "changes": "Stiff or repeated sentences rewritten. Details of the edition are as the original page gave them.",
-  "issues": [],
+  "issues": [
+   "The account of the ten tales described nine and left out ‘The Fall of the House of Usher’."
+  ],
   "pages": [
    "books/edgar-allan-poe-selected-tales"
   ],
   "sources": [],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "The first printings and the texts followed are stated from the edition’s own textual note, which is not in the repository."
+  ]
  },
  "edward-iii": {
   "changes": "All copy rewritten in the source data.",
@@ -1583,11 +1652,11 @@
    "books/m-r-james-collected-ghost-stories"
   ],
   "sources": [
-   "Project Gutenberg eBook 8486 (the 1904 volume)"
+   "Project Gutenberg eBooks 8486, 9629, 20387 and 66881 (the volumes of 1904, 1911, 1919 and 1925)"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The later volumes were not available in a checked text, so plot details of stories published after 1904, and the Cambridge Review dates, are from general knowledge."
+   "The four stories added in 1931 and the three published later were not found in a checked text, so details of 'Rats', 'Wailing Well' and 'A Vignette' are from general knowledge."
   ]
  },
  "michael-robartes-and-the-dancer": {
@@ -2067,9 +2136,13 @@
   "pages": [
    "books/selected-poems-of-samuel-taylor-coleridge"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Samuel_Taylor_Coleridge"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "The number of poems first printed in newspapers is the edition’s own count."
+  ]
  },
  "selected-war-poems-of-wilfred-owen": {
   "changes": "Three overlapping descriptions merged into one summary and one contents list.",
@@ -2108,10 +2181,13 @@
   "pages": [
    "books/seven-pillars-of-wisdom"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom"
+  ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The number of subscribers and the history of the lost draft are from general knowledge."
+   "The number of subscribers and the history of the lost draft are from general knowledge.",
+   "The eight copies of 1922 and the chapter restored in 1940 are from general knowledge."
   ]
  },
  "shakespeare-catalogue": {
@@ -2302,7 +2378,7 @@
    "Long links and run-together words wrap"
   ],
   "issues": [
-   "On 29 pages a long link or word ran past the edge of the screen and was cut off"
+   "On 30 pages a long link or word ran past the edge of the screen and was cut off"
   ],
   "pages": [
    "every published page at 320 and 390 pixels",
@@ -2414,13 +2490,13 @@
  },
  "site:unmarked-quotations": {
   "changes": [
-   "About 290 short quotations in notes, themes, techniques and character entries put into quotation marks after each had been found in the text"
+   "About 590 short quotations in notes, themes, techniques and character entries put into quotation marks after each had been found in the text"
   ],
   "issues": [
-   "In ten titles the “Through the book” lists quoted the author without quotation marks, so that a reader could not tell quotation from summary"
+   "In eleven titles the “Through the book” lists quoted the author without quotation marks, so that a reader could not tell quotation from summary"
   ],
   "pages": [
-   "sixteen book records and their guides"
+   "book records and guides of some seventy titles, mostly one to five phrases each"
   ],
   "sources": [
    "The public-domain text named in each record"
@@ -4198,9 +4274,13 @@
   "pages": [
    "books/to-the-lighthouse"
   ],
-  "sources": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/To_the_Lighthouse"
+  ],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "The date of the Prix Femina–Vie Heureuse and the years of the summers at Talland House are from general knowledge."
+  ]
  },
  "uncle-toms-cabin": {
   "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",
@@ -4254,7 +4334,9 @@
   ],
   "sources": [],
   "status": "reviewed and corrected",
-  "uncertain": []
+  "uncertain": [
+   "The payment of £10 to Gaskell is given from the index of the Household Words office book at Dickens Journals Online, which could not be reached."
+  ]
  },
  "war-of-the-worlds": {
   "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Book page and close reading rewritten.",

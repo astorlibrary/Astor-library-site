@@ -1,0 +1,119 @@
+# Editorial audit of the Astor Library website
+
+This is the summary of an audit of the site's reader-facing writing. Three files go with it:
+
+- `BY-TITLE.md`: for each title and each part of the site, what was wrong, what the correction rests on, and what is still uncertain.
+- `inventory.csv`: every published page, its audit entry, and how many words changed.
+- `audit.json`: the same record as `BY-TITLE.md`, as data.
+
+The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been deployed.
+
+## What was counted
+
+1,156 published pages. The comparison is with the site as it stood before the audit, and it ignores changes that affect only the style of quotation marks.
+
+| Type of page | Pages | Wording changed |
+| --- | ---: | ---: |
+| Homepage | 1 | 1 |
+| Other pages | 16 | 3 |
+| Collection pages | 12 | 11 |
+| Index and search pages | 11 | 5 |
+| Author pages | 45 | 30 |
+| Book pages | 161 | 161 |
+| Study guides (overview) | 109 | 99 |
+| Study guide sections | 654 | 613 |
+| Close readings | 90 | 90 |
+| Quiz and revision pages | 12 | 2 |
+| Seasonal collections | 9 | 9 |
+| Study edition pages | 36 | 36 |
+| **Total** | **1,156** | **1,060** |
+
+1,037 of these changed by more than ten words. The site had 1,323,179 words before and has 1,417,173 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+
+The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
+
+| In the 109 records | Number | Wording changed |
+| --- | ---: | ---: |
+| Quotations with their notes | 2,595 | 2,426 |
+| Characters | 1,048 | 823 |
+| Themes | 715 | 641 |
+| Techniques | 746 | 614 |
+| Timeline entries | 1,270 | 519 |
+| Places | 626 | 228 |
+| Critics | 174 | 47 |
+| Sections of summary | 631 | 487 |
+| **Total** | **7,805** | **5,785** |
+
+Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,130 of them were changed.
+
+## What “reviewed” means here
+
+- Every page belongs to one of 252 audit entries, and the writing behind every entry was read.
+- Quotations in the guides are checked against the public-domain texts by `scripts/verify-quotations.js`. Claims about plot, speaker, order and place were checked against the texts named in each entry.
+- Claims about publication, performance, film and biography were checked against reference sources where a source could be reached. Many were not, and those are listed as uncertain.
+- An author page whose entry names no source was read against general knowledge, and no reference work was consulted. That is the case for 25 of the 45.
+- “Reviewed” does not mean that every sentence was checked against a source. It means that every sentence was read, and that the ones which looked wrong, vague or too sure of themselves were followed up.
+- The printed books are not in the repository. Descriptions of what an edition contains were read for sense and consistency, and could not be checked against the books.
+
+## What was found
+
+490 problems are recorded in `BY-TITLE.md`. About twenty concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+
+- *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
+- *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
+- *Dracula*: a sentence spoken by the dying Quincey Morris was given to Van Helsing.
+- M. R. James: the summary of ‘The Stalls of Barchester Cathedral’ described a different plot.
+- *Titus Andronicus*: the 1955 production was credited to the Royal Shakespeare Company, which was not founded until 1961.
+- *The Rape of the Lock*: Johnson was credited with a judgement in words that are not his. The page now quotes what he wrote.
+- *Great Expectations*: Bulwer-Lytton was said to have read the first ending in manuscript. He read it in proof.
+- *The House on the Borderland*: the summary stopped at the vision of the end of the world and left out the last five chapters.
+
+Habits of style that were removed wherever they occurred: closing sentences that restate a paragraph as a maxim, contrasts set up only to be knocked down, lists of three abstractions, metaphors that explain nothing, rhetorical questions, and analysis that did not say who was speaking or what was happening.
+
+In eleven guides the lists of evidence quoted the author without quotation marks. About 590 phrases across the site are now marked, each one checked against the text.
+
+## Before and after
+
+***Macbeth*, on ‘Stars, hide your fires’**
+
+> Before: The first thing he does after the obstacle appears is ask the universe to look away. Light and dark run through the whole play as a moral lighting rig, and here Macbeth is operating it himself…
+>
+> After: Macbeth speaks aside, as Duncan goes on praising him to Banquo. Asking the stars to go dark is a way of admitting that his desires are ones he would not want seen. He goes on to wish that his eye would not watch his own hand. Lady Macbeth calls for darkness in the next scene, in ‘Come, thick night’.
+
+***A Christmas Carol*, on the workhouses**
+
+> Before: Nothing is added and nothing is explained; the whole rebuke consists of Scrooge’s own sentences handed back at the right moment…
+>
+> After: The collectors have asked how much he will give. Scrooge asks in return whether the prisons are open, and then about the workhouses, the treadmill and the Poor Law. He treats the existence of these institutions as a sufficient reason to refuse, since he already helps to pay for them.
+
+***The Great Gatsby*, on ‘Her voice is full of money’ (a factual error)**
+
+> Before: In Gatsby’s house on the hottest afternoon of the summer, while Daisy is speaking in the next room.
+>
+> After: Outside the Buchanans’ house, on the hottest afternoon of the summer, while Daisy is indoors getting ready to go to town.
+
+## For the publisher to decide
+
+1. *The Comedy of Errors*: the close reading prints ‘falling there’, as in the Folio; the Project Gutenberg text has ‘failing there’. Which does the Astor edition print?
+2. AQA set texts: the notes say that the lists were checked in July 2026. They should be confirmed for the 2027 examinations. The site has no guide to *An Inspector Calls*, and *Animal Farm* has a book page but no guide.
+3. *Anne of Green Gables*: the guide quotes a text with British spelling, while the edition keeps the American spelling of 1908.
+4. Readings that differ between editions, to be compared with the Astor text: ‘orgiastic’ or ‘orgastic’ (*The Great Gatsby*), ‘handbag’ or ‘hand-bag’ (*The Importance of Being Earnest*), ‘The Customhouse’ or ‘The Custom-House’ (*The Scarlet Letter*), and ‘a woman’s patience’ or ‘a Woman’s patience’ (*The Woman in White*).
+5. The Fourth of July collection page does not list *Common Sense and The American Crisis*, although the homepage feature for the season advertises it.
+6. `Great Expectations Intro.jpg` is only 100 by 154 pixels. A better original is needed.
+
+## Not covered
+
+- Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
+- The dates and appointments on the 45 author pages were not all checked against the *Oxford Dictionary of National Biography*.
+- 210 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
+- Picture credits were read for sense, and were not checked with each library that holds a picture.
+
+## Technical changes
+
+- Twelve covers were remade at a higher resolution from the original files in the repository, and phones and high-density screens are now given the right size. No cover was redrawn or recoloured.
+- Every published page was measured at 320 and 390 pixels wide. On 30 pages a long link or word ran past the edge of the screen and was cut off; all now wrap. No page scrolls sideways.
+- Scene labels no longer run into their text on phones, and the collection tiles fit a 320-pixel screen.
+- In some guides quotations stood out of order within an act. They now follow the order of the play.
+- Screens were checked in Chromium at phone sizes, not on physical phones.
+- No address, purchasing link, ISBN, price, account function or Astor Pro page was changed.
