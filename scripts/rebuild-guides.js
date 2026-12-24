@@ -814,7 +814,7 @@ function guidesHome(books, discovery) {
   const coverOf = book => (discovery.books.find(item => item.href === book.href) || {}).image;
   const setGroup = setTexts.length
     ? '<section class="guides-group guides-set" id="set-texts" aria-labelledby="guides-set-title" data-guides-set><div class="al-wrap"><div class="al-guides-head"><h2 id="guides-set-title">Set for GCSE</h2>' +
-      '<p class="guides-set-note">The plays and novels on AQA’s GCSE English Literature list.</p></div>' +
+      '<p class="guides-set-note">Plays and novels from AQA’s GCSE English Literature list.</p></div>' +
       '<ul class="guides-list guides-set-list">' + setTexts.map(book =>
         '<li><a href="' + guideHref(book.slug) + '">' +
         (coverOf(book) ? '<img class="guides-set-cover" src="' + escapeHtml(coverOf(book)) + '" alt="" width="360" height="540" loading="lazy" decoding="async">' : '') +

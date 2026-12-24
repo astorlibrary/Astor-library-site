@@ -771,7 +771,7 @@ const editionUpdateBooks = [
     label: 'Expanded Scholarly Edition',
     range: 'expanded',
     counterpart: '/books/a-midsummer-nights-dream/',
-    deck: 'The larger of Astor’s two editions of the Dream. The commentary runs on the same page as the play, and the introduction covers the 1600 Quarto and the 1623 Folio, Elizabethan fairy lore, marriage law, the mechanicals, and the play on stage and screen.',
+    deck: 'The larger of Astor’s two editions of the play. The commentary runs on the same page as the play, and the introduction covers the 1600 Quarto and the 1623 Folio, Elizabethan fairy lore, marriage law, the mechanicals, and the play on stage and screen.',
     editionIncludes: ['Complete modern-spelling text of the play', 'Scene summaries and line-numbered text', 'Same-page explanatory notes and commentary', 'Critical essays, key passages and performance history'],
     facts: [
       { label: '1600 first quarto', text: 'The edition principally follows the authoritative first quarto and records second-quarto evidence.' },

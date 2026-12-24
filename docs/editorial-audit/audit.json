@@ -982,6 +982,18 @@
   "status": "reviewed and corrected",
   "uncertain": []
  },
+ "collection-classic-literature": {
+  "changes": [
+   "Collection descriptions and the paragraph on the editions rewritten to say which texts are complete and which are selections"
+  ],
+  "issues": [],
+  "pages": [
+   "classic-literature"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "collection-modern": {
   "changes": "Page description rewritten.",
   "issues": [],
@@ -2228,6 +2240,22 @@
   "status": "reviewed and corrected",
   "uncertain": []
  },
+ "site:gcse-list": {
+  "changes": [
+   "The line above the GCSE guides no longer implies that every set text is covered"
+  ],
+  "issues": [
+   "The page said “The plays and novels on AQA’s GCSE English Literature list”, but the site has guides to only some of them (there is none to An Inspector Calls or Animal Farm)"
+  ],
+  "pages": [
+   "guides"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The set-text lists were noted as checked in July 2026 for the 2026 series and should be confirmed with AQA for 2027."
+  ]
+ },
  "site:italic-titles": {
   "changes": [
    "Titles of books, plays and long poems named in running prose are italic"
@@ -2254,6 +2282,16 @@
   ],
   "sources": [],
   "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:my-library": {
+  "changes": [],
+  "issues": [],
+  "pages": [
+   "my-library"
+  ],
+  "sources": [],
+  "status": "reviewed, no change needed",
   "uncertain": []
  },
  "site:phone-layout": {
@@ -2371,6 +2409,22 @@
    "richard-ii"
   ],
   "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:unmarked-quotations": {
+  "changes": [
+   "About 290 short quotations in notes, themes, techniques and character entries put into quotation marks after each had been found in the text"
+  ],
+  "issues": [
+   "In ten titles the “Through the book” lists quoted the author without quotation marks, so that a reader could not tell quotation from summary"
+  ],
+  "pages": [
+   "sixteen book records and their guides"
+  ],
+  "sources": [
+   "The public-domain text named in each record"
+  ],
   "status": "reviewed and corrected",
   "uncertain": []
  },
@@ -3014,18 +3068,29 @@
   "uncertain": []
  },
  "the-rape-of-the-lock-and-an-essay-on-criticism": {
-  "changes": "Record and page read against the text. No correction needed to the record.",
-  "issues": [],
+  "changes": [
+   "Record and page read twice against the text.",
+   "Lines quoted in the notes, themes and techniques are now in quotation marks; the short title “the Rape” replaced by the full title or “the poem”.",
+   "Paragraph on the poems’ reception rewritten from Johnson’s Life of Pope and Parrott’s notes."
+  ],
+  "issues": [
+   "Johnson was said to have called The Rape of the Lock the finest example of comic poetry in English; he wrote that it was “universally allowed to be the most attractive of all ludicrous compositions”, and called it “the most delightful” of Pope’s compositions.",
+   "Parrott was said to think the Essay worth taking seriously only as history; he also says that it has “a real value” for modern readers.",
+   "“The Rape has never lost its readers” was unsupported and is removed."
+  ],
   "pages": [
    "data/books/the-rape-of-the-lock-and-an-essay-on-criticism.json",
    "books/the-rape-of-the-lock-and-an-essay-on-criticism",
    "study/the-rape-of-the-lock-and-an-essay-on-criticism"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/9800"
+   "https://www.gutenberg.org/ebooks/9800",
+   "https://www.gutenberg.org/ebooks/5101"
   ],
-  "status": "reviewed, no correction needed",
-  "uncertain": []
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The identifications of Sir Plume with Sir George Brown and of Thalestris with Mrs Morley follow Parrott’s notes and Johnson."
+  ]
  },
  "the-rime-of-the-ancient-mariner": {
   "changes": "Record rewritten throughout: summary, stages and scenes, characters, themes, techniques and quotation notes. Page copy, the hand-written study page and the close reading rewritten.",

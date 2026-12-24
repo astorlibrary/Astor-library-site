@@ -1545,6 +1545,9 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
 // italics only where the sentence means the work. Each phrase is matched as
 // written, and the parts in braces are the titles.
 const TITLE_PHRASES = [
+  '{Hamlet} survives in three early texts',
+  '{Macbeth} survives only in the 1623 Folio',
+  'The larger Astor {Othello}',
   'In the older play of {King Leir}',
   'after praising his {Hamlet} in 1876',
   'spoiled part of {Jane Eyre} by',
