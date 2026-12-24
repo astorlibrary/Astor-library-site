@@ -17,7 +17,7 @@ export const QUIZZES = [
   { id: 'who-said-it', name: 'Who said it?', note: 'Read a line and name who says it.', group: 'words' },
   { id: 'fill-the-line', name: 'Fill the line', note: 'Put the missing words back.', group: 'words' },
   { id: 'theme-match', name: 'Theme match', note: 'Match a line to the theme it belongs to.', group: 'ideas' },
-  { id: 'technique-spotter', name: 'Technique spotter', note: 'Name the technique a line is using.', group: 'ideas' },
+  { id: 'technique-spotter', name: 'Technique spotter', note: 'Name the technique in a line.', group: 'ideas' },
   { id: 'character-identification', name: 'Who is this?', note: 'Name a character from a description.', group: 'people' },
   { id: 'order-the-plot', name: 'Order the plot', note: 'Put the story back in order.', group: 'people' }
 ];

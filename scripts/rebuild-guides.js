@@ -243,7 +243,7 @@ function themeRow(book) {
     themes.map(theme => '<a href="?theme=' + escapeHtml(theme.id) + '" data-theme="' + escapeHtml(theme.id) + '">' + escapeHtml(theme.name) + '</a>').join('') + '</p>';
 }
 
-const namesScenes = book => book.structure.some(stage => (stage.scenes || []).some(scene => !/^[\d.–-]+$/.test(scene.ref)));
+const namesScenes = book => book.structure.some(stage => (stage.scenes || []).some(scene => !/^[\d.–-]{1,6}$/.test(scene.ref)));
 
 function whatHappens(book) {
   const anchors = sceneAnchors(book);
@@ -251,7 +251,7 @@ function whatHappens(book) {
   const byScene = linesByScene(book);
   const stages = book.structure.map(stage => {
     const scenes = (stage.scenes || []).length
-      // Scenes known by name rather than number need a wider label column.
+      // Names, and long line ranges, need a wider label column than "1.1".
       ? '<dl class="guide-scenes' + (namesScenes(book) ? ' is-named' : '') + '">' + stage.scenes.map(scene =>
         '<div id="' + escapeHtml(sceneId(stage, scene)) + '"><dt>' + escapeHtml(scene.ref) + '</dt><dd>' + escapeHtml(scene.summary) + sceneLines(book, byScene.get(scene)) + '</dd></div>').join('') + '</dl>'
       : '';

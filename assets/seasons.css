@@ -206,7 +206,7 @@
 .credits-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 48px; }
 .credits-list li { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 20px; align-items: start; }
 .credits-list img { display: block; width: 132px; height: auto; }
-.credits-list p { margin: 0 0 6px; font-size: 16px; line-height: 1.5; }
+.credits-list p { margin: 0 0 6px; font-size: 16px; line-height: 1.5; overflow-wrap: anywhere; }
 .credits-title { font-size: 19px !important; }
 .credits-title cite { font-style: italic; }
 .credits-licence, .credits-note { color: var(--h-ink-muted); font-size: 15px !important; }

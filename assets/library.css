@@ -2009,7 +2009,7 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
 }
 
 /* One group of cards after another keeps the space between two cards. */
-.al-history > :is(.timeline, .catalogue-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) + :is(.timeline, .catalogue-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) {
+.al-history > :is(.timeline, .catalogue-essays, .book-context-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) + :is(.timeline, .catalogue-essays, .book-chronology, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) {
   margin-top: 20px;
 }
 
@@ -7860,5 +7860,17 @@ main.al-hub-author .author-sources .source-list {
     display: inline-flex;
     align-items: center;
     font-size: 17px;
+  }
+}
+
+/* A long link or a run-together word ("coldtonguecoldham…") goes on to the
+   next line instead of past the edge of the screen. */
+@media (max-width: 700px) {
+  .al-guide .guide-more a {
+    white-space: normal;
+  }
+
+  .al-guide .guide-body {
+    overflow-wrap: break-word;
   }
 }

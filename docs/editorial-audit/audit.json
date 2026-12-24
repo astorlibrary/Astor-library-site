@@ -950,6 +950,18 @@
    "Statements about how historians explain the outbreak of war are kept general."
   ]
  },
+ "close-reading:cricket-on-the-hearth-the-kettle-began-it": {
+  "changes": [],
+  "issues": [],
+  "pages": [
+   "passage-room/cricket-on-the-hearth-the-kettle-began-it"
+  ],
+  "sources": [],
+  "status": "reviewed, no change needed",
+  "uncertain": [
+   "Albert Smith's version at the Lyceum (December 1845) is confirmed by the source listed under cricket-on-the-hearth; the statement about Dickens's agreement is from general reference knowledge."
+  ]
+ },
  "collection-american": {
   "changes": "The Call of the Wild and Moby-Dick cards and page description rewritten.",
   "issues": [],
@@ -2141,6 +2153,192 @@
    "The wording of Tilney's note is paraphrased, not quoted."
   ]
  },
+ "site:about": {
+  "changes": [
+   "The first sentence no longer says that every edition prints the complete text; volumes of selected poems, stories and documents are excepted"
+  ],
+  "issues": [
+   "The page said that every Astor edition prints the complete text, which is not true of the selections"
+  ],
+  "pages": [
+   "about"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "The biographical account of the editor is the publisher's own and is left as written."
+  ]
+ },
+ "site:account-and-system-pages": {
+  "changes": [],
+  "issues": [],
+  "pages": [
+   "account",
+   "account/recover",
+   "gone",
+   "offline",
+   "privacy",
+   "404"
+  ],
+  "sources": [],
+  "status": "reviewed, no change needed",
+  "uncertain": [
+   "Account wording and functions were read but left alone, as instructed."
+  ]
+ },
+ "site:book-formats": {
+  "changes": [],
+  "issues": [],
+  "pages": [
+   "book-formats notes on edition pages",
+   "hardbacks"
+  ],
+  "sources": [],
+  "status": "reviewed, no change needed",
+  "uncertain": []
+ },
+ "site:covers": {
+  "changes": [
+   "Twelve covers remade from the original files at higher resolution; image labels corrected so that phones and high-density screens choose the right file"
+  ],
+  "issues": [
+   "Twelve covers had been saved at about 480 x 720 pixels and looked soft on high-density screens"
+  ],
+  "pages": [
+   "all pages with covers"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Two small archival pictures (the Woman in White frontispiece and the c. 1925 portrait of Montgomery) are soft on high-density screens because the originals are small.",
+   "The file “Great Expectations Intro.jpg” is only 100 x 154 pixels; a better original is needed before it is used larger."
+  ]
+ },
+ "site:daily-questions": {
+  "changes": [
+   "Quotation marks put into house style",
+   "Questions that repeated errors corrected on the book pages now agree with them"
+  ],
+  "issues": [],
+  "pages": [
+   "today",
+   "assets/today-questions.json"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:italic-titles": {
+  "changes": [
+   "Titles of books, plays and long poems named in running prose are italic"
+  ],
+  "issues": [
+   "Some titles were italic on one page and roman on another"
+  ],
+  "pages": [
+   "all pages"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:line-order-in-guides": {
+  "changes": [
+   "Key quotations now run in act, scene and line order"
+  ],
+  "issues": [
+   "Some quotations stood out of order within an act"
+  ],
+  "pages": [
+   "guides/*/quotations"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:phone-layout": {
+  "changes": [
+   "Scene labels no longer collide with their text",
+   "Spacing between groups of cards",
+   "Collection tiles on 320-pixel screens",
+   "Long links and run-together words wrap"
+  ],
+  "issues": [
+   "On 29 pages a long link or word ran past the edge of the screen and was cut off"
+  ],
+  "pages": [
+   "every published page at 320 and 390 pixels",
+   "115 pages at 320, 375, 390 and 430 pixels"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": [
+   "Screens were checked in Chromium at phone sizes, not on physical phones."
+  ]
+ },
+ "site:picture-credits": {
+  "changes": [
+   "Long file names no longer run past the edge of a phone screen"
+  ],
+  "issues": [],
+  "pages": [
+   "picture-credits"
+  ],
+  "sources": [],
+  "status": "reviewed, minor or no change",
+  "uncertain": [
+   "Artists, dates and licences were read for sense; they were not checked against each holding library."
+  ]
+ },
+ "site:quotation-marks": {
+  "changes": [
+   "Short quotations by the editor use single quotation marks, with double marks inside"
+  ],
+  "issues": [
+   "Double and single quotation marks were mixed between page types"
+  ],
+  "pages": [
+   "all generated guides, quizzes, search and author pages"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:revision-interface": {
+  "changes": [
+   "Short quotations in single quotation marks, with double inside",
+   "Two activity descriptions reworded (technique spotter, theme match)",
+   "Noscript messages in house style"
+  ],
+  "issues": [],
+  "pages": [
+   "play and its eleven activities",
+   "revise"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:rewritten-introductions": {
+  "changes": [
+   "Three introductions that repeated the first paragraph of “What happens” now give publication and source information instead"
+  ],
+  "issues": [
+   "Introduction and “What happens” told the same story twice"
+  ],
+  "pages": [
+   "books/king-lear",
+   "books/much-ado-about-nothing",
+   "books/the-merchant-of-venice"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/King_Leir",
+   "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing",
+   "https://shakespearedocumented.folger.edu/resource/document/merchant-venice-first-edition"
+  ],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "site:shared-headings": {
   "changes": "Seven tagline-style section headings replaced with plain ones, in the pages and in the scripts that generate them.",
   "issues": [],
@@ -2153,6 +2351,53 @@
   ],
   "sources": [],
   "status": "corrected",
+  "uncertain": []
+ },
+ "site:spacing-and-slips": {
+  "changes": [
+   "Missing spaces, a doubled word and stray spaces before commas corrected"
+  ],
+  "issues": [],
+  "pages": [
+   "authors/bram-stoker",
+   "authors/robert-louis-stevenson",
+   "authors/thomas-hardy",
+   "authors/nathaniel-hawthorne",
+   "authors/oscar-wilde",
+   "authors/charles-dickens",
+   "authors/mark-twain",
+   "robinson-crusoe",
+   "anne-of-green-gables",
+   "richard-ii"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "site:unpublished-source-text": {
+  "changes": [],
+  "issues": [],
+  "pages": [
+   "study/*/index.html source essays",
+   "scripts/subject-data.js"
+  ],
+  "sources": [],
+  "status": "not published, not edited",
+  "uncertain": [
+   "This text is in the repository but no published page shows it. It was not edited. It should be audited before it is ever published."
+  ]
+ },
+ "site:vocabulary-and-literary-terms": {
+  "changes": [
+   "Definitions rewritten in plainer words where they were abstract"
+  ],
+  "issues": [],
+  "pages": [
+   "explore/techniques",
+   "data/vocabulary.json"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
   "uncertain": []
  },
  "sleepy-hollow-and-other-stories": {
@@ -2205,6 +2450,30 @@
   "pages": [
    "study",
    "scripts/study-editions.json"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "study-edition:taming-of-the-shrew": {
+  "changes": [
+   "See title:taming-of-the-shrew"
+  ],
+  "issues": [],
+  "pages": [
+   "study/the-taming-of-the-shrew"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
+ "study-edition:the-rime-of-the-ancient-mariner": {
+  "changes": [
+   "See the-rime-of-the-ancient-mariner"
+  ],
+  "issues": [],
+  "pages": [
+   "study/rime-of-the-ancient-mariner"
   ],
   "sources": [],
   "status": "reviewed and corrected",

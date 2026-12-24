@@ -100,7 +100,7 @@ const GAMES = [
     slug: 'theme-match',
     name: 'Theme match',
     scope: 'book',
-    blurb: 'Decide which theme a quotation is carrying.',
+    blurb: 'Decide which theme a quotation belongs to.',
     deck: 'Read a quotation and pick the theme it belongs to.',
     why: 'Essays more often lose marks for attaching the wrong evidence to a theme than for missing the theme. This is the drill for that specific habit.'
   },
@@ -108,7 +108,7 @@ const GAMES = [
     slug: 'technique-spotter',
     name: 'Technique spotter',
     scope: 'book',
-    blurb: 'Name the technique a line is using.',
+    blurb: 'Name the technique in a line.',
     deck: 'Name the technique at work in the line.',
     why: 'Naming a device earns nothing on its own. Every answer here pairs the term with the job it is doing in that line, so the habit you build is the useful one.'
   },
