@@ -540,9 +540,7 @@
             "community",
             "business"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "fred",
             "scrooge"
@@ -565,7 +563,7 @@
             "poverty"
           ],
           "techniques": [
-            "direct-address"
+            "structural-repetition"
           ],
           "characters": [
             "scrooge"
@@ -610,7 +608,6 @@
             "change"
           ],
           "techniques": [
-            "direct-address",
             "gothic"
           ],
           "characters": [
@@ -660,9 +657,7 @@
             "business",
             "poverty"
           ],
-          "techniques": [
-            "structural-repetition"
-          ],
+          "techniques": [],
           "characters": [
             "marley",
             "scrooge"
@@ -686,7 +681,7 @@
             "isolation"
           ],
           "techniques": [
-            "allegory"
+            "gothic"
           ],
           "characters": [
             "marley"
@@ -709,9 +704,7 @@
             "memory",
             "isolation"
           ],
-          "techniques": [
-            "structural-repetition"
-          ],
+          "techniques": [],
           "characters": [
             "ghost-past",
             "scrooge"
@@ -734,9 +727,7 @@
             "business",
             "change"
           ],
-          "techniques": [
-            "structural-repetition"
-          ],
+          "techniques": [],
           "characters": [
             "fezziwig",
             "scrooge"
@@ -759,9 +750,7 @@
             "memory",
             "business"
           ],
-          "techniques": [
-            "allegory"
-          ],
+          "techniques": [],
           "characters": [
             "belle",
             "scrooge"
@@ -784,9 +773,7 @@
             "community",
             "change"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "ghost-present",
             "scrooge"
@@ -808,9 +795,7 @@
             "poverty",
             "community"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "tiny-tim",
             "bob-cratchit"
@@ -1758,7 +1743,7 @@
             "class"
           ],
           "techniques": [
-            "catalogue",
+            "anachronism",
             "deadpan"
           ],
           "characters": [
@@ -1782,7 +1767,8 @@
             "technology"
           ],
           "techniques": [
-            "deadpan"
+            "deadpan",
+            "anachronism"
           ],
           "characters": [
             "hank"
@@ -1804,9 +1790,7 @@
           "themes": [
             "authority"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "hank"
           ],
@@ -1852,9 +1836,7 @@
             "knowledge",
             "class"
           ],
-          "techniques": [
-            "deadpan"
-          ],
+          "techniques": [],
           "characters": [
             "hank"
           ],
@@ -1876,8 +1858,8 @@
             "class"
           ],
           "techniques": [
-            "catalogue",
-            "irony"
+            "irony",
+            "anachronism"
           ],
           "characters": [
             "hank"
@@ -1900,9 +1882,7 @@
             "freedom",
             "class"
           ],
-          "techniques": [
-            "deadpan"
-          ],
+          "techniques": [],
           "characters": [
             "hank",
             "arthur"
@@ -1951,7 +1931,6 @@
             "performance"
           ],
           "techniques": [
-            "set-piece",
             "irony"
           ],
           "characters": [
@@ -1975,9 +1954,7 @@
           "themes": [
             "knowledge"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "hank",
             "clarence"
@@ -2624,9 +2601,7 @@
             "inheritance",
             "reputation"
           ],
-          "techniques": [
-            "analytic-structure"
-          ],
+          "techniques": [],
           "characters": [
             "torvald-helmer",
             "nora"
@@ -4078,8 +4053,8 @@
             "transformation"
           ],
           "techniques": [
-            "bathos",
-            "verse-registers"
+            "verse-registers",
+            "bathos"
           ],
           "characters": [
             "bottom",
@@ -4127,9 +4102,7 @@
           "themes": [
             "love"
           ],
-          "techniques": [
-            "catalogue"
-          ],
+          "techniques": [],
           "characters": [
             "helena",
             "hermia"
@@ -5223,9 +5196,7 @@
           "themes": [
             "respectability"
           ],
-          "techniques": [
-            "episodic"
-          ],
+          "techniques": [],
           "characters": [
             "sherburn"
           ],
@@ -5248,7 +5219,8 @@
             "books"
           ],
           "techniques": [
-            "deadpan"
+            "deadpan",
+            "dialect"
           ],
           "characters": [
             "huck",
@@ -5298,9 +5270,7 @@
             "conscience",
             "fraud"
           ],
-          "techniques": [
-            "episodic"
-          ],
+          "techniques": [],
           "characters": [
             "mary-jane",
             "huck"
@@ -5398,7 +5368,8 @@
             "conscience"
           ],
           "techniques": [
-            "dramatic-irony"
+            "dramatic-irony",
+            "vernacular-narration"
           ],
           "characters": [
             "huck"
@@ -6211,7 +6182,7 @@
             "evidence"
           ],
           "techniques": [
-            "deduction"
+            "idiolect"
           ],
           "characters": [
             "sherlock-holmes"
@@ -6283,9 +6254,7 @@
             "marriage",
             "class"
           ],
-          "techniques": [
-            "disguise"
-          ],
+          "techniques": [],
           "characters": [
             "sherlock-holmes",
             "mary-sutherland"
@@ -6309,7 +6278,8 @@
             "justice"
           ],
           "techniques": [
-            "red-herring"
+            "red-herring",
+            "idiolect"
           ],
           "characters": [
             "sherlock-holmes",
@@ -6333,8 +6303,7 @@
             "evidence"
           ],
           "techniques": [
-            "deduction",
-            "retrospective-narration"
+            "deduction"
           ],
           "characters": [
             "sherlock-holmes",
@@ -6578,9 +6547,7 @@
             "justice",
             "class"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "sherlock-holmes"
           ],
@@ -7226,9 +7193,7 @@
             "dream",
             "school-and-memory"
           ],
-          "techniques": [
-            "free-indirect-thought"
-          ],
+          "techniques": [],
           "characters": [
             "alice"
           ],
@@ -7274,9 +7239,7 @@
             "identity",
             "language"
           ],
-          "techniques": [
-            "literalism"
-          ],
+          "techniques": [],
           "characters": [
             "alice"
           ],
@@ -7298,9 +7261,7 @@
             "identity",
             "school-and-memory"
           ],
-          "techniques": [
-            "free-indirect-thought"
-          ],
+          "techniques": [],
           "characters": [
             "alice"
           ],
@@ -7321,9 +7282,7 @@
             "language",
             "authority"
           ],
-          "techniques": [
-            "parody"
-          ],
+          "techniques": [],
           "characters": [
             "alice"
           ],
@@ -7367,9 +7326,7 @@
           "themes": [
             "identity"
           ],
-          "techniques": [
-            "nonsense-logic"
-          ],
+          "techniques": [],
           "characters": [
             "caterpillar",
             "alice"
@@ -7467,6 +7424,7 @@
             "identity"
           ],
           "techniques": [
+            "nonsense-logic",
             "literalism"
           ],
           "characters": [
@@ -7639,9 +7597,7 @@
             "identity",
             "dream"
           ],
-          "techniques": [
-            "free-indirect-thought"
-          ],
+          "techniques": [],
           "characters": [
             "alice",
             "mock-turtle"
@@ -7714,7 +7670,8 @@
             "dream"
           ],
           "techniques": [
-            "literalism"
+            "literalism",
+            "dream-frame"
           ],
           "characters": [
             "alice",
@@ -9489,9 +9446,7 @@
             "guilt",
             "home"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "glynn-sisters",
             "henry"
@@ -9562,8 +9517,7 @@
             "evidence"
           ],
           "techniques": [
-            "symbolic-objects",
-            "ellipsis"
+            "symbolic-objects"
           ],
           "characters": [
             "henry",
@@ -9588,7 +9542,8 @@
             "narration"
           ],
           "techniques": [
-            "deadpan"
+            "deadpan",
+            "gothic"
           ],
           "characters": [],
           "source": "Scarborough 1921 text, The Middle Toe of the Right Foot",
@@ -9631,8 +9586,7 @@
             "home"
           ],
           "techniques": [
-            "deadpan",
-            "symbolic-objects"
+            "deadpan"
           ],
           "characters": [],
           "source": "Scarborough 1921 text, The Middle Toe of the Right Foot",
@@ -10340,6 +10294,7 @@
             "belonging"
           ],
           "techniques": [
+            "idiolect",
             "irony"
           ],
           "characters": [
@@ -10542,7 +10497,6 @@
             "class"
           ],
           "techniques": [
-            "set-piece",
             "idiolect"
           ],
           "characters": [
@@ -10619,7 +10573,7 @@
             "belonging"
           ],
           "techniques": [
-            "set-piece"
+            "idiolect"
           ],
           "characters": [
             "anne",
@@ -10643,8 +10597,8 @@
             "imagination"
           ],
           "techniques": [
-            "allusion",
-            "set-piece"
+            "set-piece",
+            "idiolect"
           ],
           "characters": [
             "anne",
@@ -10770,8 +10724,7 @@
             "duty"
           ],
           "techniques": [
-            "idiolect",
-            "free-indirect-style"
+            "idiolect"
           ],
           "characters": [
             "marilla",
@@ -11562,7 +11515,8 @@
             "measure"
           ],
           "techniques": [
-            "chorus-figure"
+            "chorus-figure",
+            "run-on-verse"
           ],
           "characters": [
             "antony"
@@ -11609,7 +11563,8 @@
             "rome-and-egypt"
           ],
           "techniques": [
-            "hyperbole"
+            "hyperbole",
+            "run-on-verse"
           ],
           "characters": [
             "antony",
@@ -11703,7 +11658,8 @@
           ],
           "techniques": [
             "hyperbole",
-            "chorus-figure"
+            "chorus-figure",
+            "run-on-verse"
           ],
           "characters": [
             "enobarbus",
@@ -11728,7 +11684,8 @@
             "measure"
           ],
           "techniques": [
-            "hyperbole"
+            "hyperbole",
+            "run-on-verse"
           ],
           "characters": [
             "enobarbus",
@@ -11753,7 +11710,8 @@
           ],
           "techniques": [
             "hyperbole",
-            "chorus-figure"
+            "chorus-figure",
+            "run-on-verse"
           ],
           "characters": [
             "enobarbus",
@@ -11824,7 +11782,8 @@
             "dissolution"
           ],
           "techniques": [
-            "elemental-imagery"
+            "elemental-imagery",
+            "run-on-verse"
           ],
           "characters": [
             "antony"
@@ -11872,7 +11831,7 @@
             "report"
           ],
           "techniques": [
-            "chorus-figure"
+            "run-on-verse"
           ],
           "characters": [
             "enobarbus",
@@ -11896,9 +11855,7 @@
             "dissolution",
             "performance"
           ],
-          "techniques": [
-            "run-on-verse"
-          ],
+          "techniques": [],
           "characters": [
             "antony",
             "cleopatra"
@@ -11922,7 +11879,8 @@
             "dissolution"
           ],
           "techniques": [
-            "hyperbole"
+            "hyperbole",
+            "run-on-verse"
           ],
           "characters": [
             "cleopatra",
@@ -11947,7 +11905,8 @@
             "measure"
           ],
           "techniques": [
-            "hyperbole"
+            "hyperbole",
+            "run-on-verse"
           ],
           "characters": [
             "cleopatra",
@@ -11995,7 +11954,7 @@
             "rome-and-egypt"
           ],
           "techniques": [
-            "chorus-figure"
+            "run-on-verse"
           ],
           "characters": [
             "cleopatra",
@@ -12042,7 +12001,8 @@
             "measure"
           ],
           "techniques": [
-            "elemental-imagery"
+            "elemental-imagery",
+            "run-on-verse"
           ],
           "characters": [
             "cleopatra"
@@ -12848,7 +12808,8 @@
             "exile"
           ],
           "techniques": [
-            "set-piece"
+            "set-piece",
+            "pastoral-convention"
           ],
           "characters": [
             "duke-senior"
@@ -12872,6 +12833,7 @@
             "exile"
           ],
           "techniques": [
+            "pastoral-convention",
             "set-piece"
           ],
           "characters": [
@@ -13096,7 +13058,8 @@
             "love-conventions"
           ],
           "techniques": [
-            "prose"
+            "prose",
+            "disguise-irony"
           ],
           "characters": [
             "rosalind",
@@ -13169,7 +13132,8 @@
             "love-conventions"
           ],
           "techniques": [
-            "prose"
+            "prose",
+            "disguise-irony"
           ],
           "characters": [
             "rosalind",
@@ -13220,8 +13184,7 @@
             "love-conventions"
           ],
           "techniques": [
-            "disguise-irony",
-            "song"
+            "disguise-irony"
           ],
           "characters": [
             "rosalind",
@@ -13320,7 +13283,8 @@
           ],
           "techniques": [
             "metatheatre",
-            "disguise-irony"
+            "disguise-irony",
+            "prose"
           ],
           "characters": [
             "rosalind"
@@ -14031,6 +13995,7 @@
             "survival"
           ],
           "techniques": [
+            "elevated-diction",
             "landscape"
           ],
           "characters": [
@@ -14106,9 +14071,7 @@
             "ownership",
             "work"
           ],
-          "techniques": [
-            "dialect"
-          ],
+          "techniques": [],
           "characters": [
             "mercedes",
             "hal-and-charles"
@@ -14180,9 +14143,7 @@
             "loyalty",
             "work"
           ],
-          "techniques": [
-            "animal-focalisation"
-          ],
+          "techniques": [],
           "characters": [
             "john-thornton",
             "buck"
@@ -14205,9 +14166,7 @@
             "work",
             "ownership"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "john-thornton",
             "buck"
@@ -14303,9 +14262,7 @@
             "loyalty",
             "ownership"
           ],
-          "techniques": [
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [
             "buck",
             "john-thornton"
@@ -14327,9 +14284,7 @@
           "themes": [
             "wild"
           ],
-          "techniques": [
-            "animal-focalisation"
-          ],
+          "techniques": [],
           "characters": [
             "buck"
           ],
@@ -14351,8 +14306,8 @@
             "wild"
           ],
           "techniques": [
-            "refrain",
-            "elevated-diction"
+            "elevated-diction",
+            "refrain"
           ],
           "characters": [
             "buck"
@@ -15193,10 +15148,7 @@
             "inheritance",
             "evidence"
           ],
-          "techniques": [
-            "doubling",
-            "prophecy"
-          ],
+          "techniques": [],
           "characters": [
             "carmilla"
           ],
@@ -15342,9 +15294,7 @@
           "themes": [
             "superstition"
           ],
-          "techniques": [
-            "doubling"
-          ],
+          "techniques": [],
           "characters": [
             "carmilla",
             "father"
@@ -15490,9 +15440,7 @@
           "themes": [
             "vampirism"
           ],
-          "techniques": [
-            "doubling"
-          ],
+          "techniques": [],
           "characters": [
             "father",
             "laura",
@@ -16363,7 +16311,7 @@
             "fear"
           ],
           "techniques": [
-            "refrain"
+            "gothic"
           ],
           "characters": [
             "carnacki"
@@ -16386,7 +16334,7 @@
             "evidence"
           ],
           "techniques": [
-            "symbolic-objects"
+            "gothic"
           ],
           "characters": [
             "carnacki"
@@ -16409,9 +16357,7 @@
             "faith",
             "knowledge"
           ],
-          "techniques": [
-            "frame-narrative"
-          ],
+          "techniques": [],
           "characters": [
             "carnacki",
             "arkright"
@@ -16459,7 +16405,7 @@
             "knowledge"
           ],
           "techniques": [
-            "frame-narrative"
+            "dialect"
           ],
           "characters": [
             "arkright",
@@ -17318,9 +17264,7 @@
           "themes": [
             "marriage"
           ],
-          "techniques": [
-            "stichomythia"
-          ],
+          "techniques": [],
           "characters": [
             "adriana",
             "luciana"
@@ -17515,7 +17459,8 @@
             "class"
           ],
           "techniques": [
-            "catalogue"
+            "catalogue",
+            "wordplay"
           ],
           "characters": [
             "dromio-syracuse",
@@ -17587,6 +17532,7 @@
             "service"
           ],
           "techniques": [
+            "wordplay",
             "catalogue"
           ],
           "characters": [
@@ -17611,9 +17557,7 @@
             "marriage",
             "madness"
           ],
-          "techniques": [
-            "stichomythia"
-          ],
+          "techniques": [],
           "characters": [
             "emilia",
             "adriana",
@@ -19100,7 +19044,7 @@
           ],
           "techniques": [
             "epigram",
-            "invective"
+            "analogy"
           ],
           "characters": [
             "william-howe"
@@ -19333,7 +19277,6 @@
             "independence"
           ],
           "techniques": [
-            "antithesis",
             "epigram"
           ],
           "characters": [
@@ -20432,6 +20375,7 @@
             "body"
           ],
           "techniques": [
+            "body-imagery",
             "animal-imagery"
           ],
           "characters": [
@@ -21599,9 +21543,7 @@
             "marriage",
             "secrecy"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "dot",
             "john"
@@ -21747,9 +21689,7 @@
           "themes": [
             "secrecy"
           ],
-          "techniques": [
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [
             "caleb",
             "bertha",
@@ -22905,9 +22845,7 @@
             "evidence",
             "jealousy"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "iachimo",
             "posthumus",
@@ -22931,9 +22869,7 @@
             "evidence",
             "disguise"
           ],
-          "techniques": [
-            "stage-property"
-          ],
+          "techniques": [],
           "characters": [
             "iachimo",
             "imogen"
@@ -22957,7 +22893,6 @@
             "jealousy"
           ],
           "techniques": [
-            "stage-property",
             "inventory"
           ],
           "characters": [
@@ -23086,9 +23021,7 @@
             "empire",
             "inheritance"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "cloten",
             "cymbeline",
@@ -23112,9 +23045,7 @@
             "inheritance",
             "disguise"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "belarius",
             "guiderius",
@@ -23138,9 +23069,7 @@
             "evidence",
             "service"
           ],
-          "techniques": [
-            "stage-property"
-          ],
+          "techniques": [],
           "characters": [
             "pisanio",
             "imogen",
@@ -23165,9 +23094,7 @@
             "disguise",
             "jealousy"
           ],
-          "techniques": [
-            "stage-property"
-          ],
+          "techniques": [],
           "characters": [
             "imogen",
             "posthumus"
@@ -23190,9 +23117,7 @@
             "empire",
             "disguise"
           ],
-          "techniques": [
-            "inventory"
-          ],
+          "techniques": [],
           "characters": [
             "imogen",
             "pisanio"
@@ -23267,9 +23192,7 @@
             "evidence",
             "inheritance"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "imogen",
             "belarius",
@@ -23350,9 +23273,7 @@
             "forgiveness",
             "evidence"
           ],
-          "techniques": [
-            "recognition"
-          ],
+          "techniques": [],
           "characters": [
             "iachimo",
             "posthumus",
@@ -23402,9 +23323,7 @@
             "forgiveness",
             "jealousy"
           ],
-          "techniques": [
-            "recognition"
-          ],
+          "techniques": [],
           "characters": [
             "posthumus",
             "iachimo",
@@ -23455,9 +23374,7 @@
             "empire",
             "forgiveness"
           ],
-          "techniques": [
-            "recognition"
-          ],
+          "techniques": [],
           "characters": [
             "cymbeline",
             "queen"
@@ -24171,7 +24088,8 @@
           ],
           "techniques": [
             "chorus",
-            "allusion"
+            "allusion",
+            "blank-verse"
           ],
           "characters": [
             "chorus",
@@ -24197,7 +24115,8 @@
           ],
           "techniques": [
             "soliloquy",
-            "self-naming"
+            "self-naming",
+            "blank-verse"
           ],
           "characters": [
             "faustus"
@@ -24297,7 +24216,8 @@
             "religion"
           ],
           "techniques": [
-            "allegory"
+            "allegory",
+            "blank-verse"
           ],
           "characters": [
             "good-angel",
@@ -24446,7 +24366,8 @@
           ],
           "techniques": [
             "soliloquy",
-            "self-naming"
+            "self-naming",
+            "blank-verse"
           ],
           "characters": [
             "faustus"
@@ -24494,7 +24415,8 @@
           ],
           "techniques": [
             "biblical-allusion",
-            "self-naming"
+            "self-naming",
+            "blank-verse"
           ],
           "characters": [
             "faustus",
@@ -24547,7 +24469,8 @@
           ],
           "techniques": [
             "soliloquy",
-            "biblical-allusion"
+            "biblical-allusion",
+            "blank-verse"
           ],
           "characters": [
             "faustus"
@@ -24572,7 +24495,8 @@
             "time"
           ],
           "techniques": [
-            "allegory"
+            "allegory",
+            "blank-verse"
           ],
           "characters": [
             "good-angel",
@@ -24599,7 +24523,8 @@
             "power"
           ],
           "techniques": [
-            "biblical-allusion"
+            "biblical-allusion",
+            "blank-verse"
           ],
           "characters": [
             "lucifer",
@@ -24696,7 +24621,8 @@
           "techniques": [
             "biblical-allusion",
             "self-naming",
-            "soliloquy"
+            "soliloquy",
+            "blank-verse"
           ],
           "characters": [
             "faustus"
@@ -24953,7 +24879,8 @@
             "time"
           ],
           "techniques": [
-            "soliloquy"
+            "soliloquy",
+            "blank-verse"
           ],
           "characters": [
             "faustus",
@@ -24980,7 +24907,8 @@
           ],
           "techniques": [
             "chorus",
-            "allusion"
+            "allusion",
+            "blank-verse"
           ],
           "characters": [
             "chorus",
@@ -25895,7 +25823,6 @@
             "conscience"
           ],
           "techniques": [
-            "epigram",
             "symbolism"
           ],
           "characters": [
@@ -25921,9 +25848,7 @@
             "influence",
             "surface"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "dorian",
             "sibyl",
@@ -25972,9 +25897,7 @@
             "art-morality",
             "surface"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "dorian",
             "sibyl"
@@ -26023,9 +25946,7 @@
             "art-morality",
             "influence"
           ],
-          "techniques": [
-            "catalogue"
-          ],
+          "techniques": [],
           "characters": [
             "dorian"
           ],
@@ -26074,7 +25995,7 @@
             "double-life"
           ],
           "techniques": [
-            "free-indirect-style"
+            "epigram"
           ],
           "characters": [
             "dorian",
@@ -26960,7 +26881,8 @@
             "invasion"
           ],
           "techniques": [
-            "documentary-form"
+            "gothic-setting",
+            "idiolect"
           ],
           "characters": [
             "dracula",
@@ -26984,8 +26906,8 @@
             "invasion"
           ],
           "techniques": [
-            "gothic-setting",
-            "idiolect"
+            "idiolect",
+            "gothic-setting"
           ],
           "characters": [
             "dracula",
@@ -27081,9 +27003,7 @@
             "blood",
             "women"
           ],
-          "techniques": [
-            "gothic-setting"
-          ],
+          "techniques": [],
           "characters": [
             "dracula",
             "jonathan"
@@ -27406,7 +27326,7 @@
             "blood"
           ],
           "techniques": [
-            "gothic-setting"
+            "idiolect"
           ],
           "characters": [
             "dracula",
@@ -27430,9 +27350,7 @@
             "women",
             "faith-science"
           ],
-          "techniques": [
-            "multiple-narrators"
-          ],
+          "techniques": [],
           "characters": [
             "quincey",
             "mina",
@@ -28447,9 +28365,7 @@
             "religion",
             "technology"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "charles-linkworth"
           ],
@@ -29066,9 +28982,7 @@
           "themes": [
             "guilt"
           ],
-          "techniques": [
-            "frame-narrative"
-          ],
+          "techniques": [],
           "characters": [
             "sybil-rorke",
             "archie-rorke"
@@ -29256,9 +29170,7 @@
           "themes": [
             "haunting"
           ],
-          "techniques": [
-            "frame-narrative"
-          ],
+          "techniques": [],
           "characters": [
             "roderick-cardew"
           ],
@@ -29875,8 +29787,7 @@
             "duty"
           ],
           "techniques": [
-            "frame-narrative",
-            "understatement"
+            "frame-narrative"
           ],
           "characters": [
             "narrator",
@@ -30175,6 +30086,7 @@
             "love"
           ],
           "techniques": [
+            "dialect",
             "symbolic-objects"
           ],
           "characters": [
@@ -30200,9 +30112,7 @@
             "duty",
             "isolation"
           ],
-          "techniques": [
-            "understatement"
-          ],
+          "techniques": [],
           "characters": [
             "ethan-frome",
             "andrew-hale"
@@ -30226,8 +30136,8 @@
             "class"
           ],
           "techniques": [
-            "understatement",
-            "dialect"
+            "dialect",
+            "symbolic-objects"
           ],
           "characters": [
             "mattie-silver",
@@ -30251,10 +30161,7 @@
             "duty",
             "love"
           ],
-          "techniques": [
-            "symbolic-objects",
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "ethan-frome",
             "zeena"
@@ -31291,7 +31198,8 @@
             "nurture"
           ],
           "techniques": [
-            "epistolary"
+            "doubling",
+            "frame-narrative"
           ],
           "characters": [
             "creature",
@@ -31340,9 +31248,7 @@
             "isolation",
             "justice"
           ],
-          "techniques": [
-            "frame-narrative"
-          ],
+          "techniques": [],
           "characters": [
             "creature",
             "victor"
@@ -31466,7 +31372,7 @@
             "justice"
           ],
           "techniques": [
-            "retrospective-narration"
+            "doubling"
           ],
           "characters": [
             "victor",
@@ -32668,9 +32574,7 @@
             "love",
             "memory"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "estella",
             "pip"
@@ -32718,9 +32622,7 @@
             "parents",
             "love"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "estella",
             "miss-havisham"
@@ -32796,9 +32698,7 @@
             "love",
             "gentility"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "pip",
             "estella"
@@ -32821,9 +32721,7 @@
             "parents",
             "love"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "miss-havisham",
             "pip"
@@ -32896,9 +32794,7 @@
             "love",
             "parents"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "estella",
             "pip"
@@ -33744,9 +33640,7 @@
             "reason",
             "politics"
           ],
-          "techniques": [
-            "deadpan"
-          ],
+          "techniques": [],
           "characters": [
             "king-of-brobdingnag"
           ],
@@ -33914,6 +33808,7 @@
             "reason"
           ],
           "techniques": [
+            "defamiliarisation",
             "deadpan"
           ],
           "characters": [
@@ -36843,7 +36738,7 @@
             "language"
           ],
           "techniques": [
-            "irony"
+            "leitmotif"
           ],
           "characters": [
             "russian",
@@ -36968,9 +36863,7 @@
             "language",
             "race"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "boy",
             "kurtz"
@@ -37906,7 +37799,8 @@
             "honour"
           ],
           "techniques": [
-            "foils"
+            "foils",
+            "hyperbole"
           ],
           "characters": [
             "hotspur"
@@ -38349,7 +38243,7 @@
             "performance"
           ],
           "techniques": [
-            "hyperbole"
+            "prose-and-verse"
           ],
           "characters": [
             "falstaff",
@@ -39141,9 +39035,7 @@
             "reputation",
             "fathers-and-sons"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "northumberland"
           ],
@@ -39164,9 +39056,7 @@
           "themes": [
             "reputation"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "falstaff"
           ],
@@ -39236,9 +39126,7 @@
             "memory",
             "legitimacy"
           ],
-          "techniques": [
-            "disease-imagery"
-          ],
+          "techniques": [],
           "characters": [
             "archbishop"
           ],
@@ -39259,9 +39147,7 @@
           "themes": [
             "justice"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "hostess",
             "falstaff"
@@ -39332,9 +39218,7 @@
           "themes": [
             "time"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "falstaff",
             "doll"
@@ -39382,8 +39266,7 @@
             "time"
           ],
           "techniques": [
-            "soliloquy",
-            "personification"
+            "soliloquy"
           ],
           "characters": [
             "king-henry"
@@ -39406,9 +39289,7 @@
             "memory",
             "legitimacy"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "king-henry"
           ],
@@ -39430,9 +39311,7 @@
             "memory",
             "time"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "falstaff",
             "shallow"
@@ -39503,9 +39382,7 @@
             "justice",
             "legitimacy"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "lancaster",
             "archbishop"
@@ -39600,9 +39477,7 @@
           "themes": [
             "legitimacy"
           ],
-          "techniques": [
-            "disease-imagery"
-          ],
+          "techniques": [],
           "characters": [
             "king-henry",
             "hal"
@@ -39625,9 +39500,7 @@
             "legitimacy",
             "fathers-and-sons"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "hal",
             "lancaster"
@@ -40450,7 +40323,8 @@
             "memory"
           ],
           "techniques": [
-            "juxtaposition"
+            "juxtaposition",
+            "dialect"
           ],
           "characters": [],
           "source": "Astor Library Edition, 2.3.12–13 (MIT 2.3.15–16)",
@@ -40471,9 +40345,7 @@
             "rhetoric",
             "just-war"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "henry"
           ],
@@ -40495,9 +40367,7 @@
             "rhetoric",
             "kingship"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "henry"
           ],
@@ -40519,9 +40389,7 @@
             "rhetoric",
             "nation"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "henry"
           ],
@@ -40568,9 +40436,7 @@
             "just-war",
             "rhetoric"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "henry"
           ],
@@ -41604,9 +41470,7 @@
             "independence",
             "confinement"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane"
           ],
@@ -41628,9 +41492,7 @@
             "independence",
             "confinement"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane"
           ],
@@ -41651,9 +41513,7 @@
           "themes": [
             "independence"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "mrs-reed"
@@ -41676,9 +41536,7 @@
             "religion",
             "passion"
           ],
-          "techniques": [
-            "houses-as-stages"
-          ],
+          "techniques": [],
           "characters": [
             "helen-burns",
             "jane"
@@ -41700,9 +41558,7 @@
           "themes": [
             "religion"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "helen-burns",
             "jane"
@@ -41725,9 +41581,7 @@
             "religion",
             "class"
           ],
-          "techniques": [
-            "houses-as-stages"
-          ],
+          "techniques": [],
           "characters": [
             "brocklehurst"
           ],
@@ -41749,9 +41603,7 @@
             "independence",
             "passion"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "helen-burns"
@@ -41774,9 +41626,7 @@
             "independence",
             "confinement"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane"
           ],
@@ -41798,9 +41648,7 @@
             "independence",
             "confinement"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane"
           ],
@@ -41873,9 +41721,7 @@
             "independence",
             "class"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "rochester"
@@ -41899,9 +41745,7 @@
             "religion",
             "class"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "rochester"
@@ -41948,9 +41792,7 @@
             "independence",
             "empire"
           ],
-          "techniques": [
-            "gothic"
-          ],
+          "techniques": [],
           "characters": [
             "rochester",
             "jane"
@@ -41973,9 +41815,7 @@
             "independence",
             "passion"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "rochester"
@@ -42025,9 +41865,7 @@
             "religion",
             "passion"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane"
           ],
@@ -42049,9 +41887,7 @@
             "passion",
             "independence"
           ],
-          "techniques": [
-            "fire-and-ice"
-          ],
+          "techniques": [],
           "characters": [
             "rochester",
             "jane"
@@ -42074,9 +41910,7 @@
             "religion",
             "independence"
           ],
-          "techniques": [
-            "fire-and-ice"
-          ],
+          "techniques": [],
           "characters": [
             "st-john",
             "jane"
@@ -42099,9 +41933,7 @@
             "religion",
             "independence"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "st-john"
@@ -42148,9 +41980,7 @@
             "independence",
             "class"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "rochester"
@@ -42197,9 +42027,7 @@
             "independence",
             "passion"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "jane",
             "rochester"
@@ -42853,8 +42681,7 @@
             "indescribable"
           ],
           "techniques": [
-            "multiple-narrators",
-            "understatement"
+            "multiple-narrators"
           ],
           "characters": [
             "enfield",
@@ -42977,9 +42804,7 @@
           "themes": [
             "evidence"
           ],
-          "techniques": [
-            "legal-diction"
-          ],
+          "techniques": [],
           "characters": [
             "utterson",
             "hyde"
@@ -43154,9 +42979,7 @@
             "reputation",
             "evidence"
           ],
-          "techniques": [
-            "understatement"
-          ],
+          "techniques": [],
           "characters": [
             "utterson",
             "lanyon"
@@ -43206,7 +43029,7 @@
             "duality"
           ],
           "techniques": [
-            "multiple-narrators"
+            "doubling"
           ],
           "characters": [
             "jekyll"
@@ -43230,7 +43053,7 @@
             "reputation"
           ],
           "techniques": [
-            "multiple-narrators"
+            "doubling"
           ],
           "characters": [
             "jekyll"
@@ -43304,7 +43127,7 @@
             "indescribable"
           ],
           "techniques": [
-            "multiple-narrators"
+            "doubling"
           ],
           "characters": [
             "jekyll",
@@ -44054,6 +43877,7 @@
             "omens"
           ],
           "techniques": [
+            "portents",
             "dramatic-irony",
             "crowd-scenes"
           ],
@@ -44256,7 +44080,8 @@
             "omens"
           ],
           "techniques": [
-            "dramatic-irony"
+            "dramatic-irony",
+            "portents"
           ],
           "characters": [
             "caesar"
@@ -45454,8 +45279,7 @@
             "rhetoric"
           ],
           "techniques": [
-            "wordplay",
-            "foils"
+            "wordplay"
           ],
           "characters": [
             "bastard"
@@ -45479,7 +45303,7 @@
             "loyalty"
           ],
           "techniques": [
-            "antithesis"
+            "wordplay"
           ],
           "characters": [
             "john",
@@ -45504,6 +45328,7 @@
             "inheritance"
           ],
           "techniques": [
+            "wordplay",
             "antithesis"
           ],
           "characters": [
@@ -45529,10 +45354,7 @@
             "rhetoric",
             "legitimacy"
           ],
-          "techniques": [
-            "personification",
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "bastard",
             "john",
@@ -45557,7 +45379,8 @@
             "rhetoric"
           ],
           "techniques": [
-            "personification"
+            "personification",
+            "wordplay"
           ],
           "characters": [
             "bastard"
@@ -45605,7 +45428,6 @@
             "rhetoric"
           ],
           "techniques": [
-            "antithesis",
             "personification"
           ],
           "characters": [
@@ -45631,9 +45453,7 @@
             "religion",
             "legitimacy"
           ],
-          "techniques": [
-            "antithesis"
-          ],
+          "techniques": [],
           "characters": [
             "john",
             "pandulph"
@@ -45658,8 +45478,7 @@
             "grief"
           ],
           "techniques": [
-            "antithesis",
-            "wordplay"
+            "antithesis"
           ],
           "characters": [
             "blanche",
@@ -45735,9 +45554,7 @@
             "legitimacy",
             "rhetoric"
           ],
-          "techniques": [
-            "antithesis"
-          ],
+          "techniques": [],
           "characters": [
             "john"
           ],
@@ -45759,9 +45576,7 @@
             "grief",
             "loyalty"
           ],
-          "techniques": [
-            "indirection"
-          ],
+          "techniques": [],
           "characters": [
             "arthur",
             "hubert",
@@ -45786,8 +45601,7 @@
             "loyalty"
           ],
           "techniques": [
-            "indirection",
-            "antithesis"
+            "indirection"
           ],
           "characters": [
             "john",
@@ -45840,8 +45654,7 @@
             "commodity"
           ],
           "techniques": [
-            "personification",
-            "foils"
+            "personification"
           ],
           "characters": [
             "bastard",
@@ -45866,9 +45679,7 @@
             "religion",
             "legitimacy"
           ],
-          "techniques": [
-            "antithesis"
-          ],
+          "techniques": [],
           "characters": [
             "john",
             "pandulph"
@@ -45891,10 +45702,7 @@
             "religion",
             "rhetoric"
           ],
-          "techniques": [
-            "personification",
-            "prophecy"
-          ],
+          "techniques": [],
           "characters": [
             "pandulph",
             "john",
@@ -45919,9 +45727,7 @@
             "commodity",
             "rhetoric"
           ],
-          "techniques": [
-            "antithesis"
-          ],
+          "techniques": [],
           "characters": [
             "louis",
             "pandulph"
@@ -45944,9 +45750,7 @@
             "legitimacy",
             "grief"
           ],
-          "techniques": [
-            "personification"
-          ],
+          "techniques": [],
           "characters": [
             "john"
           ],
@@ -45970,8 +45774,7 @@
             "rhetoric"
           ],
           "techniques": [
-            "antithesis",
-            "foils"
+            "personification"
           ],
           "characters": [
             "bastard",
@@ -47091,8 +46894,7 @@
             "justice"
           ],
           "techniques": [
-            "animal-imagery",
-            "disguise"
+            "animal-imagery"
           ],
           "characters": [
             "gloucester",
@@ -47236,9 +47038,7 @@
             "sight",
             "nothing"
           ],
-          "techniques": [
-            "animal-imagery"
-          ],
+          "techniques": [],
           "characters": [
             "lear",
             "cordelia"
@@ -48091,9 +47891,7 @@
             "knowledge",
             "time"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "king-of-navarre"
           ],
@@ -48115,9 +47913,7 @@
             "knowledge",
             "performance"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "king-of-navarre"
           ],
@@ -48139,9 +47935,7 @@
             "knowledge",
             "rhetoric"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "berowne",
             "king-of-navarre"
@@ -48164,9 +47958,7 @@
             "rhetoric",
             "desire"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "berowne"
           ],
@@ -48188,9 +47980,7 @@
             "rhetoric",
             "desire"
           ],
-          "techniques": [
-            "double-plot"
-          ],
+          "techniques": [],
           "characters": [
             "berowne",
             "costard"
@@ -48214,8 +48004,9 @@
             "desire"
           ],
           "techniques": [
-            "sonnet-form",
-            "double-plot"
+            "idiolect",
+            "double-plot",
+            "sonnet-form"
           ],
           "characters": [
             "armado",
@@ -48240,9 +48031,7 @@
             "rhetoric",
             "language"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "princess-of-france",
             "boyet"
@@ -48265,9 +48054,7 @@
             "rhetoric",
             "gender"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "princess-of-france",
             "king-of-navarre"
@@ -48290,9 +48077,7 @@
             "gender",
             "language"
           ],
-          "techniques": [
-            "wordplay"
-          ],
+          "techniques": [],
           "characters": [
             "rosaline",
             "berowne"
@@ -48316,8 +48101,7 @@
             "desire"
           ],
           "techniques": [
-            "wordplay",
-            "idiolect"
+            "wordplay"
           ],
           "characters": [
             "boyet",
@@ -48369,10 +48153,7 @@
             "desire",
             "rhetoric"
           ],
-          "techniques": [
-            "idiolect",
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "berowne"
           ],
@@ -48394,9 +48175,7 @@
             "performance",
             "gender"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "princess-of-france"
           ],
@@ -48446,8 +48225,7 @@
             "gender"
           ],
           "techniques": [
-            "set-piece",
-            "idiolect"
+            "set-piece"
           ],
           "characters": [
             "berowne"
@@ -48471,6 +48249,7 @@
             "time"
           ],
           "techniques": [
+            "wordplay",
             "set-piece"
           ],
           "characters": [
@@ -48523,9 +48302,7 @@
             "gender",
             "time"
           ],
-          "techniques": [
-            "wordplay"
-          ],
+          "techniques": [],
           "characters": [
             "rosaline",
             "berowne"
@@ -48549,8 +48326,7 @@
             "performance"
           ],
           "techniques": [
-            "idiolect",
-            "wordplay"
+            "idiolect"
           ],
           "characters": [
             "berowne",
@@ -48574,9 +48350,7 @@
             "time",
             "performance"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "princess-of-france"
           ],
@@ -48599,9 +48373,7 @@
             "gender",
             "rhetoric"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "princess-of-france",
             "king-of-navarre"
@@ -48625,9 +48397,7 @@
             "gender",
             "rhetoric"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "rosaline",
             "berowne"
@@ -48650,9 +48420,7 @@
             "time",
             "performance"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "berowne",
             "king-of-navarre"
@@ -49266,9 +49034,7 @@
           "themes": [
             "language"
           ],
-          "techniques": [
-            "dialogue"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "1798 Advertisement",
           "cloze": [
@@ -49288,8 +49054,7 @@
             "isolation"
           ],
           "techniques": [
-            "ballad",
-            "direct-address"
+            "ballad"
           ],
           "characters": [
             "marinere",
@@ -49360,10 +49125,7 @@
             "class",
             "language"
           ],
-          "techniques": [
-            "ballad",
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "1798 text, opening lines",
           "cloze": [
@@ -49382,9 +49144,7 @@
           "themes": [
             "language"
           ],
-          "techniques": [
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [
             "thorn-narrator",
             "martha-ray"
@@ -49407,9 +49167,7 @@
             "language",
             "knowledge"
           ],
-          "techniques": [
-            "ballad"
-          ],
+          "techniques": [],
           "characters": [
             "johnny",
             "betty-foy"
@@ -50254,7 +50012,6 @@
             "knowledge"
           ],
           "techniques": [
-            "frame-narrative",
             "deadpan"
           ],
           "characters": [],
@@ -50317,9 +50074,7 @@
           "themes": [
             "fear"
           ],
-          "techniques": [
-            "deadpan"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "1904 preface",
           "cloze": [
@@ -51101,7 +50856,8 @@
             "appearance"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "equivocation"
           ],
           "characters": [
             "witches"
@@ -51307,7 +51063,8 @@
             "guilt"
           ],
           "techniques": [
-            "blood-imagery"
+            "blood-imagery",
+            "soliloquy"
           ],
           "characters": [
             "macbeth"
@@ -52373,9 +52130,7 @@
             "justice",
             "authority"
           ],
-          "techniques": [
-            "soliloquy"
-          ],
+          "techniques": [],
           "characters": [
             "duke"
           ],
@@ -52466,9 +52221,7 @@
           "themes": [
             "justice"
           ],
-          "techniques": [
-            "register"
-          ],
+          "techniques": [],
           "characters": [
             "escalus"
           ],
@@ -52559,9 +52312,7 @@
             "authority",
             "reputation"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "isabella",
             "angelo"
@@ -52659,9 +52410,7 @@
             "chastity",
             "authority"
           ],
-          "techniques": [
-            "coining"
-          ],
+          "techniques": [],
           "characters": [
             "angelo",
             "isabella"
@@ -53907,9 +53656,7 @@
           "themes": [
             "marriage"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "anne",
             "caius"
@@ -53931,9 +53678,7 @@
           "themes": [
             "disguise"
           ],
-          "techniques": [
-            "wordplay"
-          ],
+          "techniques": [],
           "characters": [
             "falstaff"
           ],
@@ -54001,9 +53746,7 @@
           "themes": [
             "jealousy"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "ford"
           ],
@@ -54048,9 +53791,7 @@
             "class",
             "marriage"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "mistress-page",
             "falstaff"
@@ -54072,9 +53813,7 @@
           "themes": [
             "disguise"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "falstaff"
           ],
@@ -55142,9 +54881,7 @@
             "fellowship",
             "labour"
           ],
-          "techniques": [
-            "allusion"
-          ],
+          "techniques": [],
           "characters": [
             "ishmael"
           ],
@@ -55212,9 +54949,7 @@
             "fellowship",
             "obsession"
           ],
-          "techniques": [
-            "dramatic-interlude"
-          ],
+          "techniques": [],
           "characters": [
             "ahab",
             "starbuck"
@@ -55237,9 +54972,7 @@
             "fate",
             "obsession"
           ],
-          "techniques": [
-            "dramatic-interlude"
-          ],
+          "techniques": [],
           "characters": [
             "ahab"
           ],
@@ -55261,9 +54994,7 @@
             "obsession",
             "fate"
           ],
-          "techniques": [
-            "dramatic-interlude"
-          ],
+          "techniques": [],
           "characters": [
             "ahab",
             "moby-dick"
@@ -57352,8 +57083,7 @@
             "deception"
           ],
           "techniques": [
-            "eavesdropping",
-            "prose-comedy"
+            "eavesdropping"
           ],
           "characters": [
             "beatrice",
@@ -57404,7 +57134,8 @@
             "reputation"
           ],
           "techniques": [
-            "malapropism"
+            "malapropism",
+            "prose-comedy"
           ],
           "characters": [
             "dogberry",
@@ -57499,8 +57230,8 @@
             "noting"
           ],
           "techniques": [
-            "prose-comedy",
-            "wordplay-nothing"
+            "wordplay-nothing",
+            "prose-comedy"
           ],
           "characters": [
             "benedick",
@@ -57601,7 +57332,6 @@
             "reputation"
           ],
           "techniques": [
-            "malapropism",
             "prose-comedy"
           ],
           "characters": [
@@ -57647,9 +57377,7 @@
             "reputation",
             "forgiveness"
           ],
-          "techniques": [
-            "offstage-crime"
-          ],
+          "techniques": [],
           "characters": [
             "claudio",
             "hero"
@@ -58418,9 +58146,7 @@
             "literacy",
             "evidence"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "Standard Ebooks text, Chapter II",
           "cloze": [
@@ -58439,9 +58165,7 @@
           "themes": [
             "evidence"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "frederick-douglass"
           ],
@@ -58728,9 +58452,7 @@
             "resistance",
             "evidence"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "frederick-douglass",
             "william-freeland"
@@ -58753,9 +58475,7 @@
             "literacy",
             "resistance"
           ],
-          "techniques": [
-            "catalogue"
-          ],
+          "techniques": [],
           "characters": [
             "frederick-douglass",
             "william-freeland"
@@ -59556,6 +59276,7 @@
             "consciousness"
           ],
           "techniques": [
+            "unreliable-narrator",
             "paradox"
           ],
           "characters": [
@@ -59626,9 +59347,7 @@
             "petersburg",
             "consciousness"
           ],
-          "techniques": [
-            "paradox"
-          ],
+          "techniques": [],
           "characters": [
             "underground-man"
           ],
@@ -60889,7 +60608,6 @@
             "reputation"
           ],
           "techniques": [
-            "soliloquy-and-aside",
             "dramatic-irony"
           ],
           "characters": [
@@ -60915,7 +60633,7 @@
             "honesty"
           ],
           "techniques": [
-            "soliloquy-and-aside"
+            "dramatic-irony"
           ],
           "characters": [
             "iago",
@@ -61089,9 +60807,7 @@
             "reputation",
             "honesty"
           ],
-          "techniques": [
-            "verse-breakdown"
-          ],
+          "techniques": [],
           "characters": [
             "cassio",
             "iago"
@@ -61212,9 +60928,7 @@
             "jealousy",
             "reputation"
           ],
-          "techniques": [
-            "verse-breakdown"
-          ],
+          "techniques": [],
           "characters": [
             "othello",
             "iago"
@@ -61333,7 +61047,8 @@
             "marriage"
           ],
           "techniques": [
-            "stage-property"
+            "stage-property",
+            "soliloquy-and-aside"
           ],
           "characters": [
             "othello",
@@ -62059,7 +61774,8 @@
             "freedom"
           ],
           "techniques": [
-            "invocation"
+            "invocation",
+            "blank-verse"
           ],
           "characters": [],
           "source": "Standard Ebooks text, Book I",
@@ -62224,7 +61940,8 @@
             "exile"
           ],
           "techniques": [
-            "allegory"
+            "allegory",
+            "blank-verse"
           ],
           "characters": [
             "sin-and-death"
@@ -62247,7 +61964,8 @@
             "freedom"
           ],
           "techniques": [
-            "allegory"
+            "allegory",
+            "blank-verse"
           ],
           "characters": [],
           "source": "Standard Ebooks text, Book II",
@@ -62269,7 +61987,8 @@
             "exile"
           ],
           "techniques": [
-            "invocation"
+            "invocation",
+            "blank-verse"
           ],
           "characters": [],
           "source": "Standard Ebooks text, Book III",
@@ -63408,7 +63127,8 @@
             "self-knowledge"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "dialogue"
           ],
           "characters": [
             "elizabeth-bennet",
@@ -63433,7 +63153,8 @@
             "self-knowledge"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "dialogue"
           ],
           "characters": [
             "darcy",
@@ -63657,7 +63378,7 @@
             "judgement"
           ],
           "techniques": [
-            "free-indirect-style"
+            "dialogue"
           ],
           "characters": [
             "elizabeth-bennet"
@@ -63705,9 +63426,7 @@
             "judgement",
             "class"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "elizabeth-bennet",
             "darcy"
@@ -63731,7 +63450,8 @@
             "female-security"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "dialogue"
           ],
           "characters": [
             "lydia-bennet",
@@ -63807,7 +63527,8 @@
           ],
           "techniques": [
             "epigram",
-            "irony"
+            "irony",
+            "dialogue"
           ],
           "characters": [
             "mr-bennet",
@@ -63857,8 +63578,7 @@
             "marriage-and-money"
           ],
           "techniques": [
-            "letters",
-            "free-indirect-style"
+            "letters"
           ],
           "characters": [
             "elizabeth-bennet",
@@ -64975,9 +64695,7 @@
             "race",
             "identity"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "roxy"
           ],
@@ -65559,9 +65277,7 @@
             "nature",
             "regiment"
           ],
-          "techniques": [
-            "colour-imagery"
-          ],
+          "techniques": [],
           "characters": [
             "the-regiment"
           ],
@@ -65829,9 +65545,7 @@
             "courage",
             "gender"
           ],
-          "techniques": [
-            "epithets"
-          ],
+          "techniques": [],
           "characters": [
             "tattered-soldier",
             "henry-fleming"
@@ -66814,9 +66528,7 @@
             "language",
             "divine-right"
           ],
-          "techniques": [
-            "conceit"
-          ],
+          "techniques": [],
           "characters": [
             "bolingbroke",
             "richard"
@@ -66840,7 +66552,8 @@
             "england"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "all-verse"
           ],
           "characters": [
             "mowbray",
@@ -66888,7 +66601,8 @@
             "time"
           ],
           "techniques": [
-            "prophecy"
+            "prophecy",
+            "all-verse"
           ],
           "characters": [
             "gaunt",
@@ -66913,7 +66627,8 @@
             "inheritance"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "all-verse"
           ],
           "characters": [
             "gaunt"
@@ -67004,9 +66719,7 @@
             "england",
             "inheritance"
           ],
-          "techniques": [
-            "allegory"
-          ],
+          "techniques": [],
           "characters": [
             "bolingbroke",
             "york"
@@ -67029,9 +66742,7 @@
             "divine-right",
             "language"
           ],
-          "techniques": [
-            "conceit"
-          ],
+          "techniques": [],
           "characters": [
             "richard"
           ],
@@ -67054,7 +66765,8 @@
             "divine-right"
           ],
           "techniques": [
-            "ritual"
+            "ritual",
+            "all-verse"
           ],
           "characters": [
             "richard"
@@ -67078,7 +66790,8 @@
             "performance"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "all-verse"
           ],
           "characters": [
             "richard"
@@ -67124,7 +66837,8 @@
             "language"
           ],
           "techniques": [
-            "ritual"
+            "ritual",
+            "all-verse"
           ],
           "characters": [
             "richard",
@@ -67150,7 +66864,7 @@
           ],
           "techniques": [
             "conceit",
-            "stage-property"
+            "all-verse"
           ],
           "characters": [
             "richard",
@@ -67175,7 +66889,8 @@
             "inheritance"
           ],
           "techniques": [
-            "allegory"
+            "allegory",
+            "all-verse"
           ],
           "characters": [
             "gardener",
@@ -67201,7 +66916,7 @@
           ],
           "techniques": [
             "prophecy",
-            "allegory"
+            "all-verse"
           ],
           "characters": [
             "carlisle",
@@ -67226,7 +66941,8 @@
             "divine-right"
           ],
           "techniques": [
-            "ritual"
+            "ritual",
+            "all-verse"
           ],
           "characters": [
             "richard"
@@ -67251,7 +66967,8 @@
           ],
           "techniques": [
             "conceit",
-            "stage-property"
+            "stage-property",
+            "all-verse"
           ],
           "characters": [
             "richard",
@@ -67299,7 +67016,8 @@
             "performance"
           ],
           "techniques": [
-            "stage-property"
+            "stage-property",
+            "all-verse"
           ],
           "characters": [
             "richard",
@@ -67324,7 +67042,8 @@
             "time"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "all-verse"
           ],
           "characters": [
             "richard"
@@ -67348,7 +67067,8 @@
             "language"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "all-verse"
           ],
           "characters": [
             "richard"
@@ -68168,7 +67888,8 @@
             "performance"
           ],
           "techniques": [
-            "direct-address"
+            "direct-address",
+            "anaphora"
           ],
           "characters": [
             "richard",
@@ -68241,9 +67962,7 @@
             "curses",
             "women-and-lament"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "margaret",
             "elizabeth",
@@ -68342,9 +68061,7 @@
             "curses",
             "performance"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "hastings",
             "richard"
@@ -68366,9 +68083,7 @@
           "themes": [
             "performance"
           ],
-          "techniques": [
-            "patterned-scenes"
-          ],
+          "techniques": [],
           "characters": [
             "buckingham",
             "richard"
@@ -68414,9 +68129,7 @@
             "curses",
             "legitimacy"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "richard"
           ],
@@ -68487,10 +68200,7 @@
             "conscience",
             "complicity"
           ],
-          "techniques": [
-            "direct-address",
-            "stichomythia"
-          ],
+          "techniques": [],
           "characters": [
             "richard"
           ],
@@ -68579,9 +68289,7 @@
           "themes": [
             "legitimacy"
           ],
-          "techniques": [
-            "patterned-scenes"
-          ],
+          "techniques": [],
           "characters": [
             "richmond"
           ],
@@ -68603,9 +68311,7 @@
             "legitimacy",
             "curses"
           ],
-          "techniques": [
-            "anaphora"
-          ],
+          "techniques": [],
           "characters": [
             "richmond"
           ],
@@ -69686,9 +69392,7 @@
             "providence",
             "slavery"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "friday",
             "crusoe"
@@ -70526,8 +70230,8 @@
             "feud"
           ],
           "techniques": [
-            "sonnet-form",
-            "dramatic-irony"
+            "dramatic-irony",
+            "sonnet-form"
           ],
           "characters": [
             "romeo",
@@ -70623,8 +70327,7 @@
             "love"
           ],
           "techniques": [
-            "sonnet-form",
-            "stichomythia"
+            "sonnet-form"
           ],
           "characters": [
             "romeo",
@@ -70946,9 +70649,7 @@
             "authority",
             "love"
           ],
-          "techniques": [
-            "bawdy-prose"
-          ],
+          "techniques": [],
           "characters": [
             "juliet",
             "nurse"
@@ -71063,9 +70764,7 @@
             "feud",
             "fate"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "juliet",
             "romeo",
@@ -71645,7 +71344,7 @@
             "sense-and-sensibility"
           ],
           "techniques": [
-            "free-indirect-style"
+            "parallel-sisters"
           ],
           "characters": [
             "elinor-dashwood",
@@ -71670,7 +71369,7 @@
             "performance"
           ],
           "techniques": [
-            "free-indirect-style"
+            "parallel-sisters"
           ],
           "characters": [
             "marianne-dashwood"
@@ -72073,9 +71772,7 @@
             "sense-and-sensibility",
             "secrecy"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "elinor-dashwood",
             "edward-ferrars"
@@ -72099,8 +71796,7 @@
             "performance"
           ],
           "techniques": [
-            "irony",
-            "free-indirect-style"
+            "irony"
           ],
           "characters": [
             "marianne-dashwood",
@@ -72770,7 +72466,8 @@
             "time"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72820,7 +72517,8 @@
           ],
           "techniques": [
             "couplet",
-            "personification"
+            "personification",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72871,7 +72569,9 @@
             "time"
           ],
           "techniques": [
-            "couplet"
+            "couplet",
+            "hyperbole",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72896,7 +72596,8 @@
           ],
           "techniques": [
             "personification",
-            "hyperbole"
+            "hyperbole",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72922,7 +72623,8 @@
           ],
           "techniques": [
             "antithesis",
-            "wordplay"
+            "wordplay",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72947,7 +72649,8 @@
             "love"
           ],
           "techniques": [
-            "couplet"
+            "couplet",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -72995,7 +72698,8 @@
             "love"
           ],
           "techniques": [
-            "volta"
+            "volta",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73020,7 +72724,8 @@
             "love"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker"
@@ -73045,7 +72750,8 @@
           ],
           "techniques": [
             "conceit",
-            "personification"
+            "personification",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73069,7 +72775,8 @@
             "self-deception"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73094,7 +72801,8 @@
             "time"
           ],
           "techniques": [
-            "hyperbole"
+            "hyperbole",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73118,7 +72826,8 @@
             "time"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73143,7 +72852,8 @@
             "language"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73190,7 +72900,8 @@
             "time"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker"
@@ -73215,7 +72926,8 @@
           ],
           "techniques": [
             "conceit",
-            "wordplay"
+            "wordplay",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73240,7 +72952,8 @@
             "class"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73265,7 +72978,8 @@
           ],
           "techniques": [
             "couplet",
-            "volta"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73290,7 +73004,8 @@
             "language"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73314,7 +73029,8 @@
             "love"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73339,7 +73055,8 @@
             "time"
           ],
           "techniques": [
-            "personification"
+            "personification",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73363,7 +73080,6 @@
             "time"
           ],
           "techniques": [
-            "couplet",
             "personification"
           ],
           "characters": [
@@ -73390,7 +73106,8 @@
             "desire"
           ],
           "techniques": [
-            "wordplay"
+            "wordplay",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73414,7 +73131,8 @@
             "desire"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker"
@@ -73438,7 +73156,8 @@
             "language"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73463,7 +73182,8 @@
             "self-deception"
           ],
           "techniques": [
-            "wordplay"
+            "wordplay",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73488,7 +73208,8 @@
             "love"
           ],
           "techniques": [
-            "wordplay"
+            "wordplay",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73513,7 +73234,8 @@
             "love"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73538,7 +73260,8 @@
             "desire"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -73562,7 +73285,8 @@
             "self-deception"
           ],
           "techniques": [
-            "couplet"
+            "couplet",
+            "sonnet-form"
           ],
           "characters": [
             "speaker",
@@ -74351,9 +74075,7 @@
             "appetite",
             "evidence"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "holmes"
           ],
@@ -74477,9 +74199,7 @@
             "london",
             "race"
           ],
-          "techniques": [
-            "physiognomy"
-          ],
+          "techniques": [],
           "characters": [
             "watson",
             "thaddeus-sholto"
@@ -74502,9 +74222,7 @@
             "empire",
             "london"
           ],
-          "techniques": [
-            "gothic"
-          ],
+          "techniques": [],
           "characters": [
             "thaddeus-sholto"
           ],
@@ -74884,8 +74602,7 @@
             "justice"
           ],
           "techniques": [
-            "embedded-history",
-            "foils"
+            "embedded-history"
           ],
           "characters": [
             "the-three-sikhs",
@@ -75564,8 +75281,7 @@
             "narration"
           ],
           "techniques": [
-            "landscape",
-            "frame-narrative"
+            "landscape"
           ],
           "characters": [],
           "source": "1820 text, The Legend of Sleepy Hollow",
@@ -75587,8 +75303,7 @@
             "fear"
           ],
           "techniques": [
-            "landscape",
-            "deadpan"
+            "landscape"
           ],
           "characters": [],
           "source": "1820 text, The Legend of Sleepy Hollow",
@@ -75610,7 +75325,7 @@
             "narration"
           ],
           "techniques": [
-            "frame-narrative"
+            "gothic"
           ],
           "characters": [
             "horseman"
@@ -77982,8 +77697,7 @@
             "spectatorship"
           ],
           "techniques": [
-            "frame-narrative",
-            "wordplay"
+            "frame-narrative"
           ],
           "characters": [
             "sly"
@@ -78360,9 +78074,7 @@
             "taming",
             "obedience"
           ],
-          "techniques": [
-            "stichomythia"
-          ],
+          "techniques": [],
           "characters": [
             "katherina",
             "petruchio"
@@ -79270,9 +78982,7 @@
             "religion",
             "purity"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "tess-durbeyfield"
           ],
@@ -79341,9 +79051,7 @@
             "purity",
             "double-standard"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "angel-clare",
             "tess-durbeyfield"
@@ -79415,9 +79123,7 @@
             "double-standard",
             "purity"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "angel-clare",
             "tess-durbeyfield"
@@ -79440,9 +79146,7 @@
             "double-standard",
             "purity"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "angel-clare",
             "tess-durbeyfield",
@@ -79490,9 +79194,7 @@
             "purity",
             "double-standard"
           ],
-          "techniques": [
-            "dialect"
-          ],
+          "techniques": [],
           "characters": [
             "tess-durbeyfield",
             "alec-durberville"
@@ -79515,9 +79217,7 @@
             "class-and-ancestry",
             "double-standard"
           ],
-          "techniques": [
-            "dialect"
-          ],
+          "techniques": [],
           "characters": [
             "alec-durberville",
             "tess-durbeyfield"
@@ -79540,9 +79240,7 @@
             "chance",
             "double-standard"
           ],
-          "techniques": [
-            "omen"
-          ],
+          "techniques": [],
           "characters": [
             "tess-durbeyfield",
             "angel-clare"
@@ -79565,9 +79263,7 @@
             "purity",
             "chance"
           ],
-          "techniques": [
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "tess-durbeyfield",
             "angel-clare"
@@ -80160,9 +79856,7 @@
           "themes": [
             "boyhood"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "tom",
             "huck"
@@ -80385,7 +80079,8 @@
           ],
           "techniques": [
             "melodrama",
-            "mock-heroic"
+            "mock-heroic",
+            "dialect"
           ],
           "characters": [
             "tom",
@@ -80410,7 +80105,7 @@
             "boyhood"
           ],
           "techniques": [
-            "irony"
+            "melodrama"
           ],
           "characters": [
             "tom",
@@ -81727,7 +81422,6 @@
             "isolation"
           ],
           "techniques": [
-            "free-indirect-style",
             "foils"
           ],
           "characters": [
@@ -82916,9 +82610,7 @@
             "religion",
             "freedom"
           ],
-          "techniques": [
-            "prophecy"
-          ],
+          "techniques": [],
           "characters": [
             "zossima",
             "alyosha"
@@ -82942,7 +82634,7 @@
             "love"
           ],
           "techniques": [
-            "confession"
+            "dialogue"
           ],
           "characters": [
             "zossima",
@@ -83513,9 +83205,7 @@
             "guilt",
             "love"
           ],
-          "techniques": [
-            "confession"
-          ],
+          "techniques": [],
           "characters": [
             "dmitri"
           ],
@@ -83657,9 +83347,7 @@
             "faith",
             "desire"
           ],
-          "techniques": [
-            "confession"
-          ],
+          "techniques": [],
           "characters": [
             "dmitri",
             "alyosha"
@@ -83757,7 +83445,8 @@
             "guilt"
           ],
           "techniques": [
-            "irony"
+            "confession",
+            "doubling"
           ],
           "characters": [
             "ivan"
@@ -83876,9 +83565,7 @@
             "memory",
             "childhood"
           ],
-          "techniques": [
-            "dialogue"
-          ],
+          "techniques": [],
           "characters": [
             "alyosha",
             "kolya"
@@ -83901,9 +83588,7 @@
             "childhood",
             "desire"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "kolya",
             "alyosha"
@@ -86027,9 +85712,7 @@
             "mortality",
             "self-knowledge"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "ivan-ilych"
           ],
@@ -86149,9 +85832,7 @@
             "falsehood",
             "mortality"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "ivan-ilych"
           ],
@@ -86244,9 +85925,7 @@
             "self-knowledge",
             "respectability"
           ],
-          "techniques": [
-            "free-indirect-style"
-          ],
+          "techniques": [],
           "characters": [
             "ivan-ilych"
           ],
@@ -86362,9 +86041,7 @@
           "themes": [
             "mortality"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "ivan-ilych"
           ],
@@ -88754,9 +88431,7 @@
             "marriage",
             "mortality"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "ferdinand",
             "duchess",
@@ -88826,9 +88501,7 @@
             "marriage",
             "mortality"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "duchess",
             "antonio"
@@ -88974,9 +88647,7 @@
             "power",
             "mortality"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "duchess",
             "ferdinand"
@@ -89025,7 +88696,8 @@
             "conscience"
           ],
           "techniques": [
-            "malcontent"
+            "malcontent",
+            "epigram"
           ],
           "characters": [
             "bosola"
@@ -89219,7 +88891,7 @@
             "mortality"
           ],
           "techniques": [
-            "dramatic-irony"
+            "epigram"
           ],
           "characters": [
             "bosola",
@@ -90109,7 +89781,7 @@
             "invention"
           ],
           "techniques": [
-            "catalogue"
+            "retrospective-narration"
           ],
           "characters": [
             "nick",
@@ -90344,9 +90016,7 @@
             "narration",
             "carelessness"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "nick",
             "gatsby"
@@ -90516,9 +90186,7 @@
             "narration",
             "carelessness"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "nick",
             "jordan"
@@ -91439,9 +91107,7 @@
             "knowledge",
             "memory"
           ],
-          "techniques": [
-            "doubling"
-          ],
+          "techniques": [],
           "characters": [
             "redlaw",
             "edmund"
@@ -91464,9 +91130,7 @@
             "memory",
             "forgiveness"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "george"
           ],
@@ -91488,9 +91152,7 @@
             "knowledge",
             "memory"
           ],
-          "techniques": [
-            "symbolic-objects"
-          ],
+          "techniques": [],
           "characters": [
             "redlaw"
           ],
@@ -91539,9 +91201,7 @@
             "class",
             "nature-nurture"
           ],
-          "techniques": [
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [
             "phantom",
             "boy"
@@ -91563,9 +91223,7 @@
           "themes": [
             "home"
           ],
-          "techniques": [
-            "antithesis"
-          ],
+          "techniques": [],
           "characters": [
             "tetterbys"
           ],
@@ -91587,9 +91245,7 @@
             "forgiveness",
             "memory"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "milly",
             "redlaw"
@@ -92467,9 +92123,7 @@
           "themes": [
             "evidence"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "holmes",
             "watson"
@@ -92491,9 +92145,7 @@
           "themes": [
             "heredity"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "mortimer",
             "holmes"
@@ -92588,9 +92240,7 @@
           "themes": [
             "superstition"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "mortimer",
             "holmes"
@@ -92612,9 +92262,7 @@
           "themes": [
             "superstition"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "holmes",
             "mortimer"
@@ -92735,9 +92383,7 @@
             "inheritance",
             "superstition"
           ],
-          "techniques": [
-            "prophecy"
-          ],
+          "techniques": [],
           "characters": [
             "henry",
             "holmes"
@@ -92760,8 +92406,7 @@
             "nature"
           ],
           "techniques": [
-            "landscape",
-            "prophecy"
+            "landscape"
           ],
           "characters": [
             "stapleton",
@@ -92785,8 +92430,7 @@
             "nature"
           ],
           "techniques": [
-            "landscape",
-            "red-herring"
+            "landscape"
           ],
           "characters": [
             "stapleton",
@@ -92810,9 +92454,7 @@
             "women",
             "disguise"
           ],
-          "techniques": [
-            "red-herring"
-          ],
+          "techniques": [],
           "characters": [
             "beryl",
             "watson"
@@ -93008,10 +92650,7 @@
           "themes": [
             "disguise"
           ],
-          "techniques": [
-            "red-herring",
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "holmes",
             "watson"
@@ -93112,6 +92751,7 @@
             "inheritance"
           ],
           "techniques": [
+            "the-clue",
             "deduction"
           ],
           "characters": [
@@ -93137,9 +92777,7 @@
             "women",
             "disguise"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "laura",
             "stapleton",
@@ -93211,9 +92849,7 @@
           "themes": [
             "women"
           ],
-          "techniques": [
-            "gothic"
-          ],
+          "techniques": [],
           "characters": [
             "beryl",
             "stapleton",
@@ -93260,9 +92896,7 @@
             "evidence",
             "inheritance"
           ],
-          "techniques": [
-            "deduction"
-          ],
+          "techniques": [],
           "characters": [
             "holmes",
             "watson",
@@ -94002,7 +93636,7 @@
             "nature"
           ],
           "techniques": [
-            "ellipsis"
+            "gothic"
           ],
           "characters": [
             "recluse",
@@ -94051,9 +93685,7 @@
             "time",
             "memory"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "recluse",
             "pepper"
@@ -95201,8 +94833,7 @@
             "mortality"
           ],
           "techniques": [
-            "dramatic-irony",
-            "patterned-scenes"
+            "dramatic-irony"
           ],
           "characters": [
             "hector"
@@ -95516,9 +95147,7 @@
             "fate",
             "mortality"
           ],
-          "techniques": [
-            "patterned-scenes"
-          ],
+          "techniques": [],
           "characters": [
             "hector"
           ],
@@ -97420,9 +97049,7 @@
           "themes": [
             "dream"
           ],
-          "techniques": [
-            "grotesque"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "Gutenberg text, chapter I",
           "cloze": [
@@ -97540,6 +97167,7 @@
             "authority"
           ],
           "techniques": [
+            "paradox",
             "epigram"
           ],
           "characters": [],
@@ -97562,7 +97190,7 @@
           ],
           "techniques": [
             "epigram",
-            "irony"
+            "paradox"
           ],
           "characters": [],
           "source": "Gutenberg text, chapter IV",
@@ -97707,8 +97335,7 @@
             "disguise"
           ],
           "techniques": [
-            "irony",
-            "set-piece"
+            "irony"
           ],
           "characters": [
             "bull"
@@ -97828,7 +97455,8 @@
             "faith"
           ],
           "techniques": [
-            "paradox"
+            "paradox",
+            "epigram"
           ],
           "characters": [
             "secretary",
@@ -97901,9 +97529,7 @@
             "respectability",
             "dream"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "rosamond",
             "syme"
@@ -98565,7 +98191,6 @@
             "disguise"
           ],
           "techniques": [
-            "legal-quibble",
             "prose-and-verse"
           ],
           "characters": [
@@ -98682,9 +98307,7 @@
             "antisemitism",
             "mercy"
           ],
-          "techniques": [
-            "biblical-allusion"
-          ],
+          "techniques": [],
           "characters": [
             "antonio",
             "shylock"
@@ -98854,9 +98477,7 @@
             "disguise",
             "antisemitism"
           ],
-          "techniques": [
-            "legal-quibble"
-          ],
+          "techniques": [],
           "characters": [
             "portia",
             "shylock",
@@ -100044,9 +99665,7 @@
             "empire",
             "detection"
           ],
-          "techniques": [
-            "serial-suspense"
-          ],
+          "techniques": [],
           "characters": [
             "murthwaite",
             "franklin-blake"
@@ -100094,7 +99713,7 @@
             "memory"
           ],
           "techniques": [
-            "the-clue"
+            "serial-suspense"
           ],
           "characters": [
             "sergeant-cuff",
@@ -100242,8 +99861,8 @@
             "memory"
           ],
           "techniques": [
-            "the-clue",
-            "serial-suspense"
+            "serial-suspense",
+            "the-clue"
           ],
           "characters": [
             "franklin-blake",
@@ -100268,7 +99887,8 @@
             "memory"
           ],
           "techniques": [
-            "the-clue"
+            "the-clue",
+            "serial-suspense"
           ],
           "characters": [
             "franklin-blake"
@@ -100291,9 +99911,7 @@
             "class",
             "respectability"
           ],
-          "techniques": [
-            "idiolect"
-          ],
+          "techniques": [],
           "characters": [
             "ezra-jennings",
             "franklin-blake"
@@ -101258,9 +100876,7 @@
           "themes": [
             "justice"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "Butler’s translation, Project Gutenberg text, Book I",
           "cloze": [
@@ -102544,6 +102160,7 @@
           ],
           "techniques": [
             "narratorial-intrusion",
+            "skaz",
             "irony"
           ],
           "characters": [
@@ -102593,6 +102210,7 @@
           ],
           "techniques": [
             "narratorial-intrusion",
+            "skaz",
             "irony"
           ],
           "characters": [
@@ -102641,9 +102259,7 @@
             "authority",
             "compassion"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "akaki",
             "colleagues"
@@ -102760,9 +102376,7 @@
           "themes": [
             "work"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "akaki"
           ],
@@ -102827,9 +102441,7 @@
           "themes": [
             "things"
           ],
-          "techniques": [
-            "irony"
-          ],
+          "techniques": [],
           "characters": [
             "petrovitch",
             "akaki"
@@ -102925,7 +102537,8 @@
             "petersburg"
           ],
           "techniques": [
-            "register"
+            "skaz",
+            "narratorial-intrusion"
           ],
           "characters": [
             "akaki"
@@ -104085,8 +103698,7 @@
             "power"
           ],
           "techniques": [
-            "epigram",
-            "exempla"
+            "epigram"
           ],
           "characters": [
             "louis-xii",
@@ -104291,7 +103903,7 @@
             "religion"
           ],
           "techniques": [
-            "objection-and-reply"
+            "antithesis"
           ],
           "characters": [
             "savonarola"
@@ -104478,8 +104090,8 @@
             "performance"
           ],
           "techniques": [
-            "direct-address",
-            "antithesis"
+            "antithesis",
+            "direct-address"
           ],
           "characters": [],
           "source": "Project Gutenberg text (Marriott translation), Chapter 18",
@@ -105538,9 +105150,7 @@
             "technology",
             "home"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "bobbie",
             "peter",
@@ -105564,9 +105174,7 @@
             "work",
             "technology"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "father",
             "peter",
@@ -105639,9 +105247,7 @@
             "class",
             "home"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "mother",
             "bobbie"
@@ -105738,9 +105344,7 @@
             "justice",
             "class"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "peter",
             "station-master"
@@ -105763,9 +105367,7 @@
             "class",
             "friendship"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "old-gentleman"
           ],
@@ -105811,9 +105413,7 @@
             "class",
             "secrecy"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "mother",
             "bobbie",
@@ -105839,8 +105439,7 @@
             "secrecy"
           ],
           "techniques": [
-            "ellipsis",
-            "foils"
+            "ellipsis"
           ],
           "characters": [
             "mother",
@@ -105918,8 +105517,7 @@
             "work"
           ],
           "techniques": [
-            "dialect",
-            "foils"
+            "dialect"
           ],
           "characters": [
             "perks",
@@ -105944,10 +105542,7 @@
             "secrecy",
             "technology"
           ],
-          "techniques": [
-            "ellipsis",
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "bobbie",
             "peter",
@@ -105996,10 +105591,7 @@
             "friendship",
             "class"
           ],
-          "techniques": [
-            "ellipsis",
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "bobbie",
             "mother"
@@ -106022,9 +105614,7 @@
             "friendship",
             "class"
           ],
-          "techniques": [
-            "set-piece"
-          ],
+          "techniques": [],
           "characters": [
             "perks",
             "bobbie"
@@ -106047,10 +105637,7 @@
             "secrecy",
             "justice"
           ],
-          "techniques": [
-            "symbolic-objects",
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "bobbie",
             "father",
@@ -106074,8 +105661,7 @@
             "secrecy"
           ],
           "techniques": [
-            "ellipsis",
-            "direct-address"
+            "ellipsis"
           ],
           "characters": [
             "bobbie",
@@ -106101,9 +105687,7 @@
             "justice",
             "class"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "mother",
             "bobbie",
@@ -106129,8 +105713,7 @@
             "home"
           ],
           "techniques": [
-            "foils",
-            "direct-address"
+            "foils"
           ],
           "characters": [
             "bobbie",
@@ -106154,9 +105737,7 @@
             "secrecy",
             "home"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "mother",
             "peter"
@@ -106181,7 +105762,6 @@
             "justice"
           ],
           "techniques": [
-            "ellipsis",
             "set-piece"
           ],
           "characters": [
@@ -107163,7 +106743,8 @@
           ],
           "techniques": [
             "epic-machinery",
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [
             "ariel",
@@ -107188,7 +106769,8 @@
           ],
           "techniques": [
             "epic-machinery",
-            "innuendo"
+            "innuendo",
+            "heroic-couplet"
           ],
           "characters": [
             "ariel",
@@ -107213,7 +106795,8 @@
             "beauty"
           ],
           "techniques": [
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107238,7 +106821,8 @@
           ],
           "techniques": [
             "bathos",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107262,7 +106846,8 @@
             "society"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107287,7 +106872,8 @@
           ],
           "techniques": [
             "mock-heroic",
-            "allusion"
+            "allusion",
+            "heroic-couplet"
           ],
           "characters": [
             "baron"
@@ -107312,7 +106898,8 @@
           ],
           "techniques": [
             "zeugma",
-            "innuendo"
+            "innuendo",
+            "heroic-couplet"
           ],
           "characters": [
             "ariel",
@@ -107337,7 +106924,8 @@
             "trivial"
           ],
           "techniques": [
-            "zeugma"
+            "zeugma",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, Canto III",
@@ -107359,7 +106947,8 @@
             "trivial"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, Canto III",
@@ -107382,7 +106971,8 @@
           ],
           "techniques": [
             "allusion",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107406,7 +106996,8 @@
             "beauty"
           ],
           "techniques": [
-            "epic-machinery"
+            "epic-machinery",
+            "heroic-couplet"
           ],
           "characters": [
             "ariel",
@@ -107431,7 +107022,8 @@
             "gender"
           ],
           "techniques": [
-            "bathos"
+            "bathos",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107456,7 +107048,8 @@
           ],
           "techniques": [
             "mock-heroic",
-            "bathos"
+            "bathos",
+            "heroic-couplet"
           ],
           "characters": [
             "baron"
@@ -107481,7 +107074,8 @@
           ],
           "techniques": [
             "epic-machinery",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "umbriel",
@@ -107506,7 +107100,8 @@
             "society"
           ],
           "techniques": [
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "thalestris",
@@ -107531,7 +107126,8 @@
           ],
           "techniques": [
             "bathos",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [
             "sir-plume",
@@ -107556,7 +107152,8 @@
             "honour"
           ],
           "techniques": [
-            "innuendo"
+            "innuendo",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda",
@@ -107582,7 +107179,8 @@
           ],
           "techniques": [
             "allusion",
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [
             "clarissa",
@@ -107608,7 +107206,8 @@
           ],
           "techniques": [
             "sound-sense",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, Canto V",
@@ -107632,7 +107231,8 @@
           ],
           "techniques": [
             "allusion",
-            "mock-heroic"
+            "mock-heroic",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, Canto V",
@@ -107655,7 +107255,8 @@
           ],
           "techniques": [
             "mock-heroic",
-            "allusion"
+            "allusion",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda",
@@ -107681,7 +107282,8 @@
           ],
           "techniques": [
             "mock-heroic",
-            "allusion"
+            "allusion",
+            "heroic-couplet"
           ],
           "characters": [
             "belinda"
@@ -107705,8 +107307,8 @@
             "pride"
           ],
           "techniques": [
-            "heroic-couplet",
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107727,7 +107329,8 @@
             "nature"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [
             "speaker"
@@ -107752,7 +107355,8 @@
           ],
           "techniques": [
             "antithesis",
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107774,7 +107378,8 @@
             "ancients"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [
             "virgil",
@@ -107799,7 +107404,8 @@
             "ancients"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107844,7 +107450,8 @@
             "wit"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107867,7 +107474,8 @@
           ],
           "techniques": [
             "epigram",
-            "antithesis"
+            "antithesis",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107888,7 +107496,8 @@
             "wit"
           ],
           "techniques": [
-            "sound-sense"
+            "sound-sense",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107910,7 +107519,8 @@
           ],
           "techniques": [
             "sound-sense",
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107932,7 +107542,8 @@
           ],
           "techniques": [
             "antithesis",
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -107954,7 +107565,8 @@
             "pride"
           ],
           "techniques": [
-            "allusion"
+            "allusion",
+            "heroic-couplet"
           ],
           "characters": [
             "appius",
@@ -107979,7 +107591,8 @@
             "pride"
           ],
           "techniques": [
-            "epigram"
+            "epigram",
+            "heroic-couplet"
           ],
           "characters": [],
           "source": "Parrott 1906, An Essay on Criticism",
@@ -108637,7 +108250,9 @@
           ],
           "techniques": [
             "frame-narrative",
-            "simile"
+            "simile",
+            "archaism",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner",
@@ -108663,7 +108278,8 @@
           ],
           "techniques": [
             "simile",
-            "unstable-symbol"
+            "unstable-symbol",
+            "ballad-stanza"
           ],
           "characters": [
             "albatross",
@@ -108689,7 +108305,8 @@
           ],
           "techniques": [
             "frame-narrative",
-            "ballad-stanza"
+            "ballad-stanza",
+            "archaism"
           ],
           "characters": [
             "mariner",
@@ -108714,9 +108331,10 @@
             "guilt"
           ],
           "techniques": [
-            "refrain",
             "internal-rhyme",
-            "unstable-symbol"
+            "refrain",
+            "unstable-symbol",
+            "ballad-stanza"
           ],
           "characters": [
             "crew",
@@ -108742,7 +108360,8 @@
             "nature"
           ],
           "techniques": [
-            "internal-rhyme"
+            "internal-rhyme",
+            "ballad-stanza"
           ],
           "characters": [
             "crew"
@@ -108766,7 +108385,6 @@
           ],
           "techniques": [
             "simile",
-            "refrain",
             "ballad-stanza"
           ],
           "characters": [
@@ -108817,7 +108435,8 @@
           ],
           "techniques": [
             "internal-rhyme",
-            "unstable-symbol"
+            "unstable-symbol",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner",
@@ -108893,7 +108512,8 @@
             "guilt"
           ],
           "techniques": [
-            "internal-rhyme"
+            "internal-rhyme",
+            "ballad-stanza"
           ],
           "characters": [
             "life-in-death",
@@ -108919,7 +108539,8 @@
           ],
           "techniques": [
             "simile",
-            "refrain"
+            "refrain",
+            "ballad-stanza"
           ],
           "characters": [
             "crew",
@@ -108944,7 +108565,6 @@
             "faith"
           ],
           "techniques": [
-            "refrain",
             "ballad-stanza"
           ],
           "characters": [
@@ -109019,7 +108639,8 @@
             "forgiveness"
           ],
           "techniques": [
-            "refrain"
+            "refrain",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner"
@@ -109045,7 +108666,8 @@
           ],
           "techniques": [
             "simile",
-            "unstable-symbol"
+            "unstable-symbol",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner",
@@ -109070,7 +108692,8 @@
             "guilt"
           ],
           "techniques": [
-            "simile"
+            "simile",
+            "ballad-stanza"
           ],
           "characters": [
             "crew",
@@ -109096,7 +108719,7 @@
           ],
           "techniques": [
             "archaism",
-            "refrain"
+            "ballad-stanza"
           ],
           "characters": [
             "mariner",
@@ -109122,7 +108745,8 @@
           ],
           "techniques": [
             "simile",
-            "ballad-stanza"
+            "ballad-stanza",
+            "archaism"
           ],
           "characters": [
             "mariner"
@@ -109147,7 +108771,8 @@
           ],
           "techniques": [
             "internal-rhyme",
-            "archaism"
+            "archaism",
+            "ballad-stanza"
           ],
           "characters": [
             "pilots-boy",
@@ -109199,7 +108824,8 @@
           ],
           "techniques": [
             "simile",
-            "frame-narrative"
+            "frame-narrative",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner"
@@ -109225,7 +108851,8 @@
           ],
           "techniques": [
             "refrain",
-            "archaism"
+            "archaism",
+            "ballad-stanza"
           ],
           "characters": [
             "mariner",
@@ -109250,7 +108877,9 @@
             "isolation"
           ],
           "techniques": [
-            "frame-narrative"
+            "frame-narrative",
+            "archaism",
+            "ballad-stanza"
           ],
           "characters": [
             "wedding-guest"
@@ -110121,9 +109750,7 @@
             "revenge",
             "nature"
           ],
-          "techniques": [
-            "symbolic-naming"
-          ],
+          "techniques": [],
           "characters": [
             "chillingworth"
           ],
@@ -110243,7 +109870,8 @@
             "public-punishment"
           ],
           "techniques": [
-            "narratorial-intrusion"
+            "narratorial-intrusion",
+            "emblem"
           ],
           "characters": [
             "hester"
@@ -110337,8 +109965,7 @@
             "interpretation"
           ],
           "techniques": [
-            "narratorial-intrusion",
-            "multiple-choice"
+            "narratorial-intrusion"
           ],
           "characters": [
             "dimmesdale"
@@ -112297,7 +111924,8 @@
             "frame"
           ],
           "techniques": [
-            "withheld-specifics"
+            "withheld-specifics",
+            "frame-narrative"
           ],
           "characters": [
             "douglas",
@@ -112643,7 +112271,7 @@
             "frame"
           ],
           "techniques": [
-            "doubling"
+            "suspended-syntax"
           ],
           "characters": [
             "governess",
@@ -113701,7 +113329,7 @@
             "loyalty"
           ],
           "techniques": [
-            "dramatic-irony"
+            "soliloquy"
           ],
           "characters": [
             "proteus",
@@ -113726,7 +113354,8 @@
             "loyalty"
           ],
           "techniques": [
-            "parody-subplot"
+            "parody-subplot",
+            "soliloquy"
           ],
           "characters": [
             "lance",
@@ -113873,7 +113502,8 @@
             "friendship"
           ],
           "techniques": [
-            "dramatic-irony"
+            "soliloquy",
+            "parody-subplot"
           ],
           "characters": [
             "lance",
@@ -114052,7 +113682,8 @@
             "loyalty"
           ],
           "techniques": [
-            "parody-subplot"
+            "parody-subplot",
+            "soliloquy"
           ],
           "characters": [
             "lance",
@@ -114078,7 +113709,8 @@
           ],
           "techniques": [
             "animal-imagery",
-            "dramatic-irony"
+            "dramatic-irony",
+            "soliloquy"
           ],
           "characters": [
             "julia",
@@ -114227,9 +113859,7 @@
             "silence",
             "love-conventions"
           ],
-          "techniques": [
-            "dramatic-irony"
-          ],
+          "techniques": [],
           "characters": [
             "proteus",
             "silvia",
@@ -114868,9 +114498,7 @@
           "themes": [
             "nature"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "1910 text, section I",
           "cloze": [
@@ -114913,9 +114541,7 @@
           "themes": [
             "knowledge"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "cathcart"
           ],
@@ -115061,9 +114687,7 @@
             "race",
             "knowledge"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "hank",
             "defago"
@@ -115086,9 +114710,7 @@
             "knowledge",
             "self-deception"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "cathcart",
             "wendigo"
@@ -115135,9 +114757,7 @@
             "self-deception",
             "knowledge"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "cathcart",
             "simpson"
@@ -115234,9 +114854,7 @@
             "race",
             "knowledge"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "punk",
             "wendigo"
@@ -115837,9 +115455,7 @@
             "knowledge",
             "faith"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "swede"
           ],
@@ -115886,9 +115502,7 @@
             "faith",
             "isolation"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "swede"
           ],
@@ -115935,9 +115549,7 @@
             "silence",
             "knowledge"
           ],
-          "techniques": [
-            "refrain"
-          ],
+          "techniques": [],
           "characters": [
             "swede",
             "narrator"
@@ -115983,9 +115595,7 @@
             "silence",
             "knowledge"
           ],
-          "techniques": [
-            "ellipsis"
-          ],
+          "techniques": [],
           "characters": [
             "swede"
           ],
@@ -116105,8 +115715,7 @@
             "self-deception"
           ],
           "techniques": [
-            "symbolic-objects",
-            "unreliable-narrator"
+            "symbolic-objects"
           ],
           "characters": [
             "narrator",
@@ -116130,10 +115739,7 @@
             "evidence",
             "isolation"
           ],
-          "techniques": [
-            "refrain",
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "victim",
             "narrator"
@@ -116771,7 +116377,7 @@
             "technology"
           ],
           "techniques": [
-            "song"
+            "idiolect"
           ],
           "characters": [
             "toad",
@@ -117063,9 +116669,7 @@
             "wanderlust",
             "friendship"
           ],
-          "techniques": [
-            "song"
-          ],
+          "techniques": [],
           "characters": [
             "mole",
             "rat"
@@ -117163,9 +116767,7 @@
             "technology",
             "class"
           ],
-          "techniques": [
-            "mock-heroic"
-          ],
+          "techniques": [],
           "characters": [
             "toad"
           ],
@@ -118151,7 +117753,7 @@
             "time"
           ],
           "techniques": [
-            "stage-image"
+            "pastoral-festival"
           ],
           "characters": [
             "florizel",
@@ -118175,9 +117777,7 @@
             "time",
             "faith"
           ],
-          "techniques": [
-            "stage-image"
-          ],
+          "techniques": [],
           "characters": [
             "leontes",
             "paulina",
@@ -118891,9 +118491,7 @@
             "gender",
             "testimony"
           ],
-          "techniques": [
-            "documentary-form"
-          ],
+          "techniques": [],
           "characters": [
             "walter-hartright"
           ],
@@ -118940,8 +118538,7 @@
             "identity"
           ],
           "techniques": [
-            "doubling",
-            "physiognomy"
+            "doubling"
           ],
           "characters": [
             "anne-catherick",
@@ -119065,9 +118662,7 @@
             "gender",
             "marriage-and-property"
           ],
-          "techniques": [
-            "documentary-form"
-          ],
+          "techniques": [],
           "characters": [
             "marian-halcombe",
             "laura-fairlie"
@@ -119090,9 +118685,7 @@
             "identity",
             "testimony"
           ],
-          "techniques": [
-            "serial-suspense"
-          ],
+          "techniques": [],
           "characters": [
             "count-fosco",
             "marian-halcombe"
@@ -119115,9 +118708,7 @@
             "identity",
             "class-and-name"
           ],
-          "techniques": [
-            "multiple-narrators"
-          ],
+          "techniques": [],
           "characters": [
             "count-fosco",
             "marian-halcombe"
@@ -119216,9 +118807,7 @@
             "identity",
             "testimony"
           ],
-          "techniques": [
-            "documentary-form"
-          ],
+          "techniques": [],
           "characters": [
             "laura-fairlie",
             "walter-hartright"
@@ -120251,6 +119840,7 @@
             "secrecy"
           ],
           "techniques": [
+            "irony",
             "journal"
           ],
           "characters": [
@@ -120300,6 +119890,7 @@
             "identity"
           ],
           "techniques": [
+            "unreliable-narrator",
             "journal"
           ],
           "characters": [
@@ -120324,6 +119915,7 @@
             "confinement"
           ],
           "techniques": [
+            "unreliable-narrator",
             "symbolic-objects"
           ],
           "characters": [
@@ -120349,7 +119941,8 @@
             "identity"
           ],
           "techniques": [
-            "symbolic-objects"
+            "symbolic-objects",
+            "unreliable-narrator"
           ],
           "characters": [
             "narrator",
@@ -120374,8 +119967,9 @@
             "secrecy"
           ],
           "techniques": [
-            "journal",
-            "ellipsis"
+            "unreliable-narrator",
+            "thresholds",
+            "journal"
           ],
           "characters": [
             "narrator",
@@ -120448,7 +120042,8 @@
             "confinement"
           ],
           "techniques": [
-            "journal"
+            "unreliable-narrator",
+            "symbolic-objects"
           ],
           "characters": [
             "narrator",
@@ -121696,6 +121291,7 @@
             "class"
           ],
           "techniques": [
+            "personification",
             "deadpan"
           ],
           "characters": [
@@ -122710,8 +122306,8 @@
             "service"
           ],
           "techniques": [
-            "epigram",
-            "antithesis"
+            "antithesis",
+            "epigram"
           ],
           "characters": [
             "flavius",
@@ -122837,10 +122433,7 @@
             "class",
             "isolation"
           ],
-          "techniques": [
-            "antithesis",
-            "catalogue"
-          ],
+          "techniques": [],
           "characters": [
             "timon"
           ],
@@ -122863,8 +122456,8 @@
             "class"
           ],
           "techniques": [
-            "antithesis",
-            "double-plot"
+            "double-plot",
+            "antithesis"
           ],
           "characters": [
             "alcibiades"
@@ -124369,6 +123962,7 @@
           ],
           "techniques": [
             "symbolic-objects",
+            "classical-allusion",
             "black-comedy"
           ],
           "characters": [
@@ -125494,9 +125088,7 @@
             "desire",
             "honour"
           ],
-          "techniques": [
-            "catalogue"
-          ],
+          "techniques": [],
           "characters": [
             "thersites"
           ],
@@ -125616,9 +125208,7 @@
             "reputation",
             "time"
           ],
-          "techniques": [
-            "epithets"
-          ],
+          "techniques": [],
           "characters": [
             "ulysses",
             "achilles",
@@ -125815,9 +125405,7 @@
             "honour",
             "reputation"
           ],
-          "techniques": [
-            "foils"
-          ],
+          "techniques": [],
           "characters": [
             "achilles",
             "hector"
@@ -126587,9 +126175,7 @@
           "themes": [
             "desire"
           ],
-          "techniques": [
-            "song"
-          ],
+          "techniques": [],
           "characters": [
             "orsino"
           ],
@@ -127801,9 +127387,7 @@
           "themes": [
             "possession"
           ],
-          "techniques": [
-            "dialect"
-          ],
+          "techniques": [],
           "characters": [
             "haley"
           ],
@@ -127915,9 +127499,7 @@
             "possession",
             "sentiment"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [],
           "source": "Standard Ebooks text, Chapter IX",
           "cloze": [
@@ -127981,9 +127563,7 @@
             "possession",
             "motherhood"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "haley"
           ],
@@ -128029,9 +127609,7 @@
             "racial-typing",
             "sentiment"
           ],
-          "techniques": [
-            "direct-address"
-          ],
+          "techniques": [],
           "characters": [
             "augustine-st-clare",
             "miss-ophelia"
@@ -128101,9 +127679,7 @@
             "sentiment",
             "religion"
           ],
-          "techniques": [
-            "sentimental-tableau"
-          ],
+          "techniques": [],
           "characters": [
             "eva-st-clare",
             "tom"
@@ -129114,7 +128690,7 @@
             "justice"
           ],
           "techniques": [
-            "analogy"
+            "irony"
           ],
           "characters": [
             "hythloday",
@@ -129138,9 +128714,7 @@
             "justice",
             "labour"
           ],
-          "techniques": [
-            "objection-and-reply"
-          ],
+          "techniques": [],
           "characters": [
             "hythloday",
             "lawyer",
@@ -129164,9 +128738,7 @@
             "justice",
             "counsel"
           ],
-          "techniques": [
-            "exempla"
-          ],
+          "techniques": [],
           "characters": [
             "morton",
             "lawyer",
@@ -129266,9 +128838,7 @@
             "labour",
             "justice"
           ],
-          "techniques": [
-            "objection-and-reply"
-          ],
+          "techniques": [],
           "characters": [
             "hythloday"
           ],
@@ -129341,7 +128911,7 @@
             "freedom"
           ],
           "techniques": [
-            "objection-and-reply"
+            "exempla"
           ],
           "characters": [
             "hythloday",
@@ -130286,7 +129856,8 @@
             "desire"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "adonis"
@@ -130334,7 +129905,8 @@
             "desire"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -130359,7 +129931,8 @@
           ],
           "techniques": [
             "red-and-white",
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130411,7 +129984,8 @@
           ],
           "techniques": [
             "epic-simile",
-            "animal-imagery"
+            "animal-imagery",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130438,7 +130012,8 @@
           ],
           "techniques": [
             "epic-simile",
-            "animal-imagery"
+            "animal-imagery",
+            "sixain"
           ],
           "characters": [
             "adonis",
@@ -130464,7 +130039,8 @@
           ],
           "techniques": [
             "classical-allusion",
-            "red-and-white"
+            "red-and-white",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -130564,7 +130140,8 @@
           ],
           "techniques": [
             "conceit",
-            "wordplay"
+            "wordplay",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130589,7 +130166,8 @@
           ],
           "techniques": [
             "catalogue",
-            "animal-imagery"
+            "animal-imagery",
+            "sixain"
           ],
           "characters": [
             "stallion",
@@ -130613,7 +130191,8 @@
             "desire"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130713,7 +130292,8 @@
             "desire"
           ],
           "techniques": [
-            "conceit"
+            "conceit",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130738,7 +130318,8 @@
             "desire"
           ],
           "techniques": [
-            "wordplay"
+            "wordplay",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -130761,7 +130342,8 @@
             "love"
           ],
           "techniques": [
-            "personification"
+            "personification",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -130785,7 +130367,7 @@
           ],
           "techniques": [
             "animal-imagery",
-            "epic-simile"
+            "sixain"
           ],
           "characters": [
             "wat",
@@ -130809,7 +130391,8 @@
             "love"
           ],
           "techniques": [
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "adonis"
@@ -130833,6 +130416,7 @@
             "loss"
           ],
           "techniques": [
+            "epic-simile",
             "sixain"
           ],
           "characters": [
@@ -130859,7 +130443,8 @@
           ],
           "techniques": [
             "apostrophe",
-            "antithesis"
+            "antithesis",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130885,7 +130470,7 @@
           ],
           "techniques": [
             "wordplay",
-            "apostrophe"
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130910,6 +130495,7 @@
             "love"
           ],
           "techniques": [
+            "classical-allusion",
             "sixain"
           ],
           "characters": [
@@ -130935,7 +130521,8 @@
           ],
           "techniques": [
             "epic-simile",
-            "animal-imagery"
+            "animal-imagery",
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130961,7 +130548,7 @@
           ],
           "techniques": [
             "animal-imagery",
-            "wordplay"
+            "sixain"
           ],
           "characters": [
             "venus",
@@ -130987,7 +130574,8 @@
             "loss"
           ],
           "techniques": [
-            "prophecy"
+            "prophecy",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -131010,7 +130598,8 @@
             "love"
           ],
           "techniques": [
-            "prophecy"
+            "prophecy",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -131034,7 +130623,8 @@
           ],
           "techniques": [
             "red-and-white",
-            "classical-allusion"
+            "classical-allusion",
+            "sixain"
           ],
           "characters": [
             "adonis"
@@ -131083,7 +130673,8 @@
             "loss"
           ],
           "techniques": [
-            "classical-allusion"
+            "classical-allusion",
+            "sixain"
           ],
           "characters": [
             "venus"
@@ -131680,7 +131271,8 @@
             "survival-and-biology"
           ],
           "techniques": [
-            "scientific-register"
+            "scientific-register",
+            "scale-shift"
           ],
           "characters": [
             "martians"
@@ -131771,9 +131363,7 @@
           "themes": [
             "asymmetry"
           ],
-          "techniques": [
-            "scientific-register"
-          ],
+          "techniques": [],
           "characters": [
             "narrator",
             "martians"
@@ -131795,10 +131385,7 @@
           "themes": [
             "asymmetry"
           ],
-          "techniques": [
-            "domestic-simile",
-            "topography"
-          ],
+          "techniques": [],
           "characters": [
             "narrator",
             "martians"
@@ -131863,8 +131450,7 @@
             "witness"
           ],
           "techniques": [
-            "second-witness",
-            "topography"
+            "second-witness"
           ],
           "characters": [
             "narrators-brother"
@@ -132051,7 +131637,8 @@
             "dethronement"
           ],
           "techniques": [
-            "retrospective-narration"
+            "retrospective-narration",
+            "topography"
           ],
           "characters": [
             "narrator"
@@ -133140,9 +132727,7 @@
             "service",
             "power"
           ],
-          "techniques": [
-            "elevated-diction"
-          ],
+          "techniques": [],
           "characters": [
             "white-fang"
           ],
@@ -133483,9 +133068,7 @@
             "isolation",
             "love"
           ],
-          "techniques": [
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "white-fang",
             "collie"
@@ -134409,6 +133992,7 @@
             "confinement"
           ],
           "techniques": [
+            "letters",
             "irony"
           ],
           "characters": [
@@ -134644,9 +134228,7 @@
             "isolation",
             "memory"
           ],
-          "techniques": [
-            "retrospective-narration"
-          ],
+          "techniques": [],
           "characters": [
             "dreamer",
             "matrona"
@@ -135528,7 +135110,7 @@
             "identity"
           ],
           "techniques": [
-            "unreliability"
+            "frame-narration"
           ],
           "characters": [
             "heathcliff",
@@ -135577,9 +135159,7 @@
             "class",
             "identity"
           ],
-          "techniques": [
-            "unreliability"
-          ],
+          "techniques": [],
           "characters": [
             "catherine-earnshaw",
             "heathcliff",
@@ -135628,8 +135208,7 @@
             "identity"
           ],
           "techniques": [
-            "landscape",
-            "frame-narration"
+            "landscape"
           ],
           "characters": [
             "catherine-earnshaw",
@@ -135680,9 +135259,7 @@
             "identity",
             "revenge"
           ],
-          "techniques": [
-            "unreliability"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "catherine-earnshaw"
@@ -135704,9 +135281,7 @@
           "themes": [
             "identity"
           ],
-          "techniques": [
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "catherine-earnshaw"
@@ -135729,9 +135304,7 @@
             "haunting",
             "identity"
           ],
-          "techniques": [
-            "thresholds"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "catherine-earnshaw"
@@ -135753,9 +135326,7 @@
           "themes": [
             "identity"
           ],
-          "techniques": [
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff"
           ],
@@ -135778,8 +135349,7 @@
             "repetition"
           ],
           "techniques": [
-            "landscape",
-            "parallel-naming"
+            "landscape"
           ],
           "characters": [
             "heathcliff",
@@ -135802,9 +135372,7 @@
           "themes": [
             "revenge"
           ],
-          "techniques": [
-            "unreliability"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "isabella"
@@ -135827,9 +135395,7 @@
             "revenge",
             "repetition"
           ],
-          "techniques": [
-            "thresholds"
-          ],
+          "techniques": [],
           "characters": [
             "cathy-linton",
             "heathcliff"
@@ -135852,9 +135418,7 @@
             "haunting",
             "identity"
           ],
-          "techniques": [
-            "unreliability"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "nelly-dean"
@@ -135877,9 +135441,7 @@
             "repetition",
             "revenge"
           ],
-          "techniques": [
-            "parallel-naming"
-          ],
+          "techniques": [],
           "characters": [
             "cathy-linton",
             "hareton",
@@ -135903,9 +135465,7 @@
             "revenge",
             "identity"
           ],
-          "techniques": [
-            "unreliability"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "nelly-dean"
@@ -135928,9 +135488,7 @@
             "haunting",
             "nature"
           ],
-          "techniques": [
-            "landscape"
-          ],
+          "techniques": [],
           "characters": [
             "heathcliff",
             "nelly-dean"
@@ -135954,9 +135512,9 @@
             "nature"
           ],
           "techniques": [
+            "landscape",
             "frame-narration",
-            "unreliability",
-            "landscape"
+            "unreliability"
           ],
           "characters": [
             "lockwood",
