@@ -83,7 +83,11 @@ function quoteOpening(text) {
   }
   // House style: single marks outside, double inside. A pair of single marks
   // within the line becomes double; an apostrophe or an elision is left alone.
-  if (!/[“”"]/.test(cut)) return '‘' + cut.replace(/‘([^‘]*?)’(?!\p{L})/gu, '“$1”') + '’';
+  // A mark still open has lost its partner to the cut, and is closed at the end.
+  if (!/[“”"]/.test(cut)) {
+    const paired = cut.replace(/‘([^‘]*?)’(?!\p{L})/gu, '“$1”');
+    return '‘' + paired.replace(/‘/g, '“') + (paired.includes('‘') ? '”' : '') + '’';
+  }
   // Speech marks of its own: close any the cut left open, open any it closes.
   const opened = (cut.match(/“/g) || []).length - (cut.match(/”/g) || []).length;
   if (opened > 0) cut += '”';
