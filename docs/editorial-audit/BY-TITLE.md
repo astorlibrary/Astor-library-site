@@ -39,6 +39,7 @@ Status: reviewed and corrected.
 - Jabez Wilson was called ruined; he is not.
 - 'Two wills and an annuity' as motives for murder is true of only one case.
 - The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen.
+- ‘By the time they reach it it is on fire’ needed a comma.
 
 **Checked against:** Text of the stories (Standard Ebooks)
 
@@ -219,7 +220,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (118 edits); 94 edits on two pages.
+**What was done:** Record rewritten field by field (118 edits); 94 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -254,7 +255,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (98 edits); 79 edits on three pages.
+**What was done:** Record rewritten field by field (98 edits); 79 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions and book-page essays. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -279,7 +280,7 @@ Status: reviewed.
 
 Status: reviewed and corrected.
 
-**What was done:** Record rewritten where aphoristic or abstract. Book page read and left as it was.
+**What was done:** Record rewritten where aphoristic or abstract. Book page read and left as it was. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Found:**
 
@@ -443,7 +444,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions and language notes. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -497,7 +498,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (115 edits); 80 edits on two pages.
+**What was done:** Record rewritten field by field (115 edits); 80 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries.
 
 **Found:**
 
@@ -649,7 +650,7 @@ Status: reviewed and corrected.
 
 Status: reviewed and corrected.
 
-**What was done:** Targeted edits to the record. Book page read and left as it was.
+**What was done:** Targeted edits to the record. Book page read and left as it was. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Found:**
 
@@ -969,7 +970,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -986,7 +987,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions, language notes and book-page essays. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -1018,7 +1019,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries, language notes and book-page essays.
 
 **Found:**
 
@@ -1219,7 +1220,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, language notes and book-page essays.
 
 **Found:**
 
@@ -1290,7 +1291,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, language notes and book-page essays. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -1371,6 +1372,7 @@ Status: reviewed.
 - Miscounted 'making the green one red' as four monosyllables and a colour
 - Said Lady Macbeth has no further part to play after the crown (she manages the banquet)
 - Placed the murders in the soliloquies
+- A quotation cut short inside its own speech marks was printed with single marks inside single marks; the shared function is corrected, which also put right one in The Great Gatsby.
 
 **Checked against:** https://shakespeare.mit.edu/macbeth/full.html
 
@@ -1405,7 +1407,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries and book-page essays.
 
 **Found:**
 
@@ -1427,7 +1429,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (102 edits); 120 edits on three pages.
+**What was done:** Record rewritten field by field (102 edits); 120 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -1436,6 +1438,7 @@ Status: reviewed.
 - Record labelled Portia's relation to Shylock 'prosecutes in the guise of defending'; she appears as a legal adviser to the court.
 - Book page called Leah Shylock's dead wife and Jessica's mother as fact; the play does not say so in terms.
 - Study page used slogans as act headings.
+- The note on disguise said ‘all three parts’ after naming two; Nerissa is now named.
 
 **Checked against:**
 
@@ -1452,7 +1455,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries and language notes.
 
 **Found:**
 
@@ -1500,7 +1503,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (83 edits); 115 edits on three pages.
+**What was done:** Record rewritten field by field (83 edits); 115 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions and language notes.
 
 **Found:**
 
@@ -1597,7 +1600,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (105 edits); 105 edits on two pages.
+**What was done:** Record rewritten field by field (105 edits); 105 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions.
 
 **Found:**
 
@@ -1880,7 +1883,7 @@ Status: reviewed and corrected.
 
 Status: reviewed and corrected.
 
-**What was done:** Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found.
+**What was done:** Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Checked against:** https://www.gutenberg.org/ebooks/1874
 
@@ -1963,7 +1966,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record rewritten field by field (108 edits); 133 edits on two pages.
+**What was done:** Record rewritten field by field (108 edits); 133 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and act summaries.
 
 **Found:**
 
@@ -1987,7 +1990,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions and act summaries. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -2221,7 +2224,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.
+**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Found:**
 
@@ -2325,7 +2328,7 @@ Status: reviewed and corrected.
 
 Status: reviewed and corrected.
 
-**What was done:** Book page and close reading rewritten. The heroine is called Charlotte throughout, as in Boylan’s translation; the page had also used Lotte.
+**What was done:** Book page and close reading rewritten. The heroine is called Charlotte throughout, as in Boylan’s translation; the page had also used Lotte. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -2344,7 +2347,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** 195 passages rewritten or corrected.
+**What was done:** 195 Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Found:**
 
@@ -2364,7 +2367,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -2473,7 +2476,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.
+**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -2545,7 +2548,7 @@ Status: reviewed and corrected.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.
+**What was done:** Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Clipped paragraphs in the close reading joined up.
 
 **Found:**
 
@@ -2609,12 +2612,13 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play.
+**What was done:** Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries, language notes and book-page essays.
 
 **Found:**
 
 - Close reading called Launce’s speech the first great comic monologue in Shakespeare and the prototype of Bottom and Dogberry; unsupported.
 - Record said that almost every letter in the play goes astray.
+- ‘The Duke finds one under his cloak’ did not say that the cloak is Valentine’s.
 
 **Checked against:** Project Gutenberg text of the play
 
@@ -2627,7 +2631,7 @@ Status: reviewed.
 
 Status: reviewed.
 
-**What was done:** All copy rewritten in the source data.
+**What was done:** All copy rewritten in the source data. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
 
 **Found:**
 
@@ -3024,6 +3028,10 @@ Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
 
+**Found:**
+
+- A missing space ran two words together (‘Faustusfollowed’).
+
 **Checked against:**
 
 - The Astor text or the public-domain text of the works discussed
@@ -3092,6 +3100,10 @@ Status: reviewed, minor or no change.
 Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
+
+**Found:**
+
+- Two sentences ran into the one before without a space.
 
 **Checked against:**
 
@@ -3303,6 +3315,10 @@ Status: reviewed, minor or no change.
 Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
+
+**Found:**
+
+- A missing space ran a date into the next word (‘(1891)are’).
 
 **Checked against:**
 
@@ -3577,6 +3593,10 @@ Status: reviewed and corrected.
 
 **What was done:** Introduction, section headings and book notes rewritten to say what happens in each book at that season.
 
+**Found:**
+
+- The homepage listed Common Sense and The American Crisis under the Fourth of July and the collection page did not; it is now on both.
+
 **Checked against:** https://en.wikisource.org/wiki/What_to_the_Slave_is_the_Fourth_of_July%3F
 
 **Still uncertain:**
@@ -3661,7 +3681,7 @@ Status: reviewed and corrected.
 
 Status: reviewed and corrected.
 
-**What was done:** Titles of books, plays and long poems named in running prose are italic
+**What was done:** ['Titles of books, plays and long poems named in running prose are italic'] Second reading: 28 more titles, mostly newspapers, magazines and less familiar works, set in italics.
 
 **Found:**
 

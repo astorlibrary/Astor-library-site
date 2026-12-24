@@ -19,7 +19,7 @@
   ]
  },
  "a-dolls-house": {
-  "changes": "Targeted edits to the record. Book page read and left as it was.",
+  "changes": "Targeted edits to the record. Book page read and left as it was. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [
    "A note counted 'my house' among the possessives in a line that does not contain it.",
    "The secret was said to have been kept for eight years; that is the length of the marriage, and the loan came later.",
@@ -131,7 +131,8 @@
    "Violet Hunter was said to use a hand-mirror; hers was broken and she used a piece of it.",
    "Jabez Wilson was called ruined; he is not.",
    "'Two wills and an annuity' as motives for murder is true of only one case.",
-   "The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen."
+   "The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen.",
+   "‘By the time they reach it it is on fire’ needed a comma."
   ],
   "pages": [
    "data/books/adventures-of-sherlock-holmes.json",
@@ -340,7 +341,9 @@
  },
  "author-christopher-marlowe": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
-  "issues": [],
+  "issues": [
+   "A missing space ran two words together (‘Faustusfollowed’)."
+  ],
   "pages": [
    "authors/christopher-marlowe"
   ],
@@ -439,7 +442,9 @@
  },
  "author-george-orwell": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
-  "issues": [],
+  "issues": [
+   "Two sentences ran into the one before without a space."
+  ],
   "pages": [
    "authors/george-orwell"
   ],
@@ -718,7 +723,9 @@
  },
  "author-oscar-wilde": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
-  "issues": [],
+  "issues": [
+   "A missing space ran a date into the next word (‘(1891)are’)."
+  ],
   "pages": [
    "authors/oscar-wilde"
   ],
@@ -2012,7 +2019,9 @@
  },
  "season-fourth-of-july": {
   "changes": "Introduction, section headings and book notes rewritten to say what happens in each book at that season.",
-  "issues": [],
+  "issues": [
+   "The homepage listed Common Sense and The American Crisis under the Fourth of July and the collection page did not; it is now on both."
+  ],
   "pages": [
    "seasons/fourth-of-july",
    "scripts/seasonal-data.json"
@@ -2335,9 +2344,7 @@
   ]
  },
  "site:italic-titles": {
-  "changes": [
-   "Titles of books, plays and long poems named in running prose are italic"
-  ],
+  "changes": "['Titles of books, plays and long poems named in running prose are italic'] Second reading: 28 more titles, mostly newspapers, magazines and less familiar works, set in italics.",
   "issues": [
    "Some titles were italic on one page and roman on another"
   ],
@@ -2676,7 +2683,7 @@
   ]
  },
  "the-awakening": {
-  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
+  "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [
    "The passage about the sea was said to come back in the last chapter with almost no alteration; it is shorter, and leaves out a phrase.",
    "Victor was said to be hammering at a shutter; he is mending a corner of the gallery.",
@@ -3113,7 +3120,7 @@
   "uncertain": []
  },
  "the-railway-children": {
-  "changes": "Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found.",
+  "changes": "Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [],
   "pages": [
    "data/books/the-railway-children.json",
@@ -3226,7 +3233,7 @@
   ]
  },
  "the-sorrows-of-young-werther": {
-  "changes": "Book page and close reading rewritten. The heroine is called Charlotte throughout, as in Boylan’s translation; the page had also used Lotte.",
+  "changes": "Book page and close reading rewritten. The heroine is called Charlotte throughout, as in Boylan’s translation; the page had also used Lotte. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "“Lotte” and “Charlotte” were used for the same character."
   ],
@@ -3277,7 +3284,7 @@
   ]
  },
  "the-two-noble-kinsmen": {
-  "changes": "All copy rewritten in the source data.",
+  "changes": "All copy rewritten in the source data. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [
    "Abstract, formulaic prose throughout; facts sound."
   ],
@@ -3473,7 +3480,7 @@
   ]
  },
  "title:a-midsummer-nights-dream": {
-  "changes": "Record rewritten field by field (83 edits); 115 edits on three pages.",
+  "changes": "Record rewritten field by field (83 edits); 115 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions and language notes.",
   "issues": [
    "Record called Bottom the only character not given the drug; Hermia and Helena are not given it either.",
    "Record said forty minutes is how long the fairies are then offstage; Puck returns within the same scene.",
@@ -3524,7 +3531,7 @@
   ]
  },
  "title:antony-and-cleopatra": {
-  "changes": "Record rewritten field by field (118 edits); 94 edits on two pages.",
+  "changes": "Record rewritten field by field (118 edits); 94 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record said Act III changes place thirteen times; it has thirteen scenes, several in the same place.",
    "Record said the lovers died within a year of the fall of Alexandria; both died in the same month.",
@@ -3547,7 +3554,7 @@
   ]
  },
  "title:as-you-like-it": {
-  "changes": "Record rewritten field by field (98 edits); 79 edits on three pages.",
+  "changes": "Record rewritten field by field (98 edits); 79 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions and book-page essays. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record said Rosalind leaves a court 'where one of them is about to be killed'; she is banished, on pain of death if she stays.",
    "Record said Frederick's only reason for banishing Rosalind is that she is liked; he first says that she is her father's daughter.",
@@ -3573,7 +3580,7 @@
   ]
  },
  "title:comedy-of-errors": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions and language notes. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Book page said the Egeon and Emilia frame was Shakespeare’s invention; it comes from the story of Apollonius of Tyre.",
    "Performance entries dated 2005 (Globe) and 2012 (National Theatre) did not match real productions.",
@@ -3598,7 +3605,7 @@
   ]
  },
  "title:coriolanus": {
-  "changes": "Record rewritten field by field (115 edits); 80 edits on two pages.",
+  "changes": "Record rewritten field by field (115 edits); 80 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries.",
   "issues": [
    "Record said 'Alone I did it. Boy!' is the last thing Coriolanus says; he has another speech, wishing for Aufidius within reach of his sword.",
    "Record gave the wrong context for 'Why did you wish me milder?': Volumnia rebukes him after he says it.",
@@ -3698,7 +3705,7 @@
   ]
  },
  "title:henry-iv-part-1": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "A paraphrase of Johnson was inaccurate.",
    "Close reading placed a scene on the eve of Shrewsbury when it comes earlier."
@@ -3717,7 +3724,7 @@
   ]
  },
  "title:henry-iv-part-2": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions, language notes and book-page essays. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "The note on ‘Amurath’ gave the wrong background (Murad III succeeded in 1574 and had his brothers killed)."
   ],
@@ -3735,7 +3742,7 @@
   ]
  },
  "title:henry-v": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries, language notes and book-page essays.",
   "issues": [
    "Record said that nobody on stage comments on the order to kill the prisoners; Gower does.",
    "Claim about ‘forces’ as the first military word removed."
@@ -3754,7 +3761,7 @@
   "uncertain": []
  },
  "title:jekyll-and-hyde": {
-  "changes": 195,
+  "changes": "195 Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [
    "Said the other half of the cane is found in Jekyll's house (it is in Hyde's rooms in Soho)",
    "Placed 'slowly losing hold' after the Regent's Park change",
@@ -3796,7 +3803,7 @@
   "uncertain": []
  },
  "title:king-john": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, language notes and book-page essays.",
   "issues": [
    "Record said the prophet was hanged; his hanging is only ordered.",
    "Record said Arthur climbs down from the wall; he leaps.",
@@ -3842,7 +3849,7 @@
   ]
  },
  "title:loves-labours-lost": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, language notes and book-page essays. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Book page said that Rosaline answers ‘Our wooing doth not end like an old play’; it is the King.",
    "Book page said that all the men’s sonnets go to the wrong people; only Berowne’s and Armado’s letters do.",
@@ -3872,7 +3879,8 @@
    "Said the murder happens within a day of the prophecy (Banquo, 2.1: 'I dreamt last night of the three weird sisters')",
    "Miscounted 'making the green one red' as four monosyllables and a colour",
    "Said Lady Macbeth has no further part to play after the crown (she manages the banquet)",
-   "Placed the murders in the soliloquies"
+   "Placed the murders in the soliloquies",
+   "A quotation cut short inside its own speech marks was printed with single marks inside single marks; the shared function is corrected, which also put right one in The Great Gatsby."
   ],
   "pages": [
    "data/books/macbeth.json",
@@ -3892,7 +3900,7 @@
   ]
  },
  "title:measure-for-measure": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries and book-page essays.",
   "issues": [
    "The context note for Isabella’s ‘If he, which is the top of judgement’ misdescribed the argument.",
    "Record said that four marriages are ordered.",
@@ -3914,7 +3922,7 @@
   ]
  },
  "title:merry-wives-of-windsor": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries and language notes.",
   "issues": [
    "Anne Page’s lines about three hundred pounds a year were called a rhymed couplet; they do not rhyme.",
    "Record said that Mistress Ford receives her letter first.",
@@ -3936,7 +3944,7 @@
   "uncertain": []
  },
  "title:much-ado-about-nothing": {
-  "changes": "Record rewritten field by field (105 edits); 105 edits on two pages.",
+  "changes": "Record rewritten field by field (105 edits); 105 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions.",
   "issues": [
    "Book page used Claudio's line 'O, what men dare do!' as a pull quote for Beatrice's anger. It is now 'O God, that I were a man!', which she speaks.",
    "Record said Claudio never speaks to Hero without an intermediary; he does in 2.1.",
@@ -3985,7 +3993,7 @@
   ]
  },
  "title:richard-ii": {
-  "changes": "Record rewritten field by field (108 edits); 133 edits on two pages.",
+  "changes": "Record rewritten field by field (108 edits); 133 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and act summaries.",
   "issues": [
    "Book page dated the performance for the Essex conspirators to 6 February 1601; the evidence is for 7 February, the day before the rising.",
    "Close reading called the gardeners Richard's; the garden belongs to the Duke of York.",
@@ -4009,7 +4017,7 @@
   ]
  },
  "title:richard-iii": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions and act summaries. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record said Margaret’s curses come true one by one, in order.",
    "Record said Richard speaks for two hundred lines at the opening.",
@@ -4060,7 +4068,7 @@
   ]
  },
  "title:shakespeares-sonnets": {
-  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
   "issues": [
    "Record said that the ‘lilies that fester’ line is spoken by a king in Edward III; it is spoken by the Earl of Warwick.",
    "Record said that Sonnet 126 is the first to call the young man a boy; Sonnet 108 has ‘sweet boy’.",
@@ -4083,7 +4091,7 @@
   ]
  },
  "title:taming-of-the-shrew": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and theme introductions. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record said the phrase ‘kill a wife with kindness’ was invented here; it was already proverbial.",
    "Several unsupported details about productions and films removed."
@@ -4106,13 +4114,14 @@
   ]
  },
  "title:the-merchant-of-venice": {
-  "changes": "Record rewritten field by field (102 edits); 120 edits on three pages.",
+  "changes": "Record rewritten field by field (102 edits); 120 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record described the trial as 'four hundred lines of courtroom prose'; the scene is mainly verse.",
    "Record said Shylock is mentioned in Act V only as the source of a deed of gift; Lorenzo also refers to him.",
    "Record labelled Portia's relation to Shylock 'prosecutes in the guise of defending'; she appears as a legal adviser to the court.",
    "Book page called Leah Shylock's dead wife and Jessica's mother as fact; the play does not say so in terms.",
-   "Study page used slogans as act headings."
+   "Study page used slogans as act headings.",
+   "The note on disguise said ‘all three parts’ after naming two; Nerissa is now named."
   ],
   "pages": [
    "data/books/the-merchant-of-venice.json",
@@ -4154,10 +4163,11 @@
   ]
  },
  "title:the-two-gentlemen-of-verona": {
-  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
+  "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries, language notes and book-page essays.",
   "issues": [
    "Close reading called Launce’s speech the first great comic monologue in Shakespeare and the prototype of Bottom and Dogberry; unsupported.",
-   "Record said that almost every letter in the play goes astray."
+   "Record said that almost every letter in the play goes astray.",
+   "‘The Duke finds one under his cloak’ did not say that the cloak is Valentine’s."
   ],
   "pages": [
    "data/books/the-two-gentlemen-of-verona.json",
@@ -4218,7 +4228,7 @@
   ]
  },
  "title:titus-andronicus": {
-  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record called stuprum the legal term for rape; it covers sexual crimes more widely.",
    "Record said Marcus’s speech lasts forty lines; it is longer.",
@@ -4242,7 +4252,7 @@
   ]
  },
  "title:troilus-and-cressida": {
-  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
+  "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Clipped paragraphs in the close reading joined up.",
   "issues": [
    "Record and page credited William Poel with the first modern production in England (1912). Charles Fry staged the play in London in 1907.",
    "Record said Hector has three scenes to live after Act 4, Scene 5 and four scenes after Act 5, Scene 3; both counts were wrong.",
