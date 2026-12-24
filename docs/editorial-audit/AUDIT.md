@@ -26,28 +26,28 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Author pages | 45 | 31 |
 | Book pages | 161 | 161 |
 | Study guides (overview) | 109 | 100 |
-| Study guide sections | 654 | 614 |
+| Study guide sections | 654 | 615 |
 | Close readings | 90 | 90 |
 | Quiz and revision pages | 12 | 2 |
 | Seasonal collections | 9 | 9 |
 | Study edition pages | 36 | 36 |
-| **Total** | **1,156** | **1,063** |
+| **Total** | **1,156** | **1,064** |
 
-1,038 of these changed by more than ten words. The site had 1,323,179 words before and has 1,419,316 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+1,039 of these changed by more than ten words. The site had 1,323,179 words before and has 1,418,873 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
 | In the 109 records | Number | Wording changed |
 | --- | ---: | ---: |
-| Quotations with their notes | 2,595 | 2,426 |
+| Quotations with their notes | 2,595 | 2,427 |
 | Characters | 1,048 | 823 |
 | Themes | 715 | 641 |
 | Techniques | 746 | 614 |
-| Timeline entries | 1,270 | 519 |
+| Timeline entries | 1,270 | 521 |
 | Places | 626 | 228 |
 | Critics | 174 | 47 |
 | Sections of summary | 631 | 487 |
-| **Total** | **7,805** | **5,785** |
+| **Total** | **7,805** | **5,788** |
 
 Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,130 of them were changed.
 
@@ -62,7 +62,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-503 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+523 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -76,6 +76,8 @@ Counting each of these once, with the 175 daily questions and every page that is
 Habits of style that were removed wherever they occurred: closing sentences that restate a paragraph as a maxim, contrasts set up only to be knocked down, lists of three abstractions, metaphors that explain nothing, rhetorical questions, and analysis that did not say who was speaking or what was happening.
 
 In eleven guides the lists of evidence quoted the author without quotation marks. About 590 phrases across the site are now marked, each one checked against the text.
+
+The technique named beside a quotation is also the right answer in the technique quiz. All 2,271 labelled quotations were read against their labels, and 603 were changed, because the technique could not be seen in the line or because a right answer was being marked wrong. 1,984 quotations carry a label now. Seventy-seven terms keep their definition and note but have no quotation as an example.
 
 ## Before and after
 

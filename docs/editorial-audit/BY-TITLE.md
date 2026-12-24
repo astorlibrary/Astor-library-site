@@ -119,6 +119,7 @@ Status: reviewed.
 - Record said Bertram has only two words when Helena returns; he also says ‘O, pardon!’.
 - Book page gave Drury Lane a share in the first recorded performance, which was at Goodman’s Fields in 1741.
 - Book page implied that part of the 1968 television recording survives.
+- The book page gave four where the text has three.
 
 **Checked against:**
 
@@ -330,6 +331,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered.
+- The timeline said that Dostoevsky died a few months after the book edition; it was about two months.
 
 **Checked against:**
 
@@ -563,6 +565,7 @@ Status: reviewed and corrected.
 - Ivan was said to die of a fall; he is hurt in it, and dies of the illness that follows.
 - 'It's only a bruise' was called the last carefree thing that he says; unsupported.
 - His recognition that his life was a deception was placed at the end; it comes after communion in Chapter XI.
+- A note said that ‘duty’ and ‘considered’ are each repeated in a sentence where only ‘considered’ is.
 
 **Checked against:**
 
@@ -724,6 +727,7 @@ Status: reviewed and corrected.
 - 'I can do both like a prince' was said to be spoken to an empty room; Ferdinand has come in and hears it.
 - The close reading spoke of the Duchess's widowhood in prison; Antonio is alive, though she believes that he is dead.
 - The page said that two children of the marriage are only apparently dead at the time of the tomb-maker's visit without explaining the wax figures; reworded.
+- A note counted sentences in a speech where it should have counted parts of one sentence.
 
 **Checked against:**
 
@@ -744,6 +748,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - Mr Tilly was said to take his ticket out of a policeman's fingers; Benson says only 'the man who had picked it up'.
+- The gap between two stories was given as ten years; it is eleven.
 
 **Checked against:** Project Gutenberg eBooks 72421 and 60339 (about eighty names, dates, places and plot details checked against the two books)
 
@@ -1633,6 +1638,7 @@ Status: reviewed and corrected.
 - Hugh Auld was called a shipbuilder; he was a foreman in a shipyard.
 - The surname was said to be chosen over a breakfast table; not in the text.
 - Douglass's mother was said to have visited 'perhaps five times'; he says four or five.
+- A count in one note was six and should have been seven.
 
 **Checked against:** Standard Ebooks text
 
@@ -1645,6 +1651,10 @@ Status: reviewed and corrected.
 Status: reviewed and corrected.
 
 **What was done:** Record rewritten where aphoristic or abstract. Book page read and left as it was.
+
+**Found:**
+
+- A note said that every sentence of the opening begins in the same way; the first three do.
 
 **Checked against:** Project Gutenberg eBook 36034 (Garnett)
 
@@ -2091,6 +2101,8 @@ Status: reviewed and corrected.
 - The crowd was said to gather at the scaffold three times and to be always unanimous.
 - Two clauses were called ‘grammatically identical’, and another sentence was said to ‘balance on the same verb’; neither is so.
 - The place where Hester kneels in the last scaffold scene was wrongly described.
+- The timeline said that the novel puts Pearl’s birth in the early 1640s and also fifteen or twenty years after the settlement of Boston, which was in 1630. The novel gives no date, and the entry now explains how the date is worked out.
+- The close reading gave the age of Boston as a fact; it is the narrator’s reckoning.
 
 **Checked against:** https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter/text/single-page
 
@@ -2233,6 +2245,7 @@ Status: reviewed.
 - Record said that Sonnet 129 is the only sonnet that addresses nobody; Sonnet 94 also has neither ‘I’ nor ‘you’.
 - Record said that Sonnet 116 was written by a man being left; in the poems that follow it is the poet who has been unfaithful.
 - Record gave the last group twenty-five poems.
+- A count in one note was five and should have been four.
 
 **Checked against:**
 
@@ -2398,6 +2411,7 @@ Status: reviewed.
 - Record implied that only this play keeps the unities; The Comedy of Errors does too.
 - Record attributed the teaching of Caliban to Prospero alone; the Folio gives that speech to Miranda.
 - Book page listed Strachey's account without saying it was unprinted until 1625.
+- A note said that an order is repeated twice more after the lines quoted; it is given once just before them and once just after.
 
 **Checked against:** MIT/Globe text of the play
 
@@ -2754,6 +2768,8 @@ Status: reviewed and corrected.
 - The narrator’s wife was said to have the signal lights pointed out to her; she points them out to him.
 - The milking stool was said to come a page after the first description of a fighting-machine; it follows at once.
 - The first Martian was called the first alien in English fiction to be described so closely; unsupported.
+- A note said that ‘slain’ was repeated a number of times that did not match the passage; it now says that successive phrases begin with it.
+- The close reading said that a passage was eighty words long; it is about seventy.
 
 **Checked against:**
 
@@ -2796,6 +2812,7 @@ Status: reviewed and corrected.
 - Weedon Scott was called a mining engineer; London calls him a mining expert.
 - Jim Hall was said to enter five chapters from the end; he appears only in the last chapter.
 - The page said that White Fang’s nature changes with each owner; London’s argument is that it does not.
+- A note counted the chapters in which the cub has no name wrongly. The count is corrected.
 
 **Checked against:** https://www.gutenberg.org/ebooks/910
 
@@ -2894,6 +2911,7 @@ Status: reviewed and corrected.
 - The page gave ‘eleven separate narratives by nine hands’, ‘passenger lists’ and a body ‘identified by a mark’.
 - Marian’s diary was said to stop in the middle of a sentence.
 - The close reading called the woman’s gesture a warning; Collins does not explain it.
+- A note said that a gravestone was all that Walter could learn of Laura’s death; he had already heard of it from his mother.
 
 **Checked against:**
 
@@ -2942,6 +2960,7 @@ Status: reviewed and corrected.
 - A remark to Jennie was invented.
 - Gilman’s last note was misquoted.
 - In The Giant Wistaria the visitors were said to leave cheerful theories standing; they fall silent.
+- The close reading said that the paper was the only thing in the room that the narrator’s husband let her change; he refuses to have it changed.
 
 **Checked against:**
 
@@ -2960,6 +2979,7 @@ Status: reviewed.
 **Found:**
 
 - The page did not say what happened to the real Walter Calverley.
+- The book page gave the length of the play in a way that the line count does not support.
 
 **Checked against:** Project Gutenberg text of the play (ebook 4255)
 
@@ -3285,6 +3305,10 @@ Status: reviewed and corrected.
 Status: reviewed and corrected.
 
 **What was done:** Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.
+
+**Found:**
+
+- The page said that the creature is described by others for ten chapters before he speaks; he first speaks in Chapter 10.
 
 **Checked against:**
 
@@ -3803,6 +3827,11 @@ Status: not published, not edited.
 Status: reviewed and corrected.
 
 **What was done:** Definitions rewritten in plainer words where they were abstract
+
+**Found:**
+
+- The technique named beside a quotation is the answer in the technique quiz and the example in the list of literary terms. All 2,271 labelled quotations were read against their labels, and 603 were changed: many labels described the scene and not the line, called ordinary dialogue ‘direct address’, or found free indirect style in words that a character speaks aloud. 1,984 quotations now carry a label. Seventy-seven terms have a definition and a note but no quotation as an example.
+- A form that runs through a whole work, such as the couplets of Pope or the stanza of *Venus and Adonis*, could be offered by the quiz as a wrong answer. It can no longer be.
 
 ### Close reading: The Cricket on the Hearth
 
