@@ -115,12 +115,12 @@
   ],
   "sources": [
    "Text of the novel (Standard Ebooks)",
-   "https://americanheritage.com/missing-huck-and-jim"
+   "https://americanheritage.com/missing-huck-and-jim",
+   "https://muse.jhu.edu/article/440165/summary",
+   "https://marktwainproject.org/writings/huck-finn/editorial_matter/back_matter/appendixes/huck-finn-appendix-f/"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Twain’s remark about ‘a sound heart and a deformed conscience’ is from general knowledge."
-  ]
+  "uncertain": []
  },
  "adventures-of-sherlock-holmes": {
   "changes": "Record, book page and close reading rewritten where aphoristic or abstract.",
@@ -163,11 +163,12 @@
    "passage-room/alice-in-wonderland-who-are-you"
   ],
   "sources": [
-   "Text of the book (Standard Ebooks)"
+   "Text of the book (Standard Ebooks)",
+   "https://schnark.github.io/lewis-carroll/html/aaiw/preface.html"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Carroll's 1896 answer to the riddle, the forty-two illustrations and the history of mock turtle soup are from general knowledge."
+   "The history of mock turtle soup is from general knowledge."
   ]
  },
  "american-christmas-stories": {
@@ -934,12 +935,11 @@
   ],
   "sources": [
    "Text of the novel (Project Gutenberg)",
-   "https://en.wikipedia.org/wiki/The_Call_of_the_Wild"
+   "https://en.wikipedia.org/wiki/The_Call_of_the_Wild",
+   "https://www.gutenberg.org/ebooks/4953"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Roosevelt's part in the 'nature fakers' dispute and London's 1908 essay are from general knowledge."
-  ]
+  "uncertain": []
  },
  "carmilla": {
   "changes": "Targeted edits to the record; two paragraphs of page copy revised.",
@@ -1139,9 +1139,7 @@
    "https://www.gutenberg.org/ebooks/37701"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The pamphlet of 1772 on the Excise is from general knowledge."
-  ]
+  "uncertain": []
  },
  "cricket-on-the-hearth": {
   "changes": "Record corrected; book page consolidated by removing three sections that repeated the introduction.",
@@ -1231,11 +1229,13 @@
    "passage-room/dorian-gray-preface"
   ],
   "sources": [
-   "Text of the 1891 edition (Standard Ebooks)"
+   "Text of the 1891 edition (Standard Ebooks)",
+   "https://famous-trials.com/wilde/346-literarypart",
+   "https://www.gutenberg.org/ebooks/33689"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Carson's cross-examination, Wilde's letters to the newspapers and to an undergraduate, and Stoddart's cuts are given from general knowledge of the published record."
+   "Wilde’s letter to an undergraduate and Stoddart’s cuts are from general knowledge."
   ]
  },
  "dracula": {
@@ -1342,11 +1342,13 @@
   ],
   "sources": [
    "Standard Ebooks text",
-   "https://en.wikipedia.org/wiki/Ethan_Frome"
+   "https://en.wikipedia.org/wiki/Ethan_Frome",
+   "https://standardebooks.org/ebooks/edith-wharton/ethan-frome/text/introduction",
+   "https://www.litcharts.com/lit/ethan-frome"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Wharton's 1922 introduction, her remark in A Backward Glance, the Lenox accident of 1904 and Trilling's essay are from general knowledge."
+   "Wharton’s remark in A Backward Glance and Trilling’s essay are from general knowledge."
   ]
  },
  "explore-and-search": {
@@ -1398,7 +1400,8 @@
    "Glumdalclitch was called the only person in four voyages who loves him, and his first thought on escaping was said to be of her grief; both overstated.",
    "Nagasaki was called the one real country that Gulliver visits.",
    "Thackeray was said to have softened his view later; unsupported and removed.",
-   "A Modest Proposal was tied to a famine; reworded."
+   "A Modest Proposal was tied to a famine; reworded.",
+   "The page said that Orwell thought Swift’s disgust with the human body spoiled the last voyage. His essay says only that it is dominant in Part IV, and that it does not come as a surprise."
   ],
   "pages": [
    "data/books/gullivers-travels.json",
@@ -1407,11 +1410,13 @@
   ],
   "sources": [
    "Standard Ebooks text",
-   "https://www.gutenberg.org/ebooks/29363"
+   "https://www.gutenberg.org/ebooks/29363",
+   "https://theanarchistlibrary.org/library/george-orwell-politics-vs-literature",
+   "https://kirkcenter.org/schall/our-rascally-world/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Swift’s letter to Pope, Orwell’s remarks and the political identifications are from general knowledge."
+   "The political identifications are from general knowledge."
   ]
  },
  "heart-of-darkness": {
@@ -1529,12 +1534,11 @@
   "sources": [
    "Project Gutenberg text of the play (ebook 100)",
    "Book of Common Prayer (1559), baptism service",
-   "Spedding's division of the play (1850), general reference knowledge"
+   "Spedding's division of the play (1850), general reference knowledge",
+   "https://twentytrees.co.uk/History/Books/Thing/Life-and-Letters-of-Henry-Wotton.html"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Wotton's letter on the Globe fire was not re-checked at source."
-  ]
+  "uncertain": []
  },
  "home-to-harlem": {
   "changes": "Three overlapping descriptions merged.",
@@ -1612,11 +1616,12 @@
    "passage-room/tintern-abbey-sense-sublime"
   ],
   "sources": [
-   "Project Gutenberg eBook 9622"
+   "Project Gutenberg eBook 9622",
+   "https://www.gutenberg.org/ebooks/27600"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The Fenwick notes, Shelvocke's voyage, Darwin's Zoonomia, Southey's review and later revisions are from general knowledge."
+   "The Fenwick notes, Shelvocke’s voyage, Southey’s review and later revisions are from general knowledge."
   ]
  },
  "m-r-james-collected-ghost-stories": {
@@ -1675,11 +1680,13 @@
    "passage-room/moby-dick-call-me-ishmael"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://muse.jhu.edu/article/508049",
+   "https://en.wikipedia.org/wiki/Moby_Dick%E2%80%94Rehearsed"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The revival (Weaver, Kent, Lawrence), C. L. R. James, Morrison and Welles are from general knowledge."
+   "Kent, Lawrence, C. L. R. James and Morrison are from general knowledge."
   ]
  },
  "mrs-dalloway": {
@@ -1697,11 +1704,12 @@
    "passage-room/mrs-dalloway-flowers-herself"
   ],
   "sources": [
-   "Standard Ebooks text"
+   "Standard Ebooks text",
+   "https://mendelson.org/VirginiaWoolf/MrsDalloway-Introduction.pdf"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The Modern Library introduction, Woolf's diary, the War Office committee of 1922 and the biography are from general knowledge."
+   "Woolf’s diary, the War Office committee of 1922 and the biography are from general knowledge."
   ]
  },
  "narrative-of-the-life-of-frederick-douglass": {
@@ -1739,7 +1747,7 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Dostoevsky's letter to his brother about the censor, and the allusions to Diderot and Plato, are from general knowledge."
+   "The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge."
   ]
  },
  "oroonoko": {
@@ -1770,12 +1778,12 @@
    "https://en.wikipedia.org/wiki/Pamela_(paintings)",
    "https://www.tate.org.uk/art/artworks/highmore-four-scenes-from-samuel-richardsons-pamela-65649",
    "https://en.wikipedia.org/wiki/La_buona_figliuola",
-   "https://en.wikipedia.org/wiki/Shamela"
+   "https://en.wikipedia.org/wiki/Shamela",
+   "https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Sources differ on whether the first London stage version was acted in 1741 or 1742 and on who wrote it, so the page gives the winter and no author.",
-   "Goldoni’s play of 1750 is described from general knowledge."
+   "Sources differ on whether the first London stage version was acted in 1741 or 1742 and on who wrote it, so the page gives the winter and no author."
   ]
  },
  "paradise-lost": {
@@ -1868,11 +1876,13 @@
    "books/puddnhead-wilson"
   ],
   "sources": [
-   "Project Gutenberg eBook 102"
+   "Project Gutenberg eBook 102",
+   "https://www.gutenberg.org/ebooks/3185",
+   "https://archive.spectator.co.uk/article/20th-may-1955/26/books"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The history of fingerprinting (Herschel, Faulds, Galton), Leavis and Fiedler, and Twain's account of the 'literary Caesarean operation' are from general knowledge."
+   "The history of fingerprinting (Herschel, Faulds, Galton) is from general knowledge."
   ]
  },
  "pygmalion": {
@@ -1925,11 +1935,12 @@
   "sources": [
    "Standard Ebooks text",
    "https://www.gutenberg.org/ebooks/5427",
-   "https://www.gutenberg.org/ebooks/381"
+   "https://www.gutenberg.org/ebooks/381",
+   "https://www.historytoday.com/archive/daniel-defoe-put-pillory"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Defoe’s pillory, Joyce’s lecture and Watt are from general knowledge."
+   "The wording of Joyce’s lecture and Watt’s argument are from general knowledge."
   ]
  },
  "scholarly-editions": {
@@ -2205,11 +2216,13 @@
    "passage-room/sign-of-four-seven-per-cent"
   ],
   "sources": [
-   "Project Gutenberg eBook 2097"
+   "Project Gutenberg eBook 2097",
+   "https://oscarwildesociety.co.uk/event/plaque-at-langham-hotel/",
+   "https://en.wikipedia.org/wiki/Joseph_Marshall_Stoddart"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Doyle's phrase 'a golden evening', Meyer's novel of 1974 and Freud's papers on cocaine are from general knowledge."
+   "Meyer’s novel of 1974 and Freud’s papers on cocaine are from general knowledge."
   ]
  },
  "sir-thomas-more": {
@@ -2618,12 +2631,11 @@
   "sources": [
    "Text of the novel",
    "https://www.gutenberg.org/ebooks/110 (prefaces of 1891 and 1892)",
-   "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles"
+   "https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles",
+   "https://broadviewpress.com/?p=9461"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Names of the two sketches published separately in 1891 are from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-adventures-of-tom-sawyer": {
   "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
@@ -2677,11 +2689,12 @@
    "books/the-awakening"
   ],
   "sources": [
-   "https://standardebooks.org/ebooks/kate-chopin/the-awakening"
+   "https://standardebooks.org/ebooks/kate-chopin/the-awakening",
+   "https://www.literaryladiesguide.com/?p=2739"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Louisiana law on married women's property, Seyersted, Cather's review and Toth's findings about the St Louis libraries are from general knowledge."
+   "Louisiana law on married women’s property, Seyersted, the exact words of Cather’s review and Toth’s findings about the St Louis libraries are from general knowledge."
   ]
  },
  "the-blue-castle": {
@@ -2709,11 +2722,12 @@
   "sources": [
    "https://www.gutenberg.org/ebooks/28054",
    "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)",
-   "https://en.wikipedia.org/wiki/The_Brothers_Karamazov"
+   "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
+   "https://orthochristian.com/134783.html"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Bakhtin, the letters to Lyubimov and the date of the visit to Optina are from general knowledge."
+   "Bakhtin and the letters to Lyubimov are from general knowledge."
   ]
  },
  "the-chimes": {
@@ -2745,11 +2759,13 @@
   "sources": [
    "Maude translation (Internet Archive transcription)",
    "https://open.lib.umn.edu/ivanilich/chapter/the-writing-and-publication-of-the-novel/",
-   "https://en.tchaikovsky-research.net/pages/Tolstoy"
+   "https://en.tchaikovsky-research.net/pages/Tolstoy",
+   "https://www.vqronline.org/node/15961",
+   "https://www.acsu.buffalo.edu/~degray/CP04/Heidegger%20-%20Death%20and%20Resoluteness%20-%202.pdf"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Stasov’s letter, Heidegger’s footnote and Nabokov’s opinion are from general knowledge."
+   "Stasov’s letter is from general knowledge."
   ]
  },
  "the-diary-of-a-nobody": {
@@ -2959,11 +2975,12 @@
    "passage-room/man-who-was-thursday-victoria"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/1695"
+   "https://www.gutenberg.org/ebooks/1695",
+   "https://www3.dbu.edu/mitchell/chesterton_thursday_2.htm"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Chesterton’s comments on Sunday (Nature, not God) and the dating of his introduction to Job (1907) are from general knowledge."
+   "The date of Chesterton’s introduction to Job (1907) is from general knowledge."
   ]
  },
  "the-metamorphosis": {
@@ -3068,11 +3085,13 @@
    "passage-room/the-prince-feared-or-loved"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/1232"
+   "https://www.gutenberg.org/ebooks/1232",
+   "https://iep.utm.edu/machiave/",
+   "https://iris.unitn.it/retrieve/5770428c-bae9-4d36-a89f-c947296df041/Tegli_inglese_Mordeglia.pdf"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "First intended for Giuliano de’ Medici; Nifo’s borrowing of 1523; the commission for the Florentine Histories; Gentillet (1576); Isaiah Berlin (1972); the Arno diversion: stated from general knowledge."
+   "Gentillet’s book of 1576 and Isaiah Berlin’s essay of 1972 are from general knowledge."
   ]
  },
  "the-puritan": {
@@ -3216,11 +3235,12 @@
    "passage-room/werther-wonderful-serenity"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/2527"
+   "https://www.gutenberg.org/ebooks/2527",
+   "https://www.napoleon.org/en/history-of-the-two-empires/articles/erfurt-1808-the-emperor-honours-german-literature/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Napoleon’s remark to Goethe, the fashion for Werther’s clothes and Goethe’s later remarks about rereading the book are reported from general knowledge."
+   "What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’."
   ]
  },
  "the-tower": {
@@ -3359,12 +3379,14 @@
   ],
   "sources": [
    "https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white/text/single-page",
-   "https://www.gutenberg.org/ebooks/583"
+   "https://www.gutenberg.org/ebooks/583",
+   "https://wilkie-collins.info/play_winwh.htm",
+   "https://en.wikipedia.org/wiki/The_Woman_in_White_(1982_TV_series)",
+   "https://filmsandfestivals.britishcouncil.org/projects/the-woman-in-white"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The first sentence follows Standard Ebooks (‘a woman’s patience’); the original has ‘a Woman’s patience’.",
-   "The Olympic Theatre play of 1871 and the television versions of 1982 and 1997 are from general knowledge."
+   "The first sentence follows Standard Ebooks (‘a woman’s patience’); the original has ‘a Woman’s patience’."
   ]
  },
  "the-yellow-wallpaper-and-the-giant-wistaria": {
@@ -3666,12 +3688,13 @@
   "sources": [
    "Folger/Globe text of the play",
    "Royal Shakespeare Company and Folger pages already cited on the book page",
-   "https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB"
+   "https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB",
+   "https://www.folger.edu/blogs/shakespeare-and-beyond/hamlet-frances-de-la-tour-jonathan-croall/"
   ],
   "status": "reviewed",
   "uncertain": [
    "The lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.",
-   "Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked."
+   "The Tennant/Stewart and Warner productions are described from general knowledge."
   ]
  },
  "title:henry-iv-part-1": {
@@ -3766,12 +3789,11 @@
   ],
   "sources": [
    "MIT/Globe text of the play",
-   "https://www.gutenberg.org/ebooks/6400"
+   "https://www.gutenberg.org/ebooks/6400",
+   "https://en.wikipedia.org/wiki/Caesar_(Mercury_Theatre)"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Welles’s staging details are from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:king-john": {
   "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play.",
@@ -3833,11 +3855,14 @@
    "passage-room/loves-labours-lost-womens-eyes/"
   ],
   "sources": [
-   "Project Gutenberg text of the play"
+   "Project Gutenberg text of the play",
+   "https://theshakespeareblog.com/2015/05/peter-brook-at-the-va/",
+   "https://en.wikipedia.org/wiki/Walter_Cope",
+   "https://en.wikipedia.org/wiki/Robert_Tofte"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Details of Brook’s 1946 production, Cope’s letter and Tofte’s Alba are general knowledge."
+   "The wording of Cope’s letter is from general knowledge."
   ]
  },
  "title:macbeth": {
@@ -3974,11 +3999,13 @@
   ],
   "sources": [
    "MIT/Globe text of the play",
-   "Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened"
+   "Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened",
+   "https://www.shakespeare.org.uk/explore-shakespeare/blogs/two-understated-productions-richard-ii/",
+   "https://www.londontheatre.co.uk/reviews/richard-ii"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Details of Kean's 1857 procession, the 2005 Old Vic production and An Age of Kings: general reference knowledge, not checked."
+   "Details of An Age of Kings are from general knowledge."
   ]
  },
  "title:richard-iii": {
@@ -3997,11 +4024,12 @@
    "MIT/Globe text of the play",
    "https://en.wikipedia.org/wiki/Arthur_Hughes_(British_actor)",
    "https://en.wikipedia.org/wiki/Richard_III_(1699_play)",
-   "https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii"
+   "https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii",
+   "https://www.gutenberg.org/ebooks/41609"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Manningham’s anecdote about Burbage, the RSC Dudley set, and the 1990 Eyre/McKellen details are from general knowledge and were not checked."
+   "The RSC Dudley set and the 1990 Eyre/McKellen details are from general knowledge."
   ]
  },
  "title:romeo-and-juliet": {
@@ -4160,12 +4188,12 @@
   ],
   "sources": [
    "MIT/Globe text of the play",
-   "https://en.wikipedia.org/wiki/The_Winter%27s_Tale"
+   "https://en.wikipedia.org/wiki/The_Winter%27s_Tale",
+   "https://rsc.org.uk/the-winters-tale/past-productions/david-farr-2009-production",
+   "https://www.gutenberg.org/ebooks/66222"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "The bear made of book pages in David Farr’s 2009 RSC production and Kemble’s 1802 revival are general knowledge."
-  ]
+  "uncertain": []
  },
  "title:timon-of-athens": {
   "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept.",
@@ -4307,11 +4335,12 @@
    "passage-room/uncle-toms-cabin-ice"
   ],
   "sources": [
-   "https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page"
+   "https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page",
+   "https://www.gutenberg.org/ebooks/6702"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The history of the stage versions, the death of Stowe’s son, Delany’s criticism and the story of the crossing at Ripley are from general knowledge."
+   "The history of the stage versions, Delany’s criticism and the story of the crossing at Ripley are from general knowledge."
   ]
  },
  "utopia": {
@@ -4325,12 +4354,12 @@
   ],
   "sources": [
    "https://www.gutenberg.org/ebooks/2130",
-   "https://www.thelatinlibrary.com/more.html"
+   "https://www.thelatinlibrary.com/more.html",
+   "https://orbi.uliege.be/bitstream/2268/222653/1/RENAUD%20ADAM.pdf",
+   "https://emls.artsci.utoronto.ca/01-2/lakoutop.html"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The account of the four early editions and of More’s share in them is from general knowledge."
-  ]
+  "uncertain": []
  },
  "victorian-ghost-stories": {
   "changes": "Page copy rewritten; repeated section notes removed.",
@@ -4365,11 +4394,12 @@
   ],
   "sources": [
    "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/text/single-page",
-   "https://en.wikipedia.org/wiki/The_War_of_the_Worlds"
+   "https://en.wikipedia.org/wiki/The_War_of_the_Worlds",
+   "https://ia804706.us.archive.org/15/items/warofworlds00welluoft/warofworlds00welluoft.pdf"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Wells’s revisions for the book, his brother Frank’s remark about Tasmania and the details of the film and television versions are from general knowledge."
+   "Wells’s revisions for the book and the details of the film and television versions are from general knowledge. The first edition is dedicated to his brother Frank, ‘this rendering of his idea’; the remark about Tasmania is known only at second hand."
   ]
  },
  "white-fang": {

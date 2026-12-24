@@ -21,10 +21,8 @@ Status: reviewed and corrected.
 
 - Text of the novel (Standard Ebooks)
 - https://americanheritage.com/missing-huck-and-jim
-
-**Still uncertain:**
-
-- Twain’s remark about ‘a sound heart and a deformed conscience’ is from general knowledge.
+- https://muse.jhu.edu/article/440165/summary
+- https://marktwainproject.org/writings/huck-finn/editorial_matter/back_matter/appendixes/huck-finn-appendix-f/
 
 ### The Adventures of Sherlock Holmes
 
@@ -100,11 +98,14 @@ Status: reviewed and corrected.
 - The published book was said to more than double the manuscript; it is not quite twice as long.
 - Disney's film was said to have fixed the image 'for a century'; it was released in 1951.
 
-**Checked against:** Text of the book (Standard Ebooks)
+**Checked against:**
+
+- Text of the book (Standard Ebooks)
+- https://schnark.github.io/lewis-carroll/html/aaiw/preface.html
 
 **Still uncertain:**
 
-- Carroll's 1896 answer to the riddle, the forty-two illustrations and the history of mock turtle soup are from general knowledge.
+- The history of mock turtle soup is from general knowledge.
 
 ### All’s Well That Ends Well
 
@@ -288,11 +289,14 @@ Status: reviewed and corrected.
 - The swim was described as a few yards of shallow water; unsupported.
 - The 'courageous soul' speech was called the last piece of dialogue; it is not.
 
-**Checked against:** https://standardebooks.org/ebooks/kate-chopin/the-awakening
+**Checked against:**
+
+- https://standardebooks.org/ebooks/kate-chopin/the-awakening
+- https://www.literaryladiesguide.com/?p=2739
 
 **Still uncertain:**
 
-- Louisiana law on married women's property, Seyersted, Cather's review and Toth's findings about the St Louis libraries are from general knowledge.
+- Louisiana law on married women’s property, Seyersted, the exact words of Cather’s review and Toth’s findings about the St Louis libraries are from general knowledge.
 
 ### Bartleby, the Scrivener
 
@@ -331,10 +335,11 @@ Status: reviewed and corrected.
 - https://www.gutenberg.org/ebooks/28054
 - https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)
 - https://en.wikipedia.org/wiki/The_Brothers_Karamazov
+- https://orthochristian.com/134783.html
 
 **Still uncertain:**
 
-- Bakhtin, the letters to Lyubimov and the date of the visit to Optina are from general knowledge.
+- Bakhtin and the letters to Lyubimov are from general knowledge.
 
 ### The Call of the Wild
 
@@ -353,10 +358,7 @@ Status: reviewed and corrected.
 
 - Text of the novel (Project Gutenberg)
 - https://en.wikipedia.org/wiki/The_Call_of_the_Wild
-
-**Still uncertain:**
-
-- Roosevelt's part in the 'nature fakers' dispute and London's 1908 essay are from general knowledge.
+- https://www.gutenberg.org/ebooks/4953
 
 ### Carmilla
 
@@ -473,10 +475,6 @@ Status: reviewed and corrected.
 - Project Gutenberg eBooks 147 and 3741
 - https://www.gutenberg.org/ebooks/37701
 
-**Still uncertain:**
-
-- The pamphlet of 1772 on the Excise is from general knowledge.
-
 ### A Connecticut Yankee in King Arthur’s Court
 
 Status: reviewed and corrected.
@@ -570,10 +568,12 @@ Status: reviewed and corrected.
 - Maude translation (Internet Archive transcription)
 - https://open.lib.umn.edu/ivanilich/chapter/the-writing-and-publication-of-the-novel/
 - https://en.tchaikovsky-research.net/pages/Tolstoy
+- https://www.vqronline.org/node/15961
+- https://www.acsu.buffalo.edu/~degray/CP04/Heidegger%20-%20Death%20and%20Resoluteness%20-%202.pdf
 
 **Still uncertain:**
 
-- Stasov’s letter, Heidegger’s footnote and Nabokov’s opinion are from general knowledge.
+- Stasov’s letter is from general knowledge.
 
 ### Depth pass shakespeare
 
@@ -797,10 +797,12 @@ Status: reviewed and corrected.
 
 - Standard Ebooks text
 - https://en.wikipedia.org/wiki/Ethan_Frome
+- https://standardebooks.org/ebooks/edith-wharton/ethan-frome/text/introduction
+- https://www.litcharts.com/lit/ethan-frome
 
 **Still uncertain:**
 
-- Wharton's 1922 introduction, her remark in A Backward Glance, the Lenox accident of 1904 and Trilling's essay are from general knowledge.
+- Wharton’s remark in A Backward Glance and Trilling’s essay are from general knowledge.
 
 ### Frankenstein; or, The Modern Prometheus
 
@@ -889,15 +891,18 @@ Status: reviewed and corrected.
 - Nagasaki was called the one real country that Gulliver visits.
 - Thackeray was said to have softened his view later; unsupported and removed.
 - A Modest Proposal was tied to a famine; reworded.
+- The page said that Orwell thought Swift’s disgust with the human body spoiled the last voyage. His essay says only that it is dominant in Part IV, and that it does not come as a surprise.
 
 **Checked against:**
 
 - Standard Ebooks text
 - https://www.gutenberg.org/ebooks/29363
+- https://theanarchistlibrary.org/library/george-orwell-politics-vs-literature
+- https://kirkcenter.org/schall/our-rascally-world/
 
 **Still uncertain:**
 
-- Swift’s letter to Pope, Orwell’s remarks and the political identifications are from general knowledge.
+- The political identifications are from general knowledge.
 
 ### Hamlet
 
@@ -920,11 +925,12 @@ Status: reviewed.
 - Folger/Globe text of the play
 - Royal Shakespeare Company and Folger pages already cited on the book page
 - https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB
+- https://www.folger.edu/blogs/shakespeare-and-beyond/hamlet-frances-de-la-tour-jonathan-croall/
 
 **Still uncertain:**
 
 - The lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.
-- Tennant/Stewart, Warner, de la Tour (1979), Peake (2014) and Booth's hundred nights: general reference knowledge, not checked.
+- The Tennant/Stewart and Warner productions are described from general knowledge.
 
 ### The Haunted Man and the Ghost’s Bargain
 
@@ -1106,10 +1112,7 @@ Status: reviewed.
 - Project Gutenberg text of the play (ebook 100)
 - Book of Common Prayer (1559), baptism service
 - Spedding's division of the play (1850), general reference knowledge
-
-**Still uncertain:**
-
-- Wotton's letter on the Globe fire was not re-checked at source.
+- https://twentytrees.co.uk/History/Books/Thing/Life-and-Letters-of-Henry-Wotton.html
 
 ### Home to Harlem
 
@@ -1210,10 +1213,7 @@ Status: reviewed.
 
 - MIT/Globe text of the play
 - https://www.gutenberg.org/ebooks/6400
-
-**Still uncertain:**
-
-- Welles’s staging details are from general knowledge.
+- https://en.wikipedia.org/wiki/Caesar_(Mercury_Theatre)
 
 ### King John
 
@@ -1299,11 +1299,16 @@ Status: reviewed.
 - Dates of composition differed between pages.
 - A note claimed a century of neglect that conflicted with the 1839 revival.
 
-**Checked against:** Project Gutenberg text of the play
+**Checked against:**
+
+- Project Gutenberg text of the play
+- https://theshakespeareblog.com/2015/05/peter-brook-at-the-va/
+- https://en.wikipedia.org/wiki/Walter_Cope
+- https://en.wikipedia.org/wiki/Robert_Tofte
 
 **Still uncertain:**
 
-- Details of Brook’s 1946 production, Cope’s letter and Tofte’s Alba are general knowledge.
+- The wording of Cope’s letter is from general knowledge.
 
 ### Lyrical Ballads
 
@@ -1322,11 +1327,14 @@ Status: reviewed and corrected.
 - The book was said to be issued in Bristol by Cottle; it was printed there and most copies were sold to J. and A. Arch of London.
 - The close reading said that Wordsworth avoids the word 'spirit', which he uses, and that the Preface described how the two poets divided the work, which Coleridge does in Biographia Literaria.
 
-**Checked against:** Project Gutenberg eBook 9622
+**Checked against:**
+
+- Project Gutenberg eBook 9622
+- https://www.gutenberg.org/ebooks/27600
 
 **Still uncertain:**
 
-- The Fenwick notes, Shelvocke's voyage, Darwin's Zoonomia, Southey's review and later revisions are from general knowledge.
+- The Fenwick notes, Shelvocke’s voyage, Southey’s review and later revisions are from general knowledge.
 
 ### M. R. James: Collected Ghost Stories
 
@@ -1384,11 +1392,14 @@ Status: reviewed and corrected.
 - Four more blue cards were said to appear; there are five.
 - The number of chases was given as five without any evidence.
 
-**Checked against:** https://www.gutenberg.org/ebooks/1695
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/1695
+- https://www3.dbu.edu/mitchell/chesterton_thursday_2.htm
 
 **Still uncertain:**
 
-- Chesterton’s comments on Sunday (Nature, not God) and the dating of his introduction to Job (1907) are from general knowledge.
+- The date of Chesterton’s introduction to Job (1907) is from general knowledge.
 
 ### Measure for Measure
 
@@ -1526,11 +1537,15 @@ Status: reviewed and corrected.
 - Six people were said to read the coin after Ahab; there are seven.
 - A line from Ahab's last speech was called his last words.
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://muse.jhu.edu/article/508049
+- https://en.wikipedia.org/wiki/Moby_Dick%E2%80%94Rehearsed
 
 **Still uncertain:**
 
-- The revival (Weaver, Kent, Lawrence), C. L. R. James, Morrison and Welles are from general knowledge.
+- Kent, Lawrence, C. L. R. James and Morrison are from general knowledge.
 
 ### The Moonstone
 
@@ -1569,11 +1584,14 @@ Status: reviewed and corrected.
 - An opening sentence was said to withhold its verb for forty words.
 - The girlhood scene was dated thirty-four years earlier as if the text said so.
 
-**Checked against:** Standard Ebooks text
+**Checked against:**
+
+- Standard Ebooks text
+- https://mendelson.org/VirginiaWoolf/MrsDalloway-Introduction.pdf
 
 **Still uncertain:**
 
-- The Modern Library introduction, Woolf's diary, the War Office committee of 1922 and the biography are from general knowledge.
+- Woolf’s diary, the War Office committee of 1922 and the biography are from general knowledge.
 
 ### Much Ado About Nothing
 
@@ -1629,7 +1647,7 @@ Status: reviewed and corrected.
 
 **Still uncertain:**
 
-- Dostoevsky's letter to his brother about the censor, and the allusions to Diderot and Plato, are from general knowledge.
+- The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge.
 
 ### The Odyssey
 
@@ -1717,11 +1735,11 @@ Status: reviewed and corrected.
 - https://www.tate.org.uk/art/artworks/highmore-four-scenes-from-samuel-richardsons-pamela-65649
 - https://en.wikipedia.org/wiki/La_buona_figliuola
 - https://en.wikipedia.org/wiki/Shamela
+- https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/
 
 **Still uncertain:**
 
 - Sources differ on whether the first London stage version was acted in 1741 or 1742 and on who wrote it, so the page gives the winter and no author.
-- Goldoni’s play of 1750 is described from general knowledge.
 
 ### Paradise Lost
 
@@ -1781,11 +1799,15 @@ Status: reviewed and corrected.
 - The Importance of Being Earnest was said to open three months before the first trial; it was less than two.
 - The timeline said that Wilde declined to confirm the source of the yellow book, while the page said that he had named one. His letter says that it was partly suggested by A rebours.
 
-**Checked against:** Text of the 1891 edition (Standard Ebooks)
+**Checked against:**
+
+- Text of the 1891 edition (Standard Ebooks)
+- https://famous-trials.com/wilde/346-literarypart
+- https://www.gutenberg.org/ebooks/33689
 
 **Still uncertain:**
 
-- Carson's cross-examination, Wilde's letters to the newspapers and to an undergraduate, and Stoddart's cuts are given from general knowledge of the published record.
+- Wilde’s letter to an undergraduate and Stoddart’s cuts are from general knowledge.
 
 ### Pride and Prejudice
 
@@ -1820,11 +1842,15 @@ Status: reviewed and corrected.
 - A note placed Chapter 18 ‘a few chapters’ after Chapter 8.
 - The page and close reading spoke of Machiavelli’s ‘exile’; he was dismissed, imprisoned and released, and lived on his farm near Florence.
 
-**Checked against:** https://www.gutenberg.org/ebooks/1232
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/1232
+- https://iep.utm.edu/machiave/
+- https://iris.unitn.it/retrieve/5770428c-bae9-4d36-a89f-c947296df041/Tegli_inglese_Mordeglia.pdf
 
 **Still uncertain:**
 
-- First intended for Giuliano de’ Medici; Nifo’s borrowing of 1523; the commission for the Florentine Histories; Gentillet (1576); Isaiah Berlin (1972); the Arno diversion: stated from general knowledge.
+- Gentillet’s book of 1576 and Isaiah Berlin’s essay of 1972 are from general knowledge.
 
 ### The Puritan
 
@@ -1950,10 +1976,12 @@ Status: reviewed.
 
 - MIT/Globe text of the play
 - Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened
+- https://www.shakespeare.org.uk/explore-shakespeare/blogs/two-understated-productions-richard-ii/
+- https://www.londontheatre.co.uk/reviews/richard-ii
 
 **Still uncertain:**
 
-- Details of Kean's 1857 procession, the 2005 Old Vic production and An Age of Kings: general reference knowledge, not checked.
+- Details of An Age of Kings are from general knowledge.
 
 ### Richard III
 
@@ -1973,10 +2001,11 @@ Status: reviewed.
 - https://en.wikipedia.org/wiki/Arthur_Hughes_(British_actor)
 - https://en.wikipedia.org/wiki/Richard_III_(1699_play)
 - https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii
+- https://www.gutenberg.org/ebooks/41609
 
 **Still uncertain:**
 
-- Manningham’s anecdote about Burbage, the RSC Dudley set, and the 1990 Eyre/McKellen details are from general knowledge and were not checked.
+- The RSC Dudley set and the 1990 Eyre/McKellen details are from general knowledge.
 
 ### The Rime of the Ancient Mariner
 
@@ -2008,10 +2037,11 @@ Status: reviewed and corrected.
 - Standard Ebooks text
 - https://www.gutenberg.org/ebooks/5427
 - https://www.gutenberg.org/ebooks/381
+- https://www.historytoday.com/archive/daniel-defoe-put-pillory
 
 **Still uncertain:**
 
-- Defoe’s pillory, Joyce’s lecture and Watt are from general knowledge.
+- The wording of Joyce’s lecture and Watt’s argument are from general knowledge.
 
 ### Romeo and Juliet
 
@@ -2216,11 +2246,15 @@ Status: reviewed and corrected.
 
 **What was done:** Record, book page and close reading rewritten; the existing correct statement about the Andamanese (not cannibals, no blowpipes) kept.
 
-**Checked against:** Project Gutenberg eBook 2097
+**Checked against:**
+
+- Project Gutenberg eBook 2097
+- https://oscarwildesociety.co.uk/event/plaque-at-langham-hotel/
+- https://en.wikipedia.org/wiki/Joseph_Marshall_Stoddart
 
 **Still uncertain:**
 
-- Doyle's phrase 'a golden evening', Meyer's novel of 1974 and Freud's papers on cocaine are from general knowledge.
+- Meyer’s novel of 1974 and Freud’s papers on cocaine are from general knowledge.
 
 ### Sir Thomas More
 
@@ -2297,11 +2331,14 @@ Status: reviewed and corrected.
 
 - “Lotte” and “Charlotte” were used for the same character.
 
-**Checked against:** https://www.gutenberg.org/ebooks/2527
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/2527
+- https://www.napoleon.org/en/history-of-the-two-empires/articles/erfurt-1808-the-emperor-honours-german-literature/
 
 **Still uncertain:**
 
-- Napoleon’s remark to Goethe, the fashion for Werther’s clothes and Goethe’s later remarks about rereading the book are reported from general knowledge.
+- What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’.
 
 ### Strange Case of Dr Jekyll and Mr Hyde
 
@@ -2383,10 +2420,7 @@ Status: reviewed and corrected.
 - Text of the novel
 - https://www.gutenberg.org/ebooks/110 (prefaces of 1891 and 1892)
 - https://en.wikipedia.org/wiki/Tess_of_the_d%27Urbervilles
-
-**Still uncertain:**
-
-- Names of the two sketches published separately in 1891 are from general knowledge.
+- https://broadviewpress.com/?p=9461
 
 ### Thomas Lord Cromwell
 
@@ -2497,11 +2531,15 @@ Status: reviewed and corrected.
 - Roxy was said to be able to hang Tom with a sentence; she could have him sold.
 - The Judge was called sixty; he is a year or two older.
 
-**Checked against:** Project Gutenberg eBook 102
+**Checked against:**
+
+- Project Gutenberg eBook 102
+- https://www.gutenberg.org/ebooks/3185
+- https://archive.spectator.co.uk/article/20th-may-1955/26/books
 
 **Still uncertain:**
 
-- The history of fingerprinting (Herschel, Faulds, Galton), Leavis and Fiedler, and Twain's account of the 'literary Caesarean operation' are from general knowledge.
+- The history of fingerprinting (Herschel, Faulds, Galton) is from general knowledge.
 
 ### Troilus and Cressida
 
@@ -2615,11 +2653,14 @@ Status: reviewed and corrected.
 - Two quotations were given the wrong occasion or place.
 - One sentence was called the most quoted in the book, and one character the only one to out-think a white man; neither could be supported.
 
-**Checked against:** https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page
+**Checked against:**
+
+- https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page
+- https://www.gutenberg.org/ebooks/6702
 
 **Still uncertain:**
 
-- The history of the stage versions, the death of Stowe’s son, Delany’s criticism and the story of the crossing at Ripley are from general knowledge.
+- The history of the stage versions, Delany’s criticism and the story of the crossing at Ripley are from general knowledge.
 
 ### Utopia
 
@@ -2631,10 +2672,8 @@ Status: reviewed and corrected.
 
 - https://www.gutenberg.org/ebooks/2130
 - https://www.thelatinlibrary.com/more.html
-
-**Still uncertain:**
-
-- The account of the four early editions and of More’s share in them is from general knowledge.
+- https://orbi.uliege.be/bitstream/2268/222653/1/RENAUD%20ADAM.pdf
+- https://emls.artsci.utoronto.ca/01-2/lakoutop.html
 
 ### Venus and Adonis
 
@@ -2716,10 +2755,11 @@ Status: reviewed and corrected.
 
 - https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/text/single-page
 - https://en.wikipedia.org/wiki/The_War_of_the_Worlds
+- https://ia804706.us.archive.org/15/items/warofworlds00welluoft/warofworlds00welluoft.pdf
 
 **Still uncertain:**
 
-- Wells’s revisions for the book, his brother Frank’s remark about Tasmania and the details of the film and television versions are from general knowledge.
+- Wells’s revisions for the book and the details of the film and television versions are from general knowledge. The first edition is dedicated to his brother Frank, ‘this rendering of his idea’; the remark about Tasmania is known only at second hand.
 
 ### The Wendigo
 
@@ -2832,10 +2872,8 @@ Status: reviewed.
 
 - MIT/Globe text of the play
 - https://en.wikipedia.org/wiki/The_Winter%27s_Tale
-
-**Still uncertain:**
-
-- The bear made of book pages in David Farr’s 2009 RSC production and Kemble’s 1802 revival are general knowledge.
+- https://rsc.org.uk/the-winters-tale/past-productions/david-farr-2009-production
+- https://www.gutenberg.org/ebooks/66222
 
 ### The Woman in White
 
@@ -2857,11 +2895,13 @@ Status: reviewed and corrected.
 
 - https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white/text/single-page
 - https://www.gutenberg.org/ebooks/583
+- https://wilkie-collins.info/play_winwh.htm
+- https://en.wikipedia.org/wiki/The_Woman_in_White_(1982_TV_series)
+- https://filmsandfestivals.britishcouncil.org/projects/the-woman-in-white
 
 **Still uncertain:**
 
 - The first sentence follows Standard Ebooks (‘a woman’s patience’); the original has ‘a Woman’s patience’.
-- The Olympic Theatre play of 1871 and the television versions of 1982 and 1997 are from general knowledge.
 
 ### Wuthering Heights
 

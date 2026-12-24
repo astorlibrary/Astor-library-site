@@ -28,7 +28,7 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Study edition pages | 36 | 36 |
 | **Total** | **1,156** | **1,061** |
 
-1,038 of these changed by more than ten words. The site had 1,323,179 words before and has 1,417,211 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+1,038 of these changed by more than ten words. The site had 1,323,179 words before and has 1,417,213 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
@@ -57,7 +57,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-494 problems are recorded in `BY-TITLE.md`. About twenty concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+495 problems are recorded in `BY-TITLE.md`. About twenty concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -104,7 +104,7 @@ In eleven guides the lists of evidence quoted the author without quotation marks
 ## Not covered
 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
-- 134 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- 124 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
 - Picture credits were read for sense, and were not checked with each library that holds a picture.
 
