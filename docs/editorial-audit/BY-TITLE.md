@@ -290,6 +290,7 @@ Status: reviewed and corrected.
 - The wedding ring was said to go back on within the paragraph; the maid finds it at the end of the chapter.
 - The swim was described as a few yards of shallow water; unsupported.
 - The 'courageous soul' speech was called the last piece of dialogue; it is not.
+- Mademoiselle Reisz’s remark about the shoulder blades was placed in Chapters XXIII–XXVI; Edna reports it in XXVII.
 
 **Checked against:**
 
@@ -332,6 +333,7 @@ Status: reviewed and corrected.
 
 - The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered.
 - The timeline said that Dostoevsky died a few months after the book edition; it was about two months.
+- A note on Book IX said that Dmitri had a borrowed pistol; the pistols are his own, and he had pawned them.
 
 **Checked against:**
 
@@ -489,6 +491,7 @@ Status: reviewed and corrected.
 - Arthur was said to carry a dying woman upstairs; he carries a dying girl of fifteen down from the loft to her mother.
 - The King was said to be sold because he could not stop walking like a monarch; he and Hank are sold because they cannot prove that they are freemen.
 - 'a man is a man, at bottom' was described as five words; it is seven.
+- The guide put Hank’s account of Hartford and the arms factory in Chapter II, and his capture by the knight in Chapter I. Both come in ‘A Word of Explanation’. In Chapter II he learns the date and remembers the eclipse.
 
 **Checked against:** Project Gutenberg eBook 86
 
@@ -566,6 +569,7 @@ Status: reviewed and corrected.
 - 'It's only a bruise' was called the last carefree thing that he says; unsupported.
 - His recognition that his life was a deception was placed at the end; it comes after communion in Chapter XI.
 - A note said that ‘duty’ and ‘considered’ are each repeated in a sentence where only ‘considered’ is.
+- The thought of eight hundred roubles more a year was not given to anyone; it is a colleague’s, and not Peter Ivanovich’s.
 
 **Checked against:**
 
@@ -1727,6 +1731,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - The page said that the story ‘started a whole line’ of Russian fiction about poor clerks; now says that many such stories were written after it.
+- Akaki was said to call three times before the superintendent sees him; he calls more often than that.
 
 **Checked against:** https://www.gutenberg.org/ebooks/36238
 
@@ -1894,6 +1899,10 @@ Status: reviewed and corrected.
 Status: reviewed and corrected.
 
 **What was done:** Quotation notes, themes and characters rewritten where aphoristic. No clear factual error found. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.
+
+**Found:**
+
+- The guide said that the doctor’s list was painted on the sheet. The sheet says ‘Look out at the station’, and the list is in a letter to the old gentleman.
 
 **Checked against:** https://www.gutenberg.org/ebooks/1874
 
@@ -2670,6 +2679,7 @@ Status: reviewed and corrected.
 - Tom was said to be about forty; no age is given.
 - Two quotations were given the wrong occasion or place.
 - One sentence was called the most quoted in the book, and one character the only one to out-think a white man; neither could be supported.
+- Marie’s decision to sell the servants was placed in Chapters XXVI–XXVIII; it comes in XXIX.
 
 **Checked against:**
 
@@ -3658,6 +3668,19 @@ Status: reviewed, no change needed.
 **Still uncertain:**
 
 - Account wording and functions were read but left alone, as instructed.
+
+### Across the site: act and chapter notes
+
+Status: reviewed and corrected.
+
+**What was done:** Act, scene and chapter notes on the ‘What happens’ pages rewritten as full sentences that say who does what
+
+**Found:**
+
+- Many of the shorter notes were lists of images without a verb, such as ‘French plums of childhood, morocco leather, and a stone falling faster’, and meant nothing to a reader who did not know the book. 485 chapter and scene notes were rewritten from the texts. The summaries of 71 acts and 60 scenes in fourteen plays, which were strings of very short sentences, were joined up.
+- Several of the old notes were wrong as well as clipped. The corrections are listed under each title.
+
+**Checked against:** The text of each work
 
 ### Across the site: book formats
 
