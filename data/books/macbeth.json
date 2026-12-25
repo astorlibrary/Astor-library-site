@@ -545,13 +545,13 @@
     {
       "id": "equivocation",
       "name": "Equivocation",
-      "definition": "Saying something literally true in a form designed to be understood wrongly.",
+      "definition": "Saying something that is literally true but is meant to mislead.",
       "inThisBook": "The apparitions in 4.1 tell the truth in words that Macbeth is bound to misunderstand. In 2.3 the Porter admits to hell an equivocator who ‘could not equivocate to heaven’, probably with the trials of 1606 in mind."
     },
     {
       "id": "blood-imagery",
       "name": "Blood imagery",
-      "definition": "A repeated image used to bind separate scenes into one idea.",
+      "definition": "Repeated references to blood, which link separate scenes.",
       "inThisBook": "Blood is a sign of courage in 1.2, where the sergeant’s wounds ‘smack of honour’. In 2.2 it marks the murderers’ hands, in 3.4 Macbeth imagines wading through it, and in 5.1 Lady Macbeth sees and smells it when there is none there."
     },
     {
@@ -575,7 +575,7 @@
     {
       "id": "pathetic-fallacy",
       "name": "Disordered nature",
-      "definition": "Weather and animal behaviour made to answer human action.",
+      "definition": "Weather and animals that seem to respond to human actions.",
       "inThisBook": "After Duncan’s murder Ross and the Old Man report that it is dark at midday, that an owl has killed a falcon, and that Duncan’s horses have eaten each other. They speak of these things as answers to the killing of a king."
     }
   ],
@@ -637,7 +637,9 @@
         "ambition",
         "gender"
       ],
-      "techniques": [],
+      "techniques": [
+        "soliloquy"
+      ],
       "characters": [
         "lady-macbeth",
         "macbeth"

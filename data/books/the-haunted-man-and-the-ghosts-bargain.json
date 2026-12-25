@@ -501,7 +501,7 @@
     {
       "id": "refrain",
       "name": "Refrains",
-      "definition": "A phrase that recurs and gathers meaning each time.",
+      "definition": "A phrase repeated at intervals, which means more each time.",
       "inThisBook": "‘Sorrow, wrong, and trouble’; ‘the gift that I have given’; ‘Lord, keep my memory green’; Philip’s ‘I’m eighty-seven’. Each returns in a changed situation, and the last one closes the book."
     },
     {
@@ -513,7 +513,7 @@
     {
       "id": "catalogue",
       "name": "Catalogue",
-      "definition": "A long list of parallel clauses building a scene.",
+      "definition": "A long list, often made up of phrases with the same form.",
       "inThisBook": "The first chapter’s run of sentences beginning ‘When’, from the city streets to ships at sea and children afraid of the stairs, slows the story down to the moment the shadows gather and the knock comes."
     },
     {
@@ -781,7 +781,9 @@
         "memory",
         "forgiveness"
       ],
-      "techniques": [],
+      "techniques": [
+        "antithesis"
+      ],
       "characters": [
         "george"
       ],

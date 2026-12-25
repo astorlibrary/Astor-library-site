@@ -669,25 +669,25 @@
     {
       "id": "oxymoron",
       "name": "Oxymoron",
-      "definition": "Two contradictory terms yoked into a single phrase.",
+      "definition": "Two contradictory words put together in one phrase.",
       "inThisBook": "Romeo’s ‘loving hate’ and ‘cold fire’ in 1.1 are the common phrases of love poetry. In 3.2 Juliet calls him ‘beautiful tyrant’ and ‘damned saint’ when she has just learned that he has killed her cousin, and the contradictions describe what she actually feels."
     },
     {
       "id": "light-dark",
       "name": "Light and dark imagery",
-      "definition": "A repeated contrast of brightness and night used to organise a play’s images.",
+      "definition": "A repeated contrast between light and darkness.",
       "inThisBook": "Romeo says that Juliet teaches the torches to burn bright, compares her to a jewel in a dark ear and calls her the sun. In 3.2 she looks forward to night because it will bring him to her. In the tomb he says that her beauty makes the vault full of light."
     },
     {
       "id": "bawdy-prose",
       "name": "Prose and bawdy",
-      "definition": "Unmetered speech, often obscene, set against the verse of the main plot.",
+      "definition": "Obscene joking in prose, in a play that is mostly in verse.",
       "inThisBook": "Sampson and Gregory open the play with jokes about rape and virginity. Mercutio and the Nurse talk about sex whenever they can, and not always in prose: the Nurse’s long story in 1.3 is printed as verse in modern editions. The lovers’ language is seldom coarse, though Juliet looks forward openly to her wedding night in 3.2."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
-      "definition": "The audience knows something the characters on stage do not.",
+      "definition": "The audience knows something that one or more of the characters do not.",
       "inThisBook": "Because the Prologue has announced the deaths, the audience knows more than any character. It also knows in 3.4 that Juliet is already married while her father arranges a wedding, and in 4.5 that she is alive while her family mourns her."
     },
     {
@@ -882,7 +882,9 @@
         "love",
         "feud"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "juliet",
         "romeo"
@@ -905,7 +907,9 @@
         "feud",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "juliet"
       ],
@@ -927,7 +931,9 @@
         "haste",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "light-dark"
+      ],
       "characters": [
         "juliet"
       ],
@@ -1107,7 +1113,9 @@
       "themes": [
         "authority"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "capulet",
         "juliet"
@@ -1176,7 +1184,9 @@
         "fate",
         "haste"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "romeo"
       ],
@@ -1199,7 +1209,9 @@
         "haste",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "romeo",
         "juliet"

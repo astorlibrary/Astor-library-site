@@ -572,13 +572,13 @@
     {
       "id": "animal-imagery",
       "name": "Animal imagery",
-      "definition": "Comparisons of people with beasts, measuring how far they have fallen from being human.",
+      "definition": "Comparisons between people and animals, often to suggest that someone has become less than human.",
       "inThisBook": "The brothers see their sister as a hyena and a screech-owl and her children as cubs and young wolves; she sees herself as a caged bird and, in her fable, a salmon. The imagery ends by becoming literal, when Ferdinand is met at midnight in a lane behind a church with a man’s leg on his shoulder, claiming to be a wolf."
     },
     {
       "id": "stage-property",
       "name": "Stage property",
-      "definition": "An object handled on stage that carries far more weight than its use in the scene explains.",
+      "definition": "An object used on stage that matters more than its ordinary use would suggest.",
       "inThisBook": "Webster’s properties are bodies and parts of bodies: apricots eaten greedily as proof of pregnancy, a poniard handed over as advice, a dead man’s hand wearing a wedding ring, wax figures of a family, and a coffin, cords and bell brought as a ‘present’. In the last act the Cardinal makes his mistress swear on a Bible, and it is the kissing of it that kills her."
     },
     {
@@ -590,7 +590,7 @@
     {
       "id": "fable",
       "name": "The political fable",
-      "definition": "A short beast-story or allegory told inside the play to make an argument about power and worth.",
+      "definition": "A short story, often about animals, told to make a point.",
       "inThisBook": "Twice a character stops the action to tell a story. Ferdinand’s fable of Reputation, Love and Death tells his sister she has lost the one companion who cannot be recovered; her fable of the salmon and the dog-fish answers Bosola’s sneer at Antonio’s birth by pointing out that no fish is valued until it is dead. "
     },
     {
@@ -1149,7 +1149,9 @@
         "power",
         "mortality"
       ],
-      "techniques": [],
+      "techniques": [
+        "epigram"
+      ],
       "characters": [
         "antonio"
       ],
@@ -1219,7 +1221,9 @@
         "reputation",
         "power"
       ],
-      "techniques": [],
+      "techniques": [
+        "epigram"
+      ],
       "characters": [
         "delio"
       ],

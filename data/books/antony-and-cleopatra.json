@@ -532,7 +532,7 @@
     {
       "id": "hyperbole",
       "name": "Hyperbole",
-      "definition": "Deliberate overstatement, used to claim a scale that ordinary language cannot reach.",
+      "definition": "Deliberate exaggeration, used to make people seem larger than life.",
       "inThisBook": "Hyperbole means exaggeration. Cleopatra says that Antony’s legs ‘bestrid the ocean’ and that his voice was like the music of the spheres. She asks Dolabella whether there could ever have been such a man, and he says no."
     },
     {
@@ -544,25 +544,25 @@
     {
       "id": "messenger",
       "name": "The messenger scene",
-      "definition": "A convention in which offstage events are reported to a listener who reacts in front of us.",
+      "definition": "A character who reports events that have happened off stage, while we watch how the listener reacts.",
       "inThisBook": "In 2.5 a messenger tells Cleopatra that Antony has married Octavia, and she strikes him and draws a knife. In 3.3 the same man describes Octavia in a way that Cleopatra will like, and is given gold."
     },
     {
       "id": "chorus-figure",
       "name": "Choric commentary",
-      "definition": "A character who stands slightly outside events and interprets them, without being exempt from them.",
+      "definition": "A character who comments on the action while taking part in it.",
       "inThisBook": "Enobarbus often comments on what other people do. He explains Cleopatra to the Romans, and in 3.13 he makes several asides about Antony’s loss of judgement."
     },
     {
       "id": "run-on-verse",
       "name": "Run-on verse",
-      "definition": "Blank verse in which sense spills past the line-ending instead of resting on it.",
+      "definition": "Blank verse in which the sense runs on past the end of the line.",
       "inThisBook": "In Shakespeare’s later plays the sentences often run on past the end of the line and stop in the middle of one. In Enobarbus’s speech, ‘The barge she sat in, like a burnish’d throne, / Burn’d on the water’, the verb comes at the beginning of the second line."
     },
     {
       "id": "elemental-imagery",
       "name": "Elemental imagery",
-      "definition": "Fire, air, earth and water used as a vocabulary for what a person is made of.",
+      "definition": "References to fire, air, earth and water, the elements of which people were thought to be made.",
       "inThisBook": "It was believed that everything was made of earth, water, air and fire. Cleopatra says ‘I am fire and air’, because these were thought to be the lighter and purer elements."
     }
   ],
@@ -653,7 +653,9 @@
         "rome-and-egypt",
         "report"
       ],
-      "techniques": [],
+      "techniques": [
+        "run-on-verse"
+      ],
       "characters": [
         "octavius-caesar",
         "antony",
@@ -1043,7 +1045,9 @@
         "performance",
         "measure"
       ],
-      "techniques": [],
+      "techniques": [
+        "run-on-verse"
+      ],
       "characters": [
         "cleopatra"
       ],

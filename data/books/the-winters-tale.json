@@ -466,19 +466,19 @@
     {
       "id": "broken-syntax",
       "name": "Broken syntax",
-      "definition": "Sentences that fracture, restart or bury themselves in parenthesis to show a mind under strain.",
+      "definition": "Sentences that break off, start again or are crowded with parentheses, because the speaker is disturbed.",
       "inThisBook": "Leontes’s speeches in 1.2 and 2.1 are among the hardest in Shakespeare to follow. He leaves sentences unfinished, interrupts himself and uses words with several meanings, so that an audience has to struggle to keep up with him."
     },
     {
       "id": "chorus",
       "name": "The Chorus",
-      "definition": "A figure outside the action who addresses the audience and moves it through time or space.",
+      "definition": "A speaker outside the action who tells the audience about a change of time or place.",
       "inThisBook": "Time comes on at the start of Act IV and turns his hourglass. Sidney had made fun of plays in which many years pass between one scene and the next in his Apology for Poetry. Shakespeare draws attention to the gap, and has Time ask the audience not to be offended by it."
     },
     {
       "id": "reported-scene",
       "name": "The reported scene",
-      "definition": "A major event described by witnesses who saw it offstage.",
+      "definition": "A major event that happens off stage and is described by people who saw it.",
       "inThisBook": "In 5.2 three gentlemen describe how Leontes discovered that Perdita was his daughter and met Polixenes again. We might have expected to see this. By telling us about it, Shakespeare keeps the audience’s attention for the scene in which Hermione returns."
     },
     {
@@ -490,13 +490,13 @@
     {
       "id": "stage-image",
       "name": "The statue scene",
-      "definition": "A piece of staging held long enough to become the play’s argument.",
+      "definition": "A picture made by the actors on stage, held long enough for the audience to think about it.",
       "inThisBook": "Hermione stands without moving for about eighty lines after the curtain is drawn, while the others talk about her. Leontes and Perdita both want to touch the statue, and Paulina stops them by saying that the paint is wet."
     },
     {
       "id": "tragicomedy",
       "name": "Tragicomic structure",
-      "definition": "A play that goes as far as tragedy will take it and then turns.",
+      "definition": "A play that comes close to tragedy and then ends happily.",
       "inThisBook": "Two deaths and the abandoning of a baby are followed by the bear, and then by a comic speech in which the Shepherd’s son describes the shipwreck and the death of Antigonus in the same breath."
     }
   ],
@@ -1021,7 +1021,9 @@
         "authority-of-women",
         "time"
       ],
-      "techniques": [],
+      "techniques": [
+        "tragicomedy"
+      ],
       "characters": [
         "hermione",
         "perdita",

@@ -541,37 +541,37 @@
     {
       "id": "doubling",
       "name": "Doubling",
-      "definition": "Building a plot out of two figures who cannot be told apart, so that every entrance can be a mistake.",
+      "definition": "A plot about two people who cannot be told apart, so that any entrance may cause a mistake.",
       "inThisBook": "Plautus’s play has one pair of twins. Shakespeare gave them twin servants as well, so that a master can meet the wrong servant and a servant can meet the wrong master."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
-      "definition": "Letting the audience hold a piece of information every character on stage lacks.",
+      "definition": "The audience knows something that none of the characters on stage knows.",
       "inThisBook": "Egeon tells the audience about the twins in the first scene. We always know which twin is which, and nobody in Ephesus even knows that there are two of each."
     },
     {
       "id": "stichomythia",
       "name": "Line-for-line exchange",
-      "definition": "Dialogue in which speakers alternate single lines, often rhyming, so that the argument becomes a contest of form.",
+      "definition": "Dialogue in which two speakers answer each other in single lines, often in rhyme.",
       "inThisBook": "Adriana and Luciana argue in rhyming lines at the beginning of 2.1. In 5.1 the Abbess questions Adriana one line at a time, and leads her to accuse herself."
     },
     {
       "id": "wordplay",
       "name": "Wordplay",
-      "definition": "Puns and quibbles pressed until the word gives way.",
+      "definition": "Puns and quibbles carried on for as long as possible.",
       "inThisBook": "‘Marks’ are coins, and also bruises. A ‘crow’ is a bird, and also a crowbar. A ‘rope’s end’ is a piece of rope for beating people with."
     },
     {
       "id": "catalogue",
       "name": "Catalogue",
-      "definition": "A list allowed to run well past its point, until the accumulation becomes the joke.",
+      "definition": "A long list, which becomes funnier as it goes on.",
       "inThisBook": "In 3.2 Dromio of Syracuse compares the kitchen maid to one country after another. In 4.4 Dromio of Ephesus lists all the times when he is beaten."
     },
     {
       "id": "set-piece",
       "name": "The set piece",
-      "definition": "A self-contained episode built to a single effect, playable almost as its own short scene.",
+      "definition": "A scene that is complete in itself and could almost be performed alone.",
       "inThisBook": "In 3.1 people on both sides of a door shout at one another in rhyme. The scene is based on one in Plautus’s Amphitruo, where a man is kept out of his house by a god who looks like his servant."
     },
     {
@@ -902,7 +902,9 @@
         "identity",
         "marriage"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "antipholus-syracuse",
         "luciana",
@@ -977,7 +979,9 @@
         "madness",
         "identity"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "antipholus-syracuse",
         "dromio-syracuse"
@@ -1075,7 +1079,9 @@
         "time",
         "identity"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "egeon",
         "antipholus-ephesus"

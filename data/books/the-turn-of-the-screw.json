@@ -472,37 +472,37 @@
     {
       "id": "frame-narrative",
       "name": "Frame narrative",
-      "definition": "A story told inside another story, by a narrator with his own interests.",
+      "definition": "A story told inside another story, by a narrator who took part in it.",
       "inThisBook": "The story is told at Christmas by Douglas, who thinks the governess the most agreeable woman he ever knew. He vouches for her character, and he cannot vouch for her story. James does not return to him at the end."
     },
     {
       "id": "withheld-specifics",
       "name": "Withheld specifics",
-      "definition": "Withholding the act, the word or the offence that the plot turns on.",
+      "definition": "Never saying exactly what was done or said, although the plot depends on it.",
       "inThisBook": "Miles’s expulsion, Quint’s freedom and Miss Jessel’s disgrace are all left as gaps, and readers have supplied a great many explanations of their own."
     },
     {
       "id": "suspended-syntax",
       "name": "Suspended syntax",
-      "definition": "Sentences that qualify themselves clause by clause before reaching the verb that matters.",
+      "definition": "Long sentences that qualify themselves several times before they reach the main point.",
       "inThisBook": "The governess’s prose delays its own conclusions with dashes and parentheses, and she often corrects or qualifies what she has just said. Sometimes a reader has to go back to find out whether a thing happened or was only thought of."
     },
     {
       "id": "reported-sighting",
       "name": "The reported sighting",
-      "definition": "An apparition given only as one person’s report, never as an event the narrative confirms.",
+      "definition": "An apparition described by one person only, so that the reader cannot be sure that anyone else saw it.",
       "inThisBook": "The governess writes that she saw Quint, and nobody else in the story says so. A reader who trusts her will believe in the ghosts, and one who does not will not."
     },
     {
       "id": "leading-questions",
       "name": "Leading questions",
-      "definition": "Producing testimony by supplying the answer inside the question.",
+      "definition": "Questions that suggest the answer the speaker wants.",
       "inThisBook": "The governess often tells people what she thinks they know, and waits for them to agree. Mrs Grose usually does. Flora is asked, without any warning, ‘Where, my pet, is Miss Jessel?’, and Miles is questioned until he says a name."
     },
     {
       "id": "doubling",
       "name": "Doubling",
-      "definition": "Pairing characters so that one occupies another’s position.",
+      "definition": "Pairing characters so that one takes the place of another.",
       "inThisBook": "There are two governesses, two children and two ghosts. The governess more than once finds herself in the place where a ghost has been: she looks in through the window as Quint did, and she sinks down on the stair where Miss Jessel had been sitting."
     }
   ],
@@ -592,7 +592,9 @@
         "service",
         "evidence"
       ],
-      "techniques": [],
+      "techniques": [
+        "frame-narrative"
+      ],
       "characters": [
         "the-master",
         "governess"
@@ -809,7 +811,9 @@
         "possession",
         "innocence"
       ],
-      "techniques": [],
+      "techniques": [
+        "withheld-specifics"
+      ],
       "characters": [
         "governess",
         "peter-quint",

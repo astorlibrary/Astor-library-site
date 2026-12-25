@@ -453,19 +453,19 @@
     {
       "id": "verse-registers",
       "name": "Verse registers",
-      "definition": "Giving different groups of characters distinct metres and forms.",
+      "definition": "Giving different groups of characters different kinds of verse.",
       "inThisBook": "The Athenian court speaks blank verse. The lovers often use rhyming couplets. The fairies sing, and sometimes speak in short rhyming lines. The workmen speak prose, except in their play, which is in clumsy rhyme."
     },
     {
       "id": "play-within-a-play",
       "name": "Play within a play",
-      "definition": "A staged performance watched by characters who are themselves being watched.",
+      "definition": "A play performed for characters on stage, who are watched in turn by the real audience.",
       "inThisBook": "Pyramus and Thisbe is about two lovers whose parents keep them apart, and who run away and die because of a mistake. The lovers who watch it have run away for the same reason, and do not notice the likeness."
     },
     {
       "id": "doubling",
       "name": "Doubling",
-      "definition": "One actor taking two parts, so that the audience sees a resemblance the text does not state.",
+      "definition": "One actor playing two parts, which may suggest a likeness between them.",
       "inThisBook": "Since Peter Brook’s production of 1970 the same actors have often played Theseus and Oberon, and Hippolyta and Titania. Nobody knows whether Shakespeare’s company did this."
     },
     {
@@ -477,13 +477,13 @@
     {
       "id": "catalogue",
       "name": "The catalogue",
-      "definition": "A list used to build a world faster than description can.",
+      "definition": "A list of details used to describe a place or a person.",
       "inThisBook": "Oberon names wild thyme, oxlips, violets, woodbine, musk-roses and eglantine when he describes the place where Titania sleeps. The theatre had no painted scenery, so the audience had to imagine it. Titania lists the damage caused by the bad weather."
     },
     {
       "id": "epilogue",
       "name": "Epilogue",
-      "definition": "A direct address to the audience after the story has closed.",
+      "definition": "A speech to the audience after the story has ended.",
       "inThisBook": "Puck says that if the audience did not enjoy the play they should think of it as a dream. He asks them to clap, and promises that the company will do better."
     }
   ],
@@ -947,7 +947,9 @@
         "power",
         "dream"
       ],
-      "techniques": [],
+      "techniques": [
+        "bathos"
+      ],
       "characters": [
         "titania",
         "oberon",

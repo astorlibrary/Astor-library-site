@@ -532,43 +532,43 @@
     {
       "id": "catalogue",
       "name": "Catalogue",
-      "definition": "A list allowed to run on past the point of usefulness, so that the accumulation itself becomes the effect.",
+      "definition": "A long list, which gains its force from the number of its items.",
       "inThisBook": "Timon’s curse in 4.1 is a list of the different kinds of people in Athens and what he wants each of them to do. In 4.3 he tells Alcibiades to spare neither the old, nor women, nor babies, and gives a reason in each case."
     },
     {
       "id": "antithesis",
       "name": "Antithesis",
-      "definition": "Two opposites set against each other inside a single line, so that the sentence turns on the join.",
+      "definition": "Two opposites set against each other in a single line.",
       "inThisBook": "Timon says that gold will make ‘black white, foul fair, wrong right, base noble, old young, coward valiant’. There is only one verb, ‘make’, for all six pairs."
     },
     {
       "id": "epigram",
       "name": "Epigram",
-      "definition": "A short balanced sentence that sounds like settled wisdom and usually turns a received idea inside out.",
+      "definition": "A short, balanced sentence, often one that reverses a common opinion.",
       "inThisBook": "Many of the scenes end with a rhyming couplet that sounds like a proverb. Sempronius says, ‘Who bates mine honour shall not know my coin.’ Apemantus says, ‘Men shut their doors against a setting sun.’"
     },
     {
       "id": "set-piece",
       "name": "The set piece",
-      "definition": "A self-contained episode built to a single effect and complete in itself, whether comic or ceremonial.",
+      "definition": "A scene that is almost complete in itself, such as a feast.",
       "inThisBook": "The two banquets are set pieces, and the second repeats the first with nothing to eat. The masque of the Amazons in 1.2 is like the entertainments that were put on at the court of James I."
     },
     {
       "id": "stage-property",
       "name": "Stage property",
-      "definition": "An object handled on stage that carries far more weight than its use in the scene explains.",
+      "definition": "An object used on stage that matters more than its ordinary use would suggest.",
       "inThisBook": "A casket of jewels, an empty box, three coins, a pile of bills, some covered dishes, a spade and some gold are all important to the action. In 5.3 a soldier who cannot read the writing on Timon’s tomb makes a copy of it in wax."
     },
     {
       "id": "double-plot",
       "name": "Double plot",
-      "definition": "A second story running beside the first, repeating its problem in another key and commenting on it.",
+      "definition": "A second story told beside the main one, with a similar situation in it, so that the two can be compared.",
       "inThisBook": "Alcibiades is treated unjustly by Athens in Act III, as Timon is, and leaves the city. Timon gives him gold in 4.3. Alcibiades wants revenge on the people who have wronged him, and Timon wants everybody to be destroyed."
     },
     {
       "id": "foils",
       "name": "Foils",
-      "definition": "A character constructed to throw another’s choices into relief by making different ones.",
+      "definition": "Two characters whose differences show up more clearly because they are placed side by side.",
       "inThisBook": "Apemantus has always despised other people. Flavius has good reason to be bitter and is not. Timon quarrels with the first of them in 4.3 and is astonished by the second."
     }
   ],
@@ -962,7 +962,9 @@
         "friendship",
         "self-deception"
       ],
-      "techniques": [],
+      "techniques": [
+        "antithesis"
+      ],
       "characters": [
         "flavius",
         "timon"

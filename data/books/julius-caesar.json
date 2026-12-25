@@ -537,13 +537,13 @@
     {
       "id": "rhetoric-technique",
       "name": "Classical rhetoric",
-      "definition": "The formal art of persuasion: arrangement, repetition, the pretence of reluctance.",
+      "definition": "The formal art of persuasion, including careful arrangement, repetition and pretended reluctance.",
       "inThisBook": "Antony uses several devices taught in Elizabethan schools. He repeats ‘honourable’, asks questions, pauses as if he cannot go on, and says that he must not read the will, which makes the crowd demand it."
     },
     {
       "id": "prose-and-verse",
       "name": "Prose against verse",
-      "definition": "Shifting between metre and prose to mark register and audience.",
+      "definition": "Changing between verse and prose to suit the occasion and the listeners.",
       "inThisBook": "In 3.2 Brutus speaks to the citizens in prose, in short balanced sentences. Antony speaks to them in verse. The working men in 1.1 speak prose, and so does Casca in 1.2."
     },
     {
@@ -555,7 +555,7 @@
     {
       "id": "portents",
       "name": "Portents and prophecy",
-      "definition": "Signs staged as events in front of the audience.",
+      "definition": "Strange events that seem to be warnings.",
       "inThisBook": "Casca lists the strange things that he has seen in the storm in 1.3, including a man with a burning hand and a lion near the Capitol. Calpurnia hears of others in 2.2. Shakespeare took most of these from Plutarch."
     },
     {
@@ -567,7 +567,7 @@
     {
       "id": "crowd-scenes",
       "name": "The crowd",
-      "definition": "A stage mob given lines, so that its reactions are part of the script.",
+      "definition": "Scenes in which a crowd has lines of its own, and its reactions affect the plot.",
       "inThisBook": "The citizens open the play. In 3.2 they interrupt both speeches, so that we can follow how their opinion changes. In 3.3 they kill Cinna the poet."
     }
   ],
@@ -811,7 +811,9 @@
         "tyranny",
         "honour"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "caesar",
         "brutus",

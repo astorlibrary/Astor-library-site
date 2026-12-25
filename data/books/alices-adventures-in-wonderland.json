@@ -409,7 +409,7 @@
     {
       "id": "nonsense-logic",
       "name": "Nonsense logic",
-      "definition": "Reasoning that is formally valid but proceeds from premises nobody has agreed to.",
+      "definition": "Reasoning that follows the rules of logic but begins from absurd assumptions.",
       "inThisBook": "The Cat’s proof that it is mad, and its directions to Alice, both follow correctly from what it has said before. What it has said before is absurd: that a dog is not mad, and that a cat which growls when it is pleased must therefore be mad."
     },
     {
@@ -421,19 +421,19 @@
     {
       "id": "literalism",
       "name": "Puns and literalism",
-      "definition": "Treating a word’s other sense, or its plainest sense, as the one that was meant.",
+      "definition": "Taking a word in its plainest sense, or in a sense that was not meant.",
       "inThisBook": "A long tale becomes a long tail, a school tortoise taught us, and Alice’s ‘I can’t take more’ is answered with the impossibility of taking less than nothing."
     },
     {
       "id": "free-indirect-thought",
       "name": "Free indirect thought",
-      "definition": "Narration that carries a character’s own phrasing without announcing it as speech.",
+      "definition": "Narration that uses a character’s own words without marking them as speech.",
       "inThisBook": "Alice’s judgements leak into the narrator’s sentences: the ‘poor little thing’ who sits down and cries is pitied by the narrator, in words that she might have used of herself."
     },
     {
       "id": "dream-frame",
       "name": "Dream frame",
-      "definition": "A narrative enclosed by a falling asleep and a waking.",
+      "definition": "A story that begins with someone falling asleep and ends with waking.",
       "inThisBook": "Alice wakes on the bank and runs in to tea. The last page belongs to her sister, who dreams of what she has been told and imagines Alice grown up, telling the story to other children."
     },
     {
@@ -520,7 +520,9 @@
         "identity",
         "school-and-memory"
       ],
-      "techniques": [],
+      "techniques": [
+        "nonsense-logic"
+      ],
       "characters": [
         "alice"
       ],
@@ -842,7 +844,9 @@
         "identity",
         "dream"
       ],
-      "techniques": [],
+      "techniques": [
+        "nonsense-logic"
+      ],
       "characters": [
         "alice",
         "mock-turtle"

@@ -577,13 +577,13 @@
     {
       "id": "symbolic-objects",
       "name": "Symbolic objects",
-      "definition": "A physical thing on stage doing work that speech would otherwise have to do.",
+      "definition": "An object on stage that shows something without words.",
       "inThisBook": "The play uses a great many objects: a bag of gold, a letter, a book, a stick, a basin, a severed hand, two heads and a pie. In 3.1 Marcus carries one of the heads off the stage, Titus the other, and Lavinia takes the hand in her teeth."
     },
     {
       "id": "classical-allusion",
       "name": "Classical allusion",
-      "definition": "Naming a Greek or Roman story so that it explains, or supplies a pattern for, the action on stage.",
+      "definition": "A reference to a Greek or Roman story, which explains the action or provides a pattern for it.",
       "inThisBook": "Lavinia uses Ovid’s story of Philomela to tell her family that she has been raped. In 5.2 Titus says that he will take a worse revenge than Procne did. Procne was Philomela’s sister, and she killed her own son and served him to his father."
     },
     {
@@ -595,25 +595,25 @@
     {
       "id": "personification",
       "name": "Personification",
-      "definition": "An abstract idea given a body, a costume and lines to speak.",
+      "definition": "An abstract idea played by a person, with a costume and lines to speak.",
       "inThisBook": "Tamora dresses up as Revenge in 5.2, and her sons are Rape and Murder. Characters like these had been common in English plays earlier in the century. Titus tells her at once that he knows who she is, and she thinks that he is mad."
     },
     {
       "id": "hyperbole",
       "name": "Hyperbole",
-      "definition": "Exaggeration held so long that it stops being ornament and becomes the state of the speaker.",
+      "definition": "Exaggeration kept up for so long that it expresses the speaker’s state of mind.",
       "inThisBook": "Titus says that his tears will make it always spring, that he is the sea and Lavinia is the sky, and that his sorrow has no bottom. Marcus tells him not to ‘break into these deep extremes’."
     },
     {
       "id": "set-piece",
       "name": "The set piece",
-      "definition": "A long formal speech that halts the action and asks to be admired on its own terms.",
+      "definition": "A long formal speech during which the action stops.",
       "inThisBook": "Marcus speaks for more than forty lines when he finds Lavinia in 2.4. He compares her to a tree with its branches cut off and her blood to a fountain. Meanwhile she is standing in front of him, bleeding."
     },
     {
       "id": "black-comedy",
       "name": "Black comedy",
-      "definition": "Jokes placed where an audience expects horror, so that laughter and disgust arrive together.",
+      "definition": "Jokes made about horrible events, so that an audience may laugh and be shocked at once.",
       "inThisBook": "Titus laughs when he is shown his sons’ heads. Marcus says that he killed the fly because it looked like Aaron. In 4.4 a countryman comes to the emperor with two pigeons and a letter, expects to be paid, and is told that he will be hanged."
     }
   ],
@@ -654,7 +654,9 @@
         "honour",
         "justice"
       ],
-      "techniques": [],
+      "techniques": [
+        "antithesis"
+      ],
       "characters": [
         "tamora",
         "titus"

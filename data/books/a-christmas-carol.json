@@ -458,19 +458,19 @@
     {
       "id": "allegory",
       "name": "Allegory",
-      "definition": "Abstractions given bodies and names so an argument can be seen.",
+      "definition": "Ideas presented as people, who are often named after what they stand for.",
       "inThisBook": "The children Ignorance and Want are named after what they represent, and the spirit explains them to Scrooge. Marley’s chain works in a similar way: it is made of the cash-boxes and ledgers that he cared about in life."
     },
     {
       "id": "gothic",
       "name": "Gothic machinery",
-      "definition": "Bells, darkness, apparitions, graves and locked rooms used to produce dread.",
+      "definition": "The usual properties of Gothic fiction, such as bells at night, ghosts, graves and locked rooms.",
       "inThisBook": "Dickens uses the properties of a ghost story: a face in a door knocker, a clanking chain, a bell that rings by itself, a shrouded figure and a churchyard. He often mixes them with comedy, as when Scrooge can see through Marley’s body to the buttons on the back of his coat."
     },
     {
       "id": "structural-repetition",
       "name": "Structural repetition",
-      "definition": "The same shape repeated with variations so that changes register.",
+      "definition": "The same situation repeated with differences, so that a change can be noticed.",
       "inThisBook": "Scrooge refuses his nephew, the collectors and Bob in Stave I, and is generous to each of them in Stave V. The spirits repeat his own phrases to him, and Tiny Tim’s blessing in Stave III returns as the last words of the book."
     },
     {
@@ -794,7 +794,9 @@
         "community",
         "change"
       ],
-      "techniques": [],
+      "techniques": [
+        "allegory"
+      ],
       "characters": [
         "ghost-present",
         "scrooge"

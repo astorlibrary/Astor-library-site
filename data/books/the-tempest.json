@@ -504,7 +504,7 @@
     {
       "id": "exposition",
       "name": "Retrospective exposition",
-      "definition": "Putting the backstory into a single long scene of telling.",
+      "definition": "Telling the audience what happened before the play began, here in a single long scene.",
       "inThisBook": "In 1.2 Prospero spends about 150 lines telling Miranda what happened in Milan. He keeps asking whether she is listening. He then goes over Ariel’s past with him, and argues with Caliban about his. The scene makes up about a quarter of the play."
     },
     {
@@ -522,13 +522,13 @@
     {
       "id": "song",
       "name": "Song",
-      "definition": "Sung lyric used to carry information a speech cannot.",
+      "definition": "Words that are sung. In this play songs also lead characters about and warn them.",
       "inThisBook": "Ariel’s songs lead Ferdinand inland and make him think that his father is dead. In 2.1 Ariel sings in Gonzalo’s ear to wake him before Sebastian can strike. Stephano and Caliban also have songs. Music by Robert Johnson for two of Ariel’s songs survives."
     },
     {
       "id": "parody-subplot",
       "name": "Parody subplot",
-      "definition": "A low plot that repeats the main plot’s action in a debased form.",
+      "definition": "A comic plot that repeats the main plot in a lower form.",
       "inThisBook": "Antonio and Sebastian plan to kill a king while he is asleep. In the next act Caliban advises Stephano to kill Prospero during his afternoon sleep. The first plot is serious and the second is comic."
     },
     {
@@ -664,7 +664,9 @@
         "possession",
         "power"
       ],
-      "techniques": [],
+      "techniques": [
+        "exposition"
+      ],
       "characters": [
         "caliban",
         "prospero"
@@ -809,7 +811,9 @@
         "power",
         "art"
       ],
-      "techniques": [],
+      "techniques": [
+        "parody-subplot"
+      ],
       "characters": [
         "caliban",
         "prospero",

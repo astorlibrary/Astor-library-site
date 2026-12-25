@@ -506,19 +506,19 @@
     {
       "id": "disguise",
       "name": "The disguised ruler",
-      "definition": "A governor who moves among his own subjects unrecognised.",
+      "definition": "A ruler who goes among his own subjects without being recognised.",
       "inThisBook": "In many old stories a ruler dresses as an ordinary man to find out what his people think. The Duke does this, and uses what he hears in the last act."
     },
     {
       "id": "bed-trick",
       "name": "The bed trick",
-      "definition": "A substitution in the dark, in which one woman takes another’s assignation.",
+      "definition": "A trick in which one woman takes another’s place in bed, in the dark.",
       "inThisBook": "Mariana goes to Angelo in the dark, and he thinks that she is Isabella. Shakespeare uses the same trick in All’s Well That Ends Well. Mariana had been engaged to Angelo, and the Duke says that it is therefore not a sin."
     },
     {
       "id": "register",
       "name": "Shifts of register",
-      "definition": "Moving between verse and prose to change the standing of a scene.",
+      "definition": "Moving between verse and prose to change the tone of a scene.",
       "inThisBook": "Isabella and Angelo argue in verse. Elbow, Pompey, Froth and Lucio often speak in prose."
     },
     {
@@ -928,7 +928,9 @@
         "chastity",
         "silence"
       ],
-      "techniques": [],
+      "techniques": [
+        "soliloquy"
+      ],
       "characters": [
         "isabella",
         "claudio"
@@ -1148,7 +1150,9 @@
         "silence",
         "chastity"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "isabella",
         "angelo",

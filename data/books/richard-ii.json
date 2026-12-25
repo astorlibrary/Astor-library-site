@@ -487,37 +487,37 @@
     {
       "id": "all-verse",
       "name": "Unbroken verse",
-      "definition": "A play written entirely in metrical lines, with no prose scenes for servants, clowns or low life.",
+      "definition": "A play written entirely in verse, even for servants and other minor characters.",
       "inThisBook": "There is no prose in the play. Even the gardener and the groom speak in verse. Among Shakespeare’s other plays the same is true only of King John and one or two of the early histories. About a fifth of the lines rhyme."
     },
     {
       "id": "conceit",
       "name": "Extended conceit",
-      "definition": "A single comparison developed at length until it has been pushed as far as it will go.",
+      "definition": "A single comparison developed at length and in detail.",
       "inThisBook": "Richard likes to take a comparison and follow it through in detail. In Act IV he and Bolingbroke are two buckets in a well, and in prison he works out how he is like a clock."
     },
     {
       "id": "allegory",
       "name": "Allegory",
-      "definition": "A scene in which the surface action stands throughout for something else.",
+      "definition": "A scene or story in which the events stand for something else.",
       "inThisBook": "In 3.4 the gardener talks about his garden and about England at the same time. The scene does not add anything to the plot, except that the Queen hears the news."
     },
     {
       "id": "ritual",
       "name": "Ritual inversion",
-      "definition": "Taking the form of a ceremony and running it backwards.",
+      "definition": "A formal ceremony performed on stage. Here a coronation is carried out in reverse.",
       "inThisBook": "In Act IV Richard gives away the crown, the sceptre and the balm with which he was anointed, one after another. At a coronation the king receives them."
     },
     {
       "id": "prophecy",
       "name": "Prophecy",
-      "definition": "A speech that predicts consequences the audience can check against history.",
+      "definition": "A speech about the future that the audience can compare with what happened in history.",
       "inThisBook": "Gaunt says that Richard’s ‘rash fierce blaze of riot’ cannot last. Carlisle says that there will be civil war. The audience knew that this had happened, in the Wars of the Roses."
     },
     {
       "id": "stage-property",
       "name": "Stage property",
-      "definition": "An object handled on stage that carries the argument of a scene.",
+      "definition": "An object used on stage that shows what a scene is about.",
       "inThisBook": "Gages, which were usually gloves, are thrown down as challenges in 1.1 and 4.1. The crown and the mirror are both used in Act IV. Richard’s coffin is brought on stage in the last scene."
     }
   ],
@@ -998,7 +998,9 @@
         "language",
         "divine-right"
       ],
-      "techniques": [],
+      "techniques": [
+        "ritual"
+      ],
       "characters": [
         "richard",
         "bolingbroke"

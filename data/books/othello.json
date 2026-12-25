@@ -537,7 +537,7 @@
     {
       "id": "soliloquy-and-aside",
       "name": "Soliloquy and aside",
-      "definition": "Speech directed past the other characters, to the audience.",
+      "definition": "Speech that the audience hears and the other characters do not.",
       "inThisBook": "Iago speaks alone on stage more often than anyone else in the play. He tells the audience what he plans to do next and gives his reasons. The audience knows that Othello is being deceived and can do nothing about it."
     },
     {
@@ -549,25 +549,25 @@
     {
       "id": "stage-property",
       "name": "The stage property",
-      "definition": "An object handled on stage that accumulates meaning as it changes hands.",
+      "definition": "An object used on stage that means more as it passes from hand to hand.",
       "inThisBook": "Othello gave Desdemona the handkerchief. She drops it, Emilia picks it up and gives it to Iago, Iago leaves it in Cassio’s room, and Cassio gives it to Bianca. Othello does not ask Cassio how he came by it until after the murder."
     },
     {
       "id": "verse-breakdown",
       "name": "Broken verse",
-      "definition": "Metrical collapse used to register a mind losing order.",
+      "definition": "Verse that breaks down into prose or fragments as a character loses control.",
       "inThisBook": "Othello speaks long, regular verse sentences in Act I. In 4.1, just before his fit, he falls into broken prose: ‘Noses, ears, and lips’. In his last speech he returns to verse like that of the opening."
     },
     {
       "id": "animal-imagery",
       "name": "Animal imagery",
-      "definition": "Language that reduces people to beasts and appetite.",
+      "definition": "Comparing people to animals, usually to show lust or cruelty.",
       "inThisBook": "Iago tells Brabantio that a black ram is mating with his white ewe, and calls Othello a ‘Barbary horse’. In Act IV Othello uses words of this kind himself: he leaves the stage crying ‘Goats and monkeys!’"
     },
     {
       "id": "double-time",
       "name": "Double time",
-      "definition": "Two incompatible timescales running together, one fast enough for the plot and one long enough for the accusations to be possible.",
+      "definition": "Two timescales in one play: the action seems to take only a few days, but some lines imply that much longer has passed.",
       "inThisBook": "On stage only about two days pass in Cyprus, and there is no time for Desdemona to have had an affair. Yet Iago speaks of Cassio’s dream ‘lately’, Bianca complains that Cassio has stayed away for a week, and Othello believes that the affair has been going on for a long time. Critics have called this double time."
     }
   ],
@@ -784,7 +784,9 @@
         "reputation",
         "honesty"
       ],
-      "techniques": [],
+      "techniques": [
+        "animal-imagery"
+      ],
       "characters": [
         "cassio",
         "iago"
@@ -807,7 +809,9 @@
         "marriage",
         "jealousy"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "othello",
         "desdemona"
@@ -1000,7 +1004,9 @@
         "proof",
         "jealousy"
       ],
-      "techniques": [],
+      "techniques": [
+        "soliloquy-and-aside"
+      ],
       "characters": [
         "othello",
         "desdemona"

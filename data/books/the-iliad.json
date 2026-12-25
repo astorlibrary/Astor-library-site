@@ -708,7 +708,7 @@
     {
       "id": "epithets",
       "name": "Epithets and formulae",
-      "definition": "Fixed descriptive phrases attached to a person or thing and repeated whenever they recur, a working tool of poetry composed in performance.",
+      "definition": "Fixed phrases attached to a person or thing and repeated. They helped poets who composed as they performed.",
       "inThisBook": "Achilles is ‘son of Peleus’, Hector ‘tamer of horses’, Dawn ‘rosy-fingered’, and whole scenes (sacrifice, arming, a warrior’s soul leaving his body) recur almost word for word. The lines for a soul leaving the body, flying to Hades to mourn ‘its sad fate’ and the youth it has lost, are used for Patroclus and again for Hector, so the second death is heard through the first."
     },
     {
@@ -726,7 +726,7 @@
     {
       "id": "prophecy",
       "name": "Prophecy and foreknowledge",
-      "definition": "Statements about the future that shape how the present is read, whether they come from gods, seers or the characters’ own fears.",
+      "definition": "Statements about the future, made by gods, by seers or by the characters themselves.",
       "inThisBook": "Almost nothing in the Iliad comes as a surprise. Achilles knows the terms of his life from Book 1; Hector knows Troy will fall; Patroclus, dying, predicts Hector’s death, and Hector, dying, predicts Achilles’. We watch how each of them behaves when he knows it."
     },
     {
@@ -738,13 +738,13 @@
     {
       "id": "symbolic-objects",
       "name": "Symbolic objects",
-      "definition": "Physical things that the narrative returns to until they stand for a relationship or an idea.",
+      "definition": "Objects that the poem returns to, so that they come to stand for a relationship or an idea.",
       "inThisBook": "Achilles’ armour passes from his body to Patroclus’s to Hector’s, so that in Book 22 Achilles is looking at his own old armour, and knows where the gap is at the throat. The sceptre he swears by and throws down in Book 1, stripped of leaf and bark and never to sprout again, is held by whoever is speaking in the assembly, and he will not speak there again until Book 19. The new shield has a city at peace on it, and Hector’s helmet frightens his son."
     },
     {
       "id": "patterned-scenes",
       "name": "Mirrored scenes",
-      "definition": "Scenes built to echo one another, so that the second is read through the first and the difference between them carries the meaning.",
+      "definition": "Scenes that echo one another, so that the differences between them stand out.",
       "inThisBook": "The poem begins with an old father, Chryses, coming to the Greek camp with a ransom for his child and being sent roughly away, and ends with an old father, Priam, coming with a ransom for his son and being fed. The quarrel over a prize in Book 1 is answered by the fairly judged prizes of the funeral games in Book 23."
     }
   ],
@@ -1108,7 +1108,9 @@
         "mortality",
         "fate"
       ],
-      "techniques": [],
+      "techniques": [
+        "apostrophe"
+      ],
       "characters": [
         "zeus"
       ],
