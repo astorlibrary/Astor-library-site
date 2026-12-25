@@ -2538,12 +2538,14 @@
    "Definitions rewritten in plainer words where they were abstract"
   ],
   "issues": [
-   "The technique named beside a quotation is the answer in the technique quiz and the example in the list of literary terms. All 2,271 labelled quotations were read against their labels, and 603 were changed: many labels described the scene and not the line, called ordinary dialogue ‘direct address’, or found free indirect style in words that a character speaks aloud. 1,984 quotations now carry a label. Seventy-seven terms have a definition and a note but no quotation as an example.",
-   "A form that runs through a whole work, such as the couplets of Pope or the stanza of *Venus and Adonis*, could be offered by the quiz as a wrong answer. It can no longer be."
+   "The technique named beside a quotation is the answer in the technique quiz and the example in the list of literary terms. All 2,271 labelled quotations were read against their labels, and 603 were changed: many labels described the scene and not the line, called ordinary dialogue ‘direct address’, or found free indirect style in words that a character speaks aloud. Thirty-six quotations that had no label were then given one, because the technique can be seen in the line. 2,020 quotations now carry a label. Seventy-six terms have a definition and a note but no quotation as an example.",
+   "A form that runs through a whole work, such as the couplets of Pope or the stanza of *Venus and Adonis*, could be offered by the quiz as a wrong answer. It can no longer be.",
+   "Each study guide prints its own definition of every literary term it uses, apart from the glossary. All 746 were read. 450 were rewritten in this pass, because they were abstract (‘an object the narrative comes back to until it stands for the argument itself’), tried to be clever, or did not agree with the glossary."
   ],
   "pages": [
    "explore/techniques",
-   "data/vocabulary.json"
+   "data/vocabulary.json",
+   "guides/*/form-and-language"
   ],
   "sources": [],
   "status": "reviewed and corrected",
