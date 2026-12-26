@@ -124,8 +124,8 @@
       "id": "dreamer",
       "name": "The dreamer",
       "role": "The narrator, twenty-six and a minor official",
-      "summary": "He has lived in Petersburg for eight years and speaks to almost nobody, yet he nods to strangers he sees every day, greets the houses as friends and grieves when the town leaves for the summer. His real life happens in fantasies built out of Scott, Hoffmann and Pushkin, and he knows it; on the second night he describes his condition with painful accuracy, in the third person because he is ashamed. With Nastenka he is generous, funny and easily hurt. He delivers her letter to the man she loves, and when she chooses the lodger he blesses her.",
-      "clue": "He greets the houses of the city as friends, and could not bear to visit a pretty pink one after it had been painted yellow.",
+      "summary": "The narrator is twenty-six and has a small job in an office. We are not told his name. He is shy, and has almost no friends. He meets Nastenka when he frightens away a man who is following her. He falls in love with her and helps her to write to another man.",
+      "clue": "He thinks of houses as his friends. One of them was pink, and he cannot look at it now that it is yellow.",
       "firstAppearance": "First Night",
       "relationships": [
         {
@@ -166,8 +166,8 @@
       "id": "nastenka",
       "name": "Nastenka",
       "role": "Seventeen, living with her blind grandmother",
-      "summary": "Quick, frank and much braver than the narrator. She has spent two years pinned to her grandmother’s dress, read her way out through Walter Scott and Pushkin, and once went up to the lodger’s room with her clothes in a bundle. She sets the terms of the friendship on the first night, teases the narrator’s grand manner, and knows more about his feelings than she lets on. When the lodger does not come she turns to the narrator honestly, and when the lodger does come she goes straight to him. Her letter the next morning is loving, sincere and entirely on her own side.",
-      "clue": "For two years her dress was pinned to her grandmother’s, and a deaf charwoman once sat in her place so that she could slip out.",
+      "summary": "Nastenka is seventeen and lives with her blind grandmother. She is lively and honest. She has promised to marry a lodger who went to Moscow a year ago, and she is waiting for him to come back. When he does not come she agrees to marry the narrator. Then the lodger arrives, and she goes to him.",
+      "clue": "Her dress has been pinned to her grandmother’s for two years.",
       "firstAppearance": "First Night",
       "relationships": [
         {
@@ -210,8 +210,8 @@
       "id": "lodger",
       "name": "The lodger",
       "role": "The young man upstairs, gone to Moscow for a year",
-      "summary": "We see him only through Nastenka’s story and for a moment at the end. He is grave, poor and careful: he lends the family good novels, takes the grandmother and Nastenka to the opera, keeps his distance afterwards, and refuses to bind her with a promise he cannot keep. Whether he delays for three days out of doubt, business or indifference the story never says. He comes back, as he promised, and is to marry her the following week.",
-      "clue": "He took a blind old lady and her granddaughter to The Barber of Seville, and a year later passes a bench on the embankment at the worst possible moment.",
+      "summary": "The lodger rented a room in the grandmother’s house. He lent Nastenka books and took her to the opera. He told her that he was too poor to marry, and that he would come back in a year. He comes back on the Fourth Night. We are not told his name.",
+      "clue": "He took an old lady and her granddaughter to The Barber of Seville, and then went to Moscow for a year.",
       "firstAppearance": "Nastenka’s History",
       "relationships": [
         {
@@ -230,8 +230,8 @@
       "id": "grandmother",
       "name": "The grandmother",
       "role": "Nastenka’s blind grandmother",
-      "summary": "She owns the little wooden house, lives on her pension and the lodger’s rent, and remembers better days, when the sun was warmer and she sang Rosina in private theatricals. She pins Nastenka to her side and searches lent books for love letters, yet takes her to the opera and would like, it turns out, a young man upstairs. She is comic and a jailer, and Nastenka is fond of her.",
-      "clue": "Blind, she knits stockings, remembers when cream did not turn so sour, and tells her granddaughter to look under the bindings of novels for hidden love letters.",
+      "summary": "Nastenka’s grandmother is blind, and owns a small wooden house. She lets a room to a lodger. She is afraid that Nastenka will behave badly, and keeps her by her side. She often says that everything was better when she was young.",
+      "clue": "She is blind and knits stockings. She tells her granddaughter to look for love letters inside the covers of books.",
       "firstAppearance": "Second Night",
       "relationships": [
         {
@@ -249,8 +249,8 @@
       "id": "matrona",
       "name": "Matrona",
       "role": "The dreamer’s old servant",
-      "summary": "Matrona keeps his room, encourages the spider’s web on the ceiling and ignores his lectures about it. The dreamer says she has no imagination at all. On the last morning she brings Nastenka’s letter and announces that she has swept the cobwebs away, so he can have a wedding or a party; looking at her, he sees the fifteen solitary years ahead of him.",
-      "clue": "She cleans the ceiling of spider’s webs on the very morning her master learns that the girl he loves is marrying another man.",
+      "summary": "Matrona is the narrator’s servant. She cooks for him and cleans his room, though not very well. On the last morning she brings him Nastenka’s letter and says that she has taken the cobwebs off the ceiling.",
+      "clue": "She has left cobwebs on the ceiling for a long time, and takes them down on the last morning.",
       "firstAppearance": "First Night",
       "relationships": [
         {
@@ -268,8 +268,8 @@
       "id": "fyokla",
       "name": "Fyokla",
       "role": "The grandmother’s deaf charwoman",
-      "summary": "Good-natured and very deaf, she once sat pinned to the grandmother in Nastenka’s place so that the girl could slip out to see a friend, and gave the game away when the old woman woke and asked her something she could not hear. Later it is through her that the lodger offers his books. Garnett calls her Fekla in that episode and Fyokla afterwards.",
-      "clue": "Unable to hear a question put to her by the old woman she was fastened to, she undid the pin and ran away.",
+      "summary": "Fyokla is the deaf woman who works for Nastenka’s grandmother. Once she sat in Nastenka’s place while the girl went out. The grandmother woke up and spoke to her, and Fyokla could not hear, so she ran away. The translation also spells her name Fekla.",
+      "clue": "She is deaf. She once sat pinned to an old woman’s dress in place of someone else.",
       "firstAppearance": "Nastenka’s History",
       "relationships": [
         {
@@ -295,44 +295,44 @@
     {
       "id": "dream",
       "name": "Dreaming and real life",
-      "summary": "Most of the narrator’s life happens in his imagination, and he says so. On the second night he describes a dreamer who hides in his corner, builds whole romances out of books and wakes to find the room dark and his years gone, and he calls this life a crime and a sin. Nastenka gives him four nights of real life, and they make him happier and more unhappy than any of his daydreams have done. His last words ask whether one moment of happiness is enough for a lifetime, and the story leaves the question open.",
-      "development": "A walk beyond the city gates; ‘I make up regular romances in my dreams’; the monologue of the second night; the anniversaries of feelings that never happened; the proposal; the cleaned ceiling."
+      "summary": "The narrator lives alone and spends most of his time imagining things. On the second night he tells Nastenka about his daydreams, which come from books, and says that this way of living is a crime and a sin. He meets her on four nights. At the end he asks whether ‘a whole moment of happiness’ is enough for a lifetime.",
+      "development": "He describes his daydreams at length on the Second Night. On the Fourth Night he and Nastenka plan to live in the same house. The next morning she writes to tell him that she is going to marry the lodger."
     },
     {
       "id": "isolation",
       "name": "Loneliness",
-      "summary": "Eight years in a great city and hardly an acquaintance: the narrator knows faces and houses, but no one knows him. Nastenka is lonely in another way, pinned to a blind old woman with nobody to advise her. On the third night she asks why people cannot all be like brothers. At the end he pictures himself in the same room fifteen years later, as solitary as before.",
-      "development": "The town leaving for its villas; the friend who visits once; the pinned dress; the bench by the canal; Matrona and the room grown old."
+      "summary": "The narrator has lived in St Petersburg for almost eight years and has hardly any friends. Nastenka is lonely too. She is seventeen and has to stay with her blind grandmother. At the end the narrator imagines himself fifteen years later, still alone in the same room.",
+      "development": "On the First Night he is sad because everyone is leaving the city for the summer. Nastenka tells her story on the Second Night. The last chapter is called Morning."
     },
     {
       "id": "petersburg",
       "name": "St Petersburg",
-      "summary": "The city is the narrator’s only real acquaintance. Its houses talk to him, its summer departures make him feel abandoned, and its canals and embankments are where the whole story happens. The white nights of the title are the weeks around midsummer when the northern sky does not go fully dark, and they give the meetings their unreal light. When the weather turns, so does the story: the third night is written on a rainy day and the morning is wet and grey.",
-      "development": "The Nevsky, the Gardens and the Fontanka; villas on Kamenny Island and at Pargolovo; the canal railing; Nastenka’s side street; rain."
+      "summary": "The story is set in St Petersburg. In June the sky there does not get completely dark, and people call these ‘white nights’. The narrator walks about the city and thinks of the houses as his friends. He and Nastenka meet beside a canal.",
+      "development": "He names real streets and places, such as the Nevsky, the Fontanka and Kamenny Island. It rains on the day of the third meeting and on the last morning."
     },
     {
       "id": "love",
       "name": "Love and friendship",
-      "summary": "Nastenka offers friendship on condition that there is no love, and the narrator agrees straight away; the rest of the story shows why the bargain cannot hold. The language of brothers and sisters runs all the way through: brotherly sympathy on the first night, brotherly advice on the second, more than brother and sister on the third, a friend and a brother in her final letter. It lets both of them name what they feel without naming it, until the fourth night, when he says it outright.",
-      "development": "‘You mustn’t fall in love with me’; the letter carried to a rival; ‘I like you because you have not fallen in love with me’; the confession; ‘If only you were he’."
+      "summary": "Nastenka tells the narrator that he must not fall in love with her. She loves another man, and asks for advice about him. The narrator helps her and does not say that he loves her until the Fourth Night. In her last letter she asks him to be her friend and brother.",
+      "development": "She sets the condition on the First Night. He takes a letter to the lodger’s friends for her on the next day. On the Third Night she says that she likes him because he has not fallen in love with her."
     },
     {
       "id": "confinement",
       "name": "The pinned dress",
-      "summary": "Nastenka’s grandmother pins the girl’s dress to her own so that she cannot go anywhere, and for two years the two sit together knitting, sewing and reading aloud. It is comic and it is a prison, and it explains why a girl of seventeen would climb the stairs to a lodger with her clothes in a bundle. The narrator is confined too, by habit and shyness to his corner, and the two confinements explain why they understand each other so quickly.",
-      "development": "The pin; the deaf charwoman sitting in her place; Walter Scott through the binding; the bundle on the lodger’s bed; the plan for the empty room upstairs."
+      "summary": "Nastenka’s grandmother is blind, and pins the girl’s dress to her own so that she cannot go out. They have sat like this for two years. Nastenka wants to leave, and once took her clothes in a bundle to the lodger’s room and asked him to marry her.",
+      "development": "This is told on the Second Night, in the part called Nastenka’s History. Once a deaf servant sat in her place while she went out to see a friend."
     },
     {
       "id": "books",
       "name": "Reading and romance",
-      "summary": "Everyone in the story has learned about love from books. The narrator nearly says Madam! and stops because the word has been said a thousand times in society novels; his fantasies come from Scott, Hoffmann and Pushkin; Nastenka reads her way to the lodger through Ivanhoe; the grandmother searches novels for love letters; and the letter scene repeats Rosina’s in The Barber of Seville. Nastenka’s teasing, that he talks as if reading from a book, is quite just, though she has read a good many novels herself.",
-      "development": "A society-novel word held back; the catalogue of romantic fantasies; Walter Scott and Pushkin sent downstairs; Ro-si-na hummed over a sealed letter."
+      "summary": "The narrator and Nastenka both read a great deal. She has read Walter Scott and Pushkin, which the lodger lent her. The narrator’s daydreams are full of characters from Scott and Hoffmann. She tells him that he talks as if he were reading from a book.",
+      "development": "The lodger takes her and her grandmother to an opera, The Barber of Seville. In the opera Rosina has a letter ready before she is asked for one. Nastenka does the same."
     },
     {
       "id": "memory",
       "name": "Anniversaries",
-      "summary": "Someone looking back on nights possible only when we are young tells this story, and the narrator is already a man who lives in remembrance. He keeps anniversaries of his own sensations, visits places where he was once happy in his own way, and expects to remember these four nights all his life. Nastenka promises the same in her letter. At the end he promises that he will never reproach her, and calls down a blessing on her for the moment of happiness that she has given him.",
-      "development": "The dreamer tells Nastenka that he keeps the anniversaries of things that happened only in his mind. He asks himself what he has done with his best years. In her letter she asks him to remember her, and at the end he thanks her for ‘a whole moment of happiness’."
+      "summary": "The narrator is remembering things that happened some time ago. He keeps the anniversaries of days when he was happy, and goes back to the same places. In her last letter Nastenka asks him to remember her. He says that he will never blame her.",
+      "development": "He tells her about the anniversaries on the Second Night. The letter and his answer to it are in the last chapter."
     }
   ],
   "techniques": [
@@ -340,55 +340,55 @@
       "id": "retrospective-narration",
       "name": "Looking back",
       "definition": "An account given after the event by a narrator who already knows how it ends.",
-      "inThisBook": "The narrator says in the first sentence that such nights are possible only when we are young, so he is telling the story when he is older. The Third Night begins in the present tense, as if he were writing it on the same day."
+      "inThisBook": "In the first sentence the narrator says that such a night is possible only when we are young, so he is older when he tells the story. The Third Night begins with the word ‘To-day’, as if he were writing on the day when it happened."
     },
     {
       "id": "direct-address",
       "name": "Address to the reader",
       "definition": "A speaker turning to address the reader, or someone within the story, directly.",
-      "inThisBook": "Dear reader on the first page, and then Nastenka, dear Nastenka, over and over: much of the story is spoken to her, and the narrator admits he could never tire of saying her name. The last paragraph speaks to her directly, blessing her on her wedding day."
+      "inThisBook": "The narrator says ‘dear reader’ in the first sentence. In long speeches he talks to Nastenka and often repeats her name. In the last paragraph he speaks to her again, though she is not there."
     },
     {
       "id": "personification",
       "name": "Personification",
       "definition": "Giving human feelings, speech or action to things.",
-      "inThisBook": "Petersburg’s houses greet the narrator, announce their repairs and cry out that they are being painted yellow. Nature in spring is a consumptive girl who is lovely for a moment. It is a joke, and it is the joke of a man who has nobody else to talk to."
+      "inThisBook": "The narrator imagines that the houses talk to him. One tells him that it is being repaired, and another complains that it is being painted yellow. He compares the northern spring to a sick girl who is beautiful for a moment."
     },
     {
       "id": "set-piece",
       "name": "The dreamer’s monologue",
       "definition": "A long passage built to stand out from the narrative around it.",
-      "inThisBook": "Most of the second night is one speech, delivered as though read from a manuscript. It moves from comedy (the snail, the embarrassed visitor, the kitten under a chair) to fantasy and then to real grief about wasted years, and Nastenka’s response, a question about whether he has lived like that all his life, changes the story’s direction."
+      "inThisBook": "On the Second Night the narrator makes a very long speech about himself. Nastenka listens, and does not laugh. She asks him whether he has really lived like that all his life."
     },
     {
       "id": "self-naming",
       "name": "Third-person self-address",
       "definition": "A speaker referring to himself as he or by a type-name instead of I.",
-      "inThisBook": "Asked for his history, the narrator says he is a type and tells his life as our hero, because it is too shaming to say I. The distance lets him be exact about himself, and Nastenka sees through it immediately: this must have happened to you, word for word."
+      "inThisBook": "When he describes himself the narrator says ‘he’ and ‘our hero’, because he is ashamed. He calls himself a type, which he says is an original person. Nastenka knows that he means himself."
     },
     {
       "id": "allusion",
       "name": "Allusion",
       "definition": "A reference to another work, person or event that the reader is expected to recognise.",
-      "inThisBook": "The dreamer’s fantasies name Hoffmann, Scott’s Diana Vernon, Clara Mowbray, Effie Deans and Minna and Brenda, Meyerbeer’s Robert the Devil, Pushkin’s Egyptian Nights and his little house in Kolomna. Rossini’s Barber of Seville runs through Nastenka’s story, and her ready-written letter is Rosina’s."
+      "inThisBook": "The narrator mentions Hoffmann, Pushkin, and characters from Walter Scott’s novels such as Diana Vernon and Effie Deans. Rossini’s opera The Barber of Seville is part of Nastenka’s story."
     },
     {
       "id": "letters",
       "name": "Letters",
       "definition": "Letters written, carried or read within a story.",
-      "inThisBook": "A letter is drafted by the narrator, Nastenka hands him one already sealed, he delivers it, and no reply comes. The story ends with her letter to him, which he reads over and over: loving, apologetic and announcing her wedding."
+      "inThisBook": "Nastenka gives the narrator a letter for the lodger, which she has already written. No answer comes. On the last morning she sends the narrator a letter to say that she is going to be married."
     },
     {
       "id": "weather",
       "name": "Weather",
       "definition": "Weather used to set a mood or to mark a change in the story.",
-      "inThisBook": "Starry, bright nights for the first meetings; a gloomy, rainy day like the old age before me for the third; a lovely blue sky and a passing yellow cloud just before the lodger appears; rain beating on the window on the last morning."
+      "inThisBook": "The first two nights are clear. The third day is gloomy and rainy. On the Fourth Night the sky is blue just before the lodger comes back, and on the last morning it is raining."
     },
     {
       "id": "irony",
       "name": "Irony",
       "definition": "Saying one thing in words whose real meaning is different, or letting events contradict what characters expect.",
-      "inThisBook": "Nastenka likes him because he has not fallen in love with her; he argues at length that the lodger must be a man of delicate feeling; he points out a beautiful sky at the moment his happiness ends; Matrona cleans the ceiling for a wedding that is not his."
+      "inThisBook": "Nastenka says that she likes the narrator because he has not fallen in love with her, and he has. He is showing her how beautiful the sky is just before the lodger arrives. Matrona has cleaned the ceiling and says that he can have a wedding."
     }
   ],
   "quotations": [

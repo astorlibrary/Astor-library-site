@@ -171,8 +171,8 @@
       "id": "venus",
       "name": "Venus",
       "role": "Goddess of love",
-      "summary": "The goddess of love, who cannot make one boy love her. She pulls Adonis from his horse, holds him down, kisses him, and argues with every means she has: flattery, tears, a faint, the example of Mars, and the claim that beauty must breed. When he is killed she grieves, prophesies that love will always be joined with sorrow, and takes the flower that grows from his blood.",
-      "clue": "She once led the god of war prisoner in a chain of red roses, and cannot persuade one boy to kiss her.",
+      "summary": "Venus is the Roman goddess of love. She is in love with Adonis, who does not love her. She tries to persuade him by talking, crying, kissing him and pretending to faint. She warns him about the boar. When he is killed she says that love will always bring sorrow.",
+      "clue": "She tells a young man that she once led the god of war by a chain of roses.",
       "firstAppearance": "Line 5",
       "relationships": [
         {
@@ -211,8 +211,8 @@
       "id": "adonis",
       "name": "Adonis",
       "role": "A young hunter",
-      "summary": "A beautiful young man who loves hunting and laughs at love. He blushes, frowns and says little, and when he does speak he argues that he is too young and that what Venus calls love is lust. He goes to hunt the boar against her warning and is killed by it, and his blood becomes a purple and white flower.",
-      "clue": "He says he knows not love, unless it is a boar, and then he chases it.",
+      "summary": "Adonis is a beautiful young man who likes hunting and is not interested in love. He says that he is too young, and that what Venus feels is lust. He goes to hunt a boar, and it kills him. A flower grows from his blood.",
+      "clue": "He says that the only thing he loves is hunting the boar.",
       "firstAppearance": "Line 3",
       "relationships": [
         {
@@ -249,8 +249,8 @@
       "id": "narrator",
       "name": "The narrator",
       "role": "The voice telling the story",
-      "summary": "The voice that tells the story, with relish and some irony. The narrator pities and teases Venus, draws long similes from hunting and country life, and describes Adonis’s horse as a painter would.",
-      "clue": "Calls the goddess poor queen of love, and compares her kisses to a starving eagle tearing at its prey.",
+      "summary": "The narrator tells the story and is not a character in it. He is sorry for Venus and also makes jokes about her. He uses many comparisons with animals and with country life.",
+      "clue": "This voice compares the goddess’s kisses with an eagle eating.",
       "firstAppearance": "Line 1",
       "relationships": []
     },
@@ -258,8 +258,8 @@
       "id": "stallion",
       "name": "The stallion",
       "role": "Adonis’s horse",
-      "summary": "Tied to a branch while Venus woos his master, he breaks his rein at the sight of a breeding mare, chases her and runs off with her into the wood. He does everything Adonis will not, and Venus holds him up as an example.",
-      "clue": "He crushes the iron bit between his teeth and leaves his master on foot.",
+      "summary": "The stallion is Adonis’s horse. He is tied to a tree while Venus talks to his master. He sees a mare, breaks his rein and runs after her. Adonis cannot catch him.",
+      "clue": "He breaks his rein, and his master has to walk.",
       "firstAppearance": "Line 13",
       "relationships": [
         {
@@ -285,8 +285,8 @@
       "id": "jennet",
       "name": "The jennet",
       "role": "A breeding mare",
-      "summary": "She comes out of a copse and attracts Adonis’s horse. At first she puts on a show of coldness and kicks at him, then grows kinder and runs off into the wood with him.",
-      "clue": "She kicks at a suitor’s embraces, then grows kinder and runs off with him into the wood.",
+      "summary": "The jennet is a young mare who comes out of a wood. Adonis’s horse follows her. She kicks him at first, and then lets him come near. They run into the wood together.",
+      "clue": "She kicks another animal at first, and then runs into the wood with him.",
       "firstAppearance": "Line 260",
       "relationships": []
     },
@@ -294,8 +294,8 @@
       "id": "boar",
       "name": "The boar",
       "role": "The beast that kills Adonis",
-      "summary": "Venus describes him before he appears: a battle of bristles on his back, tusks that are never sheathed, eyes like glow-worms, and a snout that digs graves. At dawn his mouth is red with blood, and he has gored Adonis in the groin. Venus imagines that he only meant to kiss him.",
-      "clue": "His snout digs sepulchres wherever he goes, and at dawn his mouth is painted red.",
+      "summary": "The boar kills Adonis while he is hunting. Venus describes it before the hunt. It has bristles on its back and sharp tusks. She meets it in the morning, and there is blood on its mouth. She says that perhaps it only wanted to kiss him.",
+      "clue": "This animal has blood on its mouth in the morning.",
       "firstAppearance": "Line 410",
       "relationships": [
         {
@@ -312,8 +312,8 @@
       "id": "wat",
       "name": "Wat",
       "role": "The hare in Venus’s story",
-      "summary": "The hare Venus describes when she begs Adonis to hunt something harmless. Chased by hounds, he doubles back and runs among sheep, rabbits and deer to hide his scent, and stops on a hill to listen like a sick man hearing the passing bell.",
-      "clue": "A hunted creature who hides among sheep and deer to confuse the hounds, then stands on a hill to listen.",
+      "summary": "Wat is a hare. Venus describes how he is hunted. He runs among sheep and deer so that the dogs will lose his smell, and then stops on a hill to listen. Wat was a country name for a hare.",
+      "clue": "He runs among sheep to hide his smell from the dogs.",
       "firstAppearance": "Line 697",
       "relationships": [
         {
@@ -330,8 +330,8 @@
       "id": "death",
       "name": "Death",
       "role": "Addressed by Venus",
-      "summary": "Finding the hounds wounded, Venus turns on Death as a grim-grinning ghost that has killed Adonis by mistake, aiming at old age and hitting a child. When she hears a huntsman and hopes Adonis is alive, she begs Death’s pardon and flatters him as king of graves.",
-      "clue": "Called a grim-grinning ghost and earth’s worm, then flattered as king of graves.",
+      "summary": "Venus speaks to Death when she is afraid that Adonis has been killed. She says that Death has made a mistake, because it should kill old people and not the young. When she thinks that Adonis is alive she says that she is sorry, and calls Death a king.",
+      "clue": "He is called a ‘grim-grinning ghost’.",
       "firstAppearance": "Line 931",
       "relationships": []
     }
@@ -340,44 +340,44 @@
     {
       "id": "desire",
       "name": "Desire and refusal",
-      "summary": "Venus’s desire is enormous and inventive, and it meets a steady no. She pulls Adonis from his horse, holds him down and kisses him while he tries to leave, and the poem never lets us forget his refusal, however comic her persistence becomes.",
-      "development": "Only the horses show desire returned, and Venus’s use of them as an argument does not persuade Adonis."
+      "summary": "Venus, the goddess of love, wants Adonis, and he does not want her. She pulls him off his horse, holds him down and kisses him. He keeps asking her to let him go.",
+      "development": "Adonis’s horse runs off after a mare. Venus tells Adonis that he should do as his horse has done. He is not persuaded."
     },
     {
       "id": "gender",
       "name": "The wooer and the wooed",
-      "summary": "The poem reverses the usual roles of love poetry. A mature goddess woos a young man with the arguments men used on women, and he blushes, sulks and pleads to be let go, as the lady of a sonnet might.",
-      "development": "The reversal supplies much of the comedy, and it also lets readers see familiar methods of courtship from the other side."
+      "summary": "In most love poems of the time a man tries to persuade a woman. In this poem a woman tries to persuade a young man. Venus is older, stronger and more experienced than Adonis. He blushes and tries to get away.",
+      "development": "Venus carries him under one arm. She uses the reasons that men used in love poems, such as that beauty does not last."
     },
     {
       "id": "love",
       "name": "Love against lust",
-      "summary": "Venus calls what she feels love, and Adonis calls it lust, which has usurped love’s name. His speech on the difference, with love like sunshine after rain and lust like tempest after sun, is the poem’s clearest statement of the argument.",
-      "development": "Venus’s prophecy at the end concedes part of his case: love from now on will be jealous, deceitful and mixed with sorrow."
+      "summary": "Venus says that she feels love. Adonis says that it is lust. In his longest speech he says that love is like sunshine after rain and lust is like a storm after sunshine.",
+      "development": "This speech is near the middle of the second half of the poem, just before he leaves her. At the end Venus says that love will always be mixed with sorrow and jealousy."
     },
     {
       "id": "time",
       "name": "Beauty, breeding and time",
-      "summary": "Venus argues that beauty must be used before it fades and that Adonis owes the world a child, the same case the first seventeen of Shakespeare’s sonnets make to a young man. Adonis answers that he is unripe fruit.",
-      "development": "The boar ends the argument. The beauty Venus urged him to pass on dies with him, and she says black Chaos comes again."
+      "summary": "Venus says that beauty should be used before it fades, and that Adonis ought to have children. Shakespeare’s first seventeen sonnets give a young man the same advice. Adonis says that he is too young.",
+      "development": "He compares himself to fruit that is not ripe. The boar kills him, and he leaves no child. Venus says that beauty has died with him."
     },
     {
       "id": "hunting",
       "name": "The hunter hunted",
-      "summary": "Adonis wants to hunt, and Venus hunts him. The poem is full of predators and prey: an eagle tearing at its catch, a bird in a net, a deer in a park, the hare Wat doubling back from the hounds, and the boar.",
-      "development": "The hunter ends as the quarry, gored by the boar he chose over Venus, and she imagines the tusk as a kiss."
+      "summary": "Adonis wants to hunt a boar. Venus is afraid that it will kill him, and tells him to hunt a hare. There are many hunted animals in the poem. Venus is also compared with an animal that hunts.",
+      "development": "She is compared with a hungry eagle, and Adonis with a bird in a net and with a deer. The description of the hunted hare is in the second half of the poem. The boar kills Adonis in the last part."
     },
     {
       "id": "loss",
       "name": "Grief and loss",
-      "summary": "The last third of the poem is grief: a night of lament answered only by echoes, a curse on Death taken back as soon as hope returns, and the discovery of the body. Her feelings swing so violently that the narrator calls love ridiculous in its despair and hope.",
-      "development": "Her grief ends in withdrawal: she keeps the flower in her breast and flies to Paphos to hide."
+      "summary": "When Adonis leaves, Venus is alone all night. In the morning she hears the dogs and is afraid. She blames Death. Then she thinks that he is alive, and says that she is sorry. Then she finds his body.",
+      "development": "At the end she picks the flower that has grown from his blood. She flies away to Paphos, in Cyprus, where the Greeks had a temple to her."
     },
     {
       "id": "transformation",
       "name": "Transformation",
-      "summary": "As in Ovid, the story ends in a metamorphosis. Adonis’s body melts away and a purple and white flower springs from his blood, and Venus treats the flower as his child and keeps it in her breast.",
-      "development": "Shakespeare adds a second transformation, of love itself, which after Venus’s prophecy will always be mixed with sorrow."
+      "summary": "Adonis’s body disappears, and a purple and white flower grows from his blood. The story comes from Ovid’s Metamorphoses, a Latin poem about people who are changed into other things.",
+      "development": "Venus says that the flower is Adonis’s child, and puts it in her breast. In Ovid the flower is an anemone. Shakespeare does not name it."
     }
   ],
   "techniques": [
@@ -385,73 +385,73 @@
       "id": "sixain",
       "name": "The six-line stanza",
       "definition": "A stanza of four alternately rhyming lines followed by a rhyming couplet (ababcc).",
-      "inThisBook": "All 199 stanzas use it. The first four lines set out a picture or an argument and the couplet turns it, often with a joke, so the poem moves forward six lines at a time."
+      "inThisBook": "The poem has 199 stanzas of six lines each. The first four lines rhyme alternately and the last two rhyme together. The pattern is ababcc. Shakespeare used a different stanza, of seven lines, in The Rape of Lucrece."
     },
     {
       "id": "epic-simile",
       "name": "Extended simile",
       "definition": "A comparison worked out over several lines.",
-      "inThisBook": "The narrator compares Venus to a starving eagle, Adonis to a bird in a net and a dive-dapper ducking under a wave, and Venus’s eyes to a snail’s horns shrinking back, often introducing the comparison with ‘Look how’."
+      "inThisBook": "There are many long comparisons. Venus is compared with a hungry eagle. Adonis is compared with a bird in a net, and with a dabchick that dives under the water. When Venus sees his body her eyes draw back like a snail’s horns. Several of the comparisons begin ‘Look how’."
     },
     {
       "id": "catalogue",
       "name": "The blazon",
       "definition": "A list praising a body feature by feature.",
-      "inThisBook": "Venus lists her own perfections to Adonis, and the narrator lists the horse’s, from round hoof to tender hide, in the same form."
+      "inThisBook": "Poets at this time often praised a woman by listing the parts of her body. Here Venus lists her own. The narrator lists the parts of the horse in the same way, from its round hoofs to its tender hide."
     },
     {
       "id": "apostrophe",
       "name": "Apostrophe",
       "definition": "Addressing someone absent or dead, or a thing or idea, as if it could hear.",
-      "inThisBook": "Venus harangues Death as a grim-grinning ghost and then apologises to it. She also addresses the rising sun, and at the end the flower."
+      "inThisBook": "Venus speaks to Death as if it were a person. First she insults it, and then she says that she is sorry. She also speaks to the sun when it rises, and to the flower at the end."
     },
     {
       "id": "personification",
       "name": "Personification",
       "definition": "Giving human qualities to an idea or thing.",
-      "inThisBook": "Jealousy is an informer and a spy, the sun wishes he were in Adonis’s place beside Venus, and Venus tells Adonis that if he falls in the dark it will be the earth, in love with him, tripping him for a kiss."
+      "inThisBook": "Several things are described as if they were people. Jealousy is called a spy. The sun looks at Venus and Adonis, and wishes that he were in Adonis’s place. Venus says that if Adonis falls in the dark it will be because the earth wants to kiss him."
     },
     {
       "id": "classical-allusion",
       "name": "Classical allusion",
       "definition": "A reference to the myths and literature of Greece and Rome.",
-      "inThisBook": "The whole poem retells Ovid, and Venus’s arguments call on Mars and Narcissus, and the narrator finds her worse off than Tantalus. It ends with her flight to Paphos, her sacred city."
+      "inThisBook": "The story is from Ovid. Venus tells Adonis that Mars, the god of war, was once in love with her. She warns him not to be like Narcissus, who fell in love with himself. The narrator compares her with Tantalus, who could never reach the food and drink in front of him."
     },
     {
       "id": "antithesis",
       "name": "Antithesis",
       "definition": "Opposed ideas set against each other in balanced phrases.",
-      "inThisBook": "The argument is built from oppositions: heat and frost, red for desire and red for shame, love and lust, sunshine and tempest."
+      "inThisBook": "Many lines set two opposites side by side. Examples are heat and cold, love and lust, and sunshine and storm. In the first stanzas Venus is red with desire and Adonis is red with shame."
     },
     {
       "id": "conceit",
       "name": "Extended conceit",
       "definition": "A comparison developed at length, often between unlike things.",
-      "inThisBook": "Venus maps her body as a deer park with hills, fountains and brakes, and the goodnight kiss becomes a siege in which her lips conquer and his pay ransom."
+      "inThisBook": "Some comparisons are worked out over several lines. Venus says that her body is a park and Adonis is a deer, who may feed on the hills and in the valleys. A long kiss is described as a battle, in which her lips win."
     },
     {
       "id": "animal-imagery",
       "name": "Animal imagery",
       "definition": "Comparisons between people and animals.",
-      "inThisBook": "Eagle, dive-dapper, bird, deer, colt, hare, snail and boar all stand in for the two lovers, and the horses act out the desire Adonis refuses."
+      "inThisBook": "There are many animals in the poem. They include an eagle, a dabchick, a deer, a hare, a snail, two horses and a boar. Most of them are compared with Venus or Adonis."
     },
     {
       "id": "red-and-white",
       "name": "Red and white",
       "definition": "Colours used as a code for feeling, especially the blush and the pallor of a face.",
-      "inThisBook": "Adonis blushes red with shame and Venus with desire, she turns pale at the word ‘boar’, his wound drenches lily white in purple, and the flower that grows from his blood is purple chequered with white."
+      "inThisBook": "Red and white are mentioned many times. Adonis’s face goes red when he is ashamed and white when he is angry. His blood is on his white skin when he is dead. The flower is purple with white spots."
     },
     {
       "id": "prophecy",
       "name": "Prophecy",
       "definition": "A prediction spoken within the work.",
-      "inThisBook": "Venus’s curse at the end, stanza after stanza beginning ‘It shall’, foretells that love will always be joined with jealousy, deceit and sorrow."
+      "inThisBook": "Near the end Venus says what love will be like from now on. Several stanzas begin ‘It shall’. She says that it will be jealous and false, and will cause war."
     },
     {
       "id": "wordplay",
       "name": "Wordplay",
       "definition": "Puns and double meanings.",
-      "inThisBook": "Puns on ‘deer’ and ‘dear’ and on ‘begot’ and ‘get’, the word ‘will’ three times in one couplet, and ‘king of graves’ reversed as ‘grave for kings’."
+      "inThisBook": "There are many puns. Venus calls Adonis her ‘deer’, which sounds the same as ‘dear’. She calls Death ‘king of graves’ and then ‘grave for kings’."
     }
   ],
   "quotations": [
