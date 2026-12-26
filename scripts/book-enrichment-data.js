@@ -41,24 +41,24 @@ module.exports = {
         phrase: 'curiouser and curiouser',
         title: 'Alice’s grammar',
         body: [
-          'The narrator explains that Alice was so much surprised that ‘for the moment she quite forgot how to speak good English’. The mistake is a sensible one. English makes ‘longer’ out of ‘long’, and Alice, who is growing longer as she speaks, applies the same rule to ‘curious’.',
-          'Said twice, the word appears to grow along with her. She is soon so tall that she can hardly see her feet, and she makes plans for sending them a new pair of boots every Christmas.'
+          'Alice has eaten a cake and is growing taller. She is so surprised that ‘for the moment she quite forgot how to speak good English’. She should have said ‘more and more curious’. English makes ‘longer’ out of ‘long’, and she has done the same with ‘curious’.',
+          'She is soon so tall that she can hardly see her feet. She says goodbye to them, and plans to send them a new pair of boots every Christmas.'
         ]
       },
       {
         phrase: 'Who in the world am I?',
         title: 'Size and identity',
         body: [
-          'Alice supposes that she must have been changed in the night for one of the other children she knows. She tries to settle the matter by repeating her lessons, since she knows a great many things and Mabel knows very little. She gets everything wrong and concludes that she must be Mabel.',
-          'Philosophers had asked what makes a person the same from one day to the next, and John Locke’s answer was that it is memory. Alice has come to much the same view by herself. She takes it for granted that if she no longer knows what she used to know, she is no longer Alice.'
+          'Alice thinks that she may have been changed in the night for another child. She tries to repeat her lessons and gets them wrong. She decides that she must be Mabel, a girl who knows very little.',
+          'The poem that she tries to repeat begins ‘How doth the little crocodile’. The real one, by Isaac Watts, is ‘How doth the little busy bee’. Children in Carroll’s time learned it by heart.'
         ]
       },
       {
         phrase: 'nothing but a pack of cards',
-        title: 'The court dismissed',
+        title: 'The end of the trial',
         body: [
-          'She has known this since she first saw them, when she told herself that she need not be afraid of a pack of cards. Now she is her full size again and says it to their faces.',
-          'The court comes to an end when she says it. The cards rise into the air and fly down upon her, and in the next sentence they have become dead leaves falling from the trees on to her face.'
+          'Alice is a witness at the trial of the Knave of Hearts, who is accused of stealing the Queen’s tarts. She has grown back to her full size. The Queen orders her head to be cut off, and she answers, ‘You’re nothing but a pack of cards!’',
+          'The cards rise into the air and fly down at her. She wakes up. Her head is in her sister’s lap, and her sister is brushing away some dead leaves that have fallen on her face.'
         ]
       }
     ],
@@ -163,24 +163,24 @@ module.exports = {
         phrase: 'the Indian Diamond',
         title: 'The Indian diamond',
         body: [
-          'The family generally call it ‘the Indian Diamond’, even when it is in Rachel’s cabinet in Yorkshire or in a London bank. The name is a convenient one, and nobody who uses it seems to notice that it says to whom the stone belongs.',
-          'In the course of the novel the diamond is stolen, bequeathed, given as a present and pledged for a loan. English law has something to say about each of these. It has nothing to say about how Herncastle came to own it, although his cousin’s letter has told us.'
+          'The Moonstone was taken from a shrine in India. The Verinder family usually call it ‘the Indian Diamond’. Colonel Herncastle stole it in 1799, when the British army captured Seringapatam, and left it to his niece Rachel in his will.',
+          'During the novel it is given to Rachel for her birthday, stolen from her cabinet, used as security for a loan and kept in a London bank. Three Brahmins have come to England to take it back.'
         ]
       },
       {
         phrase: 'detective-fever',
         title: 'Detective-fever',
         body: [
-          'Betteredge uses this phrase when Sergeant Cuff takes him down to the beach to look for footprints, and he comes back to it whenever he is ashamed of being so interested. He is a respectable servant, and thinks it wrong to suspect the people he works for or with. He finds, however, that he cannot stop.',
-          'A fever is an illness, and the people who catch this one do not always see clearly. Cuff is quite sure of Rachel’s guilt, and other people in the house are ready to believe anything of Rosanna, because she has been in prison.'
+          'Betteredge, the old steward, uses this phrase when Sergeant Cuff takes him to the beach to look for footprints. He means that he cannot stop trying to solve the mystery. He thinks that a servant ought not to suspect the family.',
+          'Cuff believes that Rachel has stolen her own diamond. He is wrong. Other people suspect Rosanna Spearman, a housemaid, because she has been in prison for theft.'
         ]
       },
       {
         phrase: 'Robinson Crusoe',
         title: 'Betteredge’s Robinson Crusoe',
         body: [
-          'Betteredge opens the book at random when he is in difficulties, and always finds a passage that seems to fit. It is a joke, and Collins keeps it going to the last page of Betteredge’s last narrative, in which the book foretells the birth of a child. Defoe’s story is about an Englishman who makes himself master of an island and is served by a man of another race, and Betteredge never remarks on it.',
-          'In a crisis another man of his age and position might be expected to open the Bible. Collins makes fun of the habit, and is plainly fond of it. He also uses it to show how Betteredge treats evidence, since he always finds what he is looking for.'
+          'Betteredge owns a copy of <em>Robinson Crusoe</em>, and has worn out several others. When he is in trouble he opens it anywhere and reads the first passage that he sees. He believes that it always gives him the right advice.',
+          'In his last narrative he says that the book foretold the birth of Rachel and Franklin’s child. Some people in Collins’s time used the Bible in the same way.'
         ]
       }
     ],
@@ -284,26 +284,26 @@ module.exports = {
     closeReadings: [
       {
         phrase: 'Anne spelled with an E',
-        title: 'Naming',
+        title: 'Anne’s name',
         body: [
-          'Anne would like to be called Cordelia. When Marilla refuses, she asks at least to have her name spelled with an ‘e’. Marilla cannot see that it makes any difference, since it sounds the same. Anne explains that when she hears a name she sees it printed, and that ‘A-n-n looks dreadful’.',
-          'She asks this on the evening when she has been told that she is not wanted and will probably be sent away. It is the one thing in the matter about which she can have her own way, and Marilla grants it. Gilbert has more trouble: when a teacher writes her name on the blackboard without the ‘e’, she does not forgive him either.'
+          'Anne asks to be called Cordelia. Marilla refuses, and Anne asks her to spell her name with an ‘e’ at least. Marilla says that it sounds the same. Anne says that when she hears a name she sees it printed, and that ‘A-n-n looks dreadful’.',
+          'This is on the evening when she arrives. She has just been told that Marilla and Matthew wanted a boy. Later a teacher writes her name on the blackboard without the ‘e’, and she does not forgive him for it.'
         ]
       },
       {
         phrase: 'scope for imagination',
         title: 'Imagination',
         body: [
-          'Anne uses this phrase of places, of occupations and of school subjects. A railway platform has scope for imagination, and so has the wind. Patchwork, cookery and geometry have none. She was often unhappy before she came to Green Gables, and she tells Marilla quite cheerfully how she used to imagine herself somewhere else.',
-          'Montgomery does not suggest that this is always a good thing. Anne invents ghosts for the spruce wood and is then too frightened to walk through it after dark. She forgets the flour in a cake because she is thinking of a sad story. As she grows older she is less often carried away, and Marilla, who has been trying to bring this about, finds that she misses the talk.'
+          '‘Scope’ means room. Anne uses this phrase for places and activities that let her make things up. She says that a railway platform has scope for imagination, and that patchwork and geometry have none. Before she came to Green Gables she was often unhappy, and used to imagine that she was somewhere else.',
+          'Her imagination also gets her into trouble. She invents ghosts for the spruce wood, and is then too frightened to walk through it after dark. She forgets the flour in a cake because she is thinking about a sad story.'
         ]
       },
       {
         phrase: 'kindred spirits',
         title: 'Kindred spirits',
         body: [
-          'A kindred spirit, for Anne, is somebody who understands without being told. She decides that Matthew is one on the drive from the station, although he has said hardly anything. Diana is another. Marilla thinks the expression ridiculous.',
-          'Anne finds more of them as she grows up. Mrs Allan, the minister’s wife, is one, and so to her surprise is Diana’s formidable great-aunt, Miss Barry. She says at last that kindred spirits are not so scarce as she used to think, and that it is splendid to find out there are so many of them in the world.'
+          'Anne calls somebody a kindred spirit if they understand her without being told. ‘Kindred’ means related. She decides that Matthew is one on the drive from the station, and Diana is another. Marilla thinks that the expression is ridiculous.',
+          'As she grows up she adds Mrs Allan, the minister’s wife, and Diana’s great-aunt, Miss Barry. She says at last that kindred spirits are not so scarce as she used to think.'
         ]
       }
     ],
@@ -408,24 +408,24 @@ module.exports = {
         phrase: 'A True History',
         title: 'The claim to truth',
         body: [
-          'In the 1680s a great many works of fiction were called histories, and some of them were called true ones, so the words on the title page would not have told a buyer whether the story had really happened.',
-          'Behn had been writing plays for nearly twenty years. The set speeches and the scene in which Oroonoko finds Imoinda alive are all of the kind that she used on the stage.'
+          'The full title is <em>Oroonoko: or, The Royal Slave. A True History</em>. In the 1680s many novels were called histories, and some of them were called true ones. The words did not prove that the story had really happened.',
+          'Behn was a playwright, and had been writing for the theatre for nearly twenty years. Thomas Southerne turned the story into a play in 1695.'
         ]
       },
       {
         phrase: 'The Royal Slave',
         title: 'The title',
         body: [
-          'The title puts together two words that Behn’s readers would have expected to be opposites. What shocks the narrator is that a prince has been made a slave. She is much less troubled by the slavery of the people whom he sold.',
-          'Oroonoko thinks in the same way at first. In the speech before the rising he asks the others why they should be slaves to such people as the colonists, and when they give in he says that they were born to be slaves.'
+          'Oroonoko is a prince in Coramantien, on the coast of what is now Ghana. An English captain tricks him and sells him as a slave in Surinam. Before that he had sold prisoners of war to the same captain.',
+          'The narrator is shocked that a prince should be a slave. She does not say that slavery itself is wrong. When the other slaves give in after the rising, Oroonoko says that they were born to be slaves.'
         ]
       },
       {
         phrase: 'an eye-witness',
-        title: 'The narrator’s voice',
+        title: 'The narrator',
         body: [
-          '‘I was myself an eye-witness to a great part of what you will find here set down,’ the narrator says, and adds that Oroonoko told her the rest. She was away from the plantation when he was whipped and again when he died, and explains why each time. She had also been asked by the other colonists to keep him talking, and to find out what he meant to do.',
-          'Most biographers now believe that Behn was in Surinam in the early 1660s, though they disagree about how long she stayed and what she was doing there. If so, she could have known the places and some of the people. It does not follow that the story is true.'
+          '‘I was myself an eye-witness to a great part of what you will find here set down,’ the narrator says. She adds that Oroonoko told her the rest. She was away when he was whipped, and again when he died, and explains why each time. The colonists had asked her to keep him talking and to find out what he meant to do.',
+          'Most biographers now believe that Behn was in Surinam in the early 1660s. They disagree about how long she stayed. She could have known the places and some of the people in the story. Nobody has found any other record of Oroonoko.'
         ]
       }
     ],
@@ -530,24 +530,24 @@ module.exports = {
         phrase: 'told by more than one pen',
         title: 'The opening statement',
         body: [
-          'Walter says that the story will be told ‘by more than one pen’, as a crime is described in court by more than one witness. Everyone is to tell only what he or she knows at first hand. He does not say very much about his own part in choosing the witnesses and deciding where each of them is to stop.',
-          'A good many of these papers have a history of their own. Marian’s diary has been read by Fosco, who writes his compliments in it. Mr Fairlie has been made to write his statement and grumbles about it. One of the ‘narratives’ is an inscription on a tomb.'
+          'Walter Hartright says that the story will be told ‘by more than one pen’, as a crime is described in court by more than one witness. Each person is to tell only what he or she knows at first hand. Walter has collected the papers and put them in order.',
+          'The narrators include Walter, Marian, Mr Gilmore the lawyer, Mr Fairlie, a housekeeper, a cook, a doctor and Count Fosco. Fosco reads Marian’s diary while she is ill and writes in it himself. One of the ‘narratives’ is the inscription on a tombstone.'
         ]
       },
       {
         phrase: 'a Woman’s patience',
         title: 'A woman’s patience',
         body: [
-          'This is the first sentence of the book: ‘This is the story of what a Woman’s patience can endure, and what a Man’s resolution can achieve.’ It would do well enough for Laura and Walter. It does not describe Marian at all, though she is the one who climbs out on the roof, and who gets Laura out of the asylum before Walter has come home.',
-          'Marian herself says that a woman is ‘condemned to patience, propriety, and petticoats for life’. In the last part of the book Walter goes out to investigate and she keeps house for him and Laura, and she seems to be content with it.'
+          'This is the first sentence of the book: ‘This is the story of what a Woman’s patience can endure, and what a Man’s resolution can achieve.’ Walter is the speaker. The woman is Laura, whom he marries, and the man is himself.',
+          'Marian, Laura’s half-sister, climbs out on a roof in the rain to listen to Fosco and Sir Percival, and gets Laura out of the asylum. She says that a woman is ‘condemned to patience, propriety, and petticoats for life’.'
         ]
       },
       {
         phrase: 'the Woman in White',
         title: 'The woman in white',
         body: [
-          'Walter does not know her name, and he goes on calling her ‘the woman in white’ long after he has found it out. White is what everybody remembers about her. The man from the asylum gives the policeman no other description.',
-          'On Walter’s first evening at Limmeridge he sees Laura walking on the terrace in the moonlight in a white dress, and the likeness gives him a shock. At that time it is only a coincidence. By the end of the Second Epoch it has cost her her name.'
+          'Walter meets Anne Catherick at night on the road to London. She is dressed in white from head to foot. He does not know her name, and calls her ‘the woman in white’. She has escaped from an asylum, and a man who is looking for her describes her in the same way.',
+          'On his first evening at Limmeridge Walter sees Laura in a white dress and notices that she looks like Anne. Later Fosco and Sir Percival exchange the two women. When Anne dies she is buried under Laura’s name, and Laura is put in the asylum under Anne’s.'
         ]
       }
     ],
@@ -652,24 +652,24 @@ module.exports = {
         phrase: 'simply messing about in boats',
         title: 'Messing about in boats',
         body: [
-          'Rat has been told that Mole has never been in a boat, and can hardly believe it. He tries to explain, and goes on repeating the words ‘messing about in boats’ more and more dreamily, until he has forgotten that he is rowing. The boat runs into the bank, and he falls on his back with his heels in the air.',
-          'He gets up again laughing. ‘Messing about’ means doing nothing in particular, and Rat thinks that it does not matter whether you get to where you were going. He is nevertheless a very good boatman, and will not let Mole have the sculls until he has learned to use them.'
+          'Mole has never been in a boat. Rat says that there is nothing ‘half so much worth doing as simply messing about in boats’. ‘Messing about’ means doing nothing in particular. He goes on talking, forgets to look where he is going, and runs the boat into the bank.',
+          'He falls on his back with his heels in the air, and gets up laughing. Later in the chapter Mole seizes the oars, although he has been told that he must have lessons first, and turns the boat over.'
         ]
       },
       {
         phrase: 'Poop-poop!',
         title: 'Toad and the motor car',
         body: [
-          'They hear the car before they see it, first as a faint hum in the distance and then as a blast of the horn, and it has gone by almost before they have got out of the way. Toad sits in the road and says ‘Poop-poop!’ He is already pretending to be a motor car. It is like the noise that a small child would make.',
-          'Rat is shaking his fists and shouting about the law, and Mole is trying to quiet the horse. The caravan has been wrecked and will never go again. Toad’s own driving does a good deal more damage in later chapters. He says ‘Poop-poop!’ again when he is asked to promise that he will never touch a car.'
+          'Toad, Rat and Mole are travelling with a horse and caravan. A motor car comes past so fast that the horse is frightened and the caravan falls into a ditch. ‘Poop-poop!’ is the sound of the horn. Toad sits in the road and repeats it.',
+          'Rat is shouting that he will report the driver. Toad wants a car of his own. He buys one after another and crashes them. When his friends ask him to promise never to touch a car again he refuses.'
         ]
       },
       {
         phrase: 'the Friend and Helper',
         title: 'The Piper at the Gates of Dawn',
         body: [
-          'The animals have followed the sound of the pipes, and are afraid to look up. When they do they see horns and hooves, and kindly eyes, and the baby otter asleep. Grahame never uses the name Pan, and calls him ‘the Friend and Helper’.',
-          'A breeze blows in their faces and they forget. Grahame says that this is the last and best gift of the god, because if they remembered they could never be light-hearted again. Rat is puzzled to find hoof-marks in the grass.'
+          'Rat and Mole are looking for Portly, Otter’s youngest child, who is lost. They follow the sound of pipes to an island in the river. They see a figure with horns and hooves, and the baby otter asleep between them. This is Pan, the Greek god of the countryside. Grahame does not use his name.',
+          'A breeze blows in their faces and they forget what they have seen. Grahame says that the god makes them forget so that the memory will not spoil their happiness afterwards. Rat finds hoof-marks in the grass and does not know what made them.'
         ]
       }
     ],
@@ -772,26 +772,26 @@ module.exports = {
     closeReadings: [
       {
         phrase: 'dead paper and a great relief',
-        title: 'Two kinds of reading',
+        title: 'The journal',
         body: [
-          'The narrator calls her journal ‘dead paper’ because it will not repeat what she says. She can tell it that she disagrees with her husband, and that he may be one of the reasons why she does not get well. She puts this second opinion in a bracket and prefaces it with ‘perhaps’.',
-          'There is another paper in the room, and it is far from dead. It has eyes, it creeps and laughs, and it smells. After a few weeks she finds that writing in the journal costs her more effort than it is worth, while she can watch the wall for hours.'
+          'The narrator has been told not to write, and keeps a journal in secret. She calls it ‘dead paper’ because it cannot tell anyone what she says. She writes that her husband, John, is a doctor, and that perhaps this is one reason why she does not get well faster.',
+          'John has ordered rest, fresh air and food, and no work. She disagrees, and thinks that work and company would do her good. After a few weeks she finds writing too tiring.'
         ]
       },
       {
         phrase: 'The faint figure behind',
-        title: 'Front pattern and sub-pattern',
+        title: 'The woman in the wallpaper',
         body: [
-          'She knows something of design, and writes about breadths, a frieze and a sub-pattern. This precision makes it harder to dismiss what she sees. The front pattern is meaningless and will not keep still. The figure behind it ‘seemed to shake the pattern, just as if she wanted to get out’.',
-          'There is sometimes one woman and sometimes ‘a great many’, and before long the narrator is watching them creep about the garden. Many readers have taken this to mean that other wives are in the same position as she is. She does not say so herself, and by this time she is more concerned to prevent John and Jennie from finding out.'
+          'The wallpaper has two patterns. The front one is meaningless. Behind it she sees a figure like a woman, which ‘seemed to shake the pattern, just as if she wanted to get out’. At night the front pattern looks like bars.',
+          'Later she sees the woman creeping about in the garden by day, and says that there are sometimes ‘a great many’ women behind the pattern. She tears the paper off the wall to let the woman out. At the end she believes that she is the woman.'
         ]
       },
       {
         phrase: 'Truth lies hid in a well',
-        title: 'The opening joke',
+        title: 'The well',
         body: [
-          '‘Truth lies hid in a well, and we must get her out,’ says George, taking hold of the chain. It is an old proverb, and the pronoun is only the customary one for Truth, who was usually shown as a woman. They have all been making jokes about the ghost. A minute later the bucket comes up, and nobody makes any more.',
-          'The wistaria was a present from the father to the mother, and in the first line of the story the mother scolds her daughter for having broken one of its shoots. When we see it again it has grown over the whole front of the house and pulled the pillars out of their places. Jenny thinks it worth the rent by itself. Its roots are holding the bones of the girl who damaged it.'
+          'This is from ‘The Giant Wistaria’. Some friends have rented an old house and one of them has seen a ghost. ‘Truth lies hid in a well, and we must get her out,’ says George, and pulls up the bucket. It is an old proverb. There is a dead baby in the bucket.',
+          'At the beginning of the story, more than a hundred years earlier, a young unmarried woman has had a child, and her father wants to take her back to England and leave the child behind. At the end her skeleton is found under the roots of the wistaria.'
         ]
       }
     ],
@@ -912,24 +912,24 @@ module.exports = {
         phrase: 'reserve all judgments',
         title: 'Nick’s claim to reserve judgement',
         body: [
-          'Nick has the habit from his father, and he describes what it has done for him. It has made him a man to whom people tell their secrets. He says that he generally tried to avoid them. Before long he admits that his tolerance has a limit, and that when he came back from the East he wanted the world to stand ‘at a sort of moral attention forever’. He makes an exception for Gatsby, although Gatsby stood for everything that he despised.',
-          'He is less detached than he sounds. He arranges the meeting between Gatsby and a married woman, keeps Tom’s secret from Daisy, and at the end keeps Daisy’s from Tom. How much of this does he seem to regret?'
+          'Nick Carraway tells the story. He says that his father taught him not to criticise other people, and that because of this they tell him their secrets. Then he says that there is a limit to it. When he came back from the East he wanted the world to stand ‘at a sort of moral attention forever’. He makes an exception for Gatsby.',
+          'He is Daisy’s cousin. He arranges for her to meet Gatsby at his house, and does not tell her about Tom’s affair with Myrtle Wilson. At the end he does not tell Tom that Daisy was driving the car.'
         ]
       },
       {
         phrase: 'minute and far away',
         title: 'The green light',
         body: [
-          'In the first chapter the light is ‘minute and far away’, and Nick does not know why his neighbour should be stretching out his arms to it. In the fifth Gatsby mentions it to Daisy, almost in passing. Nick thinks that until that moment it had seemed to Gatsby as close to her ‘as a star to the moon’, and that it is now only a light on a dock.',
-          'It comes back once more on the last page, where it is ‘the orgiastic future that year by year recedes before us’. So the same small green lamp has been a puzzle to Nick, a sign of Daisy to Gatsby, and at last something that all of us are said to believe in. It would be hard to say that it stands for any one of these alone.'
+          'At the end of the first chapter Nick sees Gatsby on his lawn at night, stretching out his arms towards a green light across the water. It is ‘minute and far away’. ‘Minute’ means very small. We learn later that it is on the end of Daisy’s dock.',
+          'In Chapter V Gatsby tells Daisy about it. Nick says that it had once seemed as close to her ‘as a star to the moon’, and that now it is only a light on a dock. On the last page Nick calls it ‘the orgiastic future that year by year recedes before us’.'
         ]
       },
       {
         phrase: 'Her voice is full of money',
         title: 'Daisy’s voice',
         body: [
-          'Nick has tried several times to say what is remarkable about Daisy’s voice. He has called it low and thrilling, and noticed that people lean towards her to hear it. Gatsby says that it is full of money. This does not mean that she talks about it. She has never been without it, and the confidence that it has given her can be heard in whatever she says.',
-          'Gatsby has a mansion, a cream-coloured car and shirts sent from England, and he cannot get this. Tom knows from his pink suit that he did not go to Oxford in the way that Tom went to Yale. What Gatsby says about the voice shows that he has understood the difference very well, and Nick, who was born closer to the Buchanans’ world, had not been able to put it into words.'
+          'Nick has been trying to say what is unusual about Daisy’s voice. ‘Her voice is full of money’, says Gatsby. He means that she sounds like someone who has always been rich.',
+          'Gatsby was born poor. He met Daisy in Louisville in 1917, when he was a soldier. She waited for a time and then married Tom Buchanan, whose family was very rich. Gatsby has bought his house so that he can be near her.'
         ]
       }
     ],
