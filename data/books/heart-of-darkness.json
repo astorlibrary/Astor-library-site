@@ -14,7 +14,7 @@
   "difficulty": 4,
   "lengthNote": "Three parts, about 39,000 words; almost all of it is Marlow’s tale, told aloud one evening on the Thames and reported by one of his listeners",
   "openingLine": "The Nellie, a cruising yawl, swung to her anchor without a flutter of the sails, and was at rest.",
-  "summary": "Waiting for the tide on a yawl in the Thames estuary, the seaman Marlow tells four friends how he once got command of a river steamer for a Continental trading company in Africa. He finds chained labourers, a grove where sick workers are left to die, agents who talk of nothing but ivory, and a steamer sunk at the bottom of the river. Everyone speaks of Mr Kurtz, the chief of the Inner Station, who sends down more ivory than all the rest together. After months of repairs and a slow journey upstream, an attack from the bank and the death of his helmsman, Marlow finds Kurtz dying in a station ringed with heads on stakes. He brings him away, hears his last words, and, back in Europe, lies about them to the woman Kurtz was to marry.",
+  "summary": "Marlow is on a boat in the Thames with four friends, and tells them about a journey he made in Africa. He was given command of a river steamer by a European trading company. He saw African workers in chains, and others who had been left to die. The Company’s agents talked only about ivory. He was sent up the river to fetch Mr Kurtz, who collected more ivory than anyone else and had become ill. He found him in a house with human heads on posts round it. Kurtz died on the way back. Marlow later told the woman whom Kurtz was going to marry a lie about his last words.",
   "referenceStyle": "part (I, II, III), as the 1902 text divides the story",
   "sourceText": {
     "label": "Youth: A Narrative, and Two Other Stories (Edinburgh and London: William Blackwood and Sons, 1902), Internet Archive scan; with Project Gutenberg eBook 526",
@@ -198,7 +198,7 @@
       "name": "Marlow",
       "shortName": "Marlow",
       "role": "A seaman, telling the story aboard the Nellie",
-      "summary": "Charlie Marlow is an English merchant seaman, restless between voyages, who gets command of a river steamer through an aunt’s connections. He is ironic and practical, and despises most of the agents he meets. Repairing and steering the boat keeps his mind off what he has seen. He says he hates lies, yet he lets the brickmaker believe he has influence and ends by lying to Kurtz’s Intended. Telling the story later, he admits that it is not very clear to him even now.",
+      "summary": "Charlie Marlow is an English sailor. His aunt helps him to get a job as captain of a river steamer in Africa. He does not like most of the Company’s agents. He is sent up the river to fetch Kurtz, who is ill. He says that he hates lies, and at the end he tells one to Kurtz’s fiancée. He tells the story to his friends on a boat on the Thames.",
       "clue": "An unemployed sailor who gets a command through his aunt, spends months raising a sunken steamer, and throws his shoes into a river.",
       "firstAppearance": "Part I",
       "relationships": [
@@ -265,8 +265,8 @@
       "name": "Kurtz",
       "shortName": "Kurtz",
       "role": "Chief of the Inner Station, the Company’s most successful agent",
-      "summary": "Kurtz went out with moral ideas and a gift for eloquence: a painter, a journalist or a musician, according to whom one asks, and the author of a report on the suppression of savage customs. His mother was half English and his father half French, and he is a man to whom all Europe contributed. At the Inner Station he raids the country for ivory, is worshipped by the people of the lake, and decorates his fence with heads. When he is dying he talks of his Intended and his career. His last words are ‘The horror! The horror!’, which Marlow takes for a judgement.",
-      "clue": "His report for a society devoted to suppressing savage customs runs to seventeen pages and ends with a scrawled postscript.",
+      "summary": "Kurtz is the Company’s best agent, and lives far up the river. He can paint, write and speak very well. He wanted to help the Africans. He becomes a kind of god to the people near his station, and attacks villages to get ivory. There are heads on posts round his house. He dies on Marlow’s boat.",
+      "clue": "He writes a report of seventeen pages, and adds one terrible line at the end.",
       "firstAppearance": "Part I (by name); Part III (in person)",
       "relationships": [
         {
@@ -314,8 +314,8 @@
       "name": "The manager",
       "shortName": "Manager",
       "role": "General manager of the Central Station",
-      "summary": "Commonplace in complexion, feature and voice, he has risen because he is never ill. He inspires uneasiness, seals his sentences with a smile that gives nothing away, and says that men who come out should have no entrails. Marlow’s steamer was sunk on a trip he ordered, perhaps on purpose, and he delays the relief of the Inner Station, and hopes with his uncle that the climate will remove Kurtz. When Kurtz is found, he objects only that his method is unsound.",
-      "clue": "His one distinction is triumphant health, and he had a round table built so that nobody could quarrel about precedence.",
+      "summary": "The manager runs the Central Station. He is an ordinary man who has his job because he is never ill. He does not like Kurtz, who might take his place, and he is slow to send help to him. Marlow thinks that he may have wrecked the boat on purpose.",
+      "clue": "He is never ill. He has a round table made so that nobody can argue about where to sit.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -353,8 +353,8 @@
       "name": "The brickmaker",
       "shortName": "Brickmaker",
       "role": "An agent at the Central Station, said to be the manager’s spy",
-      "summary": "Young, gentlemanly and stand-offish, with a forked beard and mica eyes, he is supposed to make bricks but has made none in a year. He keeps a whole candle to himself, pumps Marlow for news of his connections in Europe, and assumes Marlow belongs to the new gang of virtue that sent Kurtz. Marlow calls him a papier-mâché Mephistopheles, with ‘nothing inside but a little loose dirt’.",
-      "clue": "He has waited more than a year for materials that never come, and he has a painting by Kurtz on his wall.",
+      "summary": "The brickmaker works at the Central Station. He has been there for a year and has made no bricks, because he is waiting for something that has not come. People say that he spies for the manager. He thinks that Marlow has powerful friends, and asks him questions.",
+      "clue": "He has been waiting for a year for something that he needs for his work.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -380,8 +380,8 @@
       "name": "The chief accountant",
       "shortName": "Accountant",
       "role": "The Company’s book-keeper at its coastal station",
-      "summary": "In starched collars, white cuffs and varnished boots, he keeps his books in apple-pie order a few yards from the grove where labourers lie dying. Marlow respects his backbone, the achievement of looking correct in the middle of chaos. It is from him that Marlow first hears the name of Kurtz, whom he predicts will be a somebody in the Administration.",
-      "clue": "He looks like a hairdresser’s dummy, has taught a local woman to starch his linen, and complains that a sick man’s groans distract him.",
+      "summary": "The chief accountant works at the Company’s station on the coast. His clothes are always clean and his books are always neat. Africans are dying a few yards away. He complains that the noise of a sick man makes it hard to work. He is the first person to tell Marlow about Kurtz.",
+      "clue": "He wears a clean white collar, and complains about the noise that a sick man makes.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -399,8 +399,8 @@
       "name": "The helmsman",
       "shortName": "Helmsman",
       "role": "Marlow’s steersman on the river",
-      "summary": "A man from the coast, trained by Marlow’s predecessor, who wears brass earrings and a blue wrapper and steers with a swagger while he is watched. When the steamer is attacked he drops the wheel, throws open the shutter and fires into the bush, and a spear kills him. His last look at Marlow, ‘like a claim of distant kinship’, stays in Marlow’s memory to the day he tells the story.",
-      "clue": "He thought all the world of himself, steered with a swagger when watched, and was killed by a spear thrown through a shutter he had opened.",
+      "summary": "The helmsman steers Marlow’s boat. He is an African from the coast, and is proud of himself. When the boat is attacked he leaves the wheel to shoot. He is killed by a spear. Marlow says that he misses him, and remembers how he looked at him when he was dying.",
+      "clue": "He leaves the wheel, opens a shutter, and is killed by a spear.",
       "firstAppearance": "Part II",
       "relationships": [
         {
@@ -418,8 +418,8 @@
       "name": "The Russian",
       "shortName": "Russian",
       "role": "A young wanderer in patched clothes, Kurtz’s disciple",
-      "summary": "The son of an arch-priest from Tambov, twenty-five, who ran away to sea and has wandered alone on the river for two years. Dressed in patches like a harlequin, he is all glamour and audacity, and his devotion to Kurtz is total: Kurtz has enlarged his mind, talked to him all night of everything, and once threatened to shoot him for his ivory. He leaves the Inner Station at night with Marlow’s cartridges, an old pair of shoes and Towson’s book.",
-      "clue": "His clothes are patched in blue, red and yellow, and the margin notes Marlow took for cipher turn out to be Russian.",
+      "summary": "The Russian is a young man of twenty-five who has been travelling alone on the river for two years. His clothes are covered with coloured patches. He admires Kurtz, and has nursed him when he was ill. Kurtz once said that he would shoot him if he did not give him his ivory.",
+      "clue": "He has patches on his clothes, and writes notes in a book about ships.",
       "firstAppearance": "Part II",
       "relationships": [
         {
@@ -445,8 +445,8 @@
       "name": "The African woman",
       "shortName": "Woman",
       "role": "A woman at the Inner Station, apparently Kurtz’s companion",
-      "summary": "She walks along the shore in fringed cloths, brass leggings and strings of glass beads, wearing ‘the value of several elephant tusks’, faces the steamer, and raises her arms to the sky. The Russian says that she once raged at Kurtz for an hour, and that he himself had been risking his life every day to keep her out of the house. As the steamer leaves she stretches her arms after it. Marlow understands nothing that she says. He remembers her when the Intended stretches out her arms in the same way.",
-      "clue": "Hung with brass and glass beads, she faces the steamer and throws her arms up rigid above her head.",
+      "summary": "This woman is at Kurtz’s station. She wears brass and glass ornaments. The story does not say who she is, but the reader may think that she is Kurtz’s lover. She walks along the bank and raises her arms when the boat arrives, and again when it leaves with Kurtz.",
+      "clue": "She wears ornaments of brass and glass, and lifts her arms above her head.",
       "firstAppearance": "Part III",
       "relationships": [
         {
@@ -473,8 +473,8 @@
       "name": "The Intended",
       "shortName": "Intended",
       "role": "Kurtz’s fiancée in Europe",
-      "summary": "A fair-haired woman, no longer girlish, whose family disapproved of the engagement because Kurtz was poor. More than a year after his death she is still in black, sure that she knew him best and that his goodness shone in every act. She asks Marlow for his last words so that she will have something to live with, and Marlow gives her a lie she can keep.",
-      "clue": "More than a year after the death she is still in black, and she asks the visitor to repeat the last words he heard.",
+      "summary": "The Intended is the woman Kurtz was going to marry. She lives in Europe. More than a year after his death she still wears black. She thinks that he was a great and good man. She asks Marlow what his last words were, and Marlow does not tell her the truth.",
+      "clue": "She wears black for more than a year, and asks a visitor for a dead man’s last words.",
       "firstAppearance": "Part II (mentioned); Part III",
       "relationships": [
         {
@@ -502,8 +502,8 @@
       "name": "Marlow’s aunt",
       "shortName": "Aunt",
       "role": "His well-connected relation on the Continent",
-      "summary": "A dear enthusiastic soul who knows the wife of a high personage in the Administration and gets Marlow his appointment. She believes the Company’s talk of civilising mission and speaks of weaning the ignorant millions from their horrid ways, until Marlow ventures that the Company is run for profit. After his return she tries to nurse up his strength.",
-      "clue": "She gives the traveller the last decent cup of tea he will have for many days, and tells him to wear flannel.",
+      "summary": "Marlow’s aunt knows important people, and gets him his job with the Company. She thinks that the Company is in Africa to do good. Marlow tells her that it is there to make money. She looks after him when he comes back ill.",
+      "clue": "She gets a job for her nephew, gives him tea, and tells him to wear flannel.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -522,8 +522,8 @@
       "name": "The Company doctor",
       "shortName": "Doctor",
       "role": "The doctor who examines men going out",
-      "summary": "An unshaven little man in slippers who measures the skulls of those going out, in the interests of science, and asks whether there is madness in the family. He never sees them come back, and in any case, he says, the changes take place inside. Marlow remembers him on the march when his companion faints.",
-      "clue": "He measures the heads of men going out with calipers and advises them, above all, to keep calm.",
+      "summary": "The doctor examines men before they go to Africa. He measures their heads, and says that he does it for science. He asks Marlow if anyone in his family has been mad. He says that he never sees the men when they come back.",
+      "clue": "He measures people’s heads, and tells them to keep calm.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -541,8 +541,8 @@
       "name": "The first narrator",
       "shortName": "Narrator",
       "role": "An unnamed listener aboard the Nellie",
-      "summary": "One of four friends of the Director of Companies, all men bound by the sea, who hears Marlow’s story on the Nellie and reports it. He opens with the Thames as the river of Drake and Franklin and the germs of empires, stays awake while the others may be asleep, and ends by seeing the same river lead ‘into the heart of an immense darkness’.",
-      "clue": "He stays awake on the yawl, listening for the word that would give him the clue to his faint uneasiness.",
+      "summary": "The first narrator is one of the four men who listen to Marlow. He is not named. He describes the Thames at the beginning and says that great explorers sailed from it. Everything that we read is what he remembers of Marlow’s story.",
+      "clue": "He is on a boat on the Thames, and stays awake to listen to a story.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -561,8 +561,8 @@
       "name": "The manager’s boy",
       "shortName": "Servant",
       "role": "The manager’s servant",
-      "summary": "An overfed young man from the coast whom the manager allows to treat the white agents with insolence. He announces Kurtz’s death at dinner, putting his head round the door, in a tone of scathing contempt.",
-      "clue": "An overfed young servant from the coast, he interrupts a dinner with one sentence of scathing contempt.",
+      "summary": "This young African works for the manager, who lets him be rude to the white men. He puts his head round the door while they are having dinner and tells them that Kurtz is dead.",
+      "clue": "He interrupts a dinner to say that somebody has died.",
       "firstAppearance": "Part I",
       "relationships": [
         {
@@ -581,44 +581,44 @@
     {
       "id": "empire",
       "name": "Empire and trade",
-      "summary": "Conquest, Marlow says, is robbery with violence, redeemed only by the idea behind it, and the story shows the Company’s idea in practice: soldiers landed in the surf, a warship firing into a continent, men in chains, a grove of the dying, and agents who pray to ivory. Cheap cottons and brass wire go into the country and ivory comes out. Marlow’s criticism has limits. On the map in the Company’s office he is pleased to see the red of the British Empire, because ‘some real work’ is done there, and he keeps his contempt for the Continental company.",
-      "development": "‘Robbery with violence’; the map’s red; ‘firing into a continent’; criminals; ‘the grove of death’; the word ‘ivory’; ‘Exterminate all the brutes!’; ‘unsound method’."
+      "summary": "Marlow goes to Africa to work for a company that buys ivory. He sees men in chains, workers who have been left to die, and a ship firing its guns at the forest. He says that conquest is ‘robbery with violence’. He thinks better of the British Empire than of the others.",
+      "development": "The place where the workers are dying is in the first part. In the last part the manager says that Kurtz’s way of getting ivory is ‘unsound’. Kurtz has written ‘Exterminate all the brutes!’ at the end of his report."
     },
     {
       "id": "civilisation",
       "name": "Civilisation",
-      "summary": "Marlow begins with the Romans, for whom Britain was ‘one of the dark places of the earth’. Kurtz has said that each station should be a centre for ‘humanising, improving, instructing’, and the brickmaker calls him an emissary of pity, science and progress. Marlow regards this talk as a pretence. He tells his listeners that they behave well because they live between a butcher and a policeman, with neighbours to watch them. Kurtz had none of these.",
-      "development": "‘The dark places of the earth’; weaning the ‘ignorant millions’; the ‘gang of virtue’; ‘the butcher and the policeman’; ‘hollow at the core’."
+      "summary": "The Company says that it is bringing civilisation to Africa. Marlow does not believe it. He says that Britain was once ‘one of the dark places of the earth’, when the Romans came. He tells his friends that they behave well because there is a policeman near by.",
+      "development": "He talks about the Romans at the beginning. His aunt speaks of the Company’s good work in the first part. He speaks of ‘the butcher and the policeman’ in the second."
     },
     {
       "id": "restraint",
       "name": "Restraint",
-      "summary": "The starving cannibals in Marlow’s crew do not eat the five white men, and Marlow cannot account for their restraint. Kurtz, by contrast, ‘lacked restraint in the gratification of his various lusts’, and so did the helmsman who opened the shutter. Marlow suggests that people are restrained by their neighbours and the police, or by something of their own: a deliberate belief, or a job that has to be done properly.",
-      "development": "‘What saves us is efficiency’; ‘the chance to find yourself’; ‘Restraint! What possible restraint?’; ‘no restraint—just like Kurtz’; ‘those heads on the stakes’."
+      "summary": "Restraint means self-control. The cannibals on Marlow’s boat are very hungry and do not attack the white men. Marlow cannot explain this. He says that Kurtz and the helmsman had no restraint. He says that a man who is alone needs strong beliefs or useful work.",
+      "development": "The hungry crew and the helmsman are in the second part. The heads on the posts are in the third."
     },
     {
       "id": "language",
       "name": "Eloquence",
-      "summary": "Marlow thinks of Kurtz as a voice before he meets him, and calls his gift of expression both ‘the most exalted and the most contemptible’ thing about him. The report covers seventeen pages in noble language and ends in a scrawl calling for extermination. Marlow has his own trouble with words. He tells his listeners that he cannot convey the ‘dream-sensation’ of what happened, and he never says what he thinks ‘The horror!’ refers to.",
-      "development": "‘You don’t talk with that man’; the report and its postscript; ‘A voice! a voice!’; ‘The horror! The horror!’; ‘His words will remain’."
+      "summary": "Kurtz is famous for speaking and writing well. Marlow thinks of him as a voice. He writes a fine report about helping the Africans, and at the end he writes that they should all be killed. Marlow does not say what Kurtz meant by ‘The horror! The horror!’",
+      "development": "The report is described in the second part, and Kurtz’s last words are in the third. Marlow says in the first part that he cannot explain to his friends what it was really like."
     },
     {
       "id": "falsehood",
       "name": "The lie",
-      "summary": "Marlow says he hates a lie because it has a taint of death and a flavour of mortality, yet he lets the brickmaker go on believing that he has influence in Europe, and at the end he lies to the Intended. He tells her that Kurtz’s last word was her name because the truth would have been ‘too dark—too dark altogether’. Readers disagree about whether he does it out of pity, cowardice or loyalty to Kurtz.",
-      "development": "‘A flavour of mortality in lies’; ‘near enough to a lie’; the report with its postscript torn off; ‘The last word he pronounced was—your name’."
+      "summary": "Marlow says that he hates lies. He lets the brickmaker think that he has powerful friends. At the end he tells Kurtz’s fiancée that Kurtz’s last word was her name. This is not true. Readers do not agree about why he does it.",
+      "development": "He says that there is ‘a flavour of mortality in lies’ in the first part. He tears the last line off Kurtz’s report before he gives it to anyone. The lie to the fiancée is on the last pages."
     },
     {
       "id": "race",
       "name": "Race",
-      "summary": "Marlow uses the racial language of his time, and he describes Africans mainly as bodies, noise and shadows, with almost no speech of their own. Yet he also records what the Company did to them, admits a remote kinship with the people on the shore, and is moved by his helmsman’s dying look. How far the book examines the prejudices of its narrator, and how far it repeats them, is the central argument about it since Chinua Achebe’s lecture of 1975.",
-      "development": "The words ‘criminals’ and ‘enemies’; ‘black shadows of disease and starvation’; ‘remote kinship’; ‘a claim of distant kinship’; the woman on the shore; the word ‘rebels’."
+      "summary": "Marlow uses racist words that were common at the time. The Africans in the story have no names and hardly speak. He also describes how cruelly the Company treats them. In a lecture in 1975 the Nigerian writer Chinua Achebe said that the book is racist. Critics have argued about it ever since.",
+      "development": "The workers who are dying are in the first part. The death of the helmsman is in the second. In the second part Marlow also speaks of his ‘remote kinship’ with the people on the shore."
     },
     {
       "id": "women",
       "name": "Women",
-      "summary": "Women, Marlow says, are ‘out of touch with truth’ and must be kept out of it, in ‘that beautiful world of their own’. The aunt believes what the Company says about its mission, and the Intended believes in Kurtz’s goodness. The two women who knit in the Company’s office seem to Marlow to know a good deal more. He does nothing to correct the Intended, and tells her a lie that confirms what she thinks.",
-      "development": "‘Out of touch with truth’; the women knitting black wool; the woman on the shore; the Intended’s outstretched arms; ‘your name’."
+      "summary": "There are few women in the story, and none of them has a name. Marlow says that women do not know the truth about the world, and should not be told. His aunt believes that the Company does good. Kurtz’s fiancée believes that Kurtz was a good man.",
+      "development": "The aunt and two women who are knitting are in the first part. An African woman is in the third part. The fiancée is in the last scene."
     }
   ],
   "techniques": [
@@ -632,49 +632,49 @@
       "id": "light-dark",
       "name": "Light and dark imagery",
       "definition": "Light and darkness used as images. Light does not always stand for good here, nor darkness for evil.",
-      "inThisBook": "Light and dark do not keep to their usual meanings. London lies under a ‘mournful gloom’, the Company’s city is ‘a whited sepulchre’, and Marlow calls Kurtz’s face on the last night an ‘ivory face’. In the drawing-room the Intended’s forehead holds the last of the light while the room darkens round her. The darkness of the title belongs to Europe as well as to Africa."
+      "inThisBook": "Darkness and light are mentioned throughout. Darkness is not used only of Africa. There is ‘a mournful gloom’ over London at the beginning. When Marlow visits Kurtz’s fiancée the room becomes darker while they talk."
     },
     {
       "id": "irony",
       "name": "Marlow’s irony",
       "definition": "Saying one thing and meaning another, often the opposite.",
-      "inThisBook": "Marlow repeats the Company’s own phrases: ‘the noble cause’, ‘pioneers of progress’, ‘criminals’, ‘the outraged law’. He sets them beside what he has seen, usually without comment, and leaves his listeners to notice that they do not fit."
+      "inThisBook": "Marlow often uses the Company’s own words, such as ‘the noble cause’ and ‘pioneers of progress’. He does not mean them. He uses the word ‘criminals’ of men in chains who have done nothing that they understand to be a crime."
     },
     {
       "id": "delayed-decoding",
       "name": "Delayed decoding",
       "definition": "Describing what a character sees or hears before explaining what caused it.",
-      "inThisBook": "Marlow gives things as he first saw them and explains them only afterwards: ‘Sticks, little sticks, were flying about’, and they turn out to be arrows; round knobs on the fence posts, which are heads. The critic Ian Watt named the method delayed decoding. For a moment the reader is as confused as Marlow was."
+      "inThisBook": "Marlow describes what he saw or heard first, and explains it afterwards. He says that ‘sticks’ were flying about, and then that they were arrows. He sees round knobs on some posts, and later sees that they are heads. The critic Ian Watt called this ‘delayed decoding’."
     },
     {
       "id": "ellipsis",
       "name": "The unspeakable",
       "definition": "Something left out on purpose, so that the reader notices the gap.",
-      "inThisBook": "Some of the worst things are withheld: the unspeakable rites offered up to Kurtz, the ceremonies used when approaching him, the content of ‘The horror!’ Marlow’s adjectives (inscrutable, unspeakable, incomprehensible) tell the listener that something is there and do not say what it is. F. R. Leavis, in The Great Tradition (1948), complained of this ‘adjectival insistence’."
+      "inThisBook": "Marlow does not tell us some things. He says that there were ‘unspeakable rites’, and does not describe them. He often uses words such as ‘inscrutable’. In 1948 the critic F. R. Leavis complained about this, and called it ‘adjectival insistence’."
     },
     {
       "id": "allusion",
       "name": "Allusion",
       "definition": "A reference to another text, story or belief that the reader is expected to recognise.",
-      "inThisBook": "Marlow’s allusions give his journey the shape of a descent to the underworld. The Company’s city is ‘a whited sepulchre’, Christ’s image for hypocrites in Matthew; the grove of death is ‘the gloomy circle of some Inferno’; the knitters recall the Fates, saluted by those about to die; the brickmaker is a papier-mâché Mephistopheles."
+      "inThisBook": "Marlow calls the Company’s city ‘a whited sepulchre’, which is from the Gospel of Matthew and means a hypocrite. He compares the place where the workers are dying with hell in Dante’s Inferno. He compares the brickmaker with Mephistopheles, the devil in the story of Faust."
     },
     {
       "id": "personification",
       "name": "The wilderness personified",
       "definition": "Giving human qualities to something that is not human.",
-      "inThisBook": "The wilderness watches, waits, whispers and takes vengeance. It pats Kurtz on the head, caresses him, loves him and seals his soul to its own. In this way Marlow puts part of the blame for Kurtz’s conduct on the place, and the book does not question him about it."
+      "inThisBook": "Marlow speaks of the forest as if it were alive. He says that it watches and whispers, and that it ‘patted’ Kurtz on the head and took him for its own."
     },
     {
       "id": "leitmotif",
       "name": "The repeated sentence",
       "definition": "A phrase that returns in the course of a work and means more each time.",
-      "inThisBook": "‘The horror! The horror!’ comes back in Europe, where Marlow seems to hear the dusk whispering it in the Intended’s drawing-room. Other phrases also return: a voice, restraint, the fantastic invasion, and the title itself, which is heard in the middle of the journey, on the way downstream and in the last sentence."
+      "inThisBook": "Marlow remembers ‘The horror! The horror!’ when he visits Kurtz’s fiancée, and seems to hear it whispered in the room. The words ‘heart of darkness’ come several times in the story and are its last words."
     },
     {
       "id": "symbolic-objects",
       "name": "Ivory and rivets",
       "definition": "An object that the writer returns to several times, so that it comes to stand for an idea.",
-      "inThisBook": "Ivory is the object of every agent’s prayers and the colour of Kurtz’s bald head and dying face. Rivets are what Marlow needs in order to mend his boat, and for months nobody will send them. He comes to associate them with honest work, as he does Towson’s book on seamanship."
+      "inThisBook": "All the agents want ivory, and talk about it all the time. Kurtz’s bald head is compared with an ivory ball. Marlow needs rivets to mend his boat, and nobody sends them for months."
     }
   ],
   "quotations": [

@@ -14,7 +14,7 @@
   "difficulty": 2,
   "lengthNote": "Twelve chapters, the last of which is nearly a fifth of the book and belongs to the criminal",
   "openingLine": "Sherlock Holmes took his bottle from the corner of the mantel-piece and his hypodermic syringe from its neat morocco case.",
-  "summary": "A governess who has been sent a pearl every year by a stranger asks Holmes to go with her to meet him. By midnight there is a dead man in a locked room in Norwood, a child-sized footprint in creosote, and an empty place where a chest of Indian jewels stood. Holmes finds the men but does not recover the treasure. The explanation is left to the thief, Jonathan Small, who describes how he and three Indian soldiers murdered a merchant for it at Agra in 1857, and how two British officers then cheated them. Watson, who has fallen in love with the governess, is glad that it is lost.",
+  "summary": "Mary Morstan has been sent a pearl every year for six years, and does not know who sends them. She asks Holmes to go with her to meet the person. That night they find a man murdered in a locked room in Norwood, and a chest of Indian jewels has been stolen. Holmes finds the thief, Jonathan Small, and the jewels are lost in the Thames. Small tells them how he and three Indian soldiers murdered a man for the treasure at Agra in 1857, and how an English officer cheated them. Watson falls in love with Mary Morstan.",
   "referenceStyle": "chapter, numbered I to XII as the novel numbers them",
   "sourceText": {
     "label": "Project Gutenberg text of The Sign of the Four (eBook 2097)",
@@ -26,7 +26,7 @@
       "id": "baker-street",
       "label": "Chapters I–II",
       "title": "A needle, a watch and a client with six pearls",
-      "summary": "Watson finally protests about the cocaine, and Holmes answers with a lecture on method and a reading of Watson’s dead brother from the scratches on his watch. Mary Morstan arrives with a father missing since 1878, a pearl for every year since 1882, and a letter asking her to be outside the Lyceum at seven. Watson notices the client more than the case.",
+      "summary": "Watson tells Holmes that he should not take cocaine. Holmes explains how he works, and tells Watson about his dead brother from the marks on a watch. Mary Morstan comes to see them. Her father disappeared in 1878. Somebody has sent her a pearl every year since 1882. Now a letter has asked her to meet the sender that evening outside the Lyceum Theatre.",
       "scenes": [
         {
           "ref": "Chapter I",
@@ -44,7 +44,7 @@
       "id": "the-sholtos",
       "label": "Chapters III–IV",
       "title": "Thaddeus Sholto’s story",
-      "summary": "A cab takes the three of them through fog to a half-built suburb, where a Hindu servant opens the door on Thaddeus Sholto, his hookah and his tiger-skins. He explains that his father, Major Sholto, brought the Agra treasure home, saw Captain Morstan die in an argument over it, hid the body and lived in terror of a man with a wooden leg. His brother Bartholomew has just found the chest.",
+      "summary": "A cab takes them through the fog to a house in south London, where they meet Thaddeus Sholto. He says that his father, Major Sholto, brought a treasure home from India. Captain Morstan came to ask for his share, and died suddenly while they were quarrelling. The Major hid his body. Thaddeus’s brother Bartholomew has just found the treasure.",
       "scenes": [
         {
           "ref": "Chapter III",
@@ -108,7 +108,7 @@
       "id": "the-confession",
       "label": "Chapters XI–XII",
       "title": "The empty chest, and Jonathan Small’s story",
-      "summary": "Watson carries the iron chest to Mary Morstan and forces it open: Small has scattered the jewels along five miles of river. With the fortune gone, Watson can propose. Small then tells his story: the crocodile, the indigo plantation, Agra under siege, the murder of the merchant Achmet, the two officers who cheated the four, and the Islander who got him off the Andamans. Watson gets a wife, Jones the credit, Holmes the bottle.",
+      "summary": "Watson takes the treasure chest to Mary Morstan and opens it. It is empty, because Small has thrown the jewels into the river. Watson asks her to marry him. Then Small tells his story. He lost his leg to a crocodile, and helped to kill a merchant at Agra for the treasure. Two officers cheated him, and Tonga helped him to escape from prison. Jones gets the credit for the case.",
       "scenes": [
         {
           "ref": "Chapter XI",
@@ -128,8 +128,8 @@
       "id": "holmes",
       "name": "Sherlock Holmes",
       "role": "The only unofficial consulting detective, by his own description",
-      "summary": "Holmes is injecting cocaine three times a day because he has no case. He quotes Goethe and Richter, recommends a freethinking history of religion to Watson, boxes, disguises himself and cooks oysters for a policeman. He works out who committed the crime, and how, within a night. The treasure is lost all the same, and when it is over he is as bored as he was at the beginning.",
-      "clue": "He opens the novel reaching for a morocco case and closes it reaching for the same bottle, having in between named two killers from a footprint and a thorn.",
+      "summary": "Sherlock Holmes is a private detective in London. He is bored when he has no work, and takes cocaine. He works out who the murderers are on the first night. He also boxes, plays the violin, disguises himself and cooks dinner. The police get the credit for the arrest.",
+      "clue": "He takes a drug at the beginning of the book and reaches for it again at the end.",
       "firstAppearance": "Chapter I",
       "relationships": [
         {
@@ -178,8 +178,8 @@
       "id": "watson",
       "name": "Dr John Watson",
       "role": "Narrator, army surgeon on half-pay, and the book’s lover",
-      "summary": "He has a weak leg, a thin bank account and a published account of Holmes’s first case, which Holmes dislikes. He falls for the client at sight and spends the middle of the book hoping the investigation he is helping will fail, since success would make her an heiress and him a fortune-hunter. His judgements of faces (hers, the Islander’s, Small’s) are offered as plain observation and deserve more suspicion than he gives them.",
-      "clue": "A doctor so distracted on a cab ride that he recommends ‘strychnine in large doses as a sedative’, and who says Thank God when half a million pounds turns out to be missing.",
+      "summary": "Dr Watson tells the story. He used to be an army doctor, and was wounded in the leg. He has written about Holmes’s first case, and Holmes did not like it. He falls in love with Mary Morstan. At the end they are going to be married.",
+      "clue": "He is a doctor, and is in love. He says ‘Thank God!’ when a treasure is lost.",
       "firstAppearance": "Chapter I",
       "relationships": [
         {
@@ -219,8 +219,8 @@
       "id": "mary-morstan",
       "name": "Mary Morstan",
       "role": "Governess, client, and heir to a share of the treasure",
-      "summary": "Sent home from India as a child and orphaned in effect at seventeen, she has kept her father’s papers in order for ten years and brings Holmes a properly documented case. Holmes calls her a model client. After that she has little to do except to be looked after. She has a better claim to the jewels than most of the people who want them, and never shows any interest in them.",
-      "clue": "She receives a pearl by post on the same day every year for six years, and is visibly relieved when the rest of the chaplet’s treasure turns out to be at the bottom of the Thames.",
+      "summary": "Mary Morstan is a governess. Her father was an officer in India, and disappeared ten years before. Every year for six years somebody has sent her a pearl. She asks Holmes for help. Part of the treasure should be hers. She does not care much about it.",
+      "clue": "She has been sent a pearl every year for six years.",
       "firstAppearance": "Chapter II",
       "relationships": [
         {
@@ -255,8 +255,8 @@
       "id": "thaddeus-sholto",
       "name": "Thaddeus Sholto",
       "role": "The Major’s son, aesthete and hypochondriac",
-      "summary": "Bald at thirty, twitching, wrapped in astrakhan on a close night, he is drawn as a figure of fun, yet it was he who persuaded his reluctant brother to send Mary Morstan a pearl every year. His Corot and his hookah were bought with the same money. He is the only one of the family who thinks that she has been badly treated.",
-      "clue": "He lives behind a shabby suburban front in a room hung with tapestries and tiger-skins, and asks a stranger to listen to his mitral valve before he will tell his story.",
+      "summary": "Thaddeus Sholto is one of Major Sholto’s sons. He is small, bald and nervous, and worries about his health. He sent the pearls to Mary Morstan. He thinks that she should have her share of the treasure. The police arrest him by mistake.",
+      "clue": "He asks a doctor to listen to his heart. His room is full of Eastern rugs and pictures.",
       "firstAppearance": "Chapter IV",
       "relationships": [
         {
@@ -291,8 +291,8 @@
       "id": "bartholomew-sholto",
       "name": "Bartholomew Sholto",
       "role": "The other twin, who finds the treasure and dies beside it",
-      "summary": "He never speaks. He is described by his brother as a little inclined to their father’s fault, works out by measurement that the house has four feet of unexplained height, and breaks through the ceiling to the chest. A reader first sees him through a keyhole, lit by the moon, wearing his brother’s face set in a grin.",
-      "clue": "He calculates the height of his own house, finds a sealed garret above his laboratory, and is dead within a day of opening it.",
+      "summary": "Bartholomew Sholto is Thaddeus’s twin brother. He does not want to give Mary Morstan anything. He finds the treasure in a hidden attic in his house, and is killed the next night with a poisoned thorn. He is dead when we first see him.",
+      "clue": "He measures his house and finds that there is a hidden room at the top.",
       "firstAppearance": "Chapter V",
       "relationships": [
         {
@@ -318,8 +318,8 @@
       "id": "major-sholto",
       "name": "Major John Sholto",
       "role": "Retired officer of the 34th Bombay Infantry; dead before the story opens",
-      "summary": "He gambled himself into ruin while guarding convicts on the Andamans, bought the secret of the treasure from one of them, fetched it and kept it all. He then concealed his friend Morstan’s body, withheld the daughter’s share for years, and died of fright at a bearded face against the window. His house at Norwood is called Pondicherry Lodge, after a French settlement in India.",
-      "clue": "An officer who comes home rich, hires two prize-fighters to guard his gate, and once fires a revolver at a harmless tradesman because the man has a wooden leg.",
+      "summary": "Major John Sholto was an army officer in the Andaman Islands. He lost money at cards. Jonathan Small told him where the treasure was, and he took it and kept it. Captain Morstan came to ask for his share, and died in Sholto’s house. Sholto hid the body. He died six years before the story begins.",
+      "clue": "He is afraid of men with wooden legs, and once shot at one.",
       "firstAppearance": "Chapter II",
       "relationships": [
         {
@@ -353,8 +353,8 @@
       "id": "jonathan-small",
       "name": "Jonathan Small",
       "role": "Worcestershire farm boy, soldier, overseer, convict, and the narrator of chapter XII",
-      "summary": "He loses a leg to a crocodile, keeps coolies at work on an indigo plantation, helps murder a merchant for a rajah’s jewels and serves twenty years for it. He has kept his word to his three Indian partners, as the two English officers did not, and is proud of it. We have only his account of what happened at Agra, and he naturally puts himself in the best light.",
-      "clue": "He has his name on a plan beside three others, a wooden stump that sinks in Thames mud, and a grievance against the justice system that he states better than anyone answers it.",
+      "summary": "Jonathan Small was a farm boy from Worcestershire who joined the army. A crocodile bit off his leg in India. He helped to murder a man for the treasure, and was sent to prison in the Andaman Islands. Sholto cheated him. He escaped, and came to England to get the treasure back.",
+      "clue": "He has a wooden leg, and is angry because an officer broke a promise to him.",
       "firstAppearance": "Chapter X",
       "relationships": [
         {
@@ -399,8 +399,8 @@
       "id": "tonga",
       "name": "Tonga",
       "role": "An Andaman Islander; Small’s companion and the killer of Bartholomew Sholto",
-      "summary": "He has no line of speech in the book. We hear about him from a gazetteer, from Watson, who is horrified by him, and from Small, who is fond of him and exhibits him at fairs. What he actually does, apart from the murder, is to recover from an illness, stay with the man who nursed him, sail an open canoe for ten days, get shown at fairs for pennies, and die in the river. Doyle took the portrait from colonial print and added to its errors; many modern readers find it the hardest part of the novel to accept.",
-      "clue": "The book first knows him as a naked footprint half the size of a man’s, and last sees him as a pair of eyes in the white swirl of the waters.",
+      "summary": "Tonga comes from the Andaman Islands. Small looked after him when he was ill, and he helped Small to escape. He kills Bartholomew Sholto with a poisoned thorn. Holmes and Watson shoot him on the river. He does not speak in the book. Doyle’s description of him is racist and was wrong about the people of the islands.",
+      "clue": "He leaves a very small footprint. He is loyal to a man who once looked after him.",
       "firstAppearance": "Chapter X",
       "relationships": [
         {
@@ -435,8 +435,8 @@
       "id": "the-three-sikhs",
       "name": "Mahomet Singh, Abdullah Khan and Dost Akbar",
       "role": "Small’s three partners in the sign of the four",
-      "summary": "Two troopers on a fort gate and a foster-brother who lures the merchant in. Small calls them Sikhs, and Doyle has given them names that are mostly Muslim, which suggests that he had not taken much trouble over it. They plan the murder, recruit Small at knife-point and then keep their word to him for thirty years, and he to them. At the end they are still in the Andaman convict-barracks, and nobody in London gives them another thought.",
-      "clue": "Three of the four names on Captain Morstan’s paper; the ones the English officers left out when they took the treasure.",
+      "summary": "These are the three men who took the treasure with Small. They were guards in the fort at Agra. Small calls them Sikhs, though most of their names are Muslim. They kept their promise to him. They are still in prison in the Andaman Islands at the end.",
+      "clue": "Their names are on a paper with an Englishman’s name.",
       "firstAppearance": "Chapter III",
       "relationships": [
         {
@@ -461,8 +461,8 @@
       "id": "athelney-jones",
       "name": "Athelney Jones",
       "role": "Scotland Yard detective",
-      "summary": "Stout, wheezing and quick to a theory, he arrests Thaddeus, the housekeeper, the gatekeeper and the Indian butler within an hour and has to release two of them the next day. He makes up his mind before he has looked. By chapter IX he is asking Holmes for help, with a good grace, and in the end he gets the credit for the arrest.",
-      "clue": "He announces that facts are better than theories while holding a theory that fits none of the facts in the room.",
+      "summary": "Athelney Jones is a detective from Scotland Yard. He is stout and sure of himself. He arrests Thaddeus Sholto and all the servants, and has to let most of them go. Later he asks Holmes for help. He gets the credit for catching Small.",
+      "clue": "He says that he wants facts and not theories, and arrests the wrong man.",
       "firstAppearance": "Chapter VI",
       "relationships": [
         {
@@ -490,8 +490,8 @@
     {
       "id": "empire",
       "name": "Empire and loot",
-      "summary": "Every fortune in the book was made in India and none of it honestly. A rajah hedging his bets in 1857, four guards at a gate, two officers with gambling debts: the chest passes by murder and fraud into a villa in Norwood, and the consequences follow it up the Thames. Small’s word for it throughout is ‘loot’. One of the Indian partners tells him that his countrymen all come to India to be rich. Nobody in the novel suggests that the jewels might be sent back.",
-      "development": "Pearls in a cardboard box, then an Eastern room in a suburban terrace, then a garden dug up like a goldfield, and finally the story of Agra, told by a man who went out at eighteen with the Queen’s shilling.",
+      "summary": "The treasure came from Agra in India. It belonged to a rajah, who sent it away for safety during the rebellion of 1857. Jonathan Small and three Indian soldiers murdered his messenger and took it. Major Sholto then cheated them and brought it to England. Nobody in the novel says that it should be given back to India.",
+      "development": "Mary Morstan shows Holmes the pearls in chapter II. Bartholomew Sholto finds the treasure in his house in Norwood. Small tells the story of it in chapter XII.",
       "evidence": [
         {
           "quote": "we-ask-you-to-be-rich",
@@ -510,8 +510,8 @@
     {
       "id": "race",
       "name": "Race and the colonial gazetteer",
-      "summary": "Holmes identifies the second man by reading aloud from a reference book, and what it says about the Andaman Islanders (stunted, hideous, cannibal, untameable) is false in nearly every particular. The novel presents it as the latest authority and then confirms it with Watson’s own eyes on the river. Small’s language about India is of the same kind. These prejudices are not a matter of a phrase here and there. The plot depends on them, since the reader is expected to be glad when Tonga is shot.",
-      "development": "A Hindu servant who looks incongruous in a doorway; a footprint read by racial type; the gazetteer; a face on a launch; and a last chapter that talks of black devils while showing the Indian partners keeping faith and an English officer breaking it.",
+      "summary": "Holmes reads about the Andaman Islanders in a reference book, which says that they are ugly, savage and eat people. This was not true. The novel treats it as true. Many of the descriptions of Indian people and of Tonga are racist, as they often were in books of the time.",
+      "development": "The reference book is in chapter VIII, and Watson sees Tonga in chapter X. In chapter XII Small says that his Indian partners kept their promise to him, and that the English officer did not.",
       "evidence": [
         {
           "quote": "the-gazetteer",
@@ -530,8 +530,8 @@
     {
       "id": "evidence",
       "name": "Observation, inference and proof",
-      "summary": "Holmes’s method is set out as doctrine in the first chapter and tested in a garret in the sixth. It is impressive and it has limits the book is frank about. The watch trick wounds a friend. The trail ends at a barrel of creosote. Days pass with nothing. The launch is found by legwork, and the motive is told by Small, never deduced. Holmes finds the men. He would not have known why they did it if one of them had not told him.",
-      "development": "Monographs on tobacco ash and footprints, a demonstration on a watch, a reconstruction from a rope and a thorn, a false scent, a disguise, and then a long silence while the prisoner talks.",
+      "summary": "In chapter I Holmes says that a detective needs observation, knowledge and deduction. He works out who killed Bartholomew Sholto from footprints, a rope and a thorn. He does not find out everything in this way. A dog follows the wrong smell, and it is Small who explains why the crime was committed.",
+      "development": "Holmes examines Watson’s watch in chapter I and the attic in chapter VI. The dog leads them to a barrel in chapter VII. In chapter IX Holmes looks for the boat in disguise.",
       "evidence": [
         {
           "quote": "exact-science",
@@ -550,8 +550,8 @@
     {
       "id": "justice",
       "name": "Justice, oaths and rightful owners",
-      "summary": "The four call their mark on Major Sholto’s body an act of justice, and the book does not quite laugh at them. Small murdered for the jewels, but he was then cheated by an officer who had sworn an oath to him, and his argument (who has earned this, if not the men who paid twenty years for it?) goes unanswered by Holmes, Watson or Jones. He will go to prison for life, and nobody has said whose the treasure was.",
-      "development": "An anonymous letter promises a wronged woman justice in chapter II; a card on a corpse claims it in chapter V; Small shouts the word back at a policeman in chapter XII.",
+      "summary": "Small and his partners leave a paper with the sign of the four beside the body. He says that the treasure belongs to them, because they went to prison for it. He had helped to murder a man for it. He was cheated by Major Sholto. The treasure is lost in the river, and nobody decides whose it should have been.",
+      "development": "The letter to Mary Morstan in chapter II says that she has been wronged and will have justice. The sign is found on Major Sholto’s body in chapter IV and on his son’s in chapter V. Small argues with Athelney Jones in chapter XII.",
       "evidence": [
         {
           "quote": "cursed-greed",
@@ -566,8 +566,8 @@
     {
       "id": "marriage",
       "name": "Marriage and money",
-      "summary": "Watson’s romance is governed by arithmetic. A half-pay surgeon may court a governess; he may not court the richest heiress in England without looking like what he fears he is. So the love story can only end well if the detective story ends badly, and it does. Mary has lost a fortune, and the man who loves her says ‘Thank God!’ when he sees the empty box. She says it too.",
-      "development": "Attraction at first sight, selfishness at the mention of the sum, hands held in the dark garden at Norwood, and a proposal over an empty iron box.",
+      "summary": "Watson falls in love with Mary Morstan. If the treasure is found she will be very rich, and he will not ask her to marry him, because people would think that he wanted her money. When the box is empty he says ‘Thank God!’ and proposes to her. She accepts.",
+      "development": "Watson meets her in chapter II. They hold hands in the garden at Norwood in chapter V. He takes the empty box to her in chapter XI.",
       "evidence": [
         {
           "quote": "selfishness-took-me",
@@ -586,8 +586,8 @@
     {
       "id": "appetite",
       "name": "Appetite and habit",
-      "summary": "The book opens on an addiction and keeps finding others. Holmes needs cocaine when he has no problem to work on and says so without shame. Major Sholto could not bear to part with a single pearl he never used. Small’s craving passes from the jewels to revenge. Holmes does not touch the drug while he has a case to work on. When it is over he reaches for it again.",
-      "development": "Three injections a day on the first page, a miser’s deathbed in chapter IV, a lifetime spent on one hatred in chapter XII, and the long white hand going up to the mantelpiece on the last.",
+      "summary": "Holmes injects cocaine when he has no work to do. In 1890 it was legal to buy it. Watson tells him that it is bad for him. Holmes does not take it during the case. Major Sholto loved money and would not share the treasure. Small spent years planning his revenge.",
+      "development": "Holmes takes cocaine at the beginning of chapter I and reaches for the bottle on the last page. Major Sholto’s death is described in chapter IV.",
       "evidence": [
         {
           "quote": "seven-per-cent",
@@ -595,7 +595,7 @@
         },
         {
           "quote": "rebels-at-stagnation",
-          "note": "‘Give me’, three times: work and cocaine stand in for each other, which makes a crime a kind of supply."
+          "note": "Holmes says that he takes cocaine only when he has no work to interest him."
         },
         {
           "quote": "the-cocaine-bottle",
@@ -606,8 +606,8 @@
     {
       "id": "london",
       "name": "London",
-      "summary": "Doyle maps the case across a city that is growing faster than it can be known. Holmes recites the streets south of the river from inside a cab; the brick terraces are tentacles; Norwood hides an Indian fortune behind a wall topped with glass. The fugitives mean to escape down the Thames to a ship at Gravesend, and the chase takes them past the docks to the marshes below Woolwich.",
-      "development": "Fog in the Strand, a new terrace near the Wandsworth Road, a suburban villa, the wharves opposite Millbank, the Pool, and the mud flats by Plumstead.",
+      "summary": "The story moves through many parts of London. Holmes names the streets while they are in a cab in the fog. New houses are being built in the south of the city. The criminals escape in a steam launch, and Holmes chases them down the Thames.",
+      "development": "The cab ride is in chapter III, the house at Norwood is in chapters V and VI, and the chase on the river is in chapter X.",
       "evidence": [
         {
           "quote": "unprofitable-world",
@@ -629,49 +629,49 @@
       "id": "deduction",
       "name": "The chain of inference",
       "definition": "A conclusion reached by a series of small observations, each of which the reader can check.",
-      "inThisBook": "The watch in chapter I is a good example. Holmes gives his conclusions, Watson protests, and he then points to the scratches round the keyhole and the pawnbroker’s numbers. The garret in chapter VI repeats it with a rope, a stump-mark and a footprint."
+      "inThisBook": "In chapter I Holmes looks at Watson’s watch and says that it belonged to Watson’s elder brother, who drank and was often short of money. He points to the scratches round the keyhole and to the numbers that a pawnbroker had made. In chapter VI he examines a rope, a footprint and a thorn."
     },
     {
       "id": "retrospective-narration",
       "name": "Watson’s retrospective narration",
       "definition": "An account given after the event by a narrator who already knows how it ends.",
-      "inThisBook": "Watson writes after the event, and lets slip in the cab home from Norwood that Mary has talked to him about that night since, so the love plot is never in doubt, and his fear of her fortune is confessed from the safety of knowing it was lost."
+      "inThisBook": "Watson writes after it is all over. In chapter V he says that Mary has often talked to him about that night since then, so the reader can guess that they will marry."
     },
     {
       "id": "embedded-history",
       "name": "Embedded histories",
       "definition": "An older story told by a character to explain the present one.",
-      "inThisBook": "Three are nested in order of distance: Mary’s ten years, Thaddeus’s account of his father’s death, and Small’s thirty-year narrative, which takes over the last chapter and moves the book from Norwood to Agra."
+      "inThisBook": "Three characters tell stories about the past. Mary Morstan tells hers in chapter II, Thaddeus Sholto in chapter IV, and Jonathan Small in chapter XII. Small’s takes up most of the last chapter."
     },
     {
       "id": "the-clue",
       "name": "The material clue",
       "definition": "A physical trace that points to the solution before anyone understands it.",
-      "inThisBook": "A small bare footprint in creosote, a thorn, a stone-headed club and a scrap of paper with four names: each is on the page before it is understood, and the creosote is the best clue and also the one that leads to a barrel."
+      "inThisBook": "The clues include a small bare footprint, a thorn with poison on it, a club with a stone head, and a paper with four names. The murderer has stepped in creosote, which has a strong smell, and a dog follows it."
     },
     {
       "id": "physiognomy",
       "name": "Physiognomy",
       "definition": "Treating physical appearance as evidence of character, in the manner of Victorian physiognomy.",
-      "inThisBook": "Watson reads refinement in Mary’s face, resolve in Small’s chin and bestiality in Tonga’s features, all with the same confidence. Holmes does it with handwriting. It was a common habit of the time, and the novel does not question it."
+      "inThisBook": "Physiognomy was the belief that a person’s face shows his character. Many people believed it at the time. Watson thinks that Mary is good, that Small is determined and that Tonga is cruel, all from their faces. Holmes judges character from handwriting."
     },
     {
       "id": "gothic",
       "name": "Gothic machinery",
       "definition": "The usual properties of Gothic fiction, such as lonely houses, locked rooms, moonlight and faces at the window.",
-      "inThisBook": "Pondicherry Lodge has a walled garden, a hidden garret, a curse-bearing treasure and a dead man grinning through a keyhole. Holmes, who has no patience with this sort of thing, gets out his tape-measure."
+      "inThisBook": "The house at Norwood has a high wall, a dark garden, a locked room and a hidden attic. A dead man is seen through a keyhole with a smile on his face. These things are often found in Gothic stories. Holmes measures the room with a tape-measure."
     },
     {
       "id": "foils",
       "name": "Foils",
       "definition": "Characters placed side by side so that each shows up what the other lacks.",
-      "inThisBook": "Jones’s instant theory against Holmes’s patience; Watson’s feeling against Holmes’s declared coldness; one twin generous and one grasping; and, in Small’s story, three Indian partners who keep an oath beside an English officer who does not."
+      "inThisBook": "Athelney Jones decides quickly and is wrong, and Holmes takes his time. Watson is in love, and Holmes says that he will never marry. Thaddeus Sholto is generous, and his twin brother is not."
     },
     {
       "id": "unreliability",
       "name": "Biased witnesses",
       "definition": "Narrators with reasons to shape what they report.",
-      "inThisBook": "Small expects to be tried for his life and tells his story to the men who will give evidence. He was forced at knife-point; he never touched Sholto; his heart softened before he tripped the merchant. It may all be true. He says himself, ‘maybe you gentlemen think that I am just making out a case for myself’."
+      "inThisBook": "Small tells his own story, and he knows that he will be put on trial. He says that he was made to help with the murder and that he did not kill Sholto. He admits that people may think he is ‘making out a case’ for himself. We have no other account of what happened."
     }
   ],
   "quotations": [

@@ -188,7 +188,7 @@
       "id": "speaker",
       "name": "The speaker",
       "role": "The poet of the sequence, writing in the first person",
-      "summary": "He is older than the young man and lower in rank, and he is ashamed of the way he earns his living. He praises, complains, forgives and apologises. When he writes about the woman he knows that he is deceiving himself, and says so. We should not assume that he is always Shakespeare, though he puns on the name Will and says in Sonnet 136, ‘my name is Will’.",
+      "summary": "The speaker is older than the young man, and lower in rank. He is ashamed of the way he earns his living. In the poems about the woman he says that he knows he is deceiving himself. He puns on the name Will, and says in Sonnet 136, ‘my name is Will’. We do not know how much of what he says is about Shakespeare’s own life.",
       "clue": "Says that his name has been branded, and puns on ‘Will’ to mean a wish, sexual desire and himself.",
       "firstAppearance": "Sonnet 1",
       "relationships": [
@@ -309,7 +309,7 @@
       "id": "rival-poet",
       "name": "The rival poet",
       "role": "A competitor for the young man’s attention in sonnets 78–86",
-      "summary": "Another writer, whose verse is compared to a great ship beside the speaker’s own small boat. George Chapman and Christopher Marlowe have both been suggested. The speaker says that his rival’s praise is more polished than his own but less sincere.",
+      "summary": "Another writer is also praising the young man. The poet compares him to a great ship, and himself to a small boat. He says that the other man’s praise is more polished than his own but less sincere. George Chapman and Christopher Marlowe have both been suggested, and nobody knows who he was.",
       "clue": "His ‘great verse’ is bound for the young man, and the speaker’s tongue is tied when he hears it.",
       "firstAppearance": "Sonnet 78",
       "relationships": [
@@ -335,7 +335,7 @@
       "id": "time",
       "name": "Time",
       "role": "The sequence’s antagonist, personified",
-      "summary": "Time has a scythe, a sickle, a pen and an appetite. The poet speaks to it directly in Sonnets 19 and 123, and insults it. He says many times that his poems will survive it. It hardly appears in the poems about the woman.",
+      "summary": "The poet writes about time as if it were a person. It has a scythe, a sickle and a pen. He speaks to it in Sonnets 19 and 123, and says many times that his poems will last. Time is hardly mentioned in the poems about the woman.",
       "clue": "Called devouring, bloody, and a tyrant; asked to blunt its own lion’s paws.",
       "firstAppearance": "Sonnet 5",
       "relationships": [
@@ -368,8 +368,8 @@
     {
       "id": "time",
       "name": "Time",
-      "summary": "Time is described as a person who carries a scythe, draws lines on faces and eats what it has made. The poet measures it by a clock, the seasons, a sunset and the waves on a beach. He suggests two ways of defending beauty against it, having children and being written about.",
-      "development": "The early poems propose a child as the answer; sonnet 15 replaces the child with the verse; in 60 and 65 he only hopes that the verse will last, and in 126 he tells the young man that Nature will have to give him up."
+      "summary": "The poet often writes about time. He describes it as a person with a scythe who makes lines on people’s faces. He compares it with a clock, the seasons, a sunset and the waves on a beach. He says that beauty can last if the young man has children, or if the poet writes about him.",
+      "development": "Sonnets 1 to 14 say that the young man should have a child. In 15, 60 and 65 the poet says that his poems will keep the young man’s beauty alive. In 126 he says that Nature will have to give the young man up."
     },
     {
       "id": "language",
@@ -392,20 +392,20 @@
     {
       "id": "gender",
       "name": "Gender and beauty",
-      "summary": "Sonnet 20 gives the young man a woman’s face and a man’s body and makes a joke of nature changing her mind. Many of the poems praise him in words that were usually kept for women. The one full description of the woman, in 130, says that those words do not fit her.",
+      "summary": "In Sonnet 20 the poet says that the young man has a woman’s face. Many of the poems praise him in words that poets usually used of women. Sonnet 130 describes the woman, and says that those words are not true of her.",
       "development": "In his edition of 1640 John Benson changed ‘he’ to ‘she’ in a few places and gave some of the poems titles that made them seem to be about a woman. Later editions went back to the wording of 1609."
     },
     {
       "id": "class",
       "name": "Rank",
       "summary": "The poet is lower in rank than the young man. He calls himself his servant and even his slave, and says in 111 that he has had to earn his living in public, in a way that has damaged his name. This is usually taken to mean the theatre.",
-      "development": "It surfaces as envy in 29, as professional insecurity in the rival poems, and as anger at public judgement in 111 and 121."
+      "development": "He envies other people’s luck in 29. In the poems about the rival poet he is afraid of losing the young man’s support. He complains about what people say of him in 111 and 121."
     },
     {
       "id": "self-deception",
       "name": "Lies and self-deception",
       "summary": "The poet often notices that he is not being honest with himself. He makes excuses for something that he knows was wrong, and swears that a woman is beautiful and faithful when he believes that she is neither.",
-      "development": "In 35 he argues his own case against himself; in 138 both people lie and both know; in 152 he closes the dark lady poems by declaring himself the worse perjurer of the two."
+      "development": "In 35 he makes excuses for the young man’s fault, and blames himself for doing so. In 138 the poet and the woman both lie, and both know it. In 152 he says that he has broken more oaths than she has."
     }
   ],
   "techniques": [
@@ -413,49 +413,49 @@
       "id": "sonnet-form",
       "name": "The English sonnet",
       "definition": "Fourteen lines of iambic pentameter in three quatrains and a closing couplet, rhyming abab cdcd efef gg.",
-      "inThisBook": "The poet can give three examples and then a conclusion, as he does with autumn, twilight and the dying fire in 73. In other sonnets, such as 18 and 29, there is a stronger break after the eighth line, as there is in an Italian sonnet."
+      "inThisBook": "Most of the sonnets are written in this form. In 73 there are three pictures of old age, which are autumn, twilight and a dying fire, and then a couplet. Some sonnets, such as 18 and 29, have a clear break after the eighth line, as an Italian sonnet does."
     },
     {
       "id": "volta",
       "name": "The turn",
       "definition": "The point where a sonnet changes direction, traditionally at line nine in the Italian form.",
-      "inThisBook": "The English shape allows the turn to move. In 29 it falls at ‘Haply I think on thee’ and lifts the whole poem; in 94 the subject changes completely at line nine, from cold people to a summer flower. In 130 there is no real change until the couplet."
+      "inThisBook": "In Shakespeare’s sonnets the change can come at different places. In 29 it comes at line nine, with ‘Haply I think on thee’. In 94 line nine changes the subject from cold people to a summer flower. In 130 it does not come until the couplet."
     },
     {
       "id": "couplet",
       "name": "The closing couplet",
       "definition": "The final rhymed pair, which sums up, reverses or undercuts the twelve lines before it.",
-      "inThisBook": "In 18 it sums up the poem, in 20 it makes a joke, and in 130 it contradicts everything that we have been led to expect. Sonnet 126 is made of six couplets, and has no separate one at the end."
+      "inThisBook": "In 18 the couplet sums up the poem, and in 20 it makes a joke. In 130 it says that the poet loves the woman after all. Sonnet 126 is made of six couplets."
     },
     {
       "id": "conceit",
       "name": "The extended conceit",
       "definition": "A comparison carried through a whole poem, often drawn from law, money or farming.",
-      "inThisBook": "Sonnet 87 runs entirely on contract law (dear, estimate, charter, bonds, patent, misprision), and the poet gives up the young man as if he had no legal right to him. The procreation poems do the same with usury and husbandry."
+      "inThisBook": "Sonnet 87 uses words from the law, such as estimate, charter, bonds, patent and misprision. The poet says goodbye to the young man as if he had no legal right to him. Several of the first seventeen sonnets use words about lending money and about farming."
     },
     {
       "id": "antithesis",
       "name": "Antithesis",
       "definition": "Setting two terms against each other inside a line or across a pair of lines.",
-      "inThisBook": "Whole poems are built from it: ‘comfort and despair’ in 144, the before-and-after of 129, the catalogue of what love is not in 116. "
+      "inThisBook": "There are many examples. Sonnet 144 has ‘comfort and despair’. Sonnet 129 compares how a person feels before and after sex. Sonnet 116 says several times what love is not."
     },
     {
       "id": "personification",
       "name": "Personification of time",
       "definition": "Treating an idea, here Time, as a person who can act and be spoken to.",
-      "inThisBook": "Time gets a scythe, a hand, a pen, lion’s paws to be blunted and a fickle glass to hold. The poet declares war on it in 15, gives it orders in 19, and tells it in 123 that it will not change him."
+      "inThisBook": "Time has a scythe, a hand, a pen and an hour-glass. The poet says that he is at war with it in 15. He gives it orders in 19, and tells it in 123 that he will not change."
     },
     {
       "id": "wordplay",
       "name": "Puns",
       "definition": "Using several meanings of a word together, for wit and for argument.",
-      "inThisBook": "Sonnets 135 and 136 turn on Will (desire, the young man, the poet’s own name and the thing a woman is said to have) over and over again. The word ‘lie’ in 138 means deceive and also sleep with."
+      "inThisBook": "Sonnets 135 and 136 use the word ‘will’ many times. It can mean a wish, sexual desire, or the name Will. In 138 the word ‘lie’ means both to tell a lie and to sleep with someone."
     },
     {
       "id": "hyperbole",
       "name": "Overstatement",
       "definition": "Deliberate exaggeration, used for emphasis.",
-      "inThisBook": "Sonnet 19 gives time permission to blunt a lion and burn the phoenix; 55 expects to outlast the masonry of princes. Sonnet 130 makes fun of poets who exaggerate about women."
+      "inThisBook": "In 19 the poet tells time that it may blunt the lion’s paws and burn the phoenix. In 55 he says that his poem will last longer than the monuments of princes. Sonnet 130 makes fun of poets who exaggerate about women."
     }
   ],
   "quotations": [
