@@ -179,7 +179,7 @@
       "relationships": [
         {
           "to": "bertram",
-          "label": "wife of, refused by, and wins him back",
+          "label": "wife of, refused by, and finally accepted by",
           "kind": "marriage",
           "stages": [
             "act-2",
@@ -202,7 +202,7 @@
         },
         {
           "to": "diana",
-          "label": "takes her place in Bertram’s bed",
+          "label": "goes to Bertram’s bed in place of",
           "kind": "doubling",
           "stages": [
             "act-3",
@@ -212,7 +212,7 @@
         },
         {
           "to": "widow",
-          "label": "lodges with, and pays for her help",
+          "label": "lodges with, and pays for the help of",
           "kind": "ally",
           "stages": [
             "act-3",
@@ -221,7 +221,7 @@
         },
         {
           "to": "parolles",
-          "label": "sees through, and is disparaged by",
+          "label": "sees through, and is mocked by",
           "kind": "rival",
           "stages": [
             "act-1",
@@ -268,7 +268,7 @@
         },
         {
           "to": "parolles",
-          "label": "trusts him, then hears him sold out",
+          "label": "trusts, and is betrayed by",
           "kind": "friendship",
           "stages": [
             "act-2",
@@ -277,7 +277,7 @@
         },
         {
           "to": "diana",
-          "label": "tries to seduce, then calls her a camp follower",
+          "label": "tries to seduce, then slanders",
           "kind": "enemy",
           "stages": [
             "act-4",
@@ -286,7 +286,7 @@
         },
         {
           "to": "lafew",
-          "label": "warned by, and briefly promised to his daughter",
+          "label": "warned by, and briefly engaged to the daughter of",
           "kind": "ally",
           "stages": [
             "act-2",
@@ -315,12 +315,12 @@
         },
         {
           "to": "clown",
-          "label": "keeps as her fool",
+          "label": "keeps as a fool",
           "kind": "service"
         },
         {
           "to": "lafew",
-          "label": "old friend of, and agrees his daughter’s match",
+          "label": "old friend of",
           "kind": "friendship",
           "stages": [
             "act-1",
@@ -339,7 +339,7 @@
       "relationships": [
         {
           "to": "helena",
-          "label": "cured by, and gives her a husband",
+          "label": "cured by, and finds a husband for",
           "kind": "service",
           "stages": [
             "act-2"
@@ -347,7 +347,7 @@
         },
         {
           "to": "bertram",
-          "label": "guardian of, and forces his marriage",
+          "label": "guardian of, and forces a marriage on",
           "kind": "mentor",
           "stages": [
             "act-1",
@@ -389,7 +389,7 @@
         },
         {
           "to": "lafew",
-          "label": "exposed by, and at last taken in by",
+          "label": "found out by, and at last taken in by",
           "kind": "enemy",
           "stages": [
             "act-2",
@@ -455,7 +455,7 @@
         },
         {
           "to": "bertram",
-          "label": "offers his daughter to, then withdraws",
+          "label": "offers a daughter to, then withdraws the offer from",
           "kind": "ally",
           "stages": [
             "act-5"
@@ -520,7 +520,7 @@
         },
         {
           "to": "helena",
-          "label": "hired as her confederate",
+          "label": "hired to help",
           "kind": "ally",
           "stages": [
             "act-3",

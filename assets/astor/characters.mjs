@@ -492,7 +492,7 @@ function renderDetail(mount, book, state, onSelect) {
           el('span', { class: 'astor-connection-kind', text: KINDS.find(kind => kind[0] === edge.kind)?.[1] || edge.kind }),
           document.createTextNode(outward ? edge.label + ' ' : ''),
           el('button', { class: 'astor-link-button', type: 'button', text: other.name, onclick: () => onSelect(other.id) }),
-          document.createTextNode(outward ? holds : ' ' + edge.label + holds)
+          document.createTextNode((outward ? '' : ' ' + edge.label + ' ' + character.name) + holds)
         ]);
       }))
       : el('p', { class: 'astor-inline-note', text: 'No connections in this part of the book.' }),

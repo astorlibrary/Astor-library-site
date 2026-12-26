@@ -194,7 +194,7 @@
       "relationships": [
         {
           "to": "fair-youth",
-          "label": "loves, praises, is left by",
+          "label": "loves, praises, and is left by",
           "kind": "love",
           "stages": [
             "procreation",
@@ -213,7 +213,7 @@
         },
         {
           "to": "rival-poet",
-          "label": "outwritten by, or fears he is",
+          "label": "fears he is outwritten by",
           "kind": "enemy",
           "stages": [
             "absence-and-fault"
@@ -254,7 +254,7 @@
         },
         {
           "to": "dark-lady",
-          "label": "shares a bed with, in the speaker’s account",
+          "label": "in the speaker’s account, sleeps with",
           "kind": "love",
           "stages": [
             "dark-lady"
@@ -270,7 +270,7 @@
         },
         {
           "to": "time",
-          "label": "the thing Time is taking",
+          "label": "is aged by",
           "kind": "enemy",
           "stages": [
             "procreation",
@@ -289,7 +289,7 @@
       "relationships": [
         {
           "to": "speaker",
-          "label": "desired by, lies to and with",
+          "label": "desired by, and lies to",
           "kind": "love",
           "stages": [
             "dark-lady"
@@ -297,7 +297,7 @@
         },
         {
           "to": "fair-youth",
-          "label": "takes, in the speaker’s account",
+          "label": "in the speaker’s account, takes",
           "kind": "love",
           "stages": [
             "dark-lady"
@@ -711,7 +711,7 @@
       "text": "When to the sessions of sweet silent thought I summon up remembrance of things past",
       "reference": "30.1–2",
       "stage": "verse-and-time",
-      "context": "The opening of the poem that follows 29, which again makes private feeling a public procedure.",
+      "context": "The opening of the poem that follows 29. It describes remembering the past in the language of a law court.",
       "analysis": "‘Sessions’ are sittings of a court, and a court can ‘summon’ a witness. Later in the poem there are debts that have been cancelled and accounts that have to be paid again. The poet is going over his old sorrows as if he were checking records. In the couplet he thinks of his friend, and says that all his losses are made good. C. K. Scott Moncrieff used the second line for the title of his translation of Proust.",
       "themes": [
         "time",
@@ -904,7 +904,7 @@
       "text": "Farewell! thou art too dear for my possessing",
       "reference": "87.1",
       "stage": "absence-and-fault",
-      "context": "The opening of the poem that ends the affair with the young man.",
+      "context": "The opening of a poem in which the speaker gives up his claim to the young man.",
       "analysis": "‘Dear’ means both beloved and expensive. The poet goes on to use a number of legal terms: ‘charter’, ‘patent’, ‘bonds’, ‘determinate’. He says that he never had a proper claim to his friend, who is now taking himself back. It is a restrained way of saying goodbye. In the couplet he says that it was like dreaming that he was a king.",
       "themes": [
         "love",
@@ -1299,7 +1299,7 @@
     {
       "year": 1599,
       "label": "Sonnets 138 and 144 printed in The Passionate Pilgrim",
-      "detail": "The Passionate Pilgrim prints early versions of sonnets 138 and 144 under Shakespeare’s name.",
+      "detail": "These are early versions of the two poems. The book was sold under Shakespeare’s name, although most of the poems in it are not his.",
       "kind": "work"
     },
     {

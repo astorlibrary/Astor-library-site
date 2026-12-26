@@ -159,7 +159,7 @@
       "relationships": [
         {
           "to": "wedding-guest",
-          "label": "detains and tells",
+          "label": "stops, and tells his tale to",
           "kind": "enemy",
           "stages": [
             "advertisement"
@@ -231,7 +231,7 @@
       "relationships": [
         {
           "to": "questioner",
-          "label": "corrected by, and unmoved",
+          "label": "corrected by, but not persuaded by",
           "kind": "enemy",
           "stages": [
             "children-and-the-poor"
@@ -303,7 +303,7 @@
       "relationships": [
         {
           "to": "speaker",
-          "label": "sister of, and entrusted with the memory",
+          "label": "sister of, and trusted with the memories of",
           "kind": "family",
           "stages": [
             "tintern-abbey"

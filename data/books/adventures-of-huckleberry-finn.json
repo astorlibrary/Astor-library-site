@@ -160,7 +160,7 @@
       "relationships": [
         {
           "to": "jim",
-          "label": "travels with, betrays, apologises to, protects",
+          "label": "travels with, betrays, apologises to and protects",
           "kind": "ally",
           "stages": [
             "island",
@@ -207,7 +207,7 @@
         },
         {
           "to": "miss-watson",
-          "label": "enslaved by, and freed in her will",
+          "label": "enslaved by, and freed in the will of",
           "kind": "service",
           "stages": [
             "village",
@@ -244,7 +244,7 @@
         },
         {
           "to": "jim",
-          "label": "keeps captive for sport",
+          "label": "keeps as a prisoner, for sport,",
           "kind": "enemy",
           "stages": [
             "evasion"
@@ -280,7 +280,7 @@
       "relationships": [
         {
           "to": "jim",
-          "label": "owns, and frees in her will",
+          "label": "owns, and frees by will,",
           "kind": "service",
           "stages": [
             "village",
@@ -1103,7 +1103,7 @@
     {
       "year": 1910,
       "label": "Mark Twain dies at Redding, Connecticut",
-      "detail": "By then the book was established, and the arguments about its last ten chapters had already begun.",
+      "detail": "He was seventy-four, and died the day after Halley’s Comet was closest to the sun. He was born in 1835, the year of its previous visit.",
       "kind": "author"
     }
   ],

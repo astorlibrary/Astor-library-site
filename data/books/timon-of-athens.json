@@ -189,7 +189,7 @@
       "relationships": [
         {
           "to": "flavius",
-          "label": "master of, and the one man he calls honest",
+          "label": "master of, and calls honest",
           "kind": "service",
           "stages": [
             "act-1",
@@ -199,7 +199,7 @@
         },
         {
           "to": "apemantus",
-          "label": "host to, then his rival in the woods",
+          "label": "host to, and later quarrels in the woods with",
           "kind": "doubling",
           "stages": [
             "act-1",
@@ -208,7 +208,7 @@
         },
         {
           "to": "alcibiades",
-          "label": "friend of, and paymaster of the march on Athens",
+          "label": "friend of, and gives gold to the army of",
           "kind": "ally",
           "stages": [
             "act-1",
@@ -217,7 +217,7 @@
         },
         {
           "to": "lucullus",
-          "label": "feeds at his own table, and is refused by",
+          "label": "entertains, and is refused by",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -235,7 +235,7 @@
         },
         {
           "to": "poet",
-          "label": "patron of, and finally the mark of",
+          "label": "patron of, and finally drives away",
           "kind": "service",
           "stages": [
             "act-1",
@@ -264,7 +264,7 @@
         },
         {
           "to": "apemantus",
-          "label": "warns of the same ruin, and is heard as little",
+          "label": "is ignored by Timon as much as",
           "kind": "doubling",
           "stages": [
             "act-1"
@@ -282,7 +282,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "guest of, then his rival in misanthropy",
+          "label": "guest of, and later a rival in misanthropy to",
           "kind": "doubling",
           "stages": [
             "act-1",
@@ -291,7 +291,7 @@
         },
         {
           "to": "poet",
-          "label": "calls him a liar to his face at the door",
+          "label": "calls a liar to his face",
           "kind": "enemy",
           "stages": [
             "act-1"
@@ -309,7 +309,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "guest of, and funded by him in the wood",
+          "label": "guest of, and later given gold by",
           "kind": "ally",
           "stages": [
             "act-1",
@@ -329,7 +329,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "dined at his table for years, then refused him",
+          "label": "dines often with, then refuses",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -338,7 +338,7 @@
         },
         {
           "to": "lucius",
-          "label": "first of three refusals in three scenes",
+          "label": "refuses Timon just before",
           "kind": "doubling",
           "stages": [
             "act-3"
@@ -356,7 +356,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "kept in credit by his purse, then refused him",
+          "label": "has debts paid by, then refuses",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -365,7 +365,7 @@
         },
         {
           "to": "lucullus",
-          "label": "the refusal he condemns and then copies",
+          "label": "condemns, then copies",
           "kind": "doubling",
           "stages": [
             "act-3"
@@ -373,7 +373,7 @@
         },
         {
           "to": "sempronius",
-          "label": "second and third in the same sequence",
+          "label": "refuses Timon just before",
           "kind": "doubling",
           "stages": [
             "act-3"
@@ -391,7 +391,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "first to take a gift from him, last to be asked",
+          "label": "first to have a gift from, and last to be asked by",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -400,7 +400,7 @@
         },
         {
           "to": "lucius",
-          "label": "the refusal he improves on",
+          "label": "finds a different excuse from",
           "kind": "doubling",
           "stages": [
             "act-3"
@@ -418,7 +418,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "freed from prison by him, and silent when asked",
+          "label": "freed from prison by, and later denies",
           "kind": "ally",
           "stages": [
             "act-1",
@@ -437,7 +437,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "sells to, and returns to when he hears of the gold",
+          "label": "sells to, and comes back for the gold of",
           "kind": "service",
           "stages": [
             "act-1",
@@ -446,7 +446,7 @@
         },
         {
           "to": "painter",
-          "label": "partner on both visits",
+          "label": "visits Timon with",
           "kind": "ally",
           "stages": [
             "act-1",
@@ -465,7 +465,7 @@
       "relationships": [
         {
           "to": "timon",
-          "label": "sells to, and returns to when he hears of the gold",
+          "label": "sells to, and comes back for the gold of",
           "kind": "service",
           "stages": [
             "act-1",
@@ -474,7 +474,7 @@
         },
         {
           "to": "poet",
-          "label": "partner on both visits",
+          "label": "visits Timon with",
           "kind": "ally",
           "stages": [
             "act-1",
@@ -1279,7 +1279,7 @@
       "name": "Chaeronea",
       "lat": 38.4906,
       "lon": 22.8464,
-      "note": "Plutarch’s town. His lives of Antony and Alcibiades hold the few paragraphs the play grew from, and both epitaphs."
+      "note": "Plutarch’s town. His lives of Antony and Alcibiades mention Timon briefly, and the Life of Antony gives both epitaphs."
     },
     {
       "name": "Sadler’s Wells, London",

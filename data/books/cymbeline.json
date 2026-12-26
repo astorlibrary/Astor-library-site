@@ -163,7 +163,7 @@
         {
           "ref": "5.2",
           "title": "The battle",
-          "summary": "Posthumus disarms Iachimo without either knowing the other; Belarius and the boys rescue a captured Cymbeline."
+          "summary": "Posthumus, dressed as a poor soldier, disarms Iachimo, who does not recognise him, and spares his life; Belarius and the boys rescue a captured Cymbeline."
         },
         {
           "ref": "5.3",
@@ -208,7 +208,7 @@
         },
         {
           "to": "queen",
-          "label": "stepdaughter of, and marked for poison by",
+          "label": "stepdaughter of, and intended victim of",
           "kind": "enemy"
         },
         {
@@ -238,7 +238,7 @@
         },
         {
           "to": "guiderius",
-          "label": "sister of, neither knowing it",
+          "label": "unknowingly the sister of",
           "kind": "family",
           "stages": [
             "act-3",
@@ -247,7 +247,7 @@
         },
         {
           "to": "arviragus",
-          "label": "sister of, neither knowing it",
+          "label": "unknowingly the sister of",
           "kind": "family",
           "stages": [
             "act-3",
@@ -298,7 +298,7 @@
         },
         {
           "to": "cloten",
-          "label": "wears the same suit, to opposite ends",
+          "label": "rival of",
           "kind": "doubling",
           "stages": [
             "act-4"
@@ -325,7 +325,7 @@
         },
         {
           "to": "imogen",
-          "label": "assails, then robs while she sleeps",
+          "label": "tries to seduce, then robs in her sleep,",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -363,7 +363,7 @@
         },
         {
           "to": "guiderius",
-          "label": "father of, not knowing it",
+          "label": "unknowingly the father of",
           "kind": "family",
           "stages": [
             "act-5"
@@ -371,7 +371,7 @@
         },
         {
           "to": "arviragus",
-          "label": "father of, not knowing it",
+          "label": "unknowingly the father of",
           "kind": "family",
           "stages": [
             "act-5"
@@ -379,7 +379,7 @@
         },
         {
           "to": "belarius",
-          "label": "banished him on false oaths",
+          "label": "banished, on false evidence,",
           "kind": "enemy",
           "stages": [
             "act-3",
@@ -408,7 +408,7 @@
         },
         {
           "to": "imogen",
-          "label": "stepmother of, and would-be poisoner",
+          "label": "stepmother and would-be poisoner of",
           "kind": "enemy"
         },
         {
@@ -450,7 +450,7 @@
         },
         {
           "to": "posthumus",
-          "label": "wears his clothes and dies in them",
+          "label": "dies in the clothes of",
           "kind": "doubling",
           "stages": [
             "act-4"
@@ -484,7 +484,7 @@
       "relationships": [
         {
           "to": "posthumus",
-          "label": "servant of, and disobeys to keep faith",
+          "label": "serves, but refuses to kill Imogen for",
           "kind": "service",
           "stages": [
             "act-3"
@@ -526,12 +526,12 @@
       "relationships": [
         {
           "to": "guiderius",
-          "label": "stole and raised as his son Polydore",
+          "label": "stole and brought up",
           "kind": "family"
         },
         {
           "to": "arviragus",
-          "label": "stole and raised as his son Cadwal",
+          "label": "stole and brought up",
           "kind": "family"
         },
         {
@@ -545,7 +545,7 @@
         },
         {
           "to": "imogen",
-          "label": "takes in as Fidele",
+          "label": "takes in, under the name Fidele,",
           "kind": "ally",
           "stages": [
             "act-3",
@@ -564,7 +564,7 @@
       "relationships": [
         {
           "to": "belarius",
-          "label": "raised by, as Polydore",
+          "label": "brought up, as Polydore, by",
           "kind": "family"
         },
         {
@@ -574,7 +574,7 @@
         },
         {
           "to": "imogen",
-          "label": "brother of, neither knowing it",
+          "label": "unknowingly the brother of",
           "kind": "family",
           "stages": [
             "act-3",
@@ -583,7 +583,7 @@
         },
         {
           "to": "cymbeline",
-          "label": "son of, restored in the last scene",
+          "label": "lost son of, and restored in the last scene to",
           "kind": "family",
           "stages": [
             "act-5"
@@ -591,7 +591,7 @@
         },
         {
           "to": "cloten",
-          "label": "kills him in the wood",
+          "label": "kills",
           "kind": "enemy",
           "stages": [
             "act-4"
@@ -609,7 +609,7 @@
       "relationships": [
         {
           "to": "belarius",
-          "label": "raised by, as Cadwal",
+          "label": "brought up, as Cadwal, by",
           "kind": "family"
         },
         {
@@ -619,7 +619,7 @@
         },
         {
           "to": "imogen",
-          "label": "brother of, neither knowing it",
+          "label": "unknowingly the brother of",
           "kind": "family",
           "stages": [
             "act-3",
@@ -628,7 +628,7 @@
         },
         {
           "to": "cymbeline",
-          "label": "son of, restored in the last scene",
+          "label": "lost son of, and restored in the last scene to",
           "kind": "family",
           "stages": [
             "act-5"

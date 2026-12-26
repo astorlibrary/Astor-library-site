@@ -149,7 +149,7 @@
       "relationships": [
         {
           "to": "gregory",
-          "label": "argues with, is sworn to, is accused by",
+          "label": "argues with, is sworn to, and is accused by",
           "kind": "enemy",
           "stages": [
             "saffron-park",
@@ -158,7 +158,7 @@
         },
         {
           "to": "sunday",
-          "label": "recruited by, hunted by, hunts",
+          "label": "recruited by, hunted by, and then hunts",
           "kind": "enemy",
           "stages": [
             "council",
@@ -241,7 +241,7 @@
       "relationships": [
         {
           "to": "syme",
-          "label": "rival of, bound by oath to",
+          "label": "rival of, and bound by oath to",
           "kind": "enemy",
           "stages": [
             "saffron-park",
@@ -314,7 +314,7 @@
       "relationships": [
         {
           "to": "syme",
-          "label": "suspected by, then trusted",
+          "label": "suspected, then trusted, by",
           "kind": "ally",
           "stages": [
             "unmasking",
@@ -945,7 +945,7 @@
     {
       "year": 1874,
       "label": "Chesterton born in Kensington",
-      "detail": "Into the comfortable London he would spend his career defending against people who found it boring.",
+      "detail": "His father belonged to a family firm of estate agents, and he grew up in the district.",
       "kind": "author"
     },
     {

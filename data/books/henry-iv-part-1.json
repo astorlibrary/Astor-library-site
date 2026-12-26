@@ -212,12 +212,12 @@
       "relationships": [
         {
           "to": "hal",
-          "label": "companion and creditor of",
+          "label": "companion of, and paid for by",
           "kind": "doubling"
         },
         {
           "to": "poins",
-          "label": "rival for Hal’s company",
+          "label": "competes for Hal’s company with",
           "kind": "rival",
           "stages": [
             "act-2"
@@ -225,7 +225,7 @@
         },
         {
           "to": "hotspur",
-          "label": "opposite of, and claimant of",
+          "label": "opposite of, and falsely claims to have killed",
           "kind": "rival",
           "stages": [
             "act-5"
@@ -881,7 +881,7 @@
       "speaker": "Falstaff",
       "reference": "4.2.55",
       "stage": "act-4",
-      "context": "Westmoreland has just remarked how wretched Falstaff’s recruits look.",
+      "context": "Prince Hal has just said that he never saw such ‘pitiful rascals’ as Falstaff’s recruits.",
       "analysis": "‘Toss’ means toss on the points of pikes, and ‘powder’ is gunpowder. Hal has said that Falstaff’s men look wretched. Earlier in the scene Falstaff told us that he has let the men with money buy their way out. He answers now that these will do as well as anyone else to be killed, because all men are mortal.",
       "themes": [
         "honour",

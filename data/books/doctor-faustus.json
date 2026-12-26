@@ -164,7 +164,7 @@
       "relationships": [
         {
           "to": "mephistopheles",
-          "label": "The contract makes Mephistopheles his servant, but it is Mephistopheles who refuses, threatens and distracts him.",
+          "label": "in the contract the master of, in practice led by",
           "kind": "service",
           "note": "The contract says Mephistopheles is his servant. Every refusal, threat and distraction in the play runs the other way."
         },
@@ -201,7 +201,7 @@
         },
         {
           "to": "wagner",
-          "label": "master of, and leaves his goods to",
+          "label": "master of, and leaves money and goods to",
           "kind": "service"
         }
       ]
@@ -221,7 +221,7 @@
         },
         {
           "to": "lucifer",
-          "label": "He says at their first meeting that he cannot follow Faustus without Lucifer’s leave.",
+          "label": "cannot act without the leave of",
           "kind": "service",
           "note": "He cannot follow Faustus without Lucifer’s leave, and says so at their first meeting."
         },
@@ -321,7 +321,7 @@
         },
         {
           "to": "faustus",
-          "label": "is what Faustus might have been",
+          "label": "has the faith that is missing in",
           "kind": "doubling",
           "stages": [
             "last-hour"
@@ -396,7 +396,7 @@
       "relationships": [
         {
           "to": "faustus",
-          "label": "steals a book from, and repeats the career of",
+          "label": "steal a book from, and copy the magic of",
           "kind": "doubling",
           "stages": [
             "diminishment"
@@ -404,7 +404,7 @@
         },
         {
           "to": "mephistopheles",
-          "label": "summons by accident",
+          "label": "by accident summon",
           "kind": "enemy",
           "stages": [
             "diminishment"

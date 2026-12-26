@@ -149,7 +149,7 @@
       "relationships": [
         {
           "to": "john",
-          "label": "wife of, patient of",
+          "label": "wife and patient of",
           "kind": "family",
           "stages": [
             "arrival",
@@ -170,7 +170,7 @@
         },
         {
           "to": "woman-in-paper",
-          "label": "sees, then frees, then becomes",
+          "label": "sees, then frees, and then becomes",
           "kind": "doubling",
           "stages": [
             "the-woman",
@@ -179,7 +179,7 @@
         },
         {
           "to": "baby",
-          "label": "mother of, kept from",
+          "label": "mother of, and kept from",
           "kind": "family",
           "stages": [
             "arrival",
@@ -198,7 +198,7 @@
       "relationships": [
         {
           "to": "narrator",
-          "label": "husband of, doctor to",
+          "label": "husband of, and doctor to",
           "kind": "family",
           "stages": [
             "arrival",
@@ -209,7 +209,7 @@
         },
         {
           "to": "jennie",
-          "label": "brother of, employer of the household",
+          "label": "brother of, and leaves the housekeeping to",
           "kind": "family",
           "stages": [
             "arrival",
@@ -218,7 +218,7 @@
         },
         {
           "to": "mitchell",
-          "label": "threatens to send her to",
+          "label": "threatens to send his wife to",
           "kind": "ally",
           "stages": [
             "the-paper"
@@ -236,7 +236,7 @@
       "relationships": [
         {
           "to": "narrator",
-          "label": "sister-in-law of, keeper of",
+          "label": "sister-in-law of, and keeper of",
           "kind": "family",
           "stages": [
             "the-paper",
@@ -264,7 +264,7 @@
       "relationships": [
         {
           "to": "narrator",
-          "label": "seen by, released by, merged with",
+          "label": "seen by, released by, and merged with",
           "kind": "doubling",
           "stages": [
             "the-woman",
@@ -302,7 +302,7 @@
       "relationships": [
         {
           "to": "john",
-          "label": "authority cited by",
+          "label": "cited as an authority by",
           "kind": "ally",
           "stages": [
             "the-paper"
@@ -735,7 +735,7 @@
       "text": "There are things in that paper that nobody knows but me, or ever will.",
       "reference": "Middle entry",
       "stage": "the-woman",
-      "context": "As her interest in the paper becomes private property.",
+      "context": "She has begun to keep what she sees in the paper to herself.",
       "analysis": "Up to this point it has troubled her that nobody would listen to her. Now she has something that she does not mean to tell. ‘Or ever will’ could be a boast or a promise. For a woman whose food, sleep and exercise are all known to her husband and entered on a timetable, it must be a satisfaction to possess any knowledge that he has not got, even if it is only about wallpaper.",
       "themes": [
         "secrecy",
@@ -759,7 +759,7 @@
       "text": "The front pattern does move—and no wonder! The woman behind shakes it!",
       "reference": "Late entry",
       "stage": "the-woman",
-      "context": "The moment the pattern is explained.",
+      "context": "She has worked out why the pattern seems to move.",
       "analysis": "She announces it as a discovery. She has been observing the paper for weeks, at all hours, and has noted that the front pattern moves. Now she has found the cause. ‘And no wonder!’ is what a sensible person says when a small mystery has been cleared up. The reasoning is quite sound if we grant that there is a woman there, and it is the reasonable tone that makes the sentence alarming.",
       "themes": [
         "identity",
@@ -950,13 +950,13 @@
     {
       "year": 1887,
       "label": "Gilman undergoes S. Weir Mitchell’s rest cure",
-      "detail": "Treated in Philadelphia by S. Weir Mitchell and sent home told to live as domestic a life as possible and never to touch pen, brush or pencil again.",
+      "detail": "Mitchell treated her in Philadelphia, and sent her home with instructions to live as domestic a life as possible and never to touch pen, brush or pencil again.",
       "kind": "author"
     },
     {
       "year": 1888,
       "label": "Gilman leaves her marriage and moves to Pasadena",
-      "detail": "Separation and a move to Pasadena, where she began to write and lecture; the divorce followed in 1894.",
+      "detail": "There she began to write and lecture. The divorce followed in 1894.",
       "kind": "author"
     },
     {
@@ -974,7 +974,7 @@
     {
       "year": 1892,
       "label": "The Yellow Wall-Paper printed",
-      "detail": "In The New England Magazine for January, with illustrations; some readers wrote in to ask whether such a case could be real.",
+      "detail": "In The New England Magazine for January, with illustrations. Gilman remembered that a Boston doctor protested against it, and that another doctor called it the best description of incipient insanity he had seen.",
       "kind": "work"
     },
     {

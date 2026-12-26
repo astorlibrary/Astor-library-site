@@ -199,7 +199,7 @@
         },
         {
           "to": "cesare-borgia",
-          "label": "watched at first hand, and takes as his pattern of a new prince",
+          "label": "watched at first hand, and takes as a pattern,",
           "kind": "mentor",
           "stages": [
             "new-princes",
@@ -272,7 +272,7 @@
         },
         {
           "to": "julius-ii",
-          "label": "lets be elected, and is ruined by",
+          "label": "allows the election of, and is ruined by",
           "kind": "enemy",
           "stages": [
             "new-princes"
@@ -280,7 +280,7 @@
         },
         {
           "to": "francesco-sforza",
-          "label": "set beside, as fortune against ability",
+          "label": "contrasted, as a man helped by fortune, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -298,7 +298,7 @@
       "relationships": [
         {
           "to": "cesare-borgia",
-          "label": "father of, and the source of all his power",
+          "label": "father of, and source of power to",
           "kind": "family",
           "stages": [
             "new-princes"
@@ -376,7 +376,7 @@
       "relationships": [
         {
           "to": "cesare-borgia",
-          "label": "set beside, as ability against fortune",
+          "label": "contrasted, as a man of ability, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -394,7 +394,7 @@
       "relationships": [
         {
           "to": "savonarola",
-          "label": "the armed prophets set against the unarmed one",
+          "label": "contrasted, as armed prophets, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -420,7 +420,7 @@
       "relationships": [
         {
           "to": "founders",
-          "label": "the unarmed counterpart of",
+          "label": "contrasted, as an unarmed prophet, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -438,7 +438,7 @@
       "relationships": [
         {
           "to": "oliverotto",
-          "label": "the ancient example paired with the modern one",
+          "label": "paired, as an ancient example, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -456,7 +456,7 @@
       "relationships": [
         {
           "to": "agathocles",
-          "label": "the modern example paired with the ancient one",
+          "label": "paired, as a modern example, with",
           "kind": "doubling",
           "stages": [
             "new-princes"
@@ -482,7 +482,7 @@
       "relationships": [
         {
           "to": "alexander-vi",
-          "label": "helps into the Romagna, to his own cost",
+          "label": "helps, to his own cost,",
           "kind": "ally",
           "stages": [
             "kinds-of-state",
@@ -543,7 +543,7 @@
       "relationships": [
         {
           "to": "lorenzo",
-          "label": "offered to a new prince as the pattern for founding a state",
+          "label": "offered as a pattern to",
           "kind": "mentor",
           "stages": [
             "conduct"
@@ -557,7 +557,7 @@
       "id": "power",
       "name": "Winning a state and keeping it",
       "summary": "The book is less interested in how power is seized than in why it so often fails to last. Its recurring image is the foundation: a prince who inherits has his laid for him, a prince lifted by luck or by someone else’s army must lay them afterwards, at risk to the architect and the building. A good deal of the advice is about how a new prince can become, as quickly as possible, as secure as one who has inherited.",
-      "development": "Stated as a classification in chapter 1, tested on Louis XII and Cesare Borgia, and cashed in chapter 24, where a new prince who follows the advice is promised more security than an old family has."
+      "development": "Stated as a classification in chapter 1, tested on Louis XII and Cesare Borgia, and applied in chapter 24, where a new prince who follows the advice is promised more security than an old family has."
     },
     {
       "id": "fate",

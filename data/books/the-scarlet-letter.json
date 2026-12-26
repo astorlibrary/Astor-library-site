@@ -283,7 +283,7 @@
       "id": "surveyor",
       "name": "The Surveyor of Customs",
       "role": "Narrator of ‘The Customhouse’",
-      "summary": "A version of Hawthorne who spent three years counting cargo, lost the job to a change of administration, and claims to have found the story in an unfinished room upstairs at the Custom House. He is why the book calls itself a romance: he hands the reader a forged provenance and says so in the same breath.",
+      "summary": "A version of Hawthorne who spent three years counting cargo, lost the job to a change of administration, and claims to have found the story in an unfinished room upstairs at the Custom House. He is why the book calls itself a romance: he gives the story an invented source, and then admits that he has treated the facts as freely as if he had made them up.",
       "clue": "He is dismissed from a government post, blames the guillotine of politics, and produces a manuscript nobody else has ever seen.",
       "firstAppearance": "The Customhouse",
       "relationships": [
@@ -307,7 +307,7 @@
       "relationships": [
         {
           "to": "hester",
-          "label": "would remove her child",
+          "label": "wants to take Pearl away from",
           "kind": "enemy",
           "stages": [
             "prison"
@@ -403,7 +403,7 @@
       "id": "frame-narrative",
       "name": "Frame narrative",
       "definition": "Presenting a story as a document that the narrator has found.",
-      "inThisBook": "‘The Customhouse’ produces a rag of cloth and Surveyor Pue’s papers, gives the narrator a burn on the chest as authorisation, and never once pretends the reader should believe it."
+      "inThisBook": "‘The Customhouse’ produces a rag of cloth and Surveyor Pue’s papers, and the narrator feels the letter burn when he lays it on his chest. He says that he still has them, and will show them to anyone who asks."
     },
     {
       "id": "multiple-choice",
@@ -433,7 +433,7 @@
       "id": "symbolic-naming",
       "name": "Symbolic names",
       "definition": "Giving characters names that suggest what they are like.",
-      "inThisBook": "A physician who chills, a minister whose name contains a dimming, and a child named for a thing of great price, bought by selling everything else."
+      "inThisBook": "Chillingworth is a cold man, and Dimmesdale’s name begins with ‘dim’. Hester calls her child Pearl because she was ‘of great price’, and cost her mother everything she had."
     }
   ],
   "quotations": [
@@ -1089,7 +1089,7 @@
     {
       "year": 1926,
       "label": "Victor Sjöström films the novel with Lillian Gish as Hester",
-      "detail": "The silent version fixed a popular image of the story that stayed in circulation for decades.",
+      "detail": "A silent film, with Lars Hanson as Dimmesdale.",
       "kind": "reception"
     }
   ],

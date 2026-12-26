@@ -198,7 +198,7 @@
         },
         {
           "to": "wendigo",
-          "label": "called by, taken by",
+          "label": "called and taken by",
           "kind": "enemy",
           "stages": [
             "the-call",
@@ -235,7 +235,7 @@
         },
         {
           "to": "wendigo",
-          "label": "explains, and meets",
+          "label": "explains away, and then meets",
           "kind": "enemy",
           "stages": [
             "the-return"
@@ -817,25 +817,25 @@
     {
       "year": 1892,
       "label": "Blackwood a struggling reporter in New York",
-      "detail": "Years as a reporter and model, and often destitute.",
+      "detail": "He lived there for several years, often in great poverty, and also worked as an artist’s model.",
       "kind": "author"
     },
     {
       "year": 1899,
       "label": "Blackwood returns to England",
-      "detail": "He returned at thirty and began writing the stories that used the country he had left.",
+      "detail": "He was thirty, and began to write the stories that used the country he had left.",
       "kind": "author"
     },
     {
       "year": 1907,
       "label": "Blackwood’s The Willows published",
-      "detail": "The Danube story that made his reputation and set the pattern this one follows.",
+      "detail": "This story of the Danube made his reputation, and set the pattern that The Wendigo follows.",
       "kind": "author"
     },
     {
       "year": 1910,
       "label": "The Wendigo published",
-      "detail": "In The Lost Valley and Other Stories, the collection that consolidated the reputation.",
+      "detail": "It came out in The Lost Valley and Other Stories.",
       "kind": "work"
     },
     {

@@ -169,7 +169,7 @@
       "relationships": [
         {
           "to": "proteus",
-          "label": "friend of, betrayed by, forgives",
+          "label": "friend of, betrayed by, and forgives",
           "kind": "friendship",
           "stages": [
             "act-1",
@@ -218,7 +218,7 @@
       "relationships": [
         {
           "to": "julia",
-          "label": "swears love to, abandons, returns to",
+          "label": "swears love to, abandons, and returns to",
           "kind": "love",
           "stages": [
             "act-1",
@@ -274,7 +274,7 @@
       "relationships": [
         {
           "to": "proteus",
-          "label": "loves, follows, serves in disguise",
+          "label": "loves, follows, and serves in disguise",
           "kind": "love",
           "stages": [
             "act-1",
@@ -475,7 +475,7 @@
       "relationships": [
         {
           "to": "proteus",
-          "label": "trusts as his go-between",
+          "label": "trusts as a go-between",
           "kind": "ally",
           "stages": [
             "act-3",

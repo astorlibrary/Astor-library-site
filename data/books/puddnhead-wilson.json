@@ -213,7 +213,7 @@
       "relationships": [
         {
           "to": "roxy",
-          "label": "son of, and sells her down the river",
+          "label": "son of, and sells down the river",
           "kind": "family",
           "stages": [
             "the-switch",
@@ -242,7 +242,7 @@
         },
         {
           "to": "luigi",
-          "label": "insults, refuses to fight, frames",
+          "label": "insults, refuses to fight, and frames",
           "kind": "enemy",
           "stages": [
             "the-twins",
@@ -261,7 +261,7 @@
       "relationships": [
         {
           "to": "tom",
-          "label": "servant to, and the man whose life he has",
+          "label": "servant to, and kept out of his inheritance by",
           "kind": "doubling",
           "stages": [
             "the-switch",
@@ -271,7 +271,7 @@
         },
         {
           "to": "roxy",
-          "label": "nursed by, displaced by",
+          "label": "nursed by, and displaced by",
           "kind": "family",
           "stages": [
             "dawsons-landing",
@@ -290,7 +290,7 @@
       "relationships": [
         {
           "to": "tom",
-          "label": "files his prints, then convicts him",
+          "label": "keeps the fingerprints of, and convicts",
           "kind": "enemy",
           "stages": [
             "the-switch",
@@ -307,7 +307,7 @@
         },
         {
           "to": "judge-driscoll",
-          "label": "friend of, in the Freethinkers’ Society",
+          "label": "friend and fellow freethinker of",
           "kind": "ally",
           "stages": [
             "the-twins"
@@ -334,7 +334,7 @@
         },
         {
           "to": "wilson",
-          "label": "one of his few friends",
+          "label": "one of the few friends of",
           "kind": "ally",
           "stages": [
             "the-twins"
@@ -369,7 +369,7 @@
         },
         {
           "to": "chambers",
-          "label": "father of, without knowing it after the switch",
+          "label": "without knowing it, the father of",
           "kind": "family",
           "stages": [
             "dawsons-landing",
@@ -397,7 +397,7 @@
         },
         {
           "to": "tom",
-          "label": "insulted by, framed by",
+          "label": "insulted by, and framed by",
           "kind": "enemy",
           "stages": [
             "the-twins",

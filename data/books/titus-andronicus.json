@@ -54,7 +54,7 @@
         {
           "ref": "2.3",
           "title": "The pit",
-          "summary": "Bassianus is murdered and Lavinia dragged off; Aaron leads Quintus and Martius to the pit where the body lies and fetches the emperor to find them standing over it."
+          "summary": "Bassianus is murdered and Lavinia dragged off; Aaron leads Quintus and Martius to the pit where the body lies, both fall in, and he brings the emperor to find them there."
         },
         {
           "ref": "2.4",
@@ -95,7 +95,7 @@
         {
           "ref": "4.2",
           "title": "Aaron and his son",
-          "summary": "The nurse brings Tamora’s black baby with orders to kill it. Aaron kills her instead, refuses his accomplices, and carries the child away to raise among the Goths."
+          "summary": "The nurse brings Tamora’s black baby with orders to kill it. Aaron kills her instead, keeps Chiron and Demetrius from harming the child, and carries him away to be raised among the Goths."
         },
         {
           "ref": "4.3",
@@ -163,7 +163,7 @@
         },
         {
           "to": "tamora",
-          "label": "burns her son, then feeds her the others",
+          "label": "sacrifices one son of, and serves two more to",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -196,7 +196,7 @@
         },
         {
           "to": "marcus",
-          "label": "niece of, and read aloud by",
+          "label": "niece of, and spoken for by",
           "kind": "family",
           "stages": [
             "act-2",
@@ -296,7 +296,7 @@
         },
         {
           "to": "titus",
-          "label": "takes his hand by a trick",
+          "label": "cheats of a hand",
           "kind": "enemy",
           "stages": [
             "act-3"
@@ -304,7 +304,7 @@
         },
         {
           "to": "lucius",
-          "label": "bargains his confession with",
+          "label": "bargains for his child’s life with",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -368,7 +368,7 @@
         },
         {
           "to": "aaron",
-          "label": "captor of, and sworn to",
+          "label": "captures, and swears an oath to",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -376,7 +376,7 @@
         },
         {
           "to": "marcus",
-          "label": "shares the last speech with",
+          "label": "nephew of, and presented to Rome by",
           "kind": "ally",
           "stages": [
             "act-5"
@@ -413,7 +413,7 @@
         },
         {
           "to": "lucius",
-          "label": "presents to Rome as emperor",
+          "label": "presents to Rome as its new ruler",
           "kind": "ally",
           "stages": [
             "act-5"
@@ -436,7 +436,7 @@
         },
         {
           "to": "chiron",
-          "label": "brother of, and double of",
+          "label": "brother and accomplice of",
           "kind": "doubling"
         },
         {
@@ -473,7 +473,7 @@
         },
         {
           "to": "demetrius",
-          "label": "brother of, and double of",
+          "label": "brother and accomplice of",
           "kind": "doubling"
         },
         {

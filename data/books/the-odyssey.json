@@ -120,7 +120,7 @@
         {
           "ref": "Book 14",
           "title": "The swineherd’s hut",
-          "summary": "Eumaeus feeds a beggar he takes for a stranger and refuses to believe the beggar’s news that his master is coming home."
+          "summary": "Eumaeus feeds a beggar, not knowing that he is Odysseus, and refuses to believe the beggar’s news that his master is coming home."
         },
         {
           "ref": "Book 15",
@@ -255,7 +255,7 @@
         },
         {
           "to": "antinous",
-          "label": "kills first",
+          "label": "kills",
           "kind": "enemy",
           "stages": [
             "books-17-20",
@@ -371,7 +371,7 @@
         },
         {
           "to": "telemachus",
-          "label": "coaches, as Mentes and Mentor",
+          "label": "in disguise, advises",
           "kind": "mentor",
           "stages": [
             "books-1-4"
@@ -379,7 +379,7 @@
         },
         {
           "to": "poseidon",
-          "label": "works round her uncle",
+          "label": "niece of, and works around",
           "kind": "rival",
           "stages": [
             "books-1-4",
@@ -505,7 +505,7 @@
       "relationships": [
         {
           "to": "odysseus",
-          "label": "serves, unrecognising",
+          "label": "serves, but does not recognise,",
           "kind": "service",
           "stages": [
             "books-13-16",
@@ -1439,7 +1439,7 @@
       "name": "Troy (Hisarlik)",
       "lat": 39.9575,
       "lon": 26.2389,
-      "note": "The mound at Hisarlik in north-west Turkey, generally accepted as the site of Troy. Everything in the poem is measured from here: Odysseus sails from it in the first line and has still not got home ten years later."
+      "note": "The mound at Hisarlik in north-west Turkey, generally accepted as the site of Troy. The poem begins after the city has been sacked, and Odysseus has still not got home ten years later."
     },
     {
       "name": "Ithaca",
@@ -1457,7 +1457,7 @@
       "name": "Sparta",
       "lat": 37.0745,
       "lon": 22.4303,
-      "note": "Lacedaemon, where Telemachus visits Menelaus and Helen in Book 4 and sees a marriage that survived the war, after a fashion."
+      "note": "Lacedaemon, where Telemachus visits Menelaus and Helen in Book 4, and finds them living together again."
     },
     {
       "name": "Cape Malea",

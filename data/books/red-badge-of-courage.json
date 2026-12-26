@@ -153,7 +153,7 @@
         },
         {
           "to": "wilson",
-          "label": "friend, rival and keeper of a secret",
+          "label": "friend of, and holds a secret over",
           "kind": "ally",
           "stages": [
             "return",
@@ -256,14 +256,14 @@
     {
       "id": "lieutenant-hasbrouck",
       "name": "Lieutenant Hasbrouck",
-      "role": "The regiment’s officer",
+      "role": "The lieutenant of Henry’s company",
       "summary": "The lieutenant is young, and swears with great energy. He is shot in the hand early in the first battle and stays with his men. On the march he beats Henry with his sword for lagging behind, and he drags another man back into line by the collar. On the second day he is delighted with Henry, and compares him to a wild cat. When the colonel asks who carried the flag he gives Henry’s name.",
       "clue": "He was shot in the hand, went on swearing at his company, and told the colonel that one of them was ‘a jimhickey’.",
       "firstAppearance": "Chapter IV",
       "relationships": [
         {
           "to": "henry-fleming",
-          "label": "commands, and reports",
+          "label": "commands, and praises",
           "kind": "service",
           "stages": [
             "first-battle",

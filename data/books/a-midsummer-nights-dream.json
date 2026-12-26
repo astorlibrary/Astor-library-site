@@ -122,7 +122,7 @@
       "relationships": [
         {
           "to": "hippolyta",
-          "label": "betrothed to, by conquest",
+          "label": "betrothed, after a war, to",
           "kind": "marriage"
         },
         {
@@ -136,7 +136,7 @@
         },
         {
           "to": "oberon",
-          "label": "counterpart in the wood",
+          "label": "matched in the wood by",
           "kind": "doubling"
         }
       ]
@@ -156,7 +156,7 @@
         },
         {
           "to": "titania",
-          "label": "counterpart in the wood",
+          "label": "matched in the wood by",
           "kind": "doubling"
         }
       ]
@@ -180,7 +180,7 @@
         },
         {
           "to": "demetrius",
-          "label": "chosen son-in-law",
+          "label": "has chosen as a son-in-law",
           "kind": "ally",
           "stages": [
             "act-1"
@@ -244,7 +244,7 @@
         },
         {
           "to": "helena",
-          "label": "pursues under the spell",
+          "label": "is charmed into pursuing",
           "kind": "love",
           "stages": [
             "act-2",
@@ -287,7 +287,7 @@
       "relationships": [
         {
           "to": "helena",
-          "label": "abandoned, then restored to by magic",
+          "label": "abandons, then is restored by magic to",
           "kind": "love",
           "stages": [
             "act-1",
@@ -316,7 +316,7 @@
       "relationships": [
         {
           "to": "titania",
-          "label": "married to, at war with",
+          "label": "married to, and at war with",
           "kind": "marriage"
         },
         {
@@ -326,7 +326,7 @@
         },
         {
           "to": "theseus",
-          "label": "counterpart at court",
+          "label": "matched at court by",
           "kind": "doubling"
         }
       ]
@@ -341,7 +341,7 @@
       "relationships": [
         {
           "to": "oberon",
-          "label": "married to, at war with",
+          "label": "married to, and at war with",
           "kind": "marriage"
         },
         {
@@ -355,7 +355,7 @@
         },
         {
           "to": "hippolyta",
-          "label": "counterpart at court",
+          "label": "matched at court by",
           "kind": "doubling"
         }
       ]
@@ -393,7 +393,7 @@
       "relationships": [
         {
           "to": "titania",
-          "label": "adored by, briefly",
+          "label": "briefly adored by",
           "kind": "love",
           "stages": [
             "act-3",
@@ -1127,7 +1127,7 @@
     {
       "year": 1840,
       "label": "Madame Vestris stages the play at Covent Garden",
-      "detail": "With Madame Vestris as Oberon, elaborate scenery and much of Shakespeare’s text restored.",
+      "detail": "Vestris played Oberon. The scenery was elaborate, and much of Shakespeare’s text was restored.",
       "kind": "reception"
     },
     {

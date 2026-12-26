@@ -143,7 +143,7 @@
         },
         {
           "to": "lodger",
-          "label": "delivers a letter for, then loses to",
+          "label": "loses Nastenka to",
           "kind": "rival",
           "stages": [
             "third-night",
@@ -210,7 +210,7 @@
       "id": "lodger",
       "name": "The lodger",
       "role": "The young man upstairs, gone to Moscow for a year",
-      "summary": "We see him only through Nastenka’s story and for a moment at the end. He is grave, poor and careful: he lends the family good novels, takes the grandmother and Nastenka to the opera, keeps his distance afterwards, and refuses to bind her with a promise he cannot keep. Whether he delays for three days out of doubt, business or indifference the story never says. He comes back, as he promised, and is to marry her within the week.",
+      "summary": "We see him only through Nastenka’s story and for a moment at the end. He is grave, poor and careful: he lends the family good novels, takes the grandmother and Nastenka to the opera, keeps his distance afterwards, and refuses to bind her with a promise he cannot keep. Whether he delays for three days out of doubt, business or indifference the story never says. He comes back, as he promised, and is to marry her the following week.",
       "clue": "He took a blind old lady and her granddaughter to The Barber of Seville, and a year later passes a bench on the embankment at the worst possible moment.",
       "firstAppearance": "Nastenka’s History",
       "relationships": [
@@ -236,7 +236,7 @@
       "relationships": [
         {
           "to": "nastenka",
-          "label": "keeps pinned to her dress",
+          "label": "pins to her own dress",
           "kind": "family",
           "stages": [
             "second-night",
