@@ -25,7 +25,7 @@ function thumb(image, width) {
   const small = src.replace(/\.jpg$/, '-360.jpg');
   const hasSmall = src.startsWith('/assets/book-thumbs/') && fs.existsSync(path.join(root, small.slice(1)));
   return '<img src="' + esc(hasSmall && width <= 120 ? small : src) + '"' +
-    (hasSmall && width > 120 ? ' srcset="' + esc(small) + ' 360w, ' + esc(src) + ' 640w" sizes="(max-width: 560px) 45vw, ' + width + 'px"' : '') +
+    (hasSmall && width > 120 ? ' srcset="' + esc(small) + ' 320w, ' + esc(src) + ' 640w" sizes="(max-width: 560px) 45vw, ' + width + 'px"' : '') +
     ' alt="" width="' + width + '" height="' + Math.round(width * 1.5) + '" loading="lazy" decoding="async">';
 }
 

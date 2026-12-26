@@ -187,6 +187,19 @@ function stockPhraseFailures(fileName, text) {
   return found;
 }
 
+// Slips of setting that a reader can see: title marks that were never turned
+// into italics, an ampersand escaped twice, and a title run into the next word.
+function settingFailures(fileName, html) {
+  const body = html.replace(/<(script|style|head)\b[\s\S]*?<\/\1>/gi, '');
+  const found = [];
+  const marked = body.replace(/<[^>]+>/g, '').match(/(?<![\w*])\*[^*\n]{2,60}\*(?!\*)/);
+  if (marked) found.push(fileName + ' shows the title marks in "' + marked[0] + '"');
+  if (/&amp;amp;/.test(body)) found.push(fileName + ' shows an ampersand escaped twice');
+  const joined = body.match(/[^\s>]{1,30}<\/(?:em|cite)>(?!s\b)[A-Za-z]{2,}/);
+  if (joined) found.push(fileName + ' is missing a space after "' + joined[0] + '"');
+  return found;
+}
+
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, 'utf8');
   const fileName = relative(file);
@@ -200,6 +213,7 @@ for (const file of htmlFiles) {
     }
   }
 
+  failures.push(...settingFailures(fileName, html));
   if (!/<html\b[^>]*\blang="[^"]+"/i.test(html)) failures.push(fileName + ' is missing the page language');
   if (!/<meta\b[^>]*\bname="viewport"/i.test(html)) failures.push(fileName + ' is missing the viewport setting');
   if (!/<title>[^<]+<\/title>/i.test(html)) failures.push(fileName + ' is missing a page title');
@@ -738,11 +752,13 @@ for (const book of editionUpdateData) {
   const overrides = editionSectionOverrides[book.slug];
   for (const id of ['work', 'editorial', 'reading']) {
     const section = overrides?.[id];
-    if (!section?.heading || !section?.note) {
-      failures.push(href + ' is missing its ' + id + ' section heading or note override');
+    // The note under a heading is optional: it is left out where it would
+    // only repeat the paragraphs below it.
+    if (!section?.heading || ('note' in section && !section.note)) {
+      failures.push(href + ' is missing its ' + id + ' section heading, or has an empty note');
       continue;
     }
-    if (!html.includes('<h2>' + section.heading + '</h2>') || !html.includes('<p>' + section.note + '</p>') && !html.includes('<p class="book-editorial-note">' + section.note + '</p>')) {
+    if (!html.includes('<h2>' + section.heading + '</h2>') || section.note && !html.includes('<p>' + section.note + '</p>') && !html.includes('<p class="book-editorial-note">' + section.note + '</p>')) {
       failures.push(href + ' does not preserve its exact ' + id + ' heading and note');
     }
   }

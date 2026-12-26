@@ -41,45 +41,45 @@ const collectionFiles = [
 const collectionCopy = {
   'ancient-epic/index.html': {
     title: 'Ancient and Epic Literature | Astor Library',
-    description: 'Astor editions of the Iliad, Odyssey and Aeneid, with material on epic form, oral tradition, war, homecoming, exile, translation and empire.',
+    description: 'Annotated editions of the Iliad and the Odyssey in Samuel Butler’s translations, and of the Aeneid in John Dryden’s.',
     kicker: 'Period',
-    heading: 'Ancient &amp; Epic.'
+    heading: 'Ancient &amp; Epic'
   },
   'renaissance-early-modern/index.html': {
     title: 'Renaissance and Early Modern Literature | Astor Library',
-    description: 'Astor editions of Skelton, More, Machiavelli, Marlowe, Webster and Milton, with material on Tudor poetry, humanism, drama, epic, print and political power.',
+    description: 'Annotated editions of Skelton, More, Machiavelli, Marlowe, Webster and Milton, with a selection of Charles I’s own writings.',
     kicker: 'Period',
-    heading: 'Renaissance &amp; Early Modern.'
+    heading: 'Renaissance &amp; Early Modern'
   },
   'shakespeare/index.html': {
     title: 'Shakespeare Standard Editions, Scholarly Editions and Apocrypha | Astor Library',
-    description: 'Browse Astor standard editions of all 37 Shakespeare plays and the poetry, with separate collections for The Astor Shakespeare scholarly editions and Shakespeare Apocrypha.',
+    description: 'All 37 plays, the Sonnets and the narrative poems in Astor editions, with the larger scholarly editions and the plays once attributed to Shakespeare.',
     kicker: 'Shakespeare',
-    heading: 'Shakespeare.'
+    heading: 'Shakespeare'
   },
   'restoration-enlightenment/index.html': {
     title: 'Restoration and Enlightenment Literature | Astor Library',
-    description: 'Astor editions of Defoe, Swift and Richardson, with material on travel, survival, satire, letters, print culture, commerce and the developing English novel.',
+    description: 'Annotated editions of Behn, Defoe, Swift, Pope and Richardson, from Oroonoko in 1688 to Pamela in 1740.',
     kicker: 'Period',
-    heading: 'Restoration &amp; Enlightenment.'
+    heading: 'Restoration &amp; Enlightenment'
   },
   'romantic-regency/index.html': {
     title: 'Romantic and Regency Literature | Astor Library',
-    description: 'Astor editions of Goethe, Coleridge, Keats, Austen and Shelley, with material on Romantic poetry and fiction, courtship, inheritance, nature, guilt, science and the Gothic.',
+    description: 'Annotated editions of Goethe, Paine, Blake, Wordsworth, Coleridge, Austen, Mary Shelley and Keats.',
     kicker: 'Period',
-    heading: 'Romantic &amp; Regency.'
+    heading: 'Romantic &amp; Regency'
   },
   'victorian/index.html': {
     title: 'Victorian Literature | Astor Library',
-    description: 'Victorian editions by Dickens, the Brontës, Hardy, Stevenson, Stoker, Wilde, Wells, Conan Doyle, Henry James and Ibsen, including Jane Eyre and Christmas writing, with notes and context.',
+    description: 'Annotated editions of Dickens, the Brontës, Wilkie Collins, Lewis Carroll, Hardy, Stevenson, Stoker, Wilde, Wells, Conan Doyle, Henry James and Ibsen.',
     kicker: 'Period',
-    heading: 'Victorian.'
+    heading: 'Victorian'
   },
   'modern/index.html': {
     title: 'Modern Classic Literature | Astor Library',
-    description: 'Astor editions of Joyce, Shaw, Virginia Woolf, Yeats, Wilfred Owen, G. K. Chesterton and George Orwell, with material on modernism, London, consciousness, political language, conspiracy and revolution.',
+    description: 'Annotated editions of Conrad, Joyce, Shaw, Virginia Woolf, Yeats, Wilfred Owen, Kafka, Mansfield, Chesterton and Orwell.',
     kicker: 'Period',
-    heading: 'Modern.'
+    heading: 'Modern'
   }
 };
 
@@ -97,7 +97,9 @@ function escapeHtml(value) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/'/g, '&#39;')
+    // The records may mark titles with <em>; everything else is escaped.
+    .replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 }
 
 function assetPath(file) {
@@ -106,32 +108,37 @@ function assetPath(file) {
 
 const { firstSentence } = require('./text-excerpt');
 
+// Titles marked *like this* in the running text are set in italics.
+function prose(text) {
+  return escapeHtml(text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+}
+
 function paragraphs(values) {
-  return values.map(value => '<p>' + escapeHtml(value) + '</p>').join('');
+  return values.map(value => '<p>' + prose(value) + '</p>').join('');
 }
 
 function supportingFigure(image) {
-  return `<figure class="book-document-figure"><img src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt)}" loading="lazy" decoding="async"><figcaption><span>${escapeHtml(image.caption)}</span><small>${escapeHtml(image.credit)} · <a href="${escapeHtml(image.sourceUrl)}">Image record</a> · ${escapeHtml(image.license)}</small></figcaption></figure>`;
+  return `<figure class="book-document-figure"><img src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt.replace(/\*/g, ''))}" loading="lazy" decoding="async"><figcaption><span>${prose(image.caption)}</span><small>${escapeHtml(image.credit)} · <a href="${escapeHtml(image.sourceUrl)}">Image record</a> · ${escapeHtml(image.license)}</small></figcaption></figure>`;
 }
 
 function enrichedBookSections(book, enrichment) {
   const work = sectionOverride('work', book.slug);
   const movements = enrichment.movements.map((item, index) => `<article><span>${String(index + 1).padStart(2, '0')}</span><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
-  const closeReadings = enrichment.closeReadings.map(item => `<article><p class="book-reading-phrase">“${escapeHtml(item.phrase)}”</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
+  const closeReadings = enrichment.closeReadings.map(item => `<article><p class="book-reading-phrase">‘${escapeHtml(item.phrase)}’</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
   const contexts = enrichment.contexts.map(item => `<article><p class="year">${escapeHtml(item.label)}</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
-  const chronology = enrichment.chronology.map(item => `<article><time>${escapeHtml(item.date)}</time><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.body)}</p></div></article>`).join('');
+  const chronology = enrichment.chronology.map(item => `<article><time>${escapeHtml(item.date)}</time><div><h3>${prose(item.title)}</h3><p>${prose(item.body)}</p></div></article>`).join('');
 
   return `<section class="book-editorial-opening" id="work">
     <div><p class="kicker">Reader’s guide</p><h2>${work.heading}</h2>${work.note ? '<p class="book-editorial-note">' + work.note + '</p>' : ''}</div>
     <div class="book-editorial-lead"><h3 class="book-editorial-thesis">${escapeHtml(enrichment.heading)}</h3>${paragraphs(enrichment.introduction)}</div>
   </section>
-  <section class="section-title book-section-heading" id="structure"><p class="kicker">How the work moves</p><h2>${escapeHtml(enrichment.movementHeading)}</h2><p>${escapeHtml(enrichment.movementDeck)}</p></section>
+  <section class="section-title book-section-heading" id="structure"><p class="kicker">How the work moves</p><h2>${escapeHtml(enrichment.movementHeading)}</h2><p>${prose(enrichment.movementDeck)}</p></section>
   <section class="book-movement-grid">${movements}</section>
-  <section class="section-title book-section-heading" id="archive"><p class="kicker">From the archive</p><h2>${escapeHtml(enrichment.archiveHeading)}</h2><p>${escapeHtml(enrichment.archiveDeck)}</p></section>
+  <section class="section-title book-section-heading" id="archive"><p class="kicker">From the archive</p><h2>${escapeHtml(enrichment.archiveHeading)}</h2><p>${prose(enrichment.archiveDeck)}</p></section>
   <section class="book-document-gallery">${enrichment.gallery.map(supportingFigure).join('')}</section>
-  <section class="section-title book-section-heading" id="close-reading"><p class="kicker">Close reading</p><h2>${escapeHtml(enrichment.closeReadingHeading)}</h2><p>${escapeHtml(enrichment.closeReadingDeck)}</p></section>
+  <section class="section-title book-section-heading" id="close-reading"><p class="kicker">Close reading</p><h2>${escapeHtml(enrichment.closeReadingHeading)}</h2><p>${prose(enrichment.closeReadingDeck)}</p></section>
   <section class="book-close-reading-grid">${closeReadings}</section>
-  <section class="section-title book-section-heading" id="history"><p class="kicker">History and context</p><h2>${escapeHtml(enrichment.contextHeading)}</h2><p>${escapeHtml(enrichment.contextDeck)}</p></section>
+  <section class="section-title book-section-heading" id="history"><p class="kicker">History and context</p><h2>${escapeHtml(enrichment.contextHeading)}</h2><p>${prose(enrichment.contextDeck)}</p></section>
   <section class="book-context-essays">${contexts}</section>
   <section class="book-chronology" aria-label="${escapeHtml(book.title)} chronology">${chronology}</section>`;
 }
@@ -161,7 +168,7 @@ function editionChoice(book) {
   const standard = counterpartDetails[book.counterpart];
   const expandedHref = '/books/' + book.slug + '/';
   return `<section class="edition-choice-band" aria-labelledby="edition-choice-title">
-    <div class="section-title"><p class="kicker">Choose an edition</p><h2 id="edition-choice-title">Standard or expanded scholarship.</h2><p>The standard Astor edition remains available. The Expanded Scholarly Edition adds substantially more textual history, criticism, contextual material, close analysis and performance history.</p></div>
+    <div class="section-title"><p class="kicker">Choose an edition</p><h2 id="edition-choice-title">Standard or expanded scholarship.</h2><p>The standard Astor edition is also available. The Expanded Scholarly Edition has more on the history of the text, the criticism and the performances.</p></div>
     <div class="edition-choice-grid">
       <a href="${escapeHtml(book.counterpart)}"><img src="${standard.image}" alt="Astor Library ${escapeHtml(standard.title)} standard edition cover" loading="lazy"><span><b>Standard Astor edition</b><strong><em>${escapeHtml(standard.title)}</em></strong><small>Complete text with reading support</small></span></a>
       <a href="${expandedHref}" aria-current="page"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.shortTitle)} Expanded Scholarly Edition cover" loading="lazy"><span><b>Expanded Scholarly Edition</b><strong><em>${escapeHtml(book.shortTitle)}</em></strong><small>Extended criticism, textual and performance history</small></span></a>
@@ -178,8 +185,8 @@ function bookPage(book) {
   const readings = '<article class="prod-card prose-card">' + paragraphs(book.overview) + '</article>';
   // What the edition does with the text, in two plain paragraphs under the
   // section's own heading.
-  const contexts = '<article class="prod-card edition-method">' + book.editorial.filter(Boolean).map(text => '<p>' + escapeHtml(text) + '</p>').join('') + '</article>';
-  const topics = book.topics.map((topic, index) => '<article><span>' + String(index + 1).padStart(2, '0') + '</span><h3>' + escapeHtml(topic.title) + '</h3><p>' + escapeHtml(topic.body) + '</p></article>').join('');
+  const contexts = '<article class="prod-card edition-method">' + book.editorial.filter(Boolean).map(text => '<p>' + prose(text) + '</p>').join('') + '</article>';
+  const topics = book.topics.map((topic, index) => '<article><span>' + String(index + 1).padStart(2, '0') + '</span><h3>' + prose(topic.title) + '</h3><p>' + prose(topic.body) + '</p></article>').join('');
   const rangeCrumb = book.range === 'apocrypha'
     ? '<span aria-hidden="true">/</span><a href="/shakespeare/apocrypha/">Shakespeare Apocrypha</a>'
     : book.range === 'expanded'
@@ -198,21 +205,21 @@ function bookPage(book) {
     : `${sectionTitleBlock('work', 'About the work', book.slug)}
   <section class="astor-reading-grid astor-reading-grid-two">${readings}</section>`;
   const sources = enrichment
-    ? `<section class="section-title book-section-heading" id="sources"><p class="kicker">Sources and further reading</p><h2>${escapeHtml(enrichment.sourcesHeading)}</h2><p>${escapeHtml(enrichment.sourcesDeck)}</p></section><nav class="book-source-grid" aria-label="Sources used for ${escapeHtml(book.title)}">${enrichment.sources.map(source => `<a href="${escapeHtml(source.url)}"><strong>${escapeHtml(source.label)}</strong><span>${escapeHtml(source.note)}</span></a>`).join('')}</nav>`
+    ? `<section class="section-title book-section-heading" id="sources"><p class="kicker">Sources and further reading</p><h2>${escapeHtml(enrichment.sourcesHeading)}</h2><p>${prose(enrichment.sourcesDeck)}</p></section><nav class="book-source-grid" aria-label="Sources used for ${escapeHtml(book.title)}">${enrichment.sources.map(source => `<a href="${escapeHtml(source.url)}"><strong>${escapeHtml(source.label)}</strong><span>${escapeHtml(source.note)}</span></a>`).join('')}</nav>`
     : '';
   const choiceSection = editionChoice(book);
   const afterQuestions = enrichment ? [sources, choiceSection].filter(Boolean).join('\n') : choiceSection;
 
   return `<!doctype html>
 <html lang="en-GB">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck))}"><link rel="stylesheet" href="/assets/styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck.replace(/<\/?em>/g, '')))}"><link rel="stylesheet" href="/assets/styles.css"></head>
 <body>${header()}
 <main id="main-content" class="page-wrap astor-book-record">
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="${escapeHtml(book.collectionHref)}">${escapeHtml(book.collection)}</a>${rangeCrumb}<span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.shortTitle || book.title)}</span></nav>
   <section class="page-intro astor-book-hero"><div><p class="kicker">${escapeHtml(book.author)}</p><h1>${escapeHtml(book.title)}</h1><p class="deck">${escapeHtml(book.deck)}</p></div><aside class="source-note astor-book-cover"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.title)} cover"><div><p><strong>${escapeHtml(book.label)}</strong><br>${editionLevel}</p>${actionButtons(book, false)}</div></aside></section>
   <nav class="page-contents" aria-label="On this page"><strong>On this page</strong><div>${pageContents}${book.counterpart ? '<a href="#edition-choice-title">Choose an edition</a>' : ''}</div></nav>
   <section class="quick-facts" aria-label="${escapeHtml(book.title)} facts">${facts}</section>
-  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this Astor edition contains.</h2><p>Everything listed here is in the edition pictured.</p></section>
+  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this edition contains</h2><p>Everything listed here is in the edition pictured.</p></section>
   <section class="timeline"><article class="edition-card new-edition"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.title)} cover" loading="lazy"><div><p class="year">${escapeHtml(book.label)}</p><h2><em>${escapeHtml(book.shortTitle || book.title)}</em></h2><ul class="edition-includes">${includes}</ul>${actionButtons(book, true)}</div></article></section>
   ${workSections}
   ${sectionTitleBlock('editorial', 'Text and context', book.slug)}
@@ -271,7 +278,7 @@ function updateCollection(relative, additions) {
   if (relative === 'shakespeare/index.html') {
     const standard = additions.filter(book => !book.range);
     const standardCount = (html.match(/<article class="edition-card">/g) || []).length + standard.length;
-    body = '<div class="section-title shakespeare-standard-divider"><p class="kicker">More standard editions</p><h2>Shakespeare&rsquo;s poems.</h2><p>The poems remain part of the standard shelf, beside the complete dramatic works.</p></div>' + standard.map(catalogueCard).join('\n');
+    body = '<div class="section-title shakespeare-standard-divider"><p class="kicker">More standard editions</p><h2>Shakespeare&rsquo;s poems.</h2><p>The Sonnets, and the two narrative poems in one volume.</p></div>' + standard.map(catalogueCard).join('\n');
     html = html
       .replace(/<main(?: id="main-content")? class="page-wrap(?: [^"]*)?">/, '<main id="main-content" class="page-wrap shakespeare-collection-page shakespeare-standard-page">')
       .replace(/<strong>\d+(?: standard)? editions<\/strong><span>[^<]*<\/span>/, '<strong>' + standardCount + ' standard editions</strong><span>all 37 plays + poetry</span>');
@@ -330,7 +337,7 @@ function addChoiceToStandard(book) {
   const file = path.join(root, book.counterpart.replace(/^\//, ''), 'index.html');
   let html = fs.readFileSync(file, 'utf8');
   html = html.replace(new RegExp(choiceStart + '[\\s\\S]*?' + choiceEnd, 'g'), '');
-  const block = `${choiceStart}<section class="edition-choice-band" aria-labelledby="expanded-choice-${book.slug}"><div class="section-title"><p class="kicker">Choose an edition</p><h2 id="expanded-choice-${book.slug}">Standard or expanded scholarship.</h2><p>This standard Astor edition remains available. The Expanded Scholarly Edition adds substantially more textual history, criticism, context, close analysis and performance history.</p></div><div class="edition-choice-grid"><a href="${book.counterpart}" aria-current="page"><img src="${standard.image}" alt="Astor Library ${escapeHtml(standard.title)} standard edition cover" loading="lazy"><span><b>Standard Astor edition</b><strong><em>${escapeHtml(standard.title)}</em></strong><small>Complete text with reading support</small></span></a><a href="/books/${book.slug}/"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.shortTitle)} Expanded Scholarly Edition cover" loading="lazy"><span><b>Expanded Scholarly Edition</b><strong><em>${escapeHtml(book.shortTitle)}</em></strong><small>Extended criticism, textual and performance history</small></span></a></div></section>${choiceEnd}`;
+  const block = `${choiceStart}<section class="edition-choice-band" aria-labelledby="expanded-choice-${book.slug}"><div class="section-title"><p class="kicker">Choose an edition</p><h2 id="expanded-choice-${book.slug}">Standard or expanded scholarship.</h2><p>This is the standard Astor edition. The Expanded Scholarly Edition has more on the history of the text, the criticism and the performances.</p></div><div class="edition-choice-grid"><a href="${book.counterpart}" aria-current="page"><img src="${standard.image}" alt="Astor Library ${escapeHtml(standard.title)} standard edition cover" loading="lazy"><span><b>Standard Astor edition</b><strong><em>${escapeHtml(standard.title)}</em></strong><small>Complete text with reading support</small></span></a><a href="/books/${book.slug}/"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.shortTitle)} Expanded Scholarly Edition cover" loading="lazy"><span><b>Expanded Scholarly Edition</b><strong><em>${escapeHtml(book.shortTitle)}</em></strong><small>Extended criticism, textual and performance history</small></span></a></div></section>${choiceEnd}`;
   const endNav = html.indexOf('<nav class="book-end-nav"');
   const mainClose = html.lastIndexOf('</main>');
   const insertion = endNav !== -1 ? endNav : mainClose;

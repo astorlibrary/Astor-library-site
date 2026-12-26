@@ -267,8 +267,8 @@ function activeChips() {
   }
   if (state.query.trim()) {
     chips.push(el('button', {
-      class: 'astor-chip', type: 'button', 'aria-label': 'Clear the search “' + state.query.trim() + '”',
-      text: '“' + state.query.trim() + '” ×',
+      class: 'astor-chip', type: 'button', 'aria-label': 'Clear the search ‘' + state.query.trim() + '’',
+      text: '‘' + state.query.trim() + '’ ×',
       onclick: () => { state.query = ''; searchInput.value = ''; changed(); }
     }));
   }

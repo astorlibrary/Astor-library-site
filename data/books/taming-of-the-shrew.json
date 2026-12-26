@@ -15,7 +15,7 @@
   "difficulty": 3,
   "lengthNote": "Around 2,600 lines, of which the first 270 belong to a drunk who then disappears",
   "openingLine": "I’ll pheeze you, in faith.",
-  "summary": "A tinker is picked up drunk outside an alehouse and persuaded by a bored lord that he is a nobleman recovering from madness. The play performed for him is about a man who marries a woman for her dowry and then starves and contradicts her into agreement, and about a younger sister whose suitors buy their way into her house disguised as tutors. Shakespeare drops the tinker after the first scene, so the audience is left holding a frame with nothing on the other end of it.",
+  "summary": "A lord finds a drunken tinker asleep outside an alehouse, and as a joke persuades him that he is a nobleman. A play is put on for him. In the play, Katherina is known for her bad temper, and her father will not let her younger sister Bianca marry until she has a husband. Petruchio agrees to marry her for her money. He keeps her without food and sleep until she agrees with everything he says. Meanwhile Bianca’s suitors disguise themselves as teachers so that they can see her.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of The Taming of the Shrew",
@@ -27,17 +27,17 @@
       "id": "induction",
       "label": "Induction",
       "title": "A tinker is told he is a lord",
-      "summary": "Christopher Sly is thrown out of an alehouse for breaking glasses and falls asleep. A lord returning from hunting decides, as a joke, to have him carried home, dressed in fine clothes and told that his old life was a fifteen-year delusion. Sly holds out for about a hundred lines and then accepts it, and a company of players is brought in to perform the Padua comedy for him.",
+      "summary": "Christopher Sly, a tinker, is thrown out of an alehouse and falls asleep. A lord who has been hunting finds him and decides to play a trick on him. He has Sly carried to his house, where the servants tell him that he is a lord who has been mad for fifteen years, and after a while Sly believes them. Some travelling actors have arrived, and they perform a play for him. The rest of The Taming of the Shrew is this play.",
       "scenes": [
         {
           "ref": "Induction 1",
           "title": "The alehouse",
-          "summary": "Sly refuses to pay for the glasses, passes out, and is found by a lord with an idea."
+          "summary": "Sly will not pay for the glasses that he has broken. A lord finds him asleep and decides to trick him."
         },
         {
           "ref": "Induction 2",
           "title": "The bedchamber",
-          "summary": "Sly is waited on, given a page dressed as his wife, and settles down to watch a play."
+          "summary": "Sly wakes up in a grand bedroom. A page dressed as a woman pretends to be his wife, and they sit down to watch the play."
         }
       ]
     },
@@ -45,17 +45,17 @@
       "id": "act-1",
       "label": "Act I",
       "title": "Baptista’s condition, and the suitors’ disguises",
-      "summary": "Baptista announces that Bianca may not marry until her elder sister is off his hands, which makes Katherina an obstacle before the audience has heard her speak twenty lines. Lucentio falls in love at first sight and swaps clothes with his servant so that he can enter the house as a tutor. Petruchio arrives from Verona and says plainly that he has come to marry money.",
+      "summary": "Baptista tells Bianca’s suitors that she cannot marry until her elder sister Katherina does, and nobody wants Katherina because of her temper. Lucentio, who has just come to Padua to study, sees Bianca and falls in love with her. He changes clothes with his servant Tranio, so that he can be her teacher while Tranio pretends to be him. Then Petruchio arrives from Verona, looking for a rich wife and not minding what she is like. His friend Hortensio, who is one of Bianca’s suitors, tells him about Katherina.",
       "scenes": [
         {
           "ref": "1.1",
           "title": "The condition",
-          "summary": "Baptista sets his terms; Katherina is insulted in public; Lucentio and Tranio exchange identities."
+          "summary": "Baptista says that Katherina must marry first. The suitors insult her. Lucentio and Tranio change places."
         },
         {
           "ref": "1.2",
           "title": "The suitor from Verona",
-          "summary": "Petruchio states his price, hears about Katherina’s temper, and is undeterred; Hortensio disguises himself as a music master."
+          "summary": "Petruchio says that he wants to marry for money. Hortensio decides to disguise himself as a music teacher."
         }
       ]
     },
@@ -63,12 +63,12 @@
       "id": "act-2",
       "label": "Act II",
       "title": "Petruchio woos Katherina",
-      "summary": "Katherina has tied up her sister and is striking her when their father walks in, which is the one scene that shows what the household is actually like. Petruchio then meets her, matches her insult for insult for a hundred lines, tells her father they have privately agreed to marry, and settles the dowry. The wedding is fixed for Sunday before Katherina has consented to anything.",
+      "summary": "Katherina has tied Bianca’s hands and hits her, and when Baptista takes Bianca’s side she says that he loves her sister more than her. Petruchio agrees with Baptista about the money before he has met Katherina. When they do meet they insult each other for a long time, and at the end of it he tells her father that she has agreed to marry him on Sunday. She answers that she would rather see him hanged. Baptista accepts the match all the same, and then promises Bianca to whichever of her suitors can offer the most.",
       "scenes": [
         {
           "ref": "2.1",
           "title": "The wooing",
-          "summary": "Katherina beats Bianca; Petruchio conducts a wit duel, declares a match, and bargains with Baptista; Tranio outbids Gremio for Bianca."
+          "summary": "Petruchio meets Katherina and says that he will marry her. Tranio, disguised as Lucentio, offers more for Bianca than Gremio can."
         }
       ]
     },
@@ -76,17 +76,17 @@
       "id": "act-3",
       "label": "Act III",
       "title": "The lessons, and the wedding",
-      "summary": "Two disguised suitors compete for Bianca’s attention under cover of a Latin lesson and a music lesson. Petruchio arrives hours late for his own wedding in deliberately ridiculous clothes, behaves outrageously in church, and then removes his wife before the dinner, announcing that she is his property and pretending to rescue her from thieves.",
+      "summary": "Lucentio and Hortensio, both disguised as teachers, give lessons to Bianca, and each of them uses the lesson to tell her that he loves her. On the day of the wedding Petruchio arrives late and in ridiculous clothes, and we are told that he hit the priest and threw wine about in the church. He will not stay for the wedding dinner. Katherina wants to stay, but he says that she is his property and takes her away.",
       "scenes": [
         {
           "ref": "3.1",
           "title": "The lessons",
-          "summary": "Lucentio courts Bianca through a construed Latin sentence; Hortensio through a gamut; Bianca sets the terms."
+          "summary": "Lucentio hides a message to Bianca in a Latin lesson. She tells him not to hope too much, and not to give up."
         },
         {
           "ref": "3.2",
           "title": "The wedding",
-          "summary": "Petruchio comes late and badly dressed, marries Katherina, and carries her off before the feast."
+          "summary": "Petruchio is late for his wedding. He marries Katherina, and makes her leave before the dinner."
         }
       ]
     },
@@ -94,32 +94,32 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "Petruchio’s house, and the false Vincentio",
-      "summary": "At Petruchio’s house the food is sent back, the bed is pulled apart and a tailor is abused, all in the name of Katherina’s comfort. Petruchio explains the method to the audience in falconry terms. On the road back to Padua he makes her agree that the sun is the moon; in Padua a passing pedant is recruited to impersonate Lucentio’s father, and the real one arrives.",
+      "summary": "At his house Petruchio throws the supper away, saying that it is burnt, and keeps Katherina awake at night. He tells the audience that he is taming her like a hawk. He sends away a new cap and a gown that she likes, and on the way back to Padua he makes her say that the sun is the moon. In Padua Tranio persuades a stranger to pretend to be Lucentio’s father, so that the marriage to Bianca can be agreed. On the road Petruchio and Katherina meet the real father, who is coming to visit his son.",
       "scenes": [
         {
           "ref": "4.1",
           "title": "The country house",
-          "summary": "Servants are beaten, the meat is thrown out, and Petruchio sets out his plan alone on stage."
+          "summary": "Petruchio shouts at his servants and throws the meat away. When he is alone he explains his plan."
         },
         {
           "ref": "4.2",
           "title": "Substitutions",
-          "summary": "Hortensio gives up on Bianca and resolves to marry a widow; Tranio recruits a pedant to play Vincentio."
+          "summary": "Hortensio sees Bianca with Lucentio, and decides to marry a rich widow. Tranio finds a man to act as Lucentio’s father."
         },
         {
           "ref": "4.3",
           "title": "The cap and the gown",
-          "summary": "Katherina insists on her right to speak; the tailor’s work is destroyed; the journey is cancelled over the time of day."
+          "summary": "Katherina is starving. Petruchio will not let her have the cap and the gown that have been made for her."
         },
         {
           "ref": "4.4",
           "title": "The false father",
-          "summary": "The pedant settles the marriage terms as Vincentio, and Lucentio and Bianca slip away to be married."
+          "summary": "The false father agrees to the marriage. Lucentio arranges to marry Bianca in secret."
         },
         {
           "ref": "4.5",
           "title": "Sun and moon",
-          "summary": "Katherina agrees that the sun is the moon, then greets old Vincentio as a budding virgin."
+          "summary": "Katherina agrees that the sun is the moon. When they meet an old man she greets him as a young girl, because Petruchio tells her to."
         }
       ]
     },
@@ -127,17 +127,17 @@
       "id": "act-5",
       "label": "Act V",
       "title": "The wager",
-      "summary": "The real Vincentio meets his impostor and is nearly arrested; the secret marriage is revealed and forgiven. At the wedding feast the three husbands bet on which wife will come when sent for. Katherina comes, fetches the other two, and delivers forty-four lines on a wife’s duty to a room of men who have just staked money on her behaviour.",
+      "summary": "Lucentio’s real father arrives and finds another man using his name. He is almost sent to prison before Lucentio comes back from his secret wedding and explains. At the feast the men make fun of Petruchio because of his wife, and he bets that she is more obedient than theirs. Bianca, and the widow whom Hortensio has married, will not come when their husbands send for them. Katherina comes at once, and tells the other two in a long speech that a wife should obey her husband.",
       "scenes": [
         {
           "ref": "5.1",
           "title": "Two Vincentios",
-          "summary": "The impersonation collapses; Lucentio confesses the marriage; the fathers are reconciled."
+          "summary": "The real Vincentio meets the false one. Lucentio admits that he has married Bianca, and the two fathers forgive them in the end."
         },
         {
           "ref": "5.2",
           "title": "The feast",
-          "summary": "The wager is laid and won, and Katherina speaks on obedience before the company."
+          "summary": "The three husbands make a bet about their wives. Petruchio wins, and Katherina makes her long speech."
         }
       ]
     }
@@ -147,8 +147,8 @@
       "id": "katherina",
       "name": "Katherina",
       "role": "Baptista’s elder daughter",
-      "summary": "She is called a devil, a fiend and a shrew before she has done anything on stage except resent being auctioned second. Her wit is faster than anyone else’s in Padua and she is never once allowed to use it without being punished for it, which is the strongest argument the play makes on her side.",
-      "clue": "The elder sister nobody will bid for, who ties up the younger one, matches a stranger joke for joke, and ends by telling the other wives to place their hands below their husbands’ feet.",
+      "summary": "Everyone in Padua says that Katherina is bad-tempered, and she does tie up her sister, break a lute on Hortensio’s head and hit Petruchio. She is also hurt that her father prefers Bianca, and she cries when Petruchio does not come to the wedding. At his house she is given nothing to eat. In the end she says whatever he wants her to say. Her last speech tells other wives to obey their husbands, and people disagree about whether she means it.",
+      "clue": "She breaks a lute over her music teacher’s head, and ends by telling other women to obey their husbands.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -186,8 +186,8 @@
       "id": "petruchio",
       "name": "Petruchio",
       "role": "A gentleman of Verona, come to Padua to marry",
-      "summary": "He announces his financial motive in his first scene and never withdraws it, which makes him harder to sentimentalise than productions often allow. His method is entirely theatrical (arriving in absurd clothes, condemning good food as burnt, insisting the sun is the moon), and he explains it to the audience in the language of hawking.",
-      "clue": "He comes to Padua to wive it wealthily, turns up to his own wedding in rags on a broken-down horse, and starves his bride in the name of kindness.",
+      "summary": "Petruchio’s father has died and left him his property, and he says openly that he has come to find a rich wife. What he hears about Katherina’s temper does not put him off. He treats her badly and says that it is all for her own good: the food is burnt and the bed is not good enough. When he is alone he tells the audience exactly what he is doing.",
+      "clue": "He is late for his own wedding, wears old clothes, and tells his hungry wife that the meat is burnt.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -229,8 +229,8 @@
       "id": "bianca",
       "name": "Bianca",
       "role": "Baptista’s younger daughter",
-      "summary": "She is silent and obedient for as long as it is useful, and the moment she has tutors alone in a room she tells them she will learn as she pleases. By the last scene she has married in secret, refuses to come when sent for, and calls her husband a fool for betting on her: the play’s slyest joke at the taming plot’s expense.",
-      "clue": "Everyone’s idea of a good daughter, who arranges her own marriage behind her father’s back and then will not come when her husband calls.",
+      "summary": "Bianca seems quiet and obedient, and all the men admire her for it. Alone with her teachers, she tells them that she will do as she likes. She marries Lucentio without telling her father. In the last scene she will not come when her husband sends for her, and when he complains that this has lost him a hundred crowns she says that he was a fool to bet on her.",
+      "clue": "She seems to be the obedient sister, and marries in secret.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -264,8 +264,8 @@
       "id": "baptista",
       "name": "Baptista Minola",
       "role": "A wealthy gentleman of Padua, father of both sisters",
-      "summary": "He runs his household as a market and says so: Bianca goes to the highest bidder, Katherina to anyone who will take her. He asks his elder daughter for her consent exactly once, receives an answer that is plainly not one, and proceeds anyway.",
-      "clue": "He will not let his younger daughter marry until the elder is off his hands, and promises the younger to whichever suitor can assure her the greater dower.",
+      "summary": "Baptista is a rich man with two daughters and no sons, and he will not let Bianca marry until Katherina does. He tells Petruchio that he must win Katherina’s love first, and then agrees to the marriage although she says that she does not want it. Bianca he promises to the man who can offer her the most money.",
+      "clue": "He prefers one of his daughters, and will not let her marry until he has found a husband for the other.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -297,8 +297,8 @@
       "id": "lucentio",
       "name": "Lucentio",
       "role": "A student from Pisa, in love with Bianca",
-      "summary": "He arrives in Padua announcing that he has come for philosophy and falls in love before the end of his first speech. His solution is to become his own servant and teach Latin, which means the romantic lead spends most of the play pretending to be someone poorer than he is.",
-      "clue": "He comes to Padua to study virtue and philosophy, falls in love before his first scene is over, and swaps clothes with his own servant to get into the house as a schoolmaster.",
+      "summary": "Lucentio has come from Pisa to study in Padua, sees Bianca, and forgets about his studies. While Tranio takes his place he pretends to be a teacher called Cambio, and marries her in secret. In the last scene he bets on her obedience and loses.",
+      "clue": "He comes to Padua to be a student, and becomes a teacher of Latin so that he can see a girl.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -327,8 +327,8 @@
       "id": "tranio",
       "name": "Tranio",
       "role": "Lucentio’s servant, impersonating his master",
-      "summary": "Given his master’s clothes, he negotiates with Baptista, outbids a rich old man, hires an impostor father and keeps three deceptions going at the same time. The play’s most competent social performer is a servant, and it lets him get away with all of it.",
-      "clue": "A servant who puts on his master’s clothes, outbids a rich old man for a bride with three imaginary argosies, and talks a passing schoolmaster from Mantua into playing a father.",
+      "summary": "Tranio is Lucentio’s servant, and for most of the play pretends to be his master. He is good at it, and persuades Baptista that he is very rich. When he is told that he needs his father’s consent he finds a man to act as his father. Later he meets his master’s real father, and claims not to know him.",
+      "clue": "He wears his master’s clothes, and promises Baptista a great deal of property that does not exist.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -356,8 +356,8 @@
       "id": "hortensio",
       "name": "Hortensio",
       "role": "A suitor to Bianca, disguised as the music master Litio",
-      "summary": "He disguises himself, is beaten over the head with his own lute, gives up on Bianca when he sees her flirting with a Latin tutor, and marries a widow out of pique. He then loses the wager in the last scene, which is the play’s verdict on choosing a wife in a temper.",
-      "clue": "Disguised as a music master, he has a lute broken over his head, swears off the girl he courted when he sees her kissing her tutor, and marries a wealthy widow instead.",
+      "summary": "Hortensio is a friend of Petruchio and wants to marry Bianca. He gets into the house disguised as a music teacher called Litio, sees that she prefers Lucentio, and gives her up for a rich widow. Before the wedding he goes to Petruchio’s house to learn how to tame a wife. The lesson does not help him: in the last scene the widow will not come when he sends for her.",
+      "clue": "He gives music lessons in disguise, and has a lute broken over his head by the wrong sister.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -384,8 +384,8 @@
       "id": "gremio",
       "name": "Gremio",
       "role": "An elderly, rich suitor to Bianca",
-      "summary": "He is the pantaloon of Italian comedy, bidding his plate and his hangings and his ships against a young man’s invented inheritance. Beaten in the auction, he is left to report on the wedding, and his account of Petruchio in church is the only description of it the play gives.",
-      "clue": "An old suitor who offers his plate, his tapestry and an argosy lying at Marseilles for a bride, and later reports that the bridegroom knocked the priest down in church.",
+      "summary": "Gremio is a rich old man who also wants to marry Bianca. He tells Baptista about his house, his silver and his farm, and Tranio claims to have more. It is he who describes what happened in the church at Petruchio’s wedding. He is the only one of Bianca’s suitors who has no wife at the end.",
+      "clue": "He is old and rich, and is beaten in an auction for a wife by a servant in disguise.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -411,8 +411,8 @@
       "id": "grumio",
       "name": "Grumio",
       "role": "Petruchio’s servant",
-      "summary": "He is beaten in the first scene for misunderstanding an instruction and spends the rest of the play as the taming’s foot soldier: withholding food, describing the journey, playing along with a master he plainly finds frightening. His account of the ride to the country house is the closest the play comes to showing what the marriage looks like from outside.",
-      "clue": "He is wrung by the ears for not knocking at a gate the way his master meant, and later teases a starving bride with tripe and beef she is never given.",
+      "summary": "Grumio is Petruchio’s servant, and makes jokes at his expense. In his first scene he misunderstands an order and has his ears pulled. He describes how Katherina fell off her horse into the mud on the way home. When she asks him for food he offers her several kinds of meat, one after another, and then does not give her any.",
+      "clue": "He is told to knock at a gate, and thinks that his master wants to be hit.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -434,13 +434,13 @@
       "id": "sly",
       "name": "Christopher Sly",
       "role": "A tinker, and the audience for the Padua play",
-      "summary": "He is talked out of his own identity in under a hundred lines by people who find it funny, which is the experiment the rest of the play repeats on a wife. Shakespeare’s text drops him after the first act and never brings him back, and every production has to decide what to do about that.",
-      "clue": "A tinker who will not pay for the glasses he has broken, claims the family came in with Richard Conqueror, and wakes up being offered sack and a wife.",
+      "summary": "Sly is a tinker, a man who mends pots and pans, and he is poor and usually drunk. When everyone tells him that he is a lord he begins to believe it. At the end of the first scene of the play that is put on for him he says that he wishes it were over. After that he is not mentioned again in the Folio text.",
+      "clue": "He falls asleep outside an alehouse, and wakes up in a lord’s bed.",
       "firstAppearance": "Induction 1",
       "relationships": [
         {
           "to": "katherina",
-          "label": "parallel case",
+          "label": "is talked into a new idea of himself, like",
           "kind": "doubling",
           "stages": [
             "induction"
@@ -453,76 +453,76 @@
     {
       "id": "marriage",
       "name": "Marriage and money",
-      "summary": "Nobody in Padua marries without a negotiation. Baptista will not release Bianca until Katherina is sold, Gremio bids his tapestries against Tranio’s imaginary ships, Petruchio states his price in his first scene, and the last act is a wager laid on wives. The romance is real but it is always conducted over a contract.",
-      "development": "Baptista’s condition in 1.1, the dowry settled in 2.1, the auction for Bianca in the same scene, and twenty thousand crowns added as a second dowry in 5.2."
+      "summary": "The fathers and suitors talk about money before they arrange a marriage. Petruchio asks how much he will get with Katherina, and Tranio and Gremio compete for Bianca by describing what they own. At the end the husbands are still at it, and bet money on their wives.",
+      "development": "Petruchio says in 1.2 that he wants a rich wife. In 2.1 he agrees terms for Katherina, and the suitors bid for Bianca. In 5.2 Baptista gives Petruchio another twenty thousand crowns."
     },
     {
       "id": "taming",
       "name": "Taming",
-      "summary": "The method is deprivation dressed as care: no food, no sleep, no clothes, every refusal delivered as concern for her comfort. Petruchio borrows the vocabulary of hawking to describe it, which is the play at its most disquieting: the language assumes a creature that can be reduced to obedience by hunger and then flown.",
-      "development": "Announced as an intention in 2.1, explained to the audience in 4.1, tested on the road in 4.5 and displayed as a finished result in 5.2."
+      "summary": "Petruchio compares his wife to a wild hawk. A hawk was tamed by being kept awake and hungry until it would do what its owner wanted, and he does the same to Katherina, while saying that he is being kind. The Folio does not say that he hits her. In some of the older stories about shrews the husband beats his wife.",
+      "development": "Petruchio says in 2.1 that he was born to tame her. He explains his method in 4.1, and she gives in to him in 4.5. In 5.2 he shows the others what he has done."
     },
     {
       "id": "disguise",
       "name": "Disguise and substitution",
-      "summary": "A servant becomes his master, a master becomes a tutor, a suitor becomes a music teacher, a passing pedant becomes a father, and a tinker becomes a lord. Identity in this play is a matter of clothes and repetition, the same assumption the taming plot depends on.",
-      "development": "Lucentio and Tranio change places in 1.1; the false Vincentio is recruited in 4.2 and exposed in 5.1; Sly’s transformation in the Induction sets the pattern for all of them."
+      "summary": "Sly is dressed as a lord and a boy is dressed as his wife. In the play that they watch, Tranio is dressed as Lucentio, Lucentio and Hortensio as teachers, and a stranger pretends to be Lucentio’s father. All of them are believed, because they are wearing the right clothes.",
+      "development": "Sly is dressed up in the Induction. Lucentio and Tranio change clothes in 1.1. The false Vincentio is found in 4.2, and meets the real one in 5.1."
     },
     {
       "id": "obedience",
       "name": "The obedience speech",
-      "summary": "Forty-four lines on a wife’s duty to her lord, delivered in front of men who have just bet money on whether she would come when called. Nothing in the text settles the tone, which is why the speech has been played as surrender, as irony, as a private arrangement between two people and as a public humiliation.",
-      "development": "Katherina refuses to be silenced in 4.3, agrees to call the sun the moon in 4.5, and in 5.2 tells the other two wives that ‘our lances are but straws’."
+      "summary": "Katherina’s last speech is the longest in the play. She tells the other wives that a husband is like a king, and that they should obey him because he works to keep them. The text does not say how it should be spoken. Actors have played it as if she means it, as a joke that she shares with Petruchio, and as the speech of someone who has been broken.",
+      "development": "In 4.3 Katherina says that she must be allowed to speak. In 4.5 she agrees with Petruchio about the sun and the moon. She makes her speech in 5.2."
     },
     {
       "id": "language",
       "name": "Naming and contradiction",
-      "summary": "Petruchio’s chief weapon is insisting on his own version of the words: she is Kate, the food is burnt, the cap is a bauble, the sun is the moon. Katherina’s resistance is also verbal, and the marriage is settled by who gets to decide what things are called, more than by force.",
-      "development": "The wit duel of 2.1 is fought on equal terms; by 4.5 one party is naming and the other assenting; the last speech is the naming done in her own voice."
+      "summary": "Petruchio says that things are different from what they are, and waits for Katherina to give way. He calls her Kate, although she tells him not to, and gentle when she is angry. He says that good meat is burnt. In the end he says that the sun is the moon, and she agrees.",
+      "development": "He starts to call her Kate in 2.1. In 4.3 he will not leave until she agrees with him about the time. In 4.5 she calls the sun and the moon whatever he likes."
     },
     {
       "id": "spectatorship",
       "name": "Watching and performance",
-      "summary": "Almost everything in the play is performed for an onstage audience: Sly watches the comedy, Gremio reports the wedding, Hortensio spies on Bianca, and the obedience speech is delivered to a room of spectators who have money on it. The Induction makes watching a subject before the main plot has begun.",
-      "development": "The frame is set up in the Induction and abandoned after 1.1; the wager scene reinstates the same arrangement, with the husbands as the lord and Katherina as Sly."
+      "summary": "The main story is a play that is acted for Christopher Sly, and within it people are often watching one another. Tranio and Hortensio hide and watch Bianca with Lucentio. In the last scene everyone listens to Katherina, and has to decide, as we do, what to make of her.",
+      "development": "Sly is watching in 1.1, and is then forgotten. Hortensio watches Bianca in 4.2. The guests watch Katherina in 5.2."
     }
   ],
   "techniques": [
     {
       "id": "frame-narrative",
       "name": "The frame",
-      "definition": "A story enclosing another story, here left open at one end.",
-      "inThisBook": "Sly is set up as the play’s audience and then simply dropped. The related 1594 quarto A Shrew brings him back at the end, which is why eighteenth-century editors borrowed that ending and why modern directors still have to choose."
+      "definition": "A story inside which another story is performed. Here the outer story is left unfinished.",
+      "inThisBook": "Sly watches the play at first, but Shakespeare does not come back to him. In The Taming of a Shrew, a similar play printed in 1594, he interrupts several times and wakes up outside the alehouse at the end. Some directors have borrowed this ending."
     },
     {
       "id": "disguise",
       "name": "Disguise plot",
-      "definition": "Comedy driven by exchanged and counterfeited identities.",
-      "inThisBook": "Inherited from Gascoigne’s Supposes, itself from Ariosto: a servant in his master’s gown, two suitors disguised as tutors and a stranger hired to play a father, all running together and colliding in 5.1."
+      "definition": "Comedy in which characters exchange identities or pretend to be other people.",
+      "inThisBook": "The plot about Bianca comes from George Gascoigne’s play Supposes, which is a translation of an Italian comedy by Ariosto. In that play too a young man changes places with his servant, and a stranger pretends to be his father."
     },
     {
       "id": "falconry-imagery",
       "name": "Falconry imagery",
-      "definition": "Sustained comparison of a person to a hawk being trained.",
-      "inThisBook": "Petruchio’s soliloquy in 4.1 uses the technical vocabulary exactly, sharp, full-gorged, lure, man my haggard, watch her, so the audience hears the method in the language of a manual."
+      "definition": "Repeated comparison of a person to a hawk that is being trained.",
+      "inThisBook": "In 4.1 Petruchio uses the words of a man who trains hawks. ‘Sharp’ means hungry, a ‘haggard’ is a wild hawk, and to ‘watch’ a hawk is to keep it awake."
     },
     {
       "id": "stichomythia",
       "name": "Stichomythia",
       "definition": "Rapid exchange of single lines between two speakers.",
-      "inThisBook": "The wooing scene in 2.1 runs on it for over eighty lines: joined-stool, ass, jade, buzzard, each answer taking the previous line’s word and turning it round. It is the only sustained conversation in which Katherina is a match for anyone."
+      "inThisBook": "In 2.1 Petruchio and Katherina answer each other line by line. Each of them picks up a word that the other has used and gives it another meaning."
     },
     {
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A character alone on stage, telling the audience what they are doing.",
-      "inThisBook": "Petruchio gets two and Katherina none. His speech at the end of 4.1 gives the audience the whole strategy and then asks whether anybody knows a better way, which makes the spectators accomplices."
+      "inThisBook": "Petruchio speaks to the audience in 2.1, before he meets Katherina, and in 4.1. Both times he tells us what he is going to do. Katherina is never alone on the stage."
     },
     {
       "id": "wordplay",
       "name": "Wordplay",
       "definition": "Puns and quibbles used as attack and defence.",
-      "inThisBook": "Kate, cate and Kates in 2.1; a cap that is a custard-coffin, a bauble and a silken pie in 4.3. Again and again the play shows that whoever controls the joke controls the scene."
+      "inThisBook": "In 2.1 Petruchio plays on ‘Kate’ and ‘cates’, which means things that are good to eat. Grumio’s first scene is a long joke about the word ‘knock’."
     }
   ],
   "quotations": [
@@ -533,14 +533,13 @@
       "reference": "Induction 1.2",
       "stage": "induction",
       "context": "Outside the alehouse, refusing to pay for the glasses he has broken.",
-      "analysis": "He defends his family’s standing by appealing to a history book he has never read and getting the Conqueror’s name wrong. So the play opens with a man insisting on an identity he cannot support, which is the trick the lord is about to play on him from the other direction.",
+      "analysis": "‘Baggage’ means a worthless woman, and ‘rogues’ are criminals or beggars. Christopher Sly is drunk. He means William the Conqueror.",
       "themes": [
         "disguise",
         "spectatorship"
       ],
       "techniques": [
-        "frame-narrative",
-        "wordplay"
+        "frame-narrative"
       ],
       "characters": [
         "sly"
@@ -558,7 +557,7 @@
       "reference": "Induction 2.139",
       "stage": "induction",
       "context": "The last thing Sly says before the Padua play begins.",
-      "analysis": "He has accepted the lordship, the wife who is a page in a dress, and the play about to be performed for him, all within a scene. These are almost his final words in the text: the character who has just learned to let the world slip is himself allowed to slip out of the comedy without explanation.",
+      "analysis": "Sly has been told that he is a lord, and that this is his wife. She is really a boy in a dress. They are going to watch a play.",
       "themes": [
         "spectatorship",
         "disguise"
@@ -582,7 +581,7 @@
       "reference": "1.1.2",
       "stage": "act-1",
       "context": "Arriving in the city to study.",
-      "analysis": "The play he has walked into is about prices, and before the scene is over he has abandoned the university for a disguise and a marriage. Padua’s reputation for learning is set up in the second line of the main plot, and nothing that follows has any use for it.",
+      "analysis": "A ‘nursery’ here is a place where things grow, and ‘arts’ are studies. Padua, in northern Italy, has a famous university.",
       "themes": [
         "marriage",
         "disguise"
@@ -604,7 +603,7 @@
       "reference": "1.1.171",
       "stage": "act-1",
       "context": "Explaining the household’s rules to Lucentio.",
-      "analysis": "Katherina is introduced to the audience as a problem of logistics: a thing the father must be rid of before the real business can start. ‘Curst’ and ‘shrewd’ are stock insults for women, and the man applying them is a servant who has seen her once.",
+      "analysis": "‘Curst’ and ‘shrewd’ both mean bad-tempered. Tranio is Lucentio’s servant. Bianca is not allowed to marry until her sister Katherina has a husband.",
       "themes": [
         "marriage"
       ],
@@ -627,7 +626,7 @@
       "reference": "1.2.71",
       "stage": "act-1",
       "context": "Telling Hortensio what kind of wife he is looking for.",
-      "analysis": "The couplet makes wealth the condition of happiness in so many words, and the repetition of ‘in Padua’ makes the city a marketplace with an address. Nothing later in the play retracts this; the love, if it is there, arrives after the terms have been agreed.",
+      "analysis": "To ‘wive’ is to marry. Petruchio is speaking to his friend Hortensio. He has not met Katherina yet.",
       "themes": [
         "marriage",
         "taming"
@@ -650,7 +649,7 @@
       "reference": "2.1.31",
       "stage": "act-2",
       "context": "To her father, who has just sent Bianca out of the room after Katherina struck her.",
-      "analysis": "The violence of the scene is real and so is the grievance underneath it: she is describing, accurately, a household in which one daughter is the treasure and the other the obstacle. Dancing barefoot at a younger sister’s wedding and leading apes in hell were both proverbial fates of the unmarried, so she is naming the future arranged for her.",
+      "analysis": "To ‘suffer’ here is to allow. An older sister who was not married was supposed to dance barefoot at her sister’s wedding. Women who never married were said to lead apes in hell.",
       "themes": [
         "marriage"
       ],
@@ -673,7 +672,7 @@
       "reference": "2.1.199",
       "stage": "act-2",
       "context": "In the middle of the wit duel, after Petruchio invites her to sit on him.",
-      "analysis": "She takes his innuendo and returns it as an insult in the same number of syllables, which is what the whole scene consists of. His reply, ‘Women are made to bear, and so are you’, shifts bearing weight to bearing children, and the exchange shows the two of them evenly matched at the only game either of them is playing.",
+      "analysis": "An ‘ass’ is a donkey, and also a fool. To ‘bear’ is to carry. Petruchio has just told Katherina to sit on his knee.",
       "themes": [
         "language"
       ],
@@ -698,7 +697,7 @@
       "reference": "2.1.268",
       "stage": "act-2",
       "context": "Ending the wooing scene, before her father returns.",
-      "analysis": "Three clauses, and her consent is not among them: the father has agreed, the money has been agreed, and the rest is announced. ‘Will you, nill you’ (whether you are willing or not) is the plainest sentence in the play about how the marriage is made.",
+      "analysis": "‘Will you, nill you’ means whether you want to or not. A ‘dowry’ is the money that a wife’s family gives to her husband. Petruchio is speaking to Katherina.",
       "themes": [
         "marriage",
         "obedience"
@@ -721,7 +720,7 @@
       "reference": "2.1.275",
       "stage": "act-2",
       "context": "Immediately before Baptista comes back to hear how the wooing went.",
-      "analysis": "The pun runs through wild cat, Kate and cates (delicacies laid on a table): three meanings of a name she has already told him she does not use. Renaming is the first move of the taming, and it is done here in front of her while she is being told what she will become.",
+      "analysis": "‘Conformable’ means obedient. ‘Wild Kate’ sounds like wildcat. Petruchio is speaking to Katherina, who has said that her name is not Kate.",
       "themes": [
         "taming",
         "language"
@@ -746,7 +745,7 @@
       "reference": "3.1.16",
       "stage": "act-3",
       "context": "To her two disguised suitors, who are arguing about who teaches her first.",
-      "analysis": "The obedient daughter, alone with two men and out of her father’s hearing, says that the choice rests with her and sets the timetable herself. A breeching scholar is a schoolboy still young enough to be whipped, and she will not take the place the whole household has given her.",
+      "analysis": "A ‘breeching scholar’ is a schoolboy who can be whipped. Bianca is speaking to Lucentio and Hortensio. They have dressed up as teachers in order to be near her.",
       "themes": [
         "obedience",
         "disguise"
@@ -770,7 +769,7 @@
       "reference": "3.2.106",
       "stage": "act-3",
       "context": "Refusing to change out of the ridiculous outfit he has worn to his wedding.",
-      "analysis": "It is a good argument, and it is made by a man who has spent the morning proving the opposite: the clothes are the entire point of the performance, as the Induction has already demonstrated on a tinker. He will use the same principle in reverse in 4.3, when a cap and a gown become grounds for ruining a tailor.",
+      "analysis": "Petruchio has come to his wedding late and in old, torn clothes. The guests have asked him to change them.",
       "themes": [
         "disguise",
         "spectatorship"
@@ -793,7 +792,7 @@
       "reference": "3.2.208",
       "stage": "act-3",
       "context": "At the wedding, being told she will not be staying for the dinner.",
-      "analysis": "It is the clearest statement of her position in the play, and it is made in public at her own wedding feast. The conditional matters: she is not saying she has resisted successfully, only that resistance is the one thing standing between her and being made ridiculous. Twenty lines later she is carried out of the door.",
+      "analysis": "To ‘resist’ is to fight back. Petruchio wants to leave before the wedding dinner. Katherina wants to stay.",
       "themes": [
         "obedience",
         "taming"
@@ -816,7 +815,7 @@
       "reference": "3.2.217",
       "stage": "act-3",
       "context": "Removing Katherina from her own wedding feast, pretending to defend her from thieves.",
-      "analysis": "The list descends from buildings to livestock to ‘my any thing’, and the legal terms are accurate: a wife’s goods did pass to her husband. The pantomime around the speech makes it theatre more than doctrine: he draws a weapon on an imaginary gang so that he can carry her off as a rescue.",
+      "analysis": "‘Chattels’ are things that a person owns, apart from land and houses. In English law a wife’s money and goods became her husband’s when they married.",
       "themes": [
         "marriage",
         "taming"
@@ -839,7 +838,7 @@
       "reference": "4.1.169",
       "stage": "act-4",
       "context": "Alone on stage at the country house, after the food has been thrown away.",
-      "analysis": "Every word is technical: a sharp hawk is hungry, stooping is the dive to the lure, full-gorged is fed. The audience is handed a working method, and the calm vocabulary is the disturbing thing: this is a man describing standard practice.",
+      "analysis": "‘Sharp’ and ‘passing empty’ mean very hungry. A falcon is a bird used for hunting. To ‘stoop’ is to fly down to its trainer. Petruchio means Katherina. He is not letting her eat.",
       "themes": [
         "taming"
       ],
@@ -864,7 +863,7 @@
       "reference": "4.1.187",
       "stage": "act-4",
       "context": "The end of the same soliloquy.",
-      "analysis": "The phrase now used to mean overwhelming someone with affection is invented here to describe starvation and enforced sleeplessness carried out in the name of care. The closing invitation to the audience is the sharpest thing in the play: he asks a theatre full of husbands whether anyone has a better method, and waits.",
+      "analysis": "To ‘curb’ is to control, and ‘humour’ here means temper. Petruchio is speaking to the audience. He is keeping Katherina hungry and awake, and saying that it is for her own good.",
       "themes": [
         "taming",
         "spectatorship"
@@ -888,7 +887,7 @@
       "reference": "4.3.76",
       "stage": "act-4",
       "context": "When the cap she has asked for is taken away from her.",
-      "analysis": "She claims the right to speak, never mind the cap, and her argument is about who has authority over her tongue. Her next lines say that if her heart conceals its anger it will break. That is a physiological claim, and the strongest case in the play for reading the last speech as something other than a change of mind.",
+      "analysis": "‘Leave’ means permission. Petruchio has sent away a cap that Katherina likes, and she is telling him that she will say what she thinks.",
       "themes": [
         "obedience",
         "language"
@@ -911,15 +910,13 @@
       "reference": "4.5.19",
       "stage": "act-4",
       "context": "On the road to Padua, after agreeing that the sun is the moon and being contradicted again.",
-      "analysis": "She gives him the answer he wants and then explains the rule she has worked out: truth is whatever he last said. The third line describes his behaviour and says nothing of obedience, and productions that play the scene as a shared joke and productions that play it as defeat are both working from the same words.",
+      "analysis": "Petruchio has made Katherina say that the sun is the moon. He has then said that it is the sun. They are on their way to her father’s house.",
       "themes": [
         "language",
         "taming",
         "obedience"
       ],
-      "techniques": [
-        "stichomythia"
-      ],
+      "techniques": [],
       "characters": [
         "katherina",
         "petruchio"
@@ -937,7 +934,7 @@
       "reference": "5.2.114",
       "stage": "act-5",
       "context": "When Katherina goes to fetch the other two wives.",
-      "analysis": "Peace, love and quiet life are listed in the same breath as awful rule and right supremacy, as though they were the same thing. ‘Awful’ here means awe-inspiring, which makes the sentence a definition of the household he thinks he has built.",
+      "analysis": "To ‘bode’ is to be a sign of, and ‘awful’ here means respected. Petruchio has made a bet that his wife is the most obedient. She has come when he sent for her, and has gone to fetch the others.",
       "themes": [
         "obedience",
         "marriage"
@@ -959,7 +956,7 @@
       "reference": "5.2.118",
       "stage": "act-5",
       "context": "After Katherina comes when sent for.",
-      "analysis": "A father watches his daughter obey and responds by paying out: the transformation is priced at twenty thousand crowns and described as producing a different daughter altogether. It is the last word of the marriage market that opened the play, and it makes the obedience speech that follows a piece of after-sales demonstration.",
+      "analysis": "‘Wager’ means bet. Baptista is Katherina’s father. He gave Petruchio twenty thousand crowns when they married, and is giving him the same again.",
       "themes": [
         "marriage",
         "obedience",
@@ -984,7 +981,7 @@
       "reference": "5.2.152",
       "stage": "act-5",
       "context": "Instructing Bianca and the Widow on a wife’s duty.",
-      "analysis": "The argument is contractual: he labours by sea and land, she keeps warm at home, and obedience is the payment due. It also describes a marriage that is not hers: Petruchio has been at no sea, and the man who won his wife by starving her is standing in the room while she says it.",
+      "analysis": "‘Sovereign’ means ruler, and ‘maintenance’ means food, clothes and a home. Katherina is speaking to the other two wives, who did not come when they were sent for.",
       "themes": [
         "obedience",
         "marriage"
@@ -1008,7 +1005,7 @@
       "reference": "5.2.176",
       "stage": "act-5",
       "context": "Near the end of the obedience speech.",
-      "analysis": "The past tense is doing something the rest of the speech does not: she tells the other women that she was their equal in mind and their superior in reason, and then says the weapons were never real. ‘Bandy word for word’ is an exact description of what she did to Petruchio in 2.1, so the speech remembers the wit duel even as it disowns it.",
+      "analysis": "‘Haply’ means perhaps, and to ‘bandy’ is to hit to and fro. Katherina is still speaking to Bianca and the Widow.",
       "themes": [
         "obedience",
         "language"
@@ -1031,7 +1028,7 @@
       "reference": "5.2.182",
       "stage": "act-5",
       "context": "The last lines of the speech, and almost her last in the play.",
-      "analysis": "Everything hangs on ‘if he please’ and on what the actor does with a hand that is offered and may never reach the floor. The gesture is conditional, and Petruchio’s answer is ‘kiss me, Kate’ and a summons to bed, after which Katherina says nothing at all for the last eleven lines of the play.",
+      "analysis": "To ‘vail’ is to lower, ‘stomachs’ here means pride, and ‘no boot’ means no use. These are Katherina’s last lines in the play. Some actresses have spoken them seriously and others as a joke.",
       "themes": [
         "obedience",
         "spectatorship"
@@ -1052,79 +1049,79 @@
     {
       "year": 1566,
       "label": "Gascoigne’s Supposes performed at Gray’s Inn",
-      "detail": "An English version of Ariosto’s I Suppositi, and the source of the Bianca plot’s disguises and substituted fathers.",
+      "detail": "An English version of a comedy by Ariosto. The story of Bianca and her suitors is based on it.",
       "kind": "context"
     },
     {
       "year": 1573,
       "label": "Supposes printed",
-      "detail": "Because it was in print, the borrowing can be traced.",
+      "detail": "Shakespeare could have read it in this edition.",
       "kind": "context"
     },
     {
       "year": 1591,
       "label": "The Taming of the Shrew probably written",
-      "detail": "Usually placed around 1590–92 among the earliest comedies; nothing fixes the year.",
+      "detail": "The date is not certain. It is one of his earliest comedies.",
       "kind": "work"
     },
     {
       "year": 1594,
       "label": "The Taming of a Shrew, a closely related play, printed",
-      "detail": "A closely related play with different names and wording, reprinted in 1596 and 1607. Source, memorial report, adaptation or early draft: the question is still open.",
+      "detail": "The story is almost the same, but nearly all the words and most of the names are different. Scholars do not agree about how the two plays are connected.",
       "kind": "context"
     },
     {
       "year": 1610,
       "label": "Fletcher’s The Woman’s Prize, or The Tamer Tamed",
-      "detail": "Usually dated around 1609–11. Petruchio remarries after Katherina’s death and is resisted by a second wife, which shows the play was being answered within its own generation.",
+      "detail": "A sequel. Katherina has died, and Petruchio’s second wife tames him.",
       "kind": "reception"
     },
     {
       "year": 1623,
       "label": "First Folio",
-      "detail": "The first secure printed text of Shakespeare’s Shrew, with the Induction and no return to Sly.",
+      "detail": "The earliest text of Shakespeare’s play. Sly does not appear at the end.",
       "kind": "work"
     },
     {
       "year": 1631,
       "label": "A quarto printed from the Folio text",
-      "detail": "Not an independent witness; it confirms that the Folio was the version in circulation.",
+      "detail": "A single edition of the play, based on the Folio.",
       "kind": "reception"
     },
     {
       "year": 1667,
       "label": "John Lacy’s Sauny the Scot",
-      "detail": "A Restoration adaptation in prose that expanded Grumio into a Scottish servant and made Petruchio harsher.",
+      "detail": "A version in prose. Lacy played Sauny, a Scottish servant who takes the place of Grumio.",
       "kind": "reception"
     },
     {
       "year": 1754,
       "label": "Garrick’s Catharine and Petruchio",
-      "detail": "Three acts, no Sly and almost no Bianca, and it was the version most audiences saw for well over a century.",
+      "detail": "A short version in three acts, without Sly. It was acted much more often than Shakespeare’s play for about ninety years.",
       "kind": "reception"
     },
     {
       "year": 1929,
       "label": "Sam Taylor’s film with Mary Pickford and Douglas Fairbanks",
-      "detail": "Widely cited as the first sound Shakespeare film; Pickford’s wink during the last speech became part of the play’s argument with itself.",
+      "detail": "Often said to be the first sound film of a play by Shakespeare. Pickford winks during the last speech.",
       "kind": "reception"
     },
     {
       "year": 1948,
       "label": "Kiss Me, Kate opens on Broadway",
-      "detail": "Cole Porter’s musical puts the play inside a backstage quarrel, a twentieth-century replacement for the abandoned Sly frame.",
+      "detail": "A musical by Cole Porter about a divorced couple who are acting in the play.",
       "kind": "reception"
     },
     {
       "year": 1978,
       "label": "Michael Bogdanov’s RSC production",
-      "detail": "Sly disrupted the auditorium before the Padua story began, so the taming plot came across as a problem and not a farce.",
+      "detail": "Jonathan Pryce played both Sly and Petruchio. At the beginning he staggered through the theatre as if he were a drunk member of the audience.",
       "kind": "reception"
     },
     {
       "year": 2019,
       "label": "Justin Audibert’s gender-reversed RSC production",
-      "detail": "Set in a matriarchal Elizabethan England, with Petruchia and Katherine, so that the hierarchy itself became visible as a construction.",
+      "detail": "The men’s parts were played as women, and the women’s parts as men. Petruchia tames a husband.",
       "kind": "reception"
     }
   ],
@@ -1133,45 +1130,45 @@
       "name": "Padua",
       "lat": 45.4064,
       "lon": 11.8768,
-      "note": "Baptista’s city, described as a nursery of arts and run as a marriage market."
+      "note": "A city in northern Italy with a famous university. Most of the play is set here."
     },
     {
       "name": "Verona",
       "lat": 45.4384,
       "lon": 10.9916,
-      "note": "Petruchio’s home, which he has left to wive it wealthily in Padua."
+      "note": "Petruchio comes from here. His country house is some way from Padua."
     },
     {
       "name": "Pisa",
       "lat": 43.716,
       "lon": 10.3966,
-      "note": "Lucentio’s city, and Vincentio’s: the identity a passing pedant is hired to counterfeit."
+      "note": "Lucentio and his father come from here."
     },
     {
       "name": "Venice",
       "lat": 45.4408,
       "lon": 12.3155,
-      "note": "Where Petruchio goes for rings and fine array between the betrothal and the wedding."
+      "note": "Petruchio says that he is going here to buy clothes for the wedding."
     },
     {
       "name": "Mantua",
       "lat": 45.1564,
       "lon": 10.7914,
-      "note": "The pedant’s home, and the city he is told it is dangerous to have come from."
+      "note": "Tranio tells the pedant that people from Mantua are being put to death in Padua. This is a lie, to make him pretend to be someone else."
     },
     {
       "name": "Barton-on-the-Heath",
       "lat": 51.9723,
       "lon": -1.6367,
-      "note": "Sly’s Burtonheath: a Warwickshire village a few miles from Stratford, where Shakespeare had relatives by marriage."
+      "note": "Sly says that he comes from ‘Burton-heath’. This is probably Barton-on-the-Heath, a village near Stratford where Shakespeare’s aunt lived."
     }
   ],
   "criticalViews": [
     {
       "critic": "George Bernard Shaw",
-      "work": "The Pall Mall Gazette",
-      "year": "1888",
-      "summary": "After Augustin Daly’s company played the comedy in London, Shaw wrote that its last scene, with Katherine’s speech of submission, was disgusting to modern feeling, and urged men not to sit through it in the company of a woman."
+      "work": "The Saturday Review",
+      "year": "1897",
+      "summary": "In a review of 1897 Shaw said that no man with any decency of feeling could sit through the last scene in the company of a woman without being ashamed of it. He had written about the play before, in a letter to the Pall Mall Gazette in 1888 which he signed with a woman’s name. There he called it ‘one vile insult to womanhood and manhood from the first word to the last’."
     }
   ]
 }

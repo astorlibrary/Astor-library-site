@@ -19,9 +19,11 @@ test('a quotation is placed in the scene its reference falls in', () => {
 });
 
 test('a quotation is shortened at a natural break and keeps its speech marks balanced', () => {
-  assert.equal(quoteOpening('Fair is foul, and foul is fair: / Hover through the fog and filthy air.'), '“Fair is foul, and foul is fair”');
-  assert.equal(quoteOpening('the moment I choose, I can be rid of Mr. Hyde.'), '“the moment I choose, I can be rid of Mr. Hyde.”');
-  assert.equal(quoteOpening('“Are there no prisons?” asked Scrooge.'), '“Are there no prisons?” asked Scrooge.');
+  assert.equal(quoteOpening('Fair is foul, and foul is fair: / Hover through the fog and filthy air.'), '‘Fair is foul, and foul is fair’');
+  assert.equal(quoteOpening('the moment I choose, I can be rid of Mr. Hyde.'), '‘the moment I choose, I can be rid of Mr. Hyde.’');
+  assert.equal(quoteOpening('“Are there no prisons?” asked Scrooge.'), '‘“Are there no prisons?” asked Scrooge.’');
+  assert.equal(quoteOpening('A strange beginning: ‘borrow’d majesty’!'), '‘A strange beginning: “borrow’d majesty”!’');
+  assert.equal(quoteOpening('Methought I heard a voice cry ‘Sleep no more! Macbeth does murder sleep’.'), '‘Methought I heard a voice cry “Sleep no more!”’');
   for (const book of loadBooks()) {
     for (const quotation of book.quotations) {
       const short = quoteOpening(quotation.text);

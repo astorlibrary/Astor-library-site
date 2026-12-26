@@ -15,7 +15,9 @@ function escapeHtml(value) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/'/g, '&#39;')
+    // The records may mark titles with <em>; everything else is escaped.
+    .replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 }
 
 function paragraph(value) {
@@ -71,26 +73,26 @@ function bookPage(book) {
 
   return `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Performance | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck))}"><link rel="stylesheet" href="/assets/styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Performance | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck.replace(/<\/?em>/g, '')))}"><link rel="stylesheet" href="/assets/styles.css"></head>
 <body>${header()}
 <main id="main-content" class="page-wrap astor-book-record">
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="/shakespeare/">Shakespeare</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>
   <section class="page-intro astor-book-hero"><div><p class="kicker">${escapeHtml(book.author)}</p><h1>${escapeHtml(book.title)}</h1><p class="deck">${escapeHtml(book.deck)}</p></div><aside class="source-note astor-book-cover"><img src="${book.image}" alt="Astor Library ${escapeHtml(book.title)} cover"><div><p><strong>Astor Library edition</strong><br>Complete play with summaries, line numbers, notes, context and material for further study.</p><div class="button-row"><a class="button primary" href="${escapeHtml(book.url)}">Buy / view the Astor edition</a>${studyButton}</div></div></aside></section>
   <nav class="page-contents" aria-label="On this page"><strong>On this page</strong><div><a href="#edition">Edition contents</a><a href="#movement">Plot and structure</a><a href="#reading">Critical reading</a><a href="#context">Text and performance</a><a href="#characters">Characters</a><a href="#questions">Study questions</a><a href="#sources">Sources</a></div></nav>
   <section class="quick-facts" aria-label="${escapeHtml(book.title)} facts">${facts}</section>
-  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this Astor edition contains.</h2><p>The edition contains ${book.contains || 'the complete play'}, scene summaries, line numbers, explanatory notes, contextual information and study material.</p></section>
+  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this edition contains</h2><p>The edition contains ${book.contains || 'the complete play'}, scene summaries, line numbers, explanatory notes, contextual information and study material.</p></section>
   <section class="timeline"><article class="edition-card new-edition"><img src="${book.image}" alt="Astor Library ${escapeHtml(book.title)} cover"><div><p class="year">${escapeHtml(book.genre)}</p><h2><em>${escapeHtml(book.title)}</em>, ${escapeHtml(book.author)}</h2>${book.edition.map(paragraph).join('')}<div class="button-row"><a class="button primary" href="${escapeHtml(book.url)}">Buy / view the Astor edition</a>${studyButton}</div></div></article></section>
-  <section class="section-title" id="movement"><p class="kicker">Plot and structure</p><h2>Five stages in the action.</h2></section>
+  <section class="section-title" id="movement"><p class="kicker">Plot and structure</p><h2>The plot</h2></section>
   <section class="astor-movement-grid">${movements}</section>
-  <section class="section-title" id="reading"><p class="kicker">Critical reading</p><h2>Three analyses of language and form.</h2></section>
+  <section class="section-title" id="reading"><p class="kicker">Critical reading</p><h2>Language and form</h2></section>
   <section class="astor-reading-grid">${readings}</section>
-  <section class="section-title" id="context"><p class="kicker">Text, sources and performance</p><h2>Publication and performance context.</h2><p>When the play was written and printed, what Shakespeare drew on, and how it has been staged.</p></section>
+  <section class="section-title" id="context"><p class="kicker">Text, sources and performance</p><h2>Date, sources and stage history</h2><p>When the play was written and printed, what Shakespeare drew on, and how it has been staged.</p></section>
   <section class="astor-context-grid">${contexts}</section>
-  <section class="section-title" id="characters"><p class="kicker">Characters</p><h2>Principal characters and dramatic functions.</h2></section>
+  <section class="section-title" id="characters"><p class="kicker">Characters</p><h2>The main characters</h2></section>
   <section class="astor-character-grid">${characters}</section>
-  <section class="section-title" id="questions"><p class="kicker">Study questions</p><h2>Questions for analysis and discussion.</h2></section>
+  <section class="section-title" id="questions"><p class="kicker">Study questions</p><h2>Questions for discussion</h2></section>
   <section class="astor-question-grid">${questions}</section>
-  <section class="section-title" id="sources"><p class="kicker">Sources</p><h2>Texts, archives and research collections.</h2><p>Early texts, performance records and further reading.</p></section>
+  <section class="section-title" id="sources"><p class="kicker">Sources</p><h2>Texts and further reading</h2><p>Early texts, performance records and further reading.</p></section>
   <nav class="source-list" aria-label="${escapeHtml(book.title)} sources">${sources}</nav>
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="/shakespeare/">All Shakespeare editions</a><a href="/study/">Study editions</a><a href="/explore/">Search the library <span aria-hidden="true">&rarr;</span></a></nav>
 </main>

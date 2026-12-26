@@ -12,9 +12,9 @@
   "setting": "Cumberland, London and a decaying estate in Hampshire, between 1849 and 1851",
   "readingTime": 780,
   "difficulty": 3,
-  "lengthNote": "Three Epochs, assembled out of eleven separate narratives by nine hands",
+  "lengthNote": "Three Epochs, divided among eleven narrators if we count a gravestone as one of them",
   "openingLine": "This is the story of what a woman’s patience can endure, and what a Man’s resolution can achieve.",
-  "summary": "A drawing master meets a frightened woman on the Finchley Road after midnight and learns afterwards that she has escaped from an asylum. Her resemblance to the heiress he is about to teach turns out to be the whole machinery of a conspiracy: two women can be exchanged if the documents say so, and a marriage settlement supplies the motive. Collins tells it as a file of statements by different hands, so that the reader assembles the case as a jury would, out of testimony that nobody has cross-examined.",
+  "summary": "Walter Hartright, a drawing master, meets a frightened woman dressed in white on the road to London in the middle of the night, and learns afterwards that she has escaped from an asylum. His new pupil in Cumberland, the heiress Laura Fairlie, is extraordinarily like her. Laura marries Sir Percival Glyde, who needs her money, and he and his friend Count Fosco take advantage of the likeness. When the woman in white dies she is buried as Laura, and Laura is shut up in the asylum in her place. The story is told by a number of witnesses in turn, as if in a court of law.",
   "referenceStyle": "epoch, narrative and chapter",
   "sourceText": {
     "label": "Standard Ebooks text of The Woman in White",
@@ -26,49 +26,49 @@
       "id": "epoch-1-hartright",
       "label": "The First Epoch: Hartright",
       "title": "The road, Limmeridge and the likeness",
-      "summary": "Walter Hartright takes a post teaching drawing in Cumberland, having met a woman dressed entirely in white on a lonely road near Hampstead at night and helped her into a cab. At Limmeridge he finds his pupil’s face is the same face, falls in love with an engaged woman, and is eased out of the household."
+      "summary": "Walter Hartright takes a post teaching drawing in Cumberland, having met a woman dressed entirely in white on a lonely road near Hampstead at night and helped her into a cab. At Limmeridge he discovers that his pupil Laura Fairlie is very like her. He falls in love with Laura, is told by her half-sister Marian that she is engaged to be married, and gives up his post."
     },
     {
       "id": "epoch-1-gilmore",
       "label": "The First Epoch: Gilmore",
       "title": "The settlement",
-      "summary": "The family solicitor takes over the narrative and the story becomes a document. Sir Percival’s lawyer refuses to protect Laura’s twenty thousand pounds, Mr Fairlie will not exert himself to object, and Gilmore signs a settlement he says no daughter of his would have been married under."
+      "summary": "The family solicitor takes up the story. Sir Percival’s lawyer refuses to protect Laura’s twenty thousand pounds, Mr Fairlie will not exert himself to object, and Gilmore signs a settlement he says no daughter of his would have been married under."
     },
     {
       "id": "epoch-1-halcombe",
       "label": "The First Epoch: Marian’s diary",
       "title": "The marriage agreed",
-      "summary": "Marian’s diary begins, and with it the novel’s most immediate voice: dated, unrevised and written by somebody who does not know what happens next. Laura tells Sir Percival the truth about her feelings and he marries her anyway."
+      "summary": "Marian’s diary begins, and records what she thinks from day to day. Laura tells Sir Percival the truth about her feelings and he marries her anyway."
     },
     {
       "id": "epoch-2-halcombe",
       "label": "The Second Epoch: Blackwater Park",
       "title": "Fosco, surveillance and a diary interrupted",
-      "summary": "The couple return with Count and Countess Fosco, and Blackwater Park becomes a place where letters are read and servants are managed. Marian climbs onto the verandah roof in the rain to hear the two men plan, and writes down what she has heard until the fever takes the pen out of her hand."
+      "summary": "The couple return with Count and Countess Fosco, and at Blackwater Park letters are opened and Laura is pressed to sign a paper that she is not allowed to read. Marian climbs onto the verandah roof in the rain to hear the two men plan, and writes down what she has heard before she falls ill."
     },
     {
       "id": "epoch-2-others",
       "label": "The Second Epoch: other hands",
       "title": "The substitution",
-      "summary": "Mr Fairlie, the housekeeper Eliza Michelson, a cook, a doctor and a headstone carry the story through the exchange. Anne Catherick dies in London under Laura’s name; Laura is taken to the asylum under Anne’s, and every step is attested by somebody who saw only a fragment."
+      "summary": "Mr Fairlie, the housekeeper Eliza Michelson, a cook, a doctor, a woman who lays out the dead and a gravestone take up the story in turn. Anne Catherick dies in London under Laura’s name; Laura is taken to the asylum under Anne’s, and none of the witnesses understands what he or she has seen."
     },
     {
       "id": "epoch-3-hartright",
       "label": "The Third Epoch: Hartright returns",
       "title": "Walter’s return, and Laura’s grave",
-      "summary": "Walter comes back from Central America to find a stone with Laura’s name on it and a woman nobody will identify. The investigation becomes a search for dates: what is needed is proof that the journey to London happened after the death on the certificate, more than a confession."
+      "summary": "Walter comes back from Central America to find a stone with Laura’s name on it and Laura herself standing beside it with Marian, who has got her out of the asylum. The investigation becomes a search for dates: if he can prove that she travelled to London after the date on the death certificate, he can prove that somebody else was buried."
     },
     {
       "id": "epoch-3-catherick-fosco",
       "label": "The Third Epoch: Mrs Catherick and Fosco",
       "title": "Mrs Catherick’s letter and Fosco’s confession",
-      "summary": "Mrs Catherick’s letter explains the vestry, the forged register and the secret Sir Percival died trying to burn. Fosco, writing under threat of exposure to the Brotherhood, gives the conspiracy as a piece of intellectual autobiography and awards himself the credit for it."
+      "summary": "Mrs Catherick’s letter explains the vestry, the forged register and the secret Sir Percival died trying to burn. Fosco has betrayed a secret society, and Walter threatens to expose him to it. He writes an account of the conspiracy in return for his escape, and is very proud of it."
     },
     {
       "id": "epoch-3-conclusion",
       "label": "The Third Epoch: the conclusion",
       "title": "Laura’s name restored",
-      "summary": "Fosco is killed in Paris by the Brotherhood he betrayed, the false inscription is cut away from the stone, and Laura’s name is publicly restored in front of the tenants at Limmeridge. Walter closes the file he has spent the novel assembling and hands the last word to Marian."
+      "summary": "Laura is acknowledged by the tenants of Limmeridge, and the false inscription is removed from the stone. Fosco is killed in Paris by the Brotherhood he betrayed. When Mr Fairlie dies the estate passes to Walter and Laura’s son."
     }
   ],
   "characters": [
@@ -76,8 +76,8 @@
       "id": "walter-hartright",
       "name": "Walter Hartright",
       "role": "A teacher of drawing, later the editor of the whole narrative",
-      "summary": "He is the novel’s hero and also its archivist, which are two different kinds of power. He collects, orders and introduces every other statement in the book, so the reader’s impression of Marian, Fosco and Laura has already passed through his hands before it arrives.",
-      "clue": "He is walking back to London at midnight when a hand touches his shoulder, and he spends the rest of the book assembling the paperwork that follows.",
+      "summary": "A drawing master of twenty-eight, honest and rather sensitive, who loves Laura and gives her up. He comes back from Central America a harder and more determined man. He finds out what has been done to her, compels Fosco to confess, and marries her. He has also collected and arranged the statements of all the other witnesses, and we have to remember that everything has passed through his hands.",
+      "clue": "He is walking back to London at midnight when a hand touches his shoulder, and he afterwards collects the statements of everybody concerned.",
       "firstAppearance": "The First Epoch, Chapter I",
       "relationships": [
         {
@@ -121,8 +121,8 @@
       "id": "marian-halcombe",
       "name": "Marian Halcombe",
       "role": "Laura’s half-sister",
-      "summary": "She is introduced through a description that admires her figure and recoils from her face, and then proceeds to do everything the plot requires: investigate, climb, travel, negotiate and remember. The novel gives her no money, no legal standing and the best prose in the book.",
-      "clue": "She takes off her shoes, crawls out over a verandah roof in a downpour and writes down what she hears until the fever takes the pen away.",
+      "summary": "Laura’s half-sister, and the most capable person in the book. Walter admires her figure and is shocked to find her face ugly, and before the evening is over he has come to like and trust her. She has no money and cannot protect Laura from her husband, but she spies on him, writes everything down, and later rescues her sister from the asylum. Fosco admires her more than any other woman he has met.",
+      "clue": "She takes off her silk gown, goes out on the roof of a verandah at night to listen to two men talking below, and is caught in the rain.",
       "firstAppearance": "The First Epoch, Chapter VI",
       "relationships": [
         {
@@ -150,8 +150,8 @@
       "id": "laura-fairlie",
       "name": "Laura Fairlie",
       "role": "Heiress of Limmeridge, later Lady Glyde",
-      "summary": "She is the object the conspiracy moves around, and Collins gives her almost no narrative of her own: her testimony is the one thing the plot establishes is legally worthless. What is stolen from her is the acknowledged fact of being herself, which matters more than the money.",
-      "clue": "Her name is on a gravestone in Cumberland while she is alive in London, and for a whole epoch nobody in authority will say otherwise.",
+      "summary": "A gentle, truthful girl of twenty, who marries Sir Percival because her father wished it, though she has told him that she loves somebody else. She refuses to sign a paper that he will not let her read. After the asylum her memory is damaged and she is as helpless as a child, and Walter and Marian have to act for her. She is the only important person in the story who is not asked to write a narrative.",
+      "clue": "Her name is on a gravestone in Cumberland while she is alive in London, and her own uncle will not believe that she is anyone but an impostor.",
       "firstAppearance": "The First Epoch, Chapter VIII",
       "relationships": [
         {
@@ -185,8 +185,8 @@
       "id": "anne-catherick",
       "name": "Anne Catherick",
       "role": "The woman in white",
-      "summary": "She is dressed in white because a kind woman once praised her in it, shut up in an asylum because she knew a secret she did not understand, and killed by the conspiracy because her heart gives out at the right moment for it. She gives the novel its title and almost nothing else of her own.",
-      "clue": "She asks a stranger on the road whether he knows many men of the rank of Baronet, and will not say which one she means.",
+      "summary": "Mrs Fairlie was kind to her when she was a child, and told her that she looked best in white, and she has worn it ever since. She is weak in mind and very timid. She let Sir Percival think that she knew his secret, and he had her shut up in an asylum. She tries to warn Laura against him. She has a disease of the heart, and dies of it in Fosco’s house in London.",
+      "clue": "She asks a stranger on the road whether he knows ‘many men of the rank of Baronet’, and will not say which one she means.",
       "firstAppearance": "The First Epoch, Chapter IV",
       "relationships": [
         {
@@ -210,13 +210,13 @@
       "id": "sir-percival-glyde",
       "name": "Sir Percival Glyde",
       "role": "Baronet, of Blackwater Park",
-      "summary": "Charming for exactly as long as the settlement takes to sign, and after that a man locking doors. His secret is smaller and more frightening than the plot implies: he has no title at all, only a page added to a parish register, which makes him a forgery more than a villain.",
+      "summary": "He is charming until he is married, and afterwards he is bad-tempered, violent and desperate for money. His parents were never married, so that he has no right to his title or his estate. He has hidden this by adding a false entry to an old marriage register, and he lives in terror of being found out.",
       "clue": "He dies in the vestry of a country church, trying to burn the book that proves he was never entitled to his own name.",
       "firstAppearance": "The First Epoch, Vincent Gilmore’s narrative",
       "relationships": [
         {
           "to": "laura-fairlie",
-          "label": "married to for her money",
+          "label": "marries, for money,",
           "kind": "marriage"
         },
         {
@@ -239,8 +239,8 @@
       "id": "count-fosco",
       "name": "Count Fosco",
       "role": "An Italian exile, Sir Percival’s friend",
-      "summary": "Enormous, silent-footed, fond of white mice and pastry, and the only character in the novel who thinks in terms of systems. He is also the one who writes his own confession and cannot resist making it a lecture; his vanity is what eventually kills him.",
-      "clue": "He keeps canaries and white mice, flatters his enemy in her own diary, and is found in the Paris Morgue with a mark cut into his left arm.",
+      "summary": "An enormously fat Italian of about sixty, who moves silently, eats pastry, and lets white mice run about inside his waistcoat. He controls Sir Percival’s temper and does his thinking for him. He is polite to everybody, and Marian is afraid of him and cannot help being interested in him. The plan of exchanging the two women is his, and he is vain enough to write an account of it.",
+      "clue": "He keeps canaries and white mice, flatters his enemy in her own diary, and is found dead in Paris with the letter T cut on his left arm.",
       "firstAppearance": "The Second Epoch, Marian’s narrative",
       "relationships": [
         {
@@ -267,8 +267,8 @@
       "id": "frederick-fairlie",
       "name": "Frederick Fairlie",
       "role": "Laura’s uncle, master of Limmeridge House",
-      "summary": "A collector of etchings and coins who has made his own nerves into a full-time occupation, and whose refusal to be troubled is what allows every stage of the conspiracy to proceed. Collins hands him a narrative of his own so that he can convict himself in his own voice.",
-      "clue": "He asks visitors to speak more quietly and to put the tray of coins back themselves, and calls himself a bundle of nerves dressed up to look like a man.",
+      "summary": "He is a bachelor who collects coins and etchings, and he talks a great deal about his nerves. He cannot bear to be asked to do anything. He will not read the marriage settlement, will not take his nieces in when they need him, and will not look carefully enough at Laura to see who she is. He writes his narrative because he has been made to, and complains of it all the time.",
+      "clue": "He asks visitors to speak more quietly and to put the tray of coins back themselves, and calls himself ‘a bundle of nerves dressed up to look like a man’.",
       "firstAppearance": "The First Epoch, Chapter VII",
       "relationships": [
         {
@@ -290,8 +290,8 @@
       "id": "mrs-catherick",
       "name": "Mrs Catherick",
       "role": "Anne’s mother, of Welmingham",
-      "summary": "She sold her silence for respectability and has spent twenty years collecting it in instalments: a house, a clock, and the clergyman’s bow every Sunday. Her narrative is the coldest thing in the book, because she is not ashamed of any of it.",
-      "clue": "She sits at her window each Sunday to be bowed to by the clergyman, and counts that bow as the price of what she did in a vestry.",
+      "summary": "She helped Sir Percival to get at the marriage register in return for a gold watch, and the scandal ruined her. For more than twenty years he has paid her to stay in the same town and hold her tongue. She has become respectable again, and is very proud of it. She did not care for her daughter, and does not pretend that she did.",
+      "clue": "She sits at her window waiting for the clergyman to go by, and it is a triumph to her when he takes off his hat.",
       "firstAppearance": "The Second Epoch, Marian’s narrative",
       "relationships": [
         {
@@ -310,8 +310,8 @@
       "id": "vincent-gilmore",
       "name": "Vincent Gilmore",
       "role": "The Fairlie family solicitor",
-      "summary": "He writes the second narrative and supplies the novel’s legal spine: the marriage settlement, the twenty thousand pounds, and the clause that makes Laura worth more dead than alive. He sees exactly what is coming and signs anyway, because his client will not be bothered.",
-      "clue": "He records, twice and in the same words, that no daughter of his would have been married under the settlement he was compelled to draw up.",
+      "summary": "An old lawyer, sensible and kind, and a little set in his ways. He does not altogether trust Sir Percival, and he sees that under the settlement Laura’s husband will be twenty thousand pounds richer if she dies. He tells her guardian so, and is not listened to, and he then does as he has been instructed.",
+      "clue": "He tells Mr Fairlie to his face, and repeats it at the end of his narrative, that no daughter of his should be married under such a settlement.",
       "firstAppearance": "The First Epoch, Gilmore’s narrative",
       "relationships": [
         {
@@ -334,38 +334,38 @@
     {
       "id": "identity",
       "name": "Identity and documents",
-      "summary": "A person in this novel is whatever the paperwork says. A gravestone, a doctor’s certificate and a parish register are enough to kill a living woman and to make a commoner a baronet, and no amount of embodied self-knowledge will overturn any of them.",
-      "development": "Anne’s white dress and Laura’s face set up the resemblance; the inscription in Limmeridge churchyard executes it; and the counter-attack, when it comes, is made of dates where recognition has failed."
+      "summary": "Laura is alive, and there is a certificate to say that she is dead and a gravestone with her name on it. The asylum has a patient who says that she is Lady Glyde, and papers which say that she is Anne Catherick. Everybody believes the papers. Sir Percival is a baronet only because of a few lines that he has written in a church register. Laura cannot easily prove who she is, because the documents say that she is dead.",
+      "development": "Walter notices the likeness in the First Epoch. In the Second it is used to exchange the two women. In the Third he has to prove who Laura is, and he does it by finding out the date of a journey."
     },
     {
       "id": "testimony",
       "name": "Testimony and the record",
-      "summary": "The book is arranged as evidence in a trial that never takes place, and the arrangement is itself the argument: no single witness sees enough, and the person who compiles them holds the real power. Walter says so in the preamble and then exercises it for six hundred pages.",
-      "development": "From Hartright’s opening statement of method, through Marian’s dated diary and Mr Fairlie’s self-serving deposition, to Fosco’s written confession, extracted under threat of exposure."
+      "summary": "Walter says at the beginning that the story will be told by witnesses, as it would be in court, and that nobody will say more than he knows. The case has never come to court, because the law is too expensive. Each of the narrators has a voice of his own, and some of them tell us a good deal about themselves without intending it. It is Walter who has decided what we are to read and in what order.",
+      "development": "Walter explains his plan on the first page. Marian’s diary is not written for anybody to read, Mr Fairlie’s statement is meant to excuse him, and Fosco’s confession is written in one night while Walter waits for it."
     },
     {
       "id": "marriage-and-property",
       "name": "Marriage, money and the law",
-      "summary": "The conspiracy needs no magic, only a settlement. Laura’s twenty thousand pounds passes to her husband if she dies first, and the whole plot is an attempt to bring that clause forward by about fifty years.",
-      "development": "Drafted in Gilmore’s narrative, refused correction by an indolent guardian, and executed at Blackwater Park by a man who needs the money before his creditors arrive."
+      "summary": "Under the settlement that Sir Percival’s lawyer insists on, he will have the whole of Laura’s twenty thousand pounds if she dies before him and leaves no children. He is deep in debt. A married woman at that time could not control her own property unless it was protected by such a document, and her guardian has not taken the trouble to protect it. Fosco has a motive as well, because his wife will inherit ten thousand pounds.",
+      "development": "Mr Gilmore explains the settlement in his narrative and fails to have it altered. At Blackwater Park Laura is asked to sign away more, and refuses, and the two men think of another way."
     },
     {
       "id": "confinement",
       "name": "Confinement and the asylum",
-      "summary": "Two women are shut up in this novel and neither is mad. Private asylum admission needed certificates and somebody willing to sign them, and Collins makes his most frightening scenes out of that ordinary administrative fact, with nothing Gothic in them.",
-      "development": "Anne escapes in the first chapters, Laura is admitted under her name in the second epoch, and the rescue depends on a nurse being bribed; nobody raises any doubt."
+      "summary": "Anne has been put in a private asylum because Sir Percival is afraid of what she may say. She is weak-minded and quite harmless. Laura is put there because she is said to be Anne. Everything has been done legally, with certificates signed by two doctors, and the more she insists that she is Lady Glyde the madder she appears to be. The keepers are not cruel, and it does not occur to them to doubt what they have been told.",
+      "development": "Anne has escaped when the story opens. Laura is admitted under her name in the Second Epoch, and Marian gets her out by paying a nurse four hundred pounds."
     },
     {
       "id": "gender",
       "name": "What women are allowed to do",
-      "summary": "The preamble divides the world into a woman’s patience and a man’s resolution, and the novel immediately disobeys it. Marian does the investigating, the climbing and the remembering; Laura’s own word about who she is counts for nothing in law.",
-      "development": "Stated as a formula in the first paragraph, contradicted throughout Marian’s diary, and restored without comment at the end, when the record is closed by Walter and the estate passes to his son."
+      "summary": "The first sentence speaks of a woman’s patience and a man’s resolution. Laura is patient enough. Marian is as resolute as any man in the book, and complains bitterly that she is ‘condemned to patience, propriety, and petticoats for life’. She can do nothing to prevent the marriage, and at Blackwater Park she has to steal out at night and listen, because nobody will tell her what is going on.",
+      "development": "Marian takes the lead until she falls ill at the end of her diary. After Walter comes back it is he who goes out to investigate, and she stays at home with Laura and does the housework."
     },
     {
       "id": "class-and-name",
       "name": "Rank, name and forgery",
-      "summary": "Sir Percival’s secret is that his rank is a forgery, and the novel treats this as worse than the conspiracy it produced. A title, like an identity, turns out to be a line of writing in a book kept in a badly locked cupboard.",
-      "development": "Hinted by Anne’s question about men of the rank of Baronet, investigated through the marriage register at Old Welmingham, and settled by a fire in a vestry."
+      "summary": "Sir Percival’s father never married his mother, and he has no more right to be a baronet than, as Walter says, the poorest labourer on the estate. He put this right by writing a false entry in the register of the church at Old Welmingham. When he did it a man could be hanged for the crime, and he could still be transported for life, and he dies in trying to destroy the evidence.",
+      "development": "On the first night Anne asks Walter whether he knows many baronets. He inspects the register in the Third Epoch, finds that the copy does not agree with it, and that night the vestry is burnt with Sir Percival inside it."
     }
   ],
   "techniques": [
@@ -373,37 +373,37 @@
       "id": "multiple-narrators",
       "name": "Multiple narrators",
       "definition": "Telling one story through a sequence of first-person accounts by different people.",
-      "inThisBook": "Eleven narrators, from a solicitor and a housekeeper to a cook, a doctor and a headstone, each speaking only of what they saw, and the differences between their voices carry the class comedy as well as the evidence."
+      "inThisBook": "Eleven narrators, from a solicitor and a housekeeper to a cook, a doctor and a headstone, each telling only what he or she knows. Mr Fairlie, Mrs Michelson and the cook are all comic in different ways, and none of them knows it."
     },
     {
       "id": "documentary-form",
       "name": "Documentary form",
-      "definition": "Building a novel out of objects that would exist in the world it describes.",
-      "inThisBook": "Diaries with dates, letters, a marriage settlement, a death certificate, a parish register and a carved inscription are not illustrations of the plot; they are the plot, and altering one of them is the crime."
+      "definition": "A novel made up of documents, such as diaries, letters and statements.",
+      "inThisBook": "Diaries with dates, letters, a marriage settlement, a death certificate, a parish register and a carved inscription are all quoted or described. The crimes themselves are done with documents: a false entry, a false certificate and a false inscription."
     },
     {
       "id": "doubling",
       "name": "Doubling",
       "definition": "Two characters constructed so that one can stand in for the other.",
-      "inThisBook": "Anne and Laura are half-sisters without knowing it, share a face and a childhood dress, and the conspiracy consists simply of letting the world act on the resemblance."
+      "inThisBook": "Anne and Laura are half-sisters, though neither of them knows it. Illness and unhappiness make Laura look more like Anne than she did before, so that by the time she reaches the asylum the likeness is almost complete."
     },
     {
       "id": "serial-suspense",
       "name": "Serial suspense",
-      "definition": "Shaping instalments so that each ends where a reader cannot stop.",
-      "inThisBook": "Collins was writing weekly while the novel was appearing, and the seams show in the best way: narratives break off mid-crisis, and Marian’s diary simply stops in the middle of a sentence."
+      "definition": "Ending each weekly part at a point that makes the reader want the next.",
+      "inThisBook": "The novel came out in weekly parts, and Collins was still writing it while it appeared. Many chapters end with a surprise. Marian’s diary breaks off when she becomes too ill to write, and we turn the page and find that Fosco has been reading it."
     },
     {
       "id": "chronology",
       "name": "Dates",
-      "definition": "Making the exact timing of events the decisive fact in a plot.",
-      "inThisBook": "The conspiracy is overturned by proof that she travelled to London after the date on her own death certificate; recognising Laura is not enough."
+      "definition": "Making the exact dates and times of events important to the plot.",
+      "inThisBook": "Laura’s supposed death took place on 25 July, and she did not leave Blackwater Park until the 26th. Walter needs a witness or a document to prove it, and Laura cannot remember the day."
     },
     {
       "id": "physiognomy",
       "name": "Physiognomy",
       "definition": "Treating physical appearance as evidence of character, in the manner of Victorian physiognomy.",
-      "inThisBook": "Walter grades Marian’s figure and then her face in two consecutive paragraphs, and the novel spends the rest of its length disproving the second reading with her conduct."
+      "inThisBook": "Walter judges Marian first by her figure and then by her face, and is mistaken about her both times. Marian herself is troubled because she cannot dislike Fosco as she feels that she ought to from his appearance."
     }
   ],
   "quotations": [
@@ -414,14 +414,12 @@
       "reference": "The First Epoch, Walter Hartright’s narrative, Chapter I",
       "stage": "epoch-1-hartright",
       "context": "The first sentence of the preamble.",
-      "analysis": "Two virtues, two sexes, and the capital letters fall on Man and not on woman. The book then reverses the assignment without ever amending the sentence: it is Marian who acts and Walter who spends years waiting for a date to be proved, and the formula stands at the front of the file like an uncorrected heading.",
+      "analysis": "The woman is Laura Fairlie, and the man is Walter Hartright, who tells most of the story. Collins’s own editions print ‘Woman’ with a capital too.",
       "themes": [
         "gender",
         "testimony"
       ],
-      "techniques": [
-        "documentary-form"
-      ],
+      "techniques": [],
       "characters": [
         "walter-hartright"
       ],
@@ -438,7 +436,7 @@
       "reference": "The First Epoch, Walter Hartright’s narrative, Chapter I",
       "stage": "epoch-1-hartright",
       "context": "The preamble, setting out how the narrative to follow has been assembled.",
-      "analysis": "The comparison is to a court, and it promises the reader a jury’s job. What the sentence does not mention is the person who chose the witnesses and set them in order; ‘word for word’ guarantees the accuracy of each statement and says nothing about the selection.",
+      "analysis": "The novel is made up of statements by different people, like the evidence of witnesses in a trial. Walter Hartright has collected them.",
       "themes": [
         "testimony",
         "identity"
@@ -463,13 +461,12 @@
       "reference": "The First Epoch, Walter Hartright’s narrative, Chapter IV",
       "stage": "epoch-1-hartright",
       "context": "On the Finchley Road at the end of a July night, the moment a hand touches his shoulder.",
-      "analysis": "The repeated ‘there’ holds her in place for a whole clause before the sentence admits what she is, and the two alternatives offered (out of the earth or down from the heaven) are both supernatural. She is described entirely by her clothes and her gesture; the novel will spend six hundred pages establishing that she also has a name.",
+      "analysis": "Walter is walking to London at one in the morning. The woman is Anne Catherick, who has escaped from an asylum. He does not know this yet.",
       "themes": [
         "identity"
       ],
       "techniques": [
-        "doubling",
-        "physiognomy"
+        "doubling"
       ],
       "characters": [
         "anne-catherick",
@@ -487,8 +484,8 @@
       "speaker": "The proprietor of the asylum",
       "reference": "The First Epoch, Walter Hartright’s narrative, Chapter IV",
       "stage": "epoch-1-hartright",
-      "context": "Called down from a chaise to a policeman on the Finchley Road, minutes after Walter has put the woman into a cab.",
-      "analysis": "Four sentences, and the only description offered is a colour. The policeman asks what she has done and is answered with a word that means the opposite of an offence, which is the novel’s first demonstration that a certificate can achieve what would otherwise take a criminal charge.",
+      "context": "Called from an open carriage to a policeman, a few minutes after Walter has put the woman into a cab.",
+      "analysis": "Two men are looking for Anne Catherick, and are speaking to a policeman. Walter has just helped her into a cab. He says nothing.",
       "themes": [
         "confinement",
         "identity"
@@ -513,7 +510,7 @@
       "reference": "The First Epoch, Walter Hartright’s narrative, Chapter VI",
       "stage": "epoch-1-hartright",
       "context": "Meeting Marian Halcombe for the first time, before she turns round.",
-      "analysis": "Two clauses of movement are each answered by a verdict, as though a face were arriving in instalments. The syntax is a piece of physiognomy in action, and the paragraph that follows (swarthy, masculine, almost a moustache) shows the method failing on the one person in the book most worth reading correctly.",
+      "analysis": "Walter is seeing Marian Halcombe for the first time. She has her back to him. When she turns round he says, ‘The lady is ugly!’",
       "themes": [
         "gender"
       ],
@@ -536,8 +533,8 @@
       "speaker": "Frederick Fairlie",
       "reference": "The Second Epoch, Frederick Fairlie’s narrative",
       "stage": "epoch-2-others",
-      "context": "Asked by his servant how he is, on the morning Fosco’s messenger arrives.",
-      "analysis": "He describes himself as a bundle of parts, and does it with obvious pleasure. Collins gives him his own narrative so that he can volunteer this self-portrait: the man who will not be troubled, and whose indifference costs his niece her name, is allowed to explain himself, and does.",
+      "context": "To Count Fosco, who has come to Limmeridge to persuade him to send for Laura.",
+      "analysis": "Mr Fairlie is Laura’s uncle. He says that he is too ill to do anything, and it is because of this that he does not protect her.",
       "themes": [
         "gender",
         "testimony"
@@ -561,7 +558,7 @@
       "reference": "The First Epoch, Vincent Gilmore’s narrative, Chapter IV",
       "stage": "epoch-1-gilmore",
       "context": "Closing his narrative, having failed to persuade Mr Fairlie to protect Laura’s twenty thousand pounds.",
-      "analysis": "He puts his objection on the record, draws the document anyway, and then quotes himself in the past tense at the end of his own statement, as a professional man does when he expects to be asked about it later. It is the most accurate picture of legal helplessness in the novel: he sees the clause, names it, and signs.",
+      "analysis": "Mr Gilmore is the family’s lawyer. Under the marriage settlement all of Laura’s money will go to her husband if she dies without children.",
       "themes": [
         "marriage-and-property",
         "testimony"
@@ -588,14 +585,12 @@
       "reference": "The First Epoch, Marian Halcombe’s diary, Chapter II",
       "stage": "epoch-1-halcombe",
       "context": "To Laura, who has just said that she means to go through with the marriage for her father’s sake.",
-      "analysis": "The simile is domestic and brutal: a wife is a dog chained to a kennel, and the verbs (drag, take, fasten) are all transitive, with women as their object. It is the most explicit political statement in the novel, and Collins gives it to a woman writing privately in a diary she does not expect anyone to read.",
+      "analysis": "Marian is speaking to Laura, who has promised to marry Sir Percival Glyde although she does not love him. A married woman at that time had very few legal rights.",
       "themes": [
         "gender",
         "marriage-and-property"
       ],
-      "techniques": [
-        "documentary-form"
-      ],
+      "techniques": [],
       "characters": [
         "marian-halcombe",
         "laura-fairlie"
@@ -612,15 +607,13 @@
       "speaker": "Count Fosco",
       "reference": "The Second Epoch, Marian Halcombe’s narrative, Chapter III",
       "stage": "epoch-2-halcombe",
-      "context": "At Blackwater Park, arguing after dinner that crimes cause their own detection is a piece of claptrap.",
-      "analysis": "The antithesis is perfectly balanced and completely circular: the only evidence of a wise crime is that you have never heard of it. Fosco is describing the plan he is about to execute, out loud, to the woman who will try to stop him, and the pleasure of saying it is what he cannot forgo.",
+      "context": "In the old boathouse on the lake at Blackwater Park, where he has taken up a remark of Laura’s that ‘truly wise men are truly good’.",
+      "analysis": "Count Fosco is speaking to Laura and Marian. Laura has said that wise men are good.",
       "themes": [
         "identity",
         "testimony"
       ],
-      "techniques": [
-        "serial-suspense"
-      ],
+      "techniques": [],
       "characters": [
         "count-fosco",
         "marian-halcombe"
@@ -638,14 +631,12 @@
       "reference": "The Second Epoch, Marian Halcombe’s narrative, Chapter III",
       "stage": "epoch-2-halcombe",
       "context": "Continuing the same argument, having just accused John Bull of finding other people’s faults faster than his own.",
-      "analysis": "The foreigner is given the outsider’s privilege of describing the host country’s machinery, and the sentence turns out to be a plot summary: the conspiracy works because respectable people accept a certificate. Collins puts his own thesis in the villain’s mouth, which is a cheap trick that works.",
+      "analysis": "An accomplice is someone who helps a criminal. Fosco is an Italian, and is speaking to Marian Halcombe.",
       "themes": [
         "identity",
         "class-and-name"
       ],
-      "techniques": [
-        "multiple-narrators"
-      ],
+      "techniques": [],
       "characters": [
         "count-fosco",
         "marian-halcombe"
@@ -663,7 +654,7 @@
       "reference": "The Second Epoch, Marian Halcombe’s narrative, Chapter V",
       "stage": "epoch-2-halcombe",
       "context": "In her diary, after an evening in which Fosco has deliberately charmed the table.",
-      "analysis": "She writes the sentence as a general law and includes herself in it, which is the honesty that makes her diary worth reading. The list runs from love to fame to appearance to money and then breaks the pattern: the irresistible thing is a skill.",
+      "analysis": "Marian is writing in her diary about Count Fosco. She does not trust him, but she enjoys his company.",
       "themes": [
         "gender",
         "testimony"
@@ -688,7 +679,7 @@
       "reference": "The Second Epoch, Marian Halcombe’s narrative, postscript",
       "stage": "epoch-2-halcombe",
       "context": "Written at the foot of Marian’s diary, which breaks off mid-sentence when the fever takes her.",
-      "analysis": "The violation is done entirely in the register of a compliment, and the reader discovers it at the same moment as the page is turned. It is also a formal outrage: the novel’s most private document is annotated by its antagonist, which tells you exactly how safe any of these testimonies are.",
+      "analysis": "Fosco has written this in Marian’s diary. She is ill with a fever, and he has read everything that she wrote about him.",
       "themes": [
         "testimony",
         "identity"
@@ -713,7 +704,7 @@
       "reference": "The Second Epoch, the narrative of the tombstone",
       "stage": "epoch-2-others",
       "context": "The inscription on the Fairlie monument in Limmeridge churchyard, given as a narrative in its own right.",
-      "analysis": "Collins lets a piece of carved stone take a turn as narrator, and it is the only witness in the book that cannot be cross-examined. It offers three dates (born, married, died), and the last of them is the lie on which everything depends and, eventually, the thing that breaks the case open.",
+      "analysis": "‘Bart.’ is short for baronet. The woman in the grave is really Anne Catherick, who looked like Laura. Laura is alive.",
       "themes": [
         "identity",
         "testimony"
@@ -738,14 +729,12 @@
       "reference": "The Third Epoch, Walter Hartright’s narrative, Chapter I",
       "stage": "epoch-3-hartright",
       "context": "Opening the Third Epoch, standing in a world where the woman beside him is officially buried.",
-      "analysis": "Four clauses each begin with the same word and each name a different authority: a guardian, the servants, the officials who transferred her fortune, and his own family. The three adverbs at the close rank the kinds of death from softest to hardest, and it is the legal one the rest of the novel has to attack.",
+      "analysis": "Walter is writing about Laura. Fosco and Sir Percival have put her in an asylum under Anne Catherick’s name. Marian has got her out, but nobody else believes that she is Laura.",
       "themes": [
         "identity",
         "testimony"
       ],
-      "techniques": [
-        "documentary-form"
-      ],
+      "techniques": [],
       "characters": [
         "laura-fairlie",
         "walter-hartright"
@@ -763,7 +752,7 @@
       "reference": "The Third Epoch, Walter Hartright’s narrative, Chapter IV",
       "stage": "epoch-3-hartright",
       "context": "Working out with Marian what evidence would actually overturn the conspiracy.",
-      "analysis": "The rescue turns on a single day. Nobody needs to recognise Laura, and nobody’s word about her is worth anything; what is required is a document showing she travelled after she died. Collins makes the emotional climax of his novel an argument about a calendar, which is the most Victorian thing about it.",
+      "analysis": "The death certificate says that Laura died on 25 July. If she was still alive on 26 July, the dead woman was somebody else.",
       "themes": [
         "identity",
         "testimony"
@@ -790,7 +779,7 @@
       "reference": "The Third Epoch, Walter Hartright’s narrative, Chapter IX",
       "stage": "epoch-3-hartright",
       "context": "In the vestry at Old Welmingham, as the clerk produces the marriage register.",
-      "analysis": "A baronetcy is kept in a warped cupboard behind a lock that a man could break with a walking-stick, and Collins gives us the exact means to hand. The register is the same kind of object as the gravestone and the death certificate: a piece of writing that makes a person, kept somewhere nobody guards.",
+      "analysis": "A press here is a cupboard, and a vestry is a room in a church. The register is the record of marriages. Walter finds later that Sir Percival added a false entry to it.",
       "themes": [
         "class-and-name",
         "identity"
@@ -814,8 +803,8 @@
       "speaker": "Count Fosco",
       "reference": "The Third Epoch, Count Fosco’s narrative",
       "stage": "epoch-3-catherick-fosco",
-      "context": "Opening his written confession, composed at Walter’s dictation and at his own leisure.",
-      "analysis": "Asked for a confession, he delivers a prospectus. The dash before ‘I assert it emphatically’ is the sound of a man who cannot let a sentence go without applauding it, and this vanity is exactly what Walter has counted on: the document he needs is produced because Fosco cannot bear to write a dull one.",
+      "context": "In the middle of his written confession, explaining how he had kept Anne Catherick alive with medicine long enough to travel to London.",
+      "analysis": "‘Illimitable’ means without limit. Fosco is writing his confession. Walter has forced him to do it.",
       "themes": [
         "identity",
         "testimony"
@@ -841,7 +830,7 @@
       "reference": "The Third Epoch, Count Fosco’s narrative",
       "stage": "epoch-3-catherick-fosco",
       "context": "Describing the moment he first understood what could be done with the resemblance.",
-      "analysis": "He calls it a conception, as though it were a piece of composition, and prices it in the same clause: thirty thousand pounds and a secret kept. The three nouns he exchanges (names, places, destinies) go from the trivial to the absolute without a change of tone, which is the whole character in one list.",
+      "analysis": "Fosco is explaining his plan. Laura was put in the asylum as Anne Catherick, and Anne was buried as Laura. He and Sir Percival got Laura’s money.",
       "themes": [
         "identity",
         "marriage-and-property"
@@ -867,8 +856,8 @@
       "speaker": "Walter Hartright",
       "reference": "The Third Epoch, Walter Hartright’s conclusion, Chapter II",
       "stage": "epoch-3-conclusion",
-      "context": "In Paris, walking towards Notre Dame, some days after Fosco has left England.",
-      "analysis": "The Count’s death is delivered as a piece of tourism: a crowd, a queue and an overheard conversation. Collins denies his villain a scene, and the body is identified by a mark cut into the arm: another inscription, in the one place where a name could not be forged.",
+      "context": "In Paris, on a visit of business, on his way to see the cathedral of Notre Dame.",
+      "analysis": "The Morgue was a building in Paris where unknown bodies were put on show, so that somebody could identify them. The body is Count Fosco’s. He has been murdered by a secret society that he betrayed.",
       "themes": [
         "identity",
         "class-and-name"
@@ -892,8 +881,8 @@
       "speaker": "Walter Hartright",
       "reference": "The Third Epoch, Walter Hartright’s conclusion, Chapter III",
       "stage": "epoch-3-conclusion",
-      "context": "The last sentences of the novel, after Marian has held up the child who is the heir of Limmeridge.",
-      "analysis": "The labour of months is the writing, so the book ends by announcing that a file has been closed. He calls Marian the good angel and hands her the last word in a sentence he himself is writing, which is generosity and editorial control in one gesture.",
+      "context": "The last sentences of the novel, after Marian has held up the child and introduced him as the Heir of Limmeridge.",
+      "analysis": "These are the last sentences of the novel. Walter has married Laura, and Marian lives with them. She is holding their son.",
       "themes": [
         "testimony",
         "gender"
@@ -965,31 +954,31 @@
     {
       "year": 1871,
       "label": "Collins’s own stage version",
-      "detail": "He dramatised the novel himself, part of a long effort to keep control of a story that was being adapted without him.",
+      "detail": "He dramatised the novel himself, for the Olympic Theatre in London. Other people had already put it on the stage without his permission.",
       "kind": "reception"
     },
     {
       "year": 1889,
       "label": "Collins dies",
-      "detail": "He had published more than twenty novels, and the sensation novel had long since been absorbed into the detective story.",
+      "detail": "He had published more than twenty novels, and was best known, as he still is, for this book and The Moonstone.",
       "kind": "author"
     },
     {
       "year": 1948,
       "label": "Warner Bros. film",
-      "detail": "Directed by Peter Godfrey, with Eleanor Parker in the double role of Laura and Anne, which is how the cinema usually solves the resemblance.",
+      "detail": "Directed by Peter Godfrey, with Eleanor Parker in the double role of Laura and Anne.",
       "kind": "reception"
     },
     {
       "year": 1982,
       "label": "BBC television serial",
-      "detail": "A serial version with room to keep the narrators separate, which is how the novel’s documentary structure survives adaptation.",
+      "detail": "A serial in five parts, with Diana Quick as Marian and Alan Badel as Fosco.",
       "kind": "reception"
     },
     {
       "year": 1997,
       "label": "BBC television film",
-      "detail": "A single-film adaptation that compresses the eleven narratives into one line of action, as most screen versions do.",
+      "detail": "A shorter version, with Tara Fitzgerald as Marian.",
       "kind": "reception"
     }
   ],
@@ -998,7 +987,7 @@
       "name": "Cumberland",
       "lat": 54.7,
       "lon": -3.1,
-      "note": "Limmeridge House and its churchyard: where Walter is engaged, where the false inscription is cut, and where Laura’s name is finally read out to the tenants."
+      "note": "Limmeridge House and its churchyard: where Walter teaches drawing, where the false inscription is cut, and where Laura’s name is finally read out to the tenants."
     },
     {
       "name": "London",
@@ -1010,19 +999,19 @@
       "name": "Hampshire",
       "lat": 51.0577,
       "lon": -1.3081,
-      "note": "Blackwater Park, with its stagnant lake and dilapidated wing, and Welmingham, where Mrs Catherick sits at her window collecting respectability."
+      "note": "Blackwater Park, with its stagnant lake and dilapidated wing, and Welmingham, the country town where Mrs Catherick lives."
     },
     {
       "name": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
-      "note": "The Morgue by the river, where Fosco’s body is displayed to a crowd and identified by a mark on his left arm."
+      "note": "The Morgue by the river, where Fosco’s body is displayed to a crowd and seen there by Walter."
     },
     {
       "name": "Liverpool",
       "lat": 53.4084,
       "lon": -2.9916,
-      "note": "The port Walter sails from with the expedition to Central America, and the passenger lists that later help fix the dates."
+      "note": "The port Walter sails from with the expedition to Central America."
     },
     {
       "name": "Honduras",

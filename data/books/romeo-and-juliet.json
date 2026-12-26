@@ -15,7 +15,7 @@
   "difficulty": 3,
   "lengthNote": "Around 3,000 lines, and the whole of it takes four days",
   "openingLine": "Two households, both alike in dignity, In fair Verona, where we lay our scene,",
-  "summary": "A Chorus gives away the ending in fourteen lines, and the play then spends four days showing how quickly two children can reach it. Shakespeare took a story that had run over months in his sources and pressed it into a single hot week, so that every adult delay, every sealed-off street and every letter that fails to arrive lands on lovers who have no time to spare.",
+  "summary": "The Chorus tells the audience at the start that Romeo and Juliet will die and that their deaths will end the feud between their families. They meet on a Sunday night, marry on the Monday and are dead before dawn on the Thursday. In Arthur Brooke’s poem of 1562, which was Shakespeare’s main source, the same story takes several months.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of Romeo and Juliet",
@@ -65,7 +65,7 @@
       "id": "act-2",
       "label": "Act II",
       "title": "The balcony, and the secret wedding",
-      "summary": "Romeo climbs the orchard wall and hears Juliet say aloud what she would never have told him. She proposes marriage herself, and by the following afternoon Friar Laurence has performed it, hoping a secret wedding will do what the Prince’s threats cannot.",
+      "summary": "Romeo climbs the orchard wall and overhears Juliet speaking about him. They declare their love, and she is the first to mention marriage. Friar Laurence marries them in secret the next afternoon, because he hopes that the match will end the feud.",
       "scenes": [
         {
           "ref": "Chorus",
@@ -85,7 +85,7 @@
         {
           "ref": "2.3",
           "title": "The cell",
-          "summary": "Friar Laurence, gathering herbs, agrees to marry them for political reasons of his own."
+          "summary": "Friar Laurence, gathering herbs, agrees to marry them because he hopes to reconcile the two families."
         },
         {
           "ref": "2.4",
@@ -141,12 +141,12 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "The Friar’s potion, and Juliet’s false death",
-      "summary": "Juliet takes the Friar’s vial without telling anyone, and the scene in which she swallows it is the longest she is ever left alone. The Capulets wake to find her cold, and in the space of one scene the household’s wedding preparations become a funeral.",
+      "summary": "Juliet takes the Friar’s potion, which will make her seem dead, and tells nobody else about it. Alone in her room, she goes through everything that could go wrong and then drinks it. The Capulets find her the next morning, and the food and music prepared for her wedding are used for a funeral.",
       "scenes": [
         {
           "ref": "4.1",
           "title": "The plan",
-          "summary": "Juliet meets Paris at the Friar’s cell and is given a potion and a forty-two-hour lie."
+          "summary": "Juliet meets Paris at the Friar’s cell, and is given a potion that will make her seem dead for forty-two hours."
         },
         {
           "ref": "4.2",
@@ -166,7 +166,7 @@
         {
           "ref": "4.5",
           "title": "The discovery",
-          "summary": "Formal lamentation from the family; the musicians stay behind to argue about their fee."
+          "summary": "The family lament Juliet, and the musicians who came to play at the wedding exchange jokes with Peter, who will not pay them."
         }
       ]
     },
@@ -189,7 +189,7 @@
         {
           "ref": "5.3",
           "title": "The tomb",
-          "summary": "Paris, Romeo and Juliet die; the Friar confesses, and the two fathers agree on statues."
+          "summary": "Romeo kills Paris and takes poison; Juliet wakes, finds him dead and stabs herself. The Friar confesses, and the two fathers promise statues."
         }
       ]
     }
@@ -199,8 +199,8 @@
       "id": "romeo",
       "name": "Romeo",
       "role": "Son of Montague",
-      "summary": "He arrives already in love, with a woman the audience never meets, and speaking a courtly idiom he has clearly borrowed. What Juliet does to him is mostly grammatical: he stops making balanced Petrarchan antitheses about himself and starts answering another person.",
-      "clue": "He comes to the party in a borrowed idiom of sighs and oxymorons, and leaves it speaking half a sonnet that somebody else finishes.",
+      "summary": "At the start Romeo is in love with Rosaline, who never appears, and he talks about it in the fashionable paradoxes of love poetry. When he meets Juliet he has somebody who answers him, and his speech becomes plainer. He acts quickly throughout: he marries within a day, kills Tybalt minutes after refusing to fight him, and buys poison as soon as he hears that Juliet is dead.",
+      "clue": "He comes to the party sighing for one woman in borrowed paradoxes, and leaves it having shared a sonnet with another.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -233,7 +233,7 @@
         },
         {
           "to": "friar-laurence",
-          "label": "confessor and accomplice",
+          "label": "confesses to, and is helped by",
           "kind": "mentor"
         }
       ]
@@ -242,7 +242,7 @@
       "id": "juliet",
       "name": "Juliet",
       "role": "Daughter of Capulet, thirteen",
-      "summary": "She is the practical one. She proposes the marriage, fixes the arrangements, questions the Friar’s plan for flaws before she takes it, and dies without a speech. Her soliloquies are the only places in the play where somebody thinks a decision through before making it.",
+      "summary": "Juliet is thirteen. She is quicker than Romeo to think about practical matters: she raises marriage, sends the messenger, and asks herself what could go wrong with the Friar’s plan before she takes the potion. After the Nurse advises her to marry Paris she trusts nobody in the house with what she means to do.",
       "clue": "Not yet fourteen, she settles the wedding arrangements herself, cross-examines a friar’s plan for holes, and then drinks it down alone.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -288,7 +288,7 @@
       "id": "mercutio",
       "name": "Mercutio",
       "role": "Kinsman to the Prince, friend to Romeo",
-      "summary": "Related to neither house, which is why his death breaks the play open: the feud kills a man who had no stake in it. His Queen Mab speech is the longest flight of fancy Shakespeare had written to that point, and it collapses into bitterness before anyone can stop it.",
+      "summary": "Mercutio is related to the Prince and belongs to neither family. He jokes constantly, often obscenely, and laughs at Romeo for being in love. He draws on Tybalt because he is disgusted that Romeo will not fight, is stabbed when Romeo comes between them, and dies cursing both houses.",
       "clue": "He belongs to neither house, talks faster than anybody in Verona, and jokes about being a grave man while bleeding to death.",
       "firstAppearance": "1.4",
       "relationships": [
@@ -321,7 +321,7 @@
       "id": "tybalt",
       "name": "Tybalt",
       "role": "Nephew to Lady Capulet",
-      "summary": "For him the feud is an identity more than a grievance, and he is the only character who says he prefers hatred to peace. Capulet’s refusal to let him act at the feast stores up the violence that arrives in the next act.",
+      "summary": "Tybalt recognises Romeo’s voice at the feast and wants to fight him there and then. Capulet forbids it, so Tybalt sends a challenge the next day. He kills Mercutio in the street and is killed by Romeo a few minutes later. His first speech says that he hates the word ‘peace’.",
       "clue": "He hates the word ‘peace’ as he hates hell, and is sent back to his seat at a party by an old man who wants no fuss.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -356,7 +356,7 @@
       "id": "nurse",
       "name": "The Nurse",
       "role": "Juliet’s nurse since infancy",
-      "summary": "She has fed Juliet, buried her own daughter, and speaks the only unguarded prose in the Capulet house. Her advice after the banishment (marry Paris; the second match is better) is a servant’s realism more than treachery, and Juliet ends the friendship on the spot.",
+      "summary": "The Nurse breast-fed Juliet and has looked after her ever since; her own daughter, Susan, died. She talks at length and enjoys a dirty joke. She carries the lovers’ messages and brings Romeo’s rope ladder. When he is banished she advises Juliet to marry Paris, and Juliet never confides in her again.",
       "clue": "She dates her memories by an earthquake and a weaning, and her practical advice about a second husband costs her a friendship of fourteen years.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -384,7 +384,7 @@
       "id": "friar-laurence",
       "name": "Friar Laurence",
       "role": "A Franciscan",
-      "summary": "A herbalist who knows that the same plant heals and kills, and who applies the principle to politics: a secret marriage, he hopes, will cure a public feud. Every one of his interventions is well meant, improvised, and worse than the situation it was designed to fix.",
+      "summary": "Friar Laurence is a Franciscan who studies plants and knows that the same flower can heal or poison. He marries the lovers because he hopes to end the feud. He later gives Juliet the potion, and his letter explaining the plan never reaches Romeo. At the tomb he runs away when he hears the watch, and afterwards he tells the Prince the whole story.",
       "clue": "He gathers herbs at dawn, knows that poison and medicine can share a flower, and runs out of the tomb when the watch arrives.",
       "firstAppearance": "2.3",
       "relationships": [
@@ -411,7 +411,7 @@
       "id": "capulet",
       "name": "Capulet",
       "role": "Juliet’s father, head of the house",
-      "summary": "In Act I he tells Paris his daughter is too young and that her consent matters; in Act III he threatens to throw her into the street. Nothing has changed except that he has been contradicted, which is the most frightening thing about the scene.",
+      "summary": "In Act I he tells Paris that Juliet is too young to marry and that he will not agree without her consent. In Act III he promises her to Paris without asking her. When she refuses he threatens to drag her to church on a hurdle and to let her starve in the streets. When he believes she has agreed he is so pleased that he brings the wedding forward.",
       "clue": "He begins by telling a suitor to wait two years for his daughter’s consent, and ends by offering her a choice between a wedding and starvation.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -453,8 +453,8 @@
       "id": "lady-capulet",
       "name": "Lady Capulet",
       "role": "Juliet’s mother",
-      "summary": "She cannot talk to her daughter without the Nurse in the room, and her one plan after Tybalt’s death is to have Romeo poisoned in Mantua. She married young herself, which the play mentions once and does not press.",
-      "clue": "She needs a servant in the room to hold a conversation with her own daughter, and her idea of comfort is an offer to poison a man in Mantua.",
+      "summary": "Lady Capulet is formal with her daughter. In Act I she sends the Nurse away so that they can talk alone and then calls her back at once. She was a mother herself at about Juliet’s age. After Tybalt’s death she tells Juliet that she will send someone to Mantua to poison Romeo. When Juliet refuses Paris, she says, ‘I have done with thee.’",
+      "clue": "She dismisses a servant so that she can talk to her daughter alone, then calls the servant back, and later plans to have a man poisoned in Mantua.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -477,8 +477,8 @@
       "id": "benvolio",
       "name": "Benvolio",
       "role": "Montague’s nephew, Romeo’s cousin",
-      "summary": "The play’s witness: he tries to stop the first fight, reports the second accurately to the Prince, and then disappears from the text without explanation. His function is to want peace and to be ineffective at it.",
-      "clue": "He draws his sword only to beat other swords down, gives the Prince the fairest account of a killing, and then vanishes from the play.",
+      "summary": "Benvolio tries to stop the fighting in both street scenes. He tells the Prince how Mercutio and Tybalt died, though he leaves out that Mercutio drew first, and Lady Capulet accuses him of lying for a kinsman. He does not appear again after that scene.",
+      "clue": "He draws his sword to part two groups of servants, reports a double killing to the Prince, and is not seen again.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -505,7 +505,7 @@
       "id": "paris",
       "name": "Paris",
       "role": "A young nobleman, kinsman to the Prince",
-      "summary": "He is not a villain, and that is the difficulty: he courts Juliet through her father because that is how it is done, speaks to her kindly when they meet, and comes to her tomb with flowers. He dies asking to be laid beside her.",
+      "summary": "Paris is a relation of the Prince and does nothing dishonourable. He asks Capulet for Juliet before he has spoken to her, and when he meets her at the Friar’s cell he already calls her his wife. He brings flowers to her tomb, takes Romeo for a grave-robber and is killed by him. His last request is to be laid beside Juliet.",
       "clue": "He asks the father before the daughter, brings flowers to a tomb, and is killed at its door by a man he takes for a vandal.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -541,12 +541,12 @@
     {
       "id": "haste",
       "name": "Haste and timing",
-      "summary": "The play runs on a clock. Brooke’s poem takes months; Shakespeare takes four days, and then fills them with deadlines (Thursday, the dawn, forty-two hours, three hours of waiting for a Nurse). Almost every disaster is a matter of minutes more than malice.",
-      "development": "The Friar’s warnings against speed in 2.3 and 2.6 are ignored by everyone including himself, and by Act V the plot has been reduced to a race between a letter and a horse.",
+      "summary": "In Brooke’s poem the lovers are married for some months before Tybalt is killed. In the play it happens within hours. Shakespeare gives the audience days and times: the wedding to Paris is fixed for Thursday, the potion lasts forty-two hours, and Romeo must be out of Verona before daylight. The catastrophe depends on a message that is not delivered and on Romeo’s reaching the tomb before Juliet wakes.",
+      "development": "Friar Laurence advises going slowly in 2.3 and 2.6, and marries the lovers all the same. In Act IV Capulet moves the wedding forward by a day, so Juliet has to take the potion sooner than the Friar had planned. In Act V Balthasar reaches Mantua and the Friar’s letter does not.",
       "evidence": [
         {
           "quote": "too-rash",
-          "note": "Juliet names the danger more clearly than anyone, in a simile chosen for its speed, and proposes marriage twenty-five lines later."
+          "note": "Juliet compares their agreement to lightning, which is over before anyone can say what it was. She proposes marriage about twenty-five lines later."
         },
         {
           "quote": "wisely-and-slow",
@@ -561,27 +561,27 @@
     {
       "id": "feud",
       "name": "The feud and civic order",
-      "summary": "Nobody in the play can say what the quarrel is about. It is inherited, never argued, and it is carried out mostly by servants and young men with nothing else to do. The Prince’s authority works only in the scene in which he is standing.",
-      "development": "Three street brawls mark the play’s three movements, and the last of them kills a man related to neither house.",
+      "summary": "Nobody in the play says what the quarrel is about. The Chorus calls it an ‘ancient grudge’. Servants and young men do the fighting, although Capulet and Montague both try to join in during the first scene. The Prince threatens anyone who fights again with death, but he does not carry out the sentence on Romeo.",
+      "development": "There is a street fight in 1.1 and another in 3.1. In the first nobody is killed. In the second Mercutio and Tybalt both die, and Mercutio belongs to neither house. The fathers make peace only when their children are dead.",
       "evidence": [
         {
           "quote": "hate-the-word",
-          "note": "Tybalt hates the word ‘peace’ in the same breath as hell and all Montagues. The feud is something he is, not something he can explain."
+          "note": "Tybalt puts the word ‘peace’ in the same list as hell and all Montagues. He gives no reason for his hatred."
         },
         {
           "quote": "whats-in-a-name",
-          "note": "Juliet argues that a name is only a word. In Verona it is not: a name is enough to get Mercutio killed."
+          "note": "Juliet argues that Romeo would be the same man under another name. Everyone else in Verona behaves as though the name matters: Tybalt challenges Romeo because he is a Montague."
         },
         {
           "quote": "plague-o-both",
-          "note": "Mercutio belongs to neither house and dies for their quarrel. He curses both, and both go on to lose their children."
+          "note": "Mercutio is related to the Prince and to neither family. He curses both houses as he dies, and before the play ends both have lost a child."
         }
       ]
     },
     {
       "id": "love",
       "name": "Love and desire",
-      "summary": "Verona offers several competing accounts of what love is: Mercutio’s obscenity, the Nurse’s memory of bruised knees, Paris’s negotiation with a father, Romeo’s Petrarchan sighing over Rosaline. The lovers have to invent something that fits none of them, and they do it inside fourteen lines.",
+      "summary": "Characters mean different things by love. Mercutio talks about sex and laughs at sentiment, the Nurse is frank about pregnancy and bodies, and Paris negotiates with Juliet’s father. Romeo at first describes his feelings for Rosaline in paradoxes borrowed from love poetry. He and Juliet share a sonnet when they meet, and within a day they are talking about messengers and times.",
       "development": "Romeo’s borrowed oxymorons in Act I give way to shared speech in 1.5 and plain future-tense planning in 2.2.",
       "evidence": [
         {
@@ -590,43 +590,43 @@
         },
         {
           "quote": "east-and-sun",
-          "note": "Plain words from a man who has spent the first act in paradoxes about Rosaline. The new love sounds nothing like the old one."
+          "note": "Romeo had described his love for Rosaline in strings of paradoxes. This is a direct statement in short words."
         },
         {
           "quote": "bounty-boundless",
-          "note": "In a city of dowries and debts, Juliet describes a love that grows as it is given away."
+          "note": "Juliet says that the more love she gives the more she has. In the scenes before this, her marriage has been discussed as an arrangement between Paris and her father."
         }
       ]
     },
     {
       "id": "authority",
       "name": "Parents, children and obedience",
-      "summary": "The adults in this play are not monsters; they are simply certain they know best and unable to be told otherwise. Capulet’s swing from indulgence to threat in the space of two acts shows what paternal affection is worth in Verona once it is contradicted.",
-      "development": "Capulet asks for Juliet’s consent in 1.2, ignores it in 3.4, and threatens to disown her in 3.5; her mother refuses to intervene, and the Nurse, shouted down, advises her to marry Paris.",
+      "summary": "The Capulets assume that they know what is good for their daughter. In Act I her father wants her consent to a marriage; in Act III he arranges one without asking her and is furious when she refuses. Juliet hides her marriage from both parents, and the only adults who know of it are the Nurse and Friar Laurence.",
+      "development": "Capulet makes Juliet’s consent a condition in 1.2, promises her to Paris without it in 3.4, and threatens to disown her in 3.5. The Nurse protests and is told to be quiet. Lady Capulet tells him that he is ‘too hot’, but then refuses to help her daughter.",
       "evidence": [
         {
           "quote": "yet-a-stranger",
-          "note": "Capulet at his most reasonable, asking Paris to wait two years. The threats later come from the same man once he has been contradicted."
+          "note": "Capulet asks Paris to wait for two years. He is the same man who later fixes the wedding for three days’ time."
         },
         {
           "quote": "hang-beg-starve",
-          "note": "Four verbs, each worse than the last. Neither Juliet’s mother nor the Nurse speaks up for her."
+          "note": "Four verbs in a row, ending with death. The Nurse has already objected and been silenced, and when he has gone Lady Capulet tells Juliet, ‘Do as thou wilt, for I have done with thee.’"
         },
         {
           "quote": "go-counsellor",
-          "note": "Juliet ends a lifetime of trust in the Nurse in a line and a half, and is left with no adult in the house on her side."
+          "note": "Juliet decides, as soon as the Nurse has left the room, never to confide in her again. Friar Laurence is now the only person who can help her."
         }
       ]
     },
     {
       "id": "fate",
       "name": "Fate, stars and accident",
-      "summary": "The Prologue calls the lovers star-cross’d before they appear, and the characters keep blaming the heavens. What the play actually stages is a chain of contingencies: a servant who cannot read, a plague quarantine, a friar who reaches the tomb moments too late.",
-      "development": "Romeo moves from a vague misgiving about the stars in 1.4 to defying them in 5.1, and in the tomb the Friar says that a greater power has thwarted the plan.",
+      "summary": "The Chorus calls the lovers ‘star-cross’d’ before they appear, and Romeo speaks of the stars and of fortune. The action also turns on chance and on what people decide: a servant who cannot read asks Romeo to read the guest list, Romeo chooses to fight Tybalt, and a plague quarantine holds up the Friar’s letter. The play does not say which matters most.",
+      "development": "Romeo has a misgiving about the stars in 1.4 and defies them in 5.1. In the tomb the Friar tells Juliet that ‘a greater power than we can contradict’ has defeated their plan.",
       "evidence": [
         {
           "quote": "star-crossd",
-          "note": "The Prologue gives away the ending before the lovers appear. ‘Take their life’ means both to be born and to die by their own hands."
+          "note": "The Prologue gives away the ending before the lovers appear. ‘Take their life’ can mean that they are born and also that they kill themselves."
         },
         {
           "quote": "fortunes-fool",
@@ -641,8 +641,8 @@
     {
       "id": "death",
       "name": "Love and death",
-      "summary": "Juliet says her grave will be her wedding bed within minutes of meeting Romeo, and the play sustains the equation: a bride laid out for a funeral, a tomb described as a lantern, a husband who imagines Death keeping his wife for a lover.",
-      "development": "What begins as courtly hyperbole in 1.5 is literalised in 4.5 when the wedding music is turned to a dirge, and again in 5.3.",
+      "summary": "Juliet says in 1.5 that if Romeo is married her grave is likely to be her wedding bed. The comparison comes back several times. Her father says that Death has married his daughter, she is laid in the vault in her best clothes, and Romeo imagines that Death is keeping her there as his mistress.",
+      "development": "In 1.5 the comparison of grave and wedding bed is a figure of speech. In 4.5 the food, flowers and music prepared for a wedding are used for a funeral, and in 5.3 the lovers die side by side in the vault.",
       "evidence": [
         {
           "quote": "teach-the-torches",
@@ -650,11 +650,11 @@
         },
         {
           "quote": "faint-cold-fear",
-          "note": "Before she drinks, Juliet imagines waking in the vault among her ancestors’ bones, and drinks anyway."
+          "note": "Before she drinks, Juliet imagines waking in the vault among her ancestors’ bones and going mad with fear."
         },
         {
           "quote": "happy-dagger",
-          "note": "Thirteen words and a stab. Calling her body the dagger’s sheath makes her death a consummation of the marriage."
+          "note": "Calling her own body the dagger’s sheath gives her death a sexual meaning as well as a violent one."
         }
       ]
     }
@@ -664,37 +664,37 @@
       "id": "sonnet-form",
       "name": "Sonnet form in dialogue",
       "definition": "Fourteen lines of rhymed iambic pentameter, here divided between two speakers.",
-      "inThisBook": "The Chorus speaks a sonnet, and then Romeo and Juliet build one together at the feast, each taking a quatrain, then sharing the third quatrain and the couplet: the form itself performs the meeting."
+      "inThisBook": "The Chorus speaks a sonnet before Acts I and II. At the feast Romeo and Juliet make one between them: he speaks the first quatrain, she speaks the second, and they share the last six lines, which end with a kiss."
     },
     {
       "id": "oxymoron",
       "name": "Oxymoron",
-      "definition": "Two contradictory terms yoked into a single phrase.",
-      "inThisBook": "Romeo’s loving hate and cold fire in Act I are a poet’s exercise; by 3.2 Juliet’s beautiful tyrant and damned saint are doing real work, because she has just been told her husband killed her cousin."
+      "definition": "Two contradictory words put together in one phrase.",
+      "inThisBook": "Romeo’s ‘loving hate’ and ‘cold fire’ in 1.1 are the common phrases of love poetry. In 3.2 Juliet calls him ‘beautiful tyrant’ and ‘damned saint’ when she has just learned that he has killed her cousin, and the contradictions describe what she actually feels."
     },
     {
       "id": "light-dark",
       "name": "Light and dark imagery",
-      "definition": "A repeated contrast of brightness and night used to organise a play’s images.",
-      "inThisBook": "The declarations happen at night and the street killings in the heat of the day: torches, a jewel in an ear, the sun at the window, and a tomb that Romeo says is full of light because Juliet is in it."
+      "definition": "A repeated contrast between light and darkness.",
+      "inThisBook": "Romeo says that Juliet teaches the torches to burn bright, compares her to a jewel in a dark ear and calls her the sun. In 3.2 she looks forward to night because it will bring him to her. In the tomb he says that her beauty makes the vault full of light."
     },
     {
       "id": "bawdy-prose",
       "name": "Prose and bawdy",
-      "definition": "Unmetered speech, often obscene, set against the verse of the main plot.",
-      "inThisBook": "Sampson, Gregory, Mercutio and the Nurse keep a running physical commentary on sex that the lovers’ verse never acknowledges; the two registers meet only when Juliet dismisses the Nurse."
+      "definition": "Obscene joking in prose, in a play that is mostly in verse.",
+      "inThisBook": "Sampson and Gregory open the play with jokes about rape and virginity. Mercutio and the Nurse talk about sex whenever they can, and not always in prose: the Nurse’s long story in 1.3 is printed as verse in modern editions. The lovers’ language is seldom coarse, though Juliet looks forward openly to her wedding night in 3.2."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
-      "definition": "The audience knows something the characters on stage do not.",
-      "inThisBook": "The Prologue removes suspense deliberately, so that the Nurse’s teasing, Capulet’s wedding plans and the whole of Act IV are watched by an audience already told how they end."
+      "definition": "The audience knows something that one or more of the characters do not.",
+      "inThisBook": "Because the Prologue has announced the deaths, the audience knows more than any character. It also knows in 3.4 that Juliet is already married while her father arranges a wedding, and in 4.5 that she is alive while her family mourns her."
     },
     {
       "id": "stichomythia",
       "name": "Stichomythia",
       "definition": "Rapid exchange of single lines between two speakers.",
-      "inThisBook": "The pilgrim exchange at the feast and the last calls of the balcony scene (‘Romeo!’ ‘My dear?’) run line for line, so the lovers sound like two halves of one speaker."
+      "inThisBook": "The lovers exchange single lines at the feast (‘Have not saints lips, and holy palmers too?’) and shorter ones at the end of the orchard scene (‘Romeo!’ ‘My dear?’). In 4.1 Juliet uses the same form to put off Paris without telling him the truth."
     }
   ],
   "quotations": [
@@ -705,14 +705,14 @@
       "reference": "Prologue.5",
       "stage": "act-1",
       "context": "The Prologue, spoken before any character appears.",
-      "analysis": "‘Take their life’ means both to be born and to kill themselves, so three words carry the plot. Shakespeare gives away the ending on purpose: the audience knows what happens and is asked how long it takes, a question the rest of the play answers in days and hours.",
+      "analysis": "‘Loins’ here means parents’ bodies, ‘foes’ are enemies, and ‘star-cross’d’ means unlucky because of the stars. The two foes are the Montagues and the Capulets.",
       "themes": [
         "fate",
         "feud"
       ],
       "techniques": [
-        "sonnet-form",
-        "dramatic-irony"
+        "dramatic-irony",
+        "sonnet-form"
       ],
       "characters": [
         "romeo",
@@ -731,7 +731,7 @@
       "reference": "1.1.59",
       "stage": "act-1",
       "context": "To Benvolio, who has drawn his sword only to separate the fighting servants.",
-      "analysis": "He hates a word before he hates a person: the grammar puts ‘peace’, ‘hell’, ‘all Montagues’ and ‘thee’ into the same list, as though they were the same kind of thing. It is the clearest statement in the play that the feud is an identity somebody would have to give up, more than a grievance.",
+      "analysis": "‘Drawn’ means with a sword in one’s hand. Tybalt is Juliet’s cousin. Benvolio is Romeo’s cousin, and is trying to stop a fight.",
       "themes": [
         "feud"
       ],
@@ -753,7 +753,7 @@
       "reference": "1.2.8",
       "stage": "act-1",
       "context": "Refusing, for the moment, Paris’s request for Juliet’s hand.",
-      "analysis": "This is the same man who in Act III gives his daughter until Thursday to marry or be turned out of doors, and he has not changed his opinion of her in between; he has only been contradicted. Shakespeare plants his reasonableness early so that the later scene registers as more than a bad temper.",
+      "analysis": "‘Wither’ means dry up, and ‘ripe’ means ready. Capulet is speaking to Paris, who wants to marry Juliet. She is thirteen.",
       "themes": [
         "authority"
       ],
@@ -778,7 +778,7 @@
       "reference": "1.5.42",
       "stage": "act-1",
       "context": "Seeing Juliet for the first time, across the Capulets’ hall.",
-      "analysis": "He does not know her name and is already making her a light source in a room full of torches. The imagery of brightness set in darkness runs from here to the tomb, where Romeo will call a burial vault a lantern; the play’s love scenes are all lit against black.",
+      "analysis": "An ‘Ethiope’ is a black African, and ‘dear’ here means precious. Romeo has just seen Juliet for the first time. He does not know who she is.",
       "themes": [
         "love",
         "death"
@@ -803,13 +803,12 @@
       "reference": "1.5.91",
       "stage": "act-1",
       "context": "The opening quatrain of the sonnet the lovers make between them at the feast.",
-      "analysis": "Romeo offers a quatrain and Juliet answers with one in the same rhyme scheme, which means she has recognised the form and chosen to complete it. Two strangers producing a single sonnet is the most economical way Shakespeare ever found to show people discovering they think alike, and it happens before either knows the other’s surname.",
+      "analysis": "To ‘profane’ is to treat a holy thing badly, a ‘shrine’ is a holy place, and ‘pilgrims’ are people who travel to one. These are Romeo’s first words to Juliet. Their first fourteen lines make a sonnet.",
       "themes": [
         "love"
       ],
       "techniques": [
-        "sonnet-form",
-        "stichomythia"
+        "sonnet-form"
       ],
       "characters": [
         "romeo",
@@ -828,7 +827,7 @@
       "reference": "1.5.135",
       "stage": "act-1",
       "context": "On being told by the Nurse that the young man is a Montague.",
-      "analysis": "The line is balanced on the word ‘only’, which does duty twice and means something different each time: sole love, sole hatred. ‘Too early’ and ‘too late’ inside one line is the play’s own clock complaining, four scenes before there is anything to be late for.",
+      "analysis": "‘Sprung’ means come. The Nurse has just told Juliet that Romeo is a Montague. Their two families are enemies.",
       "themes": [
         "love",
         "feud",
@@ -854,7 +853,7 @@
       "reference": "2.2.3",
       "stage": "act-2",
       "context": "In the Capulet orchard, seeing a light at the window above.",
-      "analysis": "Nine monosyllables and one name, which is unusually plain for a man who has spent Act I in elaborate paradoxes. The metaphor also reverses the scene’s conditions: it is the middle of the night, and he is describing a sunrise.",
+      "analysis": "The sun rises in the east. Romeo is in the Capulets’ garden at night, and has seen a light in Juliet’s window.",
       "themes": [
         "love"
       ],
@@ -878,12 +877,14 @@
       "reference": "2.2.33",
       "stage": "act-2",
       "context": "Alone at her window, unaware that Romeo is below.",
-      "analysis": "‘Wherefore’ means why (it is often misheard as where): she is asking why he has to be that particular man, and she answers her own question in the next three lines by offering to change her name instead. Within a minute of her first private speech she has proposed the practical solution the adults spend five acts failing to find.",
+      "analysis": "‘Wherefore’ means why, to ‘deny’ is to say that one does not belong to, and ‘wilt’ means will. Juliet does not know that Romeo is listening.",
       "themes": [
         "love",
         "feud"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "juliet",
         "romeo"
@@ -901,12 +902,14 @@
       "reference": "2.2.43",
       "stage": "act-2",
       "context": "Continuing the same speech, arguing with the word ‘Montague’.",
-      "analysis": "The argument is philosophically sound and turns out to be false in Verona, where names cost lives. Juliet is testing whether language can be separated from the world, and the rest of the play is the experiment failing: a name gets Mercutio killed and a letter that never arrives kills the rest.",
+      "analysis": "‘That which’ means the thing that. Juliet is still speaking about Romeo’s name. Her family and his are enemies.",
       "themes": [
         "feud",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "juliet"
       ],
@@ -923,12 +926,14 @@
       "reference": "2.2.118",
       "stage": "act-2",
       "context": "Refusing to exchange vows on the spot, in the middle of the orchard scene.",
-      "analysis": "Four uses of ‘too’ in two lines, and the simile is chosen for its speed: lightning is over before the word for it can be said. She sees the danger of haste more clearly than the Friar does, and proposes marriage twenty-five lines later anyway.",
+      "analysis": "‘Rash’ means done without thinking, ‘unadvised’ means unwise, and ‘ere’ means before. Juliet is speaking to Romeo. They met that evening.",
       "themes": [
         "haste",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "light-dark"
+      ],
       "characters": [
         "juliet"
       ],
@@ -944,8 +949,8 @@
       "speaker": "Juliet",
       "reference": "2.2.133",
       "stage": "act-2",
-      "context": "Called away by the Nurse, returning to the window for the third time.",
-      "analysis": "Verona runs on exchange (dowries, bonds of kinship, favours owed), and this is the one economy in the play that does not work by subtraction. The rhyme of ‘sea’ and ‘thee’ ties the scale of the image to the person it is addressed to, which is why the hyperbole does not sound like boasting.",
+      "context": "Said to Romeo shortly before the Nurse calls her in for the first time.",
+      "analysis": "‘Bounty’ is generosity, ‘boundless’ means without limits, and ‘infinite’ means without end. Juliet is speaking to Romeo from her window.",
       "themes": [
         "love"
       ],
@@ -966,8 +971,8 @@
       "speaker": "Juliet",
       "reference": "2.2.185",
       "stage": "act-2",
-      "context": "The end of the orchard scene, after three false exits.",
-      "analysis": "The couplet jokes about itself: she says good night twice and then promises to keep saying it until morning, which is what the preceding hundred lines have been doing. The oxymoron is conventional, and on stage it becomes literal: she cannot leave, and the scene keeps starting again.",
+      "context": "The end of the orchard scene, after Juliet has twice gone in and come back.",
+      "analysis": "‘Morrow’ means morning. Juliet has said good night to Romeo several times. They have agreed to get married the next day.",
       "themes": [
         "love",
         "haste"
@@ -992,7 +997,7 @@
       "reference": "2.3.21",
       "stage": "act-2",
       "context": "Gathering herbs at dawn, before Romeo arrives to ask for a wedding.",
-      "analysis": "He is talking about plants, and he has just said that the same flower cheers when smelt and kills when tasted. The couplet is also his own defence in advance: everything he does from here is a good thing misapplied, and he will use one of those flowers to fake a death.",
+      "analysis": "‘Virtue’ is goodness, ‘vice’ is wickedness, and ‘misapplied’ means wrongly used. Friar Laurence is gathering plants. Some of them can be used both as medicine and as poison.",
       "themes": [
         "fate",
         "death"
@@ -1014,7 +1019,7 @@
       "reference": "2.3.94",
       "stage": "act-2",
       "context": "The last line of the scene, as Romeo hurries him towards the wedding.",
-      "analysis": "It is the exit line of a scene in which the Friar has just agreed to marry two teenagers who met the previous night. The advice is sound, the speaker ignores it, and the consequence comes twice over: a messenger who does not arrive and a friar who arrives half a minute late.",
+      "analysis": "To ‘stumble’ is to trip. Friar Laurence is speaking to Romeo, who wants to be married that day.",
       "themes": [
         "haste"
       ],
@@ -1036,7 +1041,7 @@
       "reference": "2.6.9",
       "stage": "act-2",
       "context": "Waiting for Juliet at the cell, immediately before he marries them.",
-      "analysis": "The image is gunpowder meeting a flame, and the verb for their meeting is ‘kiss’. He is warning against the wedding he is about to perform, which is the pattern of his whole part: accurate diagnosis followed immediately by the opposite action.",
+      "analysis": "‘Triumph’ is victory, ‘powder’ is gunpowder, and to ‘consume’ is to burn up. Friar Laurence is speaking to Romeo. He is about to marry him to Juliet.",
       "themes": [
         "haste",
         "death",
@@ -1059,7 +1064,7 @@
       "reference": "3.1.86",
       "stage": "act-3",
       "context": "Stabbed under Romeo’s arm as Romeo tries to part the fighters.",
-      "analysis": "He curses both families, which is his right: he belongs to neither and is dying for a quarrel he has only ever mocked. He says it three times in twenty lines, and both houses go on to lose their children.",
+      "analysis": "A ‘plague’ is a terrible disease, and ‘sped’ here means killed. Mercutio is Romeo’s friend, and has been stabbed by Tybalt. The two houses are the Montagues and the Capulets.",
       "themes": [
         "feud"
       ],
@@ -1081,7 +1086,7 @@
       "reference": "3.1.131",
       "stage": "act-3",
       "context": "Standing over Tybalt’s body, told to run before the Prince arrives.",
-      "analysis": "Five words, and every one of them shifts the agency away from the man who has just done the killing. The whole play has this habit: the characters keep describing as fate a sequence of things they have chosen, and the audience has watched Romeo choose this one.",
+      "analysis": "‘Fortune’ means luck, and a ‘fool’ here is a plaything. Romeo has just killed Tybalt. He has been married to Juliet for about an hour.",
       "themes": [
         "fate",
         "feud"
@@ -1104,11 +1109,13 @@
       "reference": "3.5.192",
       "stage": "act-3",
       "context": "To Juliet, who has said she will not marry Paris.",
-      "analysis": "Four verbs with nothing between them, each one a worse outcome than the last, from a man who two acts earlier wanted her consent before anything was agreed. Neither her mother nor her nurse contradicts him, and the scene ends with Juliet alone on stage for the first time since the orchard.",
+      "analysis": "‘And’ here means if, and to ‘acknowledge’ is to admit to knowing. Capulet is speaking to Juliet, who has said that she will not marry Paris.",
       "themes": [
         "authority"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "capulet",
         "juliet"
@@ -1125,15 +1132,13 @@
       "speaker": "Juliet",
       "reference": "3.5.237",
       "stage": "act-3",
-      "context": "Alone, after the Nurse has advised her to marry Paris and forget Romeo.",
-      "analysis": "She ends a lifetime of intimacy in a line and a half, and she does it in verse to a woman who has just spoken prose. ‘Twain’ is a marriage word turned inside out: the one relationship in the play that predates the action is dissolved just as the Nurse becomes useless to her.",
+      "context": "Spoken as the Nurse leaves, after she has advised Juliet to marry Paris and forget Romeo.",
+      "analysis": "A ‘counsellor’ is someone who gives advice, ‘bosom’ here means heart, and ‘twain’ means two. The Nurse has told Juliet to marry Paris and to forget Romeo.",
       "themes": [
         "authority",
         "love"
       ],
-      "techniques": [
-        "bawdy-prose"
-      ],
+      "techniques": [],
       "characters": [
         "juliet",
         "nurse"
@@ -1151,7 +1156,7 @@
       "reference": "4.3.15",
       "stage": "act-4",
       "context": "Alone in her chamber with the Friar’s vial, having sent the Nurse away.",
-      "analysis": "She describes the drug’s effect before she has taken it: she has already imagined waking among her ancestors’ bones and is going through with it anyway. It is the longest she is left alone on stage, and she spends it testing the plan for flaws: what if the mixture fails, what if the Friar means to poison her, what if she wakes before Romeo comes.",
+      "analysis": "Juliet is alone. She is about to drink something that Friar Laurence has given her. It will make her look dead for forty-two hours.",
       "themes": [
         "death",
         "authority"
@@ -1174,12 +1179,14 @@
       "reference": "5.1.24",
       "stage": "act-5",
       "context": "In Mantua, on hearing from Balthasar that Juliet lies dead in the Capulet vault.",
-      "analysis": "The Prologue called him star-cross’d; here he answers the Prologue directly, and the defiance takes the form of doing exactly what the stars were said to have arranged. He is acting on news that is true as far as it goes; the Friar’s letter that would complete it never arrives, and that gap is the only thing wrong with the plan.",
+      "analysis": "To ‘defy’ is to refuse to obey. Romeo has just been told that Juliet is dead. She is not. Friar Laurence’s letter has not reached him.",
       "themes": [
         "fate",
         "haste"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "romeo"
       ],
@@ -1196,13 +1203,15 @@
       "reference": "5.3.121",
       "stage": "act-5",
       "context": "In the tomb, having drunk the poison beside Juliet’s body.",
-      "analysis": "He praises the tradesman for the quality of the goods, which is a startling thing to do in the middle of a suicide, and the compliment is about speed. The last words make the poison a kiss, so the drug and the marriage meet in one action.",
+      "analysis": "An ‘apothecary’ is a person who makes and sells medicines, and ‘quick’ means fast. Juliet is still asleep.",
       "themes": [
         "death",
         "haste",
         "love"
       ],
-      "techniques": [],
+      "techniques": [
+        "dramatic-irony"
+      ],
       "characters": [
         "romeo",
         "juliet"
@@ -1220,7 +1229,7 @@
       "reference": "5.3.172",
       "stage": "act-5",
       "context": "In the tomb, hearing the watch approach after the Friar has fled.",
-      "analysis": "‘I’ll be brief’, she says, and she keeps to it: no lament, no speech to the body, thirteen words and a stab. Calling her own body the dagger’s sheath makes the suicide a consummation.",
+      "analysis": "‘Happy’ here means lucky to be there, and a ‘sheath’ is a cover for a knife. Juliet has woken up and found Romeo dead. She stabs herself with his dagger.",
       "themes": [
         "death",
         "love"
@@ -1243,14 +1252,12 @@
       "reference": "5.3.313",
       "stage": "act-5",
       "context": "The last two lines of the play, over the bodies and the reconciled fathers.",
-      "analysis": "The Prince calls it a story, which is how Verona will be able to live with it: the fathers have just agreed to put up gold statues. Her name comes first and he is ‘her Romeo’, the one moment the title order is reversed, and his name makes the closing rhyme.",
+      "analysis": "‘Woe’ is great unhappiness. The Prince of Verona is speaking. These are the last two lines of the play.",
       "themes": [
         "feud",
         "fate"
       ],
-      "techniques": [
-        "dramatic-irony"
-      ],
+      "techniques": [],
       "characters": [
         "juliet",
         "romeo",
@@ -1291,7 +1298,7 @@
     {
       "year": 1597,
       "label": "First Quarto printed by John Danter",
-      "detail": "An Excellent conceited Tragedie of Romeo and Iuliet; the title page claims frequent public performance by the Lord Hunsdon’s Servants.",
+      "detail": "An Excellent conceited Tragedie of Romeo and Iuliet; its title page claims frequent public performance by the Lord Hunsdon’s Servants.",
       "kind": "work"
     },
     {
@@ -1321,7 +1328,7 @@
     {
       "year": 1867,
       "label": "Gounod’s Roméo et Juliette",
-      "detail": "The opera makes the love plot the musical engine and gives the lovers extended duets.",
+      "detail": "Gounod’s opera, with a libretto by Jules Barbier and Michel Carré, is first performed in Paris. The lovers have four duets.",
       "kind": "reception"
     },
     {
@@ -1372,7 +1379,7 @@
       "name": "London",
       "lat": 51.5074,
       "lon": -0.1278,
-      "note": "Where the 1597 quarto was printed, its title page naming the Lord Hunsdon’s Servants as the company."
+      "note": "Where the 1597 quarto was printed. Its title page names the Lord Hunsdon’s Servants as the company."
     }
   ],
   "criticalViews": [
@@ -1380,7 +1387,7 @@
       "critic": "Samuel Pepys",
       "work": "Diary",
       "year": "1662",
-      "summary": "Pepys saw the play on 1 March 1662 and called it ‘the worst that ever I heard in my life’. He also thought the actors poorly prepared. His entry is one of the earliest recorded responses to a performance."
+      "summary": "Pepys saw the play on 1 March 1662 and called it ‘the worst that ever I heard in my life’. He also thought it badly acted."
     },
     {
       "critic": "Coppélia Kahn",

@@ -14,7 +14,7 @@
   "difficulty": 5,
   "lengthNote": "About 2,800 lines. Act V Scene 2 takes up some 900 of them, the longest scene in Shakespeare, and Berowne speaks more than anyone else in the play",
   "openingLine": "Let fame, that all hunt after in their lives,",
-  "summary": "Four men swear off women, food and sleep for three years, and break the oath within a day of four women arriving on state business. What follows is made almost entirely of language: sonnets read aloud in a park while three men hide in the bushes, two letters delivered to the wrong hands, a schoolmaster’s Latin, a Spaniard’s prose, a masque of counterfeit Russians. The women win every exchange, and when a messenger brings news of a death in the last minutes they set the men a year of waiting instead of marrying them. It is the only Shakespeare comedy that ends with nobody married.",
+  "summary": "The King of Navarre and three of his lords swear to study for three years. They promise to eat and sleep very little, and not to see any women. Then the Princess of France arrives on business with three of her ladies, and all four men fall in love. Each of them writes a poem in secret, and they are all found out. They visit the ladies disguised as Russians, and the ladies make fun of them. At the end the Princess hears that her father has died. The ladies tell the men to wait for a year before they ask again.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Project Gutenberg text of the Complete Works of William Shakespeare (eBook 100)",
@@ -26,17 +26,17 @@
       "id": "act-1",
       "label": "Act I",
       "title": "The oath, and Costard arrested",
-      "summary": "Navarre and three friends sign a three-year statute against sleep, food and the sight of women. Berowne objects to every clause, points out that a French embassy is already on its way, and signs anyway. Within minutes Costard is arrested for being taken with Jaquenetta, and Armado, who reported him, admits he wants her himself.",
+      "summary": "The King of Navarre and three of his lords sign an agreement to study for three years, and to see no women in that time. Berowne says that they will not be able to keep it, and reminds the King that the Princess of France is coming to see him, but he signs all the same. Costard, a countryman, has already been caught with a girl called Jaquenetta. The man who reported him, a Spaniard called Don Armado, admits in the next scene that he is in love with her himself.",
       "scenes": [
         {
           "ref": "1.1",
           "title": "The schedule",
-          "summary": "The King reads out the rules of his academy; Berowne argues against study, signs, and hears the first case brought under the new law."
+          "summary": "The King reads out the rules. Berowne argues with them and then signs. Costard is told that he will have to live on bran and water for a week."
         },
         {
           "ref": "1.2",
           "title": "Armado in love",
-          "summary": "Armado spars with his page Moth, is given Costard to keep, trades a dozen short lines with Jaquenetta, and resolves to write a sonnet."
+          "summary": "Armado tells his page Moth that he is in love. Costard is given to him to guard."
         }
       ]
     },
@@ -44,12 +44,12 @@
       "id": "act-2",
       "label": "Act II",
       "title": "The Princess arrives",
-      "summary": "The Princess of France arrives to settle a debt of a hundred thousand crowns and the ownership of Aquitaine. Navarre will not let her through the gate, so she negotiates standing outside it. Three of the men go to Boyet afterwards to ask the names of the women they have picked out, which tells the audience how much attention the courtship has had.",
+      "summary": "The Princess of France has come to talk about money, and about who owns part of Aquitaine. Because of his oath the King will not let her into his palace, and she has to stay in a tent in the park. Berowne and Rosaline, one of her ladies, have met before, and make jokes at each other’s expense. When the King has gone, his three lords come back one at a time to ask Boyet, who has come with the Princess, about the ladies.",
       "scenes": [
         {
           "ref": "2.1",
           "title": "Outside the gates",
-          "summary": "Boyet flatters, the Princess will have none of it, the Aquitaine accounts are disputed and adjourned, and three of the four men have to ask Boyet who their ladies are."
+          "summary": "The Princess and the King discuss Aquitaine. Boyet, who is one of her lords, tells her that the King has fallen in love with her."
         }
       ]
     },
@@ -57,12 +57,12 @@
       "id": "act-3",
       "label": "Act III",
       "title": "Costard carries two letters",
-      "summary": "Armado sends Costard with a letter for Jaquenetta. Berowne, five minutes later, sends the same man with a poem for Rosaline. Nobody checks. The scene ends with Berowne alone, working out in thirty lines of self-disgust how a man who spent Act I mocking lovers has become one, and deciding to write anyway.",
+      "summary": "Armado sets Costard free and gives him a letter to take to Jaquenetta. A few minutes later Berowne gives him another, for Rosaline. Each of them pays him, and he compares the two sums. When Berowne is alone he is angry with himself for being in love, since he has always laughed at people who were.",
       "scenes": [
         {
           "ref": "3.1",
           "title": "Remuneration and guerdon",
-          "summary": "Moth and Armado play with words until Costard is freed and hired twice over; Berowne admits he is in love and curses Cupid at length."
+          "summary": "Armado sets Costard free so that he can carry a letter. Berowne gives him another one, and complains about Cupid."
         }
       ]
     },
@@ -70,22 +70,22 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "The letters misdelivered, and the four men exposed",
-      "summary": "The Princess hunts a deer and is handed Armado’s letter by mistake. Holofernes and Nathaniel are handed Berowne’s and send it straight to the King. Then, in the park, three of the men in turn read their love poems aloud while the others listen from hiding, and Berowne, caught last, argues the oath away for all of them.",
+      "summary": "Costard mixes up the letters. The Princess is given the one from Armado, and Jaquenetta takes Berowne’s poem to the schoolmaster, Holofernes, who sends her to the King with it. In the park the King reads out a love poem, and does not know that Berowne is listening. Then Longaville comes in with a poem, and then Dumaine, and each of them is overheard by the others. Berowne laughs at them all until Jaquenetta comes in with his own. They ask him to prove that they have done nothing wrong, and decide to go and court the ladies.",
       "scenes": [
         {
           "ref": "4.1",
           "title": "The hunt",
-          "summary": "The Princess shoots for praise and knows it; Costard delivers Armado’s letter to her instead of Jaquenetta, and Boyet reads it out."
+          "summary": "The Princess goes hunting. Costard gives her the wrong letter, and Boyet reads it aloud."
         },
         {
           "ref": "4.2",
           "title": "The schoolmaster",
-          "summary": "Holofernes praises the deer in Latin and English, extemporises a poem on the letter L, and hears Berowne’s sonnet read well enough to know it must go to the King."
+          "summary": "Holofernes and Nathaniel, the curate, talk about the deer that the Princess has killed. Jaquenetta brings them Berowne’s poem."
         },
         {
           "ref": "4.3",
           "title": "The overhearing",
-          "summary": "King, Longaville and Dumaine each read a sonnet aloud and each is overheard; Berowne mocks all three, is exposed by his own torn letter, and turns the oath inside out."
+          "summary": "The four men find out that they have all broken their oath. Berowne makes a long speech to show that they were right to do it."
         }
       ]
     },
@@ -93,17 +93,17 @@
       "id": "act-5",
       "label": "Act V",
       "title": "The Russians, the Nine Worthies and Marcadé’s news",
-      "summary": "Holofernes casts the Nine Worthies. Warned in advance by Boyet, the women mask and swap the men’s gifts so that every disguised Russian courts the wrong woman. The pageant is heckled to a standstill, Costard announces Jaquenetta is pregnant, and Marcadé arrives with news that the Princess’s father is dead. The women leave, setting each man a year’s task.",
+      "summary": "The men send the ladies presents, and come to see them dressed as Russians. Boyet has warned the ladies, who put on masks and exchange the presents, so that each man courts the wrong woman and is laughed at for it later. The villagers put on a show about nine famous heroes, and the lords make fun of them. Then a messenger brings the Princess the news that her father, the King of France, is dead, and she has to go home. The ladies tell the men to wait a year for an answer. The King is to spend it in a hermitage, and Berowne must try to make the sick laugh in a hospital.",
       "scenes": [
         {
           "ref": "5.1",
           "title": "Casting the Worthies",
-          "summary": "Holofernes, Nathaniel, Armado, Moth, Costard and Dull agree on an entertainment, with the page complaining that the learned men eat words."
+          "summary": "Holofernes and Armado plan a show about the Nine Worthies."
         },
         {
           "ref": "5.2",
           "title": "Favours, Worthies, Marcadé",
-          "summary": "The women exchange tokens and wreck the Muscovite masque; the pageant collapses under heckling; death arrives; four proposals are deferred for a twelvemonth, and two songs close the play."
+          "summary": "The ladies trick the men, and the show is a failure. News comes that the King of France has died. The play ends with two songs."
         }
       ]
     }
@@ -113,8 +113,8 @@
       "id": "berowne",
       "name": "Berowne",
       "role": "The lord who argues against the oath, signs it, and breaks it first",
-      "summary": "He sees through the academy in Act I, lists everything wrong with it, and puts his name to the schedule anyway. His wit is the fastest on stage and he uses it on everyone, including himself, which is why the play gives him the longest speech in its defence of love and then makes him renounce that style completely in Act V.",
-      "clue": "The only man who argues against the oath before signing it, and the only one sentenced to a year in a hospital.",
+      "summary": "Berowne is the cleverest of the four men. He says from the start that the oath is foolish, and signs it because his friends have. He makes fun of the others for falling in love until he is caught himself, and then finds excellent reasons for breaking his word. At the end Rosaline tells him that his jokes hurt people. He is to spend a year in a hospital, trying to make the patients laugh.",
+      "clue": "He says that nobody will be able to keep the oath, and then signs it.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -157,8 +157,8 @@
       "id": "rosaline",
       "name": "Rosaline",
       "role": "The lady who matches Berowne line for line and sets his penance",
-      "summary": "She beats him in their first exchange in Act II before either has been introduced, leads the counter-masque in Act V, and ends by sending him to a hospital for a year to make the dying laugh. She is the one character who says plainly what a jest is worth and who decides it, and her judgement closes the play’s argument about wit.",
-      "clue": "She dances with him in Brabant before the play begins, and sends him to the speechless sick after it ends.",
+      "summary": "Rosaline, one of the Princess’s ladies, is as quick as Berowne and gets the better of him when they first meet. She has dark hair and black eyes, which were not fashionable, and he argues at length that they ought to be. She would like to make him suffer for his conceit. When he asks her to marry him she tells him what she has heard about him: he laughs at everyone, and does not care whom he hurts.",
+      "clue": "She tells a man who makes fun of everyone to go and make jokes to people who are dying.",
       "firstAppearance": "2.1",
       "relationships": [
         {
@@ -185,7 +185,7 @@
         },
         {
           "to": "king-of-navarre",
-          "label": "wooed by mistake in the masque",
+          "label": "wooed by mistake, in the masque, by",
           "kind": "doubling",
           "stages": [
             "act-5"
@@ -197,8 +197,8 @@
       "id": "king-of-navarre",
       "name": "The King of Navarre",
       "role": "Founder of the academy, also called Ferdinand",
-      "summary": "He writes a three-year statute, suspends it within an hour for a visiting princess, and is the first of the four to be overheard reading a love poem. He wants Navarre to be the wonder of the world and keeps choosing the version of the rule that suits the moment. At the end he is sent to a hermitage to live the withdrawal he had planned as a route to fame.",
-      "clue": "The man who invented the rule he breaks first, and who is ordered to keep it alone for a year.",
+      "summary": "The King wants his court to be famous for learning. He makes the rules and breaks the first of them the same day, because he has to speak to the Princess. He falls in love with her, and reads his poem to her aloud in the park when he thinks that he is alone. When she hears that her father is dead he still asks her to marry him, and she tells him to live like a hermit for a year.",
+      "clue": "He makes a law that no woman may come near his court, and then remembers that a princess is on her way.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -242,13 +242,13 @@
       "id": "princess-of-france",
       "name": "The Princess of France",
       "role": "Ambassador for her father, and queen before the play ends",
-      "summary": "She comes to recover Aquitaine and a hundred thousand crowns, is refused entry, and conducts the business from a tent. She refuses Boyet’s flattery in her first speech and knows exactly what her own deer-shooting is worth. When Marcadé arrives she becomes a queen in mourning, and she is the one who fixes the terms on which any of the four courtships may continue.",
-      "clue": "She is kept outside the gate for the whole play and is the only person in it with state business to finish.",
+      "summary": "The Princess has come in place of her father, who is ill. She is annoyed at being kept out of the palace, but is polite about it, and she does not like being flattered. She stops to think about what is right even when she goes hunting, and wants the villagers’ show to have a fair hearing. At the end she becomes Queen of France, and tells the King that she cannot promise to marry him when they have known each other for so short a time.",
+      "clue": "She has come to talk business with a king, and has to sleep in a tent in his park.",
       "firstAppearance": "2.1",
       "relationships": [
         {
           "to": "king-of-navarre",
-          "label": "kept outside his gates by, then courted",
+          "label": "kept outside the gates by, then courted by",
           "kind": "love",
           "stages": [
             "act-2",
@@ -257,7 +257,7 @@
         },
         {
           "to": "boyet",
-          "label": "sends ahead as her messenger",
+          "label": "sends ahead as a messenger",
           "kind": "service",
           "stages": [
             "act-2",
@@ -271,7 +271,7 @@
         },
         {
           "to": "costard",
-          "label": "lets his pageant go on, over the King’s objection",
+          "label": "insists on hearing the pageant of",
           "kind": "ally",
           "stages": [
             "act-5"
@@ -283,13 +283,13 @@
       "id": "boyet",
       "name": "Boyet",
       "role": "The lord attending the Princess, and the play’s best reader of faces",
-      "summary": "He flatters in his first speech and is told to stop. Afterwards he reads Navarre’s infatuation off the King’s own eyes and reports it, overhears the Muscovite rehearsal from under a sycamore and warns the women, then heckles the Nine Worthies. Berowne calls him a pedlar of wit and blames him for wrecking the masque, which is what he did.",
-      "clue": "He hides under a sycamore, hears the whole plan and tells the women before the maskers arrive.",
+      "summary": "Boyet is a lord who looks after the Princess and her ladies, flatters them, and is teased for it. He sees at once that the King is in love. It is he who overhears the men planning to dress up as Russians and warns the ladies, and he makes jokes all through the villagers’ show. Berowne finds him hard to forgive.",
+      "clue": "He lies down for a rest under a tree, and hears the King planning to disguise himself.",
       "firstAppearance": "2.1",
       "relationships": [
         {
           "to": "princess-of-france",
-          "label": "serves as envoy",
+          "label": "envoy of",
           "kind": "service",
           "stages": [
             "act-2",
@@ -298,7 +298,7 @@
         },
         {
           "to": "berowne",
-          "label": "attacked by, after the masque",
+          "label": "blamed, after the masque, by",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -306,7 +306,7 @@
         },
         {
           "to": "moth",
-          "label": "puts out of his part as herald of the masque",
+          "label": "interrupts, in the masque,",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -326,13 +326,13 @@
       "id": "armado",
       "name": "Don Adriano de Armado",
       "role": "A Spanish gentleman kept at court for entertainment",
-      "summary": "He reports Costard for being taken with Jaquenetta and is in love with her himself by the end of the scene. His prose is the most elaborate in the play, built of clauses that make a walk in the park sound like a military dispatch. By Act V he has no shirt, a challenge on his hands, and a vow to hold the plough for Jaquenetta for three years.",
-      "clue": "He writes the letter that condemns Costard for the offence he is committing himself.",
+      "summary": "Don Armado is a Spaniard who lives at the King’s court, where he is thought funny because of the long words he uses. He is too poor to have a shirt under his coat, and is ashamed of being in love with a country girl. At the end it is said that Jaquenetta is going to have his child, and for her sake he promises to work on a farm for three years.",
+      "clue": "He has Costard arrested for being with a girl, and then tells his page that he is in love with her.",
       "firstAppearance": "1.2",
       "relationships": [
         {
           "to": "jaquenetta",
-          "label": "in love with, and the father of her child",
+          "label": "in love with, and said to be the father of the child of",
           "kind": "love",
           "stages": [
             "act-1",
@@ -359,7 +359,7 @@
         },
         {
           "to": "costard",
-          "label": "reports, then jailer of, then challenged by",
+          "label": "reports, then guards, then is challenged by",
           "kind": "enemy",
           "stages": [
             "act-1",
@@ -372,8 +372,8 @@
       "id": "moth",
       "name": "Moth",
       "role": "Armado’s page, and the fastest wit in the subplot",
-      "summary": "He takes his master apart in every exchange they have, proves that three years of study can be done in two words, and is the one who says what the learned men are doing with language when he calls it a feast whose scraps they have stolen. Cast as Hercules in minority, he is sent on to strangle a snake and sent off again before he can speak.",
-      "clue": "A page small enough to play Hercules as a baby, who out-argues everyone who owns him.",
+      "summary": "Moth is Armado’s page, a small boy who is much cleverer than his master and makes fun of him all the time, not always noticed. When the lords are disguised as Russians he is given a speech to make for them, and forgets it because the ladies turn their backs. In the show he plays Hercules as a baby. His name was probably pronounced ‘mote’, a speck of dust.",
+      "clue": "He plays the strongest man in the world, because he is too small for any other part.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -396,7 +396,7 @@
         },
         {
           "to": "holofernes",
-          "label": "beats at his own vowels",
+          "label": "wins a battle of wits with",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -404,7 +404,7 @@
         },
         {
           "to": "berowne",
-          "label": "coached by, as herald of the masque",
+          "label": "coached for the masque by",
           "kind": "service",
           "stages": [
             "act-5"
@@ -416,8 +416,8 @@
       "id": "costard",
       "name": "Costard",
       "role": "A countryman arrested in the first scene for keeping company with Jaquenetta",
-      "summary": "He is the first person punished under the new statute and the only character employed by both plots, carrying Armado’s letter and Berowne’s poem and mixing them up. He treats every word he is given as a coin to be valued, and in the last scene he is the one who tells the court that Jaquenetta is pregnant, which stops the pageant dead.",
-      "clue": "He is paid a remuneration by one master and a guerdon by the next, and prices both.",
+      "summary": "Costard is a countryman who is caught with Jaquenetta and does not deny it. Armado and Berowne both pay him to carry letters, and he gives each of them to the wrong person. In the show he plays Pompey. When Nathaniel forgets his words Costard is sorry for him, and tells the lords that he is a good neighbour and a good bowler. He also tells everyone that Jaquenetta is pregnant.",
+      "clue": "He is given a ‘remuneration’ and then a ‘guerdon’, and finds that the second is worth more.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -461,13 +461,13 @@
       "id": "holofernes",
       "name": "Holofernes",
       "role": "A schoolmaster who corrects everyone’s Latin",
-      "summary": "He describes a dead deer in Latin and English at once, writes a poem that plays on the letter L, and objects to people who say ‘dout’ without the b. He is ridiculous, and he is also the only man in the play who reads Berowne’s sonnet properly and sends it where it belongs. The lords bait him out of the pageant, and his exit line is the plainest complaint in the play.",
-      "clue": "He casts himself as three of the Nine Worthies and is heckled off the stage as Judas.",
+      "summary": "Holofernes is a schoolmaster who shows off his Latin, criticises the way other people speak and uses several words where one would do. Nathaniel admires him. He takes several of the parts in the villagers’ show himself, and when he comes on as Judas Maccabaeus the lords make so many jokes that he cannot go on. He tells them that this is not kind.",
+      "clue": "He takes three of the parts in a play himself, and is laughed off the stage.",
       "firstAppearance": "4.2",
       "relationships": [
         {
           "to": "jaquenetta",
-          "label": "sends to the King with Berowne’s letter",
+          "label": "sends Berowne’s letter to the King by",
           "kind": "service",
           "stages": [
             "act-4"
@@ -491,7 +491,7 @@
         },
         {
           "to": "berowne",
-          "label": "baited by, as Judas",
+          "label": "mocked, in the part of Judas, by",
           "kind": "enemy",
           "stages": [
             "act-5"
@@ -503,13 +503,13 @@
       "id": "jaquenetta",
       "name": "Jaquenetta",
       "role": "A countrywoman, and the cause of the first arrest",
-      "summary": "She has fewer than twenty lines and sets most of the plot moving. Costard is jailed for being seen with her, Armado falls for her in one exchange of six short answers, and she carries Berowne’s misdirected sonnet to the schoolmaster, who sends it to the King. In the last scene Costard announces she is two months pregnant, and Armado vows three years at the plough.",
-      "clue": "Six flat answers to Armado in Act I, and a pregnancy announced in the middle of the Nine Worthies.",
+      "summary": "Jaquenetta is a dairymaid, for whose sake Costard is arrested and Armado falls in love. She cannot read. When Costard gives her Berowne’s poem by mistake she takes it to be read, and Holofernes sends her to the King with it, which is how Berowne is found out. We are told in the last scene that she is two months pregnant.",
+      "clue": "She cannot read the letter that she has been given, and takes it to the schoolmaster.",
       "firstAppearance": "1.2",
       "relationships": [
         {
           "to": "armado",
-          "label": "loved by, and bound to at the end",
+          "label": "loved by",
           "kind": "love",
           "stages": [
             "act-1",
@@ -534,7 +534,7 @@
         },
         {
           "to": "holofernes",
-          "label": "sent by, to carry the letter to the King",
+          "label": "sent to the King with a letter by",
           "kind": "service",
           "stages": [
             "act-4"
@@ -547,88 +547,88 @@
     {
       "id": "language",
       "name": "Words and value",
-      "summary": "Everyone in the play treats words as things they own and can spend. Costard prices remuneration at three farthings and finds guerdon elevenpence farthing better. Holofernes hoards Latin, Armado hoards clauses, Nathaniel copies good phrases into a notebook, and Moth says the learned men have been at a feast of languages and stolen the scraps.",
-      "development": "In Act I the men sign away three years for the fame of having studied. By Act V Berowne swears off taffeta phrases and promises russet yeas and honest kersey noes, and the last thing the play offers is two songs about cuckoos, frozen milk and a greasy kitchen maid."
+      "summary": "Nearly everybody in the play likes to show off with words. Armado uses long sentences to say simple things, Holofernes puts Latin into everything, and the lords write love poems. Costard has a more practical method. He finds out what a new word means by looking at the money he has been given.",
+      "development": "Costard learns ‘remuneration’ in 3.1. Moth laughs at the scholars in 5.1. In 5.2 Berowne says that from now on he will speak plainly."
     },
     {
       "id": "rhetoric",
       "name": "Persuasion and proof",
-      "summary": "Berowne can argue any case. He argues against study and signs the schedule, argues that necessity excuses perjury, then argues in some seventy lines that love is the only real learning and that breaking the oath is a religious duty. Nobody on stage answers the argument; the women simply decline to act on it.",
-      "development": "The men’s case gets better and better and persuades nobody who matters. The Princess answers it once, in Act V, when the King asks for her love at the latest minute of the hour: the time, she says, is too short to make a world-without-end bargain in, and the argument stops there."
+      "summary": "Berowne can find good reasons for anything. In 1.1 he argues against studying. In 4.3 he argues that the men have to break their oath, because they can learn more from women than from books. The ladies are not interested in clever arguments, and want to know whether the men can keep a promise.",
+      "development": "Berowne argues with the King in 1.1, and defends all four of them in 4.3. In 5.2 the Princess says that she cannot trust the King’s oath, because he has broken one already."
     },
     {
       "id": "knowledge",
       "name": "Study",
-      "summary": "The academy is founded to make Navarre the wonder of the world, with fame as the stated prize. Berowne’s objection in Act I is that plodders win nothing except the right to quote other men’s books, and that giving a name to every fixed star is not the same as knowing anything.",
-      "development": "Berowne replaces the library with women’s eyes and calls them the books, the arts, the academes. The ending replaces both: a hermitage for the King, a hospital ward for Berowne, and a year’s wait for men who wanted three years of reading."
+      "summary": "The King thinks that he and his friends will become famous if they study hard enough. Berowne objects that people who read all the time learn only what somebody else has said. The play seems to agree with him, for the two men in it who have read a great deal, Holofernes and Nathaniel, are laughed at.",
+      "development": "The rules are read out in 1.1. We meet Holofernes in 4.2. In 4.3 Berowne says that women’s eyes are the best books."
     },
     {
       "id": "performance",
       "name": "Courtship",
-      "summary": "Each of the four men writes a love poem and is found out: three are read aloud by their authors and overheard, and Berowne’s is read by a curate to a country wench. Then all four put on Russian costume and send a boy ahead with a prepared speech. The women watch the rehearsal reported by Boyet before they see the performance, and they know it is a performance before a word is spoken.",
-      "development": "The masque fails because the women swap favours and each man courts the wrong woman, proving that the show never depended on who was inside it. When the men return as themselves the Princess asks for confession, and after Marcadé the courtship games stop for good."
+      "summary": "The men write poems, send presents and dress up as Russians. The ladies take it for a game, and play tricks on them in return. When the news of the French king’s death comes, the men find that they have not been taken seriously.",
+      "development": "The men read their poems in 4.3. The Russians come in 5.2, and each of them courts the wrong lady. Later in the scene the ladies say that they thought it was all a joke."
     },
     {
       "id": "gender",
       "name": "Judgement",
-      "summary": "The women are lodged in a field and have the better position from the start. The Princess refuses Boyet’s flattery in her first speech, catches the King out on the Aquitaine accounts, and directs the counter-masque. Rosaline names what a jest is worth and to whom, and sets the terms Berowne must meet.",
-      "development": "In Act IV the women are the objects of four love poems. In Act V they are the ones handing out sentences: a hermitage, a hospital, a twelvemonth and a day. The play’s last judgement on every male performance in it is delivered by the four people it was aimed at."
+      "summary": "The ladies understand what is going on better than the men do. They know that the Russians are coming, and make fools of them. At the end it is they who decide what will happen, and the men have to do as they are told for a year.",
+      "development": "The Princess corrects Boyet and the King in 2.1. The ladies trick the men in 5.2, and later in the same scene give each of them a task."
     },
     {
       "id": "desire",
       "name": "The oath and desire",
-      "summary": "The statute forbids women, and desire is already inside the gates when it is signed. Costard is arrested in the first scene for being taken with Jaquenetta; Armado, who reported him, is in love with her himself by the end of the second; and Berowne is writing sonnets before the third act is over.",
-      "development": "Desire starts as a legal offence with a penalty attached and ends as a pregnancy announced in the middle of a pageant. Armado’s vow to hold the plough for Jaquenetta for three years is the only promise in the play that anybody is actually keeping when the curtain falls."
+      "summary": "The oath says that nobody may speak to a woman for three years. Costard breaks it in the first scene, and Armado falls in love in the second. By the end of Act III Berowne has to confess that he is in love himself, and the King and the other two are soon found to be no better. Young men, he says, are not made to live like this.",
+      "development": "Costard is arrested in 1.1. Berowne admits that he is in love in 3.1, and the others are found out in 4.3."
     },
     {
       "id": "time",
       "name": "Time and measurement",
-      "summary": "The play measures everything. Three years of study, a hundred thousand crowns, a year’s imprisonment for being taken with a wench, three farthings for a word, love asked for at the latest minute of the hour. The Princess is the one who notices that the courtships have had no time in them at all, and who supplies the missing year.",
-      "development": "The men set a three-year term in Act I and abandon it in Act IV. The women set a twelve-month term in Act V and leave to keep it. Berowne says a twelvemonth is too long for a play, which is the only complaint about the ending the play does not answer."
+      "summary": "The King plans for three years and does not last a week. The Princess takes time more seriously. They have not known one another for long enough, she says, to decide to spend their lives together, and she asks for a year. The whole play takes place in a few days.",
+      "development": "The oath in 1.1 is for three years. In 5.2 the ladies tell the men to wait for a year and a day. Berowne says that this is too long for a play."
     }
   ],
   "techniques": [
     {
       "id": "wordplay",
       "name": "Punning",
-      "definition": "Playing on a word’s second meaning so that both senses are live together.",
-      "inThisBook": "Light runs through Act V as brightness, weight and loose behaviour in the same exchange between Rosaline and Katharine. Holofernes builds a whole poem out of adding an L to sore. The play is thick with puns, and most of them are in the mouths of people trying to win."
+      "definition": "Using a word in two senses at once.",
+      "inThisBook": "In 5.2 Rosaline and Katharine use the word ‘light’ to mean bright, not heavy, and not respectable. Holofernes makes a poem out of ‘sore’ and ‘sorel’, which are names for deer of different ages."
     },
     {
       "id": "sonnet-form",
       "name": "Sonnets inside the play",
-      "definition": "A complete fourteen-line poem set into the dialogue and spoken as a written object.",
-      "inThisBook": "Four of them are read aloud: Berowne’s to Rosaline in Act IV Scene 2, then the King’s, Longaville’s and Dumaine’s in the overhearing scene. Each is a competent example of the fashion. Hearing four in a row makes the fashion audible, and the feeling underneath it much harder to hear."
+      "definition": "A complete fourteen-line poem, read aloud or spoken as part of the play.",
+      "inThisBook": "Berowne’s poem is read out in 4.2, and the other men read theirs in 4.3. The King’s has two lines too many for a sonnet, and Dumaine’s is not a sonnet at all. Three of the four were printed separately in 1599, in a book called The Passionate Pilgrim."
     },
     {
       "id": "song",
       "name": "The two songs",
-      "definition": "A sung passage set outside the dialogue, free to say what the speaking characters cannot.",
-      "inThisBook": "Spring and Winter close the play with cuckoo-buds, ploughmen’s clocks, frozen milk and a maid keeling a pot. Nothing in either song is courtly, and after five acts of taffeta phrases they are the plainest speech the audience hears from the stage."
+      "definition": "Words that are sung in the course of a play. They may comment on the action or simply interrupt it.",
+      "inThisBook": "The songs at the end are about spring and winter. They mention flowers, birds, cold hands, coughing in church and a woman washing a pot. The cuckoo’s song was a joke about unfaithful wives."
     },
     {
       "id": "double-plot",
       "name": "The subplot",
-      "definition": "A second story running beside the first, repeating its problem in another key.",
-      "inThisBook": "Armado, Moth, Costard, Jaquenetta, Holofernes and Nathaniel are doing what the lords are doing: writing letters, showing off learning, staging entertainments, falling in love against orders. The lords laugh at them for it in Act V, not long after being caught doing the same things themselves."
+      "definition": "A second story told beside the main one, with a similar situation in it.",
+      "inThisBook": "Armado writes a love letter, as the lords do, and the villagers put on a show in costume just after the lords have done so. The lords, who have made fools of themselves as well, laugh at them."
     },
     {
       "id": "disguise",
       "name": "The Muscovite masque",
       "definition": "Characters concealing their identity, so that the audience knows more than the people on stage do.",
-      "inThisBook": "The men arrive in Russian habit with a rehearsed speech. The women mask too and swap the gifts each man sent, so that every whispered vow lands on the wrong ear. The disguise fails twice over: the women know who is under it, and the men do not know who they are talking to."
+      "inThisBook": "The men come dressed as Russians. The ladies have changed masks and presents, so that each man looks for the present that he sent and courts the wrong woman."
     },
     {
       "id": "set-piece",
       "name": "The overhearing scene",
-      "definition": "A self-contained episode built to a single effect and complete in itself.",
-      "inThisBook": "Act IV Scene 3 stacks four men in one park. Berowne hides, the King comes in and reads, the King hides, Longaville comes in and reads, and so on, until Berowne steps out to whip hypocrisy and is exposed by his own torn letter. The structure is a machine, and every man in it thinks he is the audience."
+      "definition": "A scene that is complete in itself and could almost be performed alone.",
+      "inThisBook": "In 4.3 Berowne hides from the King, the King hides from Longaville, and Longaville hides from Dumaine. Then they come out in the opposite order, each of them scolding the man he has been listening to for a fault that he shares."
     },
     {
       "id": "idiolect",
       "name": "Idiolect",
-      "definition": "A speech habit belonging to one character alone, so that they can be recognised before they are named.",
-      "inThisBook": "Armado writes in nested clauses that postpone the verb. Holofernes doubles every English word with its Latin twin. Costard hears words as coins. Moth answers in two-beat replies. Boyet can read a man’s face out loud. Few speeches in the play need their speech prefix."
+      "definition": "A habit of speech that belongs to one character, who can be recognised by it.",
+      "inThisBook": "Holofernes says the same thing several times in different words, and Armado calls the afternoon ‘the posteriors of this day’. Costard gets long words wrong."
     }
   ],
   "quotations": [
@@ -639,14 +639,12 @@
       "reference": "1.1.1",
       "stage": "act-1",
       "context": "The first words of the play, opening the academy.",
-      "analysis": "The academy is founded on an epitaph. Before any rule is read out, the King has imagined the tomb the studying is for, and the study itself is only the means. Berowne will spend eighty lines attacking exactly this, and the Princess will arrive in Act V in mourning for a father whose death makes all brazen tombs look different.",
+      "analysis": "‘Registered’ means recorded, and ‘brazen’ means made of brass. The King of Navarre is speaking to three of his lords.",
       "themes": [
         "knowledge",
         "time"
       ],
-      "techniques": [
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "king-of-navarre"
       ],
@@ -663,14 +661,12 @@
       "reference": "1.1.12",
       "stage": "act-1",
       "context": "Setting out what the three years of study are meant to achieve.",
-      "analysis": "Two claims in two lines, and they do not fit. A court that is to be the wonder of the world must be seen, and an academe shut against women and visitors cannot be. The contradiction is the plot: the first outsider to arrive is a princess on state business, and the gate has to open before the end of Act II.",
+      "analysis": "An ‘academe’ is an academy, a place for study. The King and his friends have promised to study for three years and not to see any women.",
       "themes": [
         "knowledge",
         "performance"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "king-of-navarre"
       ],
@@ -687,14 +683,12 @@
       "reference": "1.1.86",
       "stage": "act-1",
       "context": "Arguing against the academy, minutes before signing its statute.",
-      "analysis": "The charge is that reading produces only the right to quote, and Berowne makes it in highly polished rhymed couplets, which is the joke the King catches immediately: how well he is read, to reason against reading. Shakespeare keeps to this shape throughout, giving the best arguments to people who are doing the opposite of what they say.",
+      "analysis": "‘Plodders’ are people who work slowly and hard, ‘save’ means except, and ‘base’ here means second-hand. Berowne does not think much of the King’s plan.",
       "themes": [
         "knowledge",
         "rhetoric"
       ],
-      "techniques": [
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "berowne",
         "king-of-navarre"
@@ -712,14 +706,12 @@
       "reference": "1.1.146",
       "stage": "act-1",
       "context": "Signing the schedule, after the King has already suspended one clause for the French embassy.",
-      "analysis": "Berowne signs and predicts the failure in the same breath, which makes him honest and useless. Three thousand is a joke and also roughly right: every man on stage is forsworn within three acts. The play is more interested in what he does after being proved correct than in the prediction, and what he does is write a sonnet.",
+      "analysis": "‘Forsworn’ means guilty of breaking a promise. The King has said that he will have to speak to the Princess of France, who is coming to see him.",
       "themes": [
         "rhetoric",
         "desire"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "berowne"
       ],
@@ -736,14 +728,12 @@
       "reference": "1.1.275",
       "stage": "act-1",
       "context": "Alone with Costard after the King has sentenced him to bran and water.",
-      "analysis": "The bet is laid in the same scene as the law, and Berowne wins it before the interval. The placement lifts the line above a joke: he says it while escorting the first man punished under the statute, so the audience hears the law’s collapse predicted over the head of the one person it has actually cost anything.",
+      "analysis": "‘Idle’ means useless, and a ‘scorn’ here is something to laugh at. Berowne is betting that nobody will keep the King’s rules.",
       "themes": [
         "rhetoric",
         "desire"
       ],
-      "techniques": [
-        "double-plot"
-      ],
+      "techniques": [],
       "characters": [
         "berowne",
         "costard"
@@ -761,14 +751,15 @@
       "reference": "1.2.149",
       "stage": "act-1",
       "context": "Alone at the end of Act I, having fallen for Jaquenetta.",
-      "analysis": "‘Turn sonnet’, as a man might turn Turk or turn soldier: love makes a literary form of him. Armado gets there three acts before the lords do, and his letter to Jaquenetta arrives in the Princess’s hands in Act IV while Berowne’s reaches a schoolmaster. The subplot is ahead of the main plot.",
+      "analysis": "‘Extemporal’ means without preparation. Armado is a Spaniard who likes long words. He is in love with a dairymaid called Jaquenetta.",
       "themes": [
         "language",
         "desire"
       ],
       "techniques": [
-        "sonnet-form",
-        "double-plot"
+        "idiolect",
+        "double-plot",
+        "sonnet-form"
       ],
       "characters": [
         "armado",
@@ -787,15 +778,13 @@
       "reference": "2.1.15",
       "stage": "act-2",
       "context": "Her first speech, cutting off Boyet’s compliment.",
-      "analysis": "She rejects the currency the play runs on before she has been on stage twenty lines, and does it in the language of trade: beauty is not stock to be talked up by a pedlar. Everything the men do afterwards, from sonnets to the Muscovite masque, is base sale of chapmen’s tongues, and she has already declined to buy.",
+      "analysis": "‘Uttered’ here means offered for sale, and a ‘chapman’ was a man who sold things from door to door. The Princess is speaking to Boyet, who has been praising her.",
       "themes": [
         "gender",
         "rhetoric",
         "language"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "princess-of-france",
         "boyet"
@@ -813,14 +802,12 @@
       "reference": "2.1.105",
       "stage": "act-2",
       "context": "Standing outside the gates, told she cannot come in because of the vow.",
-      "analysis": "She puts the men in a position they never work out of: the oath is wrong either way, so nothing they do about it can be virtuous. Berowne spends a hundred lines in Act IV arguing that breaking it is a religious duty, which is only half of what she said here, and she never grants him the other half.",
+      "analysis": "An ‘oath’ is a solemn promise. The King has sworn not to let any woman into his house, and the Princess has to stay in a tent outside.",
       "themes": [
         "rhetoric",
         "gender"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "princess-of-france",
         "king-of-navarre"
@@ -838,14 +825,12 @@
       "reference": "2.1.114",
       "stage": "act-2",
       "context": "Answering Berowne, who has just asked her the same question word for word.",
-      "analysis": "She gives him his own sentence back unaltered, and it is the first thing she says to him. The tactic sets the pattern for every exchange they have: he supplies the material and she returns it with the ownership changed. It also tells the audience they have met before, so the courtship the men think they are starting is already several years old.",
+      "analysis": "Brabant was a duchy in what is now Belgium and the Netherlands. Berowne has just asked Rosaline exactly the same question.",
       "themes": [
         "gender",
         "language"
       ],
-      "techniques": [
-        "wordplay"
-      ],
+      "techniques": [],
       "characters": [
         "rosaline",
         "berowne"
@@ -863,14 +848,13 @@
       "reference": "2.1.230",
       "stage": "act-2",
       "context": "Telling the Princess that Navarre has fallen for her.",
-      "analysis": "Boyet reads a face the way the lords read books, and he is right. The pun on court makes the point: the King’s whole household has withdrawn into one organ, so the academy has already shrunk to the size of a man looking at a woman. Berowne will build his Act IV defence of love out of eyes, and Boyet has got there first.",
+      "analysis": "‘Retire’ here means going back, and ‘thorough’ means through. Boyet is telling the Princess that the King is in love with her.",
       "themes": [
         "performance",
         "desire"
       ],
       "techniques": [
-        "wordplay",
-        "idiolect"
+        "wordplay"
       ],
       "characters": [
         "boyet",
@@ -890,7 +874,7 @@
       "reference": "3.1.117",
       "stage": "act-3",
       "context": "Alone, after Armado has paid him for carrying a letter.",
-      "analysis": "He works out the exchange rate of a word by what it bought, which is the only honest method anyone in the play uses. Berowne pays him a guerdon eighty lines later and Costard prices that too, at elevenpence farthing better. Set beside Holofernes hoarding Latin for its own sake, the countryman’s accounting looks like the sane position.",
+      "analysis": "‘Remuneration’ means payment. A farthing was a quarter of a penny. Armado has paid Costard to take a letter to Jaquenetta.",
       "themes": [
         "language",
         "knowledge"
@@ -917,15 +901,12 @@
       "reference": "3.1.156",
       "stage": "act-3",
       "context": "Alone, admitting he is in love and furious about it.",
-      "analysis": "Four adjectives and then a title that contradicts itself twice over, junior and signior, giant and dwarf. Berowne abuses Cupid in the most elaborate style he has, which is the joke: the man complaining about love-rhymes is composing one. The speech ends with him agreeing to love, write, sigh, pray, sue and groan, in that order.",
+      "analysis": "‘Wimpled’ means with the face covered, ‘purblind’ means blind, and ‘wayward’ means disobedient. Cupid is the god of love. Berowne has fallen in love with Rosaline.",
       "themes": [
         "desire",
         "rhetoric"
       ],
-      "techniques": [
-        "idiolect",
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "berowne"
       ],
@@ -942,14 +923,12 @@
       "reference": "4.1.31",
       "stage": "act-4",
       "context": "About to shoot a deer she does not want to kill.",
-      "analysis": "She is describing herself: she will shoot for the credit of shooting well. The lines put a name to what the King did in the play’s first speech, hunting fame and bending the heart to it, and they come from the only character who admits to doing it. In the next scene the deer is dead and Holofernes has written a poem about it.",
+      "analysis": "‘Detested’ means hated. The Princess is about to shoot a deer. She says that she is doing it only so that people will praise her.",
       "themes": [
         "performance",
         "gender"
       ],
-      "techniques": [
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "princess-of-france"
       ],
@@ -966,7 +945,7 @@
       "reference": "4.2.52",
       "stage": "act-4",
       "context": "Improvising an epitaph on the deer for Sir Nathaniel.",
-      "analysis": "Seven words beginning with p, which Holofernes calls affecting the letter and says argues facility. It is a complete school exercise, executed correctly and for nothing. He follows it with a poem that gets fifty sores out of one by adding the letter L, and he is truly pleased. The scene is funny and also the clearest picture in the play of learning with no object.",
+      "analysis": "A ‘pricket’ is a male deer in its second year. Holofernes is a schoolmaster. He has written a poem about the deer that the Princess shot.",
       "themes": [
         "language",
         "knowledge"
@@ -992,15 +971,14 @@
       "reference": "4.3.348",
       "stage": "act-4",
       "context": "All four men are now exposed, and Berowne has been asked to prove their loving lawful.",
-      "analysis": "The academy is moved elsewhere, with women installed where the library used to be. It is a magnificent argument, and it leaves the men exactly where they started, treating women as the means to something else. The Princess answers it in Act V by asking for a year, and none of these hundred lines is any use to Berowne then.",
+      "analysis": "A ‘doctrine’ is a teaching, and to ‘derive’ is to get. In the Greek story Prometheus stole fire from the gods. All four men are in love, and Berowne is explaining why they may break their promise.",
       "themes": [
         "knowledge",
         "rhetoric",
         "gender"
       ],
       "techniques": [
-        "set-piece",
-        "idiolect"
+        "set-piece"
       ],
       "characters": [
         "berowne"
@@ -1018,12 +996,13 @@
       "reference": "4.3.359",
       "stage": "act-4",
       "context": "The end of the speech that releases all four men from the statute.",
-      "analysis": "The couplet turns on one verb used twice, and the balance is so neat that nobody on stage looks for the hole in it. Berowne is arguing that a promise you regret was never binding, which is what he told the King in Act I as a joke. The women’s reply is to give the four men a promise with a year attached.",
+      "analysis": "An ‘oath’ is a solemn promise. This is the end of Berowne’s speech. He is telling the others to give up their promise not to see women.",
       "themes": [
         "rhetoric",
         "time"
       ],
       "techniques": [
+        "wordplay",
         "set-piece"
       ],
       "characters": [
@@ -1043,7 +1022,7 @@
       "reference": "5.1.32",
       "stage": "act-5",
       "context": "Aside to Costard, watching Armado and Holofernes greet each other in Latin.",
-      "analysis": "A page says in one sentence what the play takes five acts to demonstrate. The insult is precise: the scraps are real food, taken from a real feast, but nobody at this table cooked anything. Costard carries it on straight away, saying they have lived long on the alms-basket of words, which makes the learned men beggars living on other people’s leftovers.",
+      "analysis": "‘Scraps’ are bits of food left over. Moth is Armado’s page. He is speaking of Armado and Holofernes, who have been showing off their Latin.",
       "themes": [
         "language",
         "knowledge"
@@ -1071,14 +1050,12 @@
       "reference": "5.2.69",
       "stage": "act-5",
       "context": "Telling the other women what she would do to Berowne if she had him in her power.",
-      "analysis": "Said as a fantasy of revenge, and by the end of the scene it has come true in a form she has not imagined: she does become his fate, and the sentence she passes is a year among the dying. The line is worth setting beside her last speech, where the same wit that plans this torture is used to explain what a jest costs.",
+      "analysis": "A ‘fool’ here is a servant who is laughed at. Rosaline is speaking of Berowne.",
       "themes": [
         "gender",
         "time"
       ],
-      "techniques": [
-        "wordplay"
-      ],
+      "techniques": [],
       "characters": [
         "rosaline",
         "berowne"
@@ -1096,14 +1073,13 @@
       "reference": "5.2.419",
       "stage": "act-5",
       "context": "After the Muscovite masque has been exposed, renouncing taffeta phrases.",
-      "analysis": "Russet and kersey are cheap cloth, set against the taffeta and three-piled hyperboles he has just forsworn, so the renunciation is still a figure of speech. Rosaline catches it two lines later when he says sans crack or flaw and she asks him to drop the sans. He admits he has a trick of the old rage and will leave it by degrees.",
+      "analysis": "‘Henceforth’ means from now on. ‘Russet’ and ‘kersey’ were cheap, rough cloths. Berowne is promising Rosaline that he will stop using fancy language.",
       "themes": [
         "language",
         "performance"
       ],
       "techniques": [
-        "idiolect",
-        "wordplay"
+        "idiolect"
       ],
       "characters": [
         "berowne",
@@ -1122,14 +1098,12 @@
       "reference": "5.2.703",
       "stage": "act-5",
       "context": "Entering in the middle of the Nine Worthies, as Armado and Costard square up to fight.",
-      "analysis": "He never finishes the sentence; the Princess does it for him. Two and a half lines of plain statement stop a scene that has run nearly seven hundred, and Berowne’s response is the stage direction in words: worthies away, the scene begins to cloud. Nothing said after this has the same footing as anything said before it.",
+      "analysis": "‘Heavy’ here means sad and hard to say. Marcadé has come from France. The Princess’s father has died.",
       "themes": [
         "time",
         "performance"
       ],
-      "techniques": [
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "princess-of-france"
       ],
@@ -1145,16 +1119,14 @@
       "speaker": "Princess of France",
       "reference": "5.2.773",
       "stage": "act-5",
-      "context": "The King has asked, at the latest minute of the hour, for her love.",
-      "analysis": "World-without-end comes from the prayer book, and she uses it to measure marriage against the few hours the courtship has actually lasted. This is the answer to everything Berowne argued in Act IV, and it is not a refusal: she sets a hermitage and a year, and says come challenge me by these deserts. The terms are the point.",
+      "context": "The King has asked, ‘at the latest minute of the hour’, for her love.",
+      "analysis": "‘World without end’ is a phrase from the Book of Common Prayer, and means for ever. The King has asked the Princess to marry him. She tells him to wait for a year.",
       "themes": [
         "time",
         "gender",
         "rhetoric"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "princess-of-france",
         "king-of-navarre"
@@ -1172,15 +1144,13 @@
       "reference": "5.2.847",
       "stage": "act-5",
       "context": "Explaining why Berowne must spend a year making the sick laugh.",
-      "analysis": "The whole play is tested against this sentence. Every wit in it has assumed the credit belongs to the speaker, and Rosaline moves it to the listener. It also justifies her sentence exactly: if the dying will laugh at his jokes he may keep them, and if they will not, the fault was never in their ears.",
+      "analysis": "A ‘jest’ is a joke, and ‘prosperity’ means success. Rosaline has told Berowne to spend a year telling jokes to sick people.",
       "themes": [
         "language",
         "gender",
         "rhetoric"
       ],
-      "techniques": [
-        "idiolect"
-      ],
+      "techniques": [],
       "characters": [
         "rosaline",
         "berowne"
@@ -1198,14 +1168,12 @@
       "reference": "5.2.860",
       "stage": "act-5",
       "context": "After all four women have set their terms and are leaving.",
-      "analysis": "He names the genre the audience expected and says it has not arrived, and the King answers that it wants a twelvemonth and a day, to which Berowne replies that is too long for a play. Two characters stand inside the story and discuss its shape, and the ending they describe is the one they are in.",
+      "analysis": "‘Wooing’ is trying to win someone’s love. ‘Jack shall have Jill’ was a proverb. The four men have to wait for a year before they can marry.",
       "themes": [
         "time",
         "performance"
       ],
-      "techniques": [
-        "set-piece"
-      ],
+      "techniques": [],
       "characters": [
         "berowne",
         "king-of-navarre"
@@ -1223,7 +1191,7 @@
       "reference": "5.2.895",
       "stage": "act-5",
       "context": "The second of the two songs that close the play, sung by the pageant players.",
-      "analysis": "Dick, Tom, Marian and greasy Joan are the first people in the play with ordinary names and ordinary jobs, and they arrive in the last ninety seconds. The song has no wit in it at all, only frozen milk, a red nose and a staring owl, and it is the plainest and best-liked writing in the whole comedy.",
+      "analysis": "To ‘blow one’s nail’ is to blow on one’s fingers to warm them. This is from the second of the two songs that end the play. It is about winter, and the first is about spring.",
       "themes": [
         "language",
         "time"
@@ -1246,73 +1214,73 @@
     {
       "year": 1578,
       "label": "A French embassy visits the real Navarre",
-      "detail": "Catherine de’ Medici and her daughter Marguerite de Valois travelled to Henri of Navarre’s court at Nérac with a train of ladies, to settle the terms of Marguerite’s dowry and the disputed lands of the south-west. The play’s situation is this visit with the politics kept and the outcome changed.",
+      "detail": "Catherine de’ Medici and her daughter Marguerite went to see Henri of Navarre at Nérac with a large number of ladies. Marguerite was his wife. They talked about her dowry, which included land in Aquitaine. Shakespeare may have heard about this visit.",
       "kind": "context"
     },
     {
       "year": 1591,
       "label": "English troops fight beside Navarre’s commanders",
-      "detail": "Essex took an English force to Normandy in support of Henri of Navarre. The Duc de Biron, the Duc de Longueville and the Duc de Mayenne were named in the newsbooks that came back, and Shakespeare gave three of them to the lords of the academy.",
+      "detail": "Elizabeth I sent soldiers to help Henri of Navarre in the French civil war. Biron and Longueville were on his side, and the Duke of Mayenne was his enemy. The names Berowne, Longaville and Dumaine come from theirs.",
       "kind": "context"
     },
     {
       "year": 1595,
       "label": "The play written",
-      "detail": "The rhyming, the sonnets set into the dialogue and the density of the wordplay place it beside A Midsummer Night’s Dream and Romeo and Juliet in the middle of the 1590s. No document records a first performance.",
+      "detail": "The date is a guess. The style is like that of A Midsummer Night’s Dream and Romeo and Juliet.",
       "kind": "work"
     },
     {
       "year": 1597,
       "label": "Presented before the Queen at Christmas",
-      "detail": "The title page of the following year’s quarto says the comedy was presented before her Highness the last Christmas, which puts a court performance in the holiday season of 1597 and 1598.",
+      "detail": "We know this from the title page of the edition of 1598.",
       "kind": "work"
     },
     {
       "year": 1598,
       "label": "The first quarto printed",
-      "detail": "William White printed it for the bookseller Cuthbert Burby, describing it as newly corrected and augmented, with Shakespeare’s name on the title page. It is the only substantive early text: the Folio was set from a copy of it.",
+      "detail": "The title page says that the text has been ‘newly corrected and augmented’. It is one of the first plays to be printed with Shakespeare’s name on it.",
       "kind": "work"
     },
     {
       "year": 1598,
       "label": "Francis Meres names it",
-      "detail": "Palladis Tamia lists Love’s Labour’s Lost among the comedies that show Shakespeare most excellent, alongside a title, Love’s Labour’s Won, that nobody has since identified.",
+      "detail": "Meres also mentions a play called Love’s Labour’s Won. It has been lost, or is one of the others under another name.",
       "kind": "reception"
     },
     {
       "year": 1598,
       "label": "Robert Tofte reports seeing it played",
-      "detail": "The poem Alba: The Months Minde of a Melancholy Lover describes watching Love’s Labour’s Lost and finding the comedy painful to sit through as a man in love. It is the earliest response to a performance by anyone in the audience.",
+      "detail": "A poem in which Tofte says that he went to see the play with a woman who did not love him, and could not enjoy it.",
       "kind": "reception"
     },
     {
       "year": 1605,
       "label": "Revived for Queen Anne",
-      "detail": "Sir Walter Cope wrote to Robert Cecil in January that Burbage knew of no new play the Queen had not seen, but that the company had revived an old one called Love’s Labour’s Lost, which for wit and mirth he thought would please her exceedingly.",
+      "detail": "Sir Walter Cope wrote in a letter that the actors had no new play for the Queen, and were going to do this one, which was full of ‘wit and mirth’.",
       "kind": "reception"
     },
     {
       "year": 1623,
       "label": "Printed in the First Folio",
-      "detail": "Heminges and Condell placed it among the comedies, in a text set from the 1598 quarto. The Folio keeps the quarto’s duplicated passages in Act IV and Act V, where an earlier and a revised version of the same speech both stand.",
+      "detail": "The text is based on the edition of 1598. In two places it prints both a first version and a corrected version of the same lines.",
       "kind": "work"
     },
     {
       "year": 1631,
       "label": "A second quarto",
-      "detail": "John Smethwick published a fresh quarto, printed from the Folio text. After this the play disappears from the record of performance for two hundred years.",
+      "detail": "Printed from the Folio. There is no record of any performance for about two hundred years after this.",
       "kind": "reception"
     },
     {
       "year": 1839,
       "label": "Madame Vestris revives it at Covent Garden",
-      "detail": "The first recorded professional production since the reign of James I. It ran briefly and was not much liked, and the comedy kept its reputation as an early experiment too clever to play.",
+      "detail": "Madame Vestris was the manager of the theatre, and played Rosaline. It was not a success.",
       "kind": "reception"
     },
     {
       "year": 1946,
       "label": "Peter Brook’s production at Stratford",
-      "detail": "Brook set the play in the world of Watteau, with Paul Scofield as Armado, and made Marcadé’s entrance the turning point of the evening. The production is generally credited with returning the comedy to the regular repertory.",
+      "detail": "Brook was twenty-one. The costumes were based on the paintings of Watteau, and Paul Scofield played Don Armado. The play has been acted much more often since then.",
       "kind": "reception"
     }
   ],
@@ -1321,37 +1289,37 @@
       "name": "Nérac",
       "lat": 44.1361,
       "lon": 0.3406,
-      "note": "Henri of Navarre’s court, where a French queen and her ladies came to negotiate in 1578 and were entertained in the park."
+      "note": "The French town where Henri of Navarre held his court."
     },
     {
       "name": "Pamplona",
       "lat": 42.8125,
       "lon": -1.6458,
-      "note": "The old capital of Navarre, the kingdom the King rules and proposes to make the wonder of the world."
+      "note": "The old capital of the kingdom of Navarre, now in Spain."
     },
     {
       "name": "Bordeaux",
       "lat": 44.8378,
       "lon": -0.5792,
-      "note": "In Aquitaine, the province held in surety for a hundred thousand crowns and argued over in Act II."
+      "note": "The chief city of Aquitaine. The Princess has come to talk about who owns part of this region."
     },
     {
       "name": "Whitehall Palace, London",
       "lat": 51.5045,
       "lon": -0.1259,
-      "note": "Where a court performance at Christmas 1597 is most likely to have taken place, as the 1598 title page reports."
+      "note": "The play was probably acted here for Queen Elizabeth at Christmas in 1597."
     },
     {
       "name": "Cornhill, London",
       "lat": 51.5138,
       "lon": -0.0839,
-      "note": "Cuthbert Burby kept his shop here and sold the first quarto in 1598."
+      "note": "The bookseller who published the first edition had his shop here."
     },
     {
       "name": "Stratford-upon-Avon",
       "lat": 52.1897,
       "lon": -1.7017,
-      "note": "Peter Brook’s 1946 production here brought the comedy back into the repertory after a century of neglect."
+      "note": "Peter Brook directed the play here in 1946."
     }
   ],
   "criticalViews": [
@@ -1360,7 +1328,7 @@
       "essay": "*Love’s Labours Lost*",
       "work": "Appreciations",
       "year": "1889",
-      "summary": "Pater read the comedy as a play about fashions of speech, the euphuism and wordplay of the 1590s, written by a young dramatist who loved those fashions while he laughed at them."
+      "summary": "Pater thought that the play was about fashions in language. He said that the young Shakespeare enjoyed them himself, even while he was making fun of them."
     }
   ]
 }

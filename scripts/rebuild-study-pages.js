@@ -100,15 +100,15 @@ const GAMES = [
     slug: 'theme-match',
     name: 'Theme match',
     scope: 'book',
-    blurb: 'Decide which theme a quotation is carrying.',
-    deck: 'Read a quotation and pick the theme it carries.',
+    blurb: 'Decide which theme a quotation belongs to.',
+    deck: 'Read a quotation and pick the theme it belongs to.',
     why: 'Essays more often lose marks for attaching the wrong evidence to a theme than for missing the theme. This is the drill for that specific habit.'
   },
   {
     slug: 'technique-spotter',
     name: 'Technique spotter',
     scope: 'book',
-    blurb: 'Name the technique a line is using.',
+    blurb: 'Name the technique in a line.',
     deck: 'Name the technique at work in the line.',
     why: 'Naming a device earns nothing on its own. Every answer here pairs the term with the job it is doing in that line, so the habit you build is the useful one.'
   },
@@ -303,7 +303,7 @@ function buildPages() {
     mount: `  <div id="astor-timeline-controls" class="astor-tl-controls"></div>
   <nav class="astor-tl-jump" id="astor-timeline-jump" aria-label="Jump to a century" hidden></nav>
   <div class="astor-tl" id="astor-timeline"><p class="astor-tl-summary">Loading the timeline&hellip;</p></div>`,
-    fallback: 'The timeline needs JavaScript. Each book page has its own dates under “The book in its moment”.',
+    fallback: 'The timeline needs JavaScript. Each book page has its own dates under ‘The book in its moment’.',
     links: [{ href: '/explore/map/', label: 'Map of settings' }, { href: '/classic-literature/', label: 'Periods' }]
   }));
 
@@ -329,7 +329,7 @@ function buildPages() {
   written.push(page({
     dir: 'explore/themes',
     title: 'Themes across the library | Astor Library',
-    description: 'Every theme in the Astor Library catalogue, book by book, with the quotations that carry it.',
+    description: 'Every theme in the Astor Library catalogue, book by book, with quotations.',
     kicker: '',
     heading: 'Themes across the library.',
     deck: '',
@@ -353,7 +353,7 @@ function buildPages() {
     module: 'techniques.mjs',
     mount: `  <div class="astor-chooser" id="astor-technique-search"></div>
   <div id="astor-technique-list"></div>`,
-    fallback: 'The glossary needs JavaScript. Each book page has a “Form and language” section.',
+    fallback: 'The glossary needs JavaScript. Each book page has a ‘Form and language’ section.',
     links: [{ href: '/play/technique-spotter/', label: 'Technique spotter' }, { href: '/explore/quotations/', label: 'Quotation explorer' }]
   }));
 
@@ -370,7 +370,7 @@ function buildPages() {
     intro: '  <div class="astor-chooser" id="astor-map-controls"></div>',
     mount: `  <div class="astor-graph-wrap"><div id="astor-map"></div></div>
   <div id="astor-map-list"></div>`,
-    fallback: 'The map needs JavaScript. Each book page names its settings in the “At a glance” panel.',
+    fallback: 'The map needs JavaScript. Each book page names its settings in the ‘At a glance’ panel.',
     tail: '',
     links: [{ href: '/explore/timeline/', label: 'Timeline' }]
   }));

@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "Eleven short chapters and an appendix, preceded by a preface and a letter from two white abolitionists",
   "openingLine": "I was born in Tuckahoe, near Hillsborough, and about twelve miles from Easton, in Talbot County, Maryland.",
-  "summary": "Douglass opens by saying what he does not know: his age, his birthday, his father. From that missing record he builds an argument, because the record is missing by design. The book follows a boy from a Maryland plantation to a Baltimore kitchen where a woman begins to teach him the alphabet, to a field where he fights the man hired to break him, and finally to a Massachusetts wharf where he is paid for his labour. It is testimony, and it was published while its author could still be seized and sent back.",
+  "summary": "Douglass was born into slavery on the Eastern Shore of Maryland, and was never told his birthday or the name of his father. As a child he was sent to Baltimore, where his mistress began to teach him to read and was stopped by her husband. He went on learning in secret. At sixteen or so he was hired out to a man with a reputation for breaking slaves, and fought him. He escaped in 1838, settled in New Bedford, Massachusetts, and began to speak against slavery. When he published this account in 1845, with the names of the men who had owned him, he could still legally be seized and taken back.",
   "referenceStyle": "chapter",
   "sourceText": {
     "label": "Standard Ebooks text of Narrative of the Life of Frederick Douglass, an American Slave",
@@ -25,18 +25,18 @@
     {
       "id": "front-matter",
       "label": "Preface and Letter",
-      "title": "Garrison’s preface and Phillips’s letter",
-      "summary": "Garrison recalls hearing Douglass speak at Nantucket and insists the book is entirely his own work. Phillips writes about the danger of printing names and places while the law can still take a man back. Both documents assume a reader who needs persuading that the author is real.",
+      "title": "Testimonials by Garrison and Phillips",
+      "summary": "The book opens with two documents by white abolitionists. William Lloyd Garrison describes the first speech that he heard Douglass give, at Nantucket in 1841, and declares that the book is Douglass’s own work. Wendell Phillips writes to Douglass about the danger that he is in now that he has published his name and history.",
       "scenes": [
         {
           "ref": "Preface",
-          "title": "Garrison’s testimonial",
-          "summary": "An account of the 1841 Nantucket convention, and a guarantee that nothing in the book has been exaggerated."
+          "title": "Garrison’s preface",
+          "summary": "Garrison describes the Nantucket convention, and assures the reader that nothing in the book has been exaggerated."
         },
         {
           "ref": "Letter",
-          "title": "Phillips on the risk",
-          "summary": "Publishing under his own name, in a country with a fugitive slave law, exposes Douglass to recapture."
+          "title": "Phillips’s letter",
+          "summary": "Phillips points out that there is no state in the Union where a man who has escaped from slavery is safe by law."
         }
       ]
     },
@@ -44,22 +44,22 @@
       "id": "maryland-childhood",
       "label": "Chapters I–IV",
       "title": "Tuckahoe, and the great house farm",
-      "summary": "Douglass records a birth without a date, a mother he saw perhaps five times, and the whipping of his aunt, which he watched from a closet. He then widens the lens: the allowance of food and clothing, the songs on the road to the great house farm, and killings by overseers and owners that nobody was tried for.",
+      "summary": "Douglass does not know how old he is. He saw his mother four or five times in his life, always at night, and she died when he was about seven. As a small child he hid in a closet and watched his master whip his aunt. He describes the food and clothing allowed to the slaves on Colonel Lloyd’s plantation, their songs, and several murders for which nobody was tried.",
       "scenes": [
         {
           "ref": "Chapter I",
           "title": "What is not known",
-          "summary": "No record of his age, no acknowledged father, and the law that makes a child follow its mother’s condition."
+          "summary": "He has no record of his age, and has heard it said that his master was his father. By law the child of an enslaved mother was a slave, whoever the father might be."
         },
         {
           "ref": "Chapter II",
           "title": "The songs",
-          "summary": "Colonel Lloyd’s plantation as an economy, and the singing that northern readers have misheard as contentment."
+          "summary": "Colonel Lloyd owns about a thousand slaves, on some twenty farms. Douglass describes how they live, and the songs that they sing on the road."
         },
         {
           "ref": "Chapters III–IV",
           "title": "Overseers",
-          "summary": "Severe’s cursing, Gore’s shooting of Demby, and other killings that nobody was tried for."
+          "summary": "Colonel Lloyd’s garden and stables are described. An overseer named Gore shoots a man named Demby, who has refused to come out of a creek, and is not punished."
         }
       ]
     },
@@ -67,22 +67,22 @@
       "id": "baltimore",
       "label": "Chapters V–VII",
       "title": "Baltimore, and learning to read",
-      "summary": "Sent to Hugh Auld’s house in Baltimore, Douglass is taught his letters by Sophia Auld until her husband stops the lessons and explains, in front of the pupil, exactly why reading is dangerous. Douglass takes the explanation as a syllabus and continues on the street, in a shipyard and out of a borrowed schoolbook.",
+      "summary": "At seven or eight he is sent to Baltimore to live with Hugh and Sophia Auld and look after their little boy. Sophia Auld begins to teach him to read, until her husband tells her that learning will make him unfit to be a slave. Douglass overhears, and resolves to learn. White boys in the street teach him in exchange for bread, and he learns to write by copying letters in a shipyard.",
       "scenes": [
         {
           "ref": "Chapter V",
           "title": "The passage to Baltimore",
-          "summary": "A sloop down the Miles River, and a household where he is fed enough to notice the difference."
+          "summary": "He leaves the plantation without regret and travels to Baltimore on a sloop. Sophia Auld meets him with a kindness that he has never seen before in a white face."
         },
         {
           "ref": "Chapter VI",
           "title": "The prohibition",
-          "summary": "Hugh Auld forbids the lessons and supplies the reason; Sophia Auld begins to change."
+          "summary": "Hugh Auld forbids his wife to give any more lessons, and explains why. She slowly becomes as severe as he is."
         },
         {
           "ref": "Chapter VII",
           "title": "The Columbian Orator",
-          "summary": "Bread traded for lessons, a schoolbook of speeches, and the discovery that reading brings no relief with it."
+          "summary": "Douglass learns from the boys in the street, and buys a schoolbook of speeches and dialogues. What he reads makes him more unhappy than before."
         }
       ]
     },
@@ -90,76 +90,76 @@
       "id": "st-michaels",
       "label": "Chapters VIII–IX",
       "title": "The valuation, and St Michael’s",
-      "summary": "Captain Anthony’s death sends Douglass back to be appraised alongside the horses and swine, and the valuation is the book’s clearest statement of what the law thinks he is. At St Michael’s under Thomas Auld he is hungry again, and a Sabbath school for the enslaved is broken up by men who hold church office.",
+      "summary": "His first owner dies, and he is sent back to the country to be valued with the rest of the property. He is allotted to the owner’s daughter and returns to Baltimore for a few years. In 1832 he is sent to live with Thomas Auld at St Michael’s, where he is kept short of food. A Sunday class at which he helps to teach is broken up by leaders of the local church.",
       "scenes": [
         {
           "ref": "Chapter VIII",
           "title": "The valuation",
-          "summary": "Men, women, children and animals ranked together for division between heirs."
+          "summary": "Men, women and children are valued beside horses, sheep and pigs, and are then divided between the heirs."
         },
         {
           "ref": "Chapter IX",
           "title": "St Michael’s",
-          "summary": "Thomas Auld’s conversion at a camp meeting makes him harder, and the Sabbath school is dispersed with sticks."
+          "summary": "Thomas Auld is converted at a camp meeting and becomes crueller than he was before. The Sunday class is driven off with sticks."
         }
       ]
     },
     {
       "id": "covey-and-freeland",
       "label": "Chapter X",
-      "title": "Covey, and the fight",
-      "summary": "Hired out to Edward Covey, Douglass is worked and beaten until the reading stops and the wish for freedom goes quiet. In August 1833 he refuses to be whipped, and the two men fight for the better part of two hours. The following year, at William Freeland’s, he keeps a Sabbath school of over forty scholars and plans an escape that fails.",
+      "title": "Covey, Freeland and the first plan of escape",
+      "summary": "Thomas Auld hires him out for a year to Edward Covey, a farmer known for breaking disobedient slaves. For six months he is overworked and flogged until he no longer cares about reading. In August 1833 he fights back, and after nearly two hours Covey gives up. In the next year he goes to a better master, William Freeland, and holds a Sunday school in secret. He and some friends plan to escape by canoe, and are betrayed.",
       "scenes": [
         {
           "ref": "Chapter X, first half",
           "title": "Covey",
-          "summary": "A man the enslaved called the snake, and six months that reduce Douglass to what he calls a brute."
+          "summary": "Covey spies on his workers and flogs them often. Within six months, Douglass says, he had been turned from a man into a brute."
         },
         {
           "ref": "Chapter X, the fight",
           "title": "August 1833",
-          "summary": "He repels Covey by force, and is never whipped again in the four years that remain."
+          "summary": "He resists Covey, who never touches him again. He remains a slave for four more years, and is not whipped in any of them."
         },
         {
           "ref": "Chapter X, Freeland’s",
           "title": "The school and the plan",
-          "summary": "Forty scholars on Sundays, a forged pass, a betrayal, and Easton jail."
+          "summary": "He teaches more than forty people to read, and writes false passes for his friends. They are arrested on the morning of the escape and taken to Easton jail."
         }
       ]
     },
     {
       "id": "escape",
       "label": "Chapter XI",
-      "title": "Escape, and New Bedford",
-      "summary": "Douglass states plainly that he will not describe how he escaped, because the route belongs to people still using it. What he does describe is arrival: the loneliness of New York, the marriage to Anna Murray, the choice of a surname, and the shock of finding New Bedford wealthier than Maryland without owning anybody.",
+      "title": "Escape, New York and New Bedford",
+      "summary": "Back in Baltimore he learns to caulk ships, and has to hand his wages to Hugh Auld every week. In September 1838 he escapes to New York. He says that he will not explain how, because other people may need to use the same route. He is lonely and afraid there until he is helped by David Ruggles. He marries Anna Murray, moves to New Bedford, and finds work and a new name.",
       "scenes": [
         {
           "ref": "Chapter XI, the withholding",
-          "title": "What he refuses to say",
-          "summary": "The escape is omitted on principle; the underground railroad, he argues, has been made too public already."
+          "title": "The escape withheld",
+          "summary": "He explains why he will say nothing about his method. In his opinion the underground railroad has been talked about far too openly."
         },
         {
           "ref": "Chapter XI, New Bedford",
           "title": "Wages",
-          "summary": "Stowing a sloop with oil for wages that are his own, and taking the name Douglass from The Lady of the Lake."
+          "summary": "He loads a sloop with oil, and for the first time keeps what he has earned. His host suggests the name Douglass, which comes from Walter Scott’s poem The Lady of the Lake."
         },
         {
           "ref": "Chapter XI, Nantucket",
           "title": "August 1841",
-          "summary": "He speaks to a white audience for the first time and is taken up by the anti-slavery societies."
+          "summary": "He begins to read The Liberator, and in August 1841 speaks to an audience of white people for the first time."
         }
       ]
     },
     {
       "id": "appendix",
       "label": "Appendix",
-      "title": "Slaveholding religion and the religion of Christ",
-      "summary": "Anticipating the charge that he has attacked Christianity, Douglass draws the distinction himself and makes it absolute: the religion of the slaveholder and the religion of Christ cannot both be accepted. The prose turns to parody and catalogue, and the book ends with a signature instead of a scene.",
+      "title": "Two kinds of Christianity",
+      "summary": "Douglass is afraid that readers will take him for an enemy of religion. He explains that everything he has said against it applies to the religion of slaveholders. He gives examples of its hypocrisy, borrows the words in which Jesus attacked the Pharisees, and quotes a parody of a hymn. He ends by pledging himself again to the cause, and signs his name.",
       "scenes": [
         {
           "ref": "Appendix",
           "title": "The distinction",
-          "summary": "A hymn parody, a list of the slaveholding church’s habits, and a closing pledge signed with his chosen name."
+          "summary": "He quotes a comic hymn about ministers who own slaves, and signs the book with the name that he has chosen to keep."
         }
       ]
     }
@@ -169,13 +169,13 @@
       "id": "frederick-douglass",
       "name": "Frederick Douglass",
       "role": "The author, narrator and subject: a real man, writing about his own life",
-      "summary": "He is the child in the story and the practised speaker telling it, and the gap between the two is where the book does its work. He withholds as carefully as he discloses, and the control of tone is itself evidence against the claim that an enslaved man could not have written the book.",
-      "clue": "He could not tell you his own birthday, learned his letters from a mistress who was later forbidden to teach him, and took his surname from a poem his host in New Bedford had just been reading.",
+      "summary": "Douglass was about twenty-seven when he wrote the book, and had been lecturing against slavery for four years. Audiences had begun to doubt that so good a speaker could ever have been a slave, and the names and places in the Narrative are partly an answer to them. He describes what he felt as a child, and also points out what he was then too young to understand.",
+      "clue": "He never learned his birthday, was taught his letters by a woman who was then forbidden to go on, and took his surname from a poem by Walter Scott.",
       "firstAppearance": "Chapter I",
       "relationships": [
         {
           "to": "sophia-auld",
-          "label": "taught his letters by",
+          "label": "taught the alphabet by",
           "kind": "mentor",
           "stages": [
             "baltimore"
@@ -183,7 +183,7 @@
         },
         {
           "to": "hugh-auld",
-          "label": "held by, and instructed by accident",
+          "label": "held by, and taught by accident by",
           "kind": "enemy",
           "stages": [
             "baltimore"
@@ -211,8 +211,8 @@
       "id": "captain-anthony",
       "name": "Captain Anthony",
       "role": "Douglass’s first owner, and Colonel Lloyd’s clerk and superintendent",
-      "summary": "A middling man and no magnate: he manages another man’s plantation and owns a few farms of his own. Douglass never learns his first name, records the rumour that he was his father without settling it, and uses the whipping of Aunt Hester to introduce him.",
-      "clue": "He kept another man’s accounts, owned two or three farms, and is remembered chiefly for what he did in a kitchen at daybreak with a cowskin.",
+      "summary": "Captain Anthony manages Colonel Lloyd’s plantation, and owns ‘two or three farms, and about thirty slaves’ himself. Douglass has heard it whispered that he is his father, and neither confirms nor denies it. He describes him as a man ‘hardened by a long life of slaveholding’, who seemed at times to take pleasure in whipping a slave.",
+      "clue": "He worked for a richer man, owned two or three farms, and may have been the author’s father.",
       "firstAppearance": "Chapter I",
       "relationships": [
         {
@@ -237,8 +237,8 @@
       "id": "colonel-lloyd",
       "name": "Colonel Edward Lloyd",
       "role": "Owner of the home plantation on the Wye",
-      "summary": "He is the scale against which everything in the first four chapters is measured: hundreds of people, a fleet of sloops, a garden that visitors travel to see. Douglass reports that he did not know his own slaves by sight, which the book presents as the natural product of owning that many.",
-      "clue": "His garden drew sightseers from Annapolis, and he once questioned a man on the road about his master without either of them knowing who the other was.",
+      "summary": "Colonel Lloyd is one of the richest men in Maryland. He keeps three or four hundred slaves on his home plantation, and has so many altogether that he does not know them all by sight. Douglass tells how one of them, not recognising him, admitted that he was badly treated, and was sold to a trader a few weeks later.",
+      "clue": "His garden was visited by people from Baltimore and Annapolis, and he punished a man for answering a question truthfully.",
       "firstAppearance": "Chapter II",
       "relationships": [
         {
@@ -255,8 +255,8 @@
       "id": "sophia-auld",
       "name": "Sophia Auld",
       "role": "Hugh Auld’s wife, in Baltimore",
-      "summary": "She had never owned anyone before, and treated a child as a child, which in this household was the anomaly. Douglass tracks her decline with more care than he gives any other white person in the book: the teaching stops, then the kindness, and finally she is the one snatching a newspaper out of his hands.",
-      "clue": "She began by teaching a boy the alphabet because it had not occurred to her not to, and ended by watching him to make sure he never read again.",
+      "summary": "Sophia Auld was a weaver before her marriage, and had never had a slave in her charge. At first she treats Douglass as she would treat any other child. Her husband then tells her that this is a mistake. Douglass watches her change over several years, until she is angrier than her husband is to find him with a newspaper.",
+      "clue": "She taught a boy the alphabet out of kindness, and later rushed across a room to snatch a newspaper from him.",
       "firstAppearance": "Chapter V",
       "relationships": [
         {
@@ -280,9 +280,9 @@
     {
       "id": "hugh-auld",
       "name": "Hugh Auld",
-      "role": "Baltimore shipbuilder, in whose house Douglass lived",
-      "summary": "He stops the lessons and, in doing so, delivers the clearest analysis of slavery in the book: that literacy and bondage are incompatible. He means it as a household instruction and Douglass receives it as a plan, which is the single most consequential misunderstanding in the Narrative.",
-      "clue": "He explained to his wife, with a boy in the room, exactly why that boy must never be taught to read, and so told him what to do next.",
+      "role": "Shipyard foreman in Baltimore, in whose house Douglass lived",
+      "summary": "Hugh Auld tells his wife that a slave who can read will become discontented and will not be kept. He turns out to be right. Years later he hires Douglass out in the Baltimore shipyards and takes his wages every Saturday night. He is angry when a gang of white apprentices beat him, and finds that no magistrate will act on the evidence of a black man.",
+      "clue": "He explained in a boy’s hearing why that boy must never learn to read.",
       "firstAppearance": "Chapter V",
       "relationships": [
         {
@@ -308,8 +308,8 @@
       "id": "thomas-auld",
       "name": "Thomas Auld",
       "role": "Douglass’s legal owner after the division of the estate, at St Michael’s",
-      "summary": "Douglass presents him as a man who was cruel without being good at it, and who became worse after a camp-meeting conversion gave his cruelty religious sanction. It is Thomas Auld who hires Douglass out to Covey for a year, having failed to manage him himself.",
-      "clue": "He came back from a Methodist camp meeting more pious and more dangerous, and quoted scripture while whipping a lame young woman.",
+      "summary": "Thomas Auld gained his slaves by marriage, and according to Douglass did not know how to manage them. He is mean with food. After a camp meeting in 1832 he prays morning, noon and night, and Douglass hoped that he might free his slaves or at least treat them better. He sees him tie up a lame young woman, whip her and quote the Bible as his reason.",
+      "clue": "He came home from a religious meeting more severe than he went, and quoted scripture while he whipped a lame young woman.",
       "firstAppearance": "Chapter VIII",
       "relationships": [
         {
@@ -335,13 +335,13 @@
       "id": "edward-covey",
       "name": "Edward Covey",
       "role": "A poor farmer who took in men to break them",
-      "summary": "His trade is reputation: he gets free labour because slaveholders send him people to be subdued, and he keeps the reputation by never letting a fight become public. That is why the two hours in the stable yard finish him: he cannot have Douglass whipped in Easton without advertising his own failure.",
-      "clue": "The people working his fields called him the snake, because he crawled through the corn to catch them resting.",
+      "summary": "Covey is a poor man who rents his farm. Slaveholders lend him their unruly slaves for a year almost for nothing, because he returns them obedient. He works in the fields himself and creeps up on his labourers to see whether they are resting. After the fight he does not send for the constable. Douglass thinks that he was protecting his reputation as a slave-breaker.",
+      "clue": "The men who worked for him called him ‘the snake’, because he crept through the corn to catch them resting.",
       "firstAppearance": "Chapter X",
       "relationships": [
         {
           "to": "frederick-douglass",
-          "label": "beaten by, and silenced about it",
+          "label": "beaten in a fight by, and never again whips",
           "kind": "enemy",
           "stages": [
             "covey-and-freeland"
@@ -349,7 +349,7 @@
         },
         {
           "to": "thomas-auld",
-          "label": "hired by",
+          "label": "rents Douglass for a year from",
           "kind": "service",
           "stages": [
             "covey-and-freeland"
@@ -360,14 +360,14 @@
     {
       "id": "william-freeland",
       "name": "William Freeland",
-      "role": "Farmer near St Michael’s, Douglass’s employer in 1835",
-      "summary": "He is the best enslaver in the book, and the book treats that as a problem: he feeds people properly, works them reasonable hours, and makes no religious claims. Douglass plans his escape from this farm, and says so in order to close the argument that kindness answers the objection to slavery.",
-      "clue": "He fed his workers well, gave them time and tools, and claimed no religion, and it was from his farm that six men planned to steal a canoe and go north.",
+      "role": "Farmer near St Michael’s, Douglass’s employer in 1834 and 1835",
+      "summary": "Freeland gives his workers enough to eat and enough time to eat it, and does not claim to be religious. Douglass calls him the best master he ever had, ‘till I became my own master’. It was while he was working on this farm, for a man of whom he had little to complain, that he decided to escape.",
+      "clue": "He fed his workers properly and made no show of religion, and it was from his farm that Douglass first tried to escape.",
       "firstAppearance": "Chapter X",
       "relationships": [
         {
           "to": "frederick-douglass",
-          "label": "employer of, in the year of the escape plan",
+          "label": "employer, in the year of the escape plan, of",
           "kind": "service",
           "stages": [
             "covey-and-freeland"
@@ -379,8 +379,8 @@
       "id": "william-lloyd-garrison",
       "name": "William Lloyd Garrison",
       "role": "Editor of The Liberator, and author of the preface",
-      "summary": "He heard Douglass speak at Nantucket in 1841 and put him on the anti-slavery lecture circuit. His preface insists the book is wholly Douglass’s own work, which was necessary and is also the first sign of a relationship in which a black author keeps being introduced by white men.",
-      "clue": "He printed the newspaper Douglass subscribed to within months of reaching New Bedford, and later stood up at Nantucket to tell an audience what they had just heard.",
+      "summary": "Garrison edited The Liberator, the best-known abolitionist newspaper. He was at the Nantucket meeting in 1841, and Douglass was soon employed as a lecturer by the anti-slavery society. In the preface he praises Douglass warmly and at some length, and vouches for him to readers who might be suspicious of a black author. The two men later quarrelled about politics.",
+      "clue": "He edited a newspaper that Douglass read every week in New Bedford, and wrote the preface to his book.",
       "firstAppearance": "Preface",
       "relationships": [
         {
@@ -399,76 +399,76 @@
     {
       "id": "literacy",
       "name": "Literacy",
-      "summary": "Reading enters the book as a domestic kindness, is reclassified as a threat within a chapter, and is thereafter pursued as a criminal activity: bread traded for lessons, copybooks worked over at night, a Sabbath school held in a house whose owner cannot be named. Douglass is careful to say it brought no comfort with it.",
-      "development": "Sophia Auld’s lessons in Chapter VI, Hugh Auld’s prohibition and its unintended instruction, the torment of Chapter VII, and finally Douglass teaching forty others at Freeland’s in Chapter X."
+      "summary": "Douglass learns to read against the wishes of everybody who owns him. He is proud of it, and says that for some time it made him wretched, because he understood his position better and could do nothing to change it. Later he teaches other people, at a risk to all of them. In this book reading leads to discontent before it leads to anything else.",
+      "development": "He learns the alphabet in Chapter VI, reads The Columbian Orator in Chapter VII, and teaches a secret Sunday school in Chapter X."
     },
     {
       "id": "identity",
       "name": "Identity and documents",
-      "summary": "The book begins with an absence of paperwork (no birth record, no acknowledged father, no fixed name) and ends with a surname chosen for him by his host over a breakfast table in New Bedford, which he then prints on a title page. In between, the only document that records him accurately is a valuation listing him with the horses.",
-      "development": "From the missing record of Chapter I, through the appraisal in Chapter VIII, to the series of names (Bailey, Stanley, Johnson, Douglass) in Chapter XI."
+      "summary": "He begins with what he has not been told: the date of his birth and his father’s name. He was born Frederick Augustus Washington Bailey, and changed his surname three times as he escaped. He insists on keeping ‘Frederick’. The only list on which he appears as a young man is an inventory of property, made so that it could be divided.",
+      "development": "His missing record of birth is mentioned in the first paragraph. The valuation is in Chapter VIII, and he explains his changes of name in Chapter XI."
     },
     {
       "id": "resistance",
       "name": "Resistance and the body",
-      "summary": "Douglass makes the decisive event of his life a physical one, and he does not soften it into a metaphor: two hours of fighting in a yard, after which he is never whipped again. He presents it as getting back something taken from him, and he dates it.",
-      "development": "Endurance in Chapters VIII and IX, collapse under Covey in the first half of Chapter X, the fight in August 1833, and the failed Easter escape plan at Freeland’s."
+      "summary": "Douglass calls his fight with Covey the turning-point in his life as a slave. He was not freed by it, and he had to go on working for Covey until the end of the year. The change was in what he was prepared to put up with. He gives the details of the struggle carefully, and says that Covey drew no blood and that he did.",
+      "development": "As a child he can only watch his aunt being whipped. He is worn down in the first half of 1833, fights in August, and plans an escape in 1835."
     },
     {
       "id": "religion",
       "name": "The slaveholding religion",
-      "summary": "The worst men in the book are the pious ones, and Douglass builds the case in instalments: Thomas Auld gets crueller after his conversion, class leaders break up a Sabbath school with sticks, and the appendix finally names the pattern. His point is that religion has been captured.",
-      "development": "The camp meeting in Chapter IX, the destruction of the school at St Michael’s, the Sunday piety of Covey in Chapter X, and the systematic distinction drawn in the appendix."
+      "summary": "Most of the cruellest people in the book are religious, and several hold office in the church. Douglass says that of all the slaveholders he had met, the religious ones were the worst. He was a Christian himself, and explains in the appendix that he is attacking a false version of the religion.",
+      "development": "Thomas Auld is converted in Chapter IX, and church leaders attack the Sunday class. Covey prays every morning and night. The appendix deals with the whole subject."
     },
     {
       "id": "evidence",
       "name": "Evidence and testimony",
-      "summary": "Douglass writes as a witness in a proceeding that has no court: he gives names, counties and dates, records one killing after another that produced no charge, and knows that his evidence will be disbelieved on grounds of who he is. The form of the book is shaped by the standard of proof his readers will apply.",
-      "development": "The murders of Demby and of Mrs Hicks’s girl in Chapter IV, the preface and letter that exist to authenticate him, and the closing pledge in the appendix to rely on the power of truth."
+      "summary": "Douglass expected not to be believed. He gives the names of the people who owned him and of the overseers whom he saw kill or beat slaves, and he says where each of them lived. A slave could not give evidence in court against a white person, and he describes several killings that were never investigated. Garrison and Phillips add their word to his.",
+      "development": "The murder of Demby and the killing of a girl by Mrs Hicks are in Chapter IV. In Chapter X no magistrate will accept what he says about the attack in the shipyard."
     },
     {
       "id": "kinship",
       "name": "Kinship broken by sale",
-      "summary": "Mothers are hired out twelve miles away, children are separated before they can remember, grandmothers are turned out in the woods when they can no longer work. Douglass argues that these cruelties are how an owner secures a claim, and he includes the law that makes a child inherit its mother’s condition.",
-      "development": "The night visits and unmourned death of his mother in Chapter I, the fate of his grandmother in Chapter VIII, and his own refusal in Chapter XI to endanger anyone still held."
+      "summary": "Douglass was separated from his mother before he was a year old. He says that this was the custom in that part of Maryland, and that he does not know the reason unless it was to destroy the affection between mother and child. When his grandmother is too old to work she is put in a hut in the woods and left to look after herself.",
+      "development": "His mother’s visits and her death are described in Chapter I, and his grandmother’s last years in Chapter VIII. In Chapter X he dreads being separated from his friends more than anything else."
     }
   ],
   "techniques": [
     {
       "id": "retrospective-narration",
       "name": "Retrospective narration",
-      "definition": "A narrator telling their own earlier life, with the distance between the two selves doing the judging.",
-      "inThisBook": "Douglass writes as a man on a lecture circuit remembering a child who could not read, and frequently marks the distance: he tells us what he did not then understand, and what he has since learned to call it."
+      "definition": "A narrator telling the story of their own earlier life, and knowing more than they did at the time.",
+      "inThisBook": "Douglass writes as a public speaker of twenty-seven about a child who could not read. He remembers the songs, and says that he did not understand them when he was a slave himself: ‘I was myself within the circle’."
     },
     {
       "id": "direct-address",
       "name": "Direct address",
       "definition": "A narrator or speaker turning to address the reader or the audience directly.",
-      "inThisBook": "He addresses northern readers who have taken the singing of the enslaved for happiness, and tells them they have made a greater mistake than they know."
+      "inThisBook": "When he describes the songs he turns to people in the North who have taken them for a sign of happiness. ‘It is impossible to conceive of a greater mistake’, he tells them."
     },
     {
       "id": "apostrophe",
       "name": "Apostrophe",
       "definition": "Speech addressed to something that cannot answer.",
-      "inThisBook": "On the banks of the Chesapeake he speaks to the sails on the bay, and the speech is a rehearsal for the public speaker he will become, and the moment he first says out loud that he will run."
+      "inThisBook": "Standing by Chesapeake Bay, he speaks to the ships as if they could hear him. He calls this an ‘apostrophe’ himself. He begins by comparing their freedom with his own condition, and ends by promising to run away."
     },
     {
       "id": "catalogue",
       "name": "Catalogue",
-      "definition": "A list allowed to run on past the point of usefulness, so that the accumulation itself becomes the effect.",
-      "inThisBook": "The monthly allowance of pork and meal, the annual clothing, the men appraised beside the swine: Douglass repeatedly stops telling a story and lists quantities, because the list is the thing being described."
+      "definition": "A long list, which gains its force from the number of its items.",
+      "inThisBook": "He lists a year’s allowance of clothing item by item: two coarse linen shirts, a pair of linen trousers, a jacket, a pair of winter trousers, one pair of stockings and one pair of shoes. No comment is needed for the reader to see how little it is."
     },
     {
       "id": "biblical-allusion",
       "name": "Scriptural argument",
-      "definition": "Using scripture as the ground of an argument.",
-      "inThisBook": "The appendix works by quotation and parody, and Douglass thanks his New Bedford host, Nathan Johnson, in the words of Matthew 25."
+      "definition": "Quoting or echoing the Bible to support an argument.",
+      "inThisBook": "In the appendix he applies Christ’s words about the scribes and Pharisees to the churches of the South. Earlier he thanks Nathan Johnson, his host in New Bedford, with a verse from Matthew: ‘I was hungry, and he gave me meat’."
     },
     {
       "id": "withholding",
       "name": "Deliberate omission",
-      "definition": "Withholding information the reader expects, and saying why.",
-      "inThisBook": "The escape itself is not described. Douglass explains the reasoning (a route made public is a route closed), and the gap in the story shows what testimony owes to the people still inside slavery."
+      "definition": "Telling the reader that something is being left out, and why.",
+      "inThisBook": "He says plainly that he is leaving out the story of his escape. To tell it would amuse his readers, and might close the route to somebody else and bring trouble to those who helped him."
     }
   ],
   "quotations": [
@@ -479,7 +479,7 @@
       "reference": "Preface",
       "stage": "front-matter",
       "context": "In the preface, before the reader reaches Douglass’s first sentence.",
-      "analysis": "The sentence is a defence, which means it tells you what the accusation was. Garrison has to certify the authorship of a book whose author is standing beside him, and the very act of certifying reproduces the assumption it answers: the reader is asked to trust a white man about a black man’s prose.",
+      "analysis": "This is from the preface by William Lloyd Garrison, a well-known campaigner against slavery. Many people did not believe that a man who had been a slave could write a book.",
       "themes": [
         "evidence",
         "identity"
@@ -501,7 +501,7 @@
       "reference": "Chapter I",
       "stage": "maryland-childhood",
       "context": "The second sentence of the book.",
-      "analysis": "An autobiography conventionally opens with a date, and this one opens with the absence of one. The words are the language of evidence, accurate, authentic, record, so the first thing Douglass establishes is a gap in the documents, and the rest of the chapter shows that the gap was arranged.",
+      "analysis": "‘Authentic’ means genuine. Douglass was born in Maryland, probably in 1818. Slave owners did not usually tell slaves when they were born.",
       "themes": [
         "identity",
         "kinship"
@@ -523,8 +523,8 @@
       "text": "slaveholders have ordained, and by law established, that the children of slave women shall in all cases follow the condition of their mothers",
       "reference": "Chapter I",
       "stage": "maryland-childhood",
-      "context": "Immediately after reporting the rumour that his owner was his father.",
-      "analysis": "He does not pursue the rumour; he cites the statute instead, and the shift from gossip to legislation is the book’s method in a single move. Naming the law also names the incentive: a rule that makes a man’s children his property makes a private crime into an investment.",
+      "context": "He has just mentioned the rumour that his master was his father.",
+      "analysis": "‘Ordained’ means ordered. Douglass has said that his father was a white man, and that people thought it was his master. The law meant that the child of a slave woman was a slave.",
       "themes": [
         "kinship",
         "evidence"
@@ -546,7 +546,7 @@
       "reference": "Chapter I",
       "stage": "maryland-childhood",
       "context": "On witnessing the whipping of his aunt, as a small child.",
-      "analysis": "The image is architectural: a gate is something you go through on the way somewhere, so the beating is an initiation into a place he had been living in all along without seeing it. The tense matters: he is about to pass through a door he has already been carried across.",
+      "analysis": "Douglass is speaking of the first time that he saw his master whip his aunt. He was a small child, and hid in a cupboard.",
       "themes": [
         "kinship",
         "resistance"
@@ -569,8 +569,8 @@
       "text": "No words, no tears, no prayers, from his gory victim, seemed to move his iron heart from its bloody purpose.",
       "reference": "Chapter I",
       "stage": "maryland-childhood",
-      "context": "Describing the whipping of his aunt in the kitchen at daybreak.",
-      "analysis": "Three phrases beginning with ‘no’ list what a victim can offer, and none of them works. Douglass presents this as the way the system runs: the master’s ‘bloody purpose’ is fixed, and appeals of every kind are irrelevant to it.",
+      "context": "Describing how his master used to whip his aunt, often at dawn.",
+      "analysis": "‘Gory’ means covered in blood. The master is Captain Anthony, and the woman is Douglass’s aunt.",
       "themes": [
         "kinship",
         "evidence"
@@ -593,14 +593,12 @@
       "reference": "Chapter II",
       "stage": "maryland-childhood",
       "context": "On the songs sung by people walking to the great house farm.",
-      "analysis": "The sentence is built as a correction: a first clause in the voice of the overhearing stranger, then a hinge on ‘nevertheless’, then the truth. Douglass is describing a coded literature that his readers have been in the presence of without noticing, and he is describing his own book at the same time.",
+      "analysis": "‘Jargon’ here means nonsense. Slaves sang these songs on their way to the main house to collect food for the month. Douglass goes on to say that they were songs of sorrow.",
       "themes": [
         "literacy",
         "evidence"
       ],
-      "techniques": [
-        "direct-address"
-      ],
+      "techniques": [],
       "characters": [],
       "source": "Standard Ebooks text, Chapter II",
       "cloze": [
@@ -614,13 +612,11 @@
       "reference": "Chapter II",
       "stage": "maryland-childhood",
       "context": "Answering northerners who cite the singing as evidence of contentment.",
-      "analysis": "Here Douglass acts as an expert witness on a disputed piece of evidence, and wins by explaining the mechanism. The comparison with weeping is exact: he admits the songs give relief, and the admission makes his correction hard to dismiss.",
+      "analysis": "Douglass was told in the North that slaves must be happy because they sang. He says that they sang to make themselves feel better.",
       "themes": [
         "evidence"
       ],
-      "techniques": [
-        "direct-address"
-      ],
+      "techniques": [],
       "characters": [
         "frederick-douglass"
       ],
@@ -637,7 +633,7 @@
       "reference": "Chapter VI",
       "stage": "baltimore",
       "context": "Forbidding his wife to continue teaching Douglass to read, with Douglass in the room.",
-      "analysis": "The argument against literacy is put in the language of property maintenance (fitness, manageability, value), and it is the most accurate sentence any enslaver speaks in the book. Auld believes he is protecting an asset, and he is in fact reading out the instructions.",
+      "analysis": "Hugh Auld is speaking to his wife Sophia, who had begun to teach Douglass the alphabet. In many states it was against the law to teach a slave to read.",
       "themes": [
         "literacy",
         "resistance"
@@ -659,7 +655,7 @@
       "reference": "Chapter VI",
       "stage": "baltimore",
       "context": "Immediately after overhearing Hugh Auld’s prohibition.",
-      "analysis": "The verb is ‘understood’, not ‘decided’: what he has been given is a map, and he already had the motive. The short declarative closes the scene like a door, and the next seven years of the narrative are spent walking the route it names.",
+      "analysis": "Douglass had just heard Hugh Auld say that a slave who learned to read could not be kept as a slave. He decided to learn.",
       "themes": [
         "literacy",
         "resistance"
@@ -682,8 +678,8 @@
       "text": "That cheerful eye, under the influence of slavery, soon became red with rage; that voice, made all of sweet accord, changed to one of harsh and horrid discord; and that angelic face gave place to that of a demon.",
       "reference": "Chapter VI",
       "stage": "baltimore",
-      "context": "On the change in Sophia Auld after her husband stops the lessons.",
-      "analysis": "Three parallel clauses, each pairing a feature of Sophia Auld with what it became: eye, voice, face. The cause named in the sentence is slavery, and she is what it acts on, which is the book’s consistent claim: ownership damages the owner too.",
+      "context": "Looking ahead to what happened to Sophia Auld, soon after describing his first sight of her.",
+      "analysis": "Douglass is speaking of Sophia Auld. She was kind to him at first and became cruel after her husband told her how slaves should be treated.",
       "themes": [
         "religion",
         "kinship"
@@ -706,7 +702,7 @@
       "reference": "Chapter VII",
       "stage": "baltimore",
       "context": "After reading The Columbian Orator and abolitionist speeches, aged about twelve.",
-      "analysis": "The second and third sentences say the same thing twice, once abstractly and once as an image, and the repetition enacts the state it describes: a mind going round something it cannot leave. It also turns down the comfortable version of the story, in which education arrives as deliverance.",
+      "analysis": "‘Wretched’ means miserable. Douglass was about twelve. He had learned to read, and understood more about slavery, but he could not escape.",
       "themes": [
         "literacy"
       ],
@@ -728,7 +724,7 @@
       "reference": "Chapter VII",
       "stage": "baltimore",
       "context": "Describing the period after he could read, when the thought of his condition would not leave him.",
-      "analysis": "The trumpet is the one from the resurrection, which makes being awake permanent. Read beside the sentences around it, where he wishes himself a beast and envies the stupidity of others, the grandeur of the image is a torment and no consolation.",
+      "analysis": "A ‘trump’ is a trumpet. Douglass means that after he had learned to read he could not stop thinking about freedom.",
       "themes": [
         "literacy",
         "resistance"
@@ -751,7 +747,7 @@
       "reference": "Chapter IX",
       "stage": "st-michaels",
       "context": "After class leaders broke up a Sunday reading class with sticks and missiles.",
-      "analysis": "One flat sentence, and the whole weight rests on the word ‘pious’, which says as much as a page of argument would. Douglass rarely raises his voice at moments like this; he lets the adjective sit next to the facts and leaves the reader to make the collision.",
+      "analysis": "‘Pious’ means religious. Douglass had helped to teach a few slaves to read the New Testament on Sundays. White men from the local church broke up the class with sticks.",
       "themes": [
         "religion",
         "literacy"
@@ -775,7 +771,7 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "Alone on the banks of the Chesapeake, speaking aloud to the sails on the bay.",
-      "analysis": "The clause structure is a pair of balanced opposites, and the man speaking it has nobody to hear him but the ships. It is the first speech Douglass ever reports himself making, and it is already built like a platform address: the future lecturer is audible in it years before he has an audience.",
+      "analysis": "‘Moorings’ are the ropes that hold a ship in place. Douglass is speaking to the ships on Chesapeake Bay. He was about sixteen.",
       "themes": [
         "resistance",
         "identity"
@@ -798,7 +794,7 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "After six months under Edward Covey.",
-      "analysis": "Three nouns, no qualification, and the passive voice admitting that it worked. Douglass gives the defeat its own paragraph before he gives the fight one, and the ordering matters: the recovery in August only counts because he has let the reader see the man who had stopped wanting to read.",
+      "analysis": "Douglass had been sent to Edward Covey, a farmer who was known for breaking the will of slaves. He was whipped nearly every week for six months.",
       "themes": [
         "resistance"
       ],
@@ -821,7 +817,7 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "Introducing the fight with Covey, halfway through the longest chapter in the book.",
-      "analysis": "The sentence is a chiasmus, and it turns on its axis exactly where the book does. Both halves are passive: a man is made, and then made again, so even the recovery is described as something done to him. The agency arrives in the next paragraph, with his hands.",
+      "analysis": "Douglass is about to describe how he fought Edward Covey. Covey did not whip him again.",
       "themes": [
         "resistance",
         "identity"
@@ -845,7 +841,7 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "Immediately after the two-hour fight in the stable yard.",
-      "analysis": "‘Career’ is a startling word to apply to being owned, and it is chosen: it insists that the years had a shape and that he can analyse them. Both verbs, ‘rekindled’ and ‘revived’, describe the return of something that existed before Covey, which is how Douglass avoids making freedom a thing granted to him by an event.",
+      "analysis": "‘Rekindled’ means lit again. The fight with Covey lasted nearly two hours. Douglass was a slave for four more years.",
       "themes": [
         "resistance"
       ],
@@ -868,7 +864,7 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "Describing what the fight with Covey did to him.",
-      "analysis": "He takes the central image of the religion his enslavers profess and applies it to an act of physical violence against one of them. That is the argument of the appendix made in a single phrase, four chapters early, and it is why the book cannot be read as a quarrel with Christianity.",
+      "analysis": "‘Resurrection’ means rising from the dead. Douglass is describing how he felt after the fight with Covey.",
       "themes": [
         "resistance",
         "religion"
@@ -890,15 +886,13 @@
       "text": "In coming to a fixed determination to run away, we did more than Patrick Henry, when he resolved upon liberty or death. With us it was a doubtful liberty at most, and almost certain death if we failed.",
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
-      "context": "On the six men who planned to take a canoe up the Chesapeake in 1836.",
-      "analysis": "He does not ask to be compared to a founding patriot; he asserts that the comparison undersells him, and then supplies the arithmetic. Addressed to American readers who kept Patrick Henry’s sentence on their walls, the claim converts a national slogan into a test its owners have failed.",
+      "context": "On the friends who planned with him in 1835 to take a canoe up Chesapeake Bay.",
+      "analysis": "Patrick Henry was an American politician who said ‘Give me liberty, or give me death!’ in 1775. Douglass and his friends were planning to escape. They were caught.",
       "themes": [
         "resistance",
         "evidence"
       ],
-      "techniques": [
-        "direct-address"
-      ],
+      "techniques": [],
       "characters": [
         "frederick-douglass",
         "william-freeland"
@@ -915,14 +909,12 @@
       "reference": "Chapter X",
       "stage": "covey-and-freeland",
       "context": "On the Sabbath school he kept at William Freeland’s, which grew to over forty scholars.",
-      "analysis": "The metaphor is deliberately physical (‘starved’, ‘shut up’), and it matches the accounting of pork and meal earlier in the book, so that a withheld education is placed in the same ledger as a withheld ration. Every one of those scholars risked thirty-nine lashes to attend, which Douglass mentions without adjective.",
+      "analysis": "Douglass is speaking of the slaves whom he taught to read on Sundays. They would have been whipped if they had been found out.",
       "themes": [
         "literacy",
         "resistance"
       ],
-      "techniques": [
-        "catalogue"
-      ],
+      "techniques": [],
       "characters": [
         "frederick-douglass",
         "william-freeland"
@@ -939,7 +931,7 @@
       "reference": "Chapter XI",
       "stage": "escape",
       "context": "Opening the final chapter, explaining why he will not describe his escape.",
-      "analysis": "The complaint is about tactics: he goes on to honour the courage of the people he is criticising. Publicity, he argues, tells the slaveholders what to watch for. Douglass is deciding what can safely be printed, and he tells the reader so.",
+      "analysis": "The underground railroad was a secret network of people who helped slaves to escape. Douglass says that some of them talk about it too openly, and that this helps the slave owners.",
       "themes": [
         "evidence",
         "resistance"
@@ -962,7 +954,7 @@
       "reference": "Chapter XI",
       "stage": "escape",
       "context": "Quoting a letter he wrote to a friend on reaching New York in September 1838.",
-      "analysis": "He quotes his own younger self instead of describing the feeling, and then undercuts it straight away: within a paragraph the elation subsides into insecurity and loneliness among thousands of strangers. The structure withholds the ending that an escape story is expected to supply.",
+      "analysis": "In the Bible Daniel is thrown into a den of lions and is not hurt (Daniel 6).",
       "themes": [
         "resistance",
         "identity"
@@ -986,7 +978,7 @@
       "reference": "Chapter XI",
       "stage": "escape",
       "context": "Letting Nathan Johnson choose him a surname in New Bedford, on condition that the first name stays.",
-      "analysis": "He has been Bailey, Stanley and Johnson within a fortnight, and the surname that reaches the title page is picked out of Walter Scott by a man he has just met. Against all that, the retained forename is the whole of the continuity he has, and he says so in the vocabulary of ownership: hold on, preserve.",
+      "analysis": "Douglass had changed his surname so that he would not be caught. A friend chose the new one from a poem by Walter Scott. He kept the name Frederick.",
       "themes": [
         "identity"
       ],
@@ -1006,7 +998,7 @@
       "reference": "Appendix",
       "stage": "appendix",
       "context": "Opening the appendix, written to forestall the charge that he is an enemy of religion.",
-      "analysis": "The sentence is built as a balance with a hinge, ‘I therefore hate’, so the hatred is presented as a consequence of the love. The second half runs to six adjectives against the first half’s three, and the compounds are all crimes, so the prose is weighted the way the argument is.",
+      "analysis": "‘Impartial’ means treating everyone equally. Douglass is explaining that he is not against religion, but only against Christians who own slaves.",
       "themes": [
         "religion",
         "evidence"
@@ -1029,73 +1021,73 @@
     {
       "year": 1818,
       "label": "Douglass born Frederick Bailey in Talbot County, Maryland",
-      "detail": "The date is now generally given as February 1818, though the book opens by saying he has never seen a record of it.",
+      "detail": "Later research puts his birth in February 1818. He believed himself to be about a year older.",
       "kind": "author"
     },
     {
       "year": 1826,
       "label": "Sent from the Eastern Shore to Baltimore",
-      "detail": "He was about eight. The move put him in Hugh and Sophia Auld’s house, where the lessons began.",
+      "detail": "He was about eight, and was sent to look after the Aulds’ small son.",
       "kind": "author"
     },
     {
       "year": 1833,
       "label": "The fight with Edward Covey",
-      "detail": "Dated in the book to one of the hottest days of August, after six months of being hired out to a man paid in labour to break people.",
+      "detail": "Douglass gives this date, and later research puts his year with Covey in 1834.",
       "kind": "author"
     },
     {
       "year": 1838,
       "label": "Escape to New York, and marriage to Anna Murray",
-      "detail": "The book gives the marriage certificate in full and says nothing whatever about the journey.",
+      "detail": "The book prints the marriage certificate in full, and does not say how he travelled.",
       "kind": "author"
     },
     {
       "year": 1841,
       "label": "First speech to a white audience, at Nantucket",
-      "detail": "On 11 August, at an anti-slavery convention; Garrison’s preface begins from that meeting.",
+      "detail": "He spoke at an anti-slavery convention on the island. Garrison describes the speech in his preface.",
       "kind": "author"
     },
     {
       "year": 1845,
       "label": "The Narrative published in Boston",
-      "detail": "Issued by the Anti-Slavery Office with Garrison’s preface and Wendell Phillips’s letter attached.",
+      "detail": "It was issued by the Anti-Slavery Office, with Garrison’s preface and Phillips’s letter.",
       "kind": "work"
     },
     {
       "year": 1846,
       "label": "British supporters purchase his legal freedom",
-      "detail": "Raised during a lecture tour of Britain and Ireland undertaken partly because the book had made him traceable.",
+      "detail": "He was on a lecture tour of Britain and Ireland, partly because the book had made it dangerous for him to stay at home.",
       "kind": "author"
     },
     {
       "year": 1847,
       "label": "Douglass founds The North Star in Rochester",
-      "detail": "His own paper, and the beginning of his separation from Garrison’s wing of the movement.",
+      "detail": "He now had a newspaper of his own. Garrison had advised him against it.",
       "kind": "author"
     },
     {
       "year": 1855,
       "label": "Douglass publishes My Bondage and My Freedom",
-      "detail": "A longer second autobiography, written without a white sponsor’s preface and less willing to be a specimen.",
+      "detail": "His second autobiography is much longer, and says more about his disagreements with the white abolitionists.",
       "kind": "author"
     },
     {
       "year": 1863,
       "label": "The Emancipation Proclamation",
-      "detail": "Douglass recruited for the Union army and pressed Lincoln on the pay and treatment of black soldiers.",
+      "detail": "Douglass recruited black soldiers for the Union army, and went to see Lincoln about their pay and treatment.",
       "kind": "context"
     },
     {
       "year": 1881,
       "label": "Douglass publishes Life and Times of Frederick Douglass",
-      "detail": "The third autobiography, which finally describes how the escape was made.",
+      "detail": "In this third autobiography he explains at last how he escaped: he travelled by train, dressed as a sailor and carrying a borrowed sailor’s papers.",
       "kind": "author"
     },
     {
       "year": 1895,
       "label": "Douglass dies in Washington",
-      "detail": "On 20 February, after a lifetime of public office, journalism and speaking.",
+      "detail": "He died on 20 February, a few hours after attending a meeting on women’s rights.",
       "kind": "author"
     }
   ],
@@ -1104,37 +1096,37 @@
       "name": "Easton, Talbot County, Maryland",
       "lat": 38.7743,
       "lon": -76.0763,
-      "note": "The county town twelve miles from Tuckahoe, where Douglass was born, and where he was later held in jail after the failed escape."
+      "note": "Douglass was born about twelve miles from the town, and was held in its jail after the first attempt to escape."
     },
     {
       "name": "Baltimore",
       "lat": 39.2904,
       "lon": -76.6122,
-      "note": "The Aulds’ house, the alphabet, the shipyards, and the city he escaped from in 1838."
+      "note": "He lived here with the Aulds as a child, and worked in the shipyards before he escaped."
     },
     {
       "name": "St Michaels, Maryland",
       "lat": 38.7856,
       "lon": -76.2238,
-      "note": "Thomas Auld’s town, where the Sabbath school was broken up by class leaders."
+      "note": "Thomas Auld lived here. The Sunday class was broken up by leaders of the church."
     },
     {
       "name": "Chesapeake Bay",
       "lat": 38.9784,
       "lon": -76.3017,
-      "note": "The water whose sails Douglass addressed from the bank, and the route north he planned by canoe."
+      "note": "Douglass watched the ships from its shore, and planned to escape northwards along it by canoe."
     },
     {
       "name": "New Bedford, Massachusetts",
       "lat": 41.6362,
       "lon": -70.9342,
-      "note": "The whaling port where he was first paid for his own labour and took the name Douglass."
+      "note": "A whaling port. He was paid here for his own work for the first time, and took the name Douglass."
     },
     {
       "name": "Nantucket",
       "lat": 41.2835,
       "lon": -70.0995,
-      "note": "The 1841 anti-slavery convention at which he spoke for the first time to a white audience."
+      "note": "He made his first speech to a white audience here in August 1841."
     }
   ],
   "criticalViews": [
@@ -1142,13 +1134,13 @@
       "critic": "Margaret Fuller",
       "work": "New-York Daily Tribune",
       "year": "1845",
-      "summary": "Reviewing the book on 10 June 1845, Fuller wrote that, considered merely as a narrative, she had never read one more simple, true, coherent and warm with genuine feeling, and praised Douglass’s courage in naming persons, times and places at obvious danger to himself."
+      "summary": "Fuller reviewed the book on 10 June 1845. She wrote that, considered merely as a narrative, she had never read one ‘more simple, true, coherent, and warm with genuine feeling’, and she praised the courage with which Douglass had named names, places and dates."
     },
     {
       "critic": "William L. Andrews",
       "work": "To Tell a Free Story",
       "year": "1986",
-      "summary": "Andrews read the slave narratives as a form in which the writer had to satisfy white sponsors and readers while claiming the authority to tell their own story, and showed how Douglass takes control of his."
+      "summary": "Andrews studied the first century of autobiography by black Americans. He showed how the writers had to satisfy white sponsors and readers, and yet claim the right to tell their own stories. Douglass is one of his chief examples."
     }
   ]
 }

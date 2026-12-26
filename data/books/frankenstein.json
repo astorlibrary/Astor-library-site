@@ -15,7 +15,7 @@
   "difficulty": 4,
   "lengthNote": "Four letters and twenty-four chapters, told by three narrators nested inside one another",
   "openingLine": "You will rejoice to hear that no disaster has accompanied the commencement of an enterprise which you have regarded with such evil forebodings.",
-  "summary": "A student in Ingolstadt works out how to animate dead matter, succeeds, looks at what he has made and runs out of the room. The being he abandons teaches itself to speak and read, is driven off by everyone who sees it, and comes back to demand a companion. Shelley builds the whole argument as a set of nested testimonies, so that neither maker nor made ever gets to tell the story alone.",
+  "summary": "Victor Frankenstein, a student at Ingolstadt, finds a way to give life to a body he has assembled from the dead. When it opens its eyes he is horrified and runs from the room. The creature teaches itself to speak and read, is attacked or avoided by nearly everyone who sees it, and at last finds Victor and demands that he make it a companion. The story is told in letters by an Arctic explorer, who reports what Victor told him, including Victor’s report of the creature’s own account.",
   "referenceStyle": "chapter, with the outer frame given as Letter I to Letter IV",
   "sourceText": {
     "label": "Standard Ebooks text of Frankenstein, in Mary Shelley’s revised edition of 1831",
@@ -27,7 +27,7 @@
       "id": "letters",
       "label": "Letters I–IV",
       "title": "Walton’s letters",
-      "summary": "Robert Walton, sailing north in search of a passage and a friend, writes to a sister whose replies we never see. Ice closes around the ship, a huge figure crosses it on a sledge, and the next day the crew pulls aboard a starving European who has been chasing him. Everything that follows is inside a letter.",
+      "summary": "Robert Walton is sailing north in search of a passage and writes to his sister, whose replies are not given. When the ship is surrounded by ice the crew see a huge figure crossing it on a sledge. The next day they take aboard an exhausted European who has been chasing him. This is Victor Frankenstein, and the rest of the novel is his story as Walton writes it down.",
       "scenes": [
         {
           "ref": "Letter I",
@@ -39,11 +39,11 @@
         },
         {
           "ref": "Letter III",
-          "summary": "A short, confident note sent from open sea."
+          "summary": "Walton sends a short and confident note from the open sea."
         },
         {
           "ref": "Letter IV",
-          "summary": "The ship is frozen in; the sledge is sighted; Victor Frankenstein comes aboard and begins to talk."
+          "summary": "The ship is caught in the ice, and the crew see a sledge go by. The next day Victor Frankenstein comes aboard, and in time he begins to tell his story."
         }
       ]
     },
@@ -51,23 +51,23 @@
       "id": "making",
       "label": "Chapters I–V",
       "title": "A Geneva childhood, a university, and one night in November",
-      "summary": "Victor describes an upbringing so protected that his own account can find nothing in it to blame. At Ingolstadt he moves from discredited alchemists to modern chemistry, works alone for two years, and animates the thing he has assembled. The success lasts one sentence; the horror begins in the next.",
+      "summary": "Victor describes a happy childhood in Geneva, though he says that his father should have explained to him why the books of Cornelius Agrippa were worthless. At Ingolstadt he moves from the alchemists to modern chemistry and works alone for nearly two years. He gives life to the body he has made, is disgusted by it, and runs from the room.",
       "scenes": [
         {
           "ref": "Chapters I–II",
-          "summary": "The Frankenstein household, Elizabeth’s arrival, and a boy’s reading in Agrippa and Paracelsus."
+          "summary": "Victor describes his parents, and how Elizabeth came to live with them. As a boy he reads Agrippa and Paracelsus, and believes what they say."
         },
         {
           "ref": "Chapter III",
-          "summary": "His mother dies; at Ingolstadt, Waldman’s lecture redirects him towards modern chemistry."
+          "summary": "Victor’s mother dies. At Ingolstadt a lecture by Waldman turns him towards modern chemistry."
         },
         {
           "ref": "Chapter IV",
-          "summary": "Two years in charnel houses and dissecting rooms; he breaks off his account to warn Walton."
+          "summary": "Victor works for two years in charnel houses and dissecting rooms. He breaks off to warn Walton not to follow him."
         },
         {
           "ref": "Chapter V",
-          "summary": "The creature opens its eye; Victor flees, falls ill, and is nursed by Clerval."
+          "summary": "The creature opens its eye, and Victor runs away. He falls ill, and Clerval nurses him."
         }
       ]
     },
@@ -75,19 +75,19 @@
       "id": "consequences",
       "label": "Chapters VI–X",
       "title": "A child is killed and a servant is hanged for it",
-      "summary": "News from Geneva: William is dead. Victor sees the creature by lightning on the way home and says nothing while Justine Moritz is tried, persuaded to confess and executed. This is the section that makes the novel a moral problem, because Victor’s silence costs a life and he presents it as his own suffering.",
+      "summary": "Victor’s small brother William is murdered. On his way home Victor sees the creature by lightning and guesses that it is the killer. He tells his family that Justine Moritz is innocent but will not say how he knows. She is tried, confesses falsely under pressure from her confessor, and is executed.",
       "scenes": [
         {
           "ref": "Chapters VI–VII",
-          "summary": "Clerval’s friendship, then the letter announcing William’s murder; a figure seen in a storm near Plainpalais."
+          "summary": "Victor recovers and studies with Clerval. A letter tells him that William has been murdered. On the way home he sees the creature in a storm near Plainpalais."
         },
         {
           "ref": "Chapter VIII",
-          "summary": "Justine’s trial and execution; Victor keeps what he knows to himself."
+          "summary": "Justine is tried and executed for the murder. Victor does not tell anyone what he knows."
         },
         {
           "ref": "Chapters IX–X",
-          "summary": "Grief-stricken travel in the Alps; on the Mer de Glace the creature approaches and asks to be heard."
+          "summary": "Victor goes into the Alps to get away from his grief. On the Mer de Glace the creature comes to him and asks to be heard."
         }
       ]
     },
@@ -95,23 +95,23 @@
       "id": "creature",
       "label": "Chapters XI–XVI",
       "title": "The creature’s story",
-      "summary": "For six chapters the novel hands its voice to the thing it has been calling a wretch. It describes sensation before language, a year of watching the De Lacey family through a chink, an education gathered from Volney, Milton and Goethe, and the moment Felix beats it out of the cottage. It has been benevolent and is becoming something else.",
+      "summary": "The creature tells his own story. At first he cannot tell one sensation from another. He finds shelter beside a cottage and spends about a year watching the De Lacey family, from whom he learns to speak and read. When he finally shows himself to the blind father, Felix comes in and beats him with a stick. He sets out for Geneva in anger and there meets William.",
       "scenes": [
         {
           "ref": "Chapters XI–XII",
-          "summary": "First sensations, fire, hunger, flight from villages, and the hovel beside the De Lacey cottage."
+          "summary": "The creature describes his first sensations, and how he discovered fire and hunger. Villagers drive him away, and he hides in a hovel beside the De Lacey cottage."
         },
         {
           "ref": "Chapters XIII–XIV",
-          "summary": "Safie’s arrival gives the creature language lessons by proxy, and the De Laceys’ own history."
+          "summary": "Safie arrives, and the creature learns to speak and read while she is being taught. He tells the history of the De Lacey family."
         },
         {
           "ref": "Chapter XV",
-          "summary": "Three books, and Victor’s laboratory journal; the blind old man listens until his family returns."
+          "summary": "The creature reads three books that he has found, and then Victor’s laboratory journal. He speaks to the blind old man, who listens to him until the others come home."
         },
         {
           "ref": "Chapter XVI",
-          "summary": "The cottage is abandoned; the creature saves a girl and is shot for it, then meets William."
+          "summary": "The De Laceys leave the cottage. The creature saves a girl from drowning and is shot for it. Near Geneva he meets William."
         }
       ]
     },
@@ -119,23 +119,23 @@
       "id": "bargain",
       "label": "Chapters XVII–XXIII",
       "title": "The promised companion, and Elizabeth’s murder",
-      "summary": "The creature asks for one thing: a female of its own kind, and exile. Victor agrees, travels to England and Scotland, and tears the half-made companion apart with the creature watching at the window. The threat that follows is answered by a wedding, which is what the threat was designed to produce.",
+      "summary": "The creature asks Victor for a female companion and promises to leave Europe with her. Victor agrees, travels to England and Scotland, and then destroys the half-made companion while the creature watches through the window. The creature kills Clerval, and on the night that Victor and Elizabeth marry he kills her.",
       "scenes": [
         {
           "ref": "Chapters XVII–XVIII",
-          "summary": "The bargain is struck; Victor delays for months, then leaves for England with Clerval."
+          "summary": "Victor agrees to make the creature a companion. He puts it off for months, and then leaves for England with Clerval."
         },
         {
           "ref": "Chapter XIX",
-          "summary": "London, Oxford, Scotland, and a hut on a remote Orkney island."
+          "summary": "Victor travels through London, Oxford and Scotland, and sets up his laboratory in a hut on one of the Orkneys."
         },
         {
           "ref": "Chapter XX",
-          "summary": "The second creature is destroyed; the creature promises to be with him on his wedding night."
+          "summary": "Victor destroys the second creature before it is finished. The first tells him that he will be with him on his wedding night."
         },
         {
           "ref": "Chapters XXI–XXIII",
-          "summary": "Clerval is found strangled and Victor is charged; released, he marries Elizabeth, who dies that night."
+          "summary": "Clerval is found strangled and Victor is imprisoned on suspicion; released, he marries Elizabeth, who is killed that night."
         }
       ]
     },
@@ -143,15 +143,15 @@
       "id": "pursuit",
       "label": "Chapter XXIV and Walton’s close",
       "title": "The chase north, and Victor’s death",
-      "summary": "Victor chases the creature north until the sea breaks the ice between them, and dies on Walton’s ship still recommending ambition in the same breath as warning against it. The creature comes aboard to grieve over him, tells Walton what the pursuit cost on its side, and leaves. Nobody is left to settle who was right.",
+      "summary": "Victor follows the creature north until the ice breaks up between them, and he is taken aboard Walton’s ship. As he dies he advises Walton to avoid ambition and then says that another man may succeed where he has failed. The creature comes to the cabin, grieves over the body, tells Walton what he has suffered and says that he will burn himself to death. He is not seen again.",
       "scenes": [
         {
           "ref": "Chapter XXIV",
-          "summary": "The pursuit down the Rhône, across the Black Sea and Russia, and out over the ice."
+          "summary": "Victor follows the creature down the Rhône, across the Black Sea and through Russia, and out over the ice."
         },
         {
           "ref": "Walton, in continuation",
-          "summary": "Victor rouses the mutinous crew and dies; the creature is found grieving over the body and speaks for itself one last time."
+          "summary": "Victor tells the crew that they ought not to turn back. After he has died Walton finds the creature grieving over the body, and the two of them speak."
         }
       ]
     }
@@ -161,8 +161,8 @@
       "id": "victor",
       "name": "Victor Frankenstein",
       "role": "Genevese student of natural philosophy",
-      "summary": "He gives two years to the problem of animating dead matter and about ten seconds to the question of what he will do afterwards. His narration is the novel’s central difficulty: it is fluent, self-accusing and consistently arranged so that the things he chose look like things that happened to him.",
-      "clue": "He works alone for two years to make something live, then runs out of the room when it opens its eye, and spends the rest of his life calling that moment his misfortune.",
+      "summary": "Victor tells most of the story, and he tells it when he is dying. He often accuses himself of causing the deaths, but he also speaks of fate and destiny, and passes quickly over moments when he could have acted differently. He never tells his family what he has done, and gives his reasons: he would be thought mad.",
+      "clue": "He works alone for nearly two years to make something live, runs out of the room when it opens its eyes, and later pursues it to the Arctic.",
       "firstAppearance": "Letter IV",
       "relationships": [
         {
@@ -208,7 +208,7 @@
       "id": "creature",
       "name": "The creature",
       "role": "The being Victor assembles and abandons",
-      "summary": "Nameless on purpose, and called daemon, wretch and fiend by everyone who describes him, including himself. He is the best reader in the book and the best speaker in it, and he makes his case for a companion in the formal language of rights before he makes his case for revenge.",
+      "summary": "Shelley gives him no name. Victor calls him daemon, wretch and fiend, and he uses some of these words of himself. He learns to speak by listening to the De Laceys and to read from three books he finds in the woods. He argues well: he says that he was good until he was made miserable, and he asks for a companion as his right. He murders William, Clerval and Elizabeth.",
       "clue": "Eight feet tall, articulate, self-taught from three books found in a portmanteau in the woods, and asking only for one other creature in the world who will not scream at the sight of him.",
       "firstAppearance": "Letter IV",
       "relationships": [
@@ -244,8 +244,8 @@
       "id": "walton",
       "name": "Robert Walton",
       "role": "Arctic explorer, the outermost narrator",
-      "summary": "An amateur with money, no formal education and a plan to reach the pole, who writes home that he wants a friend more than he wants the passage. He is offered the story as a warning and never says whether he has taken it; it is his crew that makes him turn the ship round.",
-      "clue": "He is frozen into the ice north of Archangel, writing letters to a sister who cannot reply, when a sledge crosses his bow carrying the man whose story fills this book.",
+      "summary": "Walton has money of his own and has read a good deal, but he has had little formal education. He wants to reach the pole and complains that he has no friend. Victor tells him the story as a warning. He turns back in the end because his crew insist on it, and he is bitterly disappointed.",
+      "clue": "He is frozen into the ice north of Archangel, writing letters to his sister, when a sledge crosses the ice and he hears the story that fills this book.",
       "firstAppearance": "Letter I",
       "relationships": [
         {
@@ -280,8 +280,8 @@
       "id": "elizabeth",
       "name": "Elizabeth Lavenza",
       "role": "Taken into the Frankenstein household as a child; Victor’s betrothed",
-      "summary": "Presented to Victor as a gift when they are children, and described by him for the rest of his life as a possession he was given. Her longest piece of writing offers to release him from the engagement; he marries her anyway, knowing what has been promised for the wedding night.",
-      "clue": "Brought home from Italy as a child and handed to a boy who was told she was his present, she dies on her wedding night because her husband assumed a threat was aimed at him.",
+      "summary": "Elizabeth is an orphan whom Victor’s mother adopts from a poor family in Italy. His mother jokes that she is a present for him, and he takes the words seriously. She speaks in Justine’s defence at the trial. Before the wedding she writes to ask whether he loves someone else and offers to release him. He tells her only that he has a secret, which he will explain after they are married.",
+      "clue": "Brought home from Italy as a child and presented to a boy as his gift, she dies on her wedding night because her husband believed that a threat was aimed at himself.",
       "firstAppearance": "Chapter I",
       "relationships": [
         {
@@ -295,7 +295,7 @@
         },
         {
           "to": "justine",
-          "label": "defender of, at the trial",
+          "label": "speaks at the trial for",
           "kind": "ally",
           "stages": [
             "consequences"
@@ -307,7 +307,7 @@
       "id": "clerval",
       "name": "Henry Clerval",
       "role": "Victor’s friend from childhood",
-      "summary": "The alternative Victor might have been: a student of languages and poetry who nurses his friend through a breakdown without ever asking what caused it. He is strangled on a beach in Ireland because he is travelling with the wrong man, and his death produces the book’s second wrongful arrest.",
+      "summary": "Clerval prefers languages and poetry to science. He nurses Victor through a long illness at Ingolstadt and does not press him about what caused it. He travels to Britain with him, and the creature strangles him after Victor has destroyed the companion. His body is found on a beach in Ireland.",
       "clue": "A merchant’s son with a passion for Persian and Sanskrit, who nursed his friend for months without asking a single question about the illness.",
       "firstAppearance": "Chapter II",
       "relationships": [
@@ -334,7 +334,7 @@
       "id": "justine",
       "name": "Justine Moritz",
       "role": "Servant in the Frankenstein house",
-      "summary": "Tried for William’s murder on the evidence of a miniature planted in her pocket, and convicted after a confessor persuades her that a lie will save her soul. Victor sits in the courtroom knowing who did it. The novel’s clearest statement about what respectable silence costs is made by a hanging.",
+      "summary": "Justine is a servant whom the Frankensteins treat as one of the family. She is tried for William’s murder because the miniature he was wearing is found in her pocket. Her confessor threatens her until she confesses to a crime she did not commit. Victor knows that she is innocent and says so, but he does not tell the court what he knows.",
       "clue": "A servant loved by the family she serves, condemned on a planted locket and a confession extracted by a priest, while the one man who could clear her says nothing.",
       "firstAppearance": "Chapter VI",
       "relationships": [
@@ -360,8 +360,8 @@
       "id": "de-laceys",
       "name": "The De Lacey family",
       "role": "Exiled French cottagers in Germany",
-      "summary": "A blind father, a son and a daughter living in poverty after a political disgrace, watched for months through a chink by a being who chops their firewood at night. They teach it language, history and sympathy without knowing it exists, and then Felix beats it with a stick.",
-      "clue": "A blind man, his son and his daughter, poor and exiled, who are taught kindness to a stranger by everything except the moment the stranger appears.",
+      "summary": "A blind father, his son Felix and his daughter Agatha are living in poverty in Germany after being exiled from France. The creature watches them through a chink in the wall and secretly cuts firewood for them. He learns language and history from the lessons that Felix gives to Safie. When he comes to the old man for help, Felix beats him.",
+      "clue": "A blind man, his son and his daughter, poor and exiled, find their firewood mysteriously cut for them and do not know that someone lives beside their cottage.",
       "firstAppearance": "Chapter XI",
       "relationships": [
         {
@@ -378,8 +378,8 @@
       "id": "margaret",
       "name": "Margaret Saville",
       "role": "Walton’s sister in England, the reader of every word",
-      "summary": "She never speaks, never writes back and never appears, and the entire novel is addressed to her. Her initials, M. W. S., are Mary Shelley’s own, and her silence is structural: every narrator in the book is finally talking to a woman at home who cannot interrupt them.",
-      "clue": "She is in England, she is the person the whole book is addressed to, and she does not get a single line.",
+      "summary": "The whole novel is a set of letters to her. She does not appear, and we are not shown any of her replies. If Walton was her surname before she married, her initials are M. W. S., the same as Mary Wollstonecraft Shelley’s, and some critics have thought this deliberate.",
+      "clue": "She is in England, the whole book is addressed to her, and we never read a word of hers.",
       "firstAppearance": "Letter I",
       "relationships": [
         {
@@ -398,102 +398,102 @@
     {
       "id": "responsibility",
       "name": "Creation and responsibility",
-      "summary": "The novel spends little time on whether Victor should have made the creature and a great deal on what he owed it afterwards. The abandonment takes one sentence and is never revisited as a decision; every later disaster is traceable to it, and the creature argues the point better than anyone else in the book.",
-      "development": "A boast in Chapter IV, a flight in Chapter V, an unanswerable case on the Mer de Glace, and a demand for a companion that Victor grants and then breaks in the Orkneys.",
+      "summary": "Victor thinks a great deal about how to make a living being and hardly at all about looking after it. He runs away within minutes of its coming to life, and nobody else knows that it exists. The creature later tells him that he had duties as its maker, and Victor half admits this when he listens to the story and agrees to the request.",
+      "development": "Victor looks forward to the gratitude of a new species in Chapter IV and runs away in Chapter V. In Chapter X he feels for the first time that he owes the creature something. He promises a companion in Chapter XVII and destroys it in Chapter XX.",
       "evidence": [
         {
           "quote": "new-species",
-          "note": "Victor imagines fatherhood as a debt owed to him: blessing and gratitude from a new species, and nothing he will owe in return."
+          "note": "Victor thinks of the gratitude that he will receive from his creatures. He does not mention anything that he will have to do for them."
         },
         {
           "quote": "beauty-of-the-dream",
-          "note": "Nothing about the creature changes between one sentence and the next. Victor stops wanting it, and every later disaster follows from that turning away."
+          "note": "Victor’s feelings change at the moment when he has succeeded. He had chosen the features for their beauty and is now disgusted by the whole."
         },
         {
           "quote": "died-by-my-hands",
-          "note": "At last Victor puts himself in the sentence as the cause. His father hears it as raving, so the confession costs him nothing."
+          "note": "Victor tells his father plainly that he is responsible for three deaths. His father takes it as a sign of illness."
         }
       ]
     },
     {
       "id": "isolation",
       "name": "Loneliness",
-      "summary": "Everyone in this book is alone in a slightly different way. Walton has no friend, Victor works two years in a room nobody enters, the creature watches a family through a hole in a wall, and Margaret Saville receives every word and answers none. The plot turns on a request for company being refused.",
-      "development": "Walton states the want in Letter II; the creature makes it a formal demand in Chapter XVII; Victor destroys the answer in Chapter XX and is hunted for it.",
+      "summary": "Walton has no friend on his ship, Victor works for two years in a room that nobody else enters, and the creature watches a family who do not know that he is there. The creature says that he has become wicked because everyone has rejected him. He asks for one companion, and turns to revenge when she is destroyed.",
+      "development": "Walton writes in Letter II that he has no friend. The creature is attacked in every place where he looks for company, asks for a companion in Chapter XVII and loses her in Chapter XX. He then kills the people closest to Victor.",
       "evidence": [
         {
           "quote": "no-friend",
-          "note": "Walton tells his sister, the one person who loves him, that he has nobody, and does not see the irony."
+          "note": "Walton writes this to a sister who is evidently fond of him. He means that he has nobody on the voyage who shares his interests."
         },
         {
           "quote": "malicious-because-miserable",
-          "note": "The creature puts the cause in the present tense, and his question shifts the burden onto everyone who has shunned him."
+          "note": "The creature gives his unhappiness as the cause of his wickedness. His question asks Victor to admit that everyone has treated him as an enemy."
         },
         {
           "quote": "wedding-night",
-          "note": "The creature means to take from Victor what Victor took from him: a companion, on the night she would be his."
+          "note": "Victor thinks that the creature is threatening his own life. It is Elizabeth who is killed, as the creature’s companion was destroyed."
         }
       ]
     },
     {
       "id": "knowledge",
       "name": "Knowledge and ambition",
-      "summary": "Shelley separates the pursuit of knowledge from its use with unusual care. Victor’s science works. The novel’s warnings are all about appetite, never method, and its most quoted caution, ‘Learn from me, if not by my precepts, at least by my example’, comes from a man who cannot resist telling the story that will teach it.",
-      "development": "Alchemy in Chapter II, Waldman’s lecture in Chapter III, a two-year secret in Chapter IV, and a deathbed in which the warning is immediately half-withdrawn.",
+      "summary": "Walton wants to be the first man to reach the pole, and Victor wants to discover the source of life. Both think of the fame it will bring. Victor warns Walton that knowledge is dangerous, yet he is still proud of what he achieved. His experiment succeeds; the harm comes from what he does afterwards.",
+      "development": "Victor reads the alchemists in Chapter II, hears Waldman’s lecture on chemistry in Chapter III and keeps his discovery secret in Chapter IV. On his deathbed he warns Walton against ambition and then partly takes it back.",
       "evidence": [
         {
           "quote": "world-secret",
-          "note": "‘Divine’ means both to work something out and to act as a god. The appetite is there in a boy, long before anything is made."
+          "note": "‘Divine’ here means to find out by guessing or insight. The word can also suggest something godlike. Victor is describing his interests as a child."
         },
         {
           "quote": "learn-from-me",
-          "note": "The warning comes from a man telling his story at length. He withholds the method and keeps the glamour."
+          "note": "Victor has just refused to tell Walton how the creature was given life. He offers his own story as the reason."
         },
         {
           "quote": "seek-tranquillity",
-          "note": "The nearest the novel comes to a moral, and Victor withdraws it in his next breath: another man might yet succeed."
+          "note": "Victor advises Walton to avoid ambition, and in the next sentences says that another may succeed where he has failed."
         }
       ]
     },
     {
       "id": "nature",
       "name": "Nature and the sublime",
-      "summary": "Mountains, storms and ice do real work here. Victor goes to the Alps to be soothed and meets the creature there; the glacier that is supposed to console him produces his accuser. The one landscape that answers him properly is the Arctic, which stops him.",
-      "development": "A blasted oak in Chapter II, the Mer de Glace in Chapter X, the Orkneys in Chapter XIX, and an ice field that finally holds both pursuer and pursued."
+      "summary": "Victor often looks to mountain scenery for comfort. The Alps lift his spirits in Chapters IX and X, but it is on the glacier above Chamonix that the creature finds him. Later the scenery becomes more desolate: a rocky island in the Orkneys and finally the frozen sea.",
+      "development": "Victor sees an oak destroyed by lightning in Chapter II. He meets the creature on the Mer de Glace in Chapter X, works on an almost barren island in Chapter XIX and follows the creature across the Arctic ice in Chapter XXIV."
     },
     {
       "id": "nurture",
       "name": "Education",
-      "summary": "The creature’s own narrative is a short course in eighteenth-century theories of mind: sensation first, then language, then books, then a sense of injustice. He tells us plainly that he was benevolent and good and that misery altered him. The novel gives him the evidence to prove it before it lets him kill anyone.",
-      "development": "Six chapters of self-education end with Felix’s stick; the first murder follows the discovery that a small child has already learned to scream at him.",
+      "summary": "The creature learns in stages. He first distinguishes his senses, then discovers fire, then learns words, then learns to read. From Volney’s Ruins of Empires he learns about history and injustice, and from Paradise Lost, Plutarch’s Lives and Goethe’s Werter about the actions and feelings of other people. The more he learns, the better he understands that he is alone.",
+      "development": "In Chapter XI he does not know light from sound. By Chapter XV he can discuss Milton, and has read Victor’s journal of the experiment. When Felix has driven him away and William has screamed at him, he commits his first murder.",
       "evidence": [
         {
           "quote": "misery-made-me-a-fiend",
-          "note": "The novel’s theory of character in two clauses: virtue is a condition, and changing the conditions could restore it."
+          "note": "The creature says that he was good by nature and was changed by suffering. He believes that kindness could change him back."
         },
         {
           "quote": "accursed-creator",
-          "note": "He learned how he was made from Victor’s own notes. His charge is that he was made, and then looked at with disgust."
+          "note": "He has just read Victor’s journal of the four months before his creation. It is there that he learns how disgusted his maker was."
         },
         {
           "quote": "abortion",
-          "note": "The creature’s last speech uses the words of the people who drove him off, which leaves the reader to decide who taught him them."
+          "note": "The creature uses harsh words of himself in this speech to Walton. He goes on to ask why he alone should be thought a criminal when Felix and others have wronged him."
         }
       ]
     },
     {
       "id": "justice",
       "name": "Justice and testimony",
-      "summary": "Justine is hanged on circumstantial evidence while the one man who knows the truth stays silent, sure that his story would be taken for madness. Victor is later held for Clerval’s murder on evidence of the same kind, and in the De Laceys’ history a Paris court condemns Safie’s father for his religion and wealth. The Geneva court that convicts Justine is honest and wrong; the Paris court is simply unjust.",
-      "development": "Justine’s trial in Chapter VIII, Safie’s father in Chapter XIV, Victor’s arrest at the end of Chapter XX, and a frame narrative that finally leaves the whole case in an explorer’s private letters.",
+      "summary": "Justine is executed because of the miniature found in her pocket and a confession that was forced from her. Victor is later arrested for Clerval’s murder because of where he landed, and is released when it is proved that he was in the Orkneys. In Paris, Safie’s father had been condemned, and the De Laceys were ruined for helping him to escape.",
+      "development": "Justine is tried in Chapter VIII. Chapter XIV tells how Safie’s father was condemned because of his religion and wealth. Victor is held in Ireland in Chapter XXI. In Chapter XXIII he finally tells a Geneva magistrate the truth, and the magistrate does not act on it.",
       "evidence": [
         {
           "quote": "create-a-female",
-          "note": "He asks for a companion in the language of contract, as a right owed to him. Six chapters of evidence have built to the claim."
+          "note": "The creature has told his whole story to show why Victor owes him a companion. He calls it a right."
         },
         {
           "quote": "darkness-and-distance",
-          "note": "No body and no witness: the creature announces his own death, and the book closes on testimony nobody can check."
+          "note": "The creature has said that he will burn himself on a funeral pile. Walton sees only that he drifts away on the ice."
         }
       ]
     }
@@ -502,38 +502,38 @@
     {
       "id": "frame-narrative",
       "name": "Frame narrative",
-      "definition": "A story enclosed within another story, often several layers deep.",
-      "inThisBook": "Walton encloses Victor, Victor encloses the creature, and the creature encloses the De Laceys’ history. Every claim reaches the reader through at least one person with a reason to shape it."
+      "definition": "A story inside which another story is told.",
+      "inThisBook": "Walton’s letters contain Victor’s story, Victor’s story contains the creature’s, and the creature’s contains the history of the De Laceys. Victor has also read and corrected Walton’s notes. We never hear the creature except through these two men."
     },
     {
       "id": "epistolary",
       "name": "Epistolary form",
       "definition": "A story built out of letters and documents, with no outside narrator.",
-      "inThisBook": "Walton’s letters, Elizabeth’s and Alphonse’s letters, and Victor’s own laboratory journal read by the creature: the book is a bundle of papers addressed to people who mostly cannot reply."
+      "inThisBook": "The novel is written as Walton’s letters. Victor’s narrative includes letters from Elizabeth and from his father, and the creature has read Victor’s journal and copied out some of Safie’s letters as proof of his story."
     },
     {
       "id": "sublime",
       "name": "The Romantic sublime",
-      "definition": "The effect of vastness, mountains, storms, ice, that overwhelms the observer and enlarges him.",
-      "inThisBook": "Victor uses Alpine scenery as medicine and it fails every time; the sublime in this novel produces the creature, never consolation."
+      "definition": "The feeling of awe produced by vast and dangerous things, such as mountains, storms and ice.",
+      "inThisBook": "Victor goes to the mountains to forget his grief, and for a short time they succeed in calming him. On the second day the creature appears on the ice, moving at more than human speed."
     },
     {
       "id": "allusion",
       "name": "Allusion",
-      "definition": "A deliberate reference to another text, used to borrow its argument.",
-      "inThisBook": "The epigraph is Adam’s complaint to God from Paradise Lost, and the creature reads Milton as true history. Volney supplies him with politics and Goethe with grief."
+      "definition": "A reference to another text, which the reader is expected to recognise.",
+      "inThisBook": "The title page quotes Adam’s complaint to God in Paradise Lost: ‘Did I request thee, Maker, from my clay / To mould me Man’. The creature reads the poem as a true history and compares himself first with Adam and then with Satan. The subtitle refers to Prometheus, who in Greek myth made human beings from clay and stole fire for them."
     },
     {
       "id": "doubling",
       "name": "Doubling",
-      "definition": "Two figures constructed so that each one completes or exposes the other.",
-      "inThisBook": "Victor and the creature share a vocabulary, a solitude and a pursuit, and by the last chapter it is hard to say which of them is hunting the other."
+      "definition": "Two characters who resemble or complete each other.",
+      "inThisBook": "Victor and the creature are both solitary and both say that they have lost everything. Victor calls the creature ‘my own vampire, my own spirit let loose from the grave’. At the end each depends on the other: the creature leaves messages and food so that Victor can keep following him."
     },
     {
       "id": "retrospective-narration",
       "name": "Retrospective narration",
       "definition": "An account given after the event by a narrator who already knows how it ends.",
-      "inThisBook": "Victor tells the story dying, which lets him load ordinary evenings with foreboding and convert decisions into destiny before the reader can examine them."
+      "inThisBook": "Victor already knows how everything will end when he speaks to Walton. He often says in advance that something terrible is about to happen, and he blames destiny."
     }
   ],
   "quotations": [
@@ -544,7 +544,7 @@
       "reference": "Letter I",
       "stage": "letters",
       "context": "Walton writes to his sister from St Petersburgh before the expedition sails.",
-      "analysis": "The verbs give it away: ‘satiate’ belongs to appetite more than science, and ‘tread’ is about leaving a mark. Walton wants the place to be untouched so that he can be the one who touches it, which is the very wish Victor will spend the rest of the book regretting.",
+      "analysis": "To ‘satiate’ is to satisfy completely, and ‘ardent’ means very eager. Walton is writing to his sister. He wants to sail to the North Pole.",
       "themes": [
         "knowledge"
       ],
@@ -567,7 +567,7 @@
       "reference": "Letter II",
       "stage": "letters",
       "context": "From Archangel, waiting for the ice to open.",
-      "analysis": "The sentence is addressed to his sister, which means he is telling the one person who loves him that he has nobody. He does not see the irony. Walton defines friendship as an audience for his moods, and within two letters he has found one in a man who will talk for three hundred pages.",
+      "analysis": "To ‘sustain’ is to support, and ‘dejection’ is low spirits. Walton is writing to his sister, Margaret. He rescues Victor from the ice in the fourth letter.",
       "themes": [
         "isolation"
       ],
@@ -591,7 +591,7 @@
       "reference": "Letter IV",
       "stage": "letters",
       "context": "Walton reports what he said to Victor, his rescued passenger, over the first days aboard.",
-      "analysis": "He says this to a man who has already paid that price several times over, which is why Victor begins to weep instead of arguing. Note the slide from knowledge to dominion inside one sentence: the enquiry is barely stated before it becomes a claim to rule, and the price is always one man’s and never the speaker’s.",
+      "analysis": "To ‘acquire’ is to get, and ‘dominion’ is rule. Walton is telling Victor why he wants to go on with his voyage. Victor then decides to tell him his own story.",
       "themes": [
         "knowledge",
         "responsibility"
@@ -615,8 +615,8 @@
       "speaker": "Victor Frankenstein",
       "reference": "Chapter II",
       "stage": "making",
-      "context": "Victor contrasts his own childhood curiosity with Clerval’s taste for poetry and adventure.",
-      "analysis": "Divine is doing two jobs: to work out, and to do the work of a god. Shelley lets the pun sit there unremarked in a sentence about a small boy, three chapters before anyone has assembled anything. The world is cast as something withholding information from him, which makes discovery feel like the recovery of a right.",
+      "context": "Victor describes his interests as a child and compares them with Elizabeth’s.",
+      "analysis": "To ‘divine’ here is to discover. Victor is speaking of himself as a child. He has just said that Elizabeth liked poetry and scenery.",
       "themes": [
         "knowledge"
       ],
@@ -639,7 +639,7 @@
       "reference": "Chapter III",
       "stage": "making",
       "context": "Immediately after Waldman’s lecture on the achievements of modern chemistry.",
-      "analysis": "He quotes himself in the third person and gives the speech to his soul, which keeps the boast at arm’s length while still making it. The one moment of real modesty, treading in the steps already marked, is buried between two promises to go further than anyone has gone.",
+      "analysis": "To ‘tread’ is to walk, to ‘pioneer’ is to be the first to find, and to ‘unfold’ here is to explain. Victor has just heard a lecture on chemistry by Professor Waldman.",
       "themes": [
         "knowledge"
       ],
@@ -662,7 +662,7 @@
       "reference": "Chapter IV",
       "stage": "making",
       "context": "Victor breaks off his story to keep the secret of animation from Walton.",
-      "analysis": "The moral is offered as the reason for telling a story that is also, unmistakably, a performance of how far he got. He withholds the method and keeps the glamour, and the alternative he proposes, believing your home town to be the world, is not a life he would accept for himself for an afternoon.",
+      "analysis": "‘Precepts’ are pieces of advice, and to ‘aspire’ is to have great ambitions. Victor is speaking to Walton. He will not tell him how he gave life to the creature.",
       "themes": [
         "knowledge",
         "responsibility"
@@ -686,8 +686,8 @@
       "speaker": "Victor Frankenstein",
       "reference": "Chapter IV",
       "stage": "making",
-      "context": "Working alone through two seasons, imagining what success will mean.",
-      "analysis": "Every clause is about what he will receive: blessing, gratitude, a debt so complete that no ordinary father could match it. He imagines fatherhood entirely as a creditor relationship, and the novel then tests the arrangement by giving him exactly one child, who asks him for something.",
+      "context": "Victor describes what he hoped for during the months of work on the creature.",
+      "analysis": "A ‘species’ is a kind of living thing. Victor is remembering what he thought while he was making the creature. He worked on it for nearly two years.",
       "themes": [
         "responsibility",
         "knowledge"
@@ -712,7 +712,7 @@
       "reference": "Chapter V",
       "stage": "making",
       "context": "The opening sentence of the creation scene.",
-      "analysis": "Shelley said this was the first sentence she wrote, and the whole chapter is built backwards from it. ‘Beheld’ makes Victor a spectator at his own experiment, and ‘accomplishment of my toils’ names the labour and leaves out the thing produced: the grammar is already looking away from the body on the table.",
+      "analysis": "‘Dreary’ means gloomy, to ‘behold’ is to see, and ‘toils’ are hard work. Shelley said in 1831 that this was the first sentence of the story that she wrote.",
       "themes": [
         "responsibility"
       ],
@@ -736,7 +736,7 @@
       "reference": "Chapter V",
       "stage": "making",
       "context": "The moment of animation itself.",
-      "analysis": "The most famous event in the novel is reported without a single active verb for Victor: he saw, and then things happened by themselves. There is no lightning, no machinery and no instant of triumph in the text at all, only an eye opening and a man watching. Every film version has had to invent the scene that Shelley would not write.",
+      "analysis": "‘Convulsive’ means sudden and jerky, and to ‘agitate’ is to shake. The creature has just come to life. Victor does not say how he did it.",
       "themes": [
         "responsibility"
       ],
@@ -760,7 +760,7 @@
       "reference": "Chapter V",
       "stage": "making",
       "context": "Moments after the animation, before he runs from the room.",
-      "analysis": "Nothing about the creature has changed between the sentence before and the sentence after; what has changed is that Victor has stopped wanting. The horror is described as arriving in him, from nothing outside, and the novel holds him to that all the way to the Arctic: it is a reaction that makes the being monstrous.",
+      "analysis": "‘Ardour’ is strong feeling. Victor had chosen each part of the creature because it was beautiful.",
       "themes": [
         "responsibility",
         "nurture"
@@ -784,8 +784,8 @@
       "speaker": "The creature",
       "reference": "Chapter X",
       "stage": "consequences",
-      "context": "On the Mer de Glace, the first words the creature addresses to Victor at length.",
-      "analysis": "He argues in the second person singular that scripture and Milton use for God, and he has picked his precedent with care: Satan fell for a misdeed, and his claim is that he has not committed one. The sentence is a legal submission dressed as a lament, and Victor never answers the argument, only the tone.",
+      "context": "On the Mer de Glace, after Victor has insulted him and tried to attack him.",
+      "analysis": "In the Bible Adam is the first man, whom God made. The ‘fallen angel’ is Satan. The creature is speaking to Victor. He has read Milton’s Paradise Lost, which is about both of them.",
       "themes": [
         "responsibility",
         "nurture"
@@ -810,7 +810,7 @@
       "reference": "Chapter X",
       "stage": "consequences",
       "context": "The end of the creature’s opening appeal on the glacier.",
-      "analysis": "Two short clauses containing the novel’s whole theory of character: virtue is a condition more than a substance, and it can be restored by changing the conditions. It is also a threat with the grammar of an offer. The reader has not yet heard the six chapters of evidence that will be produced to support the first half of it.",
+      "analysis": "‘Benevolent’ means kind, a ‘fiend’ is a devil, and ‘virtuous’ means good. The creature is speaking to Victor. He has killed Victor’s brother William.",
       "themes": [
         "nurture",
         "responsibility"
@@ -834,7 +834,7 @@
       "reference": "Chapter XIII",
       "stage": "creature",
       "context": "After the lessons given to Safie have taught him human history and property.",
-      "analysis": "The creature reaches Victor’s subject from the opposite direction and comes to the opposite conclusion: knowledge is not something you go and get, it is something that will not let go of you. He chooses an image from the landscape he actually lives in, one of the signs that his education has become his own and no longer the De Laceys’.",
+      "analysis": "A ‘lichen’ is a small plant-like growth on rocks and trees. The creature has been listening to the De Lacey family through a hole in the wall. He has learned that he is not like other people.",
       "themes": [
         "knowledge",
         "nurture"
@@ -859,13 +859,14 @@
       "reference": "Chapter XV",
       "stage": "creature",
       "context": "Reading Victor’s own laboratory journal, found in the pocket of the clothes he took from the flat.",
-      "analysis": "He has learned about his own making from the notes of the man who made him, which is the cruellest use of a document in a novel full of documents. His accusation is that he was made, and then looked at. Even you concedes that everyone else’s disgust was to be expected.",
+      "analysis": "‘Accursed’ means cursed, and ‘hideous’ means very ugly. The creature is telling Victor what he felt when he read Victor’s diary. He had found it in a coat pocket.",
       "themes": [
         "responsibility",
         "nurture"
       ],
       "techniques": [
-        "epistolary"
+        "doubling",
+        "frame-narrative"
       ],
       "characters": [
         "creature",
@@ -883,8 +884,8 @@
       "speaker": "The creature",
       "reference": "Chapter XVI",
       "stage": "creature",
-      "context": "After the De Laceys abandon the cottage and he burns it down.",
-      "analysis": "Spark of existence is Victor’s own phrase for what he infused, handed back with wantonly attached to it. This is the turning point of the creature’s narrative: the sentence before it he is grieving, and a few pages later he has met a child in the woods. Shelley puts the turn into a rhetorical question.",
+      "context": "The opening of the chapter, just after Felix has beaten him and he has hidden in his hovel.",
+      "analysis": "To ‘extinguish’ is to put out, and ‘wantonly’ means without a good reason. The creature had hoped that the De Laceys would be his friends. Felix hit him with a stick.",
       "themes": [
         "nurture",
         "responsibility"
@@ -909,14 +910,12 @@
       "reference": "Chapter XVII",
       "stage": "bargain",
       "context": "The demand that follows the whole of the creature’s narrative.",
-      "analysis": "Six chapters of evidence have been building to the word ‘right’, and he uses the vocabulary of contract more than mercy: demand, concede, must not refuse. Shelley’s father argued in Political Justice that obligations follow from what a being is capable of feeling, and the creature has just spent his narrative proving his capability.",
+      "analysis": "‘Interchange’ means exchange, ‘sympathies’ are shared feelings, and to ‘concede’ is to grant. The creature has finished telling Victor his story. Victor agrees, and later changes his mind.",
       "themes": [
         "isolation",
         "justice"
       ],
-      "techniques": [
-        "frame-narrative"
-      ],
+      "techniques": [],
       "characters": [
         "creature",
         "victor"
@@ -934,7 +933,7 @@
       "reference": "Chapter XVII",
       "stage": "bargain",
       "context": "Replying to Victor’s refusal and threats on the Mer de Glace.",
-      "analysis": "The causal ‘because’ is the most argued-over word in the novel, and the creature puts it in the present tense: misery is making me a fiend, now, and could stop. The question that follows shifts the burden of proof onto everyone who has met him.",
+      "analysis": "‘Malicious’ means wanting to hurt people, and to ‘shun’ is to avoid. Victor has refused to make a female creature.",
       "themes": [
         "nurture",
         "isolation"
@@ -959,7 +958,7 @@
       "reference": "Chapter XX",
       "stage": "bargain",
       "context": "After Victor tears the half-finished female apart in the Orkney hut.",
-      "analysis": "The reasoning stops here and does not resume. Six words reverse the relation the whole book has rested on, and the dash before ‘obey’ marks the exact point at which the creature stops asking. Everything he does afterwards is designed to leave Victor alive and alone, which is the punishment he was given first.",
+      "analysis": "Victor has just torn up the female creature that he was making. He is on one of the Orkney islands, off the north of Scotland.",
       "themes": [
         "responsibility",
         "isolation"
@@ -984,7 +983,7 @@
       "reference": "Chapter XX",
       "stage": "bargain",
       "context": "The creature’s last speech before he leaves the island.",
-      "analysis": "He has worked out that he cannot be threatened with anything he has not already lost, and states it as a syllogism. Compare Victor, whose power rests entirely on secrets he is afraid to reveal: the two of them are being measured against each other by what they still have to protect.",
+      "analysis": "To ‘beware’ is to be careful. The creature is speaking to Victor on the island. He goes on to kill Victor’s friend Clerval.",
       "themes": [
         "isolation",
         "justice"
@@ -1008,7 +1007,7 @@
       "reference": "Chapter XX",
       "stage": "bargain",
       "context": "Leaving the Orkneys after the destruction of his companion.",
-      "analysis": "Victor reads this as a death sentence on himself and spends three chapters arranging his affairs accordingly. The creature has in fact announced with complete precision what he intends: to take from Victor exactly what Victor took from him, on the night it would be taken. The misreading is entirely Victor’s, and it is made of self-importance.",
+      "analysis": "Victor is going to marry Elizabeth. He thinks that the creature means to kill him. It kills Elizabeth instead.",
       "themes": [
         "responsibility",
         "isolation"
@@ -1033,14 +1032,14 @@
       "speaker": "Victor Frankenstein",
       "reference": "Chapter XXII",
       "stage": "bargain",
-      "context": "To his father, turning away the comfort offered after his acquittal in Ireland.",
-      "analysis": "It is the one moment in Victor’s narrative where the grammar puts him in the accusative position he has been avoiding for twenty chapters. His father hears it as the raving of a sick man, which lets Victor keep the confession and lose nothing by it. Elizabeth’s name is not yet on the list only because the wedding has not happened.",
+      "context": "In Paris, to his father, who thinks that Victor feels disgraced by his arrest.",
+      "analysis": "Justine was hanged for killing William, although she had not done it. Henry is Henry Clerval. The creature killed William and Henry. Victor is speaking to his father.",
       "themes": [
         "responsibility",
         "justice"
       ],
       "techniques": [
-        "retrospective-narration"
+        "doubling"
       ],
       "characters": [
         "victor",
@@ -1060,7 +1059,7 @@
       "reference": "Chapter XXIV",
       "stage": "pursuit",
       "context": "Speaking to Walton over Victor’s body in the cabin.",
-      "analysis": "He has adopted the vocabulary of the people who drove him off, and the three passive verbs pile up in the order a body would meet them. Shelley gives the creature the last full speech in the novel and lets him convict himself in language he did not invent, which leaves the reader to decide who taught it to him.",
+      "analysis": "An ‘abortion’ here is a creature that is badly formed, and to ‘spurn’ is to kick away. Victor has just died.",
       "themes": [
         "isolation",
         "nurture"
@@ -1085,7 +1084,7 @@
       "reference": "Chapter XXIV",
       "stage": "pursuit",
       "context": "Victor’s last words, on Walton’s ship.",
-      "analysis": "This is as close as the novel comes to a moral, and Shelley immediately undercuts it: the next sentence has Victor asking why he should say such a thing, since another man might yet succeed. The warning and its withdrawal are in the same breath, and Walton is left holding both.",
+      "analysis": "‘Tranquillity’ means peace and quiet. Victor is dying on Walton’s ship. Walton has agreed to turn back and go home.",
       "themes": [
         "knowledge",
         "responsibility"
@@ -1110,7 +1109,7 @@
       "reference": "Chapter XXIV",
       "stage": "pursuit",
       "context": "The last sentence of the novel, as the creature leaves the ship on an ice raft.",
-      "analysis": "There is no body, no pyre and no confirmation: the creature announces his own death, and Shelley does not show it. The final verb is passive and the last two nouns are abstractions, so the book closes on a failure of evidence. That is consistent, since every fact in it has reached us through someone else’s letter.",
+      "analysis": "‘Borne’ means carried. The creature has said that he is going to burn himself to death.",
       "themes": [
         "justice",
         "isolation"
@@ -1140,7 +1139,7 @@
     {
       "year": 1793,
       "label": "William Godwin publishes Political Justice",
-      "detail": "The author’s father, and the source of the novel’s habit of settling obligations by argument.",
+      "detail": "The author’s father. His book argues for reform on the basis of reason and justice, and Frankenstein is dedicated to him.",
       "kind": "context"
     },
     {
@@ -1164,13 +1163,13 @@
     {
       "year": 1818,
       "label": "Frankenstein published anonymously in three volumes",
-      "detail": "Dedicated to Godwin, with a preface written by Percy Bysshe Shelley, which led several reviewers to assume he was the author.",
+      "detail": "Dedicated to Godwin, with a preface written by Percy Bysshe Shelley. Walter Scott was among those who thought that he had written the whole novel.",
       "kind": "work"
     },
     {
       "year": 1823,
       "label": "Presumption; or, The Fate of Frankenstein opens in London",
-      "detail": "Richard Brinsley Peake’s version gives the creature no speech at all, and it was the first of many adaptations to take his argument away.",
+      "detail": "Richard Brinsley Peake’s play is the first known stage version. The creature does not speak in it.",
       "kind": "reception"
     },
     {
@@ -1194,13 +1193,13 @@
     {
       "year": 1910,
       "label": "Edison Studios releases the first screen Frankenstein",
-      "detail": "A single reel, long thought lost, in which the creature is made in a vat and not on a table.",
+      "detail": "A single reel, long thought lost. The creature is formed in a vat of burning chemicals.",
       "kind": "reception"
     },
     {
       "year": 1931,
       "label": "James Whale’s Frankenstein for Universal",
-      "detail": "Boris Karloff’s flat-headed, inarticulate creature becomes the popular image of a character who, in the novel, argues fluently for his rights.",
+      "detail": "Boris Karloff’s creature, with a flat head and almost no speech, becomes the popular image of the character.",
       "kind": "reception"
     }
   ],
@@ -1259,7 +1258,7 @@
       "critic": "Sandra M. Gilbert and Susan Gubar",
       "work": "The Madwoman in the Attic",
       "year": "1979",
-      "summary": "Gilbert and Gubar read the novel through *Paradise Lost*, which the creature reads. They argue that he is at once Adam, Satan and, as an outcast made to be the companion of a being who rejects him, an image of Eve."
+      "summary": "Gilbert and Gubar read the novel as a version of *Paradise Lost*. They argue that Victor and the creature both take the parts of Adam and Satan at different times, and that the creature, motherless and ashamed of his body, also resembles Eve."
     },
     {
       "critic": "Chris Baldick",

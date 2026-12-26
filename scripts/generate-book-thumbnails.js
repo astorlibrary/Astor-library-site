@@ -40,6 +40,23 @@ const items = [
 const seenSources = new Set();
 const force = process.argv.includes('--force');
 
+// Covers first made at 720px tall and since remade at 960. Browsers keep a
+// thumbnail for a year, so the remade files are named afresh.
+const REMADE = new Set([
+  '/Bartleby%2C%20The%20Scrivener%20Main%20Cover.png',
+  '/0047_1_use-the-macbeth-cover-as-the-layout-refe_kRCt5L3qXb-cGJeOBWynQA__7DuExr0SPu1UECmeZ8-gQ_cover.png',
+  '/Home%20to%20Harlem%20Main%20Cover.png',
+  '/image%2094.png',
+  '/Keats%20Poetry%20(Main%20Cover).png',
+  '/Wilfred%20Owen%20War%20Poems%20Main%20Cover.png',
+  '/The%20Tower%20Main%20Cover.png',
+  '/To%20The%20Lighthouse.png',
+  '/Selected%20Tales%20of%20Edgar%20Allan%20Poe%20Hardcover.png',
+  '/American%20Christmas%20Stories%20Hardcover.png',
+  '/American%20Ghost%20Stories%20Hardcover.png',
+  '/Frankenstein%20Introduced.png'
+]);
+
 // sips on a Mac, ImageMagick elsewhere. Covers are resized by height so every
 // thumbnail keeps the 2:3 shape of the book.
 function resize(sourceFile, target, height, quality) {
@@ -67,7 +84,7 @@ for (const item of items) {
     .replace(/[^a-z0-9]+/gi, '-')
     .replace(/^-|-$/g, '')
     .toLowerCase() || 'catalogue-image';
-  const hash = crypto.createHash('sha1').update(sourceHref).digest('hex').slice(0, 8);
+  const hash = crypto.createHash('sha1').update(sourceHref + (REMADE.has(sourceHref) ? ' 960' : '')).digest('hex').slice(0, 8);
   const fileName = slug + '-' + hash + '.jpg';
   const smallFileName = slug + '-' + hash + '-360.jpg';
 

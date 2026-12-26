@@ -9,9 +9,9 @@ module.exports = [
     date: "c. 1613–14",
     deck: "Palamon and Arcite, cousins and prisoners of Theseus, see Emilia from their prison window and fall out over her on the spot. Theseus rules that they will fight for her, and the loser will die. Shakespeare wrote the play with John Fletcher in about 1613; it was printed in 1634 and was not in the Folio.",
     edition: [
-      "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. The support is designed to make the action clear without smoothing away its oddness: this is a play in which solemn ritual sits beside broad comedy, chivalric courtesy beside sudden violence, and apparent choice beside the rule of gods and circumstance.",
-      "The introductory material places the play within the late collaborative phase of Shakespeare’s career and explains John Fletcher’s part in its composition. It also follows the story back through Chaucer’s ‘Knight’s Tale’ to Boccaccio, showing what the dramatists retained, what they altered and why the newly invented story of the Jailer’s Daughter changes the weight of the whole play.",
-      "Further sections examine the language of kinship, the uneasy treatment of Emilia, the contrast between courtly and popular worlds, the three temple scenes and the play’s complicated ending. Questions for reading and performance leave the claims made about nobility for the reader to judge, whatever Theseus and his court pronounce."
+      "This Astor Library edition contains the complete play with scene summaries, line numbering and explanatory notes. The play combines solemn processions and prayers with a comic village dance and a story of madness, and the notes explain how the different plots fit together.",
+      "The introduction describes how Shakespeare and John Fletcher worked together at the end of Shakespeare’s career. It compares the play with Chaucer’s ‘Knight’s Tale’, the source of the main plot, and discusses the Jailer’s Daughter, whom Chaucer does not have.",
+      "Other sections look at the friendship between the two cousins, at Emilia, who does not want to marry either of them, at the three prayers in Act V, and at the ending."
     ],
     facts: [
       {
@@ -35,27 +35,27 @@ module.exports = [
       {
         label: "Movement one",
         title: "A wedding halted by grief",
-        body: "Theseus and Hippolyta’s wedding procession is interrupted by three queens whose husbands have been killed by Creon and denied burial. The queens’ appeal sends the wedding party off to war. Theseus defeats Thebes, and the wounded cousins Palamon and Arcite are found on the battlefield and carried to an Athenian prison."
+        body: "Theseus and Hippolyta are on their way to be married when three queens stop them. Their husbands have been killed fighting Creon, king of Thebes, who will not allow them to be buried. Theseus goes to war and defeats him. Two wounded cousins, Palamon and Arcite, are found on the battlefield and taken to prison in Athens."
       },
       {
         label: "Movement two",
         title: "The prison window",
-        body: "From their cell, the cousins see Emilia walking in a garden. Their sworn friendship collapses within minutes, as each claims that he loved her first and more honourably. Arcite is released but banished from Athens; he returns in disguise and enters Emilia’s service. The Jailer’s Daughter, meanwhile, frees Palamon because she believes her devotion will be returned."
+        body: "The cousins have just sworn that they will always be friends when they see Emilia, Hippolyta’s sister, in the garden below. Palamon says that he saw her first. Arcite is released and banished, but comes back in disguise and becomes her servant. The Jailer’s Daughter is in love with Palamon and lets him out."
       },
       {
         label: "Movement three",
         title: "The duel",
-        body: "Palamon hides in the woods while the Daughter loses him and falls into distress. Arcite finds his cousin, brings him food and armour, and prepares to settle their rivalry in a formally courteous duel. Theseus discovers them and initially condemns both men, but the appeals of Hippolyta and Emilia produce a public tournament instead."
+        body: "The Daughter cannot find Palamon in the forest, and loses her mind. Arcite finds him, and brings him food and armour so that they can fight fairly. Theseus interrupts the duel and condemns both of them to death. Hippolyta and Emilia plead with him. He orders the cousins to come back in a month and fight for Emilia, and says that the loser will be executed."
       },
       {
         label: "Movement four",
-        title: "Desire, illness and preparation",
-        body: "Each knight is allowed to gather three companions for the contest. Emilia studies portraits of the cousins but cannot make the choice that the men and Theseus demand. Away from the court, the Jailer’s Daughter is treated by a Doctor who tells her former Wooer to pretend to be Palamon, as a cure for her madness."
+        title: "Before the tournament",
+        body: "Each cousin comes back with three knights, who will share his fate. Emilia looks at portraits of the two men and cannot choose between them. A Doctor tells the Wooer of the Jailer’s Daughter to pretend that he is Palamon, and to do whatever she asks, as a way of curing her."
       },
       {
         label: "Movement five",
         title: "The prayers and the tournament",
-        body: "Palamon prays to Venus for Emilia, Arcite asks Mars for victory, and Emilia asks Diana to remain unmarried or be given to the man who loves her best. Arcite wins the tournament, yet a divinely disturbed horse throws and fatally injures him. Before he dies he gives Emilia to Palamon, so that every prayer is answered and the victory is also a funeral."
+        body: "Before the fight Arcite prays to Mars for victory, and Palamon prays to Venus for Emilia. Emilia asks Diana to let her stay unmarried, or else to give her to the man who loves her best. Arcite wins. Palamon is about to be beheaded when news comes that Arcite’s horse has fallen on him. He gives Emilia to Palamon and dies."
       }
     ],
     readings: [
@@ -63,24 +63,24 @@ module.exports = [
         label: "Close reading",
         title: "The cousins’ friendship",
         paragraphs: [
-          "Palamon and Arcite first describe their kinship as something stronger than imprisonment, defeat or fortune. Their language imagines two lives joined in a single honour. The sight of Emilia does not gently weaken that bond; it converts intimacy into possession and makes each man reinterpret the other as a traitor.",
-          "Their later duel preserves the manners of friendship even as it attempts to destroy the friend. They feed, dress and arm one another before fighting. On stage the mixture of tenderness and aggression can make their rivalry look heroic, absurd or both. The tournament is chivalry at its most formal, and it is still a fight to the death."
+          "In prison the cousins say that they do not mind being there, because they have each other. Palamon says that he does not think their friendship can ever end. A few lines later he looks out of the window and sees Emilia, and within a hundred lines they are threatening to kill each other. The change is so quick that it is often played for laughs.",
+          "When they meet again in the forest they are extremely polite. Arcite brings food, wine and a file to cut Palamon’s chains, and they help each other to put on their armour and talk about old battles. Then they fight. Their good manners do not make them any less determined."
         ]
       },
       {
         label: "Close reading",
         title: "Emilia",
         paragraphs: [
-          "The court speaks as though Emilia were the reward that gives male combat its meaning, but she is far less certain than the tournament requires. Her memory of Flavina, the girl she loved in childhood, establishes an emotional history untouched by either cousin. Her prayer to Diana shows that she would rather have neither of them, and would like to escape the future others have planned for her.",
-          "Productions must decide how much freedom Emilia has at the end. She can receive Palamon as the survivor chosen by providence, or appear trapped by a sequence of decisions made around her. Her silences, reactions and physical place during the tournament therefore matter as much as the formal speeches of the men."
+          "Emilia does not know that the two men have seen her until they have been fighting about her for some time. In 1.3 she tells Hippolyta about a girl called Flavina, whom she loved when they were both eleven and who died. She says that she will never love a man as much. When she has to choose between the cousins she likes both of them, and wants neither.",
+          "In the last scene she is given first to Arcite and then to Palamon. She asks the gods, ‘Is this winning?’ She has very little to say after that. The actor playing her has to show whether she accepts Palamon willingly or only because there is nothing else that she can do."
         ]
       },
       {
         label: "Close reading",
         title: "The Jailer’s Daughter",
         paragraphs: [
-          "The unnamed Daughter gives the play a second account of consuming love. Unlike the knights, she has no tournament in which to fight for the man she loves. Helping Palamon escape endangers both her life and her father’s, while Palamon scarcely recognises that she has acted for him. Rank makes her devotion invisible to the courtly story.",
-          "Her songs, fragments and shifting images have often been compared with Ophelia’s language in Hamlet, but the surrounding action is different. Her suffering becomes material for diagnosis, performance and substitution when the Wooer is told to pretend to be Palamon. The cure can seem kind, disturbing or brutally convenient, and the play gives no easy answer."
+          "The Jailer’s Daughter falls in love with Palamon while she is looking after him in prison. She knows that he is a prince and that he will not marry her. She lets him out all the same, although her father could be hanged for it. Palamon does not come to meet her where he had promised. Four of her scenes are soliloquies in which she is alone on the stage.",
+          "When she goes mad she sings and gathers flowers, and her scenes have often been compared with Ophelia’s in <em>Hamlet</em>. She does not die, however. The Doctor tells the young man who wants to marry her to dress up as Palamon and go to bed with her. We hear later that she is well again and will be married. The play does not say whether she knows who he is."
         ]
       }
     ],
@@ -88,57 +88,57 @@ module.exports = [
       {
         label: "Source",
         title: "Chaucer retold for a Jacobean stage",
-        body: "The Prologue openly acknowledges Chaucer, an unusually direct declaration of literary debt in Shakespearean drama. Fletcher and Shakespeare retain the noble cousins, the tournament and the competing prayers, but add the Jailer’s Daughter, expand Emilia’s reluctance and bring popular dance into the action. The result places an inherited tale of chivalric order beside experiences that its order cannot comfortably contain."
+        body: "The Prologue says that Chaucer told the story first, and hopes that he will not be shaken in his grave by what has been done to it. Shakespeare had used parts of ‘The Knight’s Tale’ before, for Theseus and Hippolyta in <em>A Midsummer Night’s Dream</em>. Chaucer’s own source was an Italian poem by Boccaccio."
       },
       {
         label: "Authorship",
         title: "A play made by two dramatists",
-        body: "The 1634 quarto attributes the play to Fletcher and Shakespeare, and modern scholarship broadly accepts the collaboration. Differences in vocabulary, metre and dramatic habit let editors divide the play between the two writers, although in performance it runs as one. The collaboration belongs to the period in which Fletcher was becoming a leading dramatist for the King’s Men."
+        body: "The title page of 1634 says that the play is by ‘Mr. John Fletcher, and Mr. William Shakspeare’. Shakespeare is usually thought to have written most of the first and last acts, and Fletcher most of the middle. The two men also worked together on <em>Henry VIII</em> and on a lost play called <em>Cardenio</em>."
       },
       {
         label: "Performance",
         title: "Ceremony and dance",
-        body: "The play requires processions, battles, a prison, woodland scenes, madness, temples and a formal tournament. Its rural entertainment draws on contemporary morris dancing and briefly places working people at the centre of the stage. A production can emphasise spectacular romance, expose the coercion beneath its ceremonies, or let the court and country plots disturb one another."
+        body: "The morris dance in 3.5 was probably borrowed from a masque by Francis Beaumont, which had been danced at court in February 1613. The play was not often acted until the late twentieth century. In 1986 it was one of the first productions at the RSC’s new Swan Theatre in Stratford."
       }
     ],
     characters: [
       {
         name: "Palamon",
-        body: "A Theban prince and Arcite’s cousin. His devotion to Emilia turns him against the companion he had treated as another self. Venus grants his deeper wish, but only after defeat and the apparent approach of execution."
+        body: "A Theban prince. He sees Emilia before his cousin does, and thinks that this gives him a right to her. He loses the tournament and marries her."
       },
       {
         name: "Arcite",
-        body: "Palamon’s cousin, released from prison and banished from Athens. He returns in disguise, earns a place near Emilia and wins the tournament through military excellence, only for his victory to be overturned by fatal accident."
+        body: "Palamon’s cousin. He is set free and banished, and comes back in disguise to be near Emilia. He wins the tournament and is killed by his horse."
       },
       {
         name: "Emilia",
-        body: "Hippolyta’s sister and the unwilling centre of the cousins’ contest. Her memories, hesitation and prayer to Diana resist the assumption that marriage to either man must be her natural desire."
+        body: "Hippolyta’s sister, who would like to stay unmarried. She begs Theseus not to let the cousins die for her sake."
       },
       {
         name: "The Jailer’s Daughter",
-        body: "An unnamed young woman who releases Palamon and is abandoned to fear, longing and mental distress. Her story exposes the difference between celebrated aristocratic passion and desire without social power."
+        body: "She is not given a name. She sets Palamon free because she loves him, and goes mad when he does not come back. She is cured by a trick."
       },
       {
         name: "Theseus",
-        body: "Duke of Athens, conqueror of Thebes and organiser of the tournament. His judgements change quickly, yet he decides which griefs, loves and quarrels are publicly honoured."
+        body: "The Duke of Athens. He makes harsh decisions and is often persuaded to change them. At the end he tells the gods that people are still ‘children in some kind’."
       },
       {
         name: "Hippolyta",
-        body: "Theseus’s Amazon bride and Emilia’s sister. Her intervention helps prevent the cousins’ immediate execution, while her presence carries traces of a conquered history beneath the wedding celebrations."
+        body: "An Amazon queen, whom Theseus has defeated in war and is about to marry. She helps to save the cousins from being executed in the forest."
       }
     ],
     questions: [
       {
         title: "Are Palamon and Arcite noble?",
-        body: "Trace the moments in which the play calls the cousins honourable and compare those claims with their treatment of one another and of Emilia. Does the drama confirm the court’s praise, undermine it, or keep both responses in play?"
+        body: "Other characters often say how noble the cousins are. Do you agree? Look at the way in which they treat each other, and at what they say about Emilia."
       },
       {
         title: "Whose wishes do the gods answer?",
-        body: "Compare the prayers to Mars, Venus and Diana with the final result. Consider whether the ending proves that divine order exists or reveals how little control the characters possess over the meanings assigned to their lives."
+        body: "Each of the three gets what he or she asked for, in a way. Compare the words of the prayers with what happens. Is Theseus right to say that the gods have been just?"
       },
       {
         title: "How should the Daughter’s recovery be staged?",
-        body: "Examine the Doctor’s instructions and the Wooer’s impersonation of Palamon. What would make the treatment appear caring, exploitative or uncertain, and how would each choice alter the audience’s response to the final scene?"
+        body: "Read the Doctor’s advice and the scene in which the Wooer pretends to be Palamon. Is it kind, or is it wrong? How could a production make its opinion clear?"
       }
     ],
     sources: [
@@ -170,9 +170,9 @@ module.exports = [
     date: "c. 1601–02",
     deck: "Seven years into the Trojan War, the Trojan prince Troilus spends one night with Cressida, and the next morning she is handed over to the Greeks in exchange for a prisoner. In the Greek camp, Achilles sulks in his tent and Thersites insults everyone.",
     edition: [
-      "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. The guidance distinguishes the Trojan and Greek plots, follows the rapid movement between the city and the military camp, and identifies the mythological and historical names that Shakespeare expects his audience to recognise.",
-      "The contextual material explains how Shakespeare brought together two different inheritances: the celebrated warriors of the Trojan War and the medieval love story of Troilus and Cressida. Attention is also given to the difficult publication history of the 1609 quarto, the play’s unusual position in the 1623 First Folio and the continuing argument over whether it should be approached as comedy, history, tragedy or satire.",
-      "Close-reading sections examine Cressida’s constrained choices, Pandarus’s mediation, Ulysses’s political rhetoric, Hector’s divided judgement and the destruction of heroic reputation. The play is not pressed into a tidier genre than it has. Its language of value (what Helen, Cressida and honour are worth) is tested again and again by what happens on stage."
+      "This Astor Library edition contains the complete play with scene summaries, line numbering and explanatory notes. The notes identify the people and places from the legend of Troy that Shakespeare expected his audience to know, and help with a plot that moves quickly between the city and the Greek camp.",
+      "The introduction describes the two stories that Shakespeare combined: the war at Troy, and the medieval love story of Troilus and Cressida, which is not in Homer. It also explains the odd history of the 1609 quarto and the play’s place in the First Folio, and discusses why people have never agreed about whether to call it a comedy, a history, a tragedy or a satire.",
+      "The close readings look at Cressida’s position when she is sent to the Greeks, at Ulysses’s speech on degree, and at Hector’s decision to keep Helen. They also follow the play’s language of price and value, which is used of Helen, of Cressida and of honour."
     ],
     facts: [
       {
@@ -196,27 +196,27 @@ module.exports = [
       {
         label: "Movement one",
         title: "Love and war",
-        body: "Troilus withdraws from battle because he is consumed by love for Cressida, and Pandarus promises to bring them together. In the Greek camp, Agamemnon’s commanders confront military drift and Achilles’s refusal to fight. Ulysses proposes using Ajax as Hector’s opponent in order to provoke Achilles through wounded pride."
+        body: "Troilus will not go out to fight because he is in love with Cressida. Her uncle Pandarus promises to bring them together. In the Greek camp the commanders are discussing why Achilles refuses to leave his tent. Ulysses suggests that they choose Ajax to fight Hector, so that Achilles will be jealous."
       },
       {
         label: "Movement two",
-        title: "A night of vows",
-        body: "Pandarus arranges a private meeting between Troilus and Cressida. Their declaration of constancy is intense but shadowed by anxious forecasts of betrayal: each imagines that their names may become future examples of falseness. The lovers spend the night together while the machinery of war prepares to separate them."
+        title: "The orchard",
+        body: "Pandarus brings Troilus and Cressida together in his orchard. She admits that she has loved him for a long time. They swear to be faithful, and say what people may call them if they are not. They spend the night together, without knowing that the Greeks have just agreed to exchange a prisoner for her."
       },
       {
         label: "Movement three",
         title: "Cressida exchanged",
-        body: "Cressida’s father Calchas, who has defected to the Greeks, asks that his daughter be exchanged for the Trojan prisoner Antenor. Troy agrees without consulting her. Troilus can promise secrecy and future visits but cannot prevent the transfer. At the Greek camp, the commanders greet Cressida with a public sequence of kisses before Diomedes takes charge of her."
+        body: "Cressida’s father Calchas has gone over to the Greeks, and asks them to exchange the Trojan prisoner Antenor for his daughter. The Trojans agree without consulting her. Troilus says that he will visit her in secret, and does not try to stop it. When she reaches the Greek camp the commanders kiss her one after another, and Diomedes takes her to her father."
       },
       {
         label: "Movement four",
-        title: "Honour",
-        body: "Hector and Ajax fight without a decisive result, after which enemies feast together and inspect one another’s reputations. Troilus enters the camp with Ulysses and watches, unseen, as Cressida gives Diomedes a token that Troilus recognises. The scene reaches the audience through several competing observers, making certainty about her motives difficult."
+        title: "The duel, and Cressida’s tent",
+        body: "Hector and Ajax stop their duel because they are cousins, and the two sides have supper together. Ulysses takes Troilus to the tent where Cressida is staying. They watch in secret as she gives Diomedes the sleeve that Troilus gave her. Thersites is watching too, and makes comments of his own."
       },
       {
         label: "Movement five",
-        title: "Heroism",
-        body: "The death of Patroclus brings Achilles back into battle. Hector kills Patroclus, but later sets aside his armour while pursuing a richly dressed opponent. Achilles’s Myrmidons surround and kill the unarmed Hector, denying him the single combat on which heroic fame depends. Troilus promises revenge, while the diseased Pandarus closes the play by bequeathing his afflictions to the audience."
+        title: "Hector’s death",
+        body: "Patroclus is killed, and Achilles goes back to the battle. Hector chases a man in splendid armour, kills him, and takes off his own armour to rest. Achilles finds him and orders his Myrmidons to kill him. Troilus promises revenge. Pandarus, who is ill, ends the play by telling the audience that he will leave them his diseases."
       }
     ],
     readings: [
@@ -224,24 +224,24 @@ module.exports = [
         label: "Close reading",
         title: "Cressida",
         paragraphs: [
-          "Cressida is often described by other characters before she can define herself. Pandarus advertises her, Troilus idealises her, the Trojan council exchanges her, and the Greek commanders test her in public. Even the scene most often taken as proof of her betrayal is watched and interpreted by Troilus, Ulysses and Thersites from concealment.",
-          "None of this erases her promise to Troilus or the pain caused by its breaking, but it changes the conditions under which judgement is made. Her wit is partly defence, and her rapid accommodation to the Greek camp may be read as appetite, fear or the work of survival. The scene gives the audience no way into her thoughts."
+          "Other people talk about Cressida a great deal. Pandarus praises her to Troilus, Troilus compares her to a pearl in India, and Ulysses says after meeting her once that she is a ‘daughter of the game’. When she gives the sleeve to Diomedes three men are watching her, and each of them has something to say about it.",
+          "She did promise to be true, and she breaks her promise very quickly. She has also been sent, without being asked, into a camp full of enemy soldiers, where Diomedes is the only person who has offered to look after her. She changes her mind several times during the scene. In a short speech at the end she blames her eyes, and does not say that she is afraid of him, though some actors have played it in that way."
         ]
       },
       {
         label: "Close reading",
         title: "Ulysses",
         paragraphs: [
-          "Ulysses’s speech on ‘degree’ offers an imposing vision of a universe held together by hierarchy. Removed from its setting, it can sound like the play’s settled political doctrine. Within the scene, however, it is also a diagnosis delivered by a strategist who wants permission to manipulate Ajax and Achilles.",
-          "The gap between grand principle and tactical behaviour matters. The Greeks praise order while conducting a campaign marked by rivalry, vanity and deception. Ulysses sees more clearly than many around him, but his intelligence does not restore the values his speech celebrates. It simply makes him a more effective operator within the disorder."
+          "Ulysses says in 1.3 that everything in the universe has its proper rank, or ‘degree’, and that if this is ignored the strong will simply take what they want. The speech used to be quoted as Shakespeare’s own opinion. In the play it is made by a general who wants to persuade the other generals to do something about Achilles.",
+          "What Ulysses proposes is a trick. The lottery is to be fixed so that Ajax wins it, and everybody is to ignore Achilles. This makes Ajax so proud that he will not speak to anyone, and Achilles still does not fight. Ulysses knows more about other people than anybody else in the play, but his plans do very little good."
         ]
       },
       {
         label: "Close reading",
-        title: "Language",
+        title: "Fame, food and disease",
         paragraphs: [
-          "Both armies possess famous names, yet the play repeatedly places reputation beside bodily appetite, commercial exchange and disease. Thersites describes the war as lust dressed up as honour, while Helen herself becomes a disputed object whose value is measured against the lives already lost.",
-          "Hector understands that keeping Helen cannot be morally defended, but he supports the war after appealing to honour. Achilles wins fame by having his Myrmidons surround Hector when he is unarmed. Shakespeare shows intelligent people continuing to serve standards that their own actions have emptied out."
+          "The audience knew the names of Achilles, Hector and Helen from other books. In this play they are often talked about in words taken from cooking, trade and medicine. Thersites says that the war is about a whore and a cuckold. Diomedes tells Paris that a Greek has died for every drop of Helen’s blood.",
+          "Hector says that it is morally wrong to keep Helen, and then agrees to do so for the sake of honour. Achilles wants to be famous for having killed Hector, and he achieves this by finding him unarmed and telling his soldiers to kill him. Neither of them behaves like the hero whose reputation he has."
         ]
       }
     ],
@@ -249,57 +249,57 @@ module.exports = [
       {
         label: "Sources",
         title: "Homeric war and Chaucerian love",
-        body: "The Iliad is only one of Shakespeare’s sources. He draws the lovers from Chaucer’s Troilus and Criseyde and takes much of the war narrative from later histories of Troy, including material available through Caxton and Lydgate. By joining traditions that had treated their subjects with great seriousness, he creates a drama in which inherited fame is continually subjected to doubt."
+        body: "The love story is not in the <em>Iliad</em>. Shakespeare knew it from Chaucer’s <em>Troilus and Criseyde</em>, and took much of the story of the war from the histories of Troy by Caxton and Lydgate. George Chapman had published the first part of his translation of Homer in 1598. Shakespeare’s characters are a good deal less admirable than most of these writers had made them."
       },
       {
         label: "Printing",
         title: "The 1609 quarto",
-        body: "The 1609 quarto exists with different preliminary matter. One title page associates the play with performance at the Globe, while an address to the reader in some copies presents it as a work untouched by the ordinary stage. The First Folio calls it a tragedy but prints it between the histories and the tragedies, and leaves it out of the preliminary catalogue, which adds to the uncertainties of its textual history."
+        body: "Copies of the 1609 quarto have two different title pages. One says that the play had been acted by the King’s Men at the Globe. The other leaves this out, and is followed by a preface which says that the play had never been ‘clapper-clawed with the palms of the vulgar’. The First Folio calls it a tragedy and prints it between the histories and the tragedies, but it is missing from the list of plays at the front."
       },
       {
         label: "Genre",
         title: "Genre",
-        body: "The play has been called a problem play, satire, comedy, tragedy and history. It contains comic mediation and sexual intrigue, but no marriage or restored community; it includes the death of Hector, but does not end with Troy’s fall or Troilus’s death. It has no neat ending, and the characters go on talking after everything they believed in has failed."
+        body: "The play has been called a comedy, a history, a tragedy, a satire and a problem play. The lovers do not marry, and they do not die. Hector is killed, but Troy has not fallen when the play ends and the war is still going on. The writer of the 1609 preface called it a comedy, and a very witty one."
       }
     ],
     characters: [
       {
         name: "Troilus",
-        body: "A young Trojan prince whose idealised love for Cressida gives way to anguish and martial fury. His sincerity is real, but his vision of Cressida often leaves little room for her circumstances or independent self."
+        body: "One of Priam’s younger sons. He is in love with Cressida when the play begins. When he has seen her with Diomedes he thinks only of killing him."
       },
       {
         name: "Cressida",
-        body: "Calchas’s daughter, courted by Troilus and then exchanged into the Greek camp. Her intelligence and guarded speech operate within a world in which powerful men repeatedly decide where she will go and what she signifies."
+        body: "Calchas’s daughter and Pandarus’s niece. She is witty and careful, and hides her love for Troilus as long as she can. She is exchanged for a prisoner the morning after they have spent their first night together."
       },
       {
         name: "Pandarus",
-        body: "Cressida’s uncle and the tireless intermediary between the lovers. Comic, meddling and increasingly ill, he treats love as a deal and speaks the play’s bitter last lines to the audience."
+        body: "Cressida’s uncle, who brings the lovers together and enjoys it very much. When Cressida has gone Troilus wants nothing more to do with him. He speaks the last lines of the play."
       },
       {
         name: "Hector",
-        body: "Troy’s foremost warrior. He recognises the weakness of the case for retaining Helen yet submits his judgement to honour, and his pursuit of a prize on the battlefield helps expose him to Achilles’s fatal ambush."
+        body: "Troilus’s eldest brother, and the best soldier in Troy. He knows that the Trojans ought to give Helen back. He refuses to stay at home on the day of his death, because he has given his word that he will fight."
       },
       {
         name: "Ulysses",
-        body: "A Greek commander and acute reader of political behaviour. He diagnoses the army’s fractured hierarchy and uses theatrical schemes, controlled information and provocation to manage those around him."
+        body: "A Greek commander who is known for his cleverness. He works out a plan to make Achilles jealous of Ajax. He also takes Troilus to see Cressida with Diomedes."
       },
       {
         name: "Thersites",
-        body: "A corrosive commentator who attacks Greek and Trojan claims to heroism. His language of disease and appetite often identifies truths others conceal, though his contempt is so general that it offers no principle for rebuilding what he destroys."
+        body: "A foul-mouthed Greek who insults everyone he meets. Much of what he says about them is true. He is a coward, and is not ashamed of it."
       }
     ],
     questions: [
       {
         title: "How free is Cressida?",
-        body: "Map every decision made about Cressida’s movements and relationships, then compare those pressures with the promises she makes. How does the concealed observation of her encounter with Diomedes shape the judgement invited from an audience?"
+        body: "Make a list of the decisions that other people make about her, and of those that she makes herself. Does it affect your view of her that Troilus, Ulysses and Thersites are all watching in 5.2?"
       },
       {
         title: "Should Ulysses be believed?",
-        body: "Read the speech on degree alongside the plot he constructs against Achilles. Does his behaviour support his account of necessary order, expose it as useful rhetoric, or reveal a more complicated relation between principle and power?"
+        body: "Compare the speech on degree with the plan that Ulysses proposes at the end of the same scene. Does he believe what he says? Does it matter?"
       },
       {
         title: "Why does the play end with Pandarus?",
-        body: "Consider what would change if the drama ended with Hector’s death or Troilus’s vow of revenge. What does Pandarus’s address do to the boundary between Troy and the theatre, and why are inheritance and infection its final images?"
+        body: "Imagine that the play stopped when Troilus promised to take revenge for Hector. What difference does it make that Pandarus comes back? Why does he talk to the audience about disease?"
       }
     ],
     sources: [
@@ -332,9 +332,9 @@ module.exports = [
     date: "c. 1601",
     deck: "Shipwrecked on the coast of Illyria, and believing her twin brother drowned, Viola dresses as a young man and goes to work for Duke Orsino, who sends her to woo the Countess Olivia for him. Olivia falls for Viola. Meanwhile Olivia’s uncle, Sir Toby Belch, and her maid, Maria, trick the steward Malvolio into wearing yellow stockings, cross-gartered.",
     edition: [
-      "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. Its guidance keeps track of the twin plot and the movement between Orsino’s court and Olivia’s household, while giving songs, jokes and shifts in address the attention they require in performance.",
-      "The contextual sections explain the festive associations of Twelfth Night, the first recorded performance at the Middle Temple in 1602 and the theatrical effect of Viola’s disguise on a stage where female roles were originally played by boys. The play’s chief narrative source is set beside Shakespeare’s changes to Olivia, Malvolio, Feste and the disorderly household plot.",
-      "Close readings of desire, mourning, gender, self-knowledge and the cruelty in the festivities. The page also follows what the final recognitions do not settle: Antonio’s isolation, Malvolio’s vow of revenge and the shadows carried by Feste’s last song after the marriages have been arranged."
+      "This Astor Library Edition contains the complete play with scene summaries, line numbers and explanatory notes.",
+      "Other sections explain what Twelfth Night was, the first recorded performance at the Middle Temple in 1602, and how a boy actor would have played Viola. They also compare the play with the story that Shakespeare used.",
+      "There are close readings on love, mourning, disguise and the treatment of Malvolio, and on what happens to Antonio, Malvolio and Feste at the end."
     ],
     facts: [
       {
@@ -358,27 +358,27 @@ module.exports = [
       {
         label: "Movement one",
         title: "Viola becomes Cesario",
-        body: "Viola reaches Illyria believing that her twin brother Sebastian has drowned. With the Captain’s help, she dresses as a young man, takes the name Cesario and enters Orsino’s service. Orsino is absorbed in his love for Olivia, who has withdrawn from courtship while mourning her brother."
+        body: "Viola is shipwrecked in Illyria, and thinks that her twin brother Sebastian has drowned. The Captain helps her to dress as a young man. She calls herself Cesario and goes to work for Orsino. Orsino is in love with Olivia, who is in mourning for her brother and will not see him."
       },
       {
         label: "Movement two",
         title: "Viola and Olivia",
-        body: "Orsino sends Cesario to plead his cause, and Olivia falls for the messenger. A ring sent after Cesario reveals the new love to Viola, who has herself fallen for Orsino. Elsewhere, Sebastian is alive and travelling with Antonio, the sailor who rescued him and whose attachment places him in danger."
+        body: "Orsino sends Cesario to tell Olivia that he loves her, and Olivia falls in love with Cesario. She sends a ring after him, and Viola understands what has happened. Viola is in love with Orsino. Sebastian is alive, and is travelling with Antonio, the sailor who rescued him. Antonio has enemies in Illyria."
       },
       {
         label: "Movement three",
         title: "Malvolio gulled",
-        body: "Sir Toby, Sir Andrew, Maria and Feste turn a late-night confrontation with Malvolio into an elaborate trick. Maria imitates Olivia’s handwriting and leaves a letter designed to awaken Malvolio’s fantasy of marrying his mistress. The practical joke grows from festive resistance to authority into a plan capable of taking away another person’s liberty."
+        body: "Sir Toby, Sir Andrew and Feste are singing late at night, and Malvolio tells them to stop. Maria writes a letter in Olivia’s handwriting and leaves it where Malvolio will find it. He reads it, and believes that Olivia wants to marry him."
       },
       {
         label: "Movement four",
         title: "Yellow stockings and crossed identities",
-        body: "Malvolio follows the letter’s instructions, appearing before the grieving Olivia smiling, cross-gartered and dressed in yellow. She believes him ill, and the plotters confine him in darkness. At the same time, Sir Toby engineers a duel between the terrified Cesario and Sir Andrew. Antonio intervenes, mistakes Viola for Sebastian and is bewildered when she cannot recognise him."
+        body: "The letter tells Malvolio to smile and to wear yellow stockings with cross-garters. Olivia thinks that he has gone mad, and he is locked in a dark room. Sir Toby tricks Cesario and Sir Andrew into fighting a duel. Antonio stops it, because he thinks that Viola is Sebastian. He is arrested, and Viola does not know him."
       },
       {
         label: "Movement five",
         title: "Sebastian",
-        body: "Sebastian is repeatedly taken for Cesario and accepts Olivia’s sudden offer of marriage. When both twins finally appear together, the central confusions clear: Olivia has married Sebastian, and Orsino turns towards Viola. Malvolio proves the letter was forged and leaves promising revenge. Feste remains to sing of wind, rain and the world beyond the holiday."
+        body: "Olivia meets Sebastian, thinks that he is Cesario, and marries him. When the twins are seen together everyone understands. Orsino asks Viola to marry him. Malvolio shows Olivia the letter, and she tells him that Maria wrote it. He says that he will have his revenge. Feste sings a song at the end."
       }
     ],
     readings: [
@@ -386,24 +386,24 @@ module.exports = [
         label: "Close reading",
         title: "Viola",
         paragraphs: [
-          "Viola’s disguise is practical before it becomes emotional: alone in an unfamiliar country, she creates Cesario as a means of work and protection. Yet the role soon places her inside other people’s desires. Orsino trusts Cesario with an intimacy he does not offer elsewhere, while Olivia’s attraction makes the supposed boundary between male and female unstable.",
-          "Taking off the costume will not return Viola to an unchanged self. Her lines often mean more than one thing, so that she can speak as Cesario, as Viola, and as the woman she cannot safely admit to being. In performance, voice, clothing and gesture determine how much Orsino or Olivia senses before the formal recognition."
+          "Viola is alone in a strange country, and dresses as a man so that she can work. Orsino trusts Cesario and tells him about his love for Olivia. Olivia falls in love with Cesario and does not know that he is a woman.",
+          "Many of Viola’s lines have two meanings. She tells Orsino a story about her father’s daughter, and she is speaking of herself. She tells Olivia ‘I am not what I am’, and Olivia does not understand."
         ]
       },
       {
         label: "Close reading",
         title: "Love and imagination",
         paragraphs: [
-          "Orsino delights in the experience of loving Olivia before he knows her closely. Olivia falls in love with an eloquent stranger after one interview. Malvolio reads a manufactured letter as confirmation of the future he already wants. Each character believes desire reveals a truth, while the audience can see how often it produces an attractive fiction.",
-          "Viola’s patience appears to offer a contrast, but even she imagines time solving a knot she cannot untie. The comedy works by allowing longing to circulate through messengers, tokens, costumes and mistaken bodies. Its final pairings bring social order, though they do not prove that every character has fully understood the person beside them."
+          "Orsino loves Olivia, though he has hardly spoken to her. Olivia falls in love with Cesario after one conversation. Malvolio believes that Olivia loves him because of a letter that she did not write.",
+          "Viola loves Orsino and does not tell him. She says that time must solve the problem. At the end Olivia finds that she has married Sebastian and not Cesario. Orsino has never seen Viola in women’s clothes when he says that he will marry her."
         ]
       },
       {
         label: "Close reading",
         title: "Festivity and punishment",
         paragraphs: [
-          "Malvolio is vain, censorious and eager to imagine himself above the household. Those faults make the forged letter persuasive, but they do not by themselves explain the severity of his confinement. Feste’s disguise as Sir Topas allows the licensed fool to control what counts as sanity, and the joke becomes darkest when Malvolio is denied ordinary evidence about his surroundings.",
-          "The final scene exposes the trick but does not absorb its victim into the comic settlement. Malvolio’s ‘I’ll be revenged on the whole pack of you’ interrupts the celebrations and judges them. Alongside Antonio’s uncertain place and Feste’s weather-beaten song, it prevents celebration from becoming a simple claim that all loss has been repaired."
+          "Malvolio is vain, and before he finds the letter he is already imagining that he is married to Olivia. He is locked in the dark as if he were mad. Feste pretends to be a priest called Sir Topas, and tells him that the room is full of light. Sir Toby says that he wishes they were well rid of the joke.",
+          "Malvolio’s last words are ‘I’ll be revenged on the whole pack of you’. Olivia says that he has been badly treated, and Orsino sends someone after him. Antonio is on the stage at the end, and nobody says what will happen to him. Feste’s last song is about the wind and the rain."
         ]
       }
     ],
@@ -411,57 +411,57 @@ module.exports = [
       {
         label: "Festivity",
         title: "Twelfth Night",
-        body: "Twelfth Night was associated with the end of Christmas celebration, when music, drinking, disguise and role reversal could suspend ordinary discipline. Sir Toby keeps that holiday going all year in Olivia’s house, and Malvolio tries to stop it. The play enjoys disorder, and it also shows who suffers when a holiday gives one group power over another."
+        body: "Twelfth Night was the end of the Christmas holiday. People drank, sang and dressed up, and servants were sometimes allowed to give orders. In the play Sir Toby drinks and sings late at night in Olivia’s house, and Malvolio tries to stop him."
       },
       {
         label: "Performance",
         title: "Gender on the early modern stage",
-        body: "In Shakespeare’s theatre, Viola would have been played by a boy actor who then performed a young woman disguised as a male page. So when Olivia fell in love with Cesario and Orsino grew close to him, the audience was watching a boy playing a woman playing a man. Modern productions face the same questions, however they cast the play."
+        body: "There were no actresses in Shakespeare’s theatre, and a boy would have played Viola. When Viola was dressed as Cesario the audience saw a boy playing a woman who was pretending to be a man."
       },
       {
         label: "Record",
         title: "The Middle Temple performance",
-        body: "John Manningham recorded seeing the play at the Middle Temple on 2 February 1602 and noted its resemblance to earlier Italian comedy. His account provides the earliest secure evidence of performance. The text was not printed until the First Folio of 1623, making that posthumous collection the principal early authority for the play."
+        body: "John Manningham, a law student, saw the play at the Middle Temple on 2 February 1602, and wrote in his diary that it was like an Italian comedy. This is the first record of a performance. The play was not printed until the First Folio of 1623, and all later editions are based on that text."
       }
     ],
     characters: [
       {
         name: "Viola",
-        body: "A shipwrecked gentlewoman who disguises herself as Cesario and serves Orsino. Intelligent, observant and emotionally constrained, she becomes the point through which several characters’ assumptions about gender and desire are tested."
+        body: "She is shipwrecked in Illyria, dresses as a young man called Cesario and works for Orsino. She falls in love with him. Olivia falls in love with her."
       },
       {
         name: "Olivia",
-        body: "A wealthy countess governing her own household while mourning her brother. She resists Orsino but pursues Cesario with unusual directness, then marries Sebastian under the mistaken belief that he is the person she knows."
+        body: "A rich countess who is in mourning for her brother. She will not marry Orsino. She falls in love with Cesario, and marries Sebastian because she thinks that he is Cesario."
       },
       {
         name: "Orsino",
-        body: "The ruler of Illyria, absorbed in the language and music of his passion for Olivia. He grows close to Cesario, which makes his turn to Viola at the end less sudden than it looks."
+        body: "The Duke of Illyria. He is in love with Olivia, and likes music. He trusts Cesario. When he learns that Cesario is a woman he asks her to marry him."
       },
       {
         name: "Sebastian",
-        body: "Viola’s twin, rescued by Antonio and equally convinced that his sibling has died. His likeness to Viola clears up the confusions, though he marries Olivia within a day, and she thought she was marrying Cesario."
+        body: "Viola’s twin. He thinks that she has drowned. Antonio saved his life. He looks so like Viola that Olivia marries him by mistake."
       },
       {
         name: "Malvolio",
-        body: "Olivia’s steward, severe towards the household revellers and privately ambitious. The forged letter releases his fantasy of social advancement, after which ridicule gives way to imprisonment and an unresolved demand for revenge."
+        body: "Olivia’s steward. He is strict with Sir Toby and the others. He would like to marry Olivia and be a count. They trick him with a letter and lock him in a dark room."
       },
       {
         name: "Feste",
-        body: "Olivia’s professional fool, singer and verbal examiner. He sees through mourning, vanity and pretension, yet he torments Malvolio in the dark room, disguised as Sir Topas, so his wit is part of the play’s cruelty too."
+        body: "Olivia’s fool. He sings, and makes jokes about the other characters. He also dresses up as a priest to torment Malvolio in the dark room."
       }
     ],
     questions: [
       {
         title: "When is Cesario most real?",
-        body: "Choose moments in which Viola speaks publicly as Cesario and privately as herself. Does the disguise conceal a stable identity, allow new parts of that identity to appear, or make the distinction impossible to maintain?"
+        body: "Choose one speech that Viola makes as Cesario and one that she makes when she is alone. What does she say in the second that she could not say in the first?"
       },
       {
         title: "Has the trick against Malvolio gone too far?",
-        body: "Identify the point at which correction becomes punishment. Compare Maria’s purpose, Sir Toby’s behaviour and Feste’s role as Sir Topas, then consider how Malvolio’s final exit changes the tone of the marriages."
+        body: "At what point does the joke become cruel? Look at what Maria, Sir Toby and Feste each do. Does Malvolio deserve any of it?"
       },
       {
         title: "What survives the ending?",
-        body: "Follow the positions of Antonio, Malvolio and Feste during the final recognitions. What remains unresolved for each of them, and how does Feste’s closing song alter the audience’s sense of returning from holiday to ordinary time?"
+        body: "Look at what Antonio, Malvolio and Feste say and do in the last scene. What do we know about what will happen to each of them?"
       }
     ],
     sources: [
@@ -493,9 +493,9 @@ module.exports = [
     date: "c. 1590–94",
     deck: "Valentine goes to the Duke’s court in Milan and falls in love with the Duke’s daughter, Silvia. His friend Proteus follows, forgets his own girl, Julia, and betrays Valentine to get Silvia for himself. Julia comes after him dressed as a boy, and Proteus’s servant Launce has a sour-natured dog called Crab.",
     edition: [
-      "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. The support follows the movements between Verona, Milan and the forest, clarifies the traffic in letters, rings and disguises, and gives the servants’ prose comedy its place beside the troubled story of their masters.",
-      "The introductory material considers the play as an early experiment in patterns Shakespeare would revisit: friends divided by desire, a woman travelling in male disguise, lovers banished into green space and recognition delayed until the final scene. Its debt to the story of Felismena in Jorge de Montemayor’s Diana is explained without treating the play as a mere rehearsal for later comedies.",
-      "Close-reading sections concentrate on constancy, male friendship, Julia and Silvia’s acts of resistance, and the troubling speed of the final reconciliation. The ending is discussed plainly, including Proteus’s threat of rape and Valentine’s apparent offer of Silvia to him, so that readers can separate the conventional comic finish from what the text requires a company to stage."
+      "This Astor Library edition contains the complete play with scene summaries, line numbers and explanatory notes. The notes explain the puns and the old words, and help the reader to keep track of the letters and rings that pass between the characters.",
+      "The introduction describes the story of Felismena in Jorge de Montemayor’s <em>Diana</em>, which is the main source. It also compares the play with later comedies in which a woman dresses as a man, or people are sent to live in a forest.",
+      "There are sections on Proteus’s promises, on Julia and Silvia, and on the last scene. In that scene Proteus tries to rape Silvia, and Valentine forgives him and seems to offer her to him. The edition explains how the lines have been understood."
     ],
     facts: [
       {
@@ -519,27 +519,27 @@ module.exports = [
       {
         label: "Movement one",
         title: "The friends divide",
-        body: "Valentine leaves Verona to gain experience at the court in Milan, while Proteus remains because he loves Julia. Julia pretends indifference to Proteus’s letter, tears it and then tries to recover its pieces. Proteus’s father decides that his son must follow Valentine, forcing the lovers to part after exchanging vows and rings."
+        body: "Valentine leaves Verona to see the world, and Proteus stays because he loves Julia. She tears up a letter from him in front of her maid, and then tries to put it together again. Proteus’s father sends him to follow Valentine, and he and Julia exchange rings and promise to be faithful."
       },
       {
         label: "Movement two",
         title: "A new love and an old betrayal",
-        body: "At Milan, Valentine has fallen for Silvia, the Duke’s daughter, and plans to elope with her before her father can marry her to Thurio. Proteus arrives and immediately desires Silvia. In a private argument with himself, he chooses the new pursuit over both Julia and Valentine, then informs the Duke of the planned escape."
+        body: "In Milan, Valentine is in love with Silvia, the Duke’s daughter. They are going to run away because her father wants her to marry Thurio. Proteus arrives and falls in love with her too. He decides to betray both Julia and Valentine, and tells the Duke about the plan."
       },
       {
         label: "Movement three",
         title: "Banishment and disguise",
-        body: "The Duke exposes the rope ladder hidden beneath Valentine’s cloak and banishes him. Proteus pretends sympathy while offering to manage Valentine’s messages to Silvia. In Verona, Julia decides to follow Proteus and adopts the identity of a male page named Sebastian, accepting the risks of travel in order to learn the truth for herself."
+        body: "The Duke finds a rope ladder under Valentine’s cloak and banishes him. Proteus pretends to be sorry, and says that he will pass on Valentine’s letters. Julia comes to Milan to look for Proteus. She dresses as a page and calls herself Sebastian."
       },
       {
         label: "Movement four",
         title: "The forest and the false courtship",
-        body: "Valentine encounters a group of outlaws who compel him to become their leader. Proteus claims to assist Thurio but secretly presses his own suit, which Silvia rejects. Julia, still disguised, must carry Proteus’s gifts and even the ring she once gave him. Launce’s account of taking punishment for his dog Crab supplies a comic image of loyalty absent from Proteus’s conduct."
+        body: "Valentine meets some outlaws, and they make him their captain. Proteus is supposed to be helping Thurio, but he courts Silvia himself, and she tells him that she despises him. Julia becomes his servant, and he sends her to Silvia with the ring that she once gave him. His servant Launce is whipped for something that his dog has done."
       },
       {
         label: "Movement five",
         title: "An uneasy reconciliation",
-        body: "Silvia flees Milan to find Valentine but is captured by the outlaws. Proteus intervenes, then threatens to force her when she still refuses him. Valentine stops the assault. Proteus repents, yet Valentine appears to offer him his claim in Silvia; Julia faints and reveals herself. Proteus returns to Julia, the Duke accepts Valentine, and two marriages are proposed with striking speed."
+        body: "Silvia runs away to find Valentine, and is caught by the outlaws. Proteus rescues her and then tries to rape her, and Valentine stops him. When Proteus says that he is sorry, Valentine seems to offer him Silvia. Julia faints, and Proteus finds out who she is. The Duke agrees that Valentine may marry Silvia."
       }
     ],
     readings: [
@@ -547,24 +547,24 @@ module.exports = [
         label: "Close reading",
         title: "Proteus",
         paragraphs: [
-          "Proteus carries the name of a shape-changing sea god, and his language repeatedly remakes betrayal as necessity. He knows that pursuing Silvia requires him to be false to Julia, Valentine and his own former self. The soliloquies do not hide this knowledge; they show intelligence being used to license appetite.",
-          "Valentine, whose name suggests steadfast devotion, appears more constant but is also capable of treating Silvia as part of an exchange between men. So the ‘gentlemen’ of the title deserve a close look. Birth, education and courtly speech do not guarantee the ethical conduct the word is supposed to describe."
+          "In Greek stories Proteus was a sea god who could change his shape. Shakespeare’s Proteus changes his mind. In 2.6 he counts the three promises that he will break if he goes after Silvia, and knows that it is wrong. By the end of the speech he has found reasons for doing it, and has decided to go to the Duke.",
+          "St Valentine is the saint of lovers, and Valentine is faithful to Silvia. In the last scene, though, he forgives the man who has attacked her, and says, ‘All that was mine in Silvia I give thee.’ He does not ask her about it. Both men are called gentlemen, which meant that they came from good families. It was also supposed to mean that they behaved well."
         ]
       },
       {
         label: "Close reading",
         title: "Julia and Silvia",
         paragraphs: [
-          "Julia’s disguise lets her cross the distance that Proteus expects to keep under his control. As Sebastian, she hears his new declarations and is ordered to deliver her own ring to another woman. Her private comparisons with Silvia reveal pain and insecurity, but the disguise also makes her the best-informed person in the plot.",
-          "Silvia refuses Proteus throughout. She recognises the ring, defends Julia and rejects the idea that persistence can convert treachery into love. Her response to the final settlement is not supplied in a large explanatory speech. A production must decide whether her silence signals shock, resistance, conventional acceptance or a refusal the men have failed to hear."
+          "Julia is dressed as a boy, so Proteus says things in front of her that he would not want her to hear. She listens while he tells Silvia that Julia is dead. He gives her the ring that she gave him and tells her to take it to Silvia. When she has seen Silvia’s picture she compares it with her own face, and cannot see why he prefers it.",
+          "Silvia never encourages Proteus. She will not wear the ring because she knows that it was Julia’s. In the last scene she says that she would rather have been eaten by a lion than rescued by him. When he attacks her she cries out, and after that she has no more lines. An actor has to decide what she thinks about what the men are saying."
         ]
       },
       {
         label: "Close reading",
         title: "Launce and Crab",
         paragraphs: [
-          "Launce’s scenes with Crab can look detached from the main plot, yet his loyalty to a dog who shames him in public is the most faithful love in the play. Launce takes the blame for the dog’s behaviour and describes a devotion that survives embarrassment, punishment and the complete absence of gratitude.",
-          "That comic fidelity exposes Proteus more sharply than another moral lecture would. It also gives performance an unpredictable living presence: Crab may ignore cues, steal attention or make Launce’s claims about him visibly doubtful. The play’s most famous joke therefore depends on the gap between an idealised story of loyalty and the creature actually standing on stage."
+          "Launce comes on twice with his dog, and talks to the audience. The first time he complains that Crab did not cry when he left home. The second time he explains that Crab made a mess under the Duke’s table, and that he said he had done it himself and was whipped for it. It is not the first punishment that he has taken for the dog.",
+          "Proteus comes in just after this. He would not suffer anything for his friend, or for Julia. The dog is usually a real one. It may go to sleep or look at the audience, and the actor playing Launce has to be ready for anything."
         ]
       }
     ],
@@ -572,57 +572,57 @@ module.exports = [
       {
         label: "Career",
         title: "An early comedy",
-        body: "The play contains structures that Shakespeare later developed with greater complexity: rivalry between male friends, letters that travel badly, a woman disguised as a page and a forest beyond civic authority. Its unevenness is part of its interest. Readers can watch a playwright testing how romantic convention, clowning and moral danger might occupy the same stage."
+        body: "Many scholars think that this was Shakespeare’s first play. Parts of it are clumsy: the outlaws are hard to believe in, and a character who is in Milan is welcomed to Padua. Shakespeare used some of the same ideas again. In <em>Twelfth Night</em> a girl dressed as a page has to carry messages from the man she loves to another woman."
       },
       {
         label: "Source",
         title: "Felismena’s journey",
-        body: "The closest narrative source is the Felismena episode in Montemayor’s Diana. An English translation by Bartholomew Yong was printed in 1598, though the story may have circulated earlier in manuscript or reached Shakespeare by another route. Shakespeare transforms its devoted disguised heroine into Julia and places her journey within a play about friendship and gentlemanly education."
+        body: "In Montemayor’s <em>Diana</em> a young woman called Felismena follows her lover to court, dressed as a page, and has to carry his letters to another woman. It was written in Spanish. The English translation by Bartholomew Yong was not printed until 1598. Shakespeare may have read it before then, or read it in French, or seen a play based on it."
       },
       {
         label: "Performance",
         title: "The ending",
-        body: "The final forest scene has become central to modern performance because its language resists a comfortable rush towards marriage. Directors must stage Proteus’s threat, Valentine’s intervention, Silvia’s silence and Julia’s disclosure in immediate succession. Cuts, pauses and physical reactions can either conceal the rupture or make the promised comic settlement answer to it."
+        body: "The attack on Silvia is over in a few lines, and Valentine forgives Proteus almost at once. Some productions have cut the line in which he seems to give Silvia away. Others have kept it and let the audience see how Silvia and Julia take it."
       }
     ],
     characters: [
       {
         name: "Valentine",
-        body: "A young Veronese gentleman who leaves home for Milan, falls in love with Silvia and is banished after Proteus betrays his escape plan. His loyalty is tested again by his response to Proteus in the final scene."
+        body: "A young man from Verona. He falls in love with Silvia and is banished. He becomes the captain of some outlaws."
       },
       {
         name: "Proteus",
-        body: "Valentine’s friend and Julia’s pledged lover. He can argue his way round any change of heart, abandons Julia and Valentine to pursue Silvia, and shows how much gentlemanly language can hide."
+        body: "Valentine’s friend. He has promised to be faithful to Julia. He forgets her when he sees Silvia, and betrays Valentine."
       },
       {
         name: "Julia",
-        body: "Proteus’s first love, who travels to Milan disguised as the page Sebastian. Her journey exposes his betrayal while demanding that she perform service to the man whose conduct has injured her."
+        body: "She loves Proteus, and follows him to Milan dressed as a page. She becomes his servant, and he does not know her."
       },
       {
         name: "Silvia",
-        body: "The Duke of Milan’s daughter and Valentine’s beloved. She resists her father’s preferred marriage, rejects Proteus’s advances and remains morally clear even when the men around her treat her future as theirs to arrange."
+        body: "The Duke of Milan’s daughter. She loves Valentine, and refuses Thurio and Proteus."
       },
       {
         name: "Launce",
-        body: "Proteus’s servant and Crab’s devoted owner. His patient, wandering stories slow the romantic plot and reveal forms of affection, sacrifice and common sense that his socially superior master lacks."
+        body: "Proteus’s servant. He is very fond of his dog Crab, who does not seem to care about him."
       },
       {
         name: "Speed",
-        body: "Valentine’s quick-witted servant. He reads gestures and love letters more accurately than his master, using wordplay to expose the gap between romantic self-image and what an observer can plainly see."
+        body: "Valentine’s servant. He is always making puns, and notices things before his master does."
       }
     ],
     questions: [
       {
-        title: "The idea of a gentleman",
-        body: "Gather the qualities attached to education, birth, friendship and conduct across the play. Which characters behave according to those standards, and how far does the title become ironic by the final scene?"
+        title: "What makes someone a gentleman?",
+        body: "How do Valentine, Proteus, Thurio and Sir Eglamour behave? Does Launce behave better than any of them?"
       },
       {
         title: "What does disguise give Julia?",
-        body: "Compare what Julia can say, see and do as herself with what becomes possible as Sebastian. Does the disguise grant agency, intensify her suffering, or make both effects inseparable?"
+        body: "What does Julia find out because she is dressed as a boy? Would she have been happier if she had not known?"
       },
       {
-        title: "Can the ending be a reconciliation?",
-        body: "Study Proteus’s repentance, Valentine’s response and Silvia’s silence without assuming that the promised marriages settle them. What choices of pause, movement and tone would make the ending comic, critical or deliberately unresolved?"
+        title: "Is this a happy ending?",
+        body: "Look at what each of the four lovers says in the last scene, and at who is silent. How would you ask the actor playing Silvia to behave?"
       }
     ],
     sources: [

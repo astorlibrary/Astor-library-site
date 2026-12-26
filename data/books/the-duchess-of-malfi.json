@@ -14,7 +14,7 @@
   "difficulty": 4,
   "lengthNote": "Five acts and roughly 25,000 words, longer than Macbeth and shorter than Hamlet; the last act runs for five scenes after the title character has died",
   "openingLine": "You are welcome to your country, dear Antonio; You have been long in France, and you return A very formal Frenchman in your habit: How do you like the French court?",
-  "summary": "A young widowed duchess, told by her two brothers never to marry again, proposes to her steward and marries him in her own chamber with her maid hidden behind the arras as witness. The brothers have already planted a spy in her household. The secret holds for years and three children, until a dropped horoscope and a false key bring Ferdinand to her bedside. What follows is imprisonment staged as theatre, a strangling, and a revenge by the spy who did the work, in which every blow lands on the wrong person or too late.",
+  "summary": "The Duchess is a young widow, whose brothers have forbidden her to marry again and have put a spy, Bosola, into her household. She proposes to her steward, Antonio, and marries him in her own room, with her maid hidden behind a curtain as a witness. They keep the marriage secret for several years and have three children, until Bosola finds a horoscope that Antonio has dropped, and her brother Ferdinand gets into her bedroom with a false key. She is imprisoned, and Ferdinand tries to drive her mad before he has her strangled. Bosola is not paid for the murder. He turns against the brothers, and kills Antonio by mistake while he is trying to help him. By the end only the eldest of the three children is left.",
   "referenceStyle": "act and scene, following the source text, which prints no line numbers and divides Act 1 into three scenes",
   "sourceText": {
     "label": "Project Gutenberg text of The Duchess of Malfi, in an early twentieth-century modernised edition",
@@ -26,7 +26,7 @@
       "id": "wooing",
       "label": "Act I",
       "title": "A marriage made in private",
-      "summary": "Antonio, back from France, compares a well-run court to a fountain and then sketches the three siblings for Delio. The brothers take on Bosola as their spy, under cover of a post in their sister’s stables, and warn her in a duet that sounds rehearsed never to marry again. Within minutes of their leaving she proposes to Antonio, puts her ring on his finger and marries him before a hidden witness.",
+      "summary": "Antonio, back from France, compares a well-run court to a fountain and then sketches the three siblings for Delio. The brothers take on Bosola as their spy, under cover of a post in their sister’s stables, and warn her, in speeches that sound rehearsed, never to marry again. Within minutes of their leaving she proposes to Antonio, puts her ring on his finger and marries him before a hidden witness.",
       "scenes": [
         {
           "ref": "1.1",
@@ -125,7 +125,7 @@
         {
           "ref": "4.2",
           "title": "The tomb-maker",
-          "summary": "Madmen, a dirge and the cords; Ferdinand’s ‘Cover her face’, his denial of his own orders, and Bosola’s change of heart over her body."
+          "summary": "Ferdinand sends madmen to torment the Duchess, and she is strangled. When he sees the body he says ‘Cover her face’, and denies that he meant his orders to be obeyed. Bosola, left alone with her, wishes that he had not done it."
         }
       ]
     },
@@ -133,7 +133,7 @@
       "id": "reckoning",
       "label": "Act V",
       "title": "The deaths in Milan",
-      "summary": "In Milan Antonio resolves to visit the Cardinal at midnight and seek a reconciliation. Ferdinand, convinced he is a wolf, attacks his doctor. The Cardinal hires Bosola to kill Antonio and poisons Julia with a kissed Bible when she learns his secret. Bosola, meaning to protect Antonio, kills him by mistake in the dark, then stabs the Cardinal, whose cries go unanswered because he told his courtiers he would only be pretending. Ferdinand and Bosola wound each other, and Delio brings in the Duchess’s son.",
+      "summary": "In Milan Antonio resolves to visit the Cardinal at midnight and seek a reconciliation. Ferdinand, convinced he is a wolf, attacks his doctor. The Cardinal hires Bosola to kill Antonio and poisons Julia with a kissed Bible when she learns his secret. Bosola, meaning to protect Antonio, kills him by mistake in the dark, then stabs the Cardinal, whose cries go unanswered because he told his courtiers he would only be pretending. Ferdinand and Bosola give each other fatal wounds, and Delio brings in the Duchess’s son.",
       "scenes": [
         {
           "ref": "5.1",
@@ -158,7 +158,7 @@
         {
           "ref": "5.5",
           "title": "A kind of nothing",
-          "summary": "Bosola kills the Cardinal, Ferdinand and Bosola wound each other, and Delio presents the heir."
+          "summary": "Bosola stabs the Cardinal, Ferdinand and Bosola give each other fatal wounds, and Delio brings in the Duchess’s son."
         }
       ]
     }
@@ -168,8 +168,8 @@
       "id": "duchess",
       "name": "The Duchess of Malfi",
       "role": "A young widow who holds the dukedom of Amalfi as dowager",
-      "summary": "She is never given a first name. She is quick, funny and used to command, and she courts Antonio the way she would conduct business, by dictating to him. What her brothers call lust she treats as ordinary life: a husband, children, hair beginning to grey. In prison she is stripped of everything rank gave her, and speaks with more authority than at any point before.",
-      "clue": "She proposes to a man while pretending to make her will.",
+      "summary": "The Duchess is a young widow who rules Amalfi, which was called Malfi in English. We are not told her first name. She is lively and brave. She marries Antonio in secret. When her brothers find out they put her in prison, and Bosola has her strangled. There was a real Duchess, Giovanna d’Aragona.",
+      "clue": "She proposes to a man while she is pretending to make her will.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -215,8 +215,8 @@
       "id": "antonio",
       "name": "Antonio Bologna",
       "role": "Steward, or great-master, of the Duchess’s household; her second husband",
-      "summary": "The best judge of other people in the play and the least able to act on his judgement. He opens with a speech on how a court should be ordered and wins the tilting at the ring, but once married he is always a step behind: he drops the horoscope, flees when told to, and walks into the dark in the last act hoping to talk the Cardinal into kindness. His virtue is real and his birth is low, and the question of which counts runs through the play.",
-      "clue": "A gentleman of the household who marries its mistress, then spends the play being sent away from it.",
+      "summary": "Antonio runs the Duchess’s household. He is honest, and is not of noble birth. He marries her and they have three children. He escapes to Milan when her brothers find out. In Act V he goes to see the Cardinal, and Bosola kills him by mistake in the dark.",
+      "clue": "He is a steward, and marries the lady whom he works for.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -240,7 +240,7 @@
         },
         {
           "to": "bosola",
-          "label": "a fellow servant who kept his honesty",
+          "label": "in service like, but more honest than",
           "kind": "doubling",
           "note": "Both are gentlemen of small means employed by the great. One is praised for his worth and ruined for it; the other is paid for his usefulness and ruined by that."
         },
@@ -258,8 +258,8 @@
       "id": "bosola",
       "name": "Daniel de Bosola",
       "role": "Provisor of the horse to the Duchess; her brothers’ intelligencer",
-      "summary": "A scholar who served seven years in the galleys for a murder the Cardinal was thought to have commissioned, and came out unrewarded. He sees through everyone at court and says so in the play’s sharpest prose, then takes Ferdinand’s gold anyway. His contempt for the world is the malcontent’s, but his conscience keeps working: he will not see the Duchess ‘in mine own shape’, weeps over her body, and spends the last act on a revenge in which he kills the man he meant to save.",
-      "clue": "He praises Antonio so well that the Duchess tells him her secret, and he reports it.",
+      "summary": "Bosola was a scholar, and then spent seven years as a prisoner rowing in the galleys, because of a murder. Ferdinand gives him a job in the Duchess’s household so that he can spy on her. He arranges her murder. Afterwards he is sorry, and kills both her brothers.",
+      "clue": "He praises a woman’s husband, and she tells him her secret.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -312,8 +312,8 @@
       "id": "ferdinand",
       "name": "Ferdinand, Duke of Calabria",
       "role": "The Duchess’s twin brother",
-      "summary": "He speaks of honour and the royal blood of Aragon, but his language about his sister comes back again and again to her body and what she does with it. He will not give a reason for forbidding her to marry, and when he does give one, over her corpse, it is money. He hires Bosola and devises the torments of Act IV, then denies he ordered anything. By Act V he believes he is a wolf with the hair on the inside.",
-      "clue": "Looking at her body, he says they were twins, and that if he died now he would have lived her time to a minute.",
+      "summary": "Ferdinand is Duke of Calabria and the Duchess’s twin brother. He is violently angry at the idea that she might marry. He tortures her in prison and orders her death. When he sees her body he is sorry, and he goes mad. Bosola kills him.",
+      "clue": "He was born on the same day as his sister, a few minutes before her.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -346,8 +346,8 @@
       "id": "cardinal",
       "name": "The Cardinal",
       "role": "Brother to Ferdinand and the Duchess; a prince of the church",
-      "summary": "Colder than Ferdinand and more dangerous for it. Antonio says he bribed his way towards the papacy and lays plots worse than any imposed on Hercules; Delio says he was thought to have commissioned the murder that sent Bosola to the galleys. He tells Ferdinand to calm down because the rage is noisy; he has no objection to it. He keeps a mistress, exchanges his hat for a general’s sword in public ceremony, poisons Julia with a Bible, and dies asking to be laid by and never thought of.",
-      "clue": "He kills a woman by having her kiss a book.",
+      "summary": "The Cardinal is the brother of the Duchess and Ferdinand. He is calmer than Ferdinand, and as cruel. He has a mistress, Julia, and he poisons her because she has found out that he had his sister killed. Bosola kills him.",
+      "clue": "He kills a woman by making her kiss a book.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -384,8 +384,8 @@
       "id": "cariola",
       "name": "Cariola",
       "role": "The Duchess’s waiting-woman",
-      "summary": "Witness to the marriage, keeper of the secret and the one person the Duchess can talk to plainly. She thinks the match ‘a fearful madness’ and the feigned pilgrimage a jest with religion, and says so, but she stays. Her death is the counterweight to her mistress’s: where the Duchess kneels, Cariola bites, scratches and claims to be with child to live a minute longer.",
-      "clue": "She hides behind the arras for the wedding.",
+      "summary": "Cariola is the Duchess’s maid. She is the only witness of the marriage, and keeps it secret. She says that she will die with the Duchess. When she is about to be killed she is frightened, bites and scratches, and says that she is going to have a child.",
+      "clue": "She hides behind a curtain and is the witness at a secret wedding.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -395,7 +395,7 @@
         },
         {
           "to": "duchess",
-          "label": "dies beside, in the opposite manner",
+          "label": "dies soon after, and far less calmly than,",
           "kind": "doubling",
           "stages": [
             "imprisonment"
@@ -407,8 +407,8 @@
       "id": "julia",
       "name": "Julia",
       "role": "Castruccio’s wife and the Cardinal’s mistress",
-      "summary": "She chooses her lovers as openly as the Duchess chooses in secret, and the play treats her with more comedy and less sympathy. She lies to her husband to reach Rome, fences with Delio over his gold, and in Act V holds a pistol on Bosola to declare that she loves him. Bosola uses her to draw out the Cardinal’s secret, and the Cardinal kills her for knowing it.",
-      "clue": "She tells her old husband she has gone to Rome to visit an anchorite.",
+      "summary": "Julia is married to an old man called Castruccio, and is the Cardinal’s mistress. In Act V she falls in love with Bosola. He asks her to find out why the Cardinal is unhappy. The Cardinal tells her, and then kills her.",
+      "clue": "She tells her old husband that she went to Rome to visit a holy man.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -430,7 +430,7 @@
         },
         {
           "to": "duchess",
-          "label": "a second woman who picks her own lover",
+          "label": "chooses her own lover, like",
           "kind": "doubling"
         }
       ]
@@ -439,8 +439,8 @@
       "id": "delio",
       "name": "Delio",
       "role": "Antonio’s friend",
-      "summary": "The man Antonio talks to, which makes him the audience’s guide to the court in Act I. He is loyal, practical and a little worldly: he suggests the cover story of poisoned apricots, asks Pescara for Antonio’s land to find out where it is going, and advises against the midnight visit. He is the only survivor with a speech, and he uses it to set the heir in his mother’s place.",
-      "clue": "He speaks the play’s last lines, about a footprint in snow.",
+      "summary": "Delio is Antonio’s friend. In the first scene Antonio tells him about the people at court. He keeps the secret of the marriage. At the end of the play he brings in Antonio’s eldest son, and asks the lords to help him to have what was his mother’s.",
+      "clue": "He speaks the last lines of the play, about footprints in snow.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -462,8 +462,8 @@
       "id": "pescara",
       "name": "The Marquis of Pescara",
       "role": "A soldier, one of the Emperor’s commanders in Italy",
-      "summary": "One of the few men of rank in the play who behaves as rank is supposed to. He refuses Delio a grant of Antonio’s confiscated land because it was taken without course of law, and gives it instead to Julia as fit ‘salary’ for the Cardinal’s lust. In the final scene he is the one courtier who goes down to answer the Cardinal’s cries. He shows that greatness and goodness can meet in one man, which makes the other great men harder to excuse.",
-      "clue": "He will not give a friend what was stolen, but gives it to the Cardinal’s mistress.",
+      "summary": "Pescara is a nobleman and a soldier. He has been given some land that was taken from Antonio. He will not give it to Delio, because it was taken unjustly. He gives it to Julia. In the last scene he goes to find out why the Cardinal is calling for help.",
+      "clue": "He will not give a friend some land that was taken unfairly.",
       "firstAppearance": "3.3",
       "relationships": [
         {
@@ -488,8 +488,8 @@
       "id": "madmen",
       "name": "The Madmen",
       "role": "Inmates of the common hospital, sent to the Duchess’s lodging",
-      "summary": "A mad lawyer, a secular priest, a doctor, an astrologer, an English tailor, a gentleman-usher, a farmer and a broker, let loose by Ferdinand to sing and dance at his sister’s door. Their talk satirises the professions, from heraldry to law that eats to the bone, and the Duchess says that their noise is what keeps her sane. They are Ferdinand’s cruelty turned into entertainment, and a forecast of his own madness in Act V.",
-      "clue": "The Duchess says she thanks her brother for them.",
+      "summary": "Ferdinand sends people from a hospital for the insane to the Duchess’s prison to frighten her. They include a lawyer, a priest, a doctor, an astrologer, a tailor and a farmer. They sing and dance. She says that noise keeps her from going mad herself.",
+      "clue": "They are sent to a prison to sing and dance.",
       "firstAppearance": "4.2",
       "relationships": [
         {
@@ -516,44 +516,44 @@
     {
       "id": "marriage",
       "name": "Marriage and the widow’s choice",
-      "summary": "The Duchess marries without a priest, a witness of rank or her family’s leave, by a spoken contract she has heard lawyers call absolute marriage. In the wooing every ceremony takes on a private meaning: a will becomes a proposal, a ring a cure for a sore eye, a kneeling steward a man to be raised. Her brothers call remarriage lust. The play shows a household, three children and a woman who wanted an ordinary life and had to hide it.",
-      "development": "The brothers’ warning and the wooing in 1.3; the domestic teasing of 3.2 that Ferdinand overhears; the dead man’s hand wearing her wedding ring in 4.1."
+      "summary": "The Duchess is a widow. Her brothers tell her not to marry again. She marries Antonio, her steward, in secret, without a priest. In England at that time a marriage could be made by two people promising to marry each other in front of a witness, though the Church did not approve. They have three children.",
+      "development": "The brothers warn her in 1.3, and she proposes to Antonio in the same scene. We see them at home in 3.2, and Ferdinand finds out. In 4.1 he gives her a dead man’s hand with a ring on it."
     },
     {
       "id": "power",
       "name": "Rank and greatness",
-      "summary": "‘The misery of us that are born great’ is the Duchess’s line, and the play looks at it from every side. Rank obliges her to propose, lets her brothers imprison her without trial, and decides who is paid and who hanged. Antonio’s low birth is the whole charge against him. Images of height and falling run through the verse, from Bosola’s crooked plum-trees to the pyramid that ends ‘in a little point, a kind of nothing’.",
-      "development": "Greatness is a privilege in Act I, a prison in Act IV and, in Delio’s last speech, a footprint in snow that melts when the sun comes out."
+      "summary": "The Duchess is a great lady, and Antonio is not a nobleman. Because of this she has to ask him to marry her. She speaks of ‘the misery of us that are born great’. Her brothers think that the marriage disgraces the family. They have the power to put her in prison without a trial.",
+      "development": "The Duchess talks about rank in 1.3. She is put in prison in Act IV. In the last speech Delio compares great men with footprints in snow, which disappear when the sun shines."
     },
     {
       "id": "surveillance",
       "name": "Watching and being watched",
-      "summary": "The court runs on information. Bosola is hired as an intelligencer, reads the Duchess’s body for signs of pregnancy, obtains a false key to her bedchamber and draws out her secret by praising her husband. Her defence is concealment of her own, a hidden witness, a pretended crime, a pretended pilgrimage, and the play is unsentimental about the cost: the woman who marries behind an arras has entered the same world of secrecy as her brothers.",
-      "development": "The arras in 1.3, the apricots in 2.1, the key and the eavesdropping in 3.2, and the darkness in which Ferdinand visits her in 4.1."
+      "summary": "Ferdinand pays Bosola to spy on the Duchess. Bosola guesses that she is expecting a child, and gets a key to her bedroom for Ferdinand. The Duchess hides things too. She pretends that Antonio has stolen from her, and that she is going on a pilgrimage.",
+      "development": "Cariola hides behind a curtain in 1.3. Bosola gives the Duchess apricots in 2.1. Ferdinand listens to her in 3.2, and visits her in the dark in 4.1."
     },
     {
       "id": "service",
       "name": "Service, reward and the intelligencer",
-      "summary": "Nearly everyone below the three siblings is a servant looking for preferment. Bosola went unrewarded for his years in the galleys and is refused payment for the murders he commits; Antonio is dismissed as a bad steward and the officers who flattered him jeer as he goes; the Cardinal’s courtiers promise to ignore his cries and keep their word. Webster shows service as a market in which loyalty is bought, and the servant is left holding the guilt.",
-      "development": "‘I am your creature’ in 1.2; ‘the inconstant And rotten ground of service’ in 3.2; ‘rather sought To appear a true servant than an honest man’ in 4.2."
+      "summary": "Many of the characters work for the Duchess or her brothers and hope to be rewarded. Bosola has been in prison for a murder that he did for the Cardinal, and was not paid. He kills the Duchess for Ferdinand, and is not paid for that either.",
+      "development": "Bosola says ‘I am your creature’ to Ferdinand in 1.2. In 3.2 Antonio is sent away, and the other officers are rude about him. Ferdinand will not pay Bosola in 4.2."
     },
     {
       "id": "reputation",
       "name": "Reputation, blood and fame",
-      "summary": "The brothers claim to act for the royal blood of Aragon and Castile, and Ferdinand’s fable makes Reputation the one companion who, once lost, is never found again. The Duchess tells Cariola she has trusted her with ‘More than my life,—my fame’. The play’s own verdict comes last: great names melt like prints in snow, and only integrity of life survives its owner.",
-      "development": "From the Duchess’s trust in Cariola in 1.3, through Ferdinand’s fable in 3.2, to Delio’s closing couplet in 5.5."
+      "summary": "The brothers say that they are protecting the good name of their family, which has the royal blood of Aragon and Castile. The Duchess says that her fame, or good name, is worth more to her than her life. At the end Delio says that a person is remembered for having lived honestly.",
+      "development": "She tells Cariola this in 1.3. In 3.2 Ferdinand tells her a story in which Reputation says that once people lose him they never find him again. Delio speaks at the end of 5.5."
     },
     {
       "id": "mortality",
       "name": "Death and the body",
-      "summary": "Bosola sees the body as a box of worm-seed and a rotten corpse dressed in silk, and much of the play’s imagery follows him into tombs, charnel-houses and graves. The Duchess faces the same facts differently. She calls death the best gift her brothers can give, kneels for it, and spends her last instructions on her son’s cold. Her lines about death’s ten thousand doors are the play’s reply to Bosola’s disgust.",
-      "development": "The alabaster figure she refuses to be in 1.3; the wax figures, the tomb-maker and the cords in Act IV; the echo from her grave in 5.3."
+      "summary": "There are many references to graves, corpses and disease in the play. In prison the Duchess is shown wax figures that look like the bodies of her family. Bosola brings men with a coffin and cords to strangle her. She is not afraid, and kneels down to die.",
+      "development": "In 1.3 she tells Antonio that she is flesh and blood and not a statue on a tomb. The wax figures and the murder are in Act IV. In 5.3 Antonio hears an echo from her grave."
     },
     {
       "id": "conscience",
       "name": "Conscience",
-      "summary": "Conscience comes late in this play and mends nothing. Bosola argues with his before taking the job, obeys it only after the murder, and finds a guilty conscience ‘a perspective That shows us hell’. Ferdinand’s breaks out as madness at the sight of his sister’s face. The Cardinal, who never seems troubled, spends his last scene alone with a book about hell, seeing a figure with a rake in his fish-ponds.",
-      "development": "Bosola’s asides in 1.2; his refusal to appear in his own shape in 4.1; his tears over the body in 4.2; the Cardinal’s ‘How tedious is a guilty conscience!’ in 5.5."
+      "summary": "Bosola knows that what he does is wrong, and does it for money. After the Duchess’s death he is sorry, and turns against her brothers. Ferdinand goes mad when he has seen her body. The Cardinal feels guilty too, and thinks about hell.",
+      "development": "Bosola has doubts in 1.2 before he agrees to be a spy. He cries over the Duchess in 4.2. The Cardinal says ‘How tedious is a guilty conscience!’ in 5.5."
     }
   ],
   "techniques": [
@@ -561,43 +561,43 @@
       "id": "prose-and-verse",
       "name": "Prose against verse",
       "definition": "Moving between prose and verse to mark a change of rank, mood or purpose.",
-      "inThisBook": "Bosola rails in prose and turns to verse when he moves from satire to meditation or to business, sometimes within one speech: ‘Observe my meditation now’ in 2.1 marks the change. His prison speeches to the Duchess are prose, and her answer, ‘I am Duchess of Malfi still’, drops into them as a plain sentence that the verse around it cannot improve."
+      "inThisBook": "Bosola often speaks in prose when he is making fun of the court, and in verse when he is serious. When he talks to the Duchess in prison he speaks prose. Her answer, ‘I am Duchess of Malfi still’, is one short, plain line."
     },
     {
       "id": "epigram",
       "name": "Sententiae",
       "definition": "A moral maxim, often a rhyming couplet, that draws a general truth from a particular event.",
-      "inThisBook": "Webster closes scenes and speeches with rhymed sayings in the old style: ‘She’s oft found witty, but is never wise’; ‘There’s no deep valley but near some great hill’; ‘Like diamonds, we are cut with our own dust’. They sound settled and rarely are. Many come from the people least entitled to moralise, and the gap between the maxim and the speaker’s conduct is part of the effect."
+      "inThisBook": "Characters often end a speech or a scene with a rhyme that states a general rule. Examples are ‘She’s oft found witty, but is never wise’ and ‘Like diamonds, we are cut with our own dust’."
     },
     {
       "id": "animal-imagery",
       "name": "Animal imagery",
-      "definition": "Comparisons of people with beasts, measuring how far they have fallen from being human.",
-      "inThisBook": "The brothers see their sister as a hyena and a screech-owl and her children as cubs and young wolves; she sees herself as a caged bird and, in her fable, a salmon. The imagery ends by becoming literal, when Ferdinand is met at midnight in a lane behind a church with a man’s leg on his shoulder, claiming to be a wolf."
+      "definition": "Comparisons between people and animals, often to suggest that someone has become less than human.",
+      "inThisBook": "People are often compared with animals. Ferdinand calls his sister a hyena and her children young wolves. She compares herself to a bird in a cage. In Act V Ferdinand is mad and thinks that he is a wolf."
     },
     {
       "id": "stage-property",
       "name": "Stage property",
-      "definition": "An object handled on stage that carries far more weight than its use in the scene explains.",
-      "inThisBook": "Webster’s properties are bodies and parts of bodies: apricots eaten greedily as proof of pregnancy, a poniard handed over as advice, a dead man’s hand wearing a wedding ring, wax figures of a family, and a coffin, cords and bell brought as a ‘present’. The Cardinal’s poisoned Bible is the last of them, a holy object turned into a weapon."
+      "definition": "An object used on stage that matters more than its ordinary use would suggest.",
+      "inThisBook": "Several objects are important on stage. They include the apricots, a dagger that Ferdinand gives the Duchess, the dead man’s hand, the wax figures, the coffin and the cords. The Cardinal kills Julia with a poisoned Bible."
     },
     {
       "id": "dramatic-irony",
       "name": "Dramatic irony",
       "definition": "The audience knows what a character on stage does not, so the words mean more than the speaker intends.",
-      "inThisBook": "The Duchess speaks her most intimate lines to a husband who has left the room and a brother who has come into it. The Cardinal warns his courtiers that he may feign cries for help, and dies calling for help that his courtiers take for play-acting. Ferdinand’s quip that such weddings are more like executions than celebrations turns out to be a plan."
+      "inThisBook": "In 3.2 the Duchess thinks that she is talking to Antonio, and Ferdinand has come in. In 5.5 the Cardinal calls for help and nobody comes, because he has told his courtiers that he may call out as a joke."
     },
     {
       "id": "fable",
       "name": "The political fable",
-      "definition": "A short beast-story or allegory told inside the play to make an argument about power and worth.",
-      "inThisBook": "Twice a character stops the action to tell a story. Ferdinand’s fable of Reputation, Love and Death tells his sister she has lost the one companion who cannot be recovered; her fable of the salmon and the dog-fish answers Bosola’s sneer at Antonio’s birth by pointing out that no fish is valued until it is dead. Both are about worth and who gets to fix it."
+      "definition": "A short story, often about animals, told to make a point.",
+      "inThisBook": "A fable is a short story with a moral. In 3.2 Ferdinand tells one about Reputation, Love and Death. In 3.5 the Duchess tells one about a salmon and a dog-fish, to show that a person’s worth is not known until after death."
     },
     {
       "id": "malcontent",
       "name": "The malcontent",
       "definition": "A stock figure of Jacobean drama: a disappointed, usually poor and educated man who rails at the corruption of the court he is trying to rise in.",
-      "inThisBook": "Bosola is the type with its contradictions left in. Antonio sees straight away that he rails at what he wants, and Ferdinand tells him to keep his ‘old garb of melancholy’ as cover. The railing is accurate, which makes him the play’s best satirist, and it changes nothing about what he will do for money until Act IV."
+      "inThisBook": "A malcontent is an unhappy, bitter character who criticises the people round him. Bosola is one. He says that the court is corrupt, and he takes money from it. Ferdinand tells him to go on complaining, so that nobody will guess that he is a spy."
     }
   ],
   "quotations": [
@@ -608,7 +608,7 @@
       "reference": "1.1",
       "stage": "wooing",
       "context": "The Cardinal has just brushed Bosola off, though Bosola went to the galleys in his service.",
-      "analysis": "The image condemns the brothers and the man who wants to feed on them in the same sentence. The trees are rich but crooked, rooted in stagnant water, and only scavengers profit, among whom Bosola immediately counts himself: he would hang on their ears like a horseleech ‘till I were full’. The malcontent’s contempt and his appetite are one impulse.",
+      "analysis": "‘Pies’ here are magpies. Bosola is speaking of the Cardinal and his brother Ferdinand, Duke of Calabria. He was sent to the galleys for a murder that he did for the Cardinal, and has not been rewarded.",
       "themes": [
         "power",
         "service"
@@ -635,7 +635,7 @@
       "reference": "1.2",
       "stage": "wooing",
       "context": "Ferdinand has offered Bosola gold to spy on the Duchess, then tells him he has also got him a post in her stables.",
-      "analysis": "Bosola has just refused the gold as devils’ wages, and he takes the job anyway. The bitter joke about horse-dung looks forward to the apricots ripened in the same stuff in Act II. A ‘creature’ was a dependant made by a patron’s favour, and also a thing created: the word hands Ferdinand ownership of whatever Bosola is about to become.",
+      "analysis": "A ‘creature’ is someone who owes his position to a great man. Bosola has been given a job in the Duchess’s stables, so that he can spy on her for Ferdinand.",
       "themes": [
         "service",
         "conscience"
@@ -660,14 +660,12 @@
       "reference": "1.3",
       "stage": "wooing",
       "context": "Ferdinand and the Cardinal warn their sister against a secret remarriage.",
-      "analysis": "In the pun a wedding is a death sentence, and it is spoken before any wedding has taken place. It sounds like a courtier’s quip, but Ferdinand is the one person in a position to make it literally true, and he does. The brothers share their warning so smoothly between them that the Duchess remarks the speech must have been ‘studied’.",
+      "analysis": "Ferdinand is speaking to his sister, the Duchess. She is a widow, and he does not want her to marry again. ‘Executed’ means carried out, and also put to death.",
       "themes": [
         "marriage",
         "mortality"
       ],
-      "techniques": [
-        "dramatic-irony"
-      ],
+      "techniques": [],
       "characters": [
         "ferdinand",
         "duchess",
@@ -686,7 +684,7 @@
       "reference": "1.3",
       "stage": "wooing",
       "context": "Her brothers gone, the Duchess sends Cariola behind the arras and waits for Antonio.",
-      "analysis": "A moment earlier she said she would make her royal kindred her ‘low footsteps’; now the confidence gives way to a clear sight of the danger. A ‘clue’ was a ball of thread, the kind Ariadne gave Theseus for the labyrinth, so the image admits that nobody has marked a way through what she is about to do. She goes in regardless, and that is the play’s first definition of her courage.",
+      "analysis": "A ‘clue’ was a ball of thread used for finding the way out of a maze. The Duchess is speaking to her maid Cariola. She is about to ask Antonio, her steward, to marry her.",
       "themes": [
         "marriage",
         "power"
@@ -709,7 +707,7 @@
       "reference": "1.3",
       "stage": "wooing",
       "context": "Antonio has kept misreading her hints, and the Duchess stops hinting.",
-      "analysis": "Rank reverses the order of courtship, and she sees exactly what that means for her: she must do the wooing, and do it in riddles. Comparing herself to a tyrant who equivocates is startling in a love scene and exact about her position, since she can marry only by using the authority that makes marriage impossible. ‘Violent passions’ is exactly what her brothers will accuse her of.",
+      "analysis": "To ‘woo’ is to try to win someone’s love. The Duchess is speaking to Antonio. She has to ask him to marry her, because he is only a servant and would not dare to ask her.",
       "themes": [
         "power",
         "marriage"
@@ -732,14 +730,12 @@
       "reference": "1.3",
       "stage": "wooing",
       "context": "Antonio kneels, trembling, and the Duchess raises him.",
-      "analysis": "The widow of convention is a stone figure kneeling on her husband’s tomb for ever, and the Duchess refuses the part in so many words. The line sets living flesh against carved stone, and Act IV reverses it with deliberate cruelty: she is shown wax figures of her family, Cariola tells her she looks like ‘some reverend monument’, and Bosola comes to make her tomb.",
+      "analysis": "Alabaster is a white stone used for statues on tombs. The Duchess is speaking to Antonio, who is kneeling in front of her.",
       "themes": [
         "marriage",
         "mortality"
       ],
-      "techniques": [
-        "dramatic-irony"
-      ],
+      "techniques": [],
       "characters": [
         "duchess",
         "antonio"
@@ -757,7 +753,7 @@
       "reference": "1.3",
       "stage": "wooing",
       "context": "The last lines of Act I, spoken alone after the couple have gone to bed.",
-      "analysis": "The only witness to the marriage is also its first critic. Cariola cannot tell whether the pride of a prince or the desire of a woman is driving her mistress, and she leaves the question with the audience. ‘Fearful’ means both frightening and full of fear, and the pity she offers in her next breath reads as a forecast.",
+      "analysis": "‘Fearful’ means frightening. Cariola has seen the Duchess marry Antonio in secret. These are the last lines of Act I.",
       "themes": [
         "marriage",
         "power"
@@ -780,7 +776,7 @@
       "reference": "2.1",
       "stage": "discovery",
       "context": "After mocking an old lady’s cosmetics in prose, Bosola announces ‘my meditation’ and turns to verse.",
-      "analysis": "The speech moves from prose to verse as it moves from satire to sermon, and its subject is the body under the silk. The sentiment is the old contempt of the world, but Bosola is about to spend the scene inspecting a pregnant woman for evidence, and the disgust he voices is also the professional stance of a man paid to treat bodies as information.",
+      "analysis": "‘Tissue’ here is fine cloth. Bosola is speaking to Castruccio and an old lady, whom he has been insulting because she wears make-up.",
       "themes": [
         "mortality"
       ],
@@ -804,7 +800,7 @@
       "reference": "2.1",
       "stage": "discovery",
       "context": "Bosola has listed the signs that the Duchess is pregnant: sickness, swelling, a loose gown.",
-      "analysis": "He tests a theory with bait. The first apricots of the year, which he later tells her were ripened in horse-dung, become a pregnancy test, and her greed for them is taken as proof. The scene is comic in performance and invasive in substance: a woman’s body is read without her consent, and the fruit brings on the labour it was meant to detect.",
+      "analysis": "‘Apricocks’ are apricots. Bosola thinks that the Duchess is pregnant, and that she will want to eat fruit. She eats them and goes into labour.",
       "themes": [
         "surveillance",
         "marriage"
@@ -829,7 +825,7 @@
       "reference": "2.3",
       "stage": "discovery",
       "context": "Bosola has read the child’s horoscope and means to send the news to Rome.",
-      "analysis": "The couplet closes the scene like a moral, and it is spoken by a spy pleased with his own cleverness. ‘Witty’ meant ingenious: the Duchess is quick enough to hide the birth and not careful enough to hide the paper. Bosola can imagine her marriage only as lust in disguise, which is her brothers’ reading before they have heard a word.",
+      "analysis": "‘Mask’ means wear a disguise, and ‘witty’ means clever. Bosola has found a paper with the date and time of the baby’s birth. He does not know who the father is.",
       "themes": [
         "surveillance",
         "reputation"
@@ -854,7 +850,7 @@
       "reference": "2.5",
       "stage": "discovery",
       "context": "In Rome, with Bosola’s letter in his hand, Ferdinand raves to the Cardinal.",
-      "analysis": "He asks to be distracted from a picture he cannot stop painting, and then paints it: a strong-thighed bargeman, a labourer from the wood-yard, a squire carrying coals. The hyena, believed to laugh and to feed on the dead, makes his sister a beast. The Cardinal’s dry ‘With whom?’ shows how little the other brother shares this particular obsession.",
+      "analysis": "Ferdinand is speaking to the Cardinal. Bosola has written to tell them that the Duchess has had a child. People believed that hyenas laughed.",
       "themes": [
         "reputation",
         "surveillance"
@@ -880,14 +876,12 @@
       "reference": "3.2",
       "stage": "banishment",
       "context": "Brushing her hair, the Duchess talks to Antonio, not knowing that he has slipped out and Ferdinand has come in.",
-      "analysis": "The boast is made to an empty room and answered by the wrong man, with a dagger and ‘Die, then, quickly!’ Before it she has joked about her brothers, her greying hair and more children; she ends on her rank, which is where Ferdinand strikes. That she can in fact do both like a prince is what Act IV sets out to prove.",
+      "analysis": "‘Prince’ was used of women as well as men. Ferdinand has come into the Duchess’s bedroom and has given her a dagger.",
       "themes": [
         "power",
         "mortality"
       ],
-      "techniques": [
-        "dramatic-irony"
-      ],
+      "techniques": [],
       "characters": [
         "duchess",
         "ferdinand"
@@ -905,7 +899,7 @@
       "reference": "3.2",
       "stage": "banishment",
       "context": "Ferdinand tells his sister what she has lost by marrying.",
-      "analysis": "Love can be found among shepherds and Death in battles, but Reputation, once parted from, is gone for good. The formal fable, in the middle of a violent scene, shows what Ferdinand believes he is defending, and it is a thing that exists only in other people’s opinion. The Duchess answers by asking why she alone, of all the princes of the world, should be ‘cas’d up, like a holy relic’.",
+      "analysis": "‘Quoth’ means said. Ferdinand is telling the Duchess a story in which Love, Death and Reputation travel together. He means that she has lost her good name for ever.",
       "themes": [
         "reputation"
       ],
@@ -929,14 +923,15 @@
       "reference": "3.2",
       "stage": "banishment",
       "context": "Alone, having just been told the secret, Bosola prepares to carry it to Ferdinand.",
-      "analysis": "The ‘politician’, the stage schemer, is an anvil padded so that no hammer-blow is heard: every sin is shaped on him in silence. Bosola is describing himself as he goes to betray a woman who has just trusted him, and the next lines call his trade a ‘base quality’. He sees his corruption exactly and continues with it.",
+      "analysis": "‘Politician’ here means a schemer. An anvil is the block on which a blacksmith hammers iron, and ‘quilted’ means padded. The Duchess has just told Bosola that Antonio is her husband.",
       "themes": [
         "service",
         "surveillance",
         "conscience"
       ],
       "techniques": [
-        "malcontent"
+        "malcontent",
+        "epigram"
       ],
       "characters": [
         "bosola"
@@ -954,7 +949,7 @@
       "reference": "3.5",
       "stage": "banishment",
       "context": "Banished from Ancona, with most of her household gone, the Duchess tells Antonio of a dream in which her diamonds turned to pearls.",
-      "analysis": "The comparison removes rank altogether. Birds choose their mates without asking anyone and sing about it in the open, the two freedoms her greatness has denied her. The image looks forward to her prison, where she will tell Cariola that the robin and the nightingale ‘Never live long in cages’.",
+      "analysis": "‘Benefit’ here means gifts. The Duchess is speaking to Antonio. They have been forced to leave Ancona with their children.",
       "themes": [
         "marriage",
         "power"
@@ -979,7 +974,7 @@
       "reference": "3.5",
       "stage": "banishment",
       "context": "Arrested by Bosola, who sneers at Antonio as ‘One of no birth’, the Duchess answers with a fable.",
-      "analysis": "A dog-fish has rebuked a salmon for mixing with its betters; the salmon replies that both have escaped the same net, and that value is only known in the fisher’s basket. It is her answer to rank: worth is known only at death, and men are often ‘valued high, when they’re most wretched’. She is describing her own case, and the next act bears her out.",
+      "analysis": "The Duchess is telling Bosola a story about a salmon and a dog-fish. He has said that Antonio comes from an unimportant family.",
       "themes": [
         "power",
         "reputation"
@@ -1006,7 +1001,7 @@
       "reference": "4.2",
       "stage": "imprisonment",
       "context": "Bosola comes to the Duchess’s prison disguised as an old man, and she asks him who she is.",
-      "analysis": "The soul is a caged lark and the sky a looking-glass that shows only how small the cage is. The image is traditional and the application is exact, since he is speaking to a woman imprisoned in her own palace. His purpose, he says later, is to bring her ‘By degrees to mortification’, and what he offers her is the argument that nothing she is losing was worth having; there is no comfort in it.",
+      "analysis": "‘Compass’ here means size. Bosola is speaking to the Duchess in prison, and is dressed as an old man. Caged larks were given a piece of turf to stand on.",
       "themes": [
         "mortality"
       ],
@@ -1031,7 +1026,7 @@
       "reference": "4.2",
       "stage": "imprisonment",
       "context": "Bosola has told her she must be ‘some great woman, sure’, since care has greyed her early and she sleeps worse than a mouse in a cat’s ear.",
-      "analysis": "Six words against everything Bosola has said about the body. ‘Still’ means both ‘even now’ and ‘always’, and it also suggests quiet, the composure she keeps against the noise of the madmen. She claims the title her brothers say she has forfeited, and Bosola answers that her rank is exactly what breaks her sleep. The scene lets both be true.",
+      "analysis": "‘Still’ can mean now as before, or always. The Duchess is answering Bosola in prison. She is about to be killed.",
       "themes": [
         "reputation",
         "power"
@@ -1054,7 +1049,7 @@
       "reference": "4.2",
       "stage": "imprisonment",
       "context": "Bosola asks whether the manner of her death, the cord, does not terrify her.",
-      "analysis": "She answers terror with geometry. Death is a building with countless exits, hinged both ways, and the method matters no more than which way a door swings. ‘Exits’ is a theatre word as well. The wit matters: a woman about to be strangled will not let her killers set the tone, and asks only to be out of their ‘whispering’.",
+      "analysis": "‘Several’ here means different. Bosola has shown the Duchess the cord with which she is going to be strangled.",
       "themes": [
         "mortality"
       ],
@@ -1076,7 +1071,7 @@
       "reference": "4.2",
       "stage": "imprisonment",
       "context": "Bosola shows Ferdinand the Duchess’s body and asks, ‘Do you not weep?’",
-      "analysis": "Nine words in three clauses, none of them about what he feels. ‘Dazzle’ can mean blurred by tears or by too much light, and either way he cannot look. Then, for the first time, he gives reasons: they were twins, and he had hoped to gain ‘An infinite mass of treasure by her death’. The line holds grief and guilt at the edge of speech.",
+      "analysis": "Ferdinand is looking at the body of his sister, who has been killed on his orders. A little later he says that they were twins.",
       "themes": [
         "conscience",
         "mortality"
@@ -1099,7 +1094,7 @@
       "reference": "4.2",
       "stage": "imprisonment",
       "context": "Ferdinand has refused Bosola his reward and ordered him out of his sight.",
-      "analysis": "The last line is the most exact self-judgement in the play. Bosola kept the act and the man who ordered it apart, loathing one and loving the other, and chose the look of loyalty over the fact of honesty. He says it to claim his pay; within a few lines, over the Duchess’s body, he discovers that the distinction does not survive what it has done.",
+      "analysis": "Bosola is speaking to Ferdinand, who will not pay him for killing the Duchess. Bosola then decides to help Antonio.",
       "themes": [
         "service",
         "conscience"
@@ -1124,13 +1119,13 @@
       "reference": "5.4",
       "stage": "reckoning",
       "context": "Bosola has stabbed a man in the dark, expecting an assassin, and learns that it is Antonio.",
-      "analysis": "The man who spent the play choosing his masters now blames the stars. ‘Banded’ is a tennis term, struck to and fro, and the image makes human life a game played by someone else. It is an evasion, and also, in an act made of accidents, a fair description of what keeps happening. The audience saw who was coming; Bosola did not.",
+      "analysis": "‘Banded’ means hit to and fro. Bosola has stabbed Antonio in the dark by mistake. He had meant to save him.",
       "themes": [
         "conscience",
         "mortality"
       ],
       "techniques": [
-        "dramatic-irony"
+        "epigram"
       ],
       "characters": [
         "bosola",
@@ -1149,12 +1144,14 @@
       "reference": "5.4",
       "stage": "reckoning",
       "context": "Dying, Antonio learns that his wife and two of his children have been murdered.",
-      "analysis": "His last philosophy is the play’s plainest statement of vanity. ‘Our quest of greatness’ takes in everyone, the brothers’ pride, Bosola’s hunt for preferment and his own rise by marriage, and the image of boys chasing bubbles makes the pursuit childish more than wicked. His final wish is that his son should ‘fly the courts’ of princes altogether.",
+      "analysis": "‘Wanton’ here means playful. Antonio is dying. Bosola has just told him that the Duchess and two of their children are dead.",
       "themes": [
         "power",
         "mortality"
       ],
-      "techniques": [],
+      "techniques": [
+        "epigram"
+      ],
       "characters": [
         "antonio"
       ],
@@ -1171,7 +1168,7 @@
       "reference": "5.5",
       "stage": "reckoning",
       "context": "The Cardinal is alone with a book, waiting for Bosola to help him move Julia’s body.",
-      "analysis": "The most composed character in the play is reading theology and cannot keep his mind on it. His puzzle, one fire that burns each sinner differently, is a question about proportion and judgement, and he puts the book down to admit that conscience is tedious. Then he describes a figure with a rake in his fish-ponds. The guilt he never showed has been at work all along.",
+      "analysis": "‘Material’ here means real and physical, and ‘tedious’ means tiresome. The Cardinal is reading a religious book. He has just killed Julia, his mistress.",
       "themes": [
         "conscience"
       ],
@@ -1194,7 +1191,7 @@
       "reference": "5.5",
       "stage": "reckoning",
       "context": "Mortally wounded, Ferdinand recovers his wits for a moment.",
-      "analysis": "His last words go back to the beginning. His sister is the cause, and the couplet generalises it: ambition, blood and lust, the Cardinal’s, the family’s and his own, destroy the great as diamonds are cut with their own powder. The Duchess compared a widow who remarries to a diamond in Act I; the image returns to judge the men who objected.",
+      "analysis": "Diamonds are cut and polished with diamond dust. Ferdinand has gone mad. He has been stabbed by Bosola, and dies after these lines.",
       "themes": [
         "reputation",
         "conscience"
@@ -1219,12 +1216,14 @@
       "reference": "5.5",
       "stage": "reckoning",
       "context": "Delio arrives with the Duchess’s son to find the Cardinal, Ferdinand and Bosola dead.",
-      "analysis": "The great leave no more trace than a body’s print in snow, and ‘form and matter’ melt together. The image answers every character who killed to protect a name or a line, and the final couplet names what does last: ‘Integrity of life is fame’s best friend’. Delio says it while presenting an heir, though the play has mentioned a son from the Duchess’s first marriage, which leaves the ending less settled than it sounds.",
+      "analysis": "‘Eminent’ means important, and ‘fame’ here means memory. Delio is Antonio’s friend. He is speaking of the Cardinal, Ferdinand and Bosola, who are all dead.",
       "themes": [
         "reputation",
         "power"
       ],
-      "techniques": [],
+      "techniques": [
+        "epigram"
+      ],
       "characters": [
         "delio"
       ],
@@ -1293,7 +1292,7 @@
     {
       "year": 1614,
       "label": "Performed by December, when William Ostler, the first Antonio, dies",
-      "detail": "William Ostler, named as Antonio in the 1623 cast list, died in December 1614, so the play had been performed by then.",
+      "detail": "Ostler is named as Antonio in the cast list of 1623, so the play had been performed before he died.",
       "kind": "work"
     },
     {

@@ -14,7 +14,7 @@
   "difficulty": 2,
   "lengthNote": "Three acts of continuous prose dialogue, reduced by Wilde from an earlier four-act version",
   "openingLine": "Did you hear what I was playing, Lane?",
-  "summary": "Two young men have each invented a person who does not exist in order to get out of obligations, and both find themselves engaged to women who will only marry a man called Ernest. Wilde builds a farce in which the plot is entirely conventional and the sentences are not: every line of feeling arrives inverted, and the discovery that resolves everything is produced out of a hand-bag left in a railway cloakroom.",
+  "summary": "Jack Worthing is a respectable magistrate in Hertfordshire, and calls himself Ernest when he goes to London. His friend Algernon has invented a sick friend called Bunbury, whom he visits whenever he wants to avoid a dinner. Gwendolen Fairfax agrees to marry Jack because she believes that his name is Ernest. Algernon goes down to Jack’s house, pretending to be the wicked brother Ernest of whom he has heard, and gets engaged to Jack’s ward Cecily for the same reason. Gwendolen’s mother, Lady Bracknell, will not have a son-in-law who was found as a baby in a hand-bag at Victoria Station. Cecily’s governess turns out to know how he came to be there.",
   "referenceStyle": "act and the point in the action, since the play is continuous prose dialogue and the text has no line numbers",
   "sourceText": {
     "label": "Standard Ebooks text of The Importance of Being Earnest",
@@ -26,75 +26,75 @@
       "id": "act-1",
       "label": "Act I",
       "title": "A cigarette case and an interview in Half-Moon Street",
-      "summary": "Algernon produces an inscribed cigarette case and forces Jack to confess that he is Jack in the country and Ernest in town. Gwendolen accepts a proposal on the strength of a name, and her mother interviews the candidate, finds his origins to be a railway cloakroom, and refuses.",
+      "summary": "Jack has left his cigarette case at Algernon’s flat, and Algernon will not give it back until he explains why it is inscribed to ‘Uncle Jack’. He admits that he is Jack in the country and Ernest in town. He proposes to Gwendolen, who tells him that she could only love a man called Ernest. Lady Bracknell comes in, asks him a list of questions, and refuses him when she hears about the hand-bag. Algernon writes down the address of the house in the country.",
       "scenes": [
         {
           "ref": "Act I, the cigarette case",
-          "summary": "Lane and the cucumber sandwiches; Algernon extracts the truth about Cecily and the double life."
+          "summary": "Lane has cut the cucumber sandwiches, and Algernon eats them. He makes Jack tell him about Cecily and about the brother called Ernest."
         },
         {
           "ref": "Act I, Bunbury explained",
-          "summary": "Jack’s imaginary brother is matched against Algernon’s imaginary invalid."
+          "summary": "Algernon explains that he has an imaginary friend too, an invalid called Bunbury, and advises Jack to keep his brother."
         },
         {
           "ref": "Act I, the proposal",
-          "summary": "Gwendolen announces that her ideal has always been to love a man called Ernest, and Jack proposes on his knees."
+          "summary": "Gwendolen tells Jack that she has always meant to love a man called Ernest. He proposes to her on his knees, and her mother walks in."
         },
         {
           "ref": "Act I, the interview",
-          "summary": "Lady Bracknell’s examination of income, politics, property and parentage ends at the hand-bag."
+          "summary": "Lady Bracknell takes out a notebook, and asks about his age, his income, his house, his politics and his parents."
         }
       ]
     },
     {
       "id": "act-2",
       "label": "Act II",
-      "title": "Algernon as Ernest in the garden at Woolton",
-      "summary": "Algernon arrives in the country as the wicked brother and is engaged to Cecily inside half an hour, having been engaged to her in her diary for months already. Jack comes home in mourning for a brother who is standing on the lawn, and the two women meet over tea and discover they are engaged to the same name.",
+      "title": "Algernon arrives as Ernest at the Manor House",
+      "summary": "Algernon comes to the Manor House and introduces himself to Cecily as her cousin Ernest. Jack arrives in deep mourning to say that Ernest has died in Paris, and is told that his brother is in the dining-room. Algernon proposes to Cecily, and learns that according to her diary they have been engaged for three months. Gwendolen comes to call. The two women find that each of them is engaged to Ernest Worthing, and quarrel over the tea. When the truth comes out they go into the house together, and leave the men with the muffins.",
       "scenes": [
         {
           "ref": "Act II, the German lesson",
-          "summary": "Miss Prism, Dr Chasuble and a chapter on the Fall of the Rupee that may be omitted."
+          "summary": "Cecily does not want to do her German. Miss Prism goes for a walk with Dr Chasuble, and tells her to leave out ‘the chapter on the Fall of the Rupee’."
         },
         {
           "ref": "Act II, Ernest arrives",
-          "summary": "Algernon presents himself as Jack’s brother and Cecily produces the record of their engagement."
+          "summary": "Algernon presents Jack’s card with the name of Ernest Worthing on it, and Cecily takes him in to eat something."
         },
         {
           "ref": "Act II, mourning",
-          "summary": "Jack returns in black to announce a death that contradicts the guest in the garden."
+          "summary": "Jack comes in wearing black, and says that his brother has died in Paris of a severe chill. Cecily tells him that his brother is in the house."
         },
         {
           "ref": "Act II, tea",
-          "summary": "Gwendolen and Cecily compare diaries, sugar and cake, and conclude they have both been deceived."
+          "summary": "Gwendolen and Cecily show each other their diaries. Cecily puts sugar in Gwendolen’s tea when she has refused it, and gives her cake when she has asked for bread and butter."
         },
         {
           "ref": "Act II, christenings",
-          "summary": "Both men book the same clergyman for the same afternoon and the same name."
+          "summary": "Both men have arranged with Dr Chasuble to be christened Ernest that afternoon. They argue about it, and about the muffins."
         }
       ]
     },
     {
       "id": "act-3",
       "label": "Act III",
-      "title": "A hand-bag, and a christening cancelled",
-      "summary": "Lady Bracknell arrives and approves of Cecily once she hears the size of her fortune, Jack withholds his consent as Cecily’s guardian until his own engagement is allowed, and then Miss Prism is recognised, the hand-bag is produced and Jack turns out to be Algernon’s elder brother. His father’s name is looked up in an Army List and is, inevitably, Ernest.",
+      "title": "A governess and a hand-bag",
+      "summary": "The women forgive the men when they hear about the christenings. Lady Bracknell comes to fetch her daughter, and takes a liking to Cecily when she hears how much money she has. Jack is Cecily’s guardian, and will not let her marry Algernon unless he can marry Gwendolen. Then Dr Chasuble mentions Miss Prism’s name, and Lady Bracknell asks her where the baby is. It was left in a hand-bag twenty-eight years ago. Jack is Algernon’s elder brother, and he finds in the Army Lists that their father was called Ernest.",
       "scenes": [
         {
           "ref": "Act III, the fortune",
-          "summary": "Lady Bracknell’s objections to Cecily evaporate on hearing the figure in the Funds."
+          "summary": "Lady Bracknell is about to leave when she hears that Cecily has a hundred and thirty thousand pounds, and she sits down again."
         },
         {
           "ref": "Act III, deadlock",
-          "summary": "Jack refuses consent for Cecily until his own engagement is allowed."
+          "summary": "Cecily does not come of age until she is thirty-five, and Jack refuses to give his consent before then."
         },
         {
           "ref": "Act III, Miss Prism",
-          "summary": "A governess, a perambulator, a three-volume novel and a hand-bag left at Victoria Station."
+          "summary": "Miss Prism confesses that she put the manuscript of her novel in the perambulator, and the baby in her hand-bag, and left the bag at Victoria Station."
         },
         {
           "ref": "Act III, the Army Lists",
-          "summary": "Jack’s real name is found in print, and the title of the play is spoken as its last line."
+          "summary": "Jack looks up his father’s Christian name in the Army Lists. The title of the play is the last thing that he says."
         }
       ]
     }
@@ -104,8 +104,8 @@
       "id": "jack",
       "name": "John Worthing, J.P.",
       "role": "A country landowner and magistrate, Cecily’s guardian",
-      "summary": "He maintains a wicked younger brother in town so that he can be respectable in Hertfordshire, and takes the high moral tone in the country because he has invented somewhere else to be immoral. He is the only character who wants a settled identity, and the plot hands him one he has been using by accident for years.",
-      "clue": "He was found in a hand-bag at a railway cloakroom, is a magistrate in one county and a scoundrel in another, and turns out to have been telling the truth all along.",
+      "summary": "Jack has two lives. In Hertfordshire he is a magistrate and Cecily’s guardian, and thinks it his duty to be serious. In London he is Ernest, and can do as he likes. He wants to marry Gwendolen and settle down, and intends to kill his brother off. He does not know who his parents were. He is easily annoyed, especially by Algernon, and is the only person in the play who worries much about anything.",
+      "clue": "He was found as a baby in a hand-bag at a railway station. He discovers at the end that he had been telling the truth about his name.",
       "firstAppearance": "Act I",
       "relationships": [
         {
@@ -158,8 +158,8 @@
       "id": "algernon",
       "name": "Algernon Moncrieff",
       "role": "Lady Bracknell’s nephew, of Half-Moon Street",
-      "summary": "He eats continuously, owes money everywhere, and has invented a permanently ill friend whose relapses can be timed to avoid any dinner he does not want. He is the play’s theorist, supplying most of its paradoxes, and the only person in it who is entirely unembarrassed by his own behaviour.",
-      "clue": "He keeps an invalid friend whose health fails exactly when a family dinner is proposed, and eats every muffin in the dish while a crisis is going on.",
+      "summary": "Algernon eats all through the play, owes money, and never apologises for anything. He has invented Bunbury so that he can go into the country whenever his aunt asks him to dinner. He makes more of the jokes about marriage and society than anyone else, and seems to believe some of them. He falls in love with Cecily within a few minutes of meeting her, and gives up being Bunbury’s friend in order to marry her.",
+      "clue": "He eats the cucumber sandwiches that were ordered for his aunt, and will not let Jack have the muffins.",
       "firstAppearance": "Act I",
       "relationships": [
         {
@@ -195,8 +195,8 @@
       "id": "gwendolen",
       "name": "Hon. Gwendolen Fairfax",
       "role": "Lady Bracknell’s daughter",
-      "summary": "She speaks in her mother’s cadences about entirely different things, and she has settled the question of whom she will marry before meeting anyone: it must be a man called Ernest. Her certainty is unshakeable and her reasoning is decorative, which makes her a comic character and also, in the tea scene, a formidable one.",
-      "clue": "She will only marry a man with one particular name, and travels with a diary so that she always has something sensational to read.",
+      "summary": "Gwendolen has made up her mind to marry a man called Ernest, and tells Jack that she loves him before he has managed to propose. She talks as firmly as her mother, about different things. She disobeys Lady Bracknell without any fuss, and follows Jack to the country by train. She is frighteningly polite to Cecily until she learns that they are engaged to the same man.",
+      "clue": "She takes her diary with her everywhere, so that she will have ‘something sensational to read in the train’.",
       "firstAppearance": "Act I",
       "relationships": [
         {
@@ -219,7 +219,7 @@
         },
         {
           "to": "cecily",
-          "label": "rival, then sister-in-arms",
+          "label": "rival, and then ally, of",
           "kind": "rival",
           "stages": [
             "act-2",
@@ -232,8 +232,8 @@
       "id": "cecily",
       "name": "Cecily Cardew",
       "role": "Jack’s ward, at the Manor House",
-      "summary": "She has been conducting an engagement to a man she has never met for three months in a diary, including the letters he wrote her and the week they were broken off. Wilde gives the country ingenue the most thoroughly fictional inner life in the play, and it is entirely in writing.",
-      "clue": "She waters roses to avoid German grammar and has already recorded, in her diary, the proposal she is about to receive.",
+      "summary": "Cecily is eighteen, and has been brought up in the country by a governess. She has heard about Jack’s wicked brother and has fallen in love with him. For three months she has kept a record in her diary of their engagement, including the letters that she wrote to herself on his behalf and an occasion on which she broke it off. When Algernon proposes she tells him that it is already settled. She is quite able to stand up to Gwendolen.",
+      "clue": "She writes down Algernon’s compliments as he pays them, and tells him not to cough while he is dictating.",
       "firstAppearance": "Act II",
       "relationships": [
         {
@@ -264,7 +264,7 @@
         },
         {
           "to": "gwendolen",
-          "label": "rival, then sister-in-arms",
+          "label": "rival, and then ally, of",
           "kind": "rival",
           "stages": [
             "act-2",
@@ -277,8 +277,8 @@
       "id": "lady-bracknell",
       "name": "Lady Bracknell",
       "role": "Gwendolen’s mother, Algernon’s aunt",
-      "summary": "She conducts marriage as a matter of lists, incomes and addresses, and delivers her most outrageous positions in the tone of settled common sense. She was herself without fortune when she married, which she mentions once, and that single admission is the crack in an otherwise seamless piece of masonry.",
-      "clue": "She keeps a list of eligible young men, disapproves of education on the grounds that ignorance is a delicate fruit, and changes her mind about a girl the moment she hears the figure.",
+      "summary": "Lady Bracknell means her daughter to marry well, and has a list of suitable men. She decides these matters by asking questions about money and family, and says out loud what other people would only think. She had no fortune herself when she married, and tells us so when it helps her argument. She does not think much of education or of ill health. She is on her feet and leaving when she hears how much money Cecily has, and she sits down again.",
+      "clue": "She has a notebook and pencil with her when she interviews Jack.",
       "firstAppearance": "Act I",
       "relationships": [
         {
@@ -322,8 +322,8 @@
       "id": "miss-prism",
       "name": "Miss Prism",
       "role": "Cecily’s governess",
-      "summary": "She wrote a three-volume novel of more than usually revolting sentimentality, mislaid it in a perambulator and deposited the baby in a hand-bag at Victoria Station. The play’s entire machinery of discovery rests on a woman who has spent two acts recommending moral fiction and disapproving of everybody.",
-      "clue": "She once put a manuscript where a baby should have been, and has been giving German lessons ever since.",
+      "summary": "Miss Prism is a strict governess, who disapproves of Jack’s brother and thinks that he deserves his death. She admires Dr Chasuble, and drops hints which he does not quite pick up. When she was young she wrote a very long novel. Twenty-eight years before the play begins she went out with a baby in a perambulator and never came back. She is delighted to have her hand-bag returned to her.",
+      "clue": "She put her manuscript in the perambulator and the baby in her hand-bag.",
       "firstAppearance": "Act II",
       "relationships": [
         {
@@ -345,7 +345,7 @@
         },
         {
           "to": "jack",
-          "label": "mislaid",
+          "label": "mislaid, as a baby,",
           "kind": "service",
           "stages": [
             "act-3"
@@ -357,13 +357,13 @@
       "id": "chasuble",
       "name": "Rev. Canon Chasuble, D.D.",
       "role": "Rector of the parish",
-      "summary": "He has a sermon adaptable to almost any occasion, joyful or distressing, and is prepared to christen two grown men in one afternoon. His courtship of Miss Prism proceeds entirely in metaphors about bees and education, and neither party ever says anything directly until the last minute of the play.",
-      "clue": "He has one sermon he has preached at harvest celebrations, christenings, confirmations and days of humiliation, and is prepared to baptise two grown men in one afternoon.",
+      "summary": "Dr Chasuble is a learned clergyman, who says that the Church has always been against marriage for priests. He has a sermon that he can change to suit any occasion, sad or happy. He agrees to christen two grown men on the same afternoon. He enjoys Miss Prism’s company, and pays her compliments and then explains that they were metaphors. They fall into each other’s arms on the last page.",
+      "clue": "His sermon on the manna in the wilderness has been used for harvests, christenings, confirmations and days of humiliation.",
       "firstAppearance": "Act II",
       "relationships": [
         {
           "to": "miss-prism",
-          "label": "courting",
+          "label": "admires",
           "kind": "love",
           "stages": [
             "act-2",
@@ -372,7 +372,7 @@
         },
         {
           "to": "jack",
-          "label": "would christen",
+          "label": "agrees to christen",
           "kind": "service",
           "stages": [
             "act-2"
@@ -384,8 +384,8 @@
       "id": "lane",
       "name": "Lane",
       "role": "Algernon’s manservant",
-      "summary": "He drinks the champagne, keeps the accounts of the cucumber sandwiches and declines to have opinions in a way that is itself an opinion. His handful of lines are placed where they will deflate his employer’s, and they do it without ever ceasing to be perfectly correct.",
-      "clue": "He did not think it polite to listen to the piano, and explains that in married households the champagne is rarely of a first-rate brand.",
+      "summary": "Lane is Algernon’s manservant, and appears only in the first act. He is perfectly polite, and most of his answers leave his master with nothing to say. He explains why the servants drink the champagne, and mentions that he was once married by mistake. When Algernon has eaten all the cucumber sandwiches, he says gravely that there were ‘no cucumbers in the market’ that morning.",
+      "clue": "He says that he did not think it polite to listen to Algernon’s playing.",
       "firstAppearance": "Act I",
       "relationships": [
         {
@@ -403,76 +403,76 @@
     {
       "id": "earnestness",
       "name": "Earnestness and triviality",
-      "summary": "The play takes the highest Victorian virtue and reduces it to a name that can be acquired at a christening booked for half-past five. Nobody in it is sincere and nobody suffers for that; the characters who talk most about duty, morality and improving literature are the ones caught out, and the ones who admit to inventing their lives get what they want.",
-      "development": "Jack adopts a high moral tone in Act I because he has somewhere else to misbehave; by the last line the word ‘earnest’ has been converted into a proper noun and a joke."
+      "summary": "Victorian writers of improving books used the word ‘earnest’ as high praise. In this play it is a Christian name, and two young women have decided that they cannot marry without it. Wilde called the play ‘a trivial comedy for serious people’. The characters are serious about muffins and careless about births, deaths and engagements, and the one who talks most about duty, Miss Prism, has mislaid a baby.",
+      "development": "Jack explains in Act I that a guardian has to be serious. Both men try to become Ernest by being christened in Act II. In Act III Jack finds that he has had the name since he was a baby."
     },
     {
       "id": "names",
       "name": "Names and identity",
-      "summary": "Two women insist on marrying a name, and two men arrange to be rechristened to supply it. Jack’s search for his parents is, in the end, a search for an entry in a printed list, and the play’s happy ending is a fact looked up in the Army Lists.",
-      "development": "A name invented in Act I, promised to two women in Act II, and finally discovered to have been legally correct from the start in Act III."
+      "summary": "Gwendolen thinks that the name of Ernest ‘inspires absolute confidence’, and Cecily says almost the same thing in almost the same words. Jack and Algernon are both ready to change their names to please them. Jack does not know who he is. He has been called Worthing because the gentleman who found him had a ticket to that place in his pocket. The question is settled in the end by looking him up in a book.",
+      "development": "Jack uses a false name in Act I. In Act II two men are using it at once. It turns out in Act III to have been the name that he was given at his christening."
     },
     {
       "id": "marriage-market",
       "name": "Marriage and money",
-      "summary": "Lady Bracknell conducts courtship as due diligence: income, investments, town address, politics, parentage. Wilde’s joke is that she says out loud how it works, and her objections to Cecily disappear the instant a number is mentioned.",
-      "development": "A list of eligible young men in Act I, a valuation of a Hertfordshire estate, and an about-turn in Act III on the strength of a figure in the Funds."
+      "summary": "Lady Bracknell asks a man who wants to marry her daughter about his income before she asks about his family. She approves of money that is invested in the Funds, and does not care for land. She is about to go for her train when she hears what Cecily has, and at once finds her attractive. Algernon says that romance ends when the proposal is accepted. All three couples are happy at the end, and nobody has to do without money.",
+      "development": "Jack is questioned in Act I, and has plenty of money and no parents. In Act III it is Cecily who is looked over, and he makes a bargain with Lady Bracknell for his consent."
     },
     {
       "id": "town-and-country",
       "name": "The double life",
-      "summary": "Bunburying is the play’s word for the arrangement that lets a respectable life continue: a place where one is not, and a person one is not, held in reserve. The comedy’s geography is moral, and the two halves have to be kept from meeting, which is what Act II arranges.",
-      "development": "Two invented people in Act I, both physically present in Act II, and both killed off by the last act."
+      "summary": "Algernon calls it ‘Bunburying’: having somebody to visit who does not exist, so that one can always get away. Both men are comfortable as long as their two lives are kept apart. Algernon ruins the arrangement by going to Jack’s house, and from then on the same lies have to be told to people who are in the same garden.",
+      "development": "We hear about the brother and the invalid in Act I. The brother comes to the house in Act II. Both have to be got rid of in Act III, where Bunbury is said to have ‘exploded’."
     },
     {
       "id": "writing",
       "name": "Diaries, letters and the written record",
-      "summary": "Nearly every fact in the play is documented before it happens. Cecily’s engagement exists in her diary, Gwendolen carries hers for the sensational reading, Miss Prism’s novel is lost in a perambulator and Jack’s name is confirmed by the Army Lists. Writing here creates events before it records them.",
-      "development": "An inscription inside a cigarette case in Act I, two diaries in conflict in Act II, and a shelf of Army Lists settling the plot in Act III."
+      "summary": "Cecily has written the whole of her love affair before she has met the man, and Gwendolen carries her diary about as evidence. Miss Prism once wrote a novel and lost it. Jack’s secret is found out from the writing inside a cigarette case, and his name from the Army Lists. People in the play generally believe what is written down.",
+      "development": "The cigarette case is read in Act I and the diaries in Act II. In Act III Miss Prism recognises her initials on the bag, and Jack takes down the Army Lists from the bookcase."
     },
     {
       "id": "servants-and-food",
       "name": "Servants, food and appetite",
-      "summary": "Cucumber sandwiches, bread and butter, muffins, tea and sugar are the currency of every quarrel, and the servants keep the accounts. Emotional crises in this play are conducted over plates, and Wilde uses eating as the only honest appetite anybody displays.",
-      "development": "Sandwiches ordered for an aunt and eaten before she arrives in Act I, sugar and cake used as weapons in Act II, and muffins consumed during the collapse of both engagements."
+      "summary": "There is something to eat in most of the important scenes. Algernon eats the sandwiches that were cut for his aunt. Cecily uses sugar and cake to insult her guest without being openly rude in front of the servants. The two men have just lost the women they love, and they quarrel over the muffins. Algernon says that he always eats when he is unhappy, and that he is particularly fond of muffins.",
+      "development": "The sandwiches come first, and are gone before Lady Bracknell can have one. The tea-table quarrel and the muffins are in Act II."
     }
   ],
   "techniques": [
     {
       "id": "epigram",
       "name": "Epigram",
-      "definition": "A short, polished statement that sounds like settled wisdom.",
-      "inThisBook": "Wilde gives the epigrams to the characters least entitled to them, so that a manservant, an idler and a snob all speak with the authority of a proverb."
+      "definition": "A short, polished statement that sounds like wisdom.",
+      "inThisBook": "Algernon, Lady Bracknell, Gwendolen and Lane all talk in epigrams. They say outrageous things in the tone of people who are repeating what everybody knows."
     },
     {
       "id": "inversion",
       "name": "Inversion",
-      "definition": "Reversing a received sentiment so that the expected term ends up in the wrong place.",
-      "inThisBook": "Divorces made in heaven, three being company in marriage, style mattering more than sincerity: the form is always a maxim and the content is always its opposite."
+      "definition": "Turning a familiar saying round, so that it says the opposite.",
+      "inThisBook": "Marriages are made in heaven, according to the proverb, and Algernon says that divorces are. He says that three is company in a marriage, and Gwendolen that style matters more than sincerity. In each case one word has been changed in a sentence which we half remember."
     },
     {
       "id": "bathos",
       "name": "Bathos",
-      "definition": "A sentence that descends abruptly from the elevated to the trivial.",
-      "inThisBook": "Lady Bracknell moves from the excesses of the French Revolution to a cloakroom at a railway station, and the drop is the joke."
+      "definition": "A sudden drop from the elevated to the trivial.",
+      "inThisBook": "Lady Bracknell compares being brought up in a hand-bag to ‘the worst excesses of the French Revolution’. A few lines later she is talking about a railway cloakroom."
     },
     {
       "id": "farce-structure",
       "name": "Farce structure",
-      "definition": "Symmetrical plotting in which two of everything collide.",
-      "inThisBook": "Two invented people, two men called Ernest, two engagements, two christenings booked with one clergyman for the same afternoon, and one hand-bag to sort it all out."
+      "definition": "A comic plot in which people, names and situations come in pairs and get in each other’s way.",
+      "inThisBook": "Everything happens twice. There are two invented people, two men called Ernest, two proposals, two diaries and two christenings booked for the same afternoon."
     },
     {
       "id": "stage-property",
       "name": "The stage property",
-      "definition": "An object that does the work of the plot; it is not there for decoration.",
-      "inThisBook": "The inscribed cigarette case exposes Jack, the diaries authorise both engagements, and the hand-bag delivers the recognition scene."
+      "definition": "An object used on stage on which the plot depends.",
+      "inThisBook": "Algernon finds out about Cecily from the cigarette case. The hand-bag is brought down from Jack’s room in the last act, with Miss Prism’s initials on the lock, and solves the mystery of his birth."
     },
     {
       "id": "deflating-servant",
       "name": "The comic servant",
-      "definition": "A subordinate whose brief, correct replies undercut the speaker above them.",
-      "inThisBook": "Lane’s refusal to have listened to the piano, and his account of married households and champagne, set the play’s tone before Jack has entered."
+      "definition": "A servant whose short, correct replies make his employer look foolish.",
+      "inThisBook": "Lane says that he did not listen to the piano, and that the champagne in married households is rarely good. Algernon has asked for both answers, and does not get the better of him."
     }
   ],
   "quotations": [
@@ -482,8 +482,8 @@
       "speaker": "Lane",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "Answering Algernon’s question about the piano, in the play’s fourth line.",
-      "analysis": "The servant declines to have heard something everyone in the theatre has just heard, and his grounds are manners. Within four lines Wilde has established the rule the whole play runs on: politeness is a way of not knowing things.",
+      "context": "Answering Algernon’s question about the piano, in the second speech of the play.",
+      "analysis": "Algernon has been playing the piano, and has asked his servant Lane whether he heard it. Lane is avoiding saying that it was bad.",
       "themes": [
         "earnestness",
         "servants-and-food"
@@ -507,8 +507,8 @@
       "speaker": "Algernon",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "Pressing Jack to admit that Cecily exists.",
-      "analysis": "The line is an epigram in defence of an interrogation, which is a peculiar use for it. Wilde puts the play’s most quotable statement about truth in the mouth of the man currently telling the fewest lies, and follows it immediately with a joke about modern literature.",
+      "context": "Jack has just explained why he is ‘Ernest in town and Jack in the country’.",
+      "analysis": "Jack has just said that he has told ‘the whole truth pure and simple’. He uses the name Ernest when he is in London.",
       "themes": [
         "earnestness"
       ],
@@ -532,8 +532,8 @@
       "speaker": "Algernon",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "On marriage, moments before defending the cucumber sandwiches.",
-      "analysis": "One word is swapped in a proverb and the sentiment is reversed without a syllable of argument. The line is also interrupted mid-breath by Algernon stopping Jack taking a sandwich, so that the epigram and the appetite share a sentence.",
+      "context": "Algernon and Jack are discussing proposals, over the tea that has been laid for Lady Bracknell.",
+      "analysis": "The usual saying is ‘Marriages are made in Heaven’. It was difficult and expensive to get a divorce in 1895, and divorced women were often shut out of society.",
       "themes": [
         "marriage-market",
         "servants-and-food"
@@ -558,7 +558,7 @@
       "reference": "Act I",
       "stage": "act-1",
       "context": "Naming Jack’s deception and matching it with his own.",
-      "analysis": "The two fictions are laid out in parallel clauses, and the symmetry is the play’s architecture in advance: town and country, brother and invalid, each man needing somewhere he is not. Both inventions are described as useful, the only virtue either man claims for them.",
+      "analysis": "Algernon is speaking to Jack. Both men have made up a person as an excuse to get away. Jack’s is a brother called Ernest, and Algernon’s is a sick friend called Bunbury.",
       "themes": [
         "town-and-country",
         "names"
@@ -582,8 +582,8 @@
       "speaker": "Algernon",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "Warning Jack that a married man will need Bunbury.",
-      "analysis": "Two is company, three is none goes in and comes out reversed, so that adultery is described in the vocabulary of good manners. It is also a plot prediction: by Act II there are indeed three people in each engagement, and one of them does not exist.",
+      "context": "Jack has said that he will not need Bunbury when he is married to Gwendolen.",
+      "analysis": "The usual saying is ‘Two’s company, three’s none’. Algernon means that married people need an excuse to get away from each other.",
       "themes": [
         "marriage-market",
         "town-and-country"
@@ -608,8 +608,8 @@
       "speaker": "Algernon",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "Interrupting a discussion of the evening’s arrangements.",
-      "analysis": "Seriousness, the quality the whole play is named for, is transferred to dinner, and shallowness becomes a charge against people who are not hungry. The joke works because Algernon means it entirely: his appetite is the one sincere thing in the comedy.",
+      "context": "The door-bell is ringing. Algernon will keep Lady Bracknell out of the way if Jack will give him dinner at Willis’s.",
+      "analysis": "Algernon is speaking to Jack, who is going to buy him dinner. ‘Shallow’ means not serious.",
       "themes": [
         "earnestness",
         "servants-and-food"
@@ -634,7 +634,7 @@
       "reference": "Act I",
       "stage": "act-1",
       "context": "Explaining to Jack, before he has proposed, why she has decided to love him.",
-      "analysis": "What she idealises is a set of syllables, and she supports it with the monthly magazines and the provincial pulpits, as though it were a matter of public opinion. Everything Jack has invented to make himself free has turned out to be the one condition he cannot meet.",
+      "analysis": "Gwendolen is speaking to Jack, who has told her that his name is Ernest. She wants to marry a man called Ernest, and has read that people should have ideals.",
       "themes": [
         "names",
         "earnestness"
@@ -660,7 +660,7 @@
       "reference": "Act I",
       "stage": "act-1",
       "context": "During the interview, on learning that Jack has lost both his parents.",
-      "analysis": "Bereavement is reclassified as a lapse of organisation, and the balance of the sentence, misfortune against carelessness, does the reclassifying without an argument. It is the clearest example in the play of Wilde giving a monstrous position the rhythm of common sense.",
+      "analysis": "Lady Bracknell is interviewing Jack, who wants to marry her daughter Gwendolen. ‘To lose’ can mean that someone has died, or that something has been mislaid.",
       "themes": [
         "marriage-market",
         "earnestness"
@@ -686,7 +686,7 @@
       "reference": "Act I",
       "stage": "act-1",
       "context": "On being told where Jack was found as a baby.",
-      "analysis": "Two words, and they are the most famous in the English comic theatre because the actor has to decide the entire character on them. The line is a question that is not asking for information; it is a whole social order failing to accommodate a piece of luggage.",
+      "analysis": "Jack has told Lady Bracknell that he was found in a handbag at Victoria Station when he was a baby. Edith Evans said this line very slowly and loudly in the 1952 film, and people still imitate her.",
       "themes": [
         "marriage-market",
         "names"
@@ -710,8 +710,8 @@
       "speaker": "Lady Bracknell",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "On being told that Jack knows nothing.",
-      "analysis": "Ignorance is given the vocabulary of horticulture and the protection usually reserved for virtue. The sentence that follows extends the compliment to English education on the grounds that it produces no effect whatsoever, which is Wilde attacking his own class from inside its drawing room.",
+      "context": "Jack has admitted, after some hesitation, that he knows nothing.",
+      "analysis": "Lady Bracknell has asked Jack whether he knows everything or nothing. ‘Exotic’ means from a foreign country, and the ‘bloom’ is the powder on the skin of a ripe fruit.",
       "themes": [
         "earnestness",
         "marriage-market"
@@ -735,8 +735,8 @@
       "speaker": "Lady Bracknell",
       "reference": "Act I",
       "stage": "act-1",
-      "context": "Assessing Jack’s Hertfordshire estate during the interview.",
-      "analysis": "This is the play’s one piece of real economics, spoken by its least reflective character: agricultural land in the 1890s really had stopped paying, and estates really were maintained for the position they conferred. The joke is that she states the whole agricultural depression as a social inconvenience.",
+      "context": "Jack has told her that his income comes chiefly from investments.",
+      "analysis": "‘Duties’ means both things that one ought to do and taxes. When a landowner died, his heirs had to pay tax on the estate. The tax was increased in 1894.",
       "themes": [
         "marriage-market"
       ],
@@ -760,7 +760,7 @@
       "reference": "Act II",
       "stage": "act-2",
       "context": "Leaving Cecily to her lessons while she walks with Dr Chasuble.",
-      "analysis": "The collapse of the rupee had ruined real fortunes and salaries across the Empire, which is why it is too sensational for a schoolroom. Wilde’s governess protects her pupil from the one subject in the curriculum that describes the world she actually lives in.",
+      "analysis": "Miss Prism is Cecily’s governess. The rupee is the money of India, and its value had fallen a good deal. ‘Melodramatic’ means too exciting.",
       "themes": [
         "writing",
         "earnestness"
@@ -785,7 +785,7 @@
       "reference": "Act II",
       "stage": "act-2",
       "context": "Describing the three-volume novel she once wrote.",
-      "analysis": "A whole theory of the improving Victorian novel in thirteen words, delivered by the woman whose own carelessness with a perambulator will supply this play’s ending. The capital letter on Fiction shows that she is defining a genre.",
+      "analysis": "Miss Prism is talking about a novel that she wrote when she was young. She later turns out to have put the manuscript in a pram and the baby in her handbag.",
       "themes": [
         "writing",
         "earnestness"
@@ -808,8 +808,8 @@
       "speaker": "Cecily",
       "reference": "Act II",
       "stage": "act-2",
-      "context": "To Algernon, who is at that moment leading a double life in the other direction.",
-      "analysis": "Hypocrisy is redefined as the pretence of wickedness, which inverts the standard Victorian charge exactly. Cecily is right about the double life and wrong about which way round it runs, and the audience is the only party in the garden that knows both halves.",
+      "context": "Algernon has introduced himself as Jack’s brother, and has said that he is not wicked at all.",
+      "analysis": "Cecily is speaking to Algernon, who is pretending to be Jack’s wicked brother Ernest. A hypocrite is someone who pretends to be better than they are.",
       "themes": [
         "town-and-country",
         "earnestness"
@@ -834,8 +834,8 @@
       "speaker": "Cecily",
       "reference": "Act II",
       "stage": "act-2",
-      "context": "Accepting Algernon while explaining the condition she has always attached.",
-      "analysis": "The second woman arrives at the identical requirement independently, and Wilde makes no attempt to explain the coincidence because the play is not interested in psychology. A private preference is presented as something more like a law of nature.",
+      "context": "Cecily has told Algernon that she will not break off their engagement again, and mentions the question of his name.",
+      "analysis": "Cecily is speaking to Algernon, who has told her that his name is Ernest. Gwendolen said much the same to Jack in the first act.",
       "themes": [
         "names"
       ],
@@ -859,7 +859,7 @@
       "reference": "Act II",
       "stage": "act-2",
       "context": "Producing documentary evidence during the tea-table confrontation with Cecily.",
-      "analysis": "The diary is introduced as proof and described as entertainment in consecutive sentences, which tells the audience exactly how much the evidence is worth. Both women are now arguing from written records of events that never happened.",
+      "analysis": "Gwendolen has got out her diary to prove that she is engaged to Ernest. Cecily has also written in her diary that she is engaged to him.",
       "themes": [
         "writing"
       ],
@@ -884,7 +884,7 @@
       "reference": "Act II",
       "stage": "act-2",
       "context": "At the height of the tea-table quarrel with Gwendolen.",
-      "analysis": "The country girl claims plain speaking as a virtue, in a sentence that is itself a cliche about not using cliches. Within two lines Gwendolen’s reply, that she is glad to say she has never seen a spade, has made the claim a statement about class.",
+      "analysis": "To ‘call a spade a spade’ is to speak plainly. Cecily and Gwendolen think that they are engaged to the same man.",
       "themes": [
         "earnestness",
         "marriage-market"
@@ -909,7 +909,7 @@
       "reference": "Act II",
       "stage": "act-2",
       "context": "Answering Cecily, marked in the text as spoken satirically.",
-      "analysis": "She takes a dead metaphor literally and makes it evidence of rank, the fastest piece of social violence in the play. The second sentence is delivered as a neutral observation, and the flatness cuts.",
+      "analysis": "Gwendolen is answering Cecily. She means that she is too upper-class to have seen a garden tool. ‘Spheres’ here means levels of society.",
       "themes": [
         "marriage-market"
       ],
@@ -933,8 +933,8 @@
       "speaker": "Gwendolen",
       "reference": "Act III",
       "stage": "act-3",
-      "context": "Agreeing with Cecily on how to receive the men’s explanations.",
-      "analysis": "This is the play’s own defence, stated by a character as a rule of etiquette. It also inverts the usual hierarchy under which sincerity excuses a clumsy apology, and it arrives just before both women accept explanations they know to be worthless.",
+      "context": "Algernon has said that he pretended to be Jack’s brother in order to meet Cecily.",
+      "analysis": "Gwendolen is speaking to Cecily. Algernon has just made an excuse for having lied. Neither of them believes it, but they like the way in which he said it.",
       "themes": [
         "earnestness"
       ],
@@ -958,8 +958,8 @@
       "speaker": "Lady Bracknell",
       "reference": "Act III",
       "stage": "act-3",
-      "context": "Rebuking her nephew during the negotiation over Cecily.",
-      "analysis": "The defence of Society is conducted entirely by sneering at outsiders, which concedes the criticism while appearing to refuse it. Wilde, who was about to be put outside it himself, gives the line to the character with the most to lose from anyone examining the claim.",
+      "context": "Algernon has said that he does not care about Cecily’s social possibilities.",
+      "analysis": "‘Society’ here means the upper classes. Lady Bracknell has just learned that Cecily is rich, and now wants Algernon to marry her.",
       "themes": [
         "marriage-market"
       ],
@@ -984,7 +984,7 @@
       "reference": "Act III",
       "stage": "act-3",
       "context": "The last line of the play, answering the charge that he has been trivial.",
-      "analysis": "The title arrives as a pun that has taken three acts to load: the quality and the name have become the same word, and the discovery that resolves everything is a matter of spelling. Wilde ends a comedy about sincerity by proving that the hero was accurate all along, and entirely by accident.",
+      "analysis": "Jack has found out that his real name is Ernest. ‘Earnest’, which sounds the same, means serious.",
       "themes": [
         "earnestness",
         "names"
@@ -1044,7 +1044,7 @@
     {
       "year": 1895,
       "label": "First performance, 14 February",
-      "detail": "At the St James’s Theatre, with George Alexander as Jack; the run ended within months when Wilde was tried and imprisoned.",
+      "detail": "At the St James’s Theatre, with George Alexander as Jack; it closed in May, after Wilde had been arrested.",
       "kind": "work"
     },
     {
@@ -1068,7 +1068,7 @@
     {
       "year": 1952,
       "label": "Anthony Asquith’s film released",
-      "detail": "With Edith Evans as Lady Bracknell, whose reading of the hand-bag line has shaped every performance since.",
+      "detail": "With Edith Evans as Lady Bracknell, whose way of saying the hand-bag line is still the best known.",
       "kind": "reception"
     }
   ],

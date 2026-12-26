@@ -565,7 +565,7 @@ function addPassageRelated(html, source) {
   const byRoom = others.filter(item => passageRooms.get(item.href).room === self.room && !byAuthor.includes(item));
   const picks = byAuthor.concat(byRoom).slice(0, 3);
   if (picks.length < 3) picks.push(...others.filter(item => !picks.includes(item)).slice(0, 3 - picks.length));
-  const heading = byAuthor.length >= 2 ? 'More from ' + escapeHtml(self.author.split(' ').slice(-1)[0]) + '.' : 'Also in ' + { playhouse: 'the playhouse', verse: 'the verse room', manuscripts: 'the manuscript room', openings: 'the openings', endings: 'the endings', prose: 'the prose room' }[self.room] + '.';
+  const heading = byAuthor.length >= 2 ? 'More from ' + escapeHtml(self.author.split(' ').slice(-1)[0]) + '.' : 'More ' + { playhouse: 'passages from plays', verse: 'poems', manuscripts: 'letters, journals and documents', openings: 'openings', endings: 'endings', prose: 'passages of prose' }[self.room];
   const cards = picks.map(item => {
     const info = passageRooms.get(item.href);
     return '<a href="' + item.href + '"><small>' + escapeHtml(info.label) + '</small><strong>' + item.title + '</strong><em>' + escapeHtml(info.bookTitle) + '</em></a>';
@@ -1439,6 +1439,8 @@ function curlApostrophes(html) {
 // prose it is set in italics. Quotations, headings, links, labels and anything
 // already styled keep the styling they were written with.
 const PROSE_TITLES = [
+  'A Journey in Search of Christmas', 'Dead Souls', 'Eikon Basilike', 'Revolt in the Desert',
+  'The Birds’ Christmas Carol', 'The Jew of Malta', 'The King’s Cabinet Opened', 'The Return of the Native',
   'A Christmas Carol', 'A Connecticut Yankee in King Arthur’s Court', 'A Doll’s House',
   'A Midsummer Night’s Dream', 'A Room of One’s Own', 'A Study in Scarlet', 'A Yorkshire Tragedy',
   'Adventures of Huckleberry Finn', 'Alice’s Adventures in Wonderland', 'All’s Well That Ends Well',
@@ -1519,7 +1521,8 @@ const PROSE_TITLES = [
   'A Yankee at the Court of King Arthur', 'The Drapier’s Letters', 'Essay on the Principle of Population',
   'A Discovery of the Barmudas', 'A Voyage Round the World', 'General History of the Turks',
   'The History of Timon of Athens, the Man-Hater', 'The Woman’s Prize, or The Tamer Tamed',
-  'Poems by Currer, Ellis and Acton Bell'
+  'Poems by Currer, Ellis and Acton Bell',
+  'Lamia, Isabella, The Eve of St. Agnes, and Other Poems', 'Troy Sentinel', 'Illustrated London News'
 ];
 // After a writer's possessive ("Collins’s The Moonstone", "Joyce’s Dubliners")
 // these can only be the work, though elsewhere they also name a place or thing.
@@ -1544,6 +1547,70 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
 // italics only where the sentence means the work. Each phrase is matched as
 // written, and the parts in braces are the titles.
 const TITLE_PHRASES = [
+  'letter to {The Times}',
+  'cut from {The Times}',
+  'pasted from {The Times}',
+  'out of {The Times}',
+  'leading article in {The Times}',
+  'the subtitle {A Nightmare}',
+  'described in {A Confession}',
+  'his poem {Hero and Leander}',
+  'the {Daily Chronicle} had called',
+  'Ealing film {Dead of Night}',
+  '{Cymbeline Refinished} replaces',
+  '{An Essay on the Dramatic Character of Sir John Falstaff} argued',
+  '{Oxford Lectures on Poetry} reprinted',
+  'same year as {Jekyll and Hyde}',
+  'Meres includes {King John}',
+  'He read {Moby Dick} as',
+  'Error, in {The Faerie Queene},',
+  'uses in {The Merchant of Venice}',
+  '{The Graphic} was a weekly',
+  'called the novel {A Solitary Soul}',
+  'praises the {Essay} in {The Spectator}',
+  'Brontë’s {Agnes Grey}',
+  'seventeen from {The Room in the Tower}',
+  'among the histories, between {King John} and',
+  '{Hamlet} survives in three early texts',
+  'as a series in {Punch}',
+  'called in {The Spectator}',
+  'praised it in {The Spectator}',
+  'Ainsworth called {Guy Fawkes}',
+  'Paget’s {The Bonfire}',
+  'complete {Pudd’nhead Wilson} novel',
+  '{Macbeth} survives only in the 1623 Folio',
+  'The larger Astor {Othello}',
+  'In the older play of {King Leir}',
+  'after praising his {Hamlet} in 1876',
+  'spoiled part of {Jane Eyre} by',
+  'half the length of {Hamlet}',
+  'longer than {Macbeth} and shorter than {Hamlet}',
+  'two lines from {Cymbeline}',
+  'after {Hamlet}, the longest play',
+  'from {Oroonoko} in 1688 to {Pamela} in 1740',
+  'the Brutus of {Julius Caesar}, which',
+  'readers may think of {Othello}',
+  'acted badly in {Romeo and Juliet}',
+  'the subject of {Richard II}. The Percys',
+  '{Othello} was written at about the same time',
+  'as he is in {Henry IV}.',
+  'in the play {Edward III}, which',
+  'had used them in {Doctor Faustus}',
+  'much the same in {King Lear}',
+  'this book and {The Moonstone}',
+  'sit close to {King Lear}',
+  'printed between {Romeo and Juliet} and {Julius Caesar}',
+  'the same words in {Othello}, where',
+  'by the Fool in {King Lear}',
+  'who read {Utopia} in manuscript',
+  'only of {King John} and one or two',
+  'a similar one in {Othello}',
+  'comes from {Pamela}, the novel',
+  'with {Macbeth}, which was written soon after',
+  'the opening of {Mrs Dalloway}, on a June',
+  '{Frankenstein} opens and closes on',
+  'The first half of {Oroonoko: or, The Royal Slave}',
+  '{Papal Tyranny in the Reign of King John}',
   // Douglass’s book by its short name; other characters’ “Narratives” are
   // sections of a novel (Dr. Lanyon’s, Hartright’s) and stay in roman.
   'Douglass’s {Narrative}', 'read the {Narrative} for his account',

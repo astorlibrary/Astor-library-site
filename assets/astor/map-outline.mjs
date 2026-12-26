@@ -107,7 +107,7 @@ async function start() {
   try {
     index = await loadIndex();
   } catch {
-    mapMount.append(el('p', { class: 'astor-empty', text: 'The map could not load. Each book page names its settings in the “At a glance” panel.' }));
+    mapMount.append(el('p', { class: 'astor-empty', text: 'The map could not load. Each book page names its settings in the ‘At a glance’ panel.' }));
     return;
   }
 
@@ -516,7 +516,7 @@ async function renderMap() {
       ? visible.length + ' place' + (visible.length === 1 ? '' : 's') + ' in view' +
         (spots.length < visible.length ? ', gathered into ' + spots.length + ' markers where they crowd; a number is how many share the spot' : '') +
         '. Choose a marker to read what happens there. Coastlines: Natural Earth.'
-      : 'Nothing in this view. Try “The whole world”.'
+      : 'Nothing in this view. Try ‘The whole world’.'
   }));
 
   // A place chosen from the list below lights its marker; say what is there.

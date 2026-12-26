@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "A prologue, nine short chapters and an epilogue, in under two hundred pages",
   "openingLine": "I had the story, bit by bit, from various people, and, as generally happens in such cases, each time it was a different story.",
-  "summary": "An engineer stranded by a strike in a New England village becomes curious about a lame, silent man at the post office, and assembles the reason from what the neighbours will tell him. What he arrives at is a winter twenty-four years earlier, a farm that cannot be sold, a wife with symptoms and a young cousin with nowhere else to go. The cruelty of the book is that the accident at the end kills nobody.",
+  "summary": "An engineer who has to spend a winter in the Massachusetts village of Starkfield becomes curious about Ethan Frome, a lame and silent man whom he sees every day at the post office. The neighbours tell him what they know, and a night at the Frome farm supplies the rest. The story goes back twenty-four years, to a poor farm that Ethan can neither make pay nor sell, his ailing wife, Zeena, and her young cousin, Mattie Silver, who helps in the house. Ethan and Mattie are in love. When Zeena sends Mattie away they try to kill themselves by steering a sled into an elm tree. All three are still living at the farm when the engineer visits it.",
   "referenceStyle": "chapter, with the unnumbered framing narrative given as Prologue and Epilogue",
   "sourceText": {
     "label": "Standard Ebooks text of Ethan Frome",
@@ -26,46 +26,46 @@
       "id": "prologue",
       "label": "Prologue",
       "title": "The narrator comes to Starkfield",
-      "summary": "Held in Starkfield by a carpenters’ strike, the narrator notices a ruined man at the post office and starts asking. Harmon Gow supplies the accident, Mrs Ned Hale supplies a reticence, and a snowstorm finally puts him inside the Frome kitchen. There the book goes back twenty-four years."
+      "summary": "A carpenters’ strike keeps the narrator in Starkfield for most of a winter. He notices a ruined man at the post office and asks about him. Harmon Gow tells him about an accident, Mrs Ned Hale will say hardly anything, and Frome himself is hired to drive the narrator to his train. On one of these journeys a snowstorm forces them to stop at the Frome farm, and the narrative goes back twenty-four years."
     },
     {
       "id": "chapters-1-3",
       "label": "Chapters I–III",
       "title": "Waiting outside the dance",
-      "summary": "Ethan stands in the cold watching Mattie Silver dance with Denis Eady, and walks her home by the coasting hill and past the Frome graves. Zeena is awake when they get in, and by the third chapter she has announced a trip to Bettsbridge to see a new doctor."
+      "summary": "Ethan stands outside the church in the cold, watching Mattie Silver dance with Denis Eady, and walks her home past the coasting hill and the Frome graves. Zeena is awake when they get in. In the third chapter she announces that she is going to Bettsbridge to see a new doctor."
     },
     {
       "id": "chapters-4-5",
       "label": "Chapters IV–V",
       "title": "An evening alone, and the cat breaks the dish",
-      "summary": "With Zeena away, Ethan and Mattie have supper in a kitchen that briefly feels like a different life. The cat knocks Zeena’s red glass pickle-dish off the table, and Ethan puts the pieces back on the shelf intending to buy glue in the morning."
+      "summary": "While Zeena is away, Ethan and Mattie have supper alone. The cat knocks Zeena’s red glass pickle-dish off the table and breaks it. Ethan puts the pieces back on the shelf in the china-closet, and means to buy glue in the morning."
     },
     {
       "id": "chapters-6-7",
       "label": "Chapters VI–VII",
       "title": "Zeena’s return, and the broken dish found",
-      "summary": "Zeena comes back with a diagnosis and a hired girl already engaged, which means Mattie must leave in the morning. Ethan has no money and no argument, and when the pieces of the dish are discovered the quarrel stops being about anybody’s health."
+      "summary": "Zeena comes home with a serious diagnosis and tells Ethan that she has engaged a hired girl. Mattie will have to leave the next day. Ethan says that he cannot afford the girl’s wages, and Zeena catches him in a lie about money. Later she finds the broken dish, and Mattie admits that she took it down."
     },
     {
       "id": "chapters-8-9",
       "label": "Chapters VIII–IX",
       "title": "Mattie leaves, and the sled ride",
-      "summary": "Ethan drafts a letter he cannot send, sets out to ask Andrew Hale for an advance and turns back on the road, and drives Mattie to the station by way of the sledding hill. She asks him not to leave her, and then asks him for something else."
+      "summary": "In the night Ethan begins a letter telling Zeena that he is leaving her, and stops when he sees that he has not the money for the journey. In the morning he sets out to ask Andrew Hale for an advance, and turns back. He drives Mattie towards the station by way of the coasting hill. They take one run down it, and she asks him to take her down again and steer into the elm."
     },
     {
       "id": "epilogue",
       "label": "Epilogue",
       "title": "The kitchen, twenty-four years on",
-      "summary": "The narrator is shown into the room the three of them share, and the two women in it are not arranged as anyone would have predicted. Mrs Hale afterwards says the thing nobody in Starkfield has said aloud for a quarter of a century."
+      "summary": "The narrator is shown into the kitchen where Zeena and Mattie are sitting. Mattie is paralysed and querulous, and Zeena is on her feet looking after her. The next evening Mrs Hale tells him what she has kept to herself for twenty-four years, and says that it is a pity Mattie did not die."
     }
   ],
   "characters": [
     {
       "id": "ethan-frome",
       "name": "Ethan Frome",
-      "role": "A farmer and sawmill owner, twenty-eight in the reconstructed winter",
-      "summary": "He studied engineering for a year at Worcester and came back to nurse first his father, then his mother, then the wife he married because the silence after his mother’s funeral was unbearable. Every exit is costed in the book and none of them clears: he cannot sell the farm, cannot raise fifty dollars, and cannot leave without abandoning a sick woman.",
-      "clue": "A lame man with a red gash across his forehead who drives into the village every day at noon for a newspaper he never opens.",
+      "role": "A farmer and sawmill owner, aged twenty-eight in the main story and fifty-two when the narrator meets him",
+      "summary": "Ethan studied engineering for a year at Worcester, and came home when his father died. He ran the farm and the mill, nursed his mother with Zeena’s help, and married Zeena after the funeral because he dreaded being left alone there. He would like to live in a town. The farm and the mill are mortgaged, he cannot raise even fifty dollars, and he will not leave Zeena without the means to live.",
+      "clue": "A lame man with a red gash across his forehead, who drives into the village at noon and puts his newspaper in his pocket without a glance.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -93,7 +93,7 @@
         },
         {
           "to": "narrator",
-          "label": "reconstructed by",
+          "label": "has his story pieced together by",
           "kind": "doubling",
           "stages": [
             "prologue",
@@ -106,8 +106,8 @@
       "id": "zeena",
       "name": "Zenobia (Zeena) Frome",
       "role": "Ethan’s wife, seven years older than him",
-      "summary": "She came to nurse his mother and stayed as his wife, and her illness, never diagnosed by the book, is the only authority a woman in her position has. Wharton gives her almost no interior life and a great deal of power, and the epilogue reverses the two so completely that the reader has to reconsider everything said about her.",
-      "clue": "She goes to a new doctor in a neighbouring town and comes home with a word that outranks trouble, and a hired girl already engaged.",
+      "summary": "Zeena came to nurse Ethan’s mother and stayed as his wife. Within a year of the marriage she had become an invalid, and she spends what money there is on doctors and patent medicines. Wharton shows her almost entirely from outside, through Ethan’s resentment, and Mrs Hale says that nobody knows Zeena’s thoughts. After the accident she gets up from her bed and looks after both Ethan and Mattie for more than twenty years.",
+      "clue": "She goes to see a new doctor in Bettsbridge, and comes home with ‘complications’ and a hired girl already engaged.",
       "firstAppearance": "Chapters I–III",
       "relationships": [
         {
@@ -130,8 +130,8 @@
       "id": "mattie-silver",
       "name": "Mattie Silver",
       "role": "Zeena’s young cousin, working in the house for her keep",
-      "summary": "Her father’s failure left her with fifty dollars and no training; shop work and stenography both broke her health, so she is at the Fromes because there is nowhere else. The novel is careful not to make her a great beauty or a great mind; she is simply the only warm thing in the house.",
-      "clue": "She hangs a ribbon at her neck, uses the good dish for one supper, and asks at the top of a hill to be steered at a tree.",
+      "summary": "Mattie is Zeena’s cousin. Her father died in disgrace over his accounts, and she tried bookkeeping and shop work until her health broke down. She lives with the Fromes and does the housework, without being very good at it, in return for her keep. She is quick to laugh and to admire things, and Ethan finds that he can talk to her. When she is dismissed she has nowhere to go.",
+      "clue": "She puts a crimson ribbon in her hair and takes down the best dish for one supper, and at the top of a hill she asks to be steered into a tree.",
       "firstAppearance": "Chapters I–III",
       "relationships": [
         {
@@ -157,8 +157,8 @@
       "id": "narrator",
       "name": "The engineer",
       "role": "An unnamed visitor sent to Corbury Junction on a job",
-      "summary": "He is never named and never explains his own life, and he states at the outset that the story came to him in pieces that did not agree. The central chapters are his own vision of the story, which means every judgement the reader makes about Zeena arrives through a stranger who spent one night in the house.",
-      "clue": "Anchored at Starkfield for the winter by a carpenters’ strike, he hires a lame farmer to drive him to the Flats once the grocer’s horses fall ill.",
+      "summary": "The narrator is an engineer working on a power-house at Corbury Junction. He gives no name and says little about himself. In the first sentence he tells the reader that he was given a different story each time he asked, and the central chapters are what he has put together from the villagers’ accounts and from one night in the house. Everything that is said about Zeena comes through him.",
+      "clue": "Held in Starkfield by a carpenters’ strike, he hires a lame farmer to drive him to the Flats when the livery horses fall ill.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -184,8 +184,8 @@
       "id": "harmon-gow",
       "name": "Harmon Gow",
       "role": "Former driver of the Bettsbridge stage",
-      "summary": "He knew the families along the route before the trolley and the railway came, and he gives the narrator the accident, the dates and the single sentence on which the whole reconstruction rests. His information stops exactly where the village’s sympathy stops.",
-      "clue": "He drove the Bettsbridge stage before the trolley came, and explains a ruined man in two sentences: too many winters, and most of the smart ones get away.",
+      "summary": "Gow used to drive the stage from Bettsbridge to Starkfield, and knew all the families on the route. He gives the narrator the date of the accident and tells him that Ethan stayed to look after his father, his mother and then his wife. One of his remarks, that Ethan has ‘been in Starkfield too many winters’, becomes the starting point for the narrator’s account.",
+      "clue": "He used to drive the Bettsbridge stage, and says of a ruined man that he has ‘been in Starkfield too many winters’ and that ‘most of the smart ones get away’.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -202,8 +202,8 @@
       "id": "mrs-ned-hale",
       "name": "Mrs Ned Hale",
       "role": "The narrator’s landlady, formerly Ruth Varnum",
-      "summary": "She was the first person into the house after the accident and has said almost nothing about it since. Her reticence is what gives the epilogue its force: when she finally speaks she delivers the harshest verdict in the book, and the book ends on it.",
-      "clue": "She still lives with her mother in her father’s house on the main street, and ends the book by saying there is not much difference between the Fromes at the farm and the Fromes in the graveyard.",
+      "summary": "Mrs Hale, who was Ruth Varnum, was Mattie’s friend at the time of the accident. Mattie was carried to her family’s house, and Ruth sat up with her all night. She avoids the narrator’s questions until she learns that he has been inside the farm. In the epilogue she tells him that Ethan might have lived if Mattie had died.",
+      "clue": "She lives with her mother in her father’s house on the main street, and ends the book by comparing the Fromes at the farm with the Fromes in the graveyard.",
       "firstAppearance": "Prologue",
       "relationships": [
         {
@@ -220,9 +220,9 @@
       "id": "andrew-hale",
       "name": "Andrew Hale",
       "role": "A builder, Ethan’s chief customer",
-      "summary": "He pays for lumber three months after delivery and is himself short of money because he is fitting out a house for his son’s marriage. His refusal of an advance is delivered kindly and is the exact point at which every remaining exit closes.",
-      "clue": "A ruddy builder with a big grey moustache and a small diamond stud, who never pays for lumber under three months.",
-      "firstAppearance": "Chapters VIII–IX",
+      "summary": "Hale is a builder who buys Ethan’s timber and pays for it after three months. In Chapter IV Ethan asks him for fifty dollars in advance, and he refuses good-humouredly, since he is short of money himself and is fitting out a house for his son Ned. Ethan thinks of asking again after Zeena’s return, and gives up the idea when he meets Mrs Hale on the road.",
+      "clue": "A ruddy builder with a big grey moustache and a small diamond stud, who never pays for timber under three months.",
+      "firstAppearance": "Chapters IV–V",
       "relationships": [
         {
           "to": "ethan-frome",
@@ -238,8 +238,8 @@
       "id": "denis-eady",
       "name": "Denis Eady",
       "role": "The grocer’s son, with his father’s horses to drive",
-      "summary": "He has money, a cutter and no obligations, which makes him the version of Ethan’s life that was available to somebody else. He offers Mattie a lift home from the dance and is refused, and afterwards he functions mainly as the future the Fromes cannot compete with.",
-      "clue": "The Irish grocer’s son, who leads a reel at the church dance and has his father’s cutter waiting outside to take the girl home.",
+      "summary": "Eady is the grocer’s son. He dances with Mattie at the church and offers to drive her home in his father’s cutter, and she refuses him. Zeena mentions him as a possible husband for her. By the time of the prologue he is the rich grocer who owns the nearest thing in Starkfield to a livery stable, and it is his horses that fall ill.",
+      "clue": "The Irish grocer’s son, who leads a reel at the church dance and has his father’s cutter waiting outside.",
       "firstAppearance": "Chapters I–III",
       "relationships": [
         {
@@ -257,76 +257,76 @@
     {
       "id": "class",
       "name": "Class and money",
-      "summary": "The book gives exact figures and lets them do the work of fate: fifty dollars asked for and refused, lumber paid for three months in arrears, a mortgage that cannot be cleared, a girl with no saleable skill. Wharton’s tragedy turns on a household that cannot raise the fare out.",
-      "development": "The poverty is scenery in the early chapters and machinery by Chapter VIII, where the plan to run away collapses on the price of the tickets."
+      "summary": "Wharton is exact about money. Mattie was left with fifty dollars from the sale of her piano; Ethan asks Hale for fifty dollars and is refused; the farm and mill are mortgaged to the limit of their value. When Ethan thinks of going West with Mattie, he reads the fares in an advertisement and sees that he cannot pay them.",
+      "development": "Zeena cannot have both a hired girl and Mattie in the house, because there is no money to keep them. In the epilogue Mrs Hale says that there is not a dime to spare at the farm."
     },
     {
       "id": "duty",
       "name": "Duty and the sick wife",
-      "summary": "Ethan is held by illness: first his father’s, then his mother’s, then Zeena’s, in an unbroken line of people who need nursing. The novel never says whether Zeena is ill or has discovered that illness is the only authority open to her.",
-      "development": "Marriage is presented as the consequence of a funeral, and the epilogue completes the pattern by putting the invalid on her feet to nurse the girl she sent away."
+      "summary": "Ethan has looked after his father, his mother and his wife in turn, and Harmon Gow says that it is always Ethan who has done the caring. Zeena’s illness gives her a claim on him, and she uses it. Wharton does not say how ill she is. Ethan suspects that she exaggerates, and he is not an impartial witness.",
+      "development": "He marries Zeena after nursing his mother with her. In the epilogue it is Zeena who does the nursing, and Mattie who has to be waited on."
     },
     {
       "id": "silence",
       "name": "Silence",
-      "summary": "Almost nothing in this book is spoken at the moment it matters. Ethan rehearses sentences he does not deliver and writes a letter he does not send, Zeena lets Mattie leave without a goodbye, and Mrs Ned Hale keeps her verdict for the last page. Wharton makes the unspoken sentence a physical event, with a place in the scene.",
-      "development": "The narrator names the silence in the prologue as something frozen; by Chapter IX the two people involved can reach each other only by what they do."
+      "summary": "Ethan is a man who finds it hard to speak. He writes a letter to Zeena and does not finish it, and he and Mattie do not tell each other what they feel until she is on her way to the station. Zeena stays upstairs and does not say goodbye to Mattie. After the accident the village keeps quiet about it, and Mrs Hale refuses to talk until the last pages.",
+      "development": "The narrator says that he could feel nothing unfriendly in Ethan’s silence. In the epilogue it is broken by Mattie’s complaining voice, and Mrs Hale says that in the graveyard at least the women have to hold their tongues."
     },
     {
       "id": "winter",
       "name": "Winter",
-      "summary": "Cold in this book is economics: it decides what work can be done, which roads are passable, how long it takes to reach the station and what a farm can earn. The village’s phrase for a man ruined by staying, too many winters, is a piece of local economics.",
-      "development": "The narrator sits out one winter and comes to understand the phrase; the epilogue shows what twenty-four more have done since the smash-up, confining all three survivors to a single heated kitchen."
+      "summary": "Winter lasts six months in Starkfield. It stops work, blocks the roads and keeps people indoors, and the narrator compares the village in spring to a starved garrison. It also provides the few pleasures in the story, since the young people go coasting by moonlight. ‘Too many winters’ is Harmon Gow’s explanation of what has happened to Ethan.",
+      "development": "The narrator begins to understand the phrase after one winter of his own. In the epilogue Mrs Hale says that in summer Mattie can be moved into the parlour or the yard, but that in winter all three have to live in one kitchen."
     },
     {
       "id": "love",
       "name": "Love and harm",
-      "summary": "The feeling between Ethan and Mattie is made of very small things (a ribbon, a chair moved, a shared supper), and the novel is precise about how little it would have taken to satisfy it and how completely that little is unavailable. What it produces is an attempt at a double suicide that leaves both of them alive.",
-      "development": "It begins as company in Chapter I, becomes a domestic fantasy over one supper, and by the top of the sledding hill has turned into the conviction that there is no version of being together except not surviving."
+      "summary": "Very little happens between Ethan and Mattie before their last afternoon. They walk home together, eat one supper alone and are careful not to touch each other, and he imagines living in the same way for the rest of his life. When they are about to be parted, she asks him to drive the sled into the elm so that they need never leave each other. They both survive, and she is paralysed.",
+      "development": "Ethan is happy enough with her company in Chapter I and with an evening’s supper in Chapter V. In Chapter IX they can think of no way to stay together except dying."
     },
     {
       "id": "isolation",
       "name": "Isolation",
-      "summary": "Starkfield is described as a place where the clever leave and the rest are snowed in, and the Frome farm stands a mile beyond even that. Ethan has had to take down the house’s ‘L’, the wing that joins it to the woodshed and barn, and the narrator sees in the diminished dwelling an image of his shrunken body; the epilogue shuts three people into one kitchen that almost nobody visits.",
-      "development": "Geographic at first, then social (only the doctor and Mrs Hale still call), and finally absolute, when the only stranger to enter the kitchen in years is a man waiting out a storm."
+      "summary": "The Frome farm is outside a village which is itself cut off for much of the year. Since the railway came, hardly anybody has gone past the door, and Ethan believes that this helped to destroy his mother. He has had to take down the ‘L’, the wing that joined the house to its barns, and the narrator sees in the reduced building an image of Ethan’s own body.",
+      "development": "Only the doctor and Mrs Hale still visit. Mrs Hale believes that the narrator is the first stranger to have entered the house for more than twenty years."
     }
   ],
   "techniques": [
     {
       "id": "frame-narrative",
       "name": "Frame narrative",
-      "definition": "A story enclosed within another story, often several layers deep.",
-      "inThisBook": "The prologue and epilogue belong to an outsider who admits his sources contradicted each other; the nine chapters between them are his reconstruction, given with a confidence about Ethan’s private thoughts that no informant could have supplied."
+      "definition": "A story inside which another story is told.",
+      "inThisBook": "The prologue and epilogue are told by an engineer who admits that his sources disagreed. The nine chapters between them are told in the third person and describe Ethan’s private thoughts, which none of the villagers could have known. The narrator calls them his vision of the story."
     },
     {
       "id": "landscape",
       "name": "Landscape",
-      "definition": "Using terrain, weather and scale to act on the characters.",
-      "inThisBook": "The hill, the snow, the distance to Corbury Flats and the elm at the bottom of the run are all load-bearing: each of them limits what a character is physically able to do next."
+      "definition": "Descriptions of land and weather that affect the characters.",
+      "inThisBook": "The hill, the snow and the distance to the station affect what the characters are able to do. The elm at the bend of the coasting run is mentioned as a danger in Chapter II, long before Ethan steers for it."
     },
     {
       "id": "dialect",
       "name": "Dialect",
-      "definition": "Regional speech written phonetically.",
-      "inThisBook": "The villagers’ speech is set down as it sounds (‘wust kind’, ‘’cept’, ‘ha’ died’), while the narrator’s prose stays formal, so the gap between the observer and the observed is audible on every page he quotes."
+      "definition": "Regional speech, shown by spelling and grammar.",
+      "inThisBook": "Wharton spells the villagers’ speech as it sounds (‘Wust kind’, ‘’cept’, ‘ha’ died’). The narrator writes formal, educated English, so the reader can always hear that he is an outsider."
     },
     {
       "id": "symbolic-objects",
       "name": "Objects and omens",
-      "definition": "Things in the narrative that carry a meaning the characters half-register.",
-      "inThisBook": "A wedding-present pickle-dish taken down for one supper and broken by a cat carries the whole marriage; so do a hanging ribbon, a dead cucumber-vine and a gravestone that already bears Ethan’s name."
+      "definition": "Things in a story that carry a meaning the characters only partly notice.",
+      "inThisBook": "The red glass pickle-dish was a wedding present which Zeena never used, and it is broken at the supper that Ethan and Mattie eat without her. A dead cucumber-vine hangs from the porch like the crape on the door of a house where somebody has died. One of the gravestones by the gate already bears Ethan’s name."
     },
     {
       "id": "ellipsis",
       "name": "Omission",
       "definition": "Leaving out the part of a story the reader most expects to be shown.",
-      "inThisBook": "Chapter IX breaks off at the elm and resumes with Ethan lying in the snow beside Mattie; the epilogue then jumps to a kitchen twenty-four years later without narrating the injuries or the decisions that followed, so the reader reconstructs the worst of it from a woman’s shape in a chair."
+      "inThisBook": "Chapter IX breaks off at the elm, and goes on when Ethan is lying in the snow beside Mattie. The narrative then moves forward twenty-four years. The reader learns how badly she was hurt from the way that she turns her head without moving her body."
     },
     {
       "id": "understatement",
       "name": "Understatement",
-      "definition": "Reporting extreme events in language deliberately too mild for them.",
-      "inThisBook": "The village calls a catastrophe a ‘smash-up’, a driver says ‘Ethan’ll likely touch a hundred’, and the book’s cruellest judgement is delivered by a kindly landlady, who admits it once shocked her minister."
+      "definition": "Describing terrible events in language that is deliberately too mild.",
+      "inThisBook": "The villagers call the accident a ‘smash-up’, and Harmon Gow remarks that Ethan will ‘likely touch a hundred’ without seeing why this should shock anybody. Mrs Hale gives her opinion that Mattie ought to have died in the same mild voice in which she tells her other stories."
     }
   ],
   "quotations": [
@@ -336,8 +336,8 @@
       "speaker": "The narrator",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "The opening sentence of the book.",
-      "analysis": "The first sentence of a tragedy is a warning about evidence. ‘Bit by bit’ concedes that the pieces arrived separately, and the last clause concedes that they contradicted each other. Everything the reader is about to be shown in close-up third person has been assembled by a man who has just told us his materials do not agree.",
+      "context": "This is the opening sentence of the book.",
+      "analysis": "The narrator is an engineer who is staying in the village of Starkfield, in Massachusetts.",
       "themes": [
         "silence"
       ],
@@ -359,8 +359,8 @@
       "speaker": "Harmon Gow",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "The first explanation the narrator is offered for Frome’s appearance.",
-      "analysis": "The village’s word for the event is a word for a cart overturning, and the sentence dates it with the precision people use for a wedding or a death. The novel works in the gap between the mildness of ‘smash-up’ and the fact that somebody has been counting the Februaries.",
+      "context": "The narrator has asked Harmon Gow about Frome, and this is the first explanation that he is given.",
+      "analysis": "Harmon Gow is an old man from the village. He used to drive the stagecoach. The ‘smash-up’ was a sledging accident.",
       "themes": [
         "winter",
         "silence"
@@ -382,21 +382,20 @@
     {
       "id": "dead-and-in-hell",
       "text": "He looks as if he was dead and in hell now!",
-      "speaker": "Harmon Gow",
+      "speaker": "The narrator",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "Answering his own remark that Frome will probably live to a hundred.",
-      "analysis": "Gow has just said the Fromes are tough and will last, and he immediately spoils the compliment. Putting hell in the present tense makes the rest of the book an explanation: the reader knows the outcome and is waiting to be told what led to it.",
+      "context": "Harmon Gow has just said that the Fromes are tough and that Ethan will probably live to be a hundred.",
+      "analysis": "The narrator has just seen Ethan’s face. Harmon Gow has said that he will probably live to be a hundred.",
       "themes": [
         "isolation",
         "duty"
       ],
       "techniques": [
-        "dialect",
-        "understatement"
+        "frame-narrative"
       ],
       "characters": [
-        "harmon-gow",
+        "narrator",
         "ethan-frome"
       ],
       "source": "Standard Ebooks text, Prologue",
@@ -411,8 +410,8 @@
       "speaker": "Harmon Gow",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "The sentence the narrator says he built all his later inferences around.",
-      "analysis": "Two flat statements which between them contain a theory of the whole district: that staying is what does the damage, and that staying is what the less able do. The narrator quotes it twice, and the second quotation is his admission that a reconstruction of twenty-four years has been grown from one man’s offhand remark.",
+      "context": "This is Harmon Gow’s answer when the narrator says that Frome looks as if he were dead and in hell.",
+      "analysis": "‘Smart’ here means clever. Harmon Gow is answering the narrator. The winters in Starkfield are very long and cold.",
       "themes": [
         "winter",
         "class",
@@ -438,8 +437,8 @@
       "speaker": "The narrator",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "The effect of a spell of bright clear cold on the village.",
-      "analysis": "The village is given a pulse, which makes the winter a condition and the place a patient. It is the first of the book’s many transfers of medical language away from Zeena, who is the only person in it with a diagnosis.",
+      "context": "The narrator describes the effect on the village of a spell of bright, cold weather.",
+      "analysis": "To ‘retard’ is to slow down, and ‘sluggish’ means slow. The narrator is speaking of a spell of bright, cold weather.",
       "themes": [
         "winter",
         "isolation"
@@ -462,8 +461,8 @@
       "speaker": "The narrator",
       "reference": "Prologue",
       "stage": "prologue",
-      "context": "After several winter drives to the Junction in Frome’s sleigh, in near-silence.",
-      "analysis": "The man is absorbed into the scenery and then, in the last clause, handed back his humanity. ‘Fast bound below the surface’ describes ice over water, and the reconstruction that follows is an attempt to get at what is under it, an attempt the narrator has already told us is guesswork.",
+      "context": "Frome has been driving the narrator to his train every day, and has hardly spoken.",
+      "analysis": "‘Mute’ means silent, ‘incarnation’ here means living form, and ‘woe’ is sorrow. ‘Sentient’ means able to feel. Ethan is driving the narrator to the station.",
       "themes": [
         "silence",
         "winter"
@@ -488,8 +487,8 @@
       "speaker": "Ethan Frome",
       "reference": "Chapter II",
       "stage": "chapters-1-3",
-      "context": "Walking Mattie home past the Frome graves, which had always oppressed him.",
-      "analysis": "This is the novel’s love scene, and it consists of a man imagining a shared grave. In one sentence the graves that stood for everything he could not escape become a promise, and that shows how narrow the available happiness is.",
+      "context": "Ethan is walking home with Mattie past the Frome graves, which have always seemed to mock his wish to get away.",
+      "analysis": "This is Ethan’s thought as he walks past his family’s graves with Mattie. She is his wife’s cousin, and works in the house. He is in love with her.",
       "themes": [
         "love",
         "isolation"
@@ -512,8 +511,8 @@
       "text": "There was in him a slumbering spark of sociability which the long Starkfield winters had not yet extinguished.",
       "reference": "Chapter IV",
       "stage": "chapters-4-5",
-      "context": "Ethan driving to the village in unusually good spirits, with Zeena away.",
-      "analysis": "‘Not yet’ is the word that makes a kind sentence threatening. The metaphor is a fire going out slowly in a cold house, and the chapter that contains it is the only one in which Ethan whistles, sings and behaves like a man of twenty-eight.",
+      "context": "Ethan is driving down to the village with a load of timber on the day that Zeena goes to Bettsbridge.",
+      "analysis": "To ‘slumber’ is to sleep, ‘sociability’ is liking company, and to ‘extinguish’ is to put out. Ethan’s wife, Zeena, has gone away for the night.",
       "themes": [
         "winter",
         "isolation"
@@ -535,8 +534,8 @@
       "text": "There the silence had deepened about him year by year.",
       "reference": "Chapter IV",
       "stage": "chapters-4-5",
-      "context": "The history of the farm after his father’s accident and his mother’s decline.",
-      "analysis": "Silence is given a depth and a rate of increase, like snow or debt. The sentence also supplies the motive for the marriage twenty pages before the book states it: Ethan asks Zeena to stay because she has been speaking in a house where nobody spoke.",
+      "context": "This is from the account of Ethan’s life after he came home from Worcester.",
+      "analysis": "‘There’ is Ethan’s farm. He had to give up his studies when his father died. His mother was ill for years and stopped speaking.",
       "themes": [
         "silence",
         "duty"
@@ -558,8 +557,8 @@
       "text": "Sacred to the memory of Ethan Frome and Endurance his wife, who dwelled together in peace for fifty years.",
       "reference": "Chapter IV",
       "stage": "chapters-4-5",
-      "context": "An ancestor’s headstone on the knoll, which had interested him as a boy because it bore his name.",
-      "analysis": "The wife’s name is a virtue, and the epitaph is about how long they lasted: fifty years, in peace, together. Wharton then has Ethan wonder whether the same words will be written over him and Zeena, and the epilogue answers the question without needing a stone.",
+      "context": "Ethan reads the inscription on an ancestor’s headstone on his way home to supper with Mattie. It interested him as a boy because it bore his own name.",
+      "analysis": "Ethan is reading a gravestone. ‘Endurance’ was used as a woman’s name in New England.",
       "themes": [
         "duty",
         "silence"
@@ -582,8 +581,8 @@
       "text": "backed into the pickle-dish, which fell to the floor with a crash",
       "reference": "Chapter IV",
       "stage": "chapters-4-5",
-      "context": "The cat, startled off the table during the supper Ethan and Mattie have alone.",
-      "analysis": "The agent of the disaster is a cat, which lets Wharton destroy the marriage’s most valued object without giving anybody the blame or the satisfaction. The dish was a wedding present never used; taking it down for one meal is the only extravagance in the book, and it is punished within the hour.",
+      "context": "Ethan and Mattie are having supper alone. The cat has climbed on to the table to get at the milk, and is trying to creep away.",
+      "analysis": "The cat has knocked the dish off the table. It was a wedding present to Zeena, who never uses it. Mattie had taken it down for supper.",
       "themes": [
         "love",
         "duty"
@@ -607,8 +606,8 @@
       "speaker": "Zeena Frome",
       "reference": "Chapter VII",
       "stage": "chapters-6-7",
-      "context": "Reporting the new Bettsbridge doctor’s verdict, on her return.",
-      "analysis": "Three words, delivered with the air of somebody singled out for a great fate. In a village where everybody has troubles, the word is a promotion, and Wharton has Zeena win the only argument that matters by producing a noun her husband cannot contradict.",
+      "context": "Zeena has come back from Bettsbridge, and is telling Ethan what the new doctor said.",
+      "analysis": "Zeena has been to see a new doctor. She often says that she is ill. The narrator explains that ‘complications’ is the word used for serious illnesses.",
       "themes": [
         "duty",
         "class"
@@ -630,8 +629,8 @@
       "text": "To have them was in itself a distinction, though it was also, in most cases, a death-warrant.",
       "reference": "Chapter VII",
       "stage": "chapters-6-7",
-      "context": "The narrator explaining what the word means in that part of the country.",
-      "analysis": "The sentence balances social promotion against a death sentence on either side of a comma, and ‘in most cases’ leaves room for the ones who live for decades. It is the book’s one moment of open irony about Zeena, and it is also the book’s refusal to say whether she is ill.",
+      "context": "The narrator is explaining what ‘complications’ means in that part of the country.",
+      "analysis": "A ‘distinction’ is an honour, and a ‘death-warrant’ is an order for someone to be put to death. ‘Them’ means complications. Zeena is still alive twenty-four years later.",
       "themes": [
         "duty",
         "class"
@@ -655,8 +654,8 @@
       "speaker": "Zeena Frome",
       "reference": "Chapter VII",
       "stage": "chapters-6-7",
-      "context": "Justifying the hired girl she has already engaged, which means Mattie must go.",
-      "analysis": "The medical authority is quoted, never seen, and the word ‘slaving’ describes a household in which somebody else does the work. The sentence is unanswerable by design: to argue with it is to be a man who would rather keep a girl than keep his wife alive.",
+      "context": "Ethan has told Zeena that he cannot pay for the hired girl whom she has engaged.",
+      "analysis": "To ‘slave’ is to work very hard. Zeena wants to pay a girl to do the housework, and Ethan has said that they cannot afford it.",
       "themes": [
         "duty",
         "class"
@@ -680,13 +679,14 @@
       "speaker": "Zeena Frome",
       "reference": "Chapter VII",
       "stage": "chapters-6-7",
-      "context": "Holding the pieces of the red glass pickle-dish.",
-      "analysis": "She is grieving over crockery, and the phrasing is that of a woman mourning a person, and that is the nearest Wharton lets her come to saying what she knows about her husband and her cousin. She then stops in a spasm of sobs and hardens again, and the marriage never discusses any of it.",
+      "context": "Zeena has found the broken pickle-dish, and Mattie has admitted taking it down to make the supper table look pretty.",
+      "analysis": "‘The one’ is the pickle-dish. Zeena is speaking to Mattie, who has said that she took it down from the cupboard. Zeena sends her away the next day.",
       "themes": [
         "silence",
         "love"
       ],
       "techniques": [
+        "dialect",
         "symbolic-objects"
       ],
       "characters": [
@@ -704,16 +704,14 @@
       "text": "He was a prisoner for life, and now his one ray of light was to be extinguished.",
       "reference": "Chapter VIII",
       "stage": "chapters-8-9",
-      "context": "After the failure to raise fifty dollars from Andrew Hale.",
-      "analysis": "The sentence comes straight after a page of arithmetic, the price of tickets, the mortgage, three months’ credit, so the prison metaphor is being checked against a ledger. Wharton is precise that the walls are financial, and that the door was shut by a kind man who was also short of money.",
+      "context": "Ethan has begun a letter to Zeena, telling her that he is leaving. He sees an advertisement for train fares to the West, and stops writing.",
+      "analysis": "To ‘extinguish’ is to put out. The ‘ray of light’ is Mattie, who is being sent away. Ethan does not have enough money to go with her.",
       "themes": [
         "class",
         "duty",
         "isolation"
       ],
-      "techniques": [
-        "understatement"
-      ],
+      "techniques": [],
       "characters": [
         "ethan-frome",
         "andrew-hale"
@@ -730,15 +728,15 @@
       "speaker": "Mattie Silver",
       "reference": "Chapter IX",
       "stage": "chapters-8-9",
-      "context": "At the top of the coast, after one run down, her lips against his ear.",
-      "analysis": "The idea is Mattie’s, and she puts it by quoting his own boast back at him. The reasoning in the last clause is a child’s (this is the only way of not being separated), and the flat construction, with no word for death anywhere in it, makes the moment unbearable.",
+      "context": "They have made one run down the hill. Mattie has asked Ethan to take her down again, and he does not understand her.",
+      "analysis": "Mattie is asking Ethan to steer the sledge into a tree, so that they will both be killed. She is being sent away that day.",
       "themes": [
         "love",
         "class"
       ],
       "techniques": [
-        "understatement",
-        "dialect"
+        "dialect",
+        "symbolic-objects"
       ],
       "characters": [
         "mattie-silver",
@@ -755,16 +753,13 @@
       "text": "But suddenly his wife’s face, with twisted monstrous lineaments, thrust itself between him and his goal",
       "reference": "Chapter IX",
       "stage": "chapters-8-9",
-      "context": "The second run down the hill, with the elm ahead.",
-      "analysis": "Zeena appears at the last possible instant as a hallucination and physically deflects the sled, so the crash that follows is neither a clean death nor a clean escape. Wharton has the marriage intervene in the accident itself, which is why the survivors end up in one kitchen and not in two graves.",
+      "context": "Ethan and Mattie are on their second run down the hill, and he is steering for the elm.",
+      "analysis": "‘Lineaments’ are features, and to ‘thrust’ is to push. Ethan is steering the sledge at the tree. They hit it, and neither of them is killed.",
       "themes": [
         "duty",
         "love"
       ],
-      "techniques": [
-        "symbolic-objects",
-        "landscape"
-      ],
+      "techniques": [],
       "characters": [
         "ethan-frome",
         "zeena"
@@ -780,8 +775,8 @@
       "text": "A slatternly calico wrapper hung from her shoulders and the wisps of her thin grey hair were drawn away from a high forehead and fastened at the back by a broken comb.",
       "reference": "Epilogue",
       "stage": "epilogue",
-      "context": "The narrator’s first sight of the woman who gets up to prepare the meal in the Frome kitchen.",
-      "analysis": "The description is given before the name, so the reader spends a paragraph deciding which of the two women this is and gets it wrong. The broken comb is the telling detail: everything in the room has been mended once and is now simply being used broken.",
+      "context": "The narrator has come into the Frome kitchen. One of the two women gets up to prepare the meal.",
+      "analysis": "‘Slatternly’ means dirty and untidy, and ‘calico’ is a cheap cotton cloth. This is Zeena, twenty-four years after the accident. Mattie is in the room too, and cannot walk.",
       "themes": [
         "class",
         "isolation"
@@ -806,8 +801,8 @@
       "speaker": "Mrs Ned Hale",
       "reference": "Epilogue",
       "stage": "epilogue",
-      "context": "The impulse of complete avowal that seizes her after twenty-four years of reticence.",
-      "analysis": "She has already said her minister was shocked by the same sentence, and she repeats it anyway, in dialect, with ‘I say’ at the front to mark that she knows what she is doing. It converts the accident from a tragedy into a failed mercy, which is a far harder thing for the reader to hold.",
+      "context": "Mrs Hale has told the narrator that Mattie was expected to die about a week after the accident.",
+      "analysis": "‘Ha’’ means have. Mrs Hale is speaking of Mattie. Zeena has looked after her and Ethan since the accident.",
       "themes": [
         "silence",
         "duty"
@@ -833,8 +828,8 @@
       "speaker": "Mrs Ned Hale",
       "reference": "Epilogue",
       "stage": "epilogue",
-      "context": "The last words of the book.",
-      "analysis": "The joke is that the dead are quieter, and the sting is in what it concedes about the living: the kitchen is a grave with the arguing left in. Ending a novel about a man who could not speak on a line about women who cannot stop is Wharton’s final adjustment to who, in Starkfield, has actually been silenced.",
+      "context": "These are the last words of the book.",
+      "analysis": "To ‘hold one’s tongue’ is to be silent. The Fromes in the graveyard are dead. Mrs Hale is speaking.",
       "themes": [
         "silence",
         "isolation",
@@ -860,61 +855,61 @@
     {
       "year": 1862,
       "label": "Edith Newbold Jones born in New York",
-      "detail": "Into the old moneyed society she would spend a career anatomising.",
+      "detail": "She was born into a rich and long-established New York family, and the society she grew up in is the subject of many of her novels.",
       "kind": "author"
     },
     {
       "year": 1885,
       "label": "Marriage to Edward Robbins Wharton",
-      "detail": "A match that became increasingly unhappy and ended in divorce in 1913.",
+      "detail": "The marriage was unhappy, and ended in divorce in 1913.",
       "kind": "author"
     },
     {
       "year": 1902,
       "label": "The Mount completed at Lenox, Massachusetts",
-      "detail": "Wharton designed the house and gardens herself and lived in the Berkshire hill country this book is set in.",
+      "detail": "Wharton helped to design the house and its gardens, and lived there until 1911. The hill country around it gave her the setting for this book.",
       "kind": "author"
     },
     {
       "year": 1904,
       "label": "A coasting accident at Lenox",
-      "detail": "A documented sledding accident in the town, often connected with the novel’s ending, though Wharton did not identify it as her source.",
+      "detail": "A sledding accident in the town killed one young woman and injured others. It has often been connected with the ending of the novel, though Wharton did not say that it was her source.",
       "kind": "context"
     },
     {
       "year": 1905,
       "label": "Wharton’s The House of Mirth published",
-      "detail": "The novel that made her reputation, and the first of her studies of a woman destroyed by an economy she is not allowed to work in.",
+      "detail": "This novel made her reputation. Its heroine, Lily Bart, has been brought up to marry a rich man and cannot earn her own living.",
       "kind": "author"
     },
     {
       "year": 1911,
       "label": "Ethan Frome published",
-      "detail": "By Charles Scribner’s Sons, after appearing in Scribner’s Magazine.",
+      "detail": "It was published by Charles Scribner’s Sons, and serialised in Scribner’s Magazine in the same year.",
       "kind": "work"
     },
     {
       "year": 1913,
       "label": "Wharton’s The Custom of the Country published",
-      "detail": "Two years later, and as ruthless about money in drawing rooms as this book is about money on a hill farm.",
+      "detail": "This is a satirical novel about Undine Spragg, who marries several times in pursuit of money and position.",
       "kind": "author"
     },
     {
       "year": 1920,
       "label": "Wharton’s The Age of Innocence published",
-      "detail": "Written after the war, from France, looking back at the New York of her childhood.",
+      "detail": "Wharton wrote it in France after the First World War, about the New York of her childhood.",
       "kind": "author"
     },
     {
       "year": 1921,
       "label": "Wharton wins the Pulitzer Prize for The Age of Innocence",
-      "detail": "The first woman to receive it, for The Age of Innocence.",
+      "detail": "She was the first woman to win the prize for a novel.",
       "kind": "author"
     },
     {
       "year": 1937,
       "label": "Wharton dies in France",
-      "detail": "At Saint-Brice-sous-Forêt, north of Paris, where she had lived for years.",
+      "detail": "She died at Saint-Brice-sous-Forêt, north of Paris, where she had a house.",
       "kind": "author"
     }
   ],
@@ -923,31 +918,31 @@
       "name": "Lenox, Massachusetts",
       "lat": 42.3565,
       "lon": -73.2854,
-      "note": "Where Wharton built The Mount and learned the Berkshire winters that Starkfield is made from."
+      "note": "Wharton lived at The Mount, outside Lenox, and came to know the hill villages in winter as well as in summer."
     },
     {
       "name": "Pittsfield, Massachusetts",
       "lat": 42.4501,
       "lon": -73.2454,
-      "note": "The nearest real town of any size to Wharton’s Berkshire country, and the model for the errands the Fromes take to Bettsbridge."
+      "note": "This is the largest town in the Berkshires, a few miles north of Lenox."
     },
     {
       "name": "Mount Greylock",
       "lat": 42.6376,
       "lon": -73.1662,
-      "note": "The highest point in Massachusetts, in the hill country whose isolated farms Wharton took her setting from."
+      "note": "The highest mountain in Massachusetts stands in the north of the Berkshires, in the kind of country that Wharton describes."
     },
     {
       "name": "Paris",
       "lat": 48.8566,
       "lon": 2.3522,
-      "note": "Where Wharton was living when she wrote the French exercise, Hiver, that supplied the situation of this book."
+      "note": "Wharton was living in Paris when she wrote a French exercise, known as ‘Hiver’, from which the novel grew."
     },
     {
       "name": "New York",
       "lat": 40.7128,
       "lon": -74.006,
-      "note": "The city of Scribner’s Magazine, which serialised the novella, and the society Wharton usually wrote about instead."
+      "note": "Scribner’s, which published the novel, was a New York firm. Most of Wharton’s best-known fiction is about New York society."
     }
   ],
   "criticalViews": [
@@ -956,7 +951,7 @@
       "essay": "The Morality of Inertia",
       "work": "Great Moral Dilemmas in Literature, Past and Present",
       "year": "1956",
-      "summary": "Trilling did not think it a great or even a fine book, and found it in some ways cruel. But he valued it for a moral subject literature seldom treats: inertia, the habit of doing nothing and calling it duty, which keeps Ethan where he is."
+      "summary": "Trilling did not think Ethan Frome a great book, or even a fine one, and he found it in some ways cruel. He valued it for its subject, which he thought was rare in literature: people who do what they do out of habit and because they can see no alternative, without having made a moral choice."
     }
   ]
 }

@@ -18,7 +18,7 @@
   "difficulty": 4,
   "lengthNote": "The longest play in the canon; no surviving early text has ever been performed uncut as a matter of routine",
   "openingLine": "Who’s there?",
-  "summary": "A prince comes home to a court that has already buried his father and married his mother, and a ghost tells him the new king is the murderer. What follows is an investigation: Hamlet has to decide what would count as proof of something no witness saw, and every answer he reaches comes late or costs a life he did not mean to spend.",
+  "summary": "Hamlet comes home from university to find his father dead and his mother married to his uncle Claudius, who is now king. A ghost in the shape of his father says that Claudius murdered him. Hamlet cannot be sure that it is telling the truth, so he pretends to be mad and has a similar murder acted in front of Claudius. Before he kills the king he has killed Polonius by mistake, and by the end of the play eight people are dead.",
   "referenceStyle": "act, scene and line of the Astor Library Edition",
   "sourceText": {
     "label": "Globe/Moby text of Hamlet",
@@ -30,7 +30,7 @@
       "id": "act-1",
       "label": "Act I",
       "title": "The Ghost, and Claudius’s court",
-      "summary": "The Ghost walks twice before Hamlet is told about it, so the audience knows Denmark is disturbed before it meets the man who will be blamed for disturbing it. Claudius disposes of mourning, marriage and a foreign war in a single speech; by the end of the act Hamlet has a murder accusation from a source he cannot classify, and a plan to behave strangely on purpose.",
+      "summary": "Two sentries and Horatio see the Ghost of the late king before Hamlet is told about it. At court Claudius announces his marriage, deals with a threat from Norway, and refuses to let Hamlet go back to Wittenberg. The Ghost tells Hamlet that Claudius poisoned him. Hamlet swears his friends to silence and says that he may pretend to be mad.",
       "scenes": [
         {
           "ref": "1.1",
@@ -40,7 +40,7 @@
         {
           "ref": "1.2",
           "title": "The court",
-          "summary": "Claudius does the state business fluently; Hamlet will not join the performance, and hears that his father has been seen."
+          "summary": "Claudius deals with state business and his marriage; Hamlet, still in mourning, hears that his father’s ghost has been seen."
         },
         {
           "ref": "1.3",
@@ -55,7 +55,7 @@
         {
           "ref": "1.5",
           "title": "The Ghost’s account",
-          "summary": "Poison in the ear, a command to revenge, an exemption for Gertrude, and an oath of silence."
+          "summary": "The Ghost tells Hamlet that Claudius poured poison into his ear, and commands him to take revenge but to do nothing to Gertrude. Hamlet makes his friends swear to keep silent."
         }
       ]
     },
@@ -63,7 +63,7 @@
       "id": "act-2",
       "label": "Act II",
       "title": "Polonius’s spies, and the players",
-      "summary": "Polonius sends a man to France to spread lies about his own son in order to hear the truth about him, which is how the whole court works. Rosencrantz and Guildenstern are hired to do the same to Hamlet. The act ends with Hamlet inventing a better version of the same technique: a play staged to be watched by one man.",
+      "summary": "Polonius sends a servant to Paris to find out how his son is behaving. Claudius and Gertrude ask Rosencrantz and Guildenstern to discover what is wrong with Hamlet. Polonius thinks that he is mad with love for Ophelia. A company of actors arrives, and Hamlet asks them to perform a play like the murder that the Ghost described.",
       "scenes": [
         {
           "ref": "2.1",
@@ -81,22 +81,22 @@
       "id": "act-3",
       "label": "Act III",
       "title": "The Mousetrap, and the killing of Polonius",
-      "summary": "Two scenes of arranged watching sit either side of the Mousetrap. Claudius reacts, which Hamlet reads as proof, and then kneels to pray, which Hamlet reads as a bad moment to kill him. Within a hundred lines Hamlet does kill, through a curtain, without looking, and the man behind it is Ophelia’s father.",
+      "summary": "Claudius and Polonius hide to watch Hamlet with Ophelia, and he treats her cruelly. During the play Claudius rises and leaves, and Hamlet is sure that he is guilty. He finds Claudius praying and decides not to kill him then, because his soul might go to heaven. In his mother’s room he stabs someone behind a curtain and finds that it is Polonius.",
       "scenes": [
         {
           "ref": "3.1",
           "title": "The nunnery scene",
-          "summary": "Hamlet’s most famous soliloquy is spoken into a trap, and Ophelia is the bait he then turns on."
+          "summary": "Hamlet speaks ‘To be, or not to be’, then turns on Ophelia, who has been placed there so that he can be watched."
         },
         {
           "ref": "3.2",
           "title": "The Mousetrap",
-          "summary": "Advice to the players, then a murder play; Claudius rises and calls for light."
+          "summary": "Hamlet tells the players how to speak their lines. They act a murder like his father’s, and Claudius gets up and calls for light."
         },
         {
           "ref": "3.3",
           "title": "The prayer",
-          "summary": "Claudius finds he cannot repent; Hamlet postpones the killing on theological grounds."
+          "summary": "Claudius finds that he cannot repent; Hamlet puts off killing him because he is praying."
         },
         {
           "ref": "3.4",
@@ -109,7 +109,7 @@
       "id": "act-4",
       "label": "Act IV",
       "title": "Ophelia’s madness, and Laertes’s return",
-      "summary": "Hamlet is sent to England. While he is away the play shows what happens to the people he has damaged: Ophelia goes mad and drowns, Laertes comes home with a mob behind him, and Claudius spends one long scene making a young man’s grief into a poisoned foil. The act runs on offstage events reported by letters and messengers.",
+      "summary": "Claudius sends Hamlet to England with sealed orders for his death. Ophelia goes mad and is drowned. Laertes returns from France in a rage over his father’s death, and Claudius persuades him to kill Hamlet in a fencing match with a sharp and poisoned sword. Hamlet escapes from his ship when pirates attack it.",
       "scenes": [
         {
           "ref": "4.1",
@@ -124,7 +124,7 @@
         {
           "ref": "4.3",
           "title": "Supper of worms",
-          "summary": "Claudius, working in public calm, sends Hamlet to England with a sealed order for his death."
+          "summary": "Claudius sends Hamlet to England with a sealed order for his death."
         },
         {
           "ref": "4.4",
@@ -134,7 +134,7 @@
         {
           "ref": "4.5",
           "title": "Ophelia’s songs",
-          "summary": "Madness set to old tunes and flowers, then Laertes at the door with an armed crowd."
+          "summary": "Ophelia has gone mad and sings old songs. Laertes arrives with an armed crowd to ask who killed his father, and then sees his sister giving out flowers."
         },
         {
           "ref": "4.6",
@@ -152,17 +152,17 @@
       "id": "act-5",
       "label": "Act V",
       "title": "The graveyard, and the duel",
-      "summary": "A man who digs graves for a living sings at it, and Hamlet finally talks about death without metaphor, holding the skull of somebody he knew. The duel is a rigged fencing match that goes wrong in every direction; four people die of a plot meant to kill one, and the last Danish voice in the play gives the throne to a Norwegian.",
+      "summary": "Hamlet talks with a gravedigger and holds the skull of Yorick, his father’s jester. He discovers that the grave is Ophelia’s and fights with Laertes. In the fencing match that follows, Gertrude drinks from a poisoned cup, and Laertes and Hamlet are both wounded with the poisoned sword. Hamlet kills Claudius. As he dies he supports Fortinbras of Norway as the next king.",
       "scenes": [
         {
           "ref": "5.1",
           "title": "The graveyard",
-          "summary": "Gravediggers argue law and precedence; Yorick’s skull; a funeral turns into a fight in the grave."
+          "summary": "Two gravediggers joke about the law; Hamlet holds Yorick’s skull; he and Laertes fight at Ophelia’s funeral."
         },
         {
           "ref": "5.2",
           "title": "The duel",
-          "summary": "Hamlet tells how he rewrote the commission, accepts the match, and the poison finds everyone."
+          "summary": "Hamlet tells how he rewrote the king’s order and accepts the match, in which he, Laertes, Gertrude and Claudius all die."
         }
       ]
     }
@@ -172,8 +172,8 @@
       "id": "hamlet",
       "name": "Hamlet",
       "role": "Prince of Denmark, son of the murdered king",
-      "summary": "A student called home into a job he has no evidence for and no appetite for. His delay is usually called a flaw, but again and again the play shows him doing the work of proof: testing the Ghost, staging the play, reading the commission. What he cannot do is act while he is still thinking, and the two things almost never stop at the same time.",
-      "clue": "He wears black at a wedding, talks to a skull, and stages a play in order to watch one man’s face.",
+      "summary": "Hamlet is a student at Wittenberg. The Ghost tells him to avenge his father, and he spends much of the play finding out whether it can be believed. He blames himself for delaying and cannot fully explain it. He can also act suddenly: he kills Polonius without knowing who he is, and sends Rosencrantz and Guildenstern to their deaths.",
+      "clue": "He is still in black after the rest of the court has gone back to normal, talks to a skull, and has a play performed in order to watch one man’s face.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -197,7 +197,7 @@
         },
         {
           "to": "ophelia",
-          "label": "loved and renounced",
+          "label": "once loved, and rejects",
           "kind": "love",
           "stages": [
             "act-2",
@@ -234,8 +234,8 @@
       "id": "claudius",
       "name": "Claudius",
       "role": "King of Denmark, the dead king’s brother",
-      "summary": "The most competent politician in the play and the only character who tells the audience outright that he is guilty. He settles a foreign crisis by letter, manages a rebellion by talking to it, and rarely loses control of a room, which is why the prayer scene matters: it is the one thing he cannot negotiate.",
-      "clue": "He opens with a speech that makes a funeral and a wedding sound like one piece of administration, and later cannot pray.",
+      "summary": "Claudius deals efficiently with Norway, calms Laertes when he breaks into the palace, and has Hamlet watched and then sent away. He admits the murder when he is alone in 3.3, and says that he cannot repent because he still has the crown and the queen. He arranges the fencing match and lets Gertrude drink from the cup rather than give himself away.",
+      "clue": "He opens with a speech about a funeral and a wedding, and later kneels and finds that he cannot pray.",
       "firstAppearance": "1.2",
       "relationships": [
         {
@@ -277,7 +277,7 @@
       "id": "gertrude",
       "name": "Gertrude",
       "role": "Queen of Denmark",
-      "summary": "She is given very few lines in which to be anything other than the subject of other people’s speeches about her. The play never says whether she knew about the murder, and the closet scene is the one place where she is asked directly and answers in a way that settles nothing. Her clearest moment is the speech describing Ophelia’s drowning.",
+      "summary": "Gertrude married her husband’s brother within two months of his death. She does not say whether she knew about the murder, and she seems surprised when Hamlet speaks of killing a king. She is worried about her son, sorry for Ophelia, and defends Claudius when Laertes attacks him. She describes Ophelia’s drowning, and she dies from the poison meant for Hamlet.",
       "clue": "Her marriage is the scandal the play opens on, and her longest speech is a description of a drowning she did not witness.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -310,7 +310,7 @@
       "id": "ophelia",
       "name": "Ophelia",
       "role": "Polonius’s daughter",
-      "summary": "Every scene she appears in before her madness has been arranged by a man: her father tells her what to feel, her brother tells her what to fear, and she is placed in a corridor with a book to be watched. When she loses her reason she is finally allowed to speak first and at length, and the court cannot stop her singing.",
+      "summary": "Ophelia is told by her brother and then her father not to trust Hamlet, and she obeys. Her father uses her to test whether Hamlet is mad for love. After Hamlet has killed Polonius she loses her reason. She sings songs about death and about a girl seduced and abandoned, and gives out flowers. She drowns in a stream, and the gravediggers and the priest suspect suicide.",
       "clue": "Told to return a suitor’s letters, she is later the only person at court who can say anything she likes, and does it in songs and flowers.",
       "firstAppearance": "1.3",
       "relationships": [
@@ -349,7 +349,7 @@
       "id": "polonius",
       "name": "Polonius",
       "role": "Counsellor to the king",
-      "summary": "A man who mistakes talking for thinking and surveillance for care. His famous advice to Laertes is a string of maxims delivered by somebody who immediately sends a spy after him. He dies because he is hiding behind a curtain in the queen’s room.",
+      "summary": "Polonius is the king’s chief adviser. He likes to give advice and to explain things at length. He is sure that Hamlet is mad because Ophelia has rejected him. He sends a servant to spy on Laertes and twice hides to listen to Hamlet. The second time Hamlet stabs him through the curtain.",
       "clue": "He gives his son a lecture of proverbs and then sends a servant to Paris to slander him; he dies behind a curtain.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -387,7 +387,7 @@
       "id": "laertes",
       "name": "Laertes",
       "role": "Polonius’s son",
-      "summary": "He does in one scene what Hamlet cannot do in four acts: hears of his father’s death, raises a mob and breaks into the palace. The play uses him to show that speed is not justice: he is willing to cut throats in a church, and Claudius steers him within minutes of his arrival.",
+      "summary": "Laertes, like Hamlet, has a murdered father, but he acts at once: he returns from France and breaks into the palace with armed followers. Claudius turns his anger against Hamlet. Laertes adds poison to the sword himself. When he is dying he tells Hamlet the truth and asks him for forgiveness.",
       "clue": "He storms the castle with a crowd at his back and is talked into poisoning a fencing sword instead.",
       "firstAppearance": "1.2",
       "relationships": [
@@ -433,7 +433,7 @@
       "id": "horatio",
       "name": "Horatio",
       "role": "Hamlet’s fellow student",
-      "summary": "The only person in Elsinore who wants nothing from Hamlet, and therefore the only one told the truth. He is a sceptic in the first scene who has to concede that the Ghost is real, and a survivor in the last who is ordered to stay alive and tell the story.",
+      "summary": "Horatio is a fellow student whom Hamlet trusts and admires. He does not believe in the Ghost until he sees it. Hamlet tells him about the murder and asks him to watch Claudius during the play. At the end he wants to die with Hamlet, who asks him to live and explain what has happened.",
       "clue": "He doubts the ghost, watches the king’s face on Hamlet’s behalf, and is talked out of drinking the poison so that someone can report what happened.",
       "firstAppearance": "1.1",
       "relationships": [
@@ -456,8 +456,8 @@
       "id": "ghost",
       "name": "The Ghost",
       "role": "The spirit of the dead King Hamlet",
-      "summary": "It comes in armour, refuses to speak to anyone but its son, and gives an account of its own murder that no living witness can confirm. The play deliberately leaves its status open: a soul in purgatory, a devil exploiting grief, or a projection. Everything Hamlet does from Act II onwards is an attempt to work out which.",
-      "clue": "Armed from head to foot, it walks the same cold hour twice before it will say what happened in the orchard.",
+      "summary": "The Ghost has the appearance of the late king and wears armour. It will speak only to Hamlet. It says that Claudius poured poison in its ear, that Hamlet must take revenge, and that he must leave his mother to heaven. Hamlet worries that it may be a devil. It comes back in 3.4, when Gertrude cannot see it.",
+      "clue": "Armed from head to foot, it is seen by the sentries on three nights and says nothing until it is alone with the prince.",
       "firstAppearance": "1.1",
       "relationships": [
         {
@@ -484,7 +484,7 @@
       "id": "rosencrantz-and-guildenstern",
       "name": "Rosencrantz and Guildenstern",
       "role": "Hamlet’s schoolfellows, hired by the king",
-      "summary": "They are summoned by name, given a task neither of them quite admits to, and are never separated by the text into two distinguishable people. Their function is to show that friendship at this court is a form of employment; their deaths are reported in a single line by the English ambassador.",
+      "summary": "They have known Hamlet since childhood. Claudius sends for them, and they soon admit to Hamlet that they were sent for. They take him to England with the king’s letter. Hamlet replaces it with one that orders their deaths. The play does not say whether they knew what was in it.",
       "clue": "Two old friends sent for by the king, who cannot play a recorder but agree to play a prince.",
       "firstAppearance": "2.2",
       "relationships": [
@@ -513,7 +513,7 @@
       "id": "fortinbras",
       "name": "Fortinbras",
       "role": "Prince of Norway",
-      "summary": "He is talked about for four acts and appears for a few minutes. He is the other son of a dead king, and he acts. Hamlet watches his army march past to fight over ground not worth farming, and the play then hands Denmark to him because everyone with a better claim is dead on the floor.",
+      "summary": "Fortinbras’s father was killed by Hamlet’s father. At first he plans to take back the land that was lost, and his uncle stops him. In 4.4 he leads an army through Denmark to fight for a worthless piece of Poland, and Hamlet compares himself with him. He arrives when the royal family is dead and claims the throne.",
       "clue": "A soldier who never meets the prince he is compared with, and who walks in at the end to find the throne empty.",
       "firstAppearance": "4.4",
       "relationships": [
@@ -528,7 +528,7 @@
         },
         {
           "to": "claudius",
-          "label": "restrained by treaty with",
+          "label": "kept from war, through his uncle, by",
           "kind": "rival",
           "stages": [
             "act-1",
@@ -542,120 +542,120 @@
     {
       "id": "revenge",
       "name": "Revenge and delay",
-      "summary": "The play takes a kind of story in which a son is told to kill, and asks what would have to be true before killing were justified. Hamlet has nerve enough (he stabs through a curtain without hesitating); his problem is the standard of proof. The Ghost is testimony without evidence, and no court in Denmark is going to hear it.",
-      "development": "Commanded in 1.5, doubted through Act II, tested in 3.2, deferred in 3.3, and finally performed in 5.2 by a man who is already dying and no longer choosing.",
+      "summary": "The Ghost asks for revenge in the first act, and Claudius dies in the last scene. Hamlet says that he needs better evidence than a ghost, and arranges the play to get it. After the play he is sure, but he then spares Claudius at prayer. He asks himself several times why he has not acted and does not find an answer.",
+      "development": "The Ghost commands revenge in 1.5. Hamlet doubts it in 2.2, tests it with the play in 3.2 and puts off the killing in 3.3. He kills Claudius in 5.2, when he already knows that he is dying himself.",
       "evidence": [
         {
           "quote": "the-plays-the-thing",
-          "note": "The one plan in the play reached by argument: a test of the king’s conscience, because the Ghost’s word is testimony and not proof."
+          "note": "Hamlet plans to watch the king’s face during the play. He has just admitted that the Ghost may be a devil."
         },
         {
           "quote": "offence-is-rank",
-          "note": "The murderer confesses alone, so the audience has the proof Hamlet lacks. Hamlet walks in forty lines later and does not act."
+          "note": "Claudius confesses when he is alone, so the audience knows for certain that he is guilty. Hamlet comes in after he has finished speaking."
         },
         {
           "quote": "how-all-occasions",
-          "note": "His last soliloquy reproaches his own ‘dull revenge’, in the language of a witness informing against him."
+          "note": "In his last soliloquy Hamlet accuses himself of being slow. ‘Inform against’ means give evidence against."
         }
       ]
     },
     {
       "id": "seeming",
       "name": "Seeming and performance",
-      "summary": "Hamlet’s first substantial line rejects the word ‘seems’, and he spends the rest of the play acting: a feigned madness, a play staged as an experiment, a rewritten commission sealed with his father’s signet. Claudius is doing the same thing from the other side of the throne, and only the audience gets to see both scripts.",
-      "development": "Set out in 1.2, adopted as a plan in 1.5, turned into a method with the players in 3.2, and given up in Act V, where Hamlet stops performing and starts reporting.",
+      "summary": "In his first long speech Hamlet says that he does not know ‘seems’: his grief is real. Later he pretends to be mad. Claudius pretends to be an innocent king and an affectionate stepfather. The actors who visit Elsinore pretend for a living, and Hamlet talks to them about how to do it well.",
+      "development": "Hamlet rejects ‘seems’ in 1.2 and announces an ‘antic disposition’ in 1.5. In 3.2 he uses actors to test the king. In 5.2 he describes openly to Horatio what he did on the voyage.",
       "evidence": [
         {
           "quote": "i-know-not-seems",
-          "note": "Hamlet rejects the verb ‘seems’ in his first long speech, and within three scenes decides to put on an appearance himself."
+          "note": "Hamlet says that his mourning clothes only show what he really feels. Three scenes later he decides to put on a false appearance."
         },
         {
           "quote": "rogue-and-peasant-slave",
-          "note": "An actor weeps for a woman dead for centuries, and Hamlet despises himself for giving a worse performance of grief."
+          "note": "Hamlet has seen an actor weep for Hecuba, a character in a story. He is ashamed that he has done less for his own father."
         },
         {
           "quote": "lady-protests",
-          "note": "Gertrude judges the player queen’s acting, not the charge in the play. Whether that is composure or blindness is left open."
+          "note": "The Player Queen has sworn never to marry again. Gertrude says that she promises too much, and shows no sign of applying it to herself."
         }
       ]
     },
     {
       "id": "surveillance",
       "name": "Watching and being watched",
-      "summary": "Almost no private conversation in this play is actually private. Reynaldo is sent to spy on Laertes, Ophelia is used as bait, Polonius hides twice, Rosencrantz and Guildenstern are briefed, and the king watches a play while being watched watching it. At Elsinore, the answer to suspicion is to listen in.",
-      "development": "A habit in Act II, a policy in Act III, and lethal in 3.4, where the listener behind the curtain is killed for listening.",
+      "summary": "People at Elsinore are often watched without knowing it. Reynaldo is to spy on Laertes. Claudius and Polonius hide to listen to Hamlet and Ophelia. Rosencrantz and Guildenstern are asked to question Hamlet. During the play Hamlet and Horatio watch Claudius. Polonius is killed while he is hiding to listen.",
+      "development": "Reynaldo and the two schoolfellows are given their instructions in Act II. The listening in 3.1 leads Claudius to send Hamlet away. In 3.4 Hamlet kills Polonius behind the curtain.",
       "evidence": [
         {
           "quote": "something-is-rotten",
-          "note": "The corruption is noticed first at the guard post, by a soldier, before anyone at court admits it."
+          "note": "Marcellus is one of the sentries. He has seen the Ghost, and takes it as a sign that something is wrong with the country."
         },
         {
           "quote": "to-thine-ownself",
-          "note": "The famous advice comes from the man who soon sends a servant abroad to spy on his own son."
+          "note": "Polonius gives his son this advice, and soon afterwards sends a servant to spy on him."
         },
         {
           "quote": "denmarks-a-prison",
-          "note": "Said to two old friends who have just been hired to watch him, without quite realising that they are his warders."
+          "note": "Hamlet says this to two old friends. He has not yet made them admit that they were sent for."
         }
       ]
     },
     {
       "id": "mortality",
       "name": "Death and the body",
-      "summary": "The play is unusually interested in what happens to bodies: poison in an ear, a corpse dragged to a lobby, a king going on progress through the guts of a beggar, a skull that Hamlet sniffs and puts down. Hamlet’s metaphysics stay unresolved, but his physiology is exact, and the graveyard is where the two finally meet.",
-      "development": "Abstract in the soliloquies of Acts I and III; literal from 3.4 onwards, and entirely material by 5.1, where death is a trade with tools and songs.",
+      "summary": "Hamlet thinks about what happens after death and what happens to dead bodies. In 3.1 he fears the ‘dreams’ that may come. After killing Polonius he jokes that worms are eating him. In the graveyard he holds a skull and imagines Alexander the Great turned into clay and used to stop a barrel.",
+      "development": "Hamlet wishes for death in 1.2 and thinks about suicide in general terms in 3.1. From 3.4 onwards there is a body to dispose of. In 5.1 he sees a gravedigger throw up skulls, and then sees Ophelia buried.",
       "evidence": [
         {
           "quote": "too-too-solid-flesh",
-          "note": "The wish to dissolve comes before Hamlet has met the Ghost, so the despair is there before the plot begins."
+          "note": "Hamlet already wishes that he were dead. He has not yet heard of the Ghost or the murder."
         },
         {
           "quote": "to-be-or-not-to-be",
-          "note": "The speech names nobody and never says ‘I’: a general problem about dying, overheard by two men listening for symptoms."
+          "note": "Hamlet does not mention himself or his own situation. He speaks of ‘we’ and ‘us’, as if the question were the same for everyone."
         },
         {
           "quote": "readiness-is-all",
-          "note": "The question of ‘To be, or not to be’ again, answered now in one sentence of prose. He has stopped arguing."
+          "note": "Hamlet has been asked whether he wants to call off the match. He answers that death will come sooner or later and that one should be ready."
         }
       ]
     },
     {
       "id": "madness",
       "name": "Madness, real and performed",
-      "summary": "Hamlet announces in advance that he will pretend, which ought to settle the question and does not: the pretence gives him licence to say things that are far too accurate to be mad and far too wild to be safe. Ophelia’s madness is unannounced, unstrategic and hard to interpret, and the court’s response to it is to keep watching.",
-      "development": "Declared in 1.5, diagnosed by Polonius in Act II, turned on Ophelia in 3.1, and set beside the real thing in 4.5.",
+      "summary": "Hamlet warns his friends that he may pretend to be mad. Many of his strange remarks make good sense, and he tells Guildenstern that he is ‘but mad north-north-west’. Critics still disagree about whether he ever loses control. There is no doubt about Ophelia, who does not know what she is saying.",
+      "development": "He announces the pretence in 1.5. In 2.2 Polonius explains it as love, and in 3.1 Claudius doubts that he is mad at all. Ophelia appears mad in 4.5. Before the match in 5.2 Hamlet tells Laertes that his madness was to blame for Polonius’s death.",
       "evidence": [
         {
           "quote": "antic-disposition",
-          "note": "The madness is announced in advance, as something to ‘put on’ like clothes, which keeps the question open for four acts."
+          "note": "Hamlet says that he may ‘put on’ strange behaviour, as if it were a costume. This makes it hard to tell later whether he is acting."
         },
         {
           "quote": "method-in-it",
-          "note": "Polonius sees the design under the nonsense and then mistakes what it is for: good observation, bad inference."
+          "note": "Polonius notices that Hamlet’s answers have a meaning. He still thinks that the cause is love."
         },
         {
           "quote": "noble-mind-oerthrown",
-          "note": "Ophelia mourns Hamlet’s mind while he is still alive, and tells the audience what he was like before the play began."
+          "note": "Hamlet has just been cruel to her. Ophelia thinks only of what he used to be: a courtier, a soldier and a scholar."
         }
       ]
     },
     {
       "id": "memory",
       "name": "Memory and record",
-      "summary": "The Ghost’s actual demand is ‘Remember me’, and Hamlet answers by treating his mind as a notebook to be wiped and rewritten. The play is full of records: tables, letters, commissions, songs, an old jester remembered by a skull. Hamlet’s dying charge is that Horatio report him and his cause aright.",
-      "development": "A vow in 1.5, a joke about writing it down moments later, and a formal commission to Horatio in 5.2, who is asked to tell the story.",
+      "summary": "The Ghost’s last words to Hamlet in 1.5 are ‘remember me’, and he says that he will wipe everything else from his memory. Hamlet complains that his mother has forgotten his father in less than two months. As he dies he is anxious that people will not know the truth, and asks Horatio to tell it.",
+      "development": "Hamlet promises to remember his father in 1.5. In 3.2 he reminds Ophelia how soon a great man is forgotten. In 5.1 he remembers riding on Yorick’s back as a child. In 5.2 he asks Horatio to tell his story.",
       "evidence": [
         {
           "quote": "smile-and-be-a-villain",
-          "note": "Told that his uncle is a murderer, Hamlet reaches for his notebook and writes it down."
+          "note": "Hamlet has just heard about the murder, and he writes down that a man can smile and be a villain."
         },
         {
           "quote": "alas-poor-yorick",
-          "note": "The first death Hamlet can speak of without a theory, because he has a name and a memory to attach to the bone."
+          "note": "Hamlet knew Yorick and can remember his jokes. The other skulls had belonged to strangers."
         },
         {
           "quote": "rest-is-silence",
-          "note": "His last act is to ask for an accurate account of himself, and then the man who could not stop talking stops."
+          "note": "Hamlet has asked Horatio to explain what happened. These are his last words."
         }
       ]
     }
@@ -665,37 +665,37 @@
       "id": "soliloquy",
       "name": "Soliloquy",
       "definition": "A character alone on stage, thinking aloud to the audience.",
-      "inThisBook": "Hamlet has seven, and they do different jobs: self-disgust in 1.2, self-accusation in 2.2, abstract argument in 3.1, and in 4.4 a comparison with an army he can see from where he stands."
+      "inThisBook": "Editors usually count seven soliloquies by Hamlet. In 1.2 he thinks about his mother’s marriage, in 2.2 he attacks himself for doing nothing, in 3.1 he considers whether life is worth living, and in 4.4 he compares himself with Fortinbras."
     },
     {
       "id": "metatheatre",
       "name": "Metatheatre",
       "definition": "A play that draws attention to its own nature as performance.",
-      "inThisBook": "A troupe of actors is hired, given a lecture on acting, and used to conduct an experiment on a spectator, inside a theatre, watched by spectators."
+      "inThisBook": "Actors arrive at Elsinore, Hamlet advises them about their craft, and they perform a play before the court. Part of the talk in 2.2 is about the boy companies that were competing with the adult players in London."
     },
     {
       "id": "foils",
       "name": "Foils",
-      "definition": "A character constructed to throw another’s choices into relief by making different ones.",
-      "inThisBook": "Laertes and Fortinbras are both sons of dead fathers. Laertes comes back from France and storms the palace to avenge Polonius; Fortinbras, checked by his uncle, marches his army against a worthless patch of Poland. The play shows them in consecutive scenes, 4.4 and 4.5, so that Hamlet’s hesitation is measured twice."
+      "definition": "Two characters whose differences show up more clearly because they are placed side by side.",
+      "inThisBook": "Hamlet, Laertes and Fortinbras have all lost their fathers. Laertes attacks the palace as soon as he hears the news. Fortinbras obeys his uncle and takes his army to Poland instead. Hamlet himself compares his own behaviour with both of them, in 4.4 and 5.2."
     },
     {
       "id": "prose-and-verse",
       "name": "Prose against verse",
-      "definition": "Shifting between metrical speech and prose to mark status, sanity or intimacy.",
-      "inThisBook": "Hamlet drops into prose with the players, the spies and the gravediggers, and rises into verse when he is alone; Ophelia’s madness arrives as prose broken by snatches of song."
+      "definition": "Changing between verse and prose to show a difference of rank, state of mind or closeness.",
+      "inThisBook": "Hamlet speaks prose to Polonius, to Rosencrantz and Guildenstern, to the actors and to the gravedigger. In his soliloquies he uses verse. Ophelia speaks verse until she goes mad, and then speaks prose and sings."
     },
     {
       "id": "disease-imagery",
       "name": "Disease imagery",
-      "definition": "A sustained figurative field that describes a political situation as a body’s illness.",
-      "inThisBook": "Something is rotten in the state of Denmark, the world is an unweeded garden, and Gertrude’s guilt an ulcer skinned over; the murder itself is a poison poured into a body, so the metaphor and the plot share a mechanism."
+      "definition": "Repeated comparison of a state to a sick body.",
+      "inThisBook": "Marcellus says that something is rotten in Denmark. Hamlet calls the world ‘an unweeded garden’ and tells his mother that she is only covering an ulcer. Claudius compares Hamlet to a disease in his blood. The murder itself was done with poison that spread through the body."
     },
     {
       "id": "hendiadys",
       "name": "Hendiadys",
-      "definition": "Joining two nouns with ‘and’ where grammar would expect one noun modifying another.",
-      "inThisBook": "‘The book and volume of my brain’ and ‘the expectancy and rose of the fair state’ are typical: the figure doubles a thought instead of completing it, and the language hesitates the way its hero does."
+      "definition": "Joining two nouns with ‘and’ where one noun might be expected to describe the other.",
+      "inThisBook": "‘The book and volume of my brain’ and ‘the expectancy and rose of the fair state’ are examples. George T. Wright counted more than sixty in the play, far more than in any other by Shakespeare."
     }
   ],
   "quotations": [
@@ -705,8 +705,8 @@
       "speaker": "Hamlet",
       "reference": "1.2.77",
       "stage": "act-1",
-      "context": "His first extended speech, answering Gertrude’s question about why his grief looks so particular.",
-      "analysis": "He objects to a verb, which tells you what kind of hero this is going to be. The irony is scheduled three scenes later, when he decides to put on an appearance deliberately, and the play never lets him have the word back.",
+      "context": "His answer to Gertrude, who has asked why his father’s death seems so particular to him.",
+      "analysis": "‘Nay’ means no. Hamlet’s mother, Gertrude, has asked why he seems so upset. His father has been dead for less than two months.",
       "themes": [
         "seeming",
         "revenge"
@@ -729,7 +729,7 @@
       "reference": "1.2.130",
       "stage": "act-1",
       "context": "The first soliloquy, immediately after the court has left the stage.",
-      "analysis": "Three verbs of dissolving in a row, each one weaker than the last, so the wish loses force as it is spoken. Nothing here is about revenge or a ghost: the speech comes before he knows anything, so the despair is there before the plot begins.",
+      "analysis": "To ‘resolve’ here is to dissolve. Hamlet is alone for the first time. Editors do not agree about the word ‘solid’. The two earliest printed versions have ‘sallied’.",
       "themes": [
         "mortality",
         "madness"
@@ -753,7 +753,7 @@
       "reference": "1.2.147",
       "stage": "act-1",
       "context": "In the same soliloquy, on his mother’s remarriage.",
-      "analysis": "He generalises from one woman to half the species in five words, and the grammar makes the leap: an abstract noun is addressed directly, then given a name. The line is quoted as if it were the play’s verdict, but it is spoken by a man who has just told us he cannot bear to think about it.",
+      "analysis": "‘Frailty’ means weakness. Hamlet is speaking of his mother, who has married his uncle Claudius.",
       "themes": [
         "seeming"
       ],
@@ -777,7 +777,7 @@
       "reference": "1.3.78",
       "stage": "act-1",
       "context": "The end of a long farewell lecture to Laertes, who is trying to catch a ship.",
-      "analysis": "The most quoted piece of wisdom in the play belongs to its most tiresome speaker, and he contradicts it within a scene by sending Reynaldo to lie about Laertes abroad. In context it is advice about self-interest, which is why the court repeats it and nobody follows it.",
+      "analysis": "Polonius is speaking to his son, Laertes, who is leaving for France. This is the end of a long list of advice.",
       "themes": [
         "seeming",
         "surveillance"
@@ -800,7 +800,7 @@
       "reference": "1.4.91",
       "stage": "act-1",
       "context": "Watching Hamlet follow the Ghost away along the platform.",
-      "analysis": "It is given to a minor soldier, which matters: the corruption is visible from the guard post before anyone at court admits it. ‘Something’ is deliberately vague: nobody on stage yet knows what, and the audience has not been told either.",
+      "analysis": "‘State’ here means the country. Marcellus is a guard at the castle. Hamlet has just followed the Ghost.",
       "themes": [
         "surveillance",
         "seeming"
@@ -825,7 +825,7 @@
       "reference": "1.5.103",
       "stage": "act-1",
       "context": "Alone, minutes after the Ghost has gone.",
-      "analysis": "He has just been told his uncle is a murderer and his response is to reach for a notebook. Once written down, unbearable testimony becomes a manageable proposition, and the stage direction that follows, in which he actually writes, makes the intellectual habit physical.",
+      "analysis": "‘Tables’ were a small notebook, and ‘meet’ means right. The Ghost has just told Hamlet that Claudius murdered him.",
       "themes": [
         "memory",
         "seeming"
@@ -850,7 +850,7 @@
       "reference": "1.5.160",
       "stage": "act-1",
       "context": "To Horatio, who has just been asked to swear on the sword while the Ghost calls from under the stage.",
-      "analysis": "It is usually quoted as mysticism; in position it is an argument with a sceptic who has already seen the ghost and is still reasoning. Note the address: Hamlet uses his friend’s name to make the rebuke personal, and the line’s authority depends on a spirit shouting from beneath the floorboards.",
+      "analysis": "‘Philosophy’ here includes science. Horatio is a friend of Hamlet’s from university. He has just seen and heard the Ghost.",
       "themes": [
         "revenge",
         "mortality"
@@ -874,7 +874,7 @@
       "reference": "1.5.163",
       "stage": "act-1",
       "context": "Swearing his friends to secrecy about anything they may see him do.",
-      "analysis": "The madness is announced in advance, under oath, as a wardrobe decision: ‘put on’ is the verb used for clothes. That advance notice keeps the question alive for four acts: everything strange Hamlet does afterwards has been pre-authorised, so nothing he does can settle the matter.",
+      "analysis": "To ‘bear oneself’ is to behave, ‘perchance’ means perhaps, ‘meet’ means right, and ‘antic’ means mad or strange. Hamlet is telling Horatio and Marcellus that he may pretend to be mad.",
       "themes": [
         "madness",
         "seeming"
@@ -897,7 +897,7 @@
       "reference": "2.2.202",
       "stage": "act-2",
       "context": "An aside during the conversation about words, words, words.",
-      "analysis": "Polonius is right and cannot use it. He detects the design under the nonsense and then draws the wrong conclusion about what the design is for, which is the court’s characteristic failure: good observation, bad inference. The line is spoken aside, so the audience can compare his reading with their own.",
+      "analysis": "‘Method’ here means sense or order. Polonius is speaking aside, about Hamlet. The saying ‘there’s method in his madness’ comes from this line.",
       "themes": [
         "madness",
         "surveillance"
@@ -922,7 +922,7 @@
       "reference": "2.2.237",
       "stage": "act-2",
       "context": "To Rosencrantz and Guildenstern, moments after working out that they were sent for.",
-      "analysis": "Three words of prose, offered as a flat statement of fact to two men who have just been hired as warders without quite realising it. The exchange that follows makes it a philosophical game about thinking making it so, which is how Hamlet avoids being pinned down by people fishing for symptoms.",
+      "analysis": "Hamlet is speaking to Rosencrantz and Guildenstern, two old friends. The king has sent for them to find out what is wrong with him.",
       "themes": [
         "surveillance",
         "madness"
@@ -946,7 +946,7 @@
       "reference": "2.2.289",
       "stage": "act-2",
       "context": "Explaining to the schoolfellows why he has lost all his mirth.",
-      "analysis": "It is a textbook humanist celebration of mankind, delivered in prose to two informers and finished a few lines later with dust. He performs an orthodoxy to show that he no longer holds it: the praise is a set-up for the dismissal.",
+      "analysis": "A ‘piece of work’ here is something well made, and ‘faculty’ means ability. Hamlet goes on to say that human beings do not please him.",
       "themes": [
         "mortality",
         "seeming"
@@ -971,7 +971,7 @@
       "reference": "2.2.513",
       "stage": "act-2",
       "context": "Alone after the First Player’s speech about Hecuba.",
-      "analysis": "What sets him off is a professional actor crying about a woman dead for centuries. Hamlet’s self-disgust is comparative and aesthetic: somebody else produced a convincing performance of grief and he has not, which is a strange thing to punish yourself for and a precise clue to what he thinks feeling is.",
+      "analysis": "A ‘rogue’ is a dishonest man, and ‘peasant’ here means low. An actor has just wept over a sad story. Hamlet has done nothing about his father’s murder.",
       "themes": [
         "seeming",
         "revenge"
@@ -996,7 +996,7 @@
       "reference": "2.2.568",
       "stage": "act-2",
       "context": "The couplet that ends Act II, having just admitted the Ghost may be a devil.",
-      "analysis": "It is the only plan in the play arrived at by argument, and it is a piece of experimental design: a stimulus, a subject, an observer. The rhyme gives it the confidence of a conclusion, and the flaw is buried in the verb: a conscience caught gives a reaction, which is less than a confession.",
+      "analysis": "Hamlet is going to have a play acted that is like his father’s murder. He wants to see whether Claudius looks guilty.",
       "themes": [
         "revenge",
         "seeming"
@@ -1022,7 +1022,7 @@
       "reference": "3.1.57",
       "stage": "act-3",
       "context": "Spoken while Claudius and Polonius are hidden, having placed Ophelia in his path.",
-      "analysis": "The speech contains no first-person pronoun and names nobody: it is written as a general problem in ethics. Two men are listening for symptoms and hear philosophy instead, so the most intimate speech in the play is also the most carefully depersonalised.",
+      "analysis": "‘Nobler’ means more honourable, and ‘slings and arrows’ are weapons. Hamlet is asking whether to live or to die. Claudius and Polonius are hiding near by.",
       "themes": [
         "mortality",
         "revenge"
@@ -1046,7 +1046,7 @@
       "reference": "3.1.84",
       "stage": "act-3",
       "context": "The close of the same soliloquy, before he sees Ophelia.",
-      "analysis": "‘Conscience’ here means consciousness as much as moral scruple, and the metaphor is a complexion: thought spreads over resolve like an illness over a face. It is the play’s own diagnosis of its hero, offered by the hero, one reason nobody has done much better since.",
+      "analysis": "‘Conscience’ here can mean thought as well as the sense of right and wrong. The ‘native hue’ is the natural colour, and ‘resolution’ is firmness. This is near the end of the same speech.",
       "themes": [
         "revenge",
         "madness"
@@ -1071,12 +1071,14 @@
       "reference": "3.1.147",
       "stage": "act-3",
       "context": "Alone on stage after Hamlet’s exit, before the watchers come out.",
-      "analysis": "She mourns Hamlet as a loss while he is still alive, and she does it in a formal lament built of three-part lists: eye, tongue, sword. The speech also establishes what he was like before the play began, information the audience has no other way of getting.",
+      "analysis": "‘O’erthrown’ means ruined. Hamlet has just told Ophelia to go to a nunnery. She thinks that he has gone mad.",
       "themes": [
         "madness",
         "memory"
       ],
-      "techniques": [],
+      "techniques": [
+        "soliloquy"
+      ],
       "characters": [
         "ophelia",
         "hamlet"
@@ -1094,7 +1096,7 @@
       "reference": "3.2.213",
       "stage": "act-3",
       "context": "Watching the Player Queen swear she will never remarry.",
-      "analysis": "Asked to judge a play about a widow’s promise, Gertrude gives a critic’s verdict on the acting, and not a wife’s answer to the charge. Whether that is composure or blindness is the closest the play comes to telling us what she knows, and it declines to decide.",
+      "analysis": "To ‘protest’ here is to promise, and ‘methinks’ means I think. In the play a queen has promised that she will never marry again. Gertrude has done so.",
       "themes": [
         "seeming",
         "memory"
@@ -1119,7 +1121,7 @@
       "reference": "3.3.36",
       "stage": "act-3",
       "context": "Alone, trying to pray, immediately after the play has broken up.",
-      "analysis": "This is the moment the audience stops needing the Ghost: the confession comes from the murderer, unprompted, with nobody listening. Shakespeare gives the proof to the theatre and withholds it from Hamlet, who walks in forty lines later and sees only a man at his devotions.",
+      "analysis": "‘Rank’ here means having a bad smell. Claudius is alone and trying to pray. He goes on to say that he murdered his brother.",
       "themes": [
         "revenge",
         "mortality"
@@ -1144,7 +1146,7 @@
       "reference": "3.3.97",
       "stage": "act-3",
       "context": "Rising from his knees, seconds after Hamlet has left without killing him.",
-      "analysis": "The couplet is a joke at Hamlet’s expense that Hamlet never hears: he spared a man whose prayer was not working. The crossed pattern of words and thoughts, up, below, words, thoughts, makes the failure sound like a law of physics.",
+      "analysis": "Claudius has been trying to pray. Hamlet has just seen him, and has decided not to kill him while he is praying.",
       "themes": [
         "revenge",
         "seeming"
@@ -1169,7 +1171,7 @@
       "reference": "4.4.31",
       "stage": "act-4",
       "context": "On a plain in Denmark, watching Fortinbras’s army march towards Poland.",
-      "analysis": "‘Inform against’ is legal language for turning informer, so Hamlet describes the world as a witness giving evidence against him. It is his last soliloquy, and the resolution it reaches is immediately undercut by the fact that he is being escorted onto a ship to England as he speaks it.",
+      "analysis": "To ‘inform against’ is to accuse, and to ‘spur’ is to drive on. Hamlet has just seen an army on its way to fight for a small piece of land. This is his last soliloquy.",
       "themes": [
         "revenge",
         "surveillance"
@@ -1195,7 +1197,7 @@
       "reference": "5.1.169",
       "stage": "act-5",
       "context": "In the churchyard, holding a skull the gravedigger has identified.",
-      "analysis": "It is the first death in the play he can speak about without a theory, and the reason is that he has a name and a memory to attach to the bone. The scene is in prose, and the joking goes on around him: the play’s most affecting moment about mortality is set in a workplace where corpses are routine.",
+      "analysis": "‘Jest’ means joking, and ‘fancy’ is imagination. Yorick was the king’s jester when Hamlet was a boy. The line is often wrongly quoted as ‘I knew him well’.",
       "themes": [
         "mortality",
         "memory"
@@ -1220,7 +1222,7 @@
       "reference": "5.2.10",
       "stage": "act-5",
       "context": "Telling Horatio how he found and rewrote the sealed commission on board ship.",
-      "analysis": "He credits providence in the middle of an account of his own forgery, seal and all. The Hamlet of Act V explains his actions after he has taken them, and the change of tense is the change in the man: less deliberation, more report.",
+      "analysis": "A ‘divinity’ is a god, and to ‘rough-hew’ is to cut roughly into shape. Hamlet is telling Horatio how he escaped being killed in England.",
       "themes": [
         "revenge",
         "memory"
@@ -1243,7 +1245,7 @@
       "reference": "5.2.197",
       "stage": "act-5",
       "context": "To Horatio, who has offered to call off the fencing match.",
-      "analysis": "Set this against ‘To be, or not to be’: the same question about dying, answered now in prose, in one sentence, with no metaphors. He has stopped arguing, and the calm is closer to exhaustion than to peace, and the plot takes advantage of it straight away.",
+      "analysis": "‘Aught’ means anything, and ‘betimes’ means early. Horatio has told Hamlet not to fight Laertes if he does not want to.",
       "themes": [
         "mortality",
         "revenge"
@@ -1268,7 +1270,7 @@
       "reference": "5.2.336",
       "stage": "act-5",
       "context": "Dying, having given his vote for the succession and told Horatio to report the circumstances.",
-      "analysis": "His last act is administrative: a vote, a request for an accurate account, and then nothing. ‘The rest’ means both what remains to be said and what remains of him, and the man who could not stop talking hands the talking over and stops.",
+      "analysis": "To ‘solicit’ here is to urge. Hamlet has been poisoned. These are his last words. The Folio of 1623 adds ‘O, o, o, o’.",
       "themes": [
         "memory",
         "mortality"
@@ -1295,7 +1297,7 @@
     {
       "year": 1570,
       "label": "Belleforest retells Amleth in the Histoires tragiques",
-      "detail": "The French version that carried the Danish story into sixteenth-century print and, in some form, to Shakespeare.",
+      "detail": "A French version of the story. Shakespeare may have known it directly or through an earlier play about Hamlet, which is now lost.",
       "kind": "context"
     },
     {
@@ -1331,13 +1333,13 @@
     {
       "year": 1623,
       "label": "The First Folio text",
-      "detail": "It prints material the Second Quarto lacks and leaves out material the Quarto has, so the two are independent witnesses, and neither is a draft of the other.",
+      "detail": "It prints some lines that the Second Quarto lacks and leaves out others. Scholars disagree about how the two texts are related.",
       "kind": "work"
     },
     {
       "year": 1661,
       "label": "Thomas Betterton plays Hamlet after the theatres reopen",
-      "detail": "The beginning of the long tradition in which the part is treated as the measure of an actor.",
+      "detail": "He goes on playing the part until he is over seventy.",
       "kind": "reception"
     },
     {
@@ -1364,7 +1366,7 @@
       "name": "Kronborg Castle, Helsingør",
       "lat": 56.039,
       "lon": 12.6214,
-      "note": "The fortress on the sound that gave Shakespeare his Elsinore, guarding the narrowest crossing into the Baltic."
+      "note": "The Danish castle on which Elsinore is based. It stands where the strait between Denmark and Sweden is narrowest."
     },
     {
       "name": "The Øresund",

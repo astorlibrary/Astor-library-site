@@ -245,7 +245,7 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
     '<div class="season-wrap season-content"><section class="season-introduction credits-rights"><h2>The rights</h2><div>' +
     '<p>Pictures from The Metropolitan Museum of Art are released by the Museum under Creative Commons Zero, and those from Wellcome Collection carry the Public Domain Mark: both may be used for any purpose. The British Library released its scans of the 1843 <cite>Christmas Carol</cite> plates, and the 1845 <cite>Chimes</cite> pages come from the University of California Libraries’ copy on the Internet Archive, recorded there as not in copyright.</p>' +
     '<p>Every artist here died more than seventy years ago. In the United Kingdom a faithful photograph or scan of a flat work that is out of copyright does not create a new copyright, so the reproductions are as free to use as the originals.</p>' +
-    '<p>Pictures are cropped to the printed area and resized, and nothing else is changed: no retouching, recolouring or redrawing. Where a crop leaves out part of a picture, the caption says “detail”. Where an artist did not sign a plate, the credit says how the attribution was made.</p></div></section>' +
+    '<p>Pictures are cropped to the printed area and resized, and nothing else is changed: no retouching, recolouring or redrawing. Where a crop leaves out part of a picture, the caption says ‘detail’. Where an artist did not sign a plate, the credit says how the attribution was made.</p></div></section>' +
     groups + workGroups + '</div></main>' + footer;
   fs.mkdirSync('picture-credits', { recursive: true });
   fs.writeFileSync('picture-credits/index.html', page);
@@ -265,7 +265,7 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
 function cover(b, extra = '') {
   const src = thumbnails[b.image] || b.image;
   const small = src.replace(/\.jpg$/, '-360.jpg');
-  const srcset = src.startsWith('/assets/book-thumbs/') && fs.existsSync(small.slice(1)) ? ' srcset="' + e(small) + ' 360w, ' + e(src) + ' 720w" sizes="240px"' : '';
+  const srcset = src.startsWith('/assets/book-thumbs/') && fs.existsSync(small.slice(1)) ? ' srcset="' + e(small) + ' 320w, ' + e(src) + ' 640w" sizes="240px"' : '';
   return '<img' + srcset + ' src="' + e(src) + '" alt="' + e(b.imageAlt) + '" width="240" height="360" loading="lazy"' + extra + '>';
 }
 // The title as the calendar gives it, without the old emphasis markers, and
