@@ -187,6 +187,19 @@ function stockPhraseFailures(fileName, text) {
   return found;
 }
 
+// Slips of setting that a reader can see: title marks that were never turned
+// into italics, an ampersand escaped twice, and a title run into the next word.
+function settingFailures(fileName, html) {
+  const body = html.replace(/<(script|style|head)\b[\s\S]*?<\/\1>/gi, '');
+  const found = [];
+  const marked = body.replace(/<[^>]+>/g, '').match(/(?<![\w*])\*[^*\n]{2,60}\*(?!\*)/);
+  if (marked) found.push(fileName + ' shows the title marks in "' + marked[0] + '"');
+  if (/&amp;amp;/.test(body)) found.push(fileName + ' shows an ampersand escaped twice');
+  const joined = body.match(/[^\s>]{1,30}<\/(?:em|cite)>(?!s\b)[A-Za-z]{2,}/);
+  if (joined) found.push(fileName + ' is missing a space after "' + joined[0] + '"');
+  return found;
+}
+
 for (const file of htmlFiles) {
   const html = fs.readFileSync(file, 'utf8');
   const fileName = relative(file);
@@ -200,6 +213,7 @@ for (const file of htmlFiles) {
     }
   }
 
+  failures.push(...settingFailures(fileName, html));
   if (!/<html\b[^>]*\blang="[^"]+"/i.test(html)) failures.push(fileName + ' is missing the page language');
   if (!/<meta\b[^>]*\bname="viewport"/i.test(html)) failures.push(fileName + ' is missing the viewport setting');
   if (!/<title>[^<]+<\/title>/i.test(html)) failures.push(fileName + ' is missing a page title');

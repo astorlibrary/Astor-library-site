@@ -208,8 +208,13 @@ function workPage(parts) {
     if (record.setting) facts.push(['Setting', esc(capital(String(record.setting).trim()))]);
     if (record.lengthNote) facts.push(['Length', esc(capital(String(record.lengthNote).trim()))]);
     if (book.collection) facts.push(['Collection', '<a href="' + esc(collectionHref || '/library/') + '">' + esc(book.collection) + '</a>']);
+    // A preface or a set of notes is described in roman, with the book that it
+    // names marked *like this* and set in italics; a named work is all italic.
+    const criticWork = work => (/\*|^(?:Introduction|Preface|Afterword|Letter|Lecture|Notes) (?:to|on)\b/.test(work)
+      ? esc(work).replace(/\*([^*]+)\*/g, '<cite>$1</cite>')
+      : '<cite>' + esc(work) + '</cite>');
     const critics = (record.criticalViews || []).map(view => '<li><a href="' + guide(guideSlug, 'context') + '"><strong>' + esc(view.critic) + '</strong>' +
-      '<span>' + (view.work ? '<cite>' + esc(view.work) + '</cite>, ' : '') + esc(view.year || '') + '</span></a></li>').join('');
+      '<span>' + (view.work ? criticWork(view.work) + ', ' : '') + esc(view.year || '') + '</span></a></li>').join('');
     const routes = [];
     routes.push('<a class="al-arrow" href="' + guide(guideSlug, 'context') + '">Context in the study guide</a>');
     if ((record.timeline || []).length) routes.push('<a class="al-arrow" href="/explore/timeline/?book=' + esc(guideSlug) + '">On the timeline</a>');

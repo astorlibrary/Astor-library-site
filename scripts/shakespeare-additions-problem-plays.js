@@ -18,7 +18,7 @@ module.exports = [
       { label: "26 December 1604", text: "The first recorded performance took place at court during James I’s Christmas celebrations." },
       { label: "Folio-only", text: "The play was first printed in the 1623 First Folio; no earlier quarto is known." },
       { label: "Two main sources", text: "Shakespeare reworked the Epitia story in Cinthio’s Hecatommithi and George Whetstone’s Promos and Cassandra." },
-      { label: "Problem comedy", text: "The First Folio calls it a comedy, while the later term “problem play” describes its unresolved moral and tonal strain." }
+      { label: "Problem comedy", text: "The First Folio calls it a comedy, while the later term ‘problem play’ describes its unresolved moral and tonal strain." }
     ],
     movements: [
       { label: "Movement I", title: "The Duke hands Vienna to Angelo", body: "The Duke says that people laugh at the laws because he has not enforced them, and he leaves Angelo in charge. Angelo begins at once to enforce an old law against sex outside marriage, and has Claudio arrested." },
@@ -38,7 +38,7 @@ module.exports = [
       },
       {
         label: "Act 2, Scene 4",
-        title: "“Who will believe thee, Isabel?”",
+        title: "‘Who will believe thee, Isabel?’",
         paragraphs: [
           "At first Angelo asks Isabella what she would do ‘if’ somebody offered to save her brother. She does not understand, or pretends not to, and in the end he has to say it plainly. When she threatens to tell the world he answers, ‘Who will believe thee, Isabel?’",
           "Angelo is a powerful man with a good reputation, and nobody else has heard what he said. He is right to think that she will not be believed: in the last act the Duke says that she must be mad, although he knows that she is telling the truth. Many modern productions have made audiences think of recent cases in which powerful men have been accused of abuse."
@@ -108,15 +108,15 @@ module.exports = [
     ],
     readings: [
       { label: "Act 1, Scene 3", title: "The making of the bond", paragraphs: [
-        "The loan scene begins as negotiation but repeatedly returns to memory. Shylock recalls Antonio calling him “misbeliever” and “cut-throat dog”, spitting upon him and attacking his business. Antonio does not deny the abuse; he says he is likely to repeat it. The pound of flesh therefore emerges from an existing history of humiliation, even while Shylock presents it as a “merry bond”.",
+        "The loan scene begins as negotiation but repeatedly returns to memory. Shylock recalls Antonio calling him ‘misbeliever’ and ‘cut-throat dog’, spitting upon him and attacking his business. Antonio does not deny the abuse; he says he is likely to repeat it. The pound of flesh therefore emerges from an existing history of humiliation, even while Shylock presents it as a ‘merry bond’.",
         "Antonio is sure that his ships will come home and is not afraid to sign. Bassanio does not like it, but lets him. We cannot tell whether Shylock already means to use the bond. In an aside at the start of the scene he says that he hates Antonio and will take revenge if he ever has him at a disadvantage. When he makes the offer he says that he wants to be friends."
       ] },
-      { label: "Act 3, Scene 1", title: "“Hath not a Jew eyes?”", paragraphs: [
+      { label: "Act 3, Scene 1", title: "‘Hath not a Jew eyes?’", paragraphs: [
         "Shylock begins from shared embodiment: Jews and Christians have the same senses, wounds, illnesses and vulnerability to weather and weapons. The repeated questions make denial sound absurd. Yet the speech does not stop at a plea for recognition. He says he will follow the Christians’ own example of revenge, so the plea for a common humanity ends in his resolve to pursue Antonio.",
         "The first part of the speech is often quoted without the end. Salarino and Salanio have been mocking him about his daughter, and he is angry. What he says about the way he has been treated is true. He is also planning a man’s death. Audiences have disagreed about him ever since, and actors have to decide how much sympathy to ask for."
       ] },
       { label: "Act 4, Scene 1", title: "Mercy", paragraphs: [
-        "Portia’s “quality of mercy” speech imagines mercy as voluntary, reciprocal and greater than royal power. Shylock is unmoved: the court has given him no reason to trust a Christian appeal that asks him alone to give up a lawful claim. Portia saves Antonio by reading the law even more literally than Shylock: the bond gives flesh, she argues, but no blood.",
+        "Portia’s ‘quality of mercy’ speech imagines mercy as voluntary, reciprocal and greater than royal power. Shylock is unmoved: the court has given him no reason to trust a Christian appeal that asks him alone to give up a lawful claim. Portia saves Antonio by reading the law even more literally than Shylock: the bond gives flesh, she argues, but no blood.",
         "The reversal tests Portia’s own principle. Once Shylock is defeated, the court threatens his life, divides his estate and accepts Antonio’s demand that he convert. Mercy is offered only after resistance has become impossible. A close reading should therefore follow the distance between Portia’s radiant account of mercy and the coercive settlement enacted in its name. The contradiction belongs to the scene itself, and modern discomfort did not invent it."
       ] }
     ],
@@ -134,7 +134,7 @@ module.exports = [
       { name: "Nerissa", body: "Nerissa is Portia’s companion, confidante and partner in disguise. She reads Portia’s suitors shrewdly and creates a parallel ring test for Gratiano. Her presence stops Portia’s plot from appearing solitary: the women plan, travel, perform legal identities and control the final disclosures together." }
     ],
     questions: [
-      { title: "What does the play let Shylock say, and what does its ending take from him?", body: "Compare the loan scene, the report of Jessica’s flight, the “Hath not a Jew eyes?” speech and the trial. Attend to moments when Shylock is permitted interiority, memory and grief, then examine how the final judgement removes his property, religion and voice. This prevents either his sympathetic speeches or his violent demand from being read in isolation." },
+      { title: "What does the play let Shylock say, and what does its ending take from him?", body: "Compare the loan scene, the report of Jessica’s flight, the ‘Hath not a Jew eyes?’ speech and the trial. Attend to moments when Shylock is permitted interiority, memory and grief, then examine how the final judgement removes his property, religion and voice. This prevents either his sympathetic speeches or his violent demand from being read in isolation." },
       { title: "Does Portia practise the mercy she describes?", body: "Place the mercy speech beside every stage of Shylock’s defeat. Ask when mercy is voluntary, who is allowed to request it and what choices remain once it is granted. Portia’s legal brilliance is real, but the scene’s ethical difficulty lies in the difference between saving Antonio and deciding what may then be done to Shylock." },
       { title: "What kind of bond joins Antonio and Bassanio?", body: "Follow their language of sacrifice, debt and love from the opening loan to the ring scene. Portia’s marriage leaves Antonio’s claim standing, and the last act sets the two claims against each other. Antonio once risks his flesh for Bassanio and later pledges his soul as security for Bassanio’s fidelity, making emotional loyalty sound repeatedly like a dangerous contract." }
     ],
@@ -239,7 +239,7 @@ module.exports = [
       { label: "Movement V", title: "The statue", body: "The papers and other objects that were left with the baby prove that Perdita is Leontes’s daughter, so she is able to marry Florizel, and the two kings are friends again. Paulina takes everyone to see a statue of Hermione, which has been made to look sixteen years older. Music plays and the statue moves. Hermione embraces Leontes and speaks to her daughter. She says that she has kept herself alive in the hope of seeing her again, and explains no more than that." }
     ],
     readings: [
-      { label: "Act 1, Scene 2", title: "“Too hot, too hot!”", paragraphs: [
+      { label: "Act 1, Scene 2", title: "‘Too hot, too hot!’", paragraphs: [
         "Hermione gives Polixenes her hand, and Leontes says to himself, ‘Too hot, too hot!’ Nobody has made him suspicious. He describes what he sees, ‘paddling palms and pinching fingers’, in words that make it sound indecent. He breaks off, starts again and uses puns on ‘play’ and ‘neat’. In one speech he seems to be asking whether a feeling can create something out of nothing. Editors have disagreed for centuries about exactly what it means.",
         "Some actors have played Leontes as if he had been jealous for a long time before the play begins. Others have made the change happen in front of the audience. Nobody at court agrees with him. Camillo tells him that the idea is a sickness, and in 2.1 the lords plead for the Queen. He answers that he does not need their advice, because his own knowledge is enough. No one has the power to stop him."
       ] },

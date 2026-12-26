@@ -405,7 +405,7 @@ module.exports = {
     ],
     closeReadings: [
       {
-        phrase: '‘A True History’',
+        phrase: 'A True History',
         title: 'The claim to truth',
         body: [
           'In the 1680s a great many works of fiction were called histories, and some of them were called true ones, so the words on the title page would not have told a buyer whether the story had really happened.',
@@ -413,7 +413,7 @@ module.exports = {
         ]
       },
       {
-        phrase: '‘The Royal Slave’',
+        phrase: 'The Royal Slave',
         title: 'The title',
         body: [
           'The title puts together two words that Behn’s readers would have expected to be opposites. What shocks the narrator is that a prince has been made a slave. She is much less troubled by the slavery of the people whom he sold.',
@@ -421,7 +421,7 @@ module.exports = {
         ]
       },
       {
-        phrase: '‘an eye-witness’',
+        phrase: 'an eye-witness',
         title: 'The narrator’s voice',
         body: [
           '‘I was myself an eye-witness to a great part of what you will find here set down,’ the narrator says, and adds that Oroonoko told her the rest. She was away from the plantation when he was whipped and again when he died, and explains why each time. She had also been asked by the other colonists to keep him talking, and to find out what he meant to do.',

@@ -114,7 +114,7 @@ module.exports = [
     movementIntro: 'The play covers twenty-four years. The first day and the last are shown at length, and the years between them pass quickly.',
     movements: [
       { label: 'Choice', title: 'Faustus turns from his studies to magic', body: 'Faustus reviews the subjects that he has studied and finds that none of them gives him the power he wants. Valdes and Cornelius encourage him to take up magic.' },
-      { label: 'Bargain', title: 'Mephistopheles, and the contract signed in blood', body: 'Mephistopheles describes the pain of losing heaven. Faustus offers his soul to Lucifer all the same, signs the deed in blood and disregards the words “Homo, fuge” (‘fly, man’) when they appear on his arm.' },
+      { label: 'Bargain', title: 'Mephistopheles, and the contract signed in blood', body: 'Mephistopheles describes the pain of losing heaven. Faustus offers his soul to Lucifer all the same, signs the deed in blood and disregards the words ‘Homo, fuge’ (‘fly, man’) when they appear on his arm.' },
       { label: 'Diversion', title: 'Faustus wavers, and the Seven Deadly Sins', body: 'The Good and Evil Angels argue over him. When he asks who made the world and calls on Christ, Lucifer comes in person and entertains him with the Seven Deadly Sins.' },
       { label: 'Diminishment', title: 'The Emperor’s court, the ostlers and the horse-courser', body: 'Faustus plays tricks on the Pope, entertains the Emperor and the Duke of Vanholt, and cheats a horse-dealer. He had planned to command emperors.' },
       { label: 'Last hour', title: 'The Old Man, Helen, and the last hour', body: 'An Old Man makes a final appeal. Faustus asks for Helen instead. In the last hour he begs for more time, then for somewhere to hide, and then to be turned into air or water.' }
@@ -126,14 +126,14 @@ module.exports = [
         title: 'Faustus misreads scripture',
         paragraphs: [
           'The opening soliloquy goes through the university subjects in order. Medicine will not do because it cannot make men live for ever, and law is about ‘paltry legacies’. When he comes to divinity he reads out two verses of the Bible about sin and death and stops before the end of each.',
-          'He then imagines the magician as “a mighty god”. His learning gives him splendid language for this, but it has not made him a careful reader.'
+          'He then imagines the magician as ‘a mighty god’. His learning gives him splendid language for this, but it has not made him a careful reader.'
         ]
       },
       {
         label: 'Hell',
         title: 'Mephistopheles',
         paragraphs: [
-          '“Why, this is hell, nor am I out of it,” Mephistopheles tells him. Faustus has supposed that hell is a place, and will later call it a fable. Mephistopheles has seen the face of God, and for him hell is the loss of it, which goes with him everywhere.',
+          '‘Why, this is hell, nor am I out of it,’ Mephistopheles tells him. Faustus has supposed that hell is a place, and will later call it a fable. Mephistopheles has seen the face of God, and for him hell is the loss of it, which goes with him everywhere.',
           'Faustus thinks that he has gained a servant, but Mephistopheles serves Lucifer and does only what Lucifer allows. He warns Faustus plainly, before the deed is signed, what it is like to be damned, and Faustus pays no attention.'
         ]
       },
@@ -142,7 +142,7 @@ module.exports = [
         title: 'The final hour',
         paragraphs: [
           'The last soliloquy covers an hour in about sixty lines. The clock strikes eleven, half past and twelve, and Faustus asks in turn for the earth to hide him, for the stars to draw him up like a mist, and for his soul to be changed into drops of water. None of these prayers is answered.',
-          'Much of the time he is asking for delay, or to stop existing, and only now and then for forgiveness. “I’ll burn my books” are almost his last words, spoken when the devils are already on stage.'
+          'Much of the time he is asking for delay, or to stop existing, and only now and then for forgiveness. ‘I’ll burn my books’ are almost his last words, spoken when the devils are already on stage.'
         ]
       }
     ],

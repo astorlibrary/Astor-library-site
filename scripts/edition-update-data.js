@@ -142,7 +142,7 @@ const editionUpdateBooks = [
       'Redlaw, who teaches chemistry in an old London college, is haunted by memories of a neglected childhood, a lost love and his sister’s death. On Christmas Eve a phantom in his own likeness offers to let him forget every sorrow, wrong and trouble he has known, and he agrees.',
       'The phantom then tells him that he will pass the gift to everyone he meets. As people lose their painful memories they also become ungrateful and unkind. A happy family begins to quarrel, and an old man turns away from his dying son.',
       'Milly Swidger, the keeper’s wife, is not affected. She has lost a child, and says that remembering it makes her kinder to others. A street child whom she has taken in is not affected either, because he has never been treated kindly and has nothing to forget.',
-      'The concluding stage-history essay follows Dickens’s permission for Pepper to use a scene from the book in the optical illusion later called Pepper’s Ghost. Pepper recorded that the scene ran for fifteen months.'
+      'The last essay is about the stage. Dickens allowed Professor Pepper to use a scene from the book to show the optical illusion now called Pepper’s Ghost, and Pepper said that it ran for fifteen months.'
     ],
     editorial: [
       'Dickens’s spelling, capitals and paragraphing are kept; quotation marks and dashes are made consistent and obvious misprints corrected. The notes come outside the story, and unfamiliar words are gathered in a glossary.',

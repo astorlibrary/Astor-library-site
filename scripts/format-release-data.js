@@ -209,7 +209,7 @@ const books = [
       '<em>Lyrical Ballads</em> was first published anonymously in 1798. Most of the poems are by Wordsworth, and Coleridge contributed four, including the longest.',
       'The selection includes Coleridge’s original 1798 Rime of the Ancyent Marinere alongside Wordsworth’s ‘We Are Seven’, ‘The Thorn’, ‘The Idiot Boy’ and ‘Tintern Abbey’.',
       'The Lucy poems, ‘Nutting’, ‘The Old Cumberland Beggar’ and ‘Michael’ represent the enlarged 1800 edition. Each work appears in the form in which it first entered Lyrical Ballads.',
-      'Original notes and summaries trace unfamiliar words, people, books, landscapes and events, while supporting essays explain the collaboration, publication, reception and later history of the poems.'
+      'The notes explain unfamiliar words, people and places, and the essays describe how the two poets worked together, how the book was published and what readers thought of it.'
     ],
     editorial: [
       'Spelling, punctuation and capitals follow the 1798 or 1800 text; the poets’ later revisions are not used.',
@@ -895,7 +895,7 @@ const remainingBooks = [
       'None of the twelve stories was originally written for Halloween. Their place in the holiday developed later as ghosts, witches, haunted houses, black cats and supernatural storytelling became part of American October.',
       'Washington Irving is represented by ‘The Legend of Sleepy Hollow’ and ‘The Devil and Tom Walker’; Nathaniel Hawthorne by ‘Young Goodman Brown’ and ‘The Minister’s Black Veil’.',
       'The collection also includes Poe’s ‘The Fall of the House of Usher’, ‘The Black Cat’ and ‘The Tell-Tale Heart’; Bierce’s ‘The Boarded Window’ and ‘The Damned Thing’; Gilman’s The Yellow Wall-Paper; Freeman’s ‘The Shadows on the Wall’; and Lovecraft’s ‘The Outsider’.',
-      'Story notes return each work to its original publication setting, while the introduction and chronology explain how American Halloween customs developed during the nineteenth and early twentieth centuries.'
+      'Story notes say where and when each story was first published. The introduction and the chronology explain how American Halloween customs developed in the nineteenth and early twentieth centuries.'
     ],
     editorial: [
       'The history of publication shows where each story first appeared, and when it began to be printed for Halloween.',

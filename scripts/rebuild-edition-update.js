@@ -108,32 +108,37 @@ function assetPath(file) {
 
 const { firstSentence } = require('./text-excerpt');
 
+// Titles marked *like this* in the running text are set in italics.
+function prose(text) {
+  return escapeHtml(text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+}
+
 function paragraphs(values) {
-  return values.map(value => '<p>' + escapeHtml(value) + '</p>').join('');
+  return values.map(value => '<p>' + prose(value) + '</p>').join('');
 }
 
 function supportingFigure(image) {
-  return `<figure class="book-document-figure"><img src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt)}" loading="lazy" decoding="async"><figcaption><span>${escapeHtml(image.caption)}</span><small>${escapeHtml(image.credit)} · <a href="${escapeHtml(image.sourceUrl)}">Image record</a> · ${escapeHtml(image.license)}</small></figcaption></figure>`;
+  return `<figure class="book-document-figure"><img src="${escapeHtml(image.src)}" width="${Number(image.width)}" height="${Number(image.height)}" alt="${escapeHtml(image.alt.replace(/\*/g, ''))}" loading="lazy" decoding="async"><figcaption><span>${prose(image.caption)}</span><small>${escapeHtml(image.credit)} · <a href="${escapeHtml(image.sourceUrl)}">Image record</a> · ${escapeHtml(image.license)}</small></figcaption></figure>`;
 }
 
 function enrichedBookSections(book, enrichment) {
   const work = sectionOverride('work', book.slug);
   const movements = enrichment.movements.map((item, index) => `<article><span>${String(index + 1).padStart(2, '0')}</span><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
-  const closeReadings = enrichment.closeReadings.map(item => `<article><p class="book-reading-phrase">“${escapeHtml(item.phrase)}”</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
+  const closeReadings = enrichment.closeReadings.map(item => `<article><p class="book-reading-phrase">‘${escapeHtml(item.phrase)}’</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
   const contexts = enrichment.contexts.map(item => `<article><p class="year">${escapeHtml(item.label)}</p><h3>${escapeHtml(item.title)}</h3>${paragraphs(item.body)}</article>`).join('');
-  const chronology = enrichment.chronology.map(item => `<article><time>${escapeHtml(item.date)}</time><div><h3>${escapeHtml(item.title)}</h3><p>${escapeHtml(item.body)}</p></div></article>`).join('');
+  const chronology = enrichment.chronology.map(item => `<article><time>${escapeHtml(item.date)}</time><div><h3>${prose(item.title)}</h3><p>${prose(item.body)}</p></div></article>`).join('');
 
   return `<section class="book-editorial-opening" id="work">
     <div><p class="kicker">Reader’s guide</p><h2>${work.heading}</h2>${work.note ? '<p class="book-editorial-note">' + work.note + '</p>' : ''}</div>
     <div class="book-editorial-lead"><h3 class="book-editorial-thesis">${escapeHtml(enrichment.heading)}</h3>${paragraphs(enrichment.introduction)}</div>
   </section>
-  <section class="section-title book-section-heading" id="structure"><p class="kicker">How the work moves</p><h2>${escapeHtml(enrichment.movementHeading)}</h2><p>${escapeHtml(enrichment.movementDeck)}</p></section>
+  <section class="section-title book-section-heading" id="structure"><p class="kicker">How the work moves</p><h2>${escapeHtml(enrichment.movementHeading)}</h2><p>${prose(enrichment.movementDeck)}</p></section>
   <section class="book-movement-grid">${movements}</section>
-  <section class="section-title book-section-heading" id="archive"><p class="kicker">From the archive</p><h2>${escapeHtml(enrichment.archiveHeading)}</h2><p>${escapeHtml(enrichment.archiveDeck)}</p></section>
+  <section class="section-title book-section-heading" id="archive"><p class="kicker">From the archive</p><h2>${escapeHtml(enrichment.archiveHeading)}</h2><p>${prose(enrichment.archiveDeck)}</p></section>
   <section class="book-document-gallery">${enrichment.gallery.map(supportingFigure).join('')}</section>
-  <section class="section-title book-section-heading" id="close-reading"><p class="kicker">Close reading</p><h2>${escapeHtml(enrichment.closeReadingHeading)}</h2><p>${escapeHtml(enrichment.closeReadingDeck)}</p></section>
+  <section class="section-title book-section-heading" id="close-reading"><p class="kicker">Close reading</p><h2>${escapeHtml(enrichment.closeReadingHeading)}</h2><p>${prose(enrichment.closeReadingDeck)}</p></section>
   <section class="book-close-reading-grid">${closeReadings}</section>
-  <section class="section-title book-section-heading" id="history"><p class="kicker">History and context</p><h2>${escapeHtml(enrichment.contextHeading)}</h2><p>${escapeHtml(enrichment.contextDeck)}</p></section>
+  <section class="section-title book-section-heading" id="history"><p class="kicker">History and context</p><h2>${escapeHtml(enrichment.contextHeading)}</h2><p>${prose(enrichment.contextDeck)}</p></section>
   <section class="book-context-essays">${contexts}</section>
   <section class="book-chronology" aria-label="${escapeHtml(book.title)} chronology">${chronology}</section>`;
 }
@@ -180,8 +185,8 @@ function bookPage(book) {
   const readings = '<article class="prod-card prose-card">' + paragraphs(book.overview) + '</article>';
   // What the edition does with the text, in two plain paragraphs under the
   // section's own heading.
-  const contexts = '<article class="prod-card edition-method">' + book.editorial.filter(Boolean).map(text => '<p>' + escapeHtml(text) + '</p>').join('') + '</article>';
-  const topics = book.topics.map((topic, index) => '<article><span>' + String(index + 1).padStart(2, '0') + '</span><h3>' + escapeHtml(topic.title) + '</h3><p>' + escapeHtml(topic.body) + '</p></article>').join('');
+  const contexts = '<article class="prod-card edition-method">' + book.editorial.filter(Boolean).map(text => '<p>' + prose(text) + '</p>').join('') + '</article>';
+  const topics = book.topics.map((topic, index) => '<article><span>' + String(index + 1).padStart(2, '0') + '</span><h3>' + prose(topic.title) + '</h3><p>' + prose(topic.body) + '</p></article>').join('');
   const rangeCrumb = book.range === 'apocrypha'
     ? '<span aria-hidden="true">/</span><a href="/shakespeare/apocrypha/">Shakespeare Apocrypha</a>'
     : book.range === 'expanded'
@@ -200,7 +205,7 @@ function bookPage(book) {
     : `${sectionTitleBlock('work', 'About the work', book.slug)}
   <section class="astor-reading-grid astor-reading-grid-two">${readings}</section>`;
   const sources = enrichment
-    ? `<section class="section-title book-section-heading" id="sources"><p class="kicker">Sources and further reading</p><h2>${escapeHtml(enrichment.sourcesHeading)}</h2><p>${escapeHtml(enrichment.sourcesDeck)}</p></section><nav class="book-source-grid" aria-label="Sources used for ${escapeHtml(book.title)}">${enrichment.sources.map(source => `<a href="${escapeHtml(source.url)}"><strong>${escapeHtml(source.label)}</strong><span>${escapeHtml(source.note)}</span></a>`).join('')}</nav>`
+    ? `<section class="section-title book-section-heading" id="sources"><p class="kicker">Sources and further reading</p><h2>${escapeHtml(enrichment.sourcesHeading)}</h2><p>${prose(enrichment.sourcesDeck)}</p></section><nav class="book-source-grid" aria-label="Sources used for ${escapeHtml(book.title)}">${enrichment.sources.map(source => `<a href="${escapeHtml(source.url)}"><strong>${escapeHtml(source.label)}</strong><span>${escapeHtml(source.note)}</span></a>`).join('')}</nav>`
     : '';
   const choiceSection = editionChoice(book);
   const afterQuestions = enrichment ? [sources, choiceSection].filter(Boolean).join('\n') : choiceSection;
