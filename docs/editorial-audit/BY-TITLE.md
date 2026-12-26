@@ -16,6 +16,7 @@ Status: reviewed and corrected.
 - Colonel Sherburn was said to kill Boggs in front of a child; his daughter arrives just afterwards.
 - Jim was said to be able to walk out of an unlocked door; he is chained to a bed-leg in a padlocked hut.
 - The apology was called the hardest thing Huck ever did, which he does not say.
+- The timeline said that the argument about the last ten chapters had begun by 1910, with nothing to support it.
 
 **Checked against:**
 
@@ -23,6 +24,7 @@ Status: reviewed and corrected.
 - https://americanheritage.com/missing-huck-and-jim
 - https://muse.jhu.edu/article/440165/summary
 - https://marktwainproject.org/writings/huck-finn/editorial_matter/back_matter/appendixes/huck-finn-appendix-f/
+- https://www.snopes.com/fact-check/mark-twain-halleys-comet/
 
 ### The Adventures of Sherlock Holmes
 
@@ -229,6 +231,7 @@ Status: reviewed.
 - Record said the lovers died within a year of the fall of Alexandria; both died in the same month.
 - Generated study page printed years before Christ as negative numbers ('-31'); fixed in the generator.
 - Close reading claimed that a man who has seen Cleopatra 'cannot marry Octavia and mean it' as if the text said so.
+- A note put Antony’s speech about the clouds before his last defeat; it comes after it. Another said that Enobarbus dies alone in a ditch. He dies near Caesar’s camp, overheard by the sentries.
 
 **Checked against:**
 
@@ -456,6 +459,7 @@ Status: reviewed.
 - Performance entries dated 2005 (Globe) and 2012 (National Theatre) did not match real productions.
 - Philip Breen’s RSC production was described as Mediterranean.
 - Unsupported claims about Hull’s 1762 version and Phelps’s reviewers removed.
+- Fishermen from Corinth were said, as a fact, to have rescued Emilia. That is what Egeon believes; Emilia says in Act V that they took the babies from her by force.
 
 **Checked against:**
 
@@ -549,6 +553,7 @@ Status: reviewed.
 - Record misquoted Johnson, who allowed ‘many’ just sentiments, not ‘some’.
 - Record said the play punishes only the two characters who never ask for anything; unsupported.
 - Close reading presented the dandelion explanation of ‘golden lads’ as Warwickshire dialect. It rests on an anecdote published in 1971.
+- Posthumus and Iachimo were both said not to recognise each other in 5.2. Posthumus knows whom he is fighting.
 
 **Checked against:**
 
@@ -664,6 +669,7 @@ Status: reviewed and corrected.
 - A note counted 'my house' among the possessives in a line that does not contain it.
 - The secret was said to have been kept for eight years; that is the length of the marriage, and the loan came later.
 - Claim that three words caused the play to be banned removed; no evidence found.
+- A note on Rank’s remark about Krogstad said that neither man knows how Krogstad depends on Nora. Krogstad does know; it is Rank who does not.
 
 **Checked against:**
 
@@ -732,6 +738,7 @@ Status: reviewed and corrected.
 - The close reading spoke of the Duchess's widowhood in prison; Antonio is alive, though she believes that he is dead.
 - The page said that two children of the marriage are only apparently dead at the time of the tomb-maker's visit without explaining the wax figures; reworded.
 - A note counted sentences in a speech where it should have counted parts of one sentence.
+- The summary of 5.5 said that Ferdinand and Bosola wound each other. Each gives the other his death-wound.
 
 **Checked against:**
 
@@ -878,6 +885,7 @@ Status: reviewed and corrected.
 - Myrtle’s flat was called one room; it has a living-room, a dining-room, a bedroom and a bath.
 - Nick was called the only mourner; Gatsby’s father, Owl Eyes and some servants are there.
 - The Eggs were said to be described in Chapter 2 (they are in Chapter 1). Jordan’s moved golf ball was stated as fact, where the novel gives it as a rumour.
+- Tom was said to tell Wilson which car to look for. He tells him who owned it.
 
 **Checked against:** https://standardebooks.org/ebooks/f-scott-fitzgerald/the-great-gatsby/text/single-page
 
@@ -929,6 +937,7 @@ Status: reviewed.
 - Close reading treated modern editorial punctuation as evidence of how the speech is interrupted.
 - Book page said every staged Hamlet is cut; full-length productions exist.
 - Study page presented dramatic slogans as act headings.
+- Fortinbras was said to be held back by a treaty; it is his uncle, at Claudius’s request, who stops him.
 
 **Checked against:**
 
@@ -968,8 +977,12 @@ Status: reviewed and corrected.
 **Found:**
 
 - The glass beads alone were said to be worth several elephant tusks; Marlow says it of everything that the woman wears.
+- Achebe was quoted only in the later wording of his essay. The entry now gives both versions of the phrase.
 
-**Checked against:** 1902 Blackwood text (Internet Archive scan)
+**Checked against:**
+
+- 1902 Blackwood text (Internet Archive scan)
+- https://en.wikipedia.org/wiki/An_Image_of_Africa
 
 **Still uncertain:**
 
@@ -985,6 +998,7 @@ Status: reviewed.
 
 - A paraphrase of Johnson was inaccurate.
 - Close reading placed a scene on the eve of Shrewsbury when it comes earlier.
+- A remark of Prince Hal’s about Falstaff’s recruits was given to Westmoreland.
 
 **Checked against:** MIT/Globe text of the play
 
@@ -1201,6 +1215,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - Page said that Jane corresponded 'about a position teaching a child under fourteen'. Fourteen is the limit in her own advertisement; Mrs Fairfax offers one pupil under ten.
+- Four quotation notes gave the wrong question, or the wrong moment, for the line that they introduce.
 
 **Checked against:**
 
@@ -1218,6 +1233,7 @@ Status: reviewed.
 - Record said Calpurnia makes 'the only correct prediction anybody makes' about the Ides; the soothsayer and Artemidorus also warn Caesar.
 - Record said Portia and Calpurnia are 'both refused'; Brutus promises to tell Portia everything and Caesar at first agrees to stay at home.
 - Record gave Pompey's theatre as the place of the killing without saying that Shakespeare moves it to the Capitol.
+- Brutus’s soliloquy was timed at two in the morning, and Casca was called a senator. The play says neither.
 
 **Checked against:**
 
@@ -1237,6 +1253,7 @@ Status: reviewed.
 - Record said Arthur climbs down from the wall; he leaps.
 - Prince Henry was given an age that is not in the play.
 - Hubert was stated to be the Citizen of Angiers; this depends on Folio speech prefixes.
+- In the character map several labels could not be understood beside the name that they were printed with.
 
 **Checked against:** MIT/Globe text of the play
 
@@ -1258,6 +1275,7 @@ Status: reviewed.
 - Record said Lear says 'never' five times without noting that the quarto has three.
 - Book page said Edgar led the restoration of order in both texts: the last speech is given to Edgar in the Folio and to Albany in the quarto.
 - Book page implied Cordelia is simply hanged in Spenser; she hangs herself.
+- Gloucester was said to be speaking to Edgar when he remembers the mad beggar. He is speaking to the old man who leads him.
 
 **Checked against:**
 
@@ -1423,6 +1441,7 @@ Status: reviewed.
 - The context note for Isabella’s ‘If he, which is the top of judgement’ misdescribed the argument.
 - Record said that four marriages are ordered.
 - Record said that the Duke announces he is going to Poland.
+- Barnardine was said to be dragged out of his cell; he is called, and comes.
 
 **Checked against:**
 
@@ -1448,6 +1467,7 @@ Status: reviewed.
 - Book page called Leah Shylock's dead wife and Jessica's mother as fact; the play does not say so in terms.
 - Study page used slogans as act headings.
 - The note on disguise said ‘all three parts’ after naming two; Nerissa is now named.
+- Tubal was said to report from Genoa the sale of the ring; his report of the fourscore ducats is what comes from there.
 
 **Checked against:**
 
@@ -1595,6 +1615,7 @@ Status: reviewed and corrected.
 - The sentence about leaden circles was said to return for the last time just after a death; its four appearances are now described more exactly.
 - An opening sentence was said to withhold its verb for forty words.
 - The girlhood scene was dated thirty-four years earlier as if the text said so.
+- A scene in the park was put in the early afternoon; it is a little before noon.
 
 **Checked against:**
 
@@ -1643,6 +1664,7 @@ Status: reviewed and corrected.
 - The surname was said to be chosen over a breakfast table; not in the text.
 - Douglass's mother was said to have visited 'perhaps five times'; he says four or five.
 - A count in one note was six and should have been seven.
+- The character map said that Covey was hired by Thomas Auld. Covey took Douglass from him for a year.
 
 **Checked against:** Standard Ebooks text
 
@@ -1677,6 +1699,7 @@ Status: reviewed and corrected.
 - The ten-year delay was said to follow from Odysseus’s shouting his name to the Cyclops; seven of the ten years are spent on Calypso’s island.
 - Penelope was said to go on weaving after Telemachus sends her upstairs in Book 1; she weeps until Athene sends her to sleep.
 - The page used both Athena and Athene; Athene is now used throughout, as in the study guide.
+- The note on Troy said that Odysseus sails from it in the first line. The poem begins after the city has been sacked.
 
 **Checked against:** https://www.gutenberg.org/ebooks/1727
 
@@ -1816,6 +1839,7 @@ Status: reviewed and corrected.
 - 'Sibyl Vane is sacred' was said to contain the only exclamation marks that Dorian earns in the book.
 - The Importance of Being Earnest was said to open three months before the first trial; it was less than two.
 - The timeline said that Wilde declined to confirm the source of the yellow book, while the page said that he had named one. His letter says that it was partly suggested by A rebours.
+- The character map made James Vane the avenger of Dorian Gray; it is his sister whom he wants to avenge.
 
 **Checked against:**
 
@@ -1903,6 +1927,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - The guide said that the doctor’s list was painted on the sheet. The sheet says ‘Look out at the station’, and the list is in a letter to the old gentleman.
+- The signalman was said not to have slept for five days. He says that he has not had ten minutes’ sleep, because his son is ill, and the note now gives the reason.
 
 **Checked against:** https://www.gutenberg.org/ebooks/1874
 
@@ -1970,6 +1995,7 @@ Status: reviewed and corrected.
 - The context of the flag quotation said that Henry was taking the colours from a dying sergeant; the sentence comes just before the sergeant is hit, and he is dead when they seize it.
 - The close reading said that Jim Conklin dies by the roadside; he dies in a field.
 - The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece.
+- Hasbrouck was called the regiment’s officer. He is the lieutenant of Henry’s company.
 
 **Checked against:**
 
@@ -2016,6 +2042,7 @@ Status: reviewed.
 - Record said Margaret’s curses come true one by one, in order.
 - Record said Richard speaks for two hundred lines at the opening.
 - Close reading claimed that no other character confides in the audience so completely.
+- Hastings was said to go to his death ‘an hour’ after hearing about Pomfret; the play gives no such interval.
 
 **Checked against:**
 
@@ -2112,6 +2139,7 @@ Status: reviewed and corrected.
 - The place where Hester kneels in the last scaffold scene was wrongly described.
 - The timeline said that the novel puts Pearl’s birth in the early 1640s and also fifteen or twenty years after the settlement of Boston, which was in 1630. The novel gives no date, and the entry now explains how the date is worked out.
 - The close reading gave the age of Boston as a fact; it is the narrator’s reckoning.
+- The narrator was said never to pretend that the reader should believe in the letter. He says that he still has it and the papers, and will show them to anyone who asks.
 
 **Checked against:** https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter/text/single-page
 
@@ -2506,6 +2534,7 @@ Status: reviewed.
 - Record called stuprum the legal term for rape; it covers sexual crimes more widely.
 - Record said Marcus’s speech lasts forty lines; it is longer.
 - Book page credited Peter Brook’s 1955 production to the RSC, which was not founded until 1961. It was given at the Shakespeare Memorial Theatre, Stratford.
+- In 2.3 the emperor was said to find Quintus and Martius standing over the pit. Both have fallen in.
 
 **Checked against:**
 
@@ -2601,6 +2630,7 @@ Status: reviewed and corrected.
 - A note said that the governess never breaks the rule about writing to her employer; she writes in Chapter XVI to XVII, and Miles steals the letter.
 - The manuscript was said to have been kept for forty years; Douglas says that the governess has been dead ‘these twenty years’.
 - Mrs Grose was said to recognise the description of Quint ‘after being told what to expect’; the governess describes him and Mrs Grose supplies the name.
+- A note put Miles’s arrival on the day after the letter from the school, and another had Miss Jessel behind Flora instead of on the opposite bank.
 
 **Checked against:** https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page
 
@@ -2780,6 +2810,7 @@ Status: reviewed and corrected.
 - The first Martian was called the first alien in English fiction to be described so closely; unsupported.
 - A note said that ‘slain’ was repeated a number of times that did not match the passage; it now says that successive phrases begin with it.
 - The close reading said that a passage was eighty words long; it is about seventy.
+- The character map said that the narrator kills the curate. He strikes him down, and a Martian then drags the curate away.
 
 **Checked against:**
 
@@ -3786,6 +3817,21 @@ Status: reviewed and corrected.
 **Found:**
 
 - Double and single quotation marks were mixed between page types
+
+### Across the site: quotation notes timelines and character links
+
+Status: reviewed and corrected.
+
+**What was done:** The notes that say where each quotation comes from, the timelines, the places and the links between characters were read in every guide, and corrected where they were wrong, vague or repeated themselves
+
+**Found:**
+
+- Many timeline entries repeated their own heading or made a claim about influence that nothing supported. 79 entries, mostly in the timelines and the notes on places, were corrected.
+- Some notes introducing a quotation did not say who is speaking or what has just happened. The last of them were rewritten.
+- In the character map a label is printed next to the other character’s name, and many labels did not lead into a name, so that a reader saw ‘knights him, and comes to lean on him Philip Faulconbridge’. 363 labels were reworded so that they read as a sentence.
+- Links coming from another character stopped short (‘Fred nephew of’). The name is now printed at the end.
+
+**Checked against:** The text of each work
 
 ### Across the site: revision interface
 

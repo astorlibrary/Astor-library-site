@@ -26,34 +26,34 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Author pages | 45 | 31 |
 | Book pages | 161 | 161 |
 | Study guides (overview) | 109 | 100 |
-| Study guide sections | 654 | 626 |
+| Study guide sections | 654 | 634 |
 | Close readings | 90 | 90 |
 | Quiz and revision pages | 12 | 2 |
 | Seasonal collections | 9 | 9 |
 | Study edition pages | 36 | 36 |
-| **Total** | **1,156** | **1,075** |
+| **Total** | **1,156** | **1,083** |
 
-1,058 of these changed by more than ten words. The site had 1,323,179 words before and has 1,428,467 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+1,065 of these changed by more than ten words. The site had 1,323,179 words before and has 1,428,735 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
 | In the 109 records | Number | Wording changed |
 | --- | ---: | ---: |
 | Quotations with their notes | 2,595 | 2,427 |
-| Characters | 1,048 | 823 |
-| Themes | 715 | 641 |
+| Characters | 1,048 | 869 |
+| Themes | 715 | 642 |
 | Techniques | 746 | 667 |
-| Timeline entries | 1,270 | 521 |
-| Places | 626 | 228 |
-| Critics | 174 | 47 |
-| Sections of summary | 631 | 595 |
-| **Total** | **7,805** | **5,949** |
+| Timeline entries | 1,270 | 571 |
+| Places | 626 | 235 |
+| Critics | 174 | 48 |
+| Sections of summary | 631 | 596 |
+| **Total** | **7,805** | **6,055** |
 
-Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,130 of them were changed.
+Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,235 of them were changed.
 
 ## What “reviewed” means here
 
-- Every page belongs to one of 253 audit entries, and the writing behind every entry was read.
+- Every page belongs to one of 254 audit entries, and the writing behind every entry was read.
 - Quotations in the guides are checked against the public-domain texts by `scripts/verify-quotations.js`. Claims about plot, speaker, order and place were checked against the texts named in each entry.
 - Claims about publication, performance, film and biography were checked against reference sources where a source could be reached. Many were not, and those are listed as uncertain.
 - Every author page has now been compared with at least one reference work, usually an encyclopaedia. The *Oxford Dictionary of National Biography* needs a subscription and was not used.
@@ -62,7 +62,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-533 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+564 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -82,6 +82,8 @@ The technique named beside a quotation is also the right answer in the technique
 Every guide also prints its own definition of the literary terms it uses. All 746 were read, and 450 were rewritten in plain words because they were abstract, tried to be clever or did not agree with the site’s glossary.
 
 The notes on single chapters and scenes were often lists of images without a verb, which meant nothing to a reader who did not know the book. 485 were rewritten as sentences that say who does what, and several mistakes were corrected on the way. In *A Connecticut Yankee*, for example, two chapters had been given events that belong to the opening section.
+
+In the character map each link between two characters is printed beside a name, and many of the old labels did not make sense there: ‘knights him, and comes to lean on him Philip Faulconbridge’. 363 were reworded, and each link now shows both names.
 
 ## Before and after
 
@@ -124,6 +126,7 @@ The notes on single chapters and scenes were often lists of images without a ver
 - Twelve covers were remade at a higher resolution from the original files in the repository, and phones and high-density screens are now given the right size. No cover was redrawn or recoloured.
 - Every published page was measured at 320 and 390 pixels wide. On 30 pages a long link or word ran past the edge of the screen and was cut off; all now wrap. No page scrolls sideways.
 - Scene labels no longer run into their text on phones, and the collection tiles fit a 320-pixel screen.
+- The character map now prints both names on every link; before, some lines stopped short, as in ‘Fred nephew of’.
 - In some guides quotations stood out of order within an act. They now follow the order of the play.
 - Screens were checked in Chromium at phone sizes, not on physical phones.
 - No address, purchasing link, ISBN, price, account function or Astor Pro page was changed.
