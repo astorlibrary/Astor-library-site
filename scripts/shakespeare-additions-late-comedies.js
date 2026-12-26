@@ -332,8 +332,8 @@ module.exports = [
     date: "c. 1601",
     deck: "Shipwrecked on the coast of Illyria, and believing her twin brother drowned, Viola dresses as a young man and goes to work for Duke Orsino, who sends her to woo the Countess Olivia for him. Olivia falls for Viola. Meanwhile Olivia’s uncle, Sir Toby Belch, and her maid, Maria, trick the steward Malvolio into wearing yellow stockings, cross-gartered.",
     edition: [
-      "This Astor Library Edition presents the complete play with scene summaries, line numbering and explanatory notes. Its guidance keeps track of the twin plot and the movement between Orsino’s court and Olivia’s household, while giving songs, jokes and shifts in address the attention they require in performance.",
-      "The contextual sections explain the festive associations of Twelfth Night, the first recorded performance at the Middle Temple in 1602 and the theatrical effect of Viola’s disguise on a stage where female roles were originally played by boys. The play’s chief narrative source is set beside Shakespeare’s changes to Olivia, Malvolio, Feste and the disorderly household plot.",
+      "This Astor Library Edition contains the complete play with scene summaries, line numbers and explanatory notes.",
+      "Other sections explain what Twelfth Night was, the first recorded performance at the Middle Temple in 1602, and how a boy actor would have played Viola. They also compare the play with the story that Shakespeare used.",
       "There are close readings on love, mourning, disguise and the treatment of Malvolio, and on what happens to Antonio, Malvolio and Feste at the end."
     ],
     facts: [
@@ -358,27 +358,27 @@ module.exports = [
       {
         label: "Movement one",
         title: "Viola becomes Cesario",
-        body: "Viola reaches Illyria believing that her twin brother Sebastian has drowned. With the Captain’s help, she dresses as a young man, takes the name Cesario and enters Orsino’s service. Orsino is absorbed in his love for Olivia, who has withdrawn from courtship while mourning her brother."
+        body: "Viola is shipwrecked in Illyria, and thinks that her twin brother Sebastian has drowned. The Captain helps her to dress as a young man. She calls herself Cesario and goes to work for Orsino. Orsino is in love with Olivia, who is in mourning for her brother and will not see him."
       },
       {
         label: "Movement two",
         title: "Viola and Olivia",
-        body: "Orsino sends Cesario to plead his cause, and Olivia falls for the messenger. A ring sent after Cesario reveals the new love to Viola, who has herself fallen for Orsino. Elsewhere, Sebastian is alive and travelling with Antonio, the sailor who rescued him and whose attachment places him in danger."
+        body: "Orsino sends Cesario to tell Olivia that he loves her, and Olivia falls in love with Cesario. She sends a ring after him, and Viola understands what has happened. Viola is in love with Orsino. Sebastian is alive, and is travelling with Antonio, the sailor who rescued him. Antonio has enemies in Illyria."
       },
       {
         label: "Movement three",
         title: "Malvolio gulled",
-        body: "Sir Toby, Sir Andrew, Maria and Feste turn a late-night confrontation with Malvolio into an elaborate trick. Maria imitates Olivia’s handwriting and leaves a letter designed to awaken Malvolio’s fantasy of marrying his mistress. The practical joke grows from festive resistance to authority into a plan capable of taking away another person’s liberty."
+        body: "Sir Toby, Sir Andrew and Feste are singing late at night, and Malvolio tells them to stop. Maria writes a letter in Olivia’s handwriting and leaves it where Malvolio will find it. He reads it, and believes that Olivia wants to marry him."
       },
       {
         label: "Movement four",
         title: "Yellow stockings and crossed identities",
-        body: "Malvolio follows the letter’s instructions, appearing before the grieving Olivia smiling, cross-gartered and dressed in yellow. She believes him ill, and the plotters confine him in darkness. At the same time, Sir Toby engineers a duel between the terrified Cesario and Sir Andrew. Antonio intervenes, mistakes Viola for Sebastian and is bewildered when she cannot recognise him."
+        body: "The letter tells Malvolio to smile and to wear yellow stockings with cross-garters. Olivia thinks that he has gone mad, and he is locked in a dark room. Sir Toby tricks Cesario and Sir Andrew into fighting a duel. Antonio stops it, because he thinks that Viola is Sebastian. He is arrested, and Viola does not know him."
       },
       {
         label: "Movement five",
         title: "Sebastian",
-        body: "Sebastian is repeatedly taken for Cesario and accepts Olivia’s sudden offer of marriage. When both twins finally appear together, the central confusions clear: Olivia has married Sebastian, and Orsino turns towards Viola. Malvolio proves the letter was forged and leaves promising revenge. Feste remains to sing of wind, rain and the world beyond the holiday."
+        body: "Olivia meets Sebastian, thinks that he is Cesario, and marries him. When the twins are seen together everyone understands. Orsino asks Viola to marry him. Malvolio shows Olivia the letter, and she tells him that Maria wrote it. He says that he will have his revenge. Feste sings a song at the end."
       }
     ],
     readings: [
@@ -386,24 +386,24 @@ module.exports = [
         label: "Close reading",
         title: "Viola",
         paragraphs: [
-          "Viola’s disguise is practical before it becomes emotional: alone in an unfamiliar country, she creates Cesario as a means of work and protection. Yet the role soon places her inside other people’s desires. Orsino trusts Cesario with an intimacy he does not offer elsewhere, while Olivia’s attraction makes the supposed boundary between male and female unstable.",
-          "Many of Viola’s lines have two meanings. When she tells Orsino about her father’s daughter, or tells Olivia ‘I am not what I am’, she is telling the truth in a way that they cannot understand. An actor has to decide how much Orsino or Olivia suspects."
+          "Viola is alone in a strange country, and dresses as a man so that she can work. Orsino trusts Cesario and tells him about his love for Olivia. Olivia falls in love with Cesario and does not know that he is a woman.",
+          "Many of Viola’s lines have two meanings. She tells Orsino a story about her father’s daughter, and she is speaking of herself. She tells Olivia ‘I am not what I am’, and Olivia does not understand."
         ]
       },
       {
         label: "Close reading",
         title: "Love and imagination",
         paragraphs: [
-          "Orsino delights in the experience of loving Olivia before he knows her closely. Olivia falls in love with an eloquent stranger after one interview. Malvolio reads a manufactured letter as confirmation of the future he already wants. Each character believes desire reveals a truth, while the audience can see how often it produces an attractive fiction.",
-          "Viola knows Orsino well, and loves him in spite of his faults. She does nothing about it, and leaves the problem to time. The couples come together very quickly at the end. Olivia has married a man she took for someone else, and Orsino has never seen Viola in women’s clothes."
+          "Orsino loves Olivia, though he has hardly spoken to her. Olivia falls in love with Cesario after one conversation. Malvolio believes that Olivia loves him because of a letter that she did not write.",
+          "Viola loves Orsino and does not tell him. She says that time must solve the problem. At the end Olivia finds that she has married Sebastian and not Cesario. Orsino has never seen Viola in women’s clothes when he says that he will marry her."
         ]
       },
       {
         label: "Close reading",
         title: "Festivity and punishment",
         paragraphs: [
-          "Malvolio is vain, censorious and eager to imagine himself above the household. Those faults make the forged letter persuasive, but they do not by themselves explain the severity of his confinement. Feste’s disguise as Sir Topas allows the licensed fool to control what counts as sanity, and the joke becomes darkest when Malvolio is denied ordinary evidence about his surroundings.",
-          "The final scene exposes the trick but does not absorb its victim into the comic settlement. Malvolio’s ‘I’ll be revenged on the whole pack of you’ interrupts the celebrations and judges them. Alongside Antonio’s uncertain place and Feste’s weather-beaten song, it prevents celebration from becoming a simple claim that all loss has been repaired."
+          "Malvolio is vain, and before he finds the letter he is already imagining that he is married to Olivia. He is locked in the dark as if he were mad. Feste pretends to be a priest called Sir Topas, and tells him that the room is full of light. Sir Toby says that he wishes they were well rid of the joke.",
+          "Malvolio’s last words are ‘I’ll be revenged on the whole pack of you’. Olivia says that he has been badly treated, and Orsino sends someone after him. Antonio is on the stage at the end, and nobody says what will happen to him. Feste’s last song is about the wind and the rain."
         ]
       }
     ],
@@ -411,57 +411,57 @@ module.exports = [
       {
         label: "Festivity",
         title: "Twelfth Night",
-        body: "Twelfth Night was associated with the end of Christmas celebration, when music, drinking, disguise and role reversal could suspend ordinary discipline. Sir Toby keeps that holiday going all year in Olivia’s house, and Malvolio tries to stop it. The play enjoys disorder, and it also shows who suffers when a holiday gives one group power over another."
+        body: "Twelfth Night was the end of the Christmas holiday. People drank, sang and dressed up, and servants were sometimes allowed to give orders. In the play Sir Toby drinks and sings late at night in Olivia’s house, and Malvolio tries to stop him."
       },
       {
         label: "Performance",
         title: "Gender on the early modern stage",
-        body: "In Shakespeare’s theatre, Viola would have been played by a boy actor who then performed a young woman disguised as a male page. So when Olivia fell in love with Cesario and Orsino grew close to him, the audience was watching a boy playing a woman playing a man. Modern productions face the same questions, however they cast the play."
+        body: "There were no actresses in Shakespeare’s theatre, and a boy would have played Viola. When Viola was dressed as Cesario the audience saw a boy playing a woman who was pretending to be a man."
       },
       {
         label: "Record",
         title: "The Middle Temple performance",
-        body: "John Manningham recorded seeing the play at the Middle Temple on 2 February 1602 and noted its resemblance to earlier Italian comedy. His account provides the earliest secure evidence of performance. The text was not printed until the First Folio of 1623, making that posthumous collection the principal early authority for the play."
+        body: "John Manningham, a law student, saw the play at the Middle Temple on 2 February 1602, and wrote in his diary that it was like an Italian comedy. This is the first record of a performance. The play was not printed until the First Folio of 1623, and all later editions are based on that text."
       }
     ],
     characters: [
       {
         name: "Viola",
-        body: "A shipwrecked gentlewoman who disguises herself as Cesario and serves Orsino. Intelligent, observant and emotionally constrained, she becomes the point through which several characters’ assumptions about gender and desire are tested."
+        body: "She is shipwrecked in Illyria, dresses as a young man called Cesario and works for Orsino. She falls in love with him. Olivia falls in love with her."
       },
       {
         name: "Olivia",
-        body: "A wealthy countess governing her own household while mourning her brother. She resists Orsino but pursues Cesario with unusual directness, then marries Sebastian under the mistaken belief that he is the person she knows."
+        body: "A rich countess who is in mourning for her brother. She will not marry Orsino. She falls in love with Cesario, and marries Sebastian because she thinks that he is Cesario."
       },
       {
         name: "Orsino",
-        body: "The ruler of Illyria, absorbed in the language and music of his passion for Olivia. He grows close to Cesario, which makes his turn to Viola at the end less sudden than it looks."
+        body: "The Duke of Illyria. He is in love with Olivia, and likes music. He trusts Cesario. When he learns that Cesario is a woman he asks her to marry him."
       },
       {
         name: "Sebastian",
-        body: "Viola’s twin, rescued by Antonio and equally convinced that his sibling has died. His likeness to Viola clears up the confusions, though he marries Olivia within a day, and she thought she was marrying Cesario."
+        body: "Viola’s twin. He thinks that she has drowned. Antonio saved his life. He looks so like Viola that Olivia marries him by mistake."
       },
       {
         name: "Malvolio",
-        body: "Olivia’s steward, severe towards the household revellers and privately ambitious. The forged letter releases his fantasy of social advancement, after which ridicule gives way to imprisonment and an unresolved demand for revenge."
+        body: "Olivia’s steward. He is strict with Sir Toby and the others. He would like to marry Olivia and be a count. They trick him with a letter and lock him in a dark room."
       },
       {
         name: "Feste",
-        body: "Olivia’s professional fool, singer and verbal examiner. He sees through mourning, vanity and pretension, yet he torments Malvolio in the dark room, disguised as Sir Topas, so his wit is part of the play’s cruelty too."
+        body: "Olivia’s fool. He sings, and makes jokes about the other characters. He also dresses up as a priest to torment Malvolio in the dark room."
       }
     ],
     questions: [
       {
         title: "When is Cesario most real?",
-        body: "Choose moments in which Viola speaks publicly as Cesario and privately as herself. Does the disguise conceal a stable identity, allow new parts of that identity to appear, or make the distinction impossible to maintain?"
+        body: "Choose one speech that Viola makes as Cesario and one that she makes when she is alone. What does she say in the second that she could not say in the first?"
       },
       {
         title: "Has the trick against Malvolio gone too far?",
-        body: "Identify the point at which correction becomes punishment. Compare Maria’s purpose, Sir Toby’s behaviour and Feste’s role as Sir Topas, then consider how Malvolio’s final exit changes the tone of the marriages."
+        body: "At what point does the joke become cruel? Look at what Maria, Sir Toby and Feste each do. Does Malvolio deserve any of it?"
       },
       {
         title: "What survives the ending?",
-        body: "Follow the positions of Antonio, Malvolio and Feste during the final recognitions. What remains unresolved for each of them, and how does Feste’s closing song alter the audience’s sense of returning from holiday to ordinary time?"
+        body: "Look at what Antonio, Malvolio and Feste say and do in the last scene. What do we know about what will happen to each of them?"
       }
     ],
     sources: [

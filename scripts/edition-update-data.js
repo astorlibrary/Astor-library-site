@@ -211,8 +211,8 @@ const editionUpdateBooks = [
       { label: '625 lines', text: 'All seven parts are continuously numbered for reference.' }
     ],
     overview: [
-      'An Ancient Mariner stops a wedding guest and describes a voyage southwards beyond the equator into mist, snow and ice. When an albatross appears through the fog, the crew welcomes and feeds it. Without explaining why, the Mariner shoots the bird.',
-      'The ship escapes the ice but becomes trapped beneath a burning sun. The dead bird is hung around the Mariner’s neck, and a spectral vessel arrives carrying Death and Life-in-Death. He survives the loss of the crew and watches their bodies rise to work the ship.',
+      'An old sailor stops a man on his way to a wedding and tells him about a voyage. The ship sailed south past the equator into mist, snow and ice. An albatross came out of the fog, and the crew fed it. The Mariner shot it, and does not say why.',
+      'The ship got out of the ice, and then lay still in the heat with no wind. The crew hung the dead bird round the Mariner’s neck. A ghostly ship came, with Death and Life-in-Death on board. All the crew died except the Mariner. Later their bodies stood up and worked the ship.',
       'He comes home, and his punishment does not end. At uncertain times a pain comes over him, and he has to find another person and tell the story before he can be free of it.',
       'In 1817 Coleridge added notes in the margin, in the manner of an old commentator, which explain the crime and the powers that pursue the ship. They are more confident than the verse, and do not always agree with it.'
     ],
