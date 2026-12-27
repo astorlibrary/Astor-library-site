@@ -115,12 +115,12 @@ In the character map each link between two characters is printed beside a name, 
 4. Readings that differ between editions, to be compared with the Astor text: ‘orgiastic’ or ‘orgastic’ (*The Great Gatsby*), ‘handbag’ or ‘hand-bag’ (*The Importance of Being Earnest*), ‘The Customhouse’ or ‘The Custom-House’ (*The Scarlet Letter*), and ‘a woman’s patience’ or ‘a Woman’s patience’ (*The Woman in White*).
 5. The Fourth of July collection page does not list *Common Sense and The American Crisis*, although the homepage feature for the season advertises it.
 6. `Great Expectations Intro.jpg` is only 100 by 154 pixels. A better original is needed.
-7. Eighteen production photographs on seven Shakespeare pages are loaded from the servers of the Royal Shakespeare Company and the Almeida Theatre. Has permission been given for them?
+7. Eighteen production photographs on seven Shakespeare pages are loaded from the servers of the Royal Shakespeare Company and the Almeida Theatre. Settled: on 27 December 2026 the publisher confirmed that permission has been given.
 
 ## Not covered
 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
-- 114 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- 113 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
 - Picture credits were read for sense, and were not checked with each library that holds a picture.
 

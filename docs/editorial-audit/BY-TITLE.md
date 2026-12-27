@@ -3859,15 +3859,13 @@ Status: reviewed, minor or no change.
 
 ### Across the site: pictures from other sites
 
-Status: reviewed, not edited: for the publisher to decide.
+Status: reviewed, not edited: settled by the publisher.
+
+**What was done:** The photographs were kept. On 27 December 2026 the publisher confirmed that permission has been given. The permissions themselves were not seen for this audit.
 
 **Found:**
 
-- Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows that permission was given. They were not removed.
-
-**Still uncertain:**
-
-- Whether the Royal Shakespeare Company, the Shakespeare Birthplace Trust or the Almeida Theatre has given permission for the photographs. If a theatre moves a file, its picture will also disappear from the page.
+- Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows whether permission was given. If a theatre moves a file, its picture will also disappear from the page.
 
 ### Across the site: plain words rewrite
 
