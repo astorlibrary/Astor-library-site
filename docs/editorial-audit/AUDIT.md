@@ -21,39 +21,39 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | --- | ---: | ---: |
 | Homepage | 1 | 1 |
 | Other pages | 16 | 3 |
-| Collection pages | 12 | 11 |
+| Collection pages | 12 | 12 |
 | Index and search pages | 11 | 5 |
-| Author pages | 45 | 31 |
+| Author pages | 45 | 32 |
 | Book pages | 161 | 161 |
-| Study guides (overview) | 109 | 100 |
-| Study guide sections | 654 | 634 |
+| Study guides (overview) | 109 | 104 |
+| Study guide sections | 654 | 638 |
 | Close readings | 90 | 90 |
 | Quiz and revision pages | 12 | 2 |
 | Seasonal collections | 9 | 9 |
 | Study edition pages | 36 | 36 |
-| **Total** | **1,156** | **1,083** |
+| **Total** | **1,156** | **1,093** |
 
-1,065 of these changed by more than ten words. The site had 1,323,179 words before and has 1,428,735 now. Most of the growth is in the notes on quotations, which were often too short to say who is speaking and why.
+1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,198,528 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
 | In the 109 records | Number | Wording changed |
 | --- | ---: | ---: |
-| Quotations with their notes | 2,595 | 2,427 |
-| Characters | 1,048 | 869 |
-| Themes | 715 | 642 |
-| Techniques | 746 | 667 |
-| Timeline entries | 1,270 | 571 |
+| Quotations with their notes | 2,595 | 2,595 |
+| Characters | 1,048 | 1,038 |
+| Themes | 715 | 714 |
+| Techniques | 746 | 745 |
+| Timeline entries | 1,270 | 573 |
 | Places | 626 | 235 |
 | Critics | 174 | 48 |
-| Sections of summary | 631 | 596 |
-| **Total** | **7,805** | **6,055** |
+| Sections of summary | 631 | 614 |
+| **Total** | **7,805** | **6,562** |
 
-Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,235 of them were changed.
+Counting each of these once, with the 175 daily questions and every page that is written separately (all but the study guides), the site has about 8,370 separate pieces of writing. About 6,740 of them were changed.
 
 ## What “reviewed” means here
 
-- Every page belongs to one of 254 audit entries, and the writing behind every entry was read.
+- Every page belongs to one of 256 audit entries, and the writing behind every entry was read.
 - Quotations in the guides are checked against the public-domain texts by `scripts/verify-quotations.js`. Claims about plot, speaker, order and place were checked against the texts named in each entry.
 - Claims about publication, performance, film and biography were checked against reference sources where a source could be reached. Many were not, and those are listed as uncertain.
 - Every author page has now been compared with at least one reference work, usually an encyclopaedia. The *Oxford Dictionary of National Biography* needs a subscription and was not used.
@@ -62,7 +62,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-564 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+576 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -73,13 +73,15 @@ Counting each of these once, with the 175 daily questions and every page that is
 - *Great Expectations*: Bulwer-Lytton was said to have read the first ending in manuscript. He read it in proof.
 - *The House on the Borderland*: the summary stopped at the vision of the end of the world and left out the last five chapters.
 
-Habits of style that were removed wherever they occurred: closing sentences that restate a paragraph as a maxim, contrasts set up only to be knocked down, lists of three abstractions, metaphors that explain nothing, rhetorical questions, and analysis that did not say who was speaking or what was happening.
+The largest single fault was over-interpretation. The close readings and the quotation notes told the reader what a line ‘reveals’ and what the author ‘lets’ it do, and often did not say plainly what happens. All 90 close readings and the quotation notes in all 109 guides were rewritten to say who is speaking, what happens and what the hard words mean.
+
+Other habits of style that were removed wherever they occurred: closing sentences that restate a paragraph as a maxim, contrasts set up only to be knocked down, lists of three abstractions, metaphors that explain nothing, rhetorical questions, and analysis that did not say who was speaking or what was happening.
 
 In eleven guides the lists of evidence quoted the author without quotation marks. About 590 phrases across the site are now marked, each one checked against the text.
 
-The technique named beside a quotation is also the right answer in the technique quiz. All 2,271 labelled quotations were read against their labels, and 603 were changed, because the technique could not be seen in the line or because a right answer was being marked wrong. Another 36 that had no label were given one. 2,020 quotations carry a label now. Seventy-six terms keep their definition and note but have no quotation as an example.
+The technique named beside a quotation is also the right answer in the technique quiz. All 2,271 labelled quotations were read against their labels, and 642 were changed, because the technique could not be seen in the line or because a right answer was being marked wrong. Another 36 that had no label were given one. 2,020 quotations carry a label now. Seventy-six terms keep their definition and note but have no quotation as an example.
 
-Every guide also prints its own definition of the literary terms it uses. All 746 were read, and 450 were rewritten in plain words because they were abstract, tried to be clever or did not agree with the site’s glossary.
+Every guide also prints its own definition of the literary terms it uses. All 746 were read, and 494 were rewritten in plain words because they were abstract, tried to be clever or did not agree with the site’s glossary.
 
 The notes on single chapters and scenes were often lists of images without a verb, which meant nothing to a reader who did not know the book. 485 were rewritten as sentences that say who does what, and several mistakes were corrected on the way. In *A Connecticut Yankee*, for example, two chapters had been given events that belong to the opening section.
 
@@ -87,17 +89,17 @@ In the character map each link between two characters is printed beside a name, 
 
 ## Before and after
 
+***A Christmas Carol*, the close reading of Scrooge and the collectors**
+
+> Before: Two visitors ask Scrooge to help people in immediate need. He answers with the names of institutions. Dickens lets the short questions reveal a whole habit of thought: distance, bookkeeping and a refusal to see poverty as a claim made by one person upon another.
+>
+> After: Two men collecting for the poor call at Scrooge’s counting-house on Christmas Eve. He gives them nothing.
+
 ***Macbeth*, on ‘Stars, hide your fires’**
 
 > Before: The first thing he does after the obstacle appears is ask the universe to look away. Light and dark run through the whole play as a moral lighting rig, and here Macbeth is operating it himself…
 >
-> After: Macbeth speaks aside, as Duncan goes on praising him to Banquo. Asking the stars to go dark is a way of admitting that his desires are ones he would not want seen. He goes on to wish that his eye would not watch his own hand. Lady Macbeth calls for darkness in the next scene, in ‘Come, thick night’.
-
-***A Christmas Carol*, on the workhouses**
-
-> Before: Nothing is added and nothing is explained; the whole rebuke consists of Scrooge’s own sentences handed back at the right moment…
->
-> After: The collectors have asked how much he will give. Scrooge asks in return whether the prisons are open, and then about the workhouses, the treadmill and the Poor Law. He treats the existence of these institutions as a sufficient reason to refuse, since he already helps to pay for them.
+> After: Macbeth is speaking aside. Duncan has just said that his son Malcolm will be the next king.
 
 ***The Great Gatsby*, on ‘Her voice is full of money’ (a factual error)**
 
@@ -113,11 +115,12 @@ In the character map each link between two characters is printed beside a name, 
 4. Readings that differ between editions, to be compared with the Astor text: ‘orgiastic’ or ‘orgastic’ (*The Great Gatsby*), ‘handbag’ or ‘hand-bag’ (*The Importance of Being Earnest*), ‘The Customhouse’ or ‘The Custom-House’ (*The Scarlet Letter*), and ‘a woman’s patience’ or ‘a Woman’s patience’ (*The Woman in White*).
 5. The Fourth of July collection page does not list *Common Sense and The American Crisis*, although the homepage feature for the season advertises it.
 6. `Great Expectations Intro.jpg` is only 100 by 154 pixels. A better original is needed.
+7. Eighteen production photographs on seven Shakespeare pages are loaded from the servers of the Royal Shakespeare Company and the Almeida Theatre. Has permission been given for them?
 
 ## Not covered
 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
-- 124 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- 114 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
 - Picture credits were read for sense, and were not checked with each library that holds a picture.
 

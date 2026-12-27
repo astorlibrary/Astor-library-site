@@ -193,7 +193,8 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Louisiana’s law of 1837 is given in many accounts; the statute was not seen."
+   "Louisiana’s law of 1837 is given in many accounts; the statute was not seen.",
+   "The date at which Louisiana made Christmas a holiday is given as 1837; some lists say 1838."
   ]
  },
  "american-ghost-stories": {
@@ -1504,7 +1505,9 @@
   ],
   "sources": [
    "Project Gutenberg text of the play",
-   "https://en.wikipedia.org/wiki/Henry_VI,_Part_2 (sources, stage history)"
+   "https://en.wikipedia.org/wiki/Henry_VI,_Part_2 (sources, stage history)",
+   "https://www.rsc.org.uk/press/releases/a-cast-of-120-people-from-across-the-country-to-take-part-in-rsc-s-henry-vi-rebellion",
+   "https://www.rsc.org.uk/henry-vi-rebellion/"
   ],
   "status": "reviewed",
   "uncertain": []
@@ -1537,7 +1540,9 @@
    "scripts/shakespeare-additions-history.js"
   ],
   "sources": [
-   "Project Gutenberg texts of the plays"
+   "Project Gutenberg texts of the plays",
+   "https://www.rsc.org.uk/press/releases/a-cast-of-120-people-from-across-the-country-to-take-part-in-rsc-s-henry-vi-rebellion",
+   "https://www.rsc.org.uk/henry-vi-rebellion/"
   ],
   "status": "reviewed",
   "uncertain": []
@@ -1775,7 +1780,8 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge."
+   "The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge.",
+   "Dostoevsky’s complaint that the censor cut the religious argument is from general knowledge."
   ]
  },
  "oroonoko": {
@@ -1807,7 +1813,8 @@
    "https://www.tate.org.uk/art/artworks/highmore-four-scenes-from-samuel-richardsons-pamela-65649",
    "https://en.wikipedia.org/wiki/La_buona_figliuola",
    "https://en.wikipedia.org/wiki/Shamela",
-   "https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/"
+   "https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/",
+   "https://en.wikipedia.org/wiki/Mistress_Pamela"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
@@ -2455,6 +2462,48 @@
    "Artists, dates and licences were read for sense; they were not checked against each holding library."
   ]
  },
+ "site:pictures-from-other-sites": {
+  "changes": [],
+  "issues": [
+   "Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows that permission was given. They were not removed."
+  ],
+  "pages": [
+   "books/a-midsummer-nights-dream",
+   "books/alls-well-that-ends-well",
+   "books/king-lear",
+   "books/macbeth",
+   "books/much-ado-about-nothing",
+   "books/richard-iii",
+   "books/romeo-and-juliet"
+  ],
+  "sources": [],
+  "status": "reviewed, not edited: for the publisher to decide",
+  "uncertain": [
+   "Whether the Royal Shakespeare Company, the Shakespeare Birthplace Trust or the Almeida Theatre has given permission for the photographs. If a theatre moves a file, its picture will also disappear from the page."
+  ]
+ },
+ "site:plain-words-rewrite": {
+  "changes": [
+   "Close readings cut from about 121,000 words to 76,000, and the guides from about 851,000 to 778,000. Critics’ views were kept."
+  ],
+  "issues": [
+   "The close readings interpreted too much. A typical note told the reader what a line ‘reveals’ or what the author ‘lets’ it do, in abstract words, and did not say plainly what happens. The page on Scrooge and the charity collectors, for example, said that his questions reveal ‘a whole habit of thought: distance, bookkeeping and a refusal to see poverty as a claim made by one person upon another’. All 90 were rewritten.",
+   "The notes on quotations in the 109 guides had the same fault, including many that had already been rewritten in the first part of this audit. They now say who is speaking, to whom, what has just happened and what a hard word means. The interpretation was taken out.",
+   "Entries on themes, techniques and characters in 36 guides, the introductions of 15 guides and the chapter summaries of 13 were rewritten for the same reason.",
+   "About 127 sentences were repeated in the same guide, usually once in a theme and once in a quotation note. The repeats were removed or replaced.",
+   "More than fifty book pages explained what a book ‘explores’ or how its parts ‘work together’, and some described editorial contents in general terms that could not be checked. They now give the story, the dates and the background.",
+   "Single slips found on the way: stray asterisks and ampersands, missing spaces, double quotation marks where the house style is single."
+  ],
+  "pages": [
+   "every close reading",
+   "every study guide",
+   "more than fifty book pages",
+   "the collection introductions"
+  ],
+  "sources": [],
+  "status": "reviewed and corrected",
+  "uncertain": []
+ },
  "site:quotation-marks": {
   "changes": [
    "Short quotations by the editor use single quotation marks, with double marks inside"
@@ -2629,7 +2678,9 @@
    "https://www.gutenberg.org/ebooks/13334",
    "https://www.gutenberg.org/ebooks/4366",
    "https://www.gutenberg.org/ebooks/512",
-   "https://www.hplovecraft.com/writings/texts/fiction/o.aspx"
+   "https://www.hplovecraft.com/writings/texts/fiction/o.aspx",
+   "https://www.history.com/articles/history-of-halloween",
+   "https://ancestralfindings.com/when-did-trick-or-treat-start-in-america/"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
@@ -2729,7 +2780,9 @@
   "sources": [
    "Standard Ebooks text",
    "https://www.abaa.org/book/1564627454",
-   "https://openbook.lib.utah.edu/?p=1951"
+   "https://openbook.lib.utah.edu/?p=1951",
+   "https://en.wikipedia.org/wiki/Life_on_the_Mississippi",
+   "https://lettersofnote.com/2015/10/new-fangled-writing-machine.html"
   ],
   "status": "reviewed and corrected",
   "uncertain": []
@@ -2817,7 +2870,9 @@
    "books/the-chimes"
   ],
   "sources": [
-   "Text of the story (Standard Ebooks)"
+   "Text of the story (Standard Ebooks)",
+   "https://victorianweb.org/art/illustration/chimes/5.html",
+   "https://victorianweb.org/art/illustration/green/19.html"
   ],
   "status": "reviewed and corrected",
   "uncertain": []
@@ -3330,7 +3385,8 @@
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’."
+   "What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’.",
+   "Napoleon’s objection to one passage is reported by Goethe; which passage it was is not known for certain."
   ]
  },
  "the-tower": {
@@ -3399,7 +3455,11 @@
   ],
   "sources": [
    "https://www.gutenberg.org/ebooks/10897",
-   "https://www.hplovecraft.com/writings/texts/essays/shil.aspx"
+   "https://www.hplovecraft.com/writings/texts/essays/shil.aspx",
+   "https://lovecraft.fandom.com/wiki/The_Wendigo_(story)",
+   "https://en.wikipedia.org/wiki/The_Willows_(story)",
+   "https://en.wikipedia.org/wiki/Jack_Fiddler",
+   "https://hypocritereader.com/2/the-power-to-punish"
   ],
   "status": "reviewed and corrected",
   "uncertain": []
@@ -3419,7 +3479,8 @@
    "study/the-willows"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/11438"
+   "https://www.gutenberg.org/ebooks/11438",
+   "https://en.wikipedia.org/wiki/The_Willows_(story)"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
@@ -3560,7 +3621,9 @@
    "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol",
    "https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/",
    "https://blogs.princeton.edu/cotsen/2016/06/the-ragged-school-a-letter-from-charles-dickens-to-angela-burdett-coutts/",
-   "https://www.charlesdickenspage.com/speech-manchester10-05-1843.html"
+   "https://www.charlesdickenspage.com/speech-manchester10-05-1843.html",
+   "https://gutenberg.org/files/41739/old/41739-h/41739-h.htm",
+   "https://www.londonmuseum.org.uk/collections/v/object-786195/a-christmas-carol/"
   ],
   "status": "reviewed",
   "uncertain": [
@@ -3585,7 +3648,9 @@
   "sources": [
    "MIT/Globe text of the play",
    "Folger introduction to the text (already cited on page)",
-   "https://en.wikipedia.org/wiki/Lucia_Elizabeth_Vestris"
+   "https://en.wikipedia.org/wiki/Lucia_Elizabeth_Vestris",
+   "https://www.rsc.org.uk/a-midsummer-nights-dream/past-productions/peter-brook-1970-production",
+   "https://en.wikipedia.org/wiki/RSC_production_of_A_Midsummer_Night%27s_Dream_(1970)"
   ],
   "status": "reviewed",
   "uncertain": [
@@ -3928,7 +3993,8 @@
    "Record said Lear says 'never' five times without noting that the quarto has three.",
    "Book page said Edgar led the restoration of order in both texts: the last speech is given to Edgar in the Folio and to Albany in the quarto.",
    "Book page implied Cordelia is simply hanged in Spenser; she hangs herself.",
-   "Gloucester was said to be speaking to Edgar when he remembers the mad beggar. He is speaking to the old man who leads him."
+   "Gloucester was said to be speaking to Edgar when he remembers the mad beggar. He is speaking to the old man who leads him.",
+   "The stage history left out Edmund Kean, who tried the tragic ending in 1823 and then went back to Tate’s."
   ],
   "pages": [
    "data/books/king-lear.json",
@@ -3940,7 +4006,10 @@
    "MIT/Globe text of the play",
    "Folger introduction to the text (already cited on page)",
    "https://www.rsc.org.uk/king-lear/past-productions/stage-history",
-   "https://www.folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration/"
+   "https://www.folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration/",
+   "https://en.wikipedia.org/wiki/The_History_of_King_Lear",
+   "https://shakespeare.edel.univ-poitiers.fr/index.php?id=839",
+   "https://www.rsc.org.uk/king-lear/past-productions/trevor-nunn-2007-production"
   ],
   "status": "reviewed",
   "uncertain": [
@@ -4153,7 +4222,8 @@
    "Said the Nurse speaks prose in 3.5 and is on stage for 'Go, counsellor'",
    "Said Balthasar's news is true",
    "Called Benvolio's report the fairest account (he omits that Mercutio drew first)",
-   "Called the Queen Mab speech the longest flight of fancy Shakespeare had written"
+   "Called the Queen Mab speech the longest flight of fancy Shakespeare had written",
+   "Productions of 1941 and 1947 were called Royal Shakespeare Company productions. The company took that name in March 1961."
   ],
   "pages": [
    "data/books/romeo-and-juliet.json",
@@ -4162,7 +4232,12 @@
    "passage-room/romeo-and-juliet-light"
   ],
   "sources": [
-   "https://shakespeare.mit.edu/romeo_juliet/full.html"
+   "https://shakespeare.mit.edu/romeo_juliet/full.html",
+   "https://www.rsc.org.uk/romeo-and-juliet/past-productions/in-focus-peter-brook-1947",
+   "https://www.rsc.org.uk/romeo-and-juliet/past-productions",
+   "https://www.amdigital.co.uk/insights/blog/the-rscs-yuppie-romeo-and-juliet",
+   "https://en.wikipedia.org/wiki/Royal_Shakespeare_Company",
+   "https://www.rsc.org.uk/about-us/history/history-of-the-rsc"
   ],
   "status": "reviewed",
   "uncertain": [
@@ -4355,7 +4430,8 @@
    "https://www.whatsonstage.com/news/titus-andronicus-with-simon-russell-beale-at-the-rscs-swan-theatre-review_1675670",
    "https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre",
    "https://www.folger.edu/explore/shakespeares-works/titus-andronicus/an-introduction-to-this-text/",
-   "https://catalog.folger.edu/record/161161"
+   "https://catalog.folger.edu/record/161161",
+   "https://www.backstage.com/magazine/article/actors-actor-harry-lennix-stage-reverence-41741/"
   ],
   "status": "reviewed",
   "uncertain": [

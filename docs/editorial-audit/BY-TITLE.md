@@ -43,11 +43,14 @@ Status: reviewed and corrected.
 - The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen.
 - ‘By the time they reach it it is on fire’ needed a comma.
 
-**Checked against:** Text of the stories (Standard Ebooks)
+**Checked against:**
+
+- Text of the stories (Standard Ebooks)
+- https://alistaird221b.blogspot.com/2012/12/the-copper-beeches-autobiographical-or.html
 
 **Still uncertain:**
 
-- Paget's brother as the model for Holmes, Doyle's mother and 'The Copper Beeches', and the twenty thousand cancelled subscriptions are traditional statements not traced to a source.
+- Paget’s brother as the model for Holmes and the twenty thousand cancelled subscriptions are traditional statements not traced to a source, and the site says ‘is said to’ of both.
 
 ### The Adventures of Tom Sawyer
 
@@ -68,10 +71,8 @@ Status: reviewed and corrected.
 - Standard Ebooks text
 - https://www.abaa.org/book/1564627454
 - https://openbook.lib.utah.edu/?p=1951
-
-**Still uncertain:**
-
-- Howells's advice and the film of 1938 are from general knowledge.
+- https://en.wikipedia.org/wiki/Life_on_the_Mississippi
+- https://lettersofnote.com/2015/10/new-fangled-writing-machine.html
 
 ### The Aeneid
 
@@ -131,11 +132,7 @@ Status: reviewed.
 - https://internetshakespeare.uvic.ca/Theater/production/recorded/1/index.html
 - https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av36617
 - https://en.wikipedia.org/wiki/National_Theatre_Live
-
-**Still uncertain:**
-
-- Casting details for Bridges-Adams’s 1922 and Willman’s 1955 productions could not be confirmed online.
-- Shaw’s remark about the Countess is quoted everywhere without a primary reference.
+- https://www.rsc.org.uk/alls-well-that-ends-well/past-productions/production-history-in-pictures
 
 ### American Christmas Stories
 
@@ -155,6 +152,7 @@ Status: reviewed and corrected.
 **Still uncertain:**
 
 - Louisiana’s law of 1837 is given in many accounts; the statute was not seen.
+- The date at which Louisiana made Christmas a holiday is given as 1837; some lists say 1838.
 
 ### American Ghost Stories
 
@@ -187,10 +185,11 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/Animal_Farm_(1954_film)
 - https://en.wikipedia.org/wiki/Peter_Smolka
 - https://www.cityam.com/on-this-day-animal-farm-is-published/
+- https://www.penguin.co.uk/books/1042943/animal-farm/
 
 **Still uncertain:**
 
-- The size of the first printing (4,500 copies) was not found in a source. Smollett’s part in Cape’s refusal is probable, not proved, and the page says so.
+- Smollett’s part in Cape’s refusal is probable, not proved, and the page says so.
 
 ### Anne of Green Gables
 
@@ -302,7 +301,7 @@ Status: reviewed and corrected.
 
 **Still uncertain:**
 
-- Louisiana law on married women’s property, Seyersted, the exact words of Cather’s review and Toth’s findings about the St Louis libraries are from general knowledge.
+- Louisiana law on married women’s property and Toth’s findings about the St Louis library are from general knowledge.
 
 ### Bartleby, the Scrivener
 
@@ -424,7 +423,11 @@ Status: reviewed and corrected.
 
 - Deck said that Trotty reads that the poor have no right to a New Year; he wonders about it himself after reading the paper.
 
-**Checked against:** Text of the story (Standard Ebooks)
+**Checked against:**
+
+- Text of the story (Standard Ebooks)
+- https://victorianweb.org/art/illustration/chimes/5.html
+- https://victorianweb.org/art/illustration/green/19.html
 
 ### A Christmas Carol
 
@@ -442,10 +445,14 @@ Status: reviewed.
 
 - https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol
 - https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/
+- https://blogs.princeton.edu/cotsen/2016/06/the-ragged-school-a-letter-from-charles-dickens-to-angela-burdett-coutts/
+- https://www.charlesdickenspage.com/speech-manchester10-05-1843.html
+- https://gutenberg.org/files/41739/old/41739-h/41739-h.htm
+- https://www.londonmuseum.org.uk/collections/v/object-786195/a-christmas-carol/
 
 **Still uncertain:**
 
-- Dickens's September 1843 ragged-school visit, the abandoned 1843 pamphlet and the film credits were not checked against a primary source
+- The film credits were not checked against a primary source.
 
 ### The Comedy of Errors
 
@@ -496,12 +503,13 @@ Status: reviewed and corrected.
 - The King was said to be sold because he could not stop walking like a monarch; he and Hank are sold because they cannot prove that they are freemen.
 - 'a man is a man, at bottom' was described as five words; it is seven.
 - The guide put Hank’s account of Hartford and the arms factory in Chapter II, and his capture by the knight in Chapter I. Both come in ‘A Word of Explanation’. In Chapter II he learns the date and remembers the eclipse.
+- The timeline gave the number of illustrations as 220. No source was found for the figure, and it now says more than two hundred.
 
-**Checked against:** Project Gutenberg eBook 86
+**Checked against:**
 
-**Still uncertain:**
-
-- From general knowledge, not checked against a printed source: Twain's patents, that no real eclipse matches the date, Roosevelt and the phrase 'New Deal', Beard's use of living faces.
+- Project Gutenberg eBook 86
+- https://twain.lib.virginia.edu/yankee/beard2.html
+- https://d.lib.rochester.edu/camelot/image/beard-merlin.html
 
 ### Coriolanus
 
@@ -583,10 +591,8 @@ Status: reviewed and corrected.
 - https://en.tchaikovsky-research.net/pages/Tolstoy
 - https://www.vqronline.org/node/15961
 - https://www.acsu.buffalo.edu/~degray/CP04/Heidegger%20-%20Death%20and%20Resoluteness%20-%202.pdf
-
-**Still uncertain:**
-
-- Stasov’s letter is from general knowledge.
+- https://www.encyclopedia.com/arts/culture-magazines/death-ivan-ilyich
+- https://en.tchaikovsky-research.net/pages/Lev_Tolstoy
 
 ### Depth pass shakespeare
 
@@ -656,7 +662,7 @@ Status: reviewed and corrected.
 
 **Still uncertain:**
 
-- Privy Council intervention over Marlowe's degree, Henslowe's records, the dates of Goethe's Faust and the arguments for 1588-89 are from general knowledge.
+- The arguments about the date of the play are summarised from general knowledge.
 
 ### A Doll’s House
 
@@ -712,10 +718,8 @@ Status: reviewed and corrected.
 - Text of the novel (Standard Ebooks)
 - https://www.sothebys.com/en/auctions/ecatalogue/2014/books-manuscripts-n09237/lot.264.html
 - https://rosenbach.org/?p=16460
-
-**Still uncertain:**
-
-- Details of the stage versions and the films are from general knowledge.
+- https://en.wikipedia.org/wiki/Dracula_(1924_play)
+- https://en.wikipedia.org/wiki/Hamilton_Deane
 
 ### Dubliners
 
@@ -761,7 +765,10 @@ Status: reviewed and corrected.
 - Mr Tilly was said to take his ticket out of a policeman's fingers; Benson says only 'the man who had picked it up'.
 - The gap between two stories was given as ten years; it is eleven.
 
-**Checked against:** Project Gutenberg eBooks 72421 and 60339 (about eighty names, dates, places and plot details checked against the two books)
+**Checked against:**
+
+- Project Gutenberg eBooks 72421 and 60339 (about eighty names, dates, places and plot details checked against the two books)
+- https://www.gutenberg.org/files/58882/58882-h/58882-h.htm
 
 ### Edgar Allan Poe: Selected Tales
 
@@ -816,10 +823,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/Ethan_Frome
 - https://standardebooks.org/ebooks/edith-wharton/ethan-frome/text/introduction
 - https://www.litcharts.com/lit/ethan-frome
-
-**Still uncertain:**
-
-- Wharton’s remark in A Backward Glance and Trilling’s essay are from general knowledge.
+- https://contemporarythinkers.org/lionel-trilling/?p=4073
 
 ### Frankenstein; or, The Modern Prometheus
 
@@ -945,11 +949,12 @@ Status: reviewed.
 - Royal Shakespeare Company and Folger pages already cited on the book page
 - https://www.cambridge.org/core/journals/pmla/article/abs/hendiadys-and-hamlet/B61A80FAB6569984AB68096FE483D4FB
 - https://www.folger.edu/blogs/shakespeare-and-beyond/hamlet-frances-de-la-tour-jonathan-croall/
+- https://www.rsc.org.uk/hamlet/past-productions/peter-hall-1965-production
+- https://www.rsc.org.uk/news/david-warner
 
 **Still uncertain:**
 
 - The lost earlier Hamlet play and the Folio's 'O, o, o, o' are stated from general reference knowledge and were not checked against a source in this audit.
-- The Tennant/Stewart and Warner productions are described from general knowledge.
 
 ### The Haunted Man and the Ghost’s Bargain
 
@@ -1000,11 +1005,14 @@ Status: reviewed.
 - Close reading placed a scene on the eve of Shrewsbury when it comes earlier.
 - A remark of Prince Hal’s about Falstaff’s recruits was given to Westmoreland.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
+
+- MIT/Globe text of the play
+- https://www.medievalists.net/2023/08/prince-hal-head-wound/
 
 **Still uncertain:**
 
-- Hal’s arrow wound at sixteen, the Oldcastle/Cobham account, court performances and the Folger quarto fragment were not independently checked.
+- The Oldcastle and Cobham account and the quarto fragment were not independently checked.
 
 ### Henry IV, Part 2
 
@@ -1089,6 +1097,8 @@ Status: reviewed.
 
 - Project Gutenberg text of the play
 - https://en.wikipedia.org/wiki/Henry_VI,_Part_2 (sources, stage history)
+- https://www.rsc.org.uk/press/releases/a-cast-of-120-people-from-across-the-country-to-take-part-in-rsc-s-henry-vi-rebellion
+- https://www.rsc.org.uk/henry-vi-rebellion/
 
 ### Henry VI, Part 3
 
@@ -1117,7 +1127,11 @@ Status: reviewed.
 
 - A note to the page's own writer had been published in the authorship paragraph ('a responsible page should acknowledge collaboration...').
 
-**Checked against:** Project Gutenberg texts of the plays
+**Checked against:**
+
+- Project Gutenberg texts of the plays
+- https://www.rsc.org.uk/press/releases/a-cast-of-120-people-from-across-the-country-to-take-part-in-rsc-s-henry-vi-rebellion
+- https://www.rsc.org.uk/henry-vi-rebellion/
 
 ### Henry VIII
 
@@ -1276,15 +1290,21 @@ Status: reviewed.
 - Book page said Edgar led the restoration of order in both texts: the last speech is given to Edgar in the Folio and to Albany in the quarto.
 - Book page implied Cordelia is simply hanged in Spenser; she hangs herself.
 - Gloucester was said to be speaking to Edgar when he remembers the mad beggar. He is speaking to the old man who leads him.
+- The stage history left out Edmund Kean, who tried the tragic ending in 1823 and then went back to Tate’s.
 
 **Checked against:**
 
 - MIT/Globe text of the play
 - Folger introduction to the text (already cited on page)
+- https://www.rsc.org.uk/king-lear/past-productions/stage-history
+- https://www.folger.edu/blogs/shakespeare-and-beyond/william-charles-macready-king-lear-restoration/
+- https://en.wikipedia.org/wiki/The_History_of_King_Lear
+- https://shakespeare.edel.univ-poitiers.fr/index.php?id=839
+- https://www.rsc.org.uk/king-lear/past-productions/trevor-nunn-2007-production
 
 **Still uncertain:**
 
-- Macready's omission of the blinding, Granville Barker's preface answering Lamb and Bradley, and Brook's Danish location filming: general reference knowledge, not checked.
+- The RSC says that nineteenth-century audiences in general were spared the blinding; Macready’s own promptbook was not seen. Granville Barker’s preface is from general knowledge.
 
 ### Locrine
 
@@ -1333,10 +1353,7 @@ Status: reviewed.
 - https://theshakespeareblog.com/2015/05/peter-brook-at-the-va/
 - https://en.wikipedia.org/wiki/Walter_Cope
 - https://en.wikipedia.org/wiki/Robert_Tofte
-
-**Still uncertain:**
-
-- The wording of Cope’s letter is from general knowledge.
+- https://shakespearedocumented.folger.edu/resource/document/sir-walter-cope-letter-viscount-cranborne-robert-cecil-describing-loves-labors
 
 ### Lyrical Ballads
 
@@ -1478,7 +1495,7 @@ Status: reviewed.
 
 **Still uncertain:**
 
-- Irving’s production of 1879 and the Nazi use of the play are from general knowledge.
+- Irving’s production of 1879 is from general knowledge.
 
 ### The Merry Wives of Windsor
 
@@ -1524,10 +1541,6 @@ Status: reviewed and corrected.
 
 **Checked against:** https://www.gutenberg.org/ebooks/72987
 
-**Still uncertain:**
-
-- That the drafts name Marie Antoinette is from general knowledge; the references to Germany and Russia are confirmed at second hand.
-
 ### A Midsummer Night’s Dream
 
 Status: reviewed.
@@ -1547,10 +1560,12 @@ Status: reviewed.
 - MIT/Globe text of the play
 - Folger introduction to the text (already cited on page)
 - https://en.wikipedia.org/wiki/Lucia_Elizabeth_Vestris
+- https://www.rsc.org.uk/a-midsummer-nights-dream/past-productions/peter-brook-1970-production
+- https://en.wikipedia.org/wiki/RSC_production_of_A_Midsummer_Night%27s_Dream_(1970)
 
 **Still uncertain:**
 
-- The wet summers of 1594–96, the Potsdam production and the 2019 Bridge Theatre date are from general knowledge.
+- The wet summers of 1594 to 1596 are from general knowledge.
 
 ### Moby-Dick
 
@@ -1621,10 +1636,11 @@ Status: reviewed and corrected.
 
 - Standard Ebooks text
 - https://mendelson.org/VirginiaWoolf/MrsDalloway-Introduction.pdf
+- https://wellcomecollection.org/works/e9jzreay
 
 **Still uncertain:**
 
-- Woolf’s diary, the War Office committee of 1922 and the biography are from general knowledge.
+- Woolf’s diary is paraphrased from general knowledge.
 
 ### Much Ado About Nothing
 
@@ -1644,10 +1660,11 @@ Status: reviewed.
 - MIT/Globe text of the play
 - https://www.rsc.org.uk/much-ado-about-nothing/past-productions
 - https://archive.spectator.co.uk/article/17th-april-1976/27/theatre
+- https://theartsdesk.com/theatre/much-ado-about-nothing-rsc-stratford-messina-fc-scores-bardic-football-field
 
 **Still uncertain:**
 
-- Details of the 2012 and 2019 productions, the 2025 RSC staging and Whedon’s twelve-day shoot are from general knowledge.
+- Details of the 2012 film are from general knowledge.
 
 ### Narrative of the Life of Frederick Douglass
 
@@ -1687,6 +1704,7 @@ Status: reviewed and corrected.
 **Still uncertain:**
 
 - The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge.
+- Dostoevsky’s complaint that the censor cut the religious argument is from general knowledge.
 
 ### The Odyssey
 
@@ -1777,6 +1795,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/La_buona_figliuola
 - https://en.wikipedia.org/wiki/Shamela
 - https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/
+- https://en.wikipedia.org/wiki/Mistress_Pamela
 
 **Still uncertain:**
 
@@ -1840,16 +1859,18 @@ Status: reviewed and corrected.
 - The Importance of Being Earnest was said to open three months before the first trial; it was less than two.
 - The timeline said that Wilde declined to confirm the source of the yellow book, while the page said that he had named one. His letter says that it was partly suggested by A rebours.
 - The character map made James Vane the avenger of Dorian Gray; it is his sister whom he wants to avenge.
+- The close reading called the young man who wrote to Wilde about the Preface an undergraduate. The Morgan Library, which has both letters, gives his name and calls him only a young man.
 
 **Checked against:**
 
 - Text of the 1891 edition (Standard Ebooks)
 - https://famous-trials.com/wilde/346-literarypart
 - https://www.gutenberg.org/ebooks/33689
+- https://www.themorgan.org/collection/oscar-wilde/manuscripts-letters/36
 
 **Still uncertain:**
 
-- Wilde’s letter to an undergraduate and Stoddart’s cuts are from general knowledge.
+- What Stoddart cut from the first version is from general knowledge.
 
 ### Pride and Prejudice
 
@@ -2051,10 +2072,11 @@ Status: reviewed.
 - https://en.wikipedia.org/wiki/Richard_III_(1699_play)
 - https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii
 - https://www.gutenberg.org/ebooks/41609
+- https://www.thestage.co.uk/my-favourite-play/my-favourite-play-rupert-goold-richard-iii-shakespeare-barbican
 
 **Still uncertain:**
 
-- The RSC Dudley set and the 1990 Eyre/McKellen details are from general knowledge.
+- The 1990 National Theatre production is described from general knowledge.
 
 ### The Rime of the Ancient Mariner
 
@@ -2087,10 +2109,11 @@ Status: reviewed and corrected.
 - https://www.gutenberg.org/ebooks/5427
 - https://www.gutenberg.org/ebooks/381
 - https://www.historytoday.com/archive/daniel-defoe-put-pillory
+- https://drwhitelitr.net/texts/crusoe/JoyceOnCrusoe.htm
 
 **Still uncertain:**
 
-- The wording of Joyce’s lecture and Watt’s argument are from general knowledge.
+- Watt’s argument is paraphrased from general knowledge.
 
 ### Romeo and Juliet
 
@@ -2109,8 +2132,16 @@ Status: reviewed.
 - Said Balthasar's news is true
 - Called Benvolio's report the fairest account (he omits that Mercutio drew first)
 - Called the Queen Mab speech the longest flight of fancy Shakespeare had written
+- Productions of 1941 and 1947 were called Royal Shakespeare Company productions. The company took that name in March 1961.
 
-**Checked against:** https://shakespeare.mit.edu/romeo_juliet/full.html
+**Checked against:**
+
+- https://shakespeare.mit.edu/romeo_juliet/full.html
+- https://www.rsc.org.uk/romeo-and-juliet/past-productions/in-focus-peter-brook-1947
+- https://www.rsc.org.uk/romeo-and-juliet/past-productions
+- https://www.amdigital.co.uk/insights/blog/the-rscs-yuppie-romeo-and-juliet
+- https://en.wikipedia.org/wiki/Royal_Shakespeare_Company
+- https://www.rsc.org.uk/about-us/history/history-of-the-rsc
 
 **Still uncertain:**
 
@@ -2249,12 +2280,15 @@ Status: reviewed and corrected.
 
 **What was done:** Stiff or repeated sentences rewritten.
 
-**Checked against:** https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom
+**Checked against:**
+
+- https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom
+- https://winstonchurchill.org/publications/finest-hour/finest-hour-119/churchill-and-lawrence-the-writing-of-seven-pillars/
+- https://archive.spectator.co.uk/article/22nd-november-1940/48/seven-pillars-of-wisdom-by-t-e-lawrence-cape-zos
 
 **Still uncertain:**
 
-- The number of subscribers and the history of the lost draft are from general knowledge.
-- The eight copies of 1922 and the chapter restored in 1940 are from general knowledge.
+- Sources give the number of copies in 1926 as about 200 or as 230; the page says about two hundred subscribers.
 
 ### Shakespeare catalogue
 
@@ -2304,10 +2338,8 @@ Status: reviewed and corrected.
 - Project Gutenberg eBook 2097
 - https://oscarwildesociety.co.uk/event/plaque-at-langham-hotel/
 - https://en.wikipedia.org/wiki/Joseph_Marshall_Stoddart
-
-**Still uncertain:**
-
-- Meyer’s novel of 1974 and Freud’s papers on cocaine are from general knowledge.
+- https://historyofinformation.com/detail.php?id=2630
+- https://en.wikipedia.org/wiki/Albert_Niemann_(chemist)
 
 ### Sir Thomas More
 
@@ -2348,6 +2380,8 @@ Status: reviewed and corrected.
 - https://www.gutenberg.org/ebooks/4366
 - https://www.gutenberg.org/ebooks/512
 - https://www.hplovecraft.com/writings/texts/fiction/o.aspx
+- https://www.history.com/articles/history-of-halloween
+- https://ancestralfindings.com/when-did-trick-or-treat-start-in-america/
 
 **Still uncertain:**
 
@@ -2392,6 +2426,7 @@ Status: reviewed and corrected.
 **Still uncertain:**
 
 - What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’.
+- Napoleon’s objection to one passage is reported by Goethe; which passage it was is not known for certain.
 
 ### Strange Case of Dr Jekyll and Mr Hyde
 
@@ -2423,6 +2458,7 @@ Status: reviewed.
 
 - Record said the phrase ‘kill a wife with kindness’ was invented here; it was already proverbial.
 - Several unsupported details about productions and films removed.
+- Shaw’s remarks on the last scene were said to come from a letter of 1888. They are from his review of 1897 in The Saturday Review. The letter called the whole play ‘one vile insult to womanhood and manhood’, and the guide and the close reading now give each remark its own source.
 
 **Checked against:**
 
@@ -2430,10 +2466,13 @@ Status: reviewed.
 - https://www.rsc.org.uk/the-taming-of-the-shrew/about-the-play/stage-history
 - https://en.wikipedia.org/wiki/Catharine_and_Petruchio
 - https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew_(1929_film)
+- https://proscenium.org.uk/productions/assets/0267-taming-of-the-shrew/programme.pdf
+- https://muse.jhu.edu/article/31270/
+- https://asu.pressbooks.pub/the-kinky-renaissance/chapter/the-taming-of-the-shrew-and-sex-in-the-midst-of-the-street/
 
 **Still uncertain:**
 
-- Shaw’s 1888 letter under a pseudonym and Pope’s use of A Shrew are general knowledge.
+- That Pope added lines from A Shrew is from general knowledge.
 
 ### The Tempest
 
@@ -2450,11 +2489,11 @@ Status: reviewed.
 - Book page listed Strachey's account without saying it was unprinted until 1625.
 - A note said that an order is repeated twice more after the lines quoted; it is given once just before them and once just after.
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
 
-**Still uncertain:**
-
-- Robert Johnson's surviving settings, Gielgud's four Prosperos, and details of Prospero's Books: general reference knowledge, not checked.
+- MIT/Globe text of the play
+- https://www.rsc.org.uk/the-tempest/about-the-play/stage-history
+- https://en.wikipedia.org/wiki/John_Gielgud,_roles_and_awards
 
 ### Tess of the d’Urbervilles
 
@@ -2543,10 +2582,12 @@ Status: reviewed.
 - https://www.whatsonstage.com/news/titus-andronicus-with-simon-russell-beale-at-the-rscs-swan-theatre-review_1675670
 - https://www.londontheatre.co.uk/reviews/titus-andronicus-review-hampstead-theatre
 - https://www.folger.edu/explore/shakespeares-works/titus-andronicus/an-introduction-to-this-text/
+- https://catalog.folger.edu/record/161161
+- https://www.backstage.com/magazine/article/actors-actor-harry-lennix-stage-reverence-41741/
 
 **Still uncertain:**
 
-- One reference gives 1902, not 1904, for the discovery of the quarto in Sweden. The date of its sale to Folger is from general knowledge.
+- One reference gives 1902, not 1904, for the discovery of the quarto in Sweden.
 
 ### To the Lighthouse
 
@@ -2715,10 +2756,11 @@ Status: reviewed and corrected.
 
 - https://standardebooks.org/ebooks/harriet-beecher-stowe/uncle-toms-cabin/text/single-page
 - https://www.gutenberg.org/ebooks/6702
+- https://daily.jstor.org/frederick-douglass-feud-over-uncle-toms-cabin/
 
 **Still uncertain:**
 
-- The history of the stage versions, Delany’s criticism and the story of the crossing at Ripley are from general knowledge.
+- The history of the stage versions is from general knowledge.
 
 ### Utopia
 
@@ -2840,6 +2882,10 @@ Status: reviewed and corrected.
 
 - https://www.gutenberg.org/ebooks/10897
 - https://www.hplovecraft.com/writings/texts/essays/shil.aspx
+- https://lovecraft.fandom.com/wiki/The_Wendigo_(story)
+- https://en.wikipedia.org/wiki/The_Willows_(story)
+- https://en.wikipedia.org/wiki/Jack_Fiddler
+- https://hypocritereader.com/2/the-power-to-punish
 
 ### White Fang
 
@@ -2887,7 +2933,10 @@ Status: reviewed and corrected.
 - The peasant was said to shout a word; what he shouts is not heard.
 - The date 1900 for the canoe journey was given as certain; it is given now as 1900 or 1901.
 
-**Checked against:** https://www.gutenberg.org/ebooks/11438
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/11438
+- https://en.wikipedia.org/wiki/The_Willows_(story)
 
 **Still uncertain:**
 
@@ -3022,11 +3071,11 @@ Status: reviewed.
 - The page did not say what happened to the real Walter Calverley.
 - The book page gave the length of the play in a way that the line count does not support.
 
-**Checked against:** Project Gutenberg text of the play (ebook 4255)
+**Checked against:**
 
-**Still uncertain:**
-
-- Calverley's death by pressing is given from general reference knowledge.
+- Project Gutenberg text of the play (ebook 4255)
+- https://en.wikipedia.org/wiki/Walter_Calverley
+- https://www.tudorsociety.com/walter-calverley-d-1605-a-murderous-man/
 
 ## Author pages
 
@@ -3275,7 +3324,7 @@ Status: reviewed and corrected.
 
 **Still uncertain:**
 
-- Reference works date his marriage to 1605 or 1606. Heywood’s poem of 1635 is from general knowledge.
+- Reference works date his marriage to 1605 or 1606. The difference comes from the old calendar, in which the year began in March. Heywood’s poem of 1635 is from general knowledge.
 
 ### Author page: Joseph Conrad
 
@@ -3477,7 +3526,7 @@ Status: reviewed, minor or no change.
 
 **Still uncertain:**
 
-- Reference works give his birth as 1852 or 1854. His management of the Vaudeville Theatre is from general knowledge.
+- A few listings give his birth as 1852; most, and the page, have 1854.
 
 ### Author page: Wilkie Collins
 
@@ -3807,6 +3856,33 @@ Status: reviewed, minor or no change.
 **Still uncertain:**
 
 - Artists, dates and licences were read for sense; they were not checked against each holding library.
+
+### Across the site: pictures from other sites
+
+Status: reviewed, not edited: for the publisher to decide.
+
+**Found:**
+
+- Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows that permission was given. They were not removed.
+
+**Still uncertain:**
+
+- Whether the Royal Shakespeare Company, the Shakespeare Birthplace Trust or the Almeida Theatre has given permission for the photographs. If a theatre moves a file, its picture will also disappear from the page.
+
+### Across the site: plain words rewrite
+
+Status: reviewed and corrected.
+
+**What was done:** Close readings cut from about 121,000 words to 76,000, and the guides from about 851,000 to 778,000. Critics’ views were kept.
+
+**Found:**
+
+- The close readings interpreted too much. A typical note told the reader what a line ‘reveals’ or what the author ‘lets’ it do, in abstract words, and did not say plainly what happens. The page on Scrooge and the charity collectors, for example, said that his questions reveal ‘a whole habit of thought: distance, bookkeeping and a refusal to see poverty as a claim made by one person upon another’. All 90 were rewritten.
+- The notes on quotations in the 109 guides had the same fault, including many that had already been rewritten in the first part of this audit. They now say who is speaking, to whom, what has just happened and what a hard word means. The interpretation was taken out.
+- Entries on themes, techniques and characters in 36 guides, the introductions of 15 guides and the chapter summaries of 13 were rewritten for the same reason.
+- About 127 sentences were repeated in the same guide, usually once in a theme and once in a quotation note. The repeats were removed or replaced.
+- More than fifty book pages explained what a book ‘explores’ or how its parts ‘work together’, and some described editorial contents in general terms that could not be checked. They now give the story, the dates and the background.
+- Single slips found on the way: stray asterisks and ampersands, missing spaces, double quotation marks where the house style is single.
 
 ### Across the site: quotation marks
 
