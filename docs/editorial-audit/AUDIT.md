@@ -128,6 +128,7 @@ In the character map each link between two characters is printed beside a name, 
 
 ## Technical changes
 
+- Thirty-one pictures on twelve book pages that were loaded from other organisations’ servers are now kept on the site, so they cannot disappear when an address changes. `docs/picture-sources.csv` gives the source, maker and licence of each. Another 97 can be copied by running `node scripts/copy-book-pictures.mjs` from an ordinary internet connection; Wikimedia refused the server on which this work was done.
 - The 901 links from the site to other sites were tested on 27 December 2026. Thirteen that had moved or stopped working were changed, and one that now leads to a shop was removed. Some sites refuse automatic visitors, so their links could not be tested: the Library of Congress, the National Portrait Gallery, London, and *Britannica* among them.
 - Twelve covers were remade at a higher resolution from the original files in the repository, and phones and high-density screens are now given the right size. No cover was redrawn or recoloured.
 - Every published page was measured at 320 and 390 pixels wide. On 30 pages a long link or word ran past the edge of the screen and was cut off; all now wrap. No page scrolls sideways.

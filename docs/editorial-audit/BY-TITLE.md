@@ -3867,7 +3867,7 @@ Status: reviewed, minor or no change.
 
 **Still uncertain:**
 
-- Artists, dates and licences were read for sense; they were not checked against each holding library.
+- About eighty of the pictures from Wikimedia Commons were checked by their records only, and were not looked at beside their captions.
 
 ### Across the site: pictures from other sites
 
