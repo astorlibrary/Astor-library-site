@@ -3873,7 +3873,10 @@ Status: reviewed, not edited: for the publisher to decide.
 
 Status: reviewed and corrected.
 
-**What was done:** Close readings cut from about 121,000 words to 76,000, and the guides from about 851,000 to 778,000. Critics’ views were kept.
+**What was done:**
+
+- Close readings cut from about 121,000 words to 76,000, and the guides from about 851,000 to 778,000. Critics’ views were kept.
+- The summaries under “What happens” in the guides were read again for sentence length. 304 of the 631 were rewritten in short sentences. Before this, 292 averaged more than 17½ words a sentence; now 1 does. Doubtful details were checked against the texts.
 
 **Found:**
 
