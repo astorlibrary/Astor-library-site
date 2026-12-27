@@ -11,7 +11,7 @@ Two more are for the comparison with the printed books, which has not been done 
 - `BOOK-CHECKLIST.md`: what the site says about each Astor edition, title by title, to be checked against the book.
 - `book-quotations.csv`: the quotations that give the Astor edition's line numbers, with room for what the book prints and the page.
 
-The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been deployed.
+The publisher approved the work and it was published on 27 December 2026. Later corrections are made on the branch `claude/wonderful-maxwell-umishm`, and they go live only when the publisher approves them.
 
 ## What was counted
 
@@ -33,7 +33,7 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Study edition pages | 36 | 36 |
 | **Total** | **1,156** | **1,093** |
 
-1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,193,677 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
+1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,193,739 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
@@ -62,7 +62,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-583 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+594 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -124,10 +124,11 @@ In the character map each link between two characters is printed beside a name, 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
 - 90 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
-- Picture credits were read for sense, and were not checked with each library that holds a picture.
+- Picture credits were checked against the records of the Metropolitan Museum of Art (19 pictures), the Wellcome Collection (4) and Wikimedia Commons (116). The licence and the maker were read for each. About forty of the Wikimedia pictures were also looked at beside their captions; the rest could not be downloaded, because Wikimedia limits automatic requests. Performers in the theatre photographs were checked only against the file names and pages of the Royal Shakespeare Company, and not for every photograph.
 
 ## Technical changes
 
+- The 901 links from the site to other sites were tested on 27 December 2026. Thirteen that had moved or stopped working were changed, and one that now leads to a shop was removed. Some sites refuse automatic visitors, so their links could not be tested: the Library of Congress, the National Portrait Gallery, London, and *Britannica* among them.
 - Twelve covers were remade at a higher resolution from the original files in the repository, and phones and high-density screens are now given the right size. No cover was redrawn or recoloured.
 - Every published page was measured at 320 and 390 pixels wide. On 30 pages a long link or word ran past the edge of the screen and was cut off; all now wrap. No page scrolls sideways.
 - Scene labels no longer run into their text on phones, and the collection tiles fit a 320-pixel screen.
