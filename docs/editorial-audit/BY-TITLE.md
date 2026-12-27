@@ -718,6 +718,7 @@ Status: reviewed and corrected.
 - 'I doubt; I fear; I think strange things' was said to have clauses that grow shorter; they grow longer.
 - The welcome at the door was explained by the rule that a vampire must be invited; that rule applies to the vampire entering a house.
 - Harker was called a solicitor's clerk; he has qualified.
+- The portrait of Stoker had stopped loading because Trinity College Dublin moved its page. A public-domain photograph from about 1906 is now kept on the site.
 
 **Checked against:**
 
@@ -726,6 +727,7 @@ Status: reviewed and corrected.
 - https://rosenbach.org/?p=16460
 - https://en.wikipedia.org/wiki/Dracula_(1924_play)
 - https://en.wikipedia.org/wiki/Hamilton_Deane
+- https://commons.wikimedia.org/wiki/File:Bram_Stoker_1906.jpg
 
 ### Dubliners
 
@@ -845,8 +847,12 @@ Status: reviewed.
 - Misquoted 'spark of being' as 'spark of existence' in Victor's mouth
 - Attributed to Godwin an argument about capacity for feeling that could not be sourced; removed
 - Said 'thou' was the language of intimacy in 1818
+- A caption dated the cover of The Edison Kinetogram 15 April 1910; the cover itself reads 15 March 1910.
 
-**Checked against:** https://standardebooks.org/ebooks/mary-shelley/frankenstein
+**Checked against:**
+
+- https://standardebooks.org/ebooks/mary-shelley/frankenstein
+- https://commons.wikimedia.org/wiki/File:Frankenstein_(1910)_poster.jpg
 
 **Still uncertain:**
 
@@ -866,6 +872,7 @@ Status: reviewed and corrected.
 - Home was called 'perfectly happy' before Pip's visit to Satis House; Chapter 14 says it 'had never been a very pleasant place'.
 - 'Three streets away' was wrong for a scene at Satis House.
 - Character note on Estella called her mother 'a murderess'; Molly was tried and acquitted.
+- An illustration of Magwitch and Pip was credited to Marcus Stone; the record gives an unknown artist, about 1890.
 
 **Checked against:**
 
@@ -873,6 +880,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/Great_Expectations
 - https://en.wikipedia.org/wiki/Restoration_House
 - https://en.wikipedia.org/wiki/Robert_William_Buss
+- https://commons.wikimedia.org/wiki/File:Pip-magwitch.jpeg
 
 **Still uncertain:**
 
@@ -947,6 +955,7 @@ Status: reviewed.
 - Book page said every staged Hamlet is cut; full-length productions exist.
 - Study page presented dramatic slogans as act headings.
 - Fortinbras was said to be held back by a treaty; it is his uncle, at Claudius’s request, who stops him.
+- The photograph of Edwin Booth was undated and uncredited; it is by J. Gurney & Son, 1870.
 
 **Checked against:**
 
@@ -956,6 +965,7 @@ Status: reviewed.
 - https://www.folger.edu/blogs/shakespeare-and-beyond/hamlet-frances-de-la-tour-jonathan-croall/
 - https://www.rsc.org.uk/hamlet/past-productions/peter-hall-1965-production
 - https://www.rsc.org.uk/news/david-warner
+- https://commons.wikimedia.org/wiki/File:Edwin_Booth_as_Hamlet.jpg
 
 **Still uncertain:**
 
@@ -1115,11 +1125,13 @@ Status: reviewed.
 - Close reading: 'Every biography of Shakespeare begins here' and 'the audience of 1591 loved it' were unsupported and are removed.
 - Close reading: Henry Chettle's possible share in Greene's Groatsworth of Wit was not mentioned.
 - Page: the third portrait was labelled 'York' although it shows Edward IV.
+- A picture of Margaret of Anjou was called a later portrait. It is from the illuminated roll of the Skinners’ Company’s Fraternity of Our Lady, where she is entered under 1475.
 
 **Checked against:**
 
 - Project Gutenberg text of the play
 - https://en.wikipedia.org/wiki/Henry_VI,_Part_3 (Holinshed's garland, length of the 1595 text)
+- https://archive.org/details/someaccountofwor00wadmuoft (Wadmore, Some Account of the Worshipful Company of Skinners, 1902)
 
 ### Henry VI, Parts 1, 2 and 3
 
@@ -1511,6 +1523,7 @@ Status: reviewed.
 - Record said that Mistress Ford receives her letter first.
 - Record gave Mistress Page the invention of the fat-woman disguise.
 - Wording about the 1619 title page corrected.
+- A caption gave the title of the 1602 quarto in modern spelling as if it were quoted; it now has the spelling of the title page.
 
 **Checked against:**
 
@@ -1519,6 +1532,7 @@ Status: reviewed.
 - https://en.wikipedia.org/wiki/Memorial_reconstruction
 - https://en.wikipedia.org/wiki/False_Folio
 - https://www.folger.edu/explore/shakespeares-works/the-merry-wives-of-windsor/an-introduction-to-this-text/
+- https://commons.wikimedia.org/wiki/File:Merry_Wives_tp.jpg
 
 ### The Metamorphosis
 
@@ -1585,12 +1599,15 @@ Status: reviewed and corrected.
 - The voyage was implied to go round Cape Horn; it goes by the Cape of Good Hope.
 - Six people were said to read the coin after Ahab; there are seven.
 - A line from Ahab's last speech was called his last words.
+- The photograph of Arrowhead was credited to the wrong photographer; it is by Arthur C. Haskell, April 1934. The photograph of the Charles W. Morgan is free to use but was wrongly called public domain.
 
 **Checked against:**
 
 - Standard Ebooks text
 - https://muse.jhu.edu/article/508049
 - https://en.wikipedia.org/wiki/Moby_Dick%E2%80%94Rehearsed
+- https://commons.wikimedia.org/wiki/File:Arrowhead_farmhouse_Herman_Melville.jpg
+- https://commons.wikimedia.org/wiki/File:Charles_W_Morgan.jpg
 
 **Still uncertain:**
 
@@ -1783,6 +1800,7 @@ Status: reviewed and corrected.
 **Found:**
 
 - The page treated The Anti-Pamela as certainly by Eliza Haywood; it was anonymous and is attributed to her.
+- Highmore’s series was dated about 1744; the Tate gives 1743–4.
 
 **Checked against:**
 
@@ -1794,6 +1812,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/Shamela
 - https://blog.oup.com/2019/01/tortures-adapting-samuel-richardsons-pamela/
 - https://en.wikipedia.org/wiki/Mistress_Pamela
+- https://www.tate.org.uk/art/artworks/highmore-i-mr-b-finds-pamela-writing-n03573
 
 **Still uncertain:**
 
@@ -2014,6 +2033,7 @@ Status: reviewed and corrected.
 - The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece.
 - Hasbrouck was called the regiment’s officer. He is the lieutenant of Henry’s company.
 - The book page said only that a good deal of the 1951 film was cut; it now gives the length, 69 minutes.
+- A caption called a picture of Chancellorsville a map. It is a colour print published by Kurz & Allison in 1889.
 
 **Checked against:**
 
@@ -2021,6 +2041,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage
 - https://www.poetryfoundation.org/poets/stephen-crane
 - https://catalog.afi.com/Catalog/moviedetails/50262
+- https://commons.wikimedia.org/wiki/File:Battle_of_Chancellorsville.png
 
 ### Richard II
 
@@ -2321,6 +2342,10 @@ Status: reviewed and corrected.
 
 **What was done:** Record, book page and close reading rewritten; the existing correct statement about the Andamanese (not cannibals, no blowpipes) kept.
 
+**Found:**
+
+- The photograph of Agra Fort did not name the photographer, A. Savin, as its licence requires.
+
 **Checked against:**
 
 - Project Gutenberg eBook 2097
@@ -2328,6 +2353,7 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/Joseph_Marshall_Stoddart
 - https://historyofinformation.com/detail.php?id=2630
 - https://en.wikipedia.org/wiki/Albert_Niemann_(chemist)
+- https://commons.wikimedia.org/wiki/File:Agra_03-2016_10_Agra_Fort.jpg
 
 ### Sir Thomas More
 
@@ -3832,6 +3858,12 @@ Status: reviewed and corrected.
 Status: reviewed, minor or no change.
 
 **What was done:** Long file names no longer run past the edge of a phone screen
+
+**Found:**
+
+- The note on Cruikshank’s plate quoted its lettering as ‘resuscitating’; the plate reads ‘recuscitating’. The note on Visscher’s print said that it was made within months of the executions, which the Wellcome’s record does not say.
+
+**Checked against:** The records of the Metropolitan Museum of Art (19 pictures) and the Wellcome Collection (4)
 
 **Still uncertain:**
 
