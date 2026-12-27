@@ -2,7 +2,7 @@ module.exports = {
   'alices-adventures-in-wonderland': {
     heading: 'Alice and the creatures',
     introduction: [
-      'Alice follows the White Rabbit because he has a watch and a waistcoat-pocket to keep it in. She does not stop to think how she will get out again. At the bottom of the hole there is a garden that she can see through a tiny door and cannot reach, and she spends the first seven chapters trying to become the right size to get into it. When she does she finds that it belongs to the Queen of Hearts, and is not a pleasant place at all.',
+      'Alice follows the White Rabbit because he has a watch and a waistcoat-pocket to keep it in. She does not stop to think how she will get out again. At the bottom of the hole there is a garden that she can see through a tiny door and cannot reach. She spends the first seven chapters trying to become the right size to get into it. When she does she finds that it belongs to the Queen of Hearts, and is not a pleasant place at all.',
       'Nearly everyone she meets is rude to her. They contradict her, order her about and make her recite. Alice has been carefully brought up, and at first she apologises. The verses that she repeats come out wrong, and what she says turns into other verses, which are parodies of poems that Victorian children had to learn by heart. By the end she has stopped apologising. The jokes depend on taking words exactly as they are said, and Carroll, who taught logic and mathematics at Oxford, enjoyed following a foolish remark to its proper conclusion.'
     ],
     movementHeading: 'The story',
@@ -208,7 +208,7 @@ module.exports = {
         title: 'Detection and opium',
         body: [
           'T. S. Eliot called it ‘the first, the longest, and the best of modern English detective novels’, though Poe’s Dupin stories and Dickens’s Inspector Bucket came before it. It has a professional detective, written testimony, physical clues, wrong conclusions and a final reconstruction.',
-          'Collins was taking large doses of laudanum for gout while he wrote the book, and the solution turns on an experiment with opium, devised by Ezra Jennings, a doctor’s assistant who takes the drug himself for an incurable illness.'
+          'Collins was taking large doses of laudanum for gout while he wrote the book. The solution turns on an experiment with opium, devised by Ezra Jennings, a doctor’s assistant who takes the drug himself for an incurable illness.'
         ]
       }
     ],
@@ -436,7 +436,7 @@ module.exports = {
         label: 'Colony',
         title: 'Willoughbyland before Dutch rule',
         body: [
-          'Francis, Lord Willoughby, founded an English colony in Surinam in 1650, and it was known as Willoughbyland. It grew sugar, and depended on the labour of slaves. The Dutch captured it in 1667 and were allowed to keep it at the peace. When Behn published the book in 1688 the colony had been Dutch for twenty years, and her narrator says that the late king would never have parted with it so easily if he had known what it was worth.',
+          'Francis, Lord Willoughby, founded an English colony in Surinam in 1650, and it was known as Willoughbyland. It grew sugar, and depended on the labour of slaves. The Dutch captured it in 1667 and were allowed to keep it at the peace. When Behn published the book in 1688 the colony had been Dutch for twenty years. Her narrator says that the late king would never have parted with it so easily if he had known what it was worth.',
           'The narrator describes an armadillo, an electric eel, the orange groves and a visit to an Indian village, in the manner of the travel books that were popular at the time. Some of the details could have been taken from those books.'
         ]
       },
@@ -613,7 +613,7 @@ module.exports = {
   'the-wind-in-the-willows': {
     heading: 'Home, travel and Toad',
     introduction: [
-      'Grahame wrote about Toad in one way and about Mole and Rat in another. Toad’s chapters are farce: he steals a car, is sent to prison, escapes in a washerwoman’s clothes and is chased across the country. In between come chapters in which very little happens, about a winter walk, a smell that reminds Mole of his old home, a voice from the sea, and a meeting with the god Pan. ‘Dulce Domum’ and ‘The Piper at the Gates of Dawn’ do not read as if they belonged to the same book as the trial and the railway chase, and many readers have liked one half much better than the other.',
+      'Grahame wrote about Toad in one way and about Mole and Rat in another. Toad’s chapters are farce: he steals a car, is sent to prison, escapes in a washerwoman’s clothes and is chased across the country. In between come chapters in which very little happens, about a winter walk, a smell that reminds Mole of his old home, a voice from the sea, and a meeting with the god Pan. ‘Dulce Domum’ and ‘The Piper at the Gates of Dawn’ do not read as if they belonged to the same book as the trial and the railway chase. Many readers have liked one half much better than the other.',
       'It is an Edwardian book, with boats, carts, trains, a canal barge and the first motor cars. Rat is content with his boat. Toad takes up each new way of travelling because it is new, and drops it as soon as he has seen another. Mole likes to explore, and finds out on a snowy night how much he had cared for the home he left. When Toad has lost Toad Hall to the stoats and weasels, his friends win it back for him, though they are not sure that he has learned anything.'
     ],
     movementHeading: 'The River Bank, the Wild Wood and Toad Hall',
@@ -735,7 +735,7 @@ module.exports = {
   'the-yellow-wallpaper-and-the-giant-wistaria': {
     heading: 'Two stories set in old houses',
     introduction: [
-      'Both stories came out in *The New England Magazine* within seven months of each other, under the name that Gilman used during her first marriage. In each of them an old house has been let for the summer, and in each a young mother has been shut up in it by people who say that they are acting for her good. *The Giant Wistaria* is a ghost story of a fairly traditional kind. *The Yellow Wall-Paper* begins with the narrator hoping that hers will be one too.',
+      'Both stories came out in *The New England Magazine* within seven months of each other, under the name that Gilman used during her first marriage. In each of them an old house has been let for the summer. In each a young mother has been shut up in it by people who say that they are acting for her good. *The Giant Wistaria* is a ghost story of a fairly traditional kind. *The Yellow Wall-Paper* begins with the narrator hoping that hers will be one too.',
       'They are told in very different ways. *The Yellow Wall-Paper* is a secret journal, and we know only what the narrator tells us, though we often understand it better than she does. *The Giant Wistaria* is told from the outside, with a short scene in colonial times followed by a house-party about a hundred years later. The visitors joke about ghosts, compare their dreams and look down the well. What they find there and under the porch is not explained to them, and the reader, who has overheard the family on the night before they were to sail, can only guess at the rest.'
     ],
     movementHeading: 'What happens in the two stories',
@@ -940,7 +940,7 @@ module.exports = {
         label: 'Composition',
         title: 'From pencil manuscript to Trimalchio galleys',
         body: [
-          'Fitzgerald began planning a third novel in 1922 and wrote most of it in France in 1924. The manuscript and proofs at Princeton show that his corrections went far beyond proofreading: in the galley proofs, set under the title Trimalchio and revised over the winter of 1924–25, he moved whole passages and changed when the reader learns about Gatsby’s past.',
+          'Fitzgerald began planning a third novel in 1922 and wrote most of it in France in 1924. The manuscript and proofs at Princeton show that his corrections went far beyond proofreading. The galley proofs were set under the title Trimalchio, and he revised them over the winter of 1924–25. He moved whole passages and changed when the reader learns about Gatsby’s past.',
           'Before the novel was finished he wrote to his editor, Maxwell Perkins, asking him to keep Francis Cugat’s jacket design for him: ‘I’ve written it into the book.’ Readers have usually taken him to mean the eyes of Doctor T. J. Eckleburg.'
         ]
       },
@@ -957,7 +957,7 @@ module.exports = {
         title: 'A reputation made after 1925',
         body: [
           'Scribner’s published The Great Gatsby on 10 April 1925. Reviews were mixed and sales disappointed Fitzgerald; the vast classroom reputation familiar today was not secure when he died in 1940. In 1945, 155,000 Armed Services Edition copies were distributed to service personnel, bringing the novel to a large new readership.',
-          'The novel entered the public domain in the United States on 1 January 2021, ninety-five years after publication, which is why new editions of the 1925 text, this one among them, can now be published there.'
+          'The novel entered the public domain in the United States on 1 January 2021, ninety-five years after publication. New editions of the 1925 text, this one among them, can now be published there.'
         ]
       }
     ],
