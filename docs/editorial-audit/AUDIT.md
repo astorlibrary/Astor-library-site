@@ -33,7 +33,7 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Study edition pages | 36 | 36 |
 | **Total** | **1,156** | **1,093** |
 
-1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,198,528 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
+1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,195,472 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
