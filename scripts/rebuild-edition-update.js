@@ -316,8 +316,8 @@ function collectionPage(range) {
   const apocrypha = range === 'apocrypha';
   const title = apocrypha ? 'Shakespeare Apocrypha' : 'The Astor Shakespeare: Scholarly Editions';
   const description = apocrypha
-    ? 'Eight specialist annotated editions of plays historically attributed to, associated with or connected to Shakespeare and his theatrical world, arranged in numerical order.'
-    : 'Five Shakespeare editions with substantially expanded front matter, textual discussion, criticism, historical context, close analysis and performance history.';
+    ? 'Eight annotated editions of plays that have at some time been said to be by Shakespeare, wholly or in part, or that are connected with his work.'
+    : 'Five Shakespeare editions with longer introductions, and more on the early texts, the history, the critics and the plays in performance.';
   const coverStack = rangeBooks.slice(0, 4).map(book => '<img src="' + assetPath(book.image) + '" alt="" loading="lazy">').join('');
   const activeRoute = apocrypha ? 'apocrypha' : 'scholarly';
   const pageModifier = apocrypha ? 'shakespeare-apocrypha-page' : 'shakespeare-scholarly-page';
@@ -325,8 +325,8 @@ function collectionPage(range) {
   <main id="main-content" class="page-wrap shakespeare-collection-page specialist-collection-page ${pageModifier}"><nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/shakespeare/">Shakespeare</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(title)}</span></nav>
   ${shakespeareRoutes(activeRoute)}
   <section class="specialist-collection-hero"><div><p class="kicker">${apocrypha ? 'Volumes I–VIII' : 'The Astor Shakespeare'}</p><h1>${escapeHtml(title)}</h1><p class="deck">${escapeHtml(description)}</p><div class="button-row"><a class="button primary" href="#complete-range">Browse the complete range</a><a class="button secondary" href="/shakespeare/">Standard Shakespeare editions</a></div></div><div class="specialist-cover-stack" aria-hidden="true">${coverStack}</div></section>
-  <section class="specialist-collection-note"><p><strong>${rangeBooks.length} complete editions.</strong> ${apocrypha ? 'The volume order is preserved across the collection.' : 'Every standard counterpart remains available and is linked from the matching expanded edition.'}</p></section>
-  <section class="section-title" id="complete-range"><p class="kicker">Complete collection</p><h2>${apocrypha ? 'Eight volumes in numerical order.' : 'Five scholarly editions.'}</h2><p>${apocrypha ? 'Every volume has its own book page and remains searchable in the complete Astor catalogue.' : 'Use the standard-edition links to compare the two levels of reading support.'}</p></section>
+  <section class="specialist-collection-note"><p><strong>${rangeBooks.length} complete editions.</strong> ${apocrypha ? 'They are numbered from one to eight.' : 'The standard editions of the same plays are still on sale. Each page here links to one.'}</p></section>
+  <section class="section-title" id="complete-range"><p class="kicker">Complete collection</p><h2>${apocrypha ? 'Eight volumes in numerical order.' : 'Five scholarly editions.'}</h2><p>${apocrypha ? 'Each volume has its own page.' : 'Follow the links to compare each one with the standard edition.'}</p></section>
   <section class="specialist-volume-grid">${rangeBooks.map(specialistCard).join('\n')}</section>
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="/shakespeare/">Standard Shakespeare editions</a><a href="/library/">All books</a><a href="/explore/">Search Astor Library <span aria-hidden="true">&rarr;</span></a></nav></main>
   <footer class="site-footer"><div><p class="footer-brand">Astor Library</p><p>Complete classic texts, study editions and study guides.</p></div><div class="footer-links"><a href="/shakespeare/">Shakespeare</a><a href="/library/">All books</a><a href="/study/">Study editions</a></div></footer></body></html>`;

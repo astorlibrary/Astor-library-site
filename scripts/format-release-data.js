@@ -722,9 +722,9 @@ const remainingBooks = [
       'The historical sections connect the investigation at the Verinders’ house to British India, policing, reading in weekly parts and the early conventions of detective fiction.'
     ],
     topics: [
-      { title: 'Testimony and character', body: 'The solution develops through accounts whose voices reveal the witnesses as well as the evidence.' },
-      { title: 'Empire and possession', body: 'The diamond’s history links an English household to British India and contested ownership.' },
-      { title: 'Making detective fiction', body: 'Investigation, clues and competing explanations are read beside the novel’s publication history and reception.' }
+      { title: 'Testimony and character', body: 'Several people give their own account of what happened. Each of them knows only part of it.' },
+      { title: 'Empire and possession', body: 'The diamond was stolen from India by a British officer. Whose is it now?' },
+      { title: 'Making detective fiction', body: 'How the mystery is solved, how the novel was published, and what readers thought of it.' }
     ]
   }),
   inCollection('modern', {

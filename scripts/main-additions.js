@@ -164,7 +164,7 @@ module.exports = [
     questions: [
       { title: 'Can he still repent?', body: 'Is repentance really possible for Faustus until the final moment, and why does it feel out of his reach?' },
       { title: 'Who controls whom?', body: 'Does Mephistopheles control Faustus, or does Faustus choose the interpretation he most wants to hear?' },
-      { title: 'Why does ambition shrink?', body: 'Why do dreams of universal command end in tricks and entertainments for the powerful?' },
+      { title: 'Why does ambition shrink?', body: 'Faustus wanted to rule the world. Why does he spend his time playing tricks and entertaining the powerful?' },
       { title: 'Which play do we see?', body: 'How does the tragedy change when a production follows the A-text, B-text or a combination?' }
     ],
     sources: [
