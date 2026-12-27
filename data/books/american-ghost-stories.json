@@ -14,7 +14,7 @@
   "difficulty": 3,
   "lengthNote": "Ten complete stories, 1878 to 1925, with six parts of essays on the magazines, publishers and editors that carried them",
   "openingLine": "Henry had words with Edward in the study the night before Edward died,",
-  "summary": "Ten American ghost stories, first published between 1878 and 1925, nearly all of them in magazines. Crawford puts something cold and wet in the upper berth of a transatlantic liner; Bierce introduces his haunted house in the voice of the local paper; Glasgow’s nurse sees a child who is supposed to be dead; Freeman’s three sisters watch a shadow on the study wall; and Olivia Howard Dunbar tells her story from the other side, as a dead wife watching her husband and her sister fall in love. Seven of the ten writers are women, and the edition’s essays follow how the stories were bought, edited and kept in print.",
+  "summary": "Ten American ghost stories, first published between 1878 and 1925, nearly all of them in magazines. In Crawford’s there is something cold and wet in the upper berth of a transatlantic liner. Bierce describes a haunted house in the voice of the local paper. Glasgow’s nurse sees a child who is supposed to be dead, and Freeman’s three sisters watch a shadow on the study wall. Olivia Howard Dunbar’s narrator is a dead wife, who watches her husband and her sister fall in love. Seven of the ten writers are women. The edition’s essays follow how the stories were bought, edited and kept in print.",
   "referenceStyle": "story title, with the copy-text named at the head of each story",
   "sourceText": {
     "label": "Project Gutenberg text of Famous Modern Ghost Stories, ed. Dorothy Scarborough (eBook 15143)",
@@ -110,7 +110,7 @@
       "id": "frances",
       "name": "Frances",
       "role": "The narrator of ‘The Shell of Sense’, dead and still in her house",
-      "summary": "She comes back to find the room intolerably unchanged, then notices the small wrongs: windows shut too tight, her work-basket in disorder, her sister at her desk. Jealous, she keeps her husband and her sister apart for months, then makes one last great effort to bring them together.",
+      "summary": "Frances has died, and tells the story herself. She comes back to her room and finds it almost unchanged. Then she notices small differences, such as her work-basket in disorder and her sister at her desk. She is jealous, and keeps her husband and her sister apart for months. In the end she tries to bring them together.",
       "clue": "Notices that the gaps she left in her own bookshelves have not been filled.",
       "firstAppearance": "The Shell of Sense",
       "relationships": [
@@ -162,7 +162,7 @@
       "id": "allan",
       "name": "Allan",
       "role": "The widower",
-      "summary": "A sceptic with, in his wife’s words, ‘hard and fast denials of the invisible’, who feels a chill in the room he cannot account for. In the night Frances comes to him with a message: don’t let Theresa leave, take her and keep her.",
+      "summary": "In his wife’s words he has ‘hard and fast denials of the invisible’, but he feels a chill in the room that he cannot account for. In the night Frances comes to him with a message: he must not let Theresa leave.",
       "clue": "Says he can never understand, but he knows.",
       "firstAppearance": "The Shell of Sense",
       "relationships": [
@@ -180,7 +180,7 @@
       "id": "glynn-sisters",
       "name": "The Glynn sisters",
       "role": "Caroline, Rebecca Ann and Emma (Mrs Brigham), in ‘The Shadows on the Wall’",
-      "summary": "Three sisters in black in the family house where their brother Edward lies dead. They suspect their brother Henry and will not say so aloud. Freeman lets their conversation carry the story, and the shadow on the study wall arrives as something noticed over the sewing before it becomes a terror.",
+      "summary": "They are three sisters in black in the family house where their brother Edward lies dead. They suspect their brother Henry and will not say so aloud. Most of the story is their conversation over their sewing. They see a shadow on the study wall that nothing in the room could cast.",
       "clue": "Say that Henry had words with Edward the night before Edward died.",
       "firstAppearance": "The Shadows on the Wall",
       "relationships": [
@@ -235,7 +235,7 @@
       "id": "miss-randolph",
       "name": "Miss Randolph",
       "role": "The night nurse in ‘The Shadowy Third’",
-      "summary": "Young, Southern, just out of training and half in love with the surgeon who hires her. She sees his wife’s dead daughter more than once and ends the story ready to swear on her deathbed to what she saw.",
+      "summary": "She is young and Southern, has just finished her training, and is half in love with the surgeon who hires her. She sees his wife’s dead daughter more than once. At the end she is ready to swear on her deathbed to what she saw.",
       "clue": "Sees a child’s skipping-rope coiled on the stairs.",
       "firstAppearance": "The Shadowy Third",
       "relationships": [
@@ -254,7 +254,7 @@
     {
       "id": "evidence",
       "name": "Proof",
-      "summary": "Bierce begins with testimony and ends with a footprint; Freeman’s Henry tests the shadow by moving every piece of furniture; Dunbar’s husband believes a message he cannot explain. In each story somebody wants evidence, and in each the evidence is of a different kind.",
+      "summary": "In each story somebody wants evidence. Bierce begins with testimony and ends with a footprint. Freeman’s Henry tests the shadow by moving every piece of furniture. Dunbar’s husband believes a message that he cannot explain.",
       "development": "The early stories rely on witnesses and objects; in Dunbar’s two people compare what happened to each of them when the clock struck one, and find that it agrees."
     },
     {
@@ -272,7 +272,7 @@
     {
       "id": "guilt",
       "name": "Guilt before a death",
-      "summary": "Several stories turn on something done shortly before a death and never admitted: a quarrel in a study, a duel arranged as a trick, a child’s death her mother blames on her husband.",
+      "summary": "In several stories something was done shortly before a death and has never been admitted. There is a quarrel in a study, a duel arranged as a trick, and a child’s death that her mother blames on her husband.",
       "development": "No one is tried. The guilty die instead, and the stories leave open whether a ghost did it."
     },
     {
@@ -284,7 +284,7 @@
     {
       "id": "narration",
       "name": "Who tells the story",
-      "summary": "A clubman’s after-dinner yarn, a newspaper’s certainty, a nurse ready to swear on her deathbed, a dead woman’s first person. Each of these tellers wants to be believed, and each has a different reason for it.",
+      "summary": "The tellers include a man at a club after dinner, a local newspaper, a nurse who is ready to swear on her deathbed, and a dead woman. All of them want to be believed.",
       "development": "Dunbar’s story is told by the ghost herself, and in it the ghost does the kindest thing in the book."
     }
   ],
@@ -305,7 +305,7 @@
       "id": "symbolic-objects",
       "name": "Domestic detail",
       "definition": "A household object used as evidence, or to show what a character feels.",
-      "inThisBook": "A work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust and a skipping-rope on the stairs. In several of the stories it is something of this kind, which a housekeeper would notice first, that shows somebody has been there."
+      "inThisBook": "Small household things show that somebody has been there: a work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust and a skipping-rope on the stairs."
     },
     {
       "id": "ellipsis",
@@ -317,13 +317,13 @@
       "id": "frame-narrative",
       "name": "Frame narrative",
       "definition": "A story told aloud by one character to others.",
-      "inThisBook": "Crawford’s Upper Berth is told over cigars, after dinner, to men who have run out of conversation, which lets the teller admit how frightened he was."
+      "inThisBook": "Crawford’s ‘The Upper Berth’ is told over cigars, after dinner, to men who have run out of conversation. The teller admits how frightened he was."
     },
     {
       "id": "gothic",
       "name": "American interiors",
       "definition": "The old haunted-house story set in newer, plainer houses.",
-      "inThisBook": "Studies, sickrooms, farmhouse closets, a steamship state-room, a shack on the plains. Few of these buildings are old, and hardly any are grand."
+      "inThisBook": "The stories are set in studies, sickrooms, farmhouse closets, a steamship state-room and a shack on the plains. Few of these buildings are old, and hardly any are grand."
     }
   ],
   "quotations": [

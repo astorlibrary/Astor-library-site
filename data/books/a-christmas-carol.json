@@ -15,7 +15,7 @@
   "difficulty": 2,
   "lengthNote": "Five staves and around 30,000 words, short enough to be read aloud in an evening, which is what Dickens did with it",
   "openingLine": "Marley was dead, to begin with.",
-  "summary": "On Christmas Eve the miserly Ebenezer Scrooge turns away his nephew, two charity collectors and any suggestion that the season should cost him money. That night the ghost of his dead partner, Jacob Marley, warns him that he must change, and three spirits show him his past, the Christmas other people are keeping without him, and a future in which nobody mourns his death. On Christmas morning he begins to live differently. Dickens called the five chapters staves, as if the story were a carol.",
+  "summary": "On Christmas Eve the miserly Ebenezer Scrooge turns away his nephew and two men collecting for the poor. That night the ghost of his dead partner, Jacob Marley, warns him that he must change. Three spirits show him his past, the Christmas that other people are keeping without him, and a future in which nobody mourns his death. On Christmas morning he begins to live differently. Dickens called the five chapters staves, as if the story were a carol.",
   "referenceStyle": "stave",
   "sourceText": {
     "label": "Standard Ebooks text of A Christmas Carol",
@@ -129,7 +129,7 @@
       "id": "scrooge",
       "name": "Ebenezer Scrooge",
       "role": "Moneylender, surviving partner of Scrooge and Marley",
-      "summary": "A rich and solitary man of business who will not give, lend or accept anything that might tie him to other people. He is quick-witted, and tries to joke and argue his way out of believing in Marley’s ghost. The first scenes the spirits show him, of his lonely childhood, are the first to make him weep. By the end he is generous to the people he had refused in Stave I.",
+      "summary": "Scrooge is a rich man of business who lives alone and gives nothing away. He is quick-witted, and tries to joke and argue his way out of believing in Marley’s ghost. He first weeps when the Ghost of Christmas Past shows him his lonely childhood. By the end he is generous to the people he had refused in Stave I.",
       "clue": "He argues that a ghost may be a crumb of cheese, reads his own name on a gravestone, and sends a clerk a turkey twice the size of the clerk’s youngest son.",
       "firstAppearance": "Stave I",
       "relationships": [
@@ -211,7 +211,7 @@
       "id": "tiny-tim",
       "name": "Tiny Tim",
       "role": "Bob Cratchit’s youngest son",
-      "summary": "The youngest of the Cratchits, who walks with a crutch and is carried on his father’s shoulder. He speaks very little. His father reports that he hoped people would notice him in church, because it might remind them on Christmas Day of ‘who made lame beggars walk’. Whether he will live is the question that most troubles Scrooge in Stave III, and Stave V answers it.",
+      "summary": "Tiny Tim is the youngest of the Cratchits. He walks with a crutch and is carried on his father’s shoulder. He speaks very little. His father reports that he hoped people would notice him in church, because it might remind them on Christmas Day of ‘who made lame beggars walk’. Scrooge asks in Stave III whether he will live. Stave V says that he does.",
       "clue": "He is carried on his father’s shoulder, hopes the congregation will notice his crutch, and is quoted in the last sentence of the book.",
       "firstAppearance": "Stave III",
       "relationships": [
@@ -234,7 +234,7 @@
       "id": "fred",
       "name": "Fred",
       "role": "Scrooge’s nephew",
-      "summary": "The cheerful son of Scrooge’s dead sister, Fan. He admits that Christmas has never put ‘a scrap of gold or silver’ in his pocket and says that it has done him good. Scrooge refuses his invitation every year, and Fred tells his guests that he means to go on asking. When Scrooge does come, Fred welcomes him at once.",
+      "summary": "Fred is the cheerful son of Scrooge’s dead sister, Fan. He admits that Christmas has never put ‘a scrap of gold or silver’ in his pocket and says that it has done him good. Scrooge refuses his invitation every year, and Fred tells his guests that he means to go on asking. When Scrooge does come, Fred welcomes him at once.",
       "clue": "He comes in glowing from the frost, argues that a season which has never made him any money has still done him good, and never stops inviting his uncle to dinner.",
       "firstAppearance": "Stave I",
       "relationships": [
@@ -267,7 +267,7 @@
       "id": "fezziwig",
       "name": "Mr Fezziwig",
       "role": "The master Scrooge was apprenticed to",
-      "summary": "A warm-hearted employer who shuts up shop on Christmas Eve and gives a dance for his workers, family and neighbours. When the spirit remarks that he has spent only a few pounds, Scrooge answers that the happiness he gives ‘is quite as great as if it cost a fortune’. Scrooge remembers him with affection.",
+      "summary": "Fezziwig is a warm-hearted employer. He shuts up shop on Christmas Eve and gives a dance for his workers, family and neighbours. When the spirit remarks that he has spent only a few pounds, Scrooge answers that the happiness he gives ‘is quite as great as if it cost a fortune’. Scrooge remembers him with affection.",
       "clue": "He calls a halt to work, has the shutters up in a minute, and clears a warehouse for a dance at very small expense.",
       "firstAppearance": "Stave II",
       "relationships": [
@@ -285,7 +285,7 @@
       "id": "ghost-past",
       "name": "The Ghost of Christmas Past",
       "role": "The first of the three spirits",
-      "summary": "A figure that looks both like a child and like an old man, with a bright light springing from its head. It asks Scrooge a few pointed questions but mostly lets him look. When he tries to blame it for what he has seen, it answers that these are shadows of things that have been, and ‘that they are what they are, do not blame me!’",
+      "summary": "It looks both like a child and like an old man, and a bright light springs from its head. It asks Scrooge a few pointed questions but mostly lets him look. When he tries to blame it for what he has seen, it answers that these are shadows of things that have been, and ‘that they are what they are, do not blame me!’",
       "clue": "It looks both young and old, it carries a branch of holly, and its light can be put out with a cap.",
       "firstAppearance": "Stave II",
       "relationships": [
@@ -303,7 +303,7 @@
       "id": "ghost-present",
       "name": "The Ghost of Christmas Present",
       "role": "The second of the three spirits",
-      "summary": "A giant in a green robe who sits among heaps of food and scatters good humour from his torch, especially on poor dinners. He is cheerful until Scrooge asks about Tiny Tim, when he turns Scrooge’s words about the surplus population against him. His life lasts only for the day, and he ages as Scrooge watches. Before he vanishes he shows Scrooge the children Ignorance and Want.",
+      "summary": "He is a giant in a green robe who sits among heaps of food and scatters good humour from his torch, especially on poor dinners. He is cheerful until Scrooge asks about Tiny Tim, when he repeats Scrooge’s words about the surplus population. His life lasts only for the day, and he ages as Scrooge watches. Before he vanishes he shows Scrooge the children Ignorance and Want.",
       "clue": "He sits on a throne of turkeys, geese and chestnuts, ages visibly in a single night, and keeps two starved children under his skirts.",
       "firstAppearance": "Stave III",
       "relationships": [
@@ -321,7 +321,7 @@
       "id": "ghost-future",
       "name": "The Ghost of Christmas Yet to Come",
       "role": "The third and last of the spirits",
-      "summary": "A tall figure in a black shroud that shows nothing of itself but one hand. It never speaks and answers questions only by pointing. Scrooge says that he fears it more than any spectre he has seen. At the grave, when he begs to be told that he can still change, the hand trembles.",
+      "summary": "It is a tall figure in a black shroud that shows nothing of itself but one hand. It never speaks, and answers questions only by pointing. Scrooge says that he fears it more than any spectre he has seen. At the grave, when he begs to be told that he can still change, the hand trembles.",
       "clue": "It is draped, silent, and does nothing throughout but extend one hand.",
       "firstAppearance": "Stave IV",
       "relationships": [

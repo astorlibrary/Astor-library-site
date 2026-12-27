@@ -140,7 +140,7 @@
       "id": "john-watson",
       "name": "Dr John Watson",
       "role": "Army surgeon, friend, narrator",
-      "summary": "Watson has been an army surgeon in Afghanistan, and has recently married and gone back into practice. He tells the stories, and never pretends to have been cleverer than he was. He sees everything that Holmes sees and cannot make sense of it, so that the reader has the evidence and usually shares his bewilderment. He is brave and loyal, and will leave his patients at a moment’s notice. He is not blind to Holmes’s faults, and mentions his vanity and his coldness more than once.",
+      "summary": "Watson has been an army surgeon in Afghanistan, and has recently married and gone back into practice. He tells the stories. He sees what Holmes sees, usually cannot explain it, and says so. He is brave and loyal, and will leave his patients at a moment’s notice. He mentions Holmes’s vanity and his coldness more than once.",
       "clue": "He has gone up the same stairs some hundreds of times, and has never counted them.",
       "firstAppearance": "A Scandal in Bohemia",
       "relationships": [
@@ -217,7 +217,7 @@
       "id": "grimesby-roylott",
       "name": "Dr Grimesby Roylott",
       "role": "Physician, formerly of Calcutta, of Stoke Moran",
-      "summary": "The last of an old and ruined family, he practised as a doctor in Calcutta and went to prison there for beating his butler to death. His late wife’s money is his to use as long as her daughters do not marry. Doyle makes him physically enormous and has him bend a poker in the sitting room, so that nobody expects him to have chosen so small and quiet a weapon.",
+      "summary": "He is the last of an old and ruined family. He practised as a doctor in Calcutta and went to prison there for beating his butler to death. He loses part of his late wife’s money if either of her daughters marries. He is very large and strong. When he follows Helen to Baker Street he bends a poker in Holmes’s sitting room.",
       "clue": "He bends a steel poker in a detective’s sitting-room, lets a cheetah and a baboon roam his grounds, and keeps a saucer of milk on top of his safe.",
       "firstAppearance": "The Adventure of the Speckled Band",
       "relationships": [
@@ -235,7 +235,7 @@
       "id": "violet-hunter",
       "name": "Violet Hunter",
       "role": "Governess at the Copper Beeches",
-      "summary": "She is asked to cut her hair, wear a particular blue dress and sit with her back to a window, and since the salary is more than twice what she has been earning she agrees. She is quick and level-headed. By the time that Holmes arrives she has found out that a man is watching the house, discovered a coil of hair like her own in a locked drawer, and explored the wing that is kept shut up. Holmes says that she has acted like a very brave and sensible girl.",
+      "summary": "She is offered more than twice her last salary, on condition that she cuts her hair, wears a particular blue dress and sits with her back to a window. She accepts. By the time that Holmes arrives she has found out that a man is watching the house, discovered a coil of hair like her own in a locked drawer, and explored the wing that is kept shut up. Holmes says that she has acted like a very brave and sensible girl.",
       "clue": "She hides a piece of broken mirror in her handkerchief to find out what is going on behind her back.",
       "firstAppearance": "The Adventure of the Copper Beeches",
       "relationships": [
@@ -253,7 +253,7 @@
       "id": "neville-st-clair",
       "name": "Neville St. Clair",
       "role": "A gentleman of Lee, and the beggar Hugh Boone",
-      "summary": "A journalist who went out to research an article on begging, discovered how much better it paid than writing, and spent years changing his face in a room above an opium den. He is a good husband and father, and would rather be tried for his own murder than let his children know what he does.",
+      "summary": "He is a journalist who went out to research an article on begging and discovered that it paid better than writing. For years he has made himself up as a beggar in a room above an opium den. He is a good husband and father, and would rather be tried for his own murder than let his children know what he does.",
       "clue": "He leaves his villa at Lee every morning a gentleman, and spends the day in Threadneedle Street as a beggar with a twisted lip.",
       "firstAppearance": "The Man with the Twisted Lip",
       "relationships": [
@@ -271,7 +271,7 @@
       "id": "jabez-wilson",
       "name": "Jabez Wilson",
       "role": "Pawnbroker, of Saxe-Coburg Square",
-      "summary": "A slow, red-headed, thoroughly ordinary man who is paid four pounds a week to copy out an encyclopaedia and never wonders why. He tells Holmes about it with indignation, because the payments have stopped. It does not occur to him that anybody wanted him out of his shop.",
+      "summary": "Wilson is a red-headed pawnbroker who is paid four pounds a week to copy out an encyclopaedia. He comes to Holmes because the payments have stopped. It does not occur to him that anybody wanted him out of his shop.",
       "clue": "He copies out the Encyclopaedia Britannica for four pounds a week, and gets through Abbots, Archery, Armour, Architecture and Attica before the office shuts.",
       "firstAppearance": "The Red-Headed League",
       "relationships": [
@@ -315,25 +315,25 @@
     {
       "id": "justice",
       "name": "Justice and testimony",
-      "summary": "Holmes is not a policeman, and is under no obligation to report what he discovers. He releases a thief at Christmas, keeps a dead man’s secret, tells a client nothing, and in one case can only tell a scoundrel to his face that nothing can touch him.",
+      "summary": "Holmes is not a policeman, and does not always report what he discovers. He lets a thief go at Christmas, and keeps the secret of a dying man who has confessed to a killing. He does not tell Mary Sutherland the truth about her fiancé. In that case he can only tell the culprit to his face that the law cannot touch him.",
       "development": "In ‘A Case of Identity’ he finds that the law can do nothing. In ‘The Boscombe Valley Mystery’ he keeps a murderer’s confession to himself, and in ‘The Blue Carbuncle’ he lets a thief go."
     },
     {
       "id": "respectability",
       "name": "Respectability",
-      "summary": "Many of Holmes’s clients want to keep something secret: a photograph that would stop a king’s marriage, the loss of a coronet that was left with a banker, or how a husband really earns his money. Several of them ask Holmes to promise that nobody will hear about it.",
+      "summary": "Many of Holmes’s clients want to keep something secret. The King of Bohemia wants a photograph back before his marriage. A banker has lost part of a coronet that was left with him. Neville St. Clair does not want his wife to know how he earns his money. Several clients ask Holmes to promise that nobody will hear about it.",
       "development": "The king in the first story is afraid for his marriage. Neville St. Clair in the sixth goes to prison rather than give his name, and the banker in the eleventh is as much afraid of a public scandal as of losing the coronet."
     },
     {
       "id": "class",
       "name": "Class and money",
-      "summary": "Almost every case has a figure in pounds at its centre: four pounds a week for copying, a hundred a year from an annuity, seven hundred a year from begging, fifty thousand pounds against a coronet. Doyle, who was himself living by his pen and counting what he earned, always tells us the sum.",
+      "summary": "Most of the cases involve money, and Doyle gives the sum. Jabez Wilson is paid four pounds a week for copying. Mary Sutherland has a hundred a year from her uncle. Neville St. Clair makes more than seven hundred a year by begging. A coronet is left with a banker as security for fifty thousand pounds.",
       "development": "Jabez Wilson is paid four pounds a week for copying in the second story. Dr Roylott stands to lose most of his income in the eighth, and Violet Hunter is offered a hundred and twenty pounds a year in the last, which she knows is far too much."
     },
     {
       "id": "marriage",
       "name": "Marriage and money",
-      "summary": "A married woman could keep her own property after 1882, so that a daughter’s wedding might take a good income out of the house. A stepfather invents a fiancé to keep his stepdaughter’s income at home; a doctor needs his stepdaughters unmarried; a peer marries American mining money; a bride walks out of her own wedding breakfast.",
+      "summary": "After an Act of 1882 a married woman could keep her own property, so a daughter who married might take her income with her. A stepfather pretends to be a suitor in order to keep his stepdaughter’s income at home. Dr Roylott loses money if his stepdaughters marry. Lord St Simon marries an American with a large fortune, and she walks out of the wedding breakfast.",
       "development": "Stepfathers try to prevent a marriage in ‘A Case of Identity’ and ‘The Speckled Band’, and a father does so in ‘The Copper Beeches’. In ‘The Noble Bachelor’ a lord marries for money and loses his bride within an hour or two."
     },
     {
@@ -348,13 +348,13 @@
       "id": "deduction",
       "name": "The chain of inference",
       "definition": "A conclusion reached by a series of small observations, each of which the reader can check.",
-      "inThisBook": "It is usually told backwards. Holmes states the conclusion, is challenged, and then explains the steps, after which Watson, or the client, says that it was quite simple after all."
+      "inThisBook": "Holmes usually states the conclusion first, is challenged, and then explains the steps. Watson, or the client, then says that it was quite simple after all."
     },
     {
       "id": "retrospective-narration",
       "name": "Retrospective narration",
       "definition": "An account given after the event by a narrator who already knows how it ends.",
-      "inThisBook": "Watson is writing these up from notes, sometimes years later, and says so. He could tell us the solution at once, and does not. We hear about each discovery at the point at which he heard of it himself."
+      "inThisBook": "Watson is writing these up from notes, sometimes years later, and says so. He does not give away the solution. We hear about each discovery at the point at which he heard of it himself."
     },
     {
       "id": "disguise",
@@ -366,13 +366,13 @@
       "id": "frame-narrative",
       "name": "Frame narrative",
       "definition": "A story inside which another story is told.",
-      "inThisBook": "Most cases contain a long uninterrupted first-person account by the client, inside Watson’s account, inside the collection, and the client has usually misunderstood some part of it."
+      "inThisBook": "Most cases contain a long account by the client, in the first person, which Watson reports. The client has usually misunderstood some part of it."
     },
     {
       "id": "red-herring",
       "name": "Misdirection",
       "definition": "A detail that seems important and leads the reader away from the truth.",
-      "inThisBook": "The absurdity of the Red-Headed League is so funny that we hardly notice what Wilson says about his cellar. In ‘The Speckled Band’ the dying girl’s last words make everybody think of the gypsies camping in the grounds."
+      "inThisBook": "In ‘The Red-Headed League’ Wilson mentions, among other things, that his assistant is always diving down into the cellar. This is the main clue. In ‘The Speckled Band’ the dying girl’s last words make everybody think of the gypsies camping in the grounds."
     },
     {
       "id": "idiolect",
