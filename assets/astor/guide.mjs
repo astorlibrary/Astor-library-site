@@ -178,7 +178,7 @@ function setUpFind(root) {
     if (!narrowed) return;
     const topic = theme ? themeNames[theme] : character ? characterNames[character] : '';
     const what = topic ? (shown === 1 ? ' line on ' : ' lines on ') + topic : (shown === 1 ? ' line' : ' lines');
-    status.append(shown ? shown + what + (words.length ? ' matching “' + input.value.trim() + '”' : '') + '. ' : 'No key line matches. ');
+    status.append(shown ? shown + what + (words.length ? ' matching ‘' + input.value.trim() + '’' : '') + '. ' : 'No key line matches. ');
     const all = el('button', { type: 'button', text: 'Show all ' + figures.length });
     all.addEventListener('click', () => {
       input.value = '';

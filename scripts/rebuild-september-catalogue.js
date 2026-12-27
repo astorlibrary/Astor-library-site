@@ -7,7 +7,7 @@ const start = '<!-- ASTOR SEPTEMBER CATALOGUE START -->';
 const end = '<!-- ASTOR SEPTEMBER CATALOGUE END -->';
 const proseStart = '<!-- ASTOR EDITION DETAIL START -->';
 const proseEnd = '<!-- ASTOR EDITION DETAIL END -->';
-const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+const esc = value => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 const asset = name => '/' + encodeURIComponent(name).replace(/'/g, '%27');
 const para = text => `<p>${esc(text)}</p>`;
 const clean = (html, a, b) => html.replace(new RegExp('\\s*' + a + '[\\s\\S]*?' + b + '\\s*', 'g'), '\n');

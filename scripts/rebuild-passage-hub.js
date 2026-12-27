@@ -15,12 +15,12 @@ const discovery = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'content-
 const cards = JSON.parse(fs.readFileSync(cardsFile, 'utf8'));
 
 const ROOMS = [
-  ['playhouse', 'Plays', 'Speeches with their cues and line numbers.', 'Drama from Marlowe, Shakespeare and Webster: soliloquies, set-pieces and exchanges, set as a prompt-book with speaker cues and numbered lines.'],
-  ['verse', 'Poems', 'Poems, numbered.', 'Sonnet, epic and lyric, with line numbers in the gutter and, for the Mariner, Coleridge’s own marginal gloss.'],
-  ['manuscripts', 'In the first person', 'Journals, letters, statements, narratives.', 'Texts that are written documents inside their fiction: a shorthand journal, a confession, a slave narrative, a first letter home.'],
-  ['openings', 'Openings', 'First pages.', 'The first sentences of great books, read for what they promise and what they already know.'],
-  ['endings', 'Endings', 'Last pages.', 'Final paragraphs: a black flag, a boat against the current, a fly in the waste-paper basket.'],
-  ['prose', 'Prose', 'Scenes, arguments, portraits.', 'Novels, epics in prose, a treatise, a preface: passages where a scene or an argument turns.']
+  ['playhouse', 'Plays', 'Speeches and dialogue', 'Passages from Marlowe, Shakespeare and Webster, with the speakers’ names and numbered lines.'],
+  ['verse', 'Poems', 'Sonnets, epics and other verse', 'The lines are numbered. The passage from ‘The Rime of the Ancient Mariner’ has Coleridge’s own notes in the margin.'],
+  ['manuscripts', 'In the first person', 'Letters, journals and life stories', 'Passages from stories told by someone who took part in them, and from Frederick Douglass’s account of his own life.'],
+  ['openings', 'Openings', 'First pages', 'How ten novels and stories begin.'],
+  ['endings', 'Endings', 'Last pages', 'How four novels and stories end.'],
+  ['prose', 'Prose', 'Scenes, descriptions and arguments', 'Passages from novels, essays and prose translations.']
 ];
 const FORM = [
   ['paper-script', 'playhouse', 'Playscript'],

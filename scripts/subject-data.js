@@ -264,7 +264,7 @@ module.exports = [
     description: 'How detectives work and how their cases are written down, from Poe and The Moonstone to Sherlock Holmes, with Dracula and Jekyll and Hyde as investigations of another kind.',
     search: 'detective fiction crime mystery Wilkie Collins Moonstone Sherlock Holmes Watson clue deduction evidence investigation case record police Victorian London locked room',
     facts: [
-      { value: '1841', label: 'Poe’s “The Murders in the Rue Morgue” supplies an early detective-story model' },
+      { value: '1841', label: 'Poe’s ‘The Murders in the Rue Morgue’ supplies an early detective-story model' },
       { value: '1868', label: 'The Moonstone reconstructs a stolen-diamond case through a sequence of testimonies' },
       { value: '1887', label: 'A Study in Scarlet introduces Holmes and Watson' },
       { value: '1890–92', label: 'The Sign of Four and the Strand stories establish the partnership’s recurring case form' }
@@ -463,7 +463,7 @@ module.exports = [
       ]
     },
     terms: [
-      { term: 'First-person narration', copy: 'A speaker tells the account as “I”, limiting knowledge to what that voice experiences, remembers, learns or chooses to report.' },
+      { term: 'First-person narration', copy: 'A speaker tells the account as ‘I’, limiting knowledge to what that voice experiences, remembers, learns or chooses to report.' },
       { term: 'Frame narrative', copy: 'A story told inside another story, so that it reaches the reader through somebody else’s account.' },
       { term: 'Epistolary form', copy: 'A narrative made wholly or partly from letters and other documents written by its characters.' },
       { term: 'Retrospective narration', copy: 'A narrator tells of events that are already over, knowing things he or she did not know at the time.' }

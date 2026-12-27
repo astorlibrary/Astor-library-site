@@ -12,9 +12,9 @@
   "setting": "An English river bank, the Wild Wood beyond it, and the roads, courts and railways of Edwardian England",
   "readingTime": 290,
   "difficulty": 3,
-  "lengthNote": "Twelve chapters, of which only six concern Toad at all",
+  "lengthNote": "Twelve chapters, about half of them chiefly concerned with Toad",
   "openingLine": "The Mole had been working very hard all the morning, spring-cleaning his little home.",
-  "summary": "A mole abandons his spring-cleaning, finds a river, and acquires a friend and a way of life within a single afternoon. Around that quiet centre Grahame builds two very different books: a farce in which a rich amphibian steals a motorcar and goes to prison, and a set of chapters about homesickness, wandering and awe that have no jokes in them at all. The animals are the size of their own houses and of human courtrooms by turns, and the novel never explains the discrepancy because it does not need to.",
+  "summary": "Mole abandons his spring-cleaning, meets the Water Rat and stays with him by the river. Their friend Toad takes up motoring, steals a car and is sent to prison for twenty years. He escapes dressed as a washerwoman, and comes home to find that the stoats and weasels have taken possession of Toad Hall. Between his adventures come quieter chapters in which Mole goes back to his old home, the Rat is tempted to go to sea, and the two friends, searching for a lost baby otter, meet the god Pan.",
   "referenceStyle": "chapter",
   "sourceText": {
     "label": "Standard Ebooks text of The Wind in the Willows",
@@ -26,37 +26,37 @@
       "id": "chapters-1-2",
       "label": "Chapters 1–2",
       "title": "The River Bank and the Open Road",
-      "summary": "Mole throws down his whitewash brush, comes up into the sunlight and meets a Rat who owns a boat and a picnic hamper. Within a chapter he has a new life; within two, Toad has abandoned a caravan for the motorcar that ran it into the ditch, and the book’s two rhythms are both running."
+      "summary": "Mole is tired of cleaning his house, and goes out. He meets the Water Rat, has a picnic with him, and goes to live in his house. Toad takes them both on a journey in his caravan. A motorcar knocks it into a ditch. Toad loses interest in the caravan and orders a car."
     },
     {
       "id": "chapters-3-4",
       "label": "Chapters 3–4",
       "title": "The Wild Wood and Mr Badger",
-      "summary": "Mole goes into the Wild Wood alone to call on Badger, is frightened by faces and whistling, and is found asleep in a hollow tree by a Rat carrying pistols. Badger’s underground house turns out to be built in the cellars of a vanished city, and the terror of the wood becomes a lecture on who lasts."
+      "summary": "Mole goes into the Wild Wood alone to look for Badger, and is frightened. Rat finds him hiding in a hollow tree. It begins to snow, and they come by accident to Badger’s door. He lets them in. The next day he takes them home through his tunnels."
     },
     {
       "id": "chapters-5-6",
       "label": "Chapters 5–6",
       "title": "Dulce Domum and Mr Toad",
-      "summary": "On a winter walk Mole catches the smell of his own abandoned house and breaks down in the road; Rat takes him back, and the field-mice sing carols at the door. Then Badger, Rat and Mole put Toad under house arrest, and he escapes out of a bedroom window by knotted sheets before lunch."
+      "summary": "Mole smells his old home on a winter walk, and he and Rat spend the night there. The field-mice come and sing carols. In the next chapter Badger, Rat and Mole lock Toad in his bedroom because he has crashed so many cars. He escapes, steals a car and is sent to prison for twenty years."
     },
     {
       "id": "chapters-7-8",
       "label": "Chapters 7–8",
       "title": "The Piper at the Gates of Dawn and Toad’s Adventures",
-      "summary": "Searching at night for Otter’s lost son, Rat and Mole hear piping on an island and see something they are then mercifully allowed to forget. Alongside that chapter sits Toad in a dungeon, weeping over bubble-and-squeak, and the gaoler’s daughter proposing a washerwoman’s dress."
+      "summary": "Otter’s small son is lost. Rat and Mole look for him all night and find him on an island, asleep at the feet of the god Pan. They forget what they have seen. In the next chapter Toad is in prison. The gaoler’s daughter helps him to escape in her aunt’s clothes."
     },
     {
       "id": "chapters-9-10",
       "label": "Chapters 9–10",
       "title": "Wayfarers All and the Further Adventures of Toad",
-      "summary": "A Sea Rat talks the Water Rat into a trance of harbours and southern ports, and Mole has to hold him down and put a pencil in his paw. Toad meanwhile escapes by train, barge and stolen horse, sells the horse to a Gypsy, and boasts his way into a river."
+      "summary": "A Sea Rat tells the Water Rat about foreign ports, and he wants to go to sea. Mole stops him. In the next chapter Toad gets away by train, by barge and on a stolen horse. He sells the horse to a Gypsy. He is chased, and falls into the river."
     },
     {
       "id": "chapters-11-12",
       "label": "Chapters 11–12",
       "title": "The tears of Toad and the return to Toad Hall",
-      "summary": "Toad comes home to find his house occupied by stoats and weasels and, for once, listens while Badger explains a plan. The four of them retake the hall through a tunnel, and Toad’s banquet is remarkable chiefly for the speeches and songs he does not give."
+      "summary": "Toad hears that stoats and weasels have taken his house. Badger tells the others about a secret passage. The four of them go through it, drive the animals out and get the house back. There is a banquet, and Toad surprises everyone by making no speeches."
     }
   ],
   "characters": [
@@ -64,8 +64,8 @@
       "id": "mole",
       "name": "Mole",
       "role": "A householder who leaves his house",
-      "summary": "He begins the book as the reader’s proxy (ignorant, enthusiastic and easily impressed) and ends it as the animal who thinks of the tunnel and holds the line in the fight. His crisis in Chapter 5 is the emotional centre of the novel: he is the one who discovers that leaving home does not end the claim it has on you.",
-      "clue": "Whitewash on the fur, a brush thrown down on the floor, and a scrape up into the sunlight; later, the one who smells his own front door in the dark and cannot stop crying.",
+      "summary": "Mole leaves his home one spring morning and goes to live with Rat. He is shy at first, and makes mistakes. He upsets Rat’s boat and is lost in the Wild Wood. By the end he is braver. He dresses as a washerwoman and frightens the stoats with a false story.",
+      "clue": "He is cleaning his house, throws down his brush and goes out. Later he smells his old home in the dark.",
       "firstAppearance": "Chapter 1",
       "relationships": [
         {
@@ -80,7 +80,7 @@
         },
         {
           "to": "badger",
-          "label": "calls on, alone and unannounced",
+          "label": "calls, alone and unannounced, on",
           "kind": "ally",
           "stages": [
             "chapters-3-4"
@@ -101,8 +101,8 @@
       "id": "rat",
       "name": "Water Rat",
       "role": "Riverbank poet, boatman and host",
-      "summary": "He is competent in everything the river requires and incurious about everything beyond it, and the book loves him for the first and tests him on the second. His collapse in Chapter 9, when a wandering Sea Rat almost carries him off southward, shows how thin the difference is between a settled life and a refusal to look up.",
-      "clue": "He keeps a boat, a hamper and a paper of half-finished verses, and tells a new friend that the Wide World is something that does not matter either to him or to anybody else.",
+      "summary": "The Water Rat lives in a house in the river bank. He likes boats and writes poems. He is kind to Mole and teaches him about the river. In Chapter 9 he meets a sailor rat and wants to go to sea, and Mole stops him.",
+      "clue": "He has a boat, writes poems, and says that the Wide World does not matter.",
       "firstAppearance": "Chapter 1",
       "relationships": [
         {
@@ -137,8 +137,8 @@
       "id": "toad",
       "name": "Toad of Toad Hall",
       "role": "A rich animal with a new enthusiasm every season",
-      "summary": "Boats, caravans and motorcars pass through him in turn, each one described as a conversion. He is the only character with money, a hall and a name in the newspapers, and the plot punishes him with prison and dispossession while the narration keeps enjoying him, a tension the ending resolves only by making him behave.",
-      "clue": "Goggles, gaiters, a bright red car on approval, twenty years’ imprisonment, a washerwoman’s dress, and a song about himself sung twice over in front of a mirror.",
+      "summary": "Toad is rich, kind and very conceited. He is always starting a new hobby, and then becomes mad about motorcars. He steals one and is sent to prison. He escapes dressed as a washerwoman. At the end he promises to be modest.",
+      "clue": "He is sent to prison for twenty years, and escapes in a washerwoman’s dress.",
       "firstAppearance": "Chapter 1",
       "relationships": [
         {
@@ -172,8 +172,8 @@
       "id": "badger",
       "name": "Badger",
       "role": "The authority of the Wild Wood",
-      "summary": "He hates society, keeps no fixed hours and is treated by every other animal as the last word. His house, built into the cellars of a city that has disappeared, gives him the long view that the rest of the book lacks, and it is why his rebukes to Toad carry weight that Rat’s do not.",
-      "clue": "A long, gloomy, shabby passage, a kitchen with a fire in it and no invitation ever issued; he is out, or asleep, or busy, and everyone waits for him anyway.",
+      "summary": "Badger lives in the middle of the Wild Wood. He does not like visitors, but he is kind to Rat and Mole when they are lost in the snow. The other animals respect him. He was a friend of Toad’s father, and knows about a secret passage into Toad Hall.",
+      "clue": "He lives alone in a big house under the ground, and everyone listens to him.",
       "firstAppearance": "Chapter 1",
       "relationships": [
         {
@@ -199,8 +199,8 @@
       "id": "otter",
       "name": "Otter",
       "role": "A riverbank neighbour, and Portly’s father",
-      "summary": "He appears in the margins of the sociable chapters and then, in Chapter 7, supplies the emergency that takes Rat and Mole up the river at night. His grief is reported and never shown, which allows the vision on the island to happen to somebody else.",
-      "clue": "He comes out of the water beside a picnic and shakes himself dry, and later stands all night at a ford waiting for a small son who cannot swim well enough yet.",
+      "summary": "Otter is a friend of Rat’s who lives in the river. He is cheerful, and comes and goes without saying why. In Chapter 7 his small son Portly is lost. He waits for him all night by the river, and Rat and Mole find him.",
+      "clue": "He waits all night beside the river for his lost son.",
       "firstAppearance": "Chapter 1",
       "relationships": [
         {
@@ -218,8 +218,8 @@
       "id": "sea-rat",
       "name": "The Sea Rat",
       "role": "A wayfarer out of the south",
-      "summary": "He arrives for one chapter, eats a meal, talks about harbours, and leaves the Water Rat glassy-eyed and packing. He is the book’s argument against itself: everything the river stands for is put at risk by a stranger who is better at describing places than Rat is at defending his own.",
-      "clue": "Lean, keen-featured and dusty, with a story of Constantinople, Venice and a little grey sea town, and a voice that works on the listener like wine.",
+      "summary": "The Sea Rat comes from Constantinople and has been on many ships. He meets Rat on the road in Chapter 9 and tells him about the places he has seen. He is on his way to join another ship. He asks Rat to come with him.",
+      "clue": "He is thin and dusty, and tells stories about Constantinople and Venice.",
       "firstAppearance": "Chapter 9",
       "relationships": [
         {
@@ -236,8 +236,8 @@
       "id": "gaolers-daughter",
       "name": "The gaoler’s daughter",
       "role": "A girl in the castle where Toad is imprisoned",
-      "summary": "She is fond of animals, sees through Toad completely, and arranges his escape by lending him her aunt’s washerwoman’s dress for a consideration. She is one of the very few humans in the book with a will of her own, and the plot of the second half depends entirely on her.",
-      "clue": "She is fond of animals and keeps several of her own, and it is her aunt’s trade, her aunt’s gown and her own arithmetic that get a prisoner out through a gate.",
+      "summary": "The gaoler’s daughter is a girl who likes animals. She is sorry for Toad, and brings him tea and toast. She makes a plan for him to escape in her aunt’s clothes. At the end he sends her a gold chain and locket.",
+      "clue": "She helps a prisoner to escape in her aunt’s dress.",
       "firstAppearance": "Chapter 8",
       "relationships": [
         {
@@ -254,8 +254,8 @@
       "id": "wild-wooders",
       "name": "The stoats, weasels and ferrets",
       "role": "Inhabitants of the Wild Wood, and squatters at Toad Hall",
-      "summary": "They frighten Mole in Chapter 3 and occupy Toad Hall in Chapter 11, and the book never grants them a named individual or a line of reported thought. They are the clearest sign of the novel’s politics: the riverbankers own houses, and the animals from the wood get them only by seizure.",
-      "clue": "Wicked little faces in holes, whistling and pattering behind the traveller, and later a banquet in somebody else’s dining room with sentries at the gate.",
+      "summary": "The weasels, stoats and ferrets live in the Wild Wood. They frighten Mole in Chapter 3. They take over Toad Hall while Toad is in prison. The Chief Weasel makes a speech and sings a song about Toad. The four friends drive them out.",
+      "clue": "They have a party in a house that does not belong to them.",
       "firstAppearance": "Chapter 3",
       "relationships": [
         {
@@ -282,82 +282,82 @@
     {
       "id": "home",
       "name": "Home",
-      "summary": "Every animal in the book is defined by a dwelling (a hole in a bank, a house under a wood, a hall with a banqueting room), and the plot repeatedly takes one away. Grahame’s most serious writing is about the moment a house you abandoned calls you back, and about how difficult it is to admit that the call has been heard.",
-      "development": "Mole leaves his house in Chapter 1 without a backward look, is ambushed by the smell of it in Chapter 5, and by Chapter 12 is planning the recovery of somebody else’s."
+      "summary": "Mole, Rat, Badger and Toad each have a home, and all four are described in detail. Mole leaves his in the first chapter. Months later he smells it as he is passing, and goes back for a night. Toad does not care much about his home until the weasels have taken it.",
+      "development": "Mole leaves home in Chapter 1 and goes back in Chapter 5. Badger’s house is in Chapter 4. The friends win back Toad Hall in Chapter 12."
     },
     {
       "id": "wanderlust",
       "name": "Wandering",
-      "summary": "Against the riverbank sits everything outside it: the Wide World Rat refuses to discuss, the open road Toad takes up as a fashion, and the southern ports the Sea Rat describes until Rat starts packing. The book is honest enough to make the case for leaving eloquent, and then to treat it as an illness to be nursed.",
-      "development": "Refused as a topic in Chapter 1, played as farce by Toad in Chapter 2, and taken seriously enough in Chapter 9 to require physical restraint and a sheet of paper."
+      "summary": "Rat likes the river, and does not want to hear about the ‘Wide World’. Toad always wants to go somewhere new. In Chapter 9 Rat meets a sailor rat who tells him about the sea, and he decides to go too. Mole holds him until he changes his mind.",
+      "development": "Rat says in Chapter 1 that he will never go to the Wide World. Toad buys a caravan in Chapter 2. The swallows and the Sea Rat are in Chapter 9."
     },
     {
       "id": "friendship",
       "name": "Friendship",
-      "summary": "Loyalty here looks like supervision: Rat feeds and teaches Mole, Badger and Rat put Toad under house arrest, and Mole holds a struggling friend down on the floor until the fit passes. Affection in this book is rarely declared and almost always expressed as taking charge of somebody.",
-      "development": "Hospitality in Chapter 1, rescue in Chapter 3, house arrest in Chapter 6, physical restraint in Chapter 9, and a military operation in Chapter 12."
+      "summary": "The friends look after one another. Rat lets Mole live with him and teaches him to row. Badger, Rat and Mole lock Toad in his bedroom to keep him away from motorcars. When Toad loses his house they help him to get it back.",
+      "development": "Rat finds Mole in the Wild Wood in Chapter 3. They lock Toad up in Chapter 6. Mole stops Rat from leaving in Chapter 9. All four fight in Chapter 12."
     },
     {
       "id": "class",
       "name": "Class",
-      "summary": "Toad has a hall, a boathouse and a solicitor; the Wild Wooders have holes and no names. The novel’s comedy of a gentleman in a washerwoman’s dress depends on the assumption that women and stoats alike are types more than people, and its happy ending restores a landowner to his property by force.",
-      "development": "Signalled in the ‘Private. No landing allowed’ notice-board in Chapter 2, tested in the barge-woman’s kitchen, and settled at the point of a cudgel in Chapter 12."
+      "summary": "Toad is rich, and has a large house that he inherited from his father. The weasels and stoats live in holes in the Wild Wood. They take his house while he is in prison, and are driven out. Some critics say that they are like the poor, and that Grahame is on the side of the rich.",
+      "development": "There is a notice at Toad Hall in Chapter 2, ‘Private. No landing allowed.’ In Chapter 10 Toad pretends to be a washerwoman, and cannot wash clothes. The battle is in Chapter 12."
     },
     {
       "id": "technology",
       "name": "The motorcar",
-      "summary": "The car arrives first as a noise, then as a cloud of dust, then as a court case, and the book records what it does to everyone else on the road: a horse in the ditch, a cart on its side, a canary in a cage. Grahame published in the years when speed limits, licences and registration plates had just become law.",
-      "development": "A hum like a distant bee in Chapter 2, an obsession by the end of it, twenty years’ imprisonment in Chapter 6, and in Chapter 11 a claim to be less keen on motorcars, followed at once by a brilliant idea about motor-boats."
+      "summary": "Toad sees a motorcar and wants one. He crashes several, steals one and is sent to prison. Cars were new in 1908 and only rich people had them. A law of 1903 said that drivers must have a licence, and that they must not go faster than twenty miles an hour.",
+      "development": "A car knocks the caravan over in Chapter 2. Toad steals a car in Chapter 6, and is sent to prison for twenty years. In Chapter 11 he says that he has finished with cars, and begins to talk about motor-boats."
     },
     {
       "id": "numinous",
       "name": "Wonder",
-      "summary": "One chapter steps outside the comedy altogether: two animals hear piping at dawn, see something they can only call the Friend and Helper, and are then given oblivion as a kindness. The book will not let awe be kept, catalogued or used later, which is why the experience leaves no mark on the plot.",
-      "development": "Announced by music on an island in Chapter 7, granted and immediately withdrawn, and echoed faintly in the Sea Rat’s spell two chapters later."
+      "summary": "In Chapter 7 Rat and Mole are looking for a lost baby otter. They hear music and find him lying at the feet of the god Pan. They kneel down. Afterwards they forget what they have seen. The chapter is much more serious than the others. Some editions for children leave it out.",
+      "development": "This is only in Chapter 7, ‘The Piper at the Gates of Dawn’."
     }
   ],
   "techniques": [
     {
       "id": "mixed-registers",
       "name": "Shifting registers",
-      "definition": "Moving between comic, domestic and exalted styles within one book, without harmonising them.",
-      "inThisBook": "Chapter 7 is written in the cadences of the King James Bible and Chapter 10 in those of a music-hall sketch; the same four animals appear in both, and neither chapter apologises for the other."
+      "definition": "Moving between comic, homely and solemn styles in one book.",
+      "inThisBook": "The chapters are written in different ways. Chapter 7 is solemn and has long sentences like those of the Bible. Chapter 10, in which Toad quarrels with a barge-woman, is comic."
     },
     {
       "id": "animal-scale",
       "name": "Animal and human scale",
-      "definition": "Keeping creatures simultaneously animal and human in size, station and behaviour, and never resolving the contradiction.",
-      "inThisBook": "Toad is small enough to be picked up by a barge-woman and large enough to drive a motorcar and stand trial; Mole is the size of his own front door and of a punt seat by turns."
+      "definition": "Treating characters as animals and as human beings at once, so that their size and way of life change as the story needs.",
+      "inThisBook": "The characters are sometimes like animals and sometimes like people. Toad is small enough for a woman to pick up by one leg. He can also drive a car and wear a woman’s dress. Grahame does not explain this."
     },
     {
       "id": "catalogue",
       "name": "Catalogue",
       "definition": "A long list of objects or names used in place of narrative.",
-      "inThisBook": "The luncheon basket is emptied in a single unpunctuated word (‘coldtonguecoldham’ and the rest), so abundance arrives as a sound before it is an inventory."
+      "inThisBook": "There are several long lists, mostly of food. In Chapter 1 Rat says the names of all the food in the basket as one long word, which begins ‘coldtonguecoldham’."
     },
     {
       "id": "song",
       "name": "Song",
-      "definition": "Sung lyric used to carry information a speech cannot.",
-      "inThisBook": "The field-mice carol at Mole’s door, the Rat hears verse in the reeds, and Toad composes a hymn to himself in a bedroom and sings it twice, the surest sign that his reform is skin-deep."
+      "definition": "Words that are sung in the course of a story. They may comment on the action or simply interrupt it.",
+      "inThisBook": "There are several songs and poems. The field-mice sing a carol outside Mole’s house in Chapter 5. Rat makes up a song about ducks in Chapter 2. Toad sings a song in praise of himself in Chapter 12, when nobody is listening."
     },
     {
       "id": "idiolect",
       "name": "Idiolect",
       "definition": "Giving each character a distinct and consistent way of speaking.",
-      "inThisBook": "Rat’s sentences drift and trail off, Badger’s are short and final, and Toad speaks almost entirely in exclamations about himself; the four voices can be told apart without attribution."
+      "inThisBook": "Each of the friends has his own way of talking. Rat is polite and easy. Badger is short and does not always use correct grammar. Toad uses many exclamations, and talks about himself."
     },
     {
       "id": "thresholds",
       "name": "Doors and thresholds",
-      "definition": "Physical barriers used to carry an idea about what is concealed behind them.",
-      "inThisBook": "Badger’s door in the snow, ‘Mole End’ in Gothic lettering over a bellpull, a cell door, and finally a forgotten tunnel that opens inside the butler’s pantry."
+      "definition": "Doors and entrances, which show who belongs in a place and who does not.",
+      "inThisBook": "Doors are described several times. Mole and Rat find Badger’s door under the snow. Mole’s house has its name, Mole End, painted beside the door. In Chapter 12 the friends get into Toad Hall by a secret passage."
     },
     {
       "id": "mock-heroic",
       "name": "Mock-heroic",
-      "definition": "Epic apparatus (arms, councils, homecomings) applied to small domestic events.",
-      "inThisBook": "The last chapter is called ‘The Return of Ulysses’, the weapons are laid out in rows on the table, and the battle for a dining room is fought by four animals with sticks."
+      "definition": "Describing small everyday events as if they belonged to an epic.",
+      "inThisBook": "The last chapter is called ‘The Return of Ulysses’. In Homer’s Odyssey Ulysses comes home and kills the men who have taken over his house. Here four animals do the same with sticks, and nobody is killed."
     }
   ],
   "quotations": [
@@ -367,7 +367,7 @@
       "reference": "Chapter 1",
       "stage": "chapters-1-2",
       "context": "The third sentence of the novel, while Mole is still at work with the whitewash.",
-      "analysis": "The season is the subject of the sentence and Mole merely the place it reaches, which sets up a book in which characters are moved by weather, smells and calls more than by decisions. ‘Divine discontent’ is a phrase from the pulpit and the essay, and it arrives one sentence before the word ‘Bother!’, so the two registers of the whole novel are set out on its first page.",
+      "analysis": "Mole is spring-cleaning his house, which is underground. ‘Divine discontent’ was a well-known phrase of Charles Kingsley’s, and means a wish for something better.",
       "themes": [
         "home",
         "wanderlust"
@@ -390,7 +390,7 @@
       "reference": "Chapter 1",
       "stage": "chapters-1-2",
       "context": "The moment Mole abandons the house he has spent all morning cleaning.",
-      "analysis": "Three exclamations in ascending order of daring, and all of them mild: the most rebellious thing Mole can say is a word about housework. The comedy is that a life is being abandoned in the vocabulary of a slightly cross uncle, and the gap between small language and large events lasts all the way to the battle at the end.",
+      "analysis": "‘Bother’, ‘O blow’ and ‘Hang’ are mild ways of being cross. Mole goes up into the sunshine and finds the river.",
       "themes": [
         "home",
         "wanderlust"
@@ -414,7 +414,7 @@
       "reference": "Chapter 1",
       "stage": "chapters-1-2",
       "context": "Rowing Mole downstream on the morning they meet.",
-      "analysis": "The famous sentence is usually quoted as ‘absolutely nothing’; Grahame wrote ‘absolute nothing’, and the slight wrongness is part of Rat’s dreamy delivery, which trails off a line later into ‘messing—about—in—boats; messing—’. The philosophy being proposed is the refusal of purpose, and the sentence enacts it by losing its own thread.",
+      "analysis": "Rat is speaking to Mole, who has never been in a boat. People often quote it as ‘absolutely nothing’, but Grahame wrote ‘absolute nothing’.",
       "themes": [
         "home"
       ],
@@ -438,7 +438,7 @@
       "reference": "Chapter 1",
       "stage": "chapters-1-2",
       "context": "Mole asks what is in the fat wicker luncheon basket.",
-      "analysis": "The spaces are removed so that the list is read at the speed Rat says it, and the effect is of a rope of food paying out without a breath. ‘Briefly’ is the joke: the narrator calls a sixteen-item catalogue brief because for Rat the river’s abundance really does go without saying.",
+      "analysis": "Mole has asked what there is to eat. The words are run together because Rat says them so fast. Gherkins are small pickled cucumbers.",
       "themes": [
         "home"
       ],
@@ -462,7 +462,7 @@
       "reference": "Chapter 1",
       "stage": "chapters-1-2",
       "context": "Mole has asked what lies past the smoke on the horizon.",
-      "analysis": "Rat answers a question about geography with a prohibition, and the sentence that closes the subject, ‘Don’t ever refer to it again, please’, is the politest thing in the book and the most frightened. Chapter 9 collects on it: the animal who will not discuss the world outside turns out to be the one most easily carried off by a stranger’s description of it.",
+      "analysis": "Mole has asked what is on the other side of the Wild Wood. Rat has never been there and does not want to go.",
       "themes": [
         "wanderlust",
         "home"
@@ -486,12 +486,12 @@
       "reference": "Chapter 2",
       "stage": "chapters-1-2",
       "context": "The motorcar has just put the caravan in the ditch and disappeared down the road.",
-      "analysis": "Toad has kept nothing of the car but its sound, and he repeats it as though it were already his: he has learned the vocabulary of the new machine before he has touched one. ‘Their destroyer’ is the narrator’s phrase, and with it the wrecked cart and the terrified horse stay in view while the joke is being made.",
+      "analysis": "A motorcar has pushed Toad’s caravan into a ditch. He is not angry. ‘Poop-poop’ is the sound of its horn, and he now wants a car of his own.",
       "themes": [
         "technology"
       ],
       "techniques": [
-        "song"
+        "idiolect"
       ],
       "characters": [
         "toad",
@@ -511,7 +511,7 @@
       "reference": "Chapter 2",
       "stage": "chapters-1-2",
       "context": "Still sitting in the road where the car has left him.",
-      "analysis": "‘Never offering to move’ is placed inside a speech about motion, and the contradiction is the whole of Toad: his enthusiasms are states of mind and need no action. The exclamations climb from description to doctrine, which is how every one of his conversions is reported.",
+      "analysis": "Toad is sitting in the road and looking after the car. A day or two before he had said the same sort of thing about caravans.",
       "themes": [
         "technology"
       ],
@@ -534,7 +534,7 @@
       "reference": "Chapter 2",
       "stage": "chapters-1-2",
       "context": "Persuading Rat to come on the caravan expedition.",
-      "analysis": "‘Make a man of you’ is the phrase underneath the sentence, and swapping in ‘animal’ is the book’s only direct joke about its own premise. It also reveals Toad’s theory of friendship: other people are raw material for his current enthusiasm, which is why he never notices that Rat has said no.",
+      "analysis": "Toad is asking Rat to come on a caravan holiday. People usually say ‘make a man of you’.",
       "themes": [
         "wanderlust",
         "friendship"
@@ -558,7 +558,7 @@
       "reference": "Chapter 3",
       "stage": "chapters-3-4",
       "context": "Mole setting out alone for the Wild Wood on a cold, still afternoon.",
-      "analysis": "A sentence of grave Latinate observation ends with somebody kicking off the bedclothes, and the joint is invisible. This is Grahame’s characteristic move, making the natural world domestic and never sublime, and it explains why a wood can be terrifying in this book without ever becoming supernatural.",
+      "analysis": "It is winter, and the trees have no leaves. Mole is on his way to the Wild Wood by himself, although Rat has told him not to go.",
       "themes": [
         "home"
       ],
@@ -581,7 +581,7 @@
       "reference": "Chapter 3",
       "stage": "chapters-3-4",
       "context": "Comforting Mole in the hollow tree after finding him in the snow.",
-      "analysis": "‘We river-bankers’ is the first time the book names a class, and it does so to explain where that class does not go. The reassurance is really a set of rules of caste (passwords, signs, sayings which have power and effect), and the Wild Wood is dangerous chiefly because it belongs to animals who have not been introduced.",
+      "analysis": "Mole got lost in the Wild Wood, and Rat has come to find him. The weasels and stoats who live there are not always friendly.",
       "themes": [
         "class",
         "friendship"
@@ -607,7 +607,7 @@
       "reference": "Chapter 4",
       "stage": "chapters-3-4",
       "context": "Explaining that his house is built in the cellars of a city that once stood where the Wild Wood now grows.",
-      "analysis": "The dashes let the whole of human history pass in a single line, and the verbs get shorter as it goes. ‘But we remain’ is the book’s one moment of geological time, and it reverses the usual arrangement in which animals are temporary and people permanent.",
+      "analysis": "Badger is speaking to Mole. His house is in the ruins of an old city that was built by people a very long time ago.",
       "themes": [
         "home",
         "class"
@@ -630,7 +630,7 @@
       "reference": "Chapter 5",
       "stage": "chapters-5-6",
       "context": "On the winter road, when Mole catches the smell of the house he abandoned in Chapter 1.",
-      "analysis": "The summons is written entirely as touch (appeals, touches, hands), so homesickness arrives as a physical assault before it is a thought. Grahame describes the summons for a whole paragraph before the word ‘Home!’ explains it, which reproduces the order in which Mole himself works it out.",
+      "analysis": "Mole and Rat are walking home in the dark. Mole has smelled his old house, which he left in the spring and has not been back to since.",
       "themes": [
         "home"
       ],
@@ -652,7 +652,7 @@
       "reference": "Chapter 5",
       "stage": "chapters-5-6",
       "context": "Rat following Mole down the long passage to the house he left in the spring.",
-      "analysis": "Gothic lettering over a bellpull is suburban gentility rendered in a hole in the ground, and it tells you what Mole was before he met the river. The detail also says what Mole’s tears could not: the house is shown to be modest, cared for and named by its owner, all in one line.",
+      "analysis": "Mole has shown Rat the way to his old home. He is ashamed of it because it is small and shabby. Rat says that it is a very good little house.",
       "themes": [
         "home",
         "class"
@@ -676,7 +676,7 @@
       "reference": "Chapter 7",
       "stage": "chapters-7-8",
       "context": "Dawn on the island, at the end of the night search for Otter’s son.",
-      "analysis": "The god is never named in the chapter, only titled, and the description rests on a repeated ‘saw’, so that looking becomes a liturgy. Note the adverb ‘humorously’ dropped into the middle of an awe-struck sentence: even here Grahame will not let the sublime arrive without a domestic detail to steady it.",
+      "analysis": "Mole and Rat are looking for a lost baby otter. They have found him asleep at the feet of Pan, the Greek god of nature, who has horns and the legs of a goat. Grahame does not use his name.",
       "themes": [
         "numinous"
       ],
@@ -701,7 +701,7 @@
       "reference": "Chapter 7",
       "stage": "chapters-7-8",
       "context": "Mole has whispered the question while both animals are crouching on the island.",
-      "analysis": "The speech contradicts itself twice and means all three positions, which is an exact account of religious awe. Rat, the competent one, stumbles in mid-sentence; when he does so elsewhere it is from impatience or tact, never from awe.",
+      "analysis": "Mole has asked Rat whether he is afraid of Pan. ‘Unutterable’ means too great to be put into words.",
       "themes": [
         "numinous"
       ],
@@ -724,7 +724,7 @@
       "reference": "Chapter 7",
       "stage": "chapters-7-8",
       "context": "A breeze crosses the island and both animals lose the memory of what they have seen.",
-      "analysis": "The narrator removes the vision from the characters; they do not give it up themselves, and the colon lands on ‘forgetfulness’ as though it were a reward. This is why the chapter leaves no trace on the plot: Grahame has decided that an experience of this kind cannot be carried back into a book about picnics and motorcars.",
+      "analysis": "A ‘demigod’ is half a god, and to ‘bestow’ is to give. Pan makes Mole and Rat forget that they have seen him.",
       "themes": [
         "numinous",
         "friendship"
@@ -749,7 +749,7 @@
       "reference": "Chapter 9",
       "stage": "chapters-9-10",
       "context": "The end of the Sea Rat’s account of his travels, told over a meal on the riverbank.",
-      "analysis": "The rhythm is deliberately liturgical (three clauses, then a command, then a warning), and it works on Rat because he has no counter-vocabulary for it. Set beside Chapter 7, the chapter is unnerving: the same trance-like language that produced a god here produces a travel brochure.",
+      "analysis": "‘Irrevocable’ means impossible to get back. The Sea Rat is a sailor, and is trying to persuade Rat to go to sea with him.",
       "themes": [
         "wanderlust"
       ],
@@ -772,14 +772,12 @@
       "reference": "Chapter 9",
       "stage": "chapters-9-10",
       "context": "After Mole has held Rat down through his fit and then put paper and pencil in front of him.",
-      "analysis": "Wanting to go to sea is treated here as an illness with a treatment, and the treatment is writing poetry. It is the most revealing sentence in the book about its own making: the longing is real, the departure is impossible, and what is left is a man at a desk sucking a pencil.",
+      "analysis": "Rat had wanted to leave home and go to sea, and Mole stopped him. Mole has now given him a pencil and paper so that he can write poetry.",
       "themes": [
         "wanderlust",
         "friendship"
       ],
-      "techniques": [
-        "song"
-      ],
+      "techniques": [],
       "characters": [
         "mole",
         "rat"
@@ -796,8 +794,8 @@
       "speaker": "Toad",
       "reference": "Chapter 10",
       "stage": "chapters-9-10",
-      "context": "Walking away from the barge, having just stolen the barge-woman’s horse.",
-      "analysis": "Every escape in the second half has been arranged by somebody else (a girl with a dress, an engine-driver, a Gypsy with cash), and Toad’s self-congratulation edits all of them out. The narrator lets him do it at length and then puts him in a river, which is the book’s standard method of argument.",
+      "context": "Tramping along the road after the Gypsy has given him breakfast and some money for the horse.",
+      "analysis": "Toad has escaped from prison dressed as a washerwoman. He was helped by the gaoler’s daughter and an engine driver.",
       "themes": [
         "class"
       ],
@@ -820,7 +818,7 @@
       "reference": "Chapter 12",
       "stage": "chapters-11-12",
       "context": "The refrain of the song Toad composes in his bedroom before the banquet, and sings twice over.",
-      "analysis": "The dashes are stage directions for a singer pausing to be admired, and the third person gives him away: Toad writes about himself as a public event. The chapter is called ‘The Return of Ulysses’, and the returning hero’s first act is to compose his own ballad.",
+      "analysis": "Toad’s friends have told him that he may not make a speech or sing at the banquet. He sings this alone in his bedroom instead.",
       "themes": [
         "home",
         "class"
@@ -845,7 +843,7 @@
       "reference": "Chapter 12",
       "stage": "chapters-11-12",
       "context": "Disengaging himself from Otter’s embrace at the banquet.",
-      "analysis": "It is an accurate account of the battle, delivered by the one animal who has never given an accurate account of anything. The modesty is a new performance by the same Toad, and the narrator confirms it two lines later by noting how closely Toad watches Badger and Rat for their reaction.",
+      "analysis": "To ‘bear the brunt’ is to do the hardest part. The four friends have driven the weasels and stoats out of Toad Hall.",
       "themes": [
         "friendship",
         "class"
@@ -871,14 +869,12 @@
       "reference": "Chapter 12",
       "stage": "chapters-11-12",
       "context": "After Toad has declined to make a speech or sing a song at his own banquet.",
-      "analysis": "One sentence, one paragraph, and an exclamation mark that could be admiration or disbelief. The reform is real enough to be observed and light enough to be withdrawn, which is why the book can end with a promise about motorcars that nobody in the room believes.",
+      "analysis": "‘Altered’ means changed. Toad has been to a party in his own house and has not boasted.",
       "themes": [
         "technology",
         "class"
       ],
-      "techniques": [
-        "mock-heroic"
-      ],
+      "techniques": [],
       "characters": [
         "toad"
       ],
@@ -922,13 +918,13 @@
     {
       "year": 1907,
       "label": "Grahame’s story letters to his son Alastair",
-      "detail": "Grahame sent his young son a series of animal-story letters; fifteen survive in the Bodleian with manuscript material for the novel.",
+      "detail": "The letters told the boy stories about animals, Toad among them. Fifteen survive in the Bodleian, with manuscript material for the novel.",
       "kind": "work"
     },
     {
       "year": 1908,
       "label": "Published by Methuen",
-      "detail": "Grahame resigned from the Bank in June; Methuen published The Wind in the Willows on 8 October.",
+      "detail": "Grahame resigned from the Bank in June, and the book came out on 8 October.",
       "kind": "work"
     },
     {
@@ -940,13 +936,13 @@
     {
       "year": 1929,
       "label": "A. A. Milne’s Toad of Toad Hall staged",
-      "detail": "The dramatisation keeps the Toad plot and drops the chapters that have no jokes in them, a division most adaptations have followed.",
+      "detail": "It opened at the Liverpool Playhouse in December. Milne concentrated on the adventures of Toad, and most later adaptations have done the same.",
       "kind": "reception"
     },
     {
       "year": 1931,
       "label": "E. H. Shepard illustrates the book",
-      "detail": "His drawings fixed the appearance of the four animals for most readers; the 1908 first edition had a frontispiece and nothing else.",
+      "detail": "His drawings fixed the appearance of the four animals for most readers; the only picture inside the first edition of 1908 was a frontispiece by W. Graham Robertson.",
       "kind": "reception"
     },
     {
@@ -979,13 +975,13 @@
       "name": "Fowey, Cornwall",
       "lat": 50.336,
       "lon": -4.637,
-      "note": "The harbour town Grahame knew well, and the kind of grey sea town the Sea Rat describes to a spellbound listener."
+      "note": "The harbour town Grahame knew well, and a likely original of the ‘little grey sea town’ that the Sea Rat describes."
     },
     {
       "name": "Bank of England, London",
       "lat": 51.5142,
       "lon": -0.0886,
-      "note": "Grahame’s office for nearly thirty years, and the working life the riverbank is usually read against."
+      "note": "Grahame’s office for nearly thirty years, from 1879 to 1908."
     },
     {
       "name": "Bodleian Library, Oxford",

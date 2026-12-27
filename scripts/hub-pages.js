@@ -199,7 +199,7 @@ function hardbacksPage(html) {
 function passagePage(html) {
   return html.replace(/(<main\b[^>]*class="[^"]*\bpassage-reading-page\b[^"]*"[^>]*>)([\s\S]*?)(<\/main>)/, (whole, open, body, close) => {
     body = body.replace(/<section class="passage-question"><span>[\s\S]*?<\/span>\s*<h2>([\s\S]*?)<\/h2>\s*<\/section>/,
-      (section, question) => '<section class="passage-question"><h2>A question to take away</h2><p>' + question + '</p></section>');
+      (section, question) => '<section class="passage-question"><h2>A question to consider</h2><p>' + question + '</p></section>');
     body = body.replace(/<section class="passage-classroom"([^>]*)>([\s\S]*?)<\/section>/, (section, attributes, content) =>
       '<section class="passage-classroom"' + attributes + '><h2>Before, during and after reading</h2>' +
       content.replace(/<article><span>([\s\S]*?)<\/span>\s*<h2>([\s\S]*?)<\/h2>/g, (article, label, heading) => '<article><h3>' + headingText(heading) + '</h3><p class="passage-classroom-label">' + label + '</p>') + '</section>');
@@ -241,7 +241,7 @@ function classicPage(html, discovery) {
     // What the editions contain, said once and as it now stands, then the
     // other ways into the catalogue as a short list.
     body = body.replace(/<section class="classic-reading">[\s\S]*?<\/section>/,
-      '<section class="classic-reading hub-section"><h2>The editions</h2><p>Every Astor edition prints the complete text. The prose editions add chapter summaries, explanatory notes and historical context; the Shakespeare editions add scene summaries, line numbers and notes on the same page. Study Editions, printed for students, add closer analysis, key quotations and context. Some books are also published in hardback or for Kindle.</p></section>');
+      '<section class="classic-reading hub-section"><h2>The editions</h2><p>Astor editions print complete texts, apart from a few volumes of selected poems, stories or documents, which are described as selections on their own pages. The prose editions add chapter summaries, explanatory notes and historical context; the Shakespeare editions add scene summaries, line numbers and notes on the same page. Study Editions, printed for students, add closer analysis, key quotations and context. Some books are also published in hardback or for Kindle.</p></section>');
     body = body.replace(/<section class="section-title">[\s\S]*?<\/section>\s*<section class="classic-ways">[\s\S]*?<\/section>/,
       '<section class="classic-ways hub-section"><h2>More ways to browse</h2><ul class="hub-links">' +
       '<li><a href="/library/">All books</a></li>' +

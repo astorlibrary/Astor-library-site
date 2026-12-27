@@ -56,7 +56,7 @@ test('the dagger close reading leads to its line, its scene, the guide, Revise a
 
 test('a close reading without a study guide still leads to the book', () => {
   const section = routes('aeneid-arms-and-the-man', 'the-aeneid');
-  assert.match(section, /href="\/books\/the-aeneid\/">The Astor edition<\/a><span>The full Astor page follows the poem’s twelve books/);
+  assert.match(section, /href="\/books\/the-aeneid\/">The Astor edition<\/a><span>Summaries of the twelve books/);
   // The subject guides were withdrawn; nothing points to them.
   assert.doesNotMatch(section, /\/subjects\//);
   assert.doesNotMatch(section, /\/guides\/|\/play\//);

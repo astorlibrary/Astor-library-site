@@ -1,38 +1,38 @@
 module.exports = {
   'alices-adventures-in-wonderland': {
-    heading: 'A child in a world of rules and riddles.',
+    heading: 'Alice and the creatures',
     introduction: [
-      'Alice’s Adventures in Wonderland is often remembered as a sequence of marvellous creatures, but its movement is unusually exact. Alice follows the White Rabbit because curiosity interrupts an ordinary afternoon; once underground, every attempt to regain control produces another problem of scale, language or manners. Doors are too small, keys are left on tables, food changes the body that must use them, and apparently simple instructions stop being simple. Wonderland is not without rules. Its comedy comes from the discovery that each creature treats a private rule as universal and expects Alice to understand it immediately.',
-      'Alice remains the book’s centre because she observes, argues and revises. She tries school knowledge, polite introductions, recitation and common sense, then notices when each method fails. Carroll plays with the verse, lessons and improving talk every Victorian child knew: poems come out wrong when Alice recites them, words are taken literally, and people in authority give orders with no reason behind them. Readers who no longer recognise every poem being parodied can still follow the larger pattern. Alice is learning to distinguish a rule that helps people live together from a rule that merely protects the person shouting it.'
+      'Alice follows the White Rabbit because he has a watch and a waistcoat-pocket to keep it in. She does not stop to think how she will get out again. At the bottom of the hole there is a garden that she can see through a tiny door and cannot reach, and she spends the first seven chapters trying to become the right size to get into it. When she does she finds that it belongs to the Queen of Hearts, and is not a pleasant place at all.',
+      'Nearly everyone she meets is rude to her. They contradict her, order her about and make her recite. Alice has been carefully brought up, and at first she apologises. The verses that she repeats come out wrong, and what she says turns into other verses, which are parodies of poems that Victorian children had to learn by heart. By the end she has stopped apologising. The jokes depend on taking words exactly as they are said, and Carroll, who taught logic and mathematics at Oxford, enjoyed following a foolish remark to its proper conclusion.'
     ],
-    movementHeading: 'From a locked door to a pack of cards.',
-    movementDeck: 'The twelve chapters form an enlarging test of identity, conversation and public authority.',
-    archiveHeading: 'Carroll’s camera and the manuscript made for Alice Liddell.',
-    archiveDeck: 'A self-portrait and the decorated opening of Under Ground show the author at work in two media before the printed Wonderland.',
-    closeReadingHeading: 'Grammar, identity and the trial.',
-    closeReadingDeck: 'Three short phrases show Alice testing words, measuring herself and finally telling the court, ‘You’re nothing but a pack of cards!’',
-    sourcesHeading: 'The manuscript and publication record.',
-    sourcesDeck: 'The surviving manuscript, library chronology and public-domain text make the book’s route from river story to revised edition unusually visible.',
+    movementHeading: 'The story',
+    movementDeck: 'A summary of the twelve chapters.',
+    archiveHeading: 'Lewis Carroll and his manuscript',
+    archiveDeck: 'Carroll was a keen photographer, and this is a photograph that he took of himself. The first page of <em>Alice’s Adventures Under Ground</em> is in his own handwriting, with his own decoration.',
+    closeReadingHeading: 'Three short passages',
+    closeReadingDeck: 'Notes on three things that Alice says.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Library records for the manuscript and the first editions, and texts of the book.',
     movements: [
       {
-        title: 'Down the hole: body and identity',
+        title: 'Chapters I to IV',
         body: [
-          'In the opening chapters Alice’s curiosity gets her into practical trouble: she is too small to reach the key, then too big for the door. Alice falls, finds the little door and repeatedly changes size after drinking and eating. Her body will not remain a stable measure of the world, so questions of height become questions of selfhood. The pool of tears then carries the problem outward: Alice’s private distress becomes the environment through which a mixed company of animals must swim.',
-          'The Caucus-race offers the first public solution, but it is a procedure without a meaningful contest. Everyone runs, everyone stops when the Dodo says so, and everyone receives a prize. Carroll’s joke is about official language, which can make an arbitrary performance sound settled and fair.'
+          'Alice falls down the rabbit-hole and finds herself in a long hall. She drinks from a bottle, shrinks, and has left the key of the little door on the table above her. She eats a cake and grows until her head strikes the roof. She cries, and when she has shrunk again she nearly drowns in her own tears. A number of birds and animals have fallen in with her.',
+          'The Dodo proposes a Caucus-race to get everybody dry. They run about for half an hour, all of them win, and Alice gives them comfits as prizes. Then the White Rabbit mistakes her for his housemaid. She goes to his house to look for his gloves, drinks from another bottle and grows so large that she is stuck in the bedroom, with one arm out of the window.'
         ]
       },
       {
-        title: 'From the Caterpillar to the tea table',
+        title: 'Chapters V to VII',
         body: [
-          'The Caterpillar’s questions, the Duchess’s kitchen and the Mad Tea-Party make conversation itself hazardous. Speakers demand answers while changing the terms of the exchange. The Caterpillar asks Alice who she is just when she can no longer tell; in the Duchess’s kitchen the cook throws pans and the baby turns into a pig; the Hatter’s riddle has no answer. Alice keeps looking for the social contract behind the manners and repeatedly finds that there is none.',
-          'Size changes continue, but Alice becomes more deliberate about them. With the mushroom Alice can choose her size at last. That growing control matters: the child who entered Wonderland by accident is beginning to choose when to enter a scene, when to object and when to leave.'
+          'A Caterpillar on a mushroom asks Alice who she is, and tells her that the mushroom will make her taller or shorter. She comes to the house of the Duchess, whose cook puts too much pepper in the soup and throws saucepans. The Duchess gives Alice her baby to hold, and it turns into a pig. The Cheshire Cat, sitting in a tree, sends her on to the March Hare’s house. There she finds the Hatter, the March Hare and a Dormouse at a tea-party that never ends, because it is always six o’clock.',
+          'Alice keeps pieces of the mushroom in her pocket and can now be whatever size she likes. She uses them to get through the little door and into the garden.'
         ]
       },
       {
-        title: 'Croquet, trial and waking',
+        title: 'Chapters VIII to XII',
         body: [
-          'The Queen’s croquet ground enlarges the disorder into government. Living equipment will not hold its shape, the Queen substitutes sentences for decisions, and courtiers survive by anticipating her temper. In the trial of the Knave of Hearts, legal forms remain visible (judge, jury, evidence and verdict), but their order is reversed or ignored.',
-          'At the trial Alice grows in size and in confidence. She can name the court as a pack of cards because its authority has ceased to persuade her. The waking does not cancel what came before; it lets the book return the sister and reader to the riverbank with a sharper sense of how a child hears adult language.'
+          'The Queen of Hearts and her court are playing cards. They play croquet with flamingoes for mallets and hedgehogs for balls, and the Queen orders the players to be beheaded, one after another. Alice is taken to hear the Mock Turtle’s life story and to learn the Lobster Quadrille. They are interrupted by a cry that the trial is beginning. The Knave of Hearts is accused of stealing the Queen’s tarts.',
+          'None of the evidence has anything to do with the tarts. Alice begins to grow as she sits in court, and when she is called as a witness she knocks over the jury-box. She tells the King that he has made up his rule, and tells the Queen that it is nonsense to have the sentence before the verdict. ‘You’re nothing but a pack of cards!’ she says. They all fly at her, and she wakes on the river bank, where her sister is brushing dead leaves from her face.'
         ]
       }
     ],
@@ -41,29 +41,29 @@ module.exports = {
         phrase: 'curiouser and curiouser',
         title: 'Alice’s grammar',
         body: [
-          'Alice immediately knows that the comparative is non-standard and explains that surprise has made her forget how to speak properly. So the phrase does two things: it records her body changing, and the grammar changes with her. Carroll does not place nonsense outside language; he makes it by applying familiar habits one step beyond their usual limits.',
-          'The doubled word also gives the sentence its upward motion. Wonder is not a fixed quality of Wonderland. It increases as Alice tries to measure it.'
+          'Alice has eaten a cake and is growing taller. She is so surprised that ‘for the moment she quite forgot how to speak good English’. She should have said ‘more and more curious’. English makes ‘longer’ out of ‘long’, and she has done the same with ‘curious’.',
+          'She is soon so tall that she can hardly see her feet. She says goodbye to them, and plans to send them a new pair of boots every Christmas.'
         ]
       },
       {
         phrase: 'Who in the world am I?',
         title: 'Size and identity',
         body: [
-          'Alice wonders whether she has been changed for Mabel or Ada, and tests herself on her times tables and geography. The scene is comic, but its logic is serious: if the body, voice and remembered lessons alter, what evidence of continuity remains?',
-          'Carroll keeps the question grounded in a child’s available comparisons. Alice does not offer an abstract philosophy of identity. She thinks of other girls, school lessons and the life she might have to inhabit if she is no longer herself.'
+          'Alice thinks that she may have been changed in the night for another child. She tries to repeat her lessons and gets them wrong. She decides that she must be Mabel, a girl who knows very little.',
+          'The poem that she tries to repeat begins ‘How doth the little crocodile’. The real one, by Isaac Watts, is ‘How doth the little busy bee’. Children in Carroll’s time learned it by heart.'
         ]
       },
       {
         phrase: 'nothing but a pack of cards',
-        title: 'The court dismissed',
+        title: 'The end of the trial',
         body: [
-          'The word “but” reduces the whole court from sovereign spectacle to ordinary material. Alice can do this only after she has grown large enough to resist its threats and watched its rules collapse. Naming becomes an act of judgement: the court is dangerous while everyone agrees to treat it as a court.',
-          'The cards fly at Alice at the instant of exposure, joining the trial to the waking leaves on the riverbank. The ending preserves both explanations: the vivid danger of the dream and the paper-thin basis of its power.'
+          'Alice is a witness at the trial of the Knave of Hearts, who is accused of stealing the Queen’s tarts. She has grown back to her full size. The Queen orders her head to be cut off, and she answers, ‘You’re nothing but a pack of cards!’',
+          'The cards rise into the air and fly down at her. She wakes up. Her head is in her sister’s lap, and her sister is brushing away some dead leaves that have fallen on her face.'
         ]
       }
     ],
-    contextHeading: 'From a river story to Macmillan’s book.',
-    contextDeck: 'The familiar book grew through retelling, expansion, illustration and an unusually visible false start in production.',
+    contextHeading: 'History and publication',
+    contextDeck: 'How the story was first told, written down and published.',
     contexts: [
       {
         label: 'Composition',
@@ -77,7 +77,7 @@ module.exports = {
         label: 'Publication',
         title: 'The withdrawn 1865 printing',
         body: [
-          'Macmillan prepared the first printing with an 1865 title page, but it was withdrawn after Tenniel objected to the quality of the reproduction of his illustrations. A replacement impression, dated 1866, became the effective first public edition. Surviving sheets from the suppressed printing and Carroll’s own production records make this episode unusually well documented.',
+          'Macmillan printed the book in 1865, but Tenniel was dissatisfied with the way his pictures had come out, and Carroll had the printing withdrawn. The book was set up again and published in time for Christmas, with the date 1866 on the title page. Very few copies of the first printing survive.',
           'Carroll went on correcting the text in later printings, so they are not all the same, and an edition has to say which one it follows.'
         ]
       },
@@ -85,8 +85,8 @@ module.exports = {
         label: 'First readers',
         title: 'The poems Alice gets wrong',
         body: [
-          'When Alice tries to recite the poems she learned by heart, they come out wrong. “How doth the little crocodile” replaces Isaac Watts’s “How doth the little busy bee”, and “You are old, Father William” turns Robert Southey’s sober old man into one who stands on his head. Carroll’s first readers had learned the originals in the schoolroom and heard the joke at once.',
-          'Most of the originals are forgotten now, and the parodies work without them. Alice expects the words she has memorised to prove who she is, and they come back altered.'
+          'When Alice tries to recite the poems she learned by heart, they come out wrong. ‘How doth the little crocodile’ replaces Isaac Watts’s ‘How doth the little busy bee’, and ‘You are old, Father William’ turns Robert Southey’s sober old man into one who stands on his head. Carroll’s first readers had learned the originals in the schoolroom and heard the joke at once.',
+          'Most of the originals are forgotten now, and the parodies are better known than the poems they make fun of. Alice does not think them funny. She is trying to repeat what she has learned, and is distressed when it comes out wrong.'
         ]
       }
     ],
@@ -122,39 +122,39 @@ module.exports = {
   },
 
   'the-moonstone': {
-    heading: 'A country-house mystery told by its witnesses.',
+    heading: 'A country-house mystery told by its witnesses',
     introduction: [
-      'The Moonstone opens before its English country-house plot, during the British storming of Seringapatam in 1799. A sacred diamond is taken in an act of military violence and later reaches Rachel Verinder as an eighteenth-birthday gift. When it disappears from her room, the household becomes an investigative archive: servants, relatives, visitors and professionals supply accounts written from different positions and at different times. The case is therefore never separate from the people telling it.',
-      'Collins gives each narrator a method and a blind spot. Gabriel Betteredge trusts habit, his place in the household and Robinson Crusoe; Miss Clack mostly displays her own piety; Franklin Blake puts the record together and finds that his own memory cannot be trusted; Ezra Jennings runs an experiment to recover what no witness can tell. Sergeant Cuff is important, but the novel is larger than a single detective. Its solution depends on reading character, medicine, objects, documents and imperial history together.'
+      'The novel begins fifty years before the main story, with the British attack on Seringapatam in 1799. An English officer, John Herncastle, murders three Indians for the sake of a sacred diamond. When he dies he leaves it to his niece, Rachel Verinder, for her eighteenth birthday, and it disappears from her room the same night. Two years later her cousin Franklin Blake asks everyone who had any part in the affair to write down what he or she knows, and these accounts make up the book.',
+      'Each of them has a different way of telling it, and most of them have a favourite mistake. Gabriel Betteredge, the steward, trusts <em>Robinson Crusoe</em> and distrusts women. Miss Clack, who distributes tracts, writes down an offer of marriage word for word and does not see that the man wants money. Franklin Blake sets out to find the thief and is led to himself. Sergeant Cuff solves part of the mystery and is wrong about the rest of it, and it is a doctor’s assistant, Ezra Jennings, who thinks of the experiment that explains what happened.'
     ],
-    movementHeading: 'The diamond’s journey.',
-    movementDeck: 'A prologue of imperial seizure becomes a domestic investigation and finally a question of restitution.',
-    archiveHeading: 'Collins and the first edition.',
-    archiveDeck: 'The author’s portrait and the 1868 title page place the many-voiced investigation beside the form in which its first book readers encountered it.',
-    closeReadingHeading: 'Property, detection and books.',
-    closeReadingDeck: 'The novel’s recurring words keep the stone’s geography, the risks of investigative certainty and Betteredge’s habits of reading in view.',
-    sourcesHeading: 'The serial, the first edition and the documents.',
-    sourcesDeck: 'Publication histories, Collins’s letters and the searchable text distinguish the novel’s documented making from later genre shorthand.',
+    movementHeading: 'The diamond’s journey',
+    movementDeck: 'From a palace in India to a house in Yorkshire, a bank in London, and back again.',
+    archiveHeading: 'Collins and the first edition',
+    archiveDeck: 'A portrait of the author, and the title page of the London edition of 1868.',
+    closeReadingHeading: 'Three phrases from the novel',
+    closeReadingDeck: 'Two of them are used many times. All three are Betteredge’s.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Where to read more about the serial, the first edition and Collins’s life.',
     movements: [
       {
         title: 'A violent inheritance',
         body: [
-          'The prologue makes the diamond stolen property before it becomes Rachel’s property. Colonel Herncastle takes it during the assault on Seringapatam, and the narrative of curses grows around a documented act of conquest and killing. By the time Franklin brings the stone to Yorkshire, celebration and threat are already inseparable.',
-          'The birthday gathers the household and establishes relationships that the later investigation will strain. Rachel’s refusal to explain herself looks obstructive to others, but the reason for her silence is bound to what she believes she has seen. Suspense grows from ethical misreadings as much as missing information.'
+          'Herncastle was not the first person to steal the diamond. It was taken from its shrine at Benares early in the eighteenth century by an officer of the Emperor Aurungzebe, and three Brahmins have followed it ever since. The curse is repeated by several characters and believed by hardly any of them. By the time that Franklin Blake brings the stone to Yorkshire he knows that somebody has been following him.',
+          'The birthday dinner brings many of the important characters together. Next morning the diamond has gone, and Rachel will not speak to Franklin or help the police. Everyone tries to explain her behaviour, and nobody hits on the reason, which is that she saw him take it. The reader does not learn this until the novel is nearly three-quarters over.'
         ]
       },
       {
         title: 'Witnesses, suspicion and the Shivering Sand',
         body: [
-          'Sergeant Cuff reads paint, clothing, timing and behaviour, yet even his powerful inferences are incomplete. Rosanna Spearman’s history and attachment to Franklin make her vulnerable to suspicion and to the household’s failure to understand her. The Shivering Sand is a real quicksand on the coast, and Rosanna Spearman hides the nightgown there before she drowns herself in it.',
-          'The change of narrators does not halt the detection. It exposes how religion, class, loyalty and vanity alter what each witness notices. Miss Clack supplies useful facts while revealing how aggressively a narrator can shape another person into a moral example.'
+          'Sergeant Cuff sees a smear on a newly painted door, and works out from it that somebody in the house must have a stained garment. He then learns that the second housemaid, Rosanna Spearman, has been secretly making a nightgown. He knows that she has been in prison, and concludes that she is helping Rachel to hide the diamond. In fact she is protecting Franklin, with whom she is in love. She hides the stained nightgown in the quicksand called the Shivering Sand, and afterwards drowns herself there.',
+          'Miss Clack takes over when the family goes to London. She dislikes Rachel and admires Godfrey Ablewhite, a popular speaker on behalf of charities. Nearly everything that she tells us about him to his credit turns out to be a reason for suspecting him. Mr Bruff, the family solicitor, then explains what he had found out about Godfrey’s interest in Lady Verinder’s will.'
         ]
       },
       {
         title: 'Experiment, confession and return',
         body: [
-          'Ezra Jennings proposes that Franklin acted under opium without forming an ordinary memory. Repeating the conditions of the birthday night makes the body a form of evidence. The experiment does not solve everything, but it explains how Rachel could see Franklin take the diamond while Franklin remembers nothing: he did it under laudanum.',
-          'The final pursuit reaches London and then points beyond England. The diamond’s return to India closes the route begun at Seringapatam without erasing the deaths and betrayals it produced. The English narrators can complete their record, but they do not own the last meaning of the stone.'
+          'Franklin was given laudanum at the birthday party without knowing it, by a doctor whom he had annoyed. Ezra Jennings, the doctor’s assistant, believes that he moved the diamond while he was under its influence, and proposes to repeat the dose in the same house and see what he does. The experiment shows that Rachel was telling the truth and that Franklin was too. It does not show what became of the stone.',
+          'The diamond has been pledged with a London moneylender. The man who collects it is followed to a public house by the river, and is found dead in bed the next morning. The three Indians have got it back. The last witness, a traveller called Murthwaite, sees it in the forehead of the moon-god at a festival in Kattiawar, and nobody in England knows where it is until they have his letter.'
         ]
       }
     ],
@@ -163,29 +163,29 @@ module.exports = {
         phrase: 'the Indian Diamond',
         title: 'The Indian diamond',
         body: [
-          'The repeated adjective prevents the Moonstone from becoming merely an English heirloom. Even when it sits in a Yorkshire cabinet or a London bank, its name recalls another history of custody and worship. The word ‘Indian’ in these passages keeps reminding readers where the diamond came from, and how.',
-          'The wording also exposes the limits of possession. Characters can inherit, steal, pledge or recover the stone under English law while the narrative continues to ask how it entered that system.'
+          'The Moonstone was taken from a shrine in India. The Verinder family usually call it ‘the Indian Diamond’. Colonel Herncastle stole it in 1799, when the British army captured Seringapatam, and left it to his niece Rachel in his will.',
+          'During the novel it is given to Rachel for her birthday, stolen from her cabinet, used as security for a loan and kept in a London bank. Three Brahmins have come to England to take it back.'
         ]
       },
       {
         phrase: 'detective-fever',
         title: 'Detective-fever',
         body: [
-          'Betteredge’s comic phrase catches a formal change in the novel. Once Sergeant Cuff starts asking questions, every detail looks like a clue and everyone in the house is a possible suspect. Detection is not confined to the police officer; it reorganises the household’s attention.',
-          '“Fever” also implies distortion. An appetite for solutions can produce premature certainty, especially when class prejudice supplies an easy explanation for difficult behaviour.'
+          'Betteredge, the old steward, uses this phrase when Sergeant Cuff takes him to the beach to look for footprints. He means that he cannot stop trying to solve the mystery. He thinks that a servant ought not to suspect the family.',
+          'Cuff believes that Rachel has stolen her own diamond. He is wrong. Other people suspect Rosanna Spearman, a housemaid, because she has been in prison for theft.'
         ]
       },
       {
         phrase: 'Robinson Crusoe',
         title: 'Betteredge’s Robinson Crusoe',
         body: [
-          'Betteredge returns to Defoe’s novel for guidance, opening it as though any page will comment on the present crisis. The running joke establishes his distinctive voice, but it also places one foundational story of English trade, mastery and colonial possession inside another.',
-          'His reading practice is affectionate and absurd. It reminds us that witnesses do not approach events empty-handed: they carry favourite books, assumptions and phrases that decide what counts as sense.'
+          'Betteredge owns a copy of <em>Robinson Crusoe</em>, and has worn out several others. When he is in trouble he opens it anywhere and reads the first passage that he sees. He believes that it always gives him the right advice.',
+          'In his last narrative he says that the book foretold the birth of Rachel and Franklin’s child. Some people in Collins’s time used the Bible in the same way.'
         ]
       }
     ],
-    contextHeading: 'Weekly parts, India and the detective.',
-    contextDeck: 'The novel’s form was shaped by weekly publication, while its mystery draws on histories far beyond the country house.',
+    contextHeading: 'Weekly parts, India and the detective',
+    contextDeck: 'How the novel was published, the war in which it begins, and the opium that solves the mystery.',
     contexts: [
       {
         label: 'Serial form',
@@ -207,7 +207,7 @@ module.exports = {
         label: 'Detection and medicine',
         title: 'Detection and opium',
         body: [
-          'T. S. Eliot called it “the first, the longest, and the best of modern English detective novels”, though Poe’s Dupin stories and Dickens’s Inspector Bucket came before it. It has a professional detective, written testimony, physical clues, wrong conclusions and a final reconstruction.',
+          'T. S. Eliot called it ‘the first, the longest, and the best of modern English detective novels’, though Poe’s Dupin stories and Dickens’s Inspector Bucket came before it. It has a professional detective, written testimony, physical clues, wrong conclusions and a final reconstruction.',
           'Collins was taking large doses of laudanum for gout while he wrote the book, and the solution turns on an experiment with opium, devised by Ezra Jennings, a doctor’s assistant who takes the drug himself for an incurable illness.'
         ]
       }
@@ -245,85 +245,85 @@ module.exports = {
   },
 
   'anne-of-green-gables': {
-    heading: 'The mistake at Bright River, and belonging.',
+    heading: 'Anne and the Cuthberts',
     introduction: [
-      'Anne of Green Gables begins with a practical error: Matthew and Marilla Cuthbert ask for a boy who can help on the farm and receive eleven-year-old Anne Shirley instead. Montgomery gives that premise emotional weight by letting every decision take time. Anne has already passed through institutions and households in which usefulness determined security. At Green Gables she talks because language is one of the few resources she completely controls; Marilla listens while insisting that affection must answer to work, truth and consequence.',
-      'The novel then makes belonging visible through repetition. Anne walks the same roads, enters the same school, offends and reconciles with neighbours, learns household tasks and renames pieces of landscape. Comic disasters are not loose episodes. After each one, Avonlea has to decide whether Anne is bad or just young. In the last chapters, after Matthew dies, Anne gives up her scholarship to Redmond College to stay with Marilla at Green Gables.'
+      'Matthew Cuthbert is sixty and has a weak heart, and he and his sister Marilla want a boy to help on the farm. A neighbour is to bring one from an orphan asylum in Nova Scotia. When Matthew goes to meet the train he finds a girl sitting on a pile of shingles. He is too shy to tell her that there has been a mistake, and takes her home. On the way she tells him about her red hair, and gives a new name to almost everything they pass.',
+      'Marilla decides to keep her, and brings her up strictly. Anne is good-hearted and gets into trouble continually. She loses her temper with Mrs Lynde, makes Diana Barry drunk by accident, and dyes her hair green. Each chapter tells a complete story, and together they cover about five years. At sixteen she wins a scholarship that would take her to Redmond College. Matthew dies soon afterwards, and she stays at home with Marilla, whose sight is failing.'
     ],
-    movementHeading: 'Arrival, growing up and the bend in the road.',
-    movementDeck: 'The novel follows Anne from conditional welcome to an adult choice made in grief and hope.',
-    archiveHeading: 'Montgomery and Anne in the first edition.',
-    archiveDeck: 'A signed portrait and the 1908 frontispiece place the author beside the earliest illustrated form of the book.',
-    closeReadingHeading: 'Names, imagination and loss.',
-    closeReadingDeck: 'Anne’s characteristic phrases connect self-naming and invention with the difficult adult choice made at the close.',
-    sourcesHeading: 'Montgomery’s manuscript and first edition.',
-    sourcesDeck: 'The digitised manuscript, publishing record and Cavendish history show what Montgomery planned, revised and transformed.',
+    movementHeading: 'The story',
+    movementDeck: 'A summary of the novel in three parts.',
+    archiveHeading: 'Two pictures',
+    archiveDeck: 'A portrait of Montgomery, and the frontispiece of the first edition.',
+    closeReadingHeading: 'Three of Anne’s phrases',
+    closeReadingDeck: 'Notes on three expressions that Anne uses.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'The digitised manuscript, and records of the book’s publication and of the farm at Cavendish.',
     movements: [
       {
-        title: 'Arrival at Green Gables',
+        title: 'Chapters 1 to 12',
         body: [
-          'Matthew’s journey to Bright River is organised around expectation: he looks for a boy and cannot reconcile the talkative girl on the platform with his errand. Anne’s delight in the drive to Green Gables makes the possible rejection more painful. She reads landscape as promise before Marilla has decided she may stay.',
-          'The early apology to Mrs Lynde shows Montgomery’s method. Anne’s anger is real, the demanded apology is theatrical, and Marilla must decide whether performance can still contain sincerity. Marilla’s discipline slowly becomes affection, and the threat of sending Anne back fades.'
+          'Marilla is dismayed to find that they have been sent a girl, and tells Anne so. Anne goes to bed in tears. The next day Marilla takes her to see Mrs Spencer, who made the arrangements, and learns that a Mrs Blewett would be glad to have her as a nursemaid. Mrs Blewett is known for working her servants hard and for her bad temper. Marilla takes Anne back to Green Gables.',
+          'Mrs Rachel Lynde comes to look at the orphan and says that she is skinny and has hair as red as carrots. Anne flies into a rage. She will not say that she is sorry, because she is not. When she does apologise she goes down on her knees and does it so eloquently that Marilla suspects her of enjoying it. She goes to Sunday school with flowers on her hat, and makes friends with Diana Barry.'
         ]
       },
       {
-        title: 'Mistakes and belonging',
+        title: 'Chapters 13 to 29',
         body: [
-          'School, church, Diana’s friendship and the rivalry with Gilbert bring Anne into public life. In the currant-wine mistake, the green hair dye and other episodes, Anne’s imagination has consequences. Anne learns practical judgement without losing the energy that first made Avonlea strange and beautiful to her.',
-          'The community changes too. People who initially reduce Anne to appearance, orphanhood or temperament begin to recognise persistence and generosity. Montgomery’s comedy therefore measures the education of neighbours as well as the education of the child.'
+          'At school Gilbert Blythe calls Anne ‘Carrots’, and she breaks her slate over his head and will not speak to him again. She gives Diana what she thinks is raspberry cordial. It is Marilla’s home-made currant wine, and Mrs Barry forbids the girls to meet. She changes her mind when Anne saves the life of Diana’s little sister, who has croup.',
+          'Anne puts liniment in a cake for the minister’s wife, falls off a roof, and nearly drowns while pretending to be the dead Elaine in Tennyson’s poem. Gilbert rescues her from the river and asks her to be friends. She refuses, and is sorry almost at once. Matthew, who has noticed that her dresses are not like those of the other girls, gives her one with puffed sleeves for Christmas.'
         ]
       },
       {
-        title: 'Education, grief and chosen duty',
+        title: 'Chapters 30 to 38',
         body: [
-          'Queen’s Academy and the Avery Scholarship open a future beyond Avonlea. Anne’s ambition is not presented as a rejection of home; study enlarges what home might allow. Her academic rivalry with Gilbert becomes mutual recognition once both can see achievement without the childhood quarrel governing it.',
-          'Matthew’s death and Marilla’s failing sight alter the available future. Anne’s decision to teach nearby relinquishes the immediate scholarship route, but the ending does not describe her life as finished. She chooses responsibility while retaining an unknown future beyond the next bend.'
+          'A new teacher, Miss Stacy, prepares some of her pupils for the entrance examination to Queen’s Academy in Charlottetown. Anne and Gilbert are equal first. After a year at Queen’s Gilbert wins the gold medal and Anne the Avery scholarship. She comes home and finds Matthew looking ill.',
+          'The bank in which the Cuthberts kept their money fails, and Matthew dies when he reads the news. Marilla has been told that she may go blind, and she thinks that she will have to sell the farm. Anne decides to teach and to live at home. Gilbert had been promised the school at Avonlea, and gives it up to her. She thanks him, and they agree to be friends.'
         ]
       }
     ],
     closeReadings: [
       {
         phrase: 'Anne spelled with an E',
-        title: 'Naming',
+        title: 'Anne’s name',
         body: [
-          'Anne insists on the final letter because a spoken name also has a visual life in her imagination. The preference is funny in its intensity, but it is not trivial. A child whose clothes, placements and destination have been decided by institutions claims authority over how she will be represented.',
-          'The letter cannot change her circumstances, yet the insistence establishes a habit that runs through the book: Anne answers other people’s descriptions by supplying language of her own.'
+          'Anne asks to be called Cordelia. Marilla refuses, and Anne asks her to spell her name with an ‘e’ at least. Marilla says that it sounds the same. Anne says that when she hears a name she sees it printed, and that ‘A-n-n looks dreadful’.',
+          'This is on the evening when she arrives. She has just been told that Marilla and Matthew wanted a boy. Later a teacher writes her name on the blackboard without the ‘e’, and she does not forgive him for it.'
         ]
       },
       {
         phrase: 'scope for imagination',
         title: 'Imagination',
         body: [
-          'Anne uses the phrase when an ordinary place or object seems too narrow. Renaming lets her perceive colour, weather and possibility in a landscape other people take for granted. Imagination is a way of making a life inside material limits as well as an escape from them.',
-          'The comic plots also test that gift. Fantasy can lead to expectation, vanity or inattention; real cordial can be mistaken for raspberry cordial, and a hoped-for hair colour can become green. Maturity means learning when imagination clarifies the world and when it conceals a fact that needs attention.'
+          '‘Scope’ means room. Anne uses this phrase for places and activities that let her make things up. She says that a railway platform has scope for imagination, and that patchwork and geometry have none. Before she came to Green Gables she was often unhappy, and used to imagine that she was somewhere else.',
+          'Her imagination also gets her into trouble. She invents ghosts for the spruce wood, and is then too frightened to walk through it after dark. She forgets the flour in a cake because she is thinking about a sad story.'
         ]
       },
       {
         phrase: 'kindred spirits',
         title: 'Kindred spirits',
         body: [
-          'Anne’s phrase names immediate imaginative sympathy, especially with Diana. It allows her to describe affinity outside the structures that have repeatedly failed her. Friendship becomes neither consolation prize nor childish decoration; it is one of the social forms through which she gains stability.',
-          'The novel later widens the idea. Matthew understands Anne with few words, Marilla’s guarded care deepens, and even Gilbert’s long rivalry can become friendship. Kindred feeling is discovered, but it is also proved through continued action.'
+          'Anne calls somebody a kindred spirit if they understand her without being told. ‘Kindred’ means related. She decides that Matthew is one on the drive from the station, and Diana is another. Marilla thinks that the expression is ridiculous.',
+          'As she grows up she adds Mrs Allan, the minister’s wife, and Diana’s great-aunt, Miss Barry. She says at last that kindred spirits are not so scarce as she used to think.'
         ]
       }
     ],
-    contextHeading: 'The manuscript, the Island and the first edition.',
-    contextDeck: 'Montgomery planned carefully, revised heavily and used real places around Cavendish for Avonlea.',
+    contextHeading: 'History and publication',
+    contextDeck: 'How the novel was written, where it is set and how it was published.',
     contexts: [
       {
         label: 'Composition',
         title: 'From a notebook entry to the manuscript',
         body: [
-          'Montgomery’s surviving notes preserve the seed of the plot: an elderly couple ask an orphanage for a boy and receive a girl. The official Anne manuscript project shows how she surrounded that premise with advance planning (what she called “spade work”) before beginning composition in June 1905.',
-          'The manuscript is full of crossings-out and insertions, some of them on reused paper. Anne’s voice sounds spontaneous, and Montgomery worked hard to make it sound that way.'
+          'Montgomery kept a notebook of ideas for stories. One entry read: ‘Elderly couple apply to orphan asylum for a boy. By mistake a girl is sent them.’ She spent some months planning the characters and incidents, and began to write in June 1905, in her grandparents’ kitchen at Cavendish.',
+          'The manuscript survives. It has many crossings-out and insertions, and some of it is written on the backs of other papers.'
         ]
       },
       {
         label: 'Place',
         title: 'Cavendish and Avonlea',
         body: [
-          'Green Gables was inspired by the Macneill farm near the home where Montgomery grew up with her grandparents. She knew its fields, woods and paths, and Parks Canada preserves the cultural landscape associated with her early life. Montgomery did not live in the Green Gables farmhouse itself.',
-          'Avonlea is not Cavendish under another name. Montgomery took roads, shorelines, farms, and the church and school life she knew, and renamed and rearranged them.'
+          'The model for Green Gables was a farm belonging to cousins of Montgomery’s grandfather, close to the house in Cavendish where she was brought up. She never lived in it. The farmhouse is now looked after by Parks Canada and is open to visitors.',
+          'Avonlea is based on Cavendish, but Montgomery changed the names and moved things about to suit her story. Anne’s Lake of Shining Waters was suggested partly by a pond at Park Corner, where Montgomery had relations.'
         ]
       },
       {
@@ -331,7 +331,7 @@ module.exports = {
         title: 'Boston publication and a Canadian world',
         body: [
           'Montgomery signed with the Boston firm L. C. Page in April 1907, and the novel appeared in June 1908. This edition follows that first edition, keeping its spelling and punctuation, which later British printings sometimes changed.',
-          'The book sold well at once and was translated into Swedish in 1909. Its world stays local all the same, with its farm work, the district school, church, the roads, and a household that has to count its money.'
+          'The book sold well at once, and a Swedish translation followed in 1909. Montgomery wrote seven more novels about Anne and her family.'
         ]
       }
     ],
@@ -339,7 +339,7 @@ module.exports = {
       { date: 'June 1905', title: 'Composition begins', body: 'After planning character and incident, Montgomery begins the novel in Cavendish.' },
       { date: '22 April 1907', title: 'Publishing contract', body: 'Montgomery signs with L. C. Page and Company of Boston.' },
       { date: 'June 1908', title: 'First publication', body: 'The first edition appears; Montgomery records receiving copies on 20 June.' },
-      { date: '1925', title: 'A reset text', body: 'L. C. Page issues a newly set and slightly altered edition, making the 1908 base text significant.' }
+      { date: '1925', title: 'A reset text', body: 'L. C. Page issues a newly set edition with small changes to the text.' }
     ],
     gallery: [
       {
@@ -359,7 +359,7 @@ module.exports = {
     ],
     sources: [
       { label: 'Anne of Green Gables Manuscript', url: 'https://annemanuscript.ca/', note: 'A university facsimile and research project on Montgomery’s working manuscript.' },
-      { label: 'The manuscript: imagining and planning', url: 'https://annemanuscript.ca/stories/montgomerys-processes-for-imagining-and-planning/', note: 'Evidence for the notebook premise, “spade work” and 1905 composition.' },
+      { label: 'The manuscript: imagining and planning', url: 'https://annemanuscript.ca/stories/montgomerys-processes-for-imagining-and-planning/', note: 'Evidence for the notebook premise, ‘spade work’ and 1905 composition.' },
       { label: 'L. M. Montgomery Online: L. C. Page editions', url: 'https://lmmonline.org/editions/lc-page-and-company/', note: 'Bibliographical account of the 1908 and reset 1925 texts.' },
       { label: 'Parks Canada: Green Gables culture and history', url: 'https://parks.canada.ca/lhn-nhs/pe/greengables/culture', note: 'The Macneill farm, Cavendish landscape and distinction between source and fiction.' },
       { label: 'Project Gutenberg: Anne of Green Gables', url: 'https://www.gutenberg.org/ebooks/45', note: 'Searchable public-domain reading text used to verify short phrases.' }
@@ -367,39 +367,39 @@ module.exports = {
   },
 
   'oroonoko': {
-    heading: 'A “true history”',
+    heading: 'A ‘true history’',
     introduction: [
-      'Oroonoko: or, The Royal Slave moves between Coramantien on the West African coast and the English colony of Surinam. Its hero, a prince and a general, loses Imoinda to his grandfather the king, finds her again as a slave in Surinam, and leads a rising when the promises of freedom made to him come to nothing. The story moves as fast as a romance, and the narrator keeps telling us that she saw much of it herself.',
-      'That claim is the difficulty. The book names real colonists and real places, but it also idealises its hero in the European language of rank and honour. It condemns the treachery and cruelty done to Oroonoko without condemning slavery itself. Behn attacks the dishonesty of the colonists, but the book is not an abolitionist work; organised British abolitionism came a century later.'
+      'The first half of Oroonoko: or, The Royal Slave takes place in Coramantien, on the coast of West Africa, and the second in the English colony of Surinam. The hero is a prince and a general. He loses Imoinda to his grandfather, the king, finds her again as a slave in Surinam, and leads a rising when he realises that nobody means to set him free. Behn tells the story as if it were a romance, and says several times that she saw much of it herself.',
+      'Some of the colonists whom she names are known to have lived in Surinam. Oroonoko himself speaks and behaves like the hero of a French romance, and no other record of him has been found. Behn is angry at the way in which he is cheated and killed. She does not say that slavery is wrong, and there was no organised movement against it in Britain until a century later.'
     ],
     movementHeading: 'The story.',
-    movementDeck: 'The narrative’s two geographies are joined by commerce, broken oaths and competing ideas of honour.',
-    archiveHeading: 'Behn beside a map of English Guiana.',
-    archiveDeck: 'The portrait and seventeenth-century map restore a writer and colonial geography that the narrator’s confident first-person account cannot by itself verify.',
-    closeReadingHeading: 'Witness and rank.',
-    closeReadingDeck: 'Three phrases show how the narrative talks about truth, trade and the promises made again and again to Oroonoko and Imoinda.',
-    sourcesHeading: 'The narrative and the colonial record.',
-    sourcesDeck: 'First-edition text, archive catalogues and histories of Surinam help separate Behn’s literary authority from claims that remain disputed.',
+    movementDeck: 'In Africa and in Surinam Oroonoko deals with Englishmen who give him their word and break it.',
+    archiveHeading: 'A portrait of Behn and a map of Guiana',
+    archiveDeck: 'The portrait is usually said to be of Behn. The map was published in Paris in 1656, a few years after the English had settled in Surinam.',
+    closeReadingHeading: 'Three phrases',
+    closeReadingDeck: 'Two come from the title page and one from the opening of the story.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'The text of the first edition, and histories of Behn and of Surinam.',
     movements: [
       {
         title: 'Coramantien: love under royal power',
         body: [
-          'Oroonoko loves Imoinda, the daughter of the general who died saving his life, but his grandfather the king wants her and takes her into the Otan, his household of women. When the lovers are discovered, the king sells Imoinda into slavery and lets Oroonoko believe she has been put to death.',
-          'Coramantien is not a world without slavery. Captives taken in war are sold to European traders, and Oroonoko sells them himself. The book treats his own enslavement as a betrayal; it does not object to the trade he took part in.'
+          'Imoinda is the daughter of the general who died saving Oroonoko’s life. Oroonoko has promised to marry her, but his grandfather, who is over a hundred, sends her the royal veil and takes her into the Otan, his household of women. The lovers meet in secret and are discovered. The king sells Imoinda as a slave, and tells Oroonoko that she is dead.',
+          'Slavery exists in Coramantien already. Prisoners taken in war are sold to European ships, and Oroonoko himself has sold a great many of them to the captain who will later kidnap him.'
         ]
       },
       {
-        title: 'The captain’s invitation and the middle passage',
+        title: 'The captain’s invitation and the voyage to Surinam',
         body: [
-          'An English captain who has traded with Oroonoko invites him and his companions aboard to dine, then puts them in chains. Oroonoko refuses food until the captain gives his word to free him when they reach land. The captain breaks it and sells him.',
-          'In Surinam he is bought by Trefry and renamed Caesar, and he finds Imoinda, now called Clemene, among the slaves. She becomes pregnant, and the freedom he has been promised keeps being put off.'
+          'An English captain who has often bought slaves from Oroonoko invites him and his friends to dinner on board, makes them drunk and puts them in irons. They refuse to eat until the captain promises to free them when they reach land. He breaks the promise and sells them in Surinam.',
+          'Oroonoko is bought by a Cornishman named Trefry, who admires him and gives him the name of Caesar. On the plantation he finds Imoinda, who is now called Clemene, and they are married. She becomes pregnant. He is told again and again that he will be freed when the governor arrives.'
         ]
       },
       {
         title: 'Broken promises, rising and execution',
         body: [
-          'Oroonoko persuades the enslaved men to escape with him. When the deputy governor, Byam, offers terms, Oroonoko surrenders, and is then seized and whipped.',
-          'Rather than leave Imoinda and their child to slavery, he kills her, with her consent, and is found beside her body. He is executed by being cut to pieces, and the narrator reports that he smoked his pipe until he died. Her horror is directed at the colonists, but she does not ask us to approve everything Oroonoko does.'
+          'Oroonoko persuades the other slaves to run away with him, and is pursued by the militia. When most of the others have given up he surrenders, because Byam, the deputy governor, has promised in writing that he will not be punished. He is tied to a post and whipped.',
+          'He decides to kill Byam, and knows that he will die for it. So that Imoinda will not be left to his enemies he kills her first, with her consent, and then cannot bring himself to leave her body. He is found there some days later. He is put to death by being cut to pieces, and the narrator says that he went on smoking his pipe until his second arm was cut off.'
         ]
       }
     ],
@@ -408,60 +408,60 @@ module.exports = {
         phrase: 'A True History',
         title: 'The claim to truth',
         body: [
-          'The title page calls the book a true history. In the 1680s “history” could mean almost any narrative of events, so the word promises less than it seems to, and the narrator’s confidence is no reason to stop checking her account against other records.',
-          'Behn was by then an established playwright, and the book is built like a play, with set speeches and staged recognitions.'
+          'The full title is <em>Oroonoko: or, The Royal Slave. A True History</em>. In the 1680s many novels were called histories, and some of them were called true ones. The words did not prove that the story had really happened.',
+          'Behn was a playwright, and had been writing for the theatre for nearly twenty years. Thomas Southerne turned the story into a play in 1695.'
         ]
       },
       {
         phrase: 'The Royal Slave',
         title: 'The title',
         body: [
-          '“The Royal Slave” joins two conditions the book treats as incompatible. Oroonoko’s enslavement shocks the narrator because he was born to rule, and the book never settles whether it objects to slavery or to the enslavement of a prince.',
-          'Imoinda and the other enslaved people, most of them unnamed, keep the question open, though the narrator’s language keeps returning to nobility.'
+          'Oroonoko is a prince in Coramantien, on the coast of what is now Ghana. An English captain tricks him and sells him as a slave in Surinam. Before that he had sold prisoners of war to the same captain.',
+          'The narrator is shocked that a prince should be a slave. She does not say that slavery itself is wrong. When the other slaves give in after the rising, Oroonoko says that they were born to be slaves.'
         ]
       },
       {
         phrase: 'an eye-witness',
-        title: 'The narrator’s voice',
+        title: 'The narrator',
         body: [
-          'The narrator says she saw much of what happened in Surinam, and explains why she was absent at the worst moments. Those explanations place her inside the colonial society that could watch Oroonoko without freeing him.',
-          'How long Behn was in Surinam, and the details of her life there, are disputed by her biographers. The book’s claim to be an eyewitness account is part of its design, and it cannot prove itself.'
+          '‘I was myself an eye-witness to a great part of what you will find here set down,’ the narrator says. She adds that Oroonoko told her the rest. She was away when he was whipped, and again when he died, and explains why each time. The colonists had asked her to keep him talking and to find out what he meant to do.',
+          'Most biographers now believe that Behn was in Surinam in the early 1660s. They disagree about how long she stayed. She could have known the places and some of the people in the story. Nobody has found any other record of Oroonoko.'
         ]
       }
     ],
-    contextHeading: 'English Surinam, Atlantic slavery and a disputed eyewitness.',
-    contextDeck: 'The work belongs to colonial history while resisting any simple conversion into documentary testimony.',
+    contextHeading: 'Surinam and the slave trade',
+    contextDeck: 'The colony, the trade that supplied it with slaves, and what later writers did with the story.',
     contexts: [
       {
         label: 'Colony',
         title: 'Willoughbyland before Dutch rule',
         body: [
-          'English settlement in Surinam expanded under Francis, Lord Willoughby, and depended on plantation production and enslaved labour. The colony passed to Dutch control in 1667, though territorial arrangements continued to be negotiated. Behn published Oroonoko in 1688, writing about an earlier English colonial world from Restoration London.',
-          'The story names real colonists and describes rivers, plants, animals and Indigenous communities. The detail gives the setting weight, but a European narrator chose it and arranged it to serve the plot.'
+          'Francis, Lord Willoughby, founded an English colony in Surinam in 1650, and it was known as Willoughbyland. It grew sugar, and depended on the labour of slaves. The Dutch captured it in 1667 and were allowed to keep it at the peace. When Behn published the book in 1688 the colony had been Dutch for twenty years, and her narrator says that the late king would never have parted with it so easily if he had known what it was worth.',
+          'The narrator describes an armadillo, an electric eel, the orange groves and a visit to an Indian village, in the manner of the travel books that were popular at the time. Some of the details could have been taken from those books.'
         ]
       },
       {
         label: 'Atlantic systems',
         title: 'Coramantien and the trade in captives',
         body: [
-          '“Coramantien” points towards the English trading world around Kormantin on the Gold Coast. The narrative joins warfare and captive sale in West Africa to European shipping and American plantation slavery. Oroonoko can occupy both sides of that commerce before betrayal makes him its victim.',
-          'The book condemns the cruelty done to Oroonoko while keeping its assumptions about rank and conquest, and about who deserves to be free.'
+          '‘Coramantien’ is Kormantin, on the coast of what is now Ghana, where the English had a trading fort. Behn’s account of the war there, the sale of the prisoners and the captain who comes to buy them describes, in outline, how the trade worked.',
+          'The author says plainly that the captain and Byam have behaved badly. She takes it for granted that there will be plantations, and that somebody will be bought to work on them.'
         ]
       },
       {
         label: 'Afterlife',
         title: 'From prose history to stage tragedy',
         body: [
-          'Thomas Southerne adapted the story for the stage in 1695, changing its characters and plot; in his version Imoinda is white. The play was revived throughout the eighteenth century, and for much of it the story was better known from Southerne than from Behn.',
-          'Later opponents of slavery drew on the story’s broken oaths, sale and torture. That later use does not make Behn’s narrative of 1688 an abolitionist work.'
+          'Thomas Southerne turned the story into a tragedy in 1695, and added a comic plot about two sisters looking for husbands. In his version Imoinda is white. The play was revived throughout the eighteenth century, and many people knew the story only from that.',
+          'In the second half of the eighteenth century, new versions of the play cut the comedy and turned the tragedy into an argument against slavery. That argument is not in Behn.'
         ]
       }
     ],
     chronology: [
-      { date: 'Early 1660s', title: 'The claimed Surinam setting', body: 'The narrative points back to the period of English colonial rule associated with Willoughbyland.' },
-      { date: '1667', title: 'Dutch control', body: 'Surinam passes from English to Dutch rule in the settlements following the Second Anglo-Dutch War.' },
+      { date: 'Early 1660s', title: 'The claimed Surinam setting', body: 'The years in which the story is set, when Surinam was an English colony.' },
+      { date: '1667', title: 'Dutch control', body: 'Surinam becomes Dutch at the end of the Second Anglo-Dutch War.' },
       { date: '1688', title: 'First publication', body: 'William Canning publishes Oroonoko: or, The Royal Slave in London.' },
-      { date: '1695', title: 'Southerne’s adaptation', body: 'Thomas Southerne’s tragedy, with a changed plot and a white Imoinda, is staged in London.' }
+      { date: '1695', title: 'Southerne’s adaptation', body: 'Thomas Southerne’s tragedy is staged in London. Imoinda is white in it.' }
     ],
     gallery: [
       {
@@ -489,39 +489,39 @@ module.exports = {
   },
 
   'the-woman-in-white': {
-    heading: 'A sensation novel told by many witnesses.',
+    heading: 'A story told by many witnesses',
     introduction: [
-      'The Woman in White begins when Walter Hartright meets a distressed woman on the road to London and helps her shortly before learning that she has escaped from an asylum. At Limmeridge House he encounters Laura Fairlie, whose resemblance to the stranger joins romance to investigation. The novel’s conspiracy depends on that likeness, but also on contracts, money, medical authority and the willingness of respectable people to accept an official identity over a woman’s own account.',
-      'Collins tells the story through statements arranged after the events, as though evidence were being prepared for a legal case. That design produces suspense while showing that no testimony is neutral. Walter controls the completed record; Marian Halcombe supplies the most daring observation but is excluded from several forms of power; Count Fosco writes with theatrical self-command; servants and minor witnesses reveal details unavailable to the principals. The reader solves the case by comparing voices, dates, omissions and material traces.'
+      'Walter Hartright meets a distressed woman on the road to London at night and helps her into a cab, and then learns that she has escaped from an asylum. At Limmeridge House in Cumberland he finds that his new pupil, Laura Fairlie, is very like her. He falls in love with Laura, who is already engaged to Sir Percival Glyde. Sir Percival wants her money. He and his friend Count Fosco plan to get it by exchanging the two women, with the help of a doctor’s certificate, a gravestone and the good faith of a number of respectable people.',
+      'The story is arranged as a series of statements, as though it were being prepared for a court of law. Walter has collected them, and writes most of the first and third parts himself. The diary of Marian Halcombe, Laura’s half-sister, fills the middle of the book. There are shorter statements by a family solicitor, a housekeeper, a cook, a selfish invalid and Count Fosco, who is delighted to have been asked. None of them knows everything, and the reader has to put together what they say.'
     ],
-    movementHeading: 'Encounter, substitution and the recovery of a name.',
-    movementDeck: 'The plot moves from Gothic warning to legal conspiracy and finally to a reconstructed public record.',
-    archiveHeading: 'Collins and the edition of 1861.',
-    archiveDeck: 'The author’s portrait and an early frontispiece place the documentary narrative beside the visual identity it acquired in print.',
-    closeReadingHeading: 'Evidence, identity and the terms of confinement.',
-    closeReadingDeck: 'The novel’s own language reveals how testimony becomes public fact and how institutions can make a false name legally persuasive.',
-    sourcesHeading: 'The serial, the revised text and the law.',
-    sourcesDeck: 'Library records, Collins scholarship and the public-domain text support the dates, textual history and short phrases used on this page.',
+    movementHeading: 'From the midnight meeting to Laura’s return',
+    movementDeck: 'The novel is divided into three parts, which Collins calls Epochs.',
+    archiveHeading: 'Collins and the edition of 1861',
+    archiveDeck: 'A portrait of Collins, and the frontispiece of the first one-volume edition.',
+    closeReadingHeading: 'Three phrases from the opening chapters',
+    closeReadingDeck: 'Walter’s promise that the story will be told by several people, his remark about patience and resolution, and his name for the stranger on the road.',
+    sourcesHeading: 'The serial, the revised text and the law',
+    sourcesDeck: 'Sources for the dates of composition and publication, the revision of the text and the quotations on this page.',
     movements: [
       {
         title: 'The road, Limmeridge and a warning',
         body: [
-          'Walter’s midnight meeting with Anne Catherick establishes the pattern of partial knowledge. He sees fear and hears a warning about a baronet without yet knowing the family into which he is travelling. At Limmeridge, Laura’s likeness to Anne makes Anne’s warning personal, and Laura’s engagement to Sir Percival Glyde is a legal contract that cannot easily be broken.',
-          'Marian’s investigation begins before the formal conspiracy is visible. Her intelligence does not free Laura from the marriage settlement, and Walter’s departure shows how feeling can be acknowledged yet made subordinate to class expectation and promise.'
+          'Anne Catherick tells Walter that she is afraid of a certain baronet, and will not name him. At Limmeridge he finds out who she is. An anonymous letter comes, warning Laura against Sir Percival, and he traces it to Anne. Laura is not free to break her engagement, or does not feel that she is, because her father approved of it on his deathbed.',
+          'Marian tells Walter that he must go away, and helps him to do it. She makes inquiries about Sir Percival, and he has an answer to all of them. Laura tells him that she loves another man, hoping that he will release her, and he says that he admires her all the more for it. They are married in December.'
         ]
       },
       {
         title: 'Blackwater Park and the stolen identity',
         body: [
-          'Marriage gives Sir Percival access to Laura while failing to secure the money he wants without her consent. At Blackwater Park, Count Fosco uses charm, spying and control of who goes where to keep Laura and Marian apart and uninformed. Marian’s rooftop eavesdropping briefly reverses that power before illness removes her from the scene.',
-          'The scheme uses the resemblance between Laura and Anne to substitute one identity for another: Anne dies under Laura’s name, while Laura is confined under Anne’s. The crime succeeds because documents, medical certification and male testimony can outweigh embodied self-knowledge.'
+          'At Blackwater Park Sir Percival tries to make Laura sign a document without telling her what is in it, and she refuses. Letters are opened and followed. Count Fosco, who is staying in the house, is always polite and always knows what the sisters are doing. Marian goes out on the roof at night to hear what the two men are planning. She is caught in the rain and becomes dangerously ill.',
+          'While she is ill Laura is persuaded to go to London. Anne, who has a disease of the heart, dies in Fosco’s house and is buried as Lady Glyde. Laura is taken to the asylum as Anne Catherick. The doctor, the housekeeper and the keepers of the asylum all act in good faith, and she cannot make anybody believe her.'
         ]
       },
       {
         title: 'Reconstruction and public restoration',
         body: [
-          'Walter returns to find a grave bearing Laura’s name and a living woman whom the public record identifies as Anne. So he and Marian have to prove who Laura is, as well as what happened to her. Dates, journeys, letters and household testimony rebuild the interval the conspiracy tried to erase.',
-          'The exposure of Sir Percival’s secret and the confrontation with Fosco bring different forms of hidden identity together. Laura’s eventual recognition and inheritance offer restoration, but the narrative never lets readers forget how dependent that outcome is on allies with time, mobility and access to evidence.'
+          'Walter comes home from Central America and visits Laura’s grave, and there he meets Laura herself. Marian has bribed a nurse to let her out. They live in hiding in London while he tries to prove who she is. The certificate gives 25 July as the date of her death, and he is sure that she travelled to London on the 26th.',
+          'Walter discovers that Sir Percival forged an entry in a marriage register to conceal his illegitimate birth, and Sir Percival is burnt to death in the church where it is kept. Fosco has betrayed a secret society, and is afraid of being found by it. In return for time to escape he writes a full confession, and with this Walter is able to have Laura acknowledged by her uncle and the tenants of Limmeridge.'
         ]
       }
     ],
@@ -530,29 +530,29 @@ module.exports = {
         phrase: 'told by more than one pen',
         title: 'The opening statement',
         body: [
-          'Walter’s preamble presents the narrative as a sequence of contributions by those best placed to describe each event. The phrase promises breadth, yet one person still selects and orders the pens. The novel is made of many witnesses’ accounts, and Walter, who collects them, decides how the case is presented.',
-          'Handwriting, diaries, letters and copied statements remain physical parts of the plot. Writing reports action after the fact, and it can also preserve what surveillance attempted to suppress.'
+          'Walter Hartright says that the story will be told ‘by more than one pen’, as a crime is described in court by more than one witness. Each person is to tell only what he or she knows at first hand. Walter has collected the papers and put them in order.',
+          'The narrators include Walter, Marian, Mr Gilmore the lawyer, Mr Fairlie, a housekeeper, a cook, a doctor and Count Fosco. Fosco reads Marian’s diary while she is ill and writes in it himself. One of the ‘narratives’ is the inscription on a tombstone.'
         ]
       },
       {
         phrase: 'a Woman’s patience',
         title: 'A woman’s patience',
         body: [
-          'The preamble pairs a woman’s endurance with a man’s resolution, apparently assigning passive and active virtues by gender. The story that follows immediately complicates that formula. Marian investigates, climbs, travels and organises; Walter also waits, listens and depends on records made by others.',
-          'The phrase is worth holding up against the story that follows. Restoration may be narrated as male achievement, but it cannot occur without women’s observation, memory and care.'
+          'This is the first sentence of the book: ‘This is the story of what a Woman’s patience can endure, and what a Man’s resolution can achieve.’ Walter is the speaker. The woman is Laura, whom he marries, and the man is himself.',
+          'Marian, Laura’s half-sister, climbs out on a roof in the rain to listen to Fosco and Sir Percival, and gets Laura out of the asylum. She says that a woman is ‘condemned to patience, propriety, and petticoats for life’.'
         ]
       },
       {
         phrase: 'the Woman in White',
         title: 'The woman in white',
         body: [
-          'Walter first knows Anne through appearance and mystery. The descriptive label is memorable enough to title the novel, but it also demonstrates the danger of seeing a figure before hearing a history. White clothing makes Anne conspicuous while her legal and social identity remains vulnerable.',
-          'Laura’s resemblance allows the label to move between women. Clothes, names and documents can all be swapped or forged in this plot, and so can a person’s identity.'
+          'Walter meets Anne Catherick at night on the road to London. She is dressed in white from head to foot. He does not know her name, and calls her ‘the woman in white’. She has escaped from an asylum, and a man who is looking for her describes her in the same way.',
+          'On his first evening at Limmeridge Walter sees Laura in a white dress and notices that she looks like Anne. Later Fosco and Sir Percival exchange the two women. When Anne dies she is buried under Laura’s name, and Laura is put in the asylum under Anne’s.'
         ]
       }
     ],
-    contextHeading: 'Weekly parts, a revised text and the law.',
-    contextDeck: 'The sensation plot works because its shocks are attached to recognisable Victorian institutions and documents.',
+    contextHeading: 'Weekly parts, a revised text and the law',
+    contextDeck: 'How the novel was written and published, and what the law then allowed a husband to do.',
     contexts: [
       {
         label: 'Serial publication',
@@ -574,8 +574,8 @@ module.exports = {
         label: 'Law and confinement',
         title: 'Asylums, registers and the law',
         body: [
-          'Laura is not at Sir Percival’s mercy only because he is a villain. Her marriage settlement decides who controls her money; a married woman had few legal or economic powers of her own; and admission to a private asylum depended on certificates and statements that could be abused when the patient’s own account was ignored.',
-          'Collins exaggerates for effect, but he did not invent the imbalance. Laura can be shut away under another woman’s name because the people who certify names, property and sanity take the word of her husband and his friend over hers.'
+          'Before the Married Women’s Property Acts a wife had very little control over her own money unless it was protected by a settlement, and Laura’s does not protect her. Patients could be admitted to a private asylum on certificates signed by two medical men, and what the patient said was easily put down to madness.',
+          'The plot is an unlikely one, though each of the things on which it depends could happen. Laura can be shut away under another woman’s name because a doctor, a housekeeper and the keepers of an asylum accept what a gentleman tells them.'
         ]
       }
     ],
@@ -589,14 +589,14 @@ module.exports = {
       {
         src: '/assets/book-context/wilkie-collins-1880.jpg', width: 797, height: 1000,
         alt: 'Portrait of Wilkie Collins by Rudolph Lehmann in 1880',
-        caption: 'Wilkie Collins in a formal studio portrait.',
+        caption: 'Wilkie Collins, painted by Rudolph Lehmann in 1880.',
         credit: 'Rudolph Lehmann, 1880; National Portrait Gallery image via Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:(William)_Wilkie_Collins_by_Rudolph_Lehmann.jpg', license: 'Public domain'
       },
       {
         src: '/assets/book-context/woman-in-white-frontispiece-1861.jpg', width: 442, height: 531,
         alt: 'John Gilbert’s frontispiece for the 1861 one-volume edition of The Woman in White',
-        caption: 'John Gilbert’s frontispiece accompanied the revised 1861 one-volume edition in which Collins repaired the plot’s central chronology.',
+        caption: 'John Gilbert’s frontispiece to the one-volume edition of 1861, for which Collins corrected the dates.',
         credit: 'John Gilbert, 1861; Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:The_Woman_In_White_-_Illustration.jpg', license: 'Public domain'
       }
@@ -611,39 +611,39 @@ module.exports = {
   },
 
   'the-wind-in-the-willows': {
-    heading: 'Home, travel and appetite.',
+    heading: 'Home, travel and Toad',
     introduction: [
-      'The Wind in the Willows joins several kinds of book without forcing them into one tone. Mole’s discovery of the river is pastoral and comic; Toad’s motor-car career becomes farce, crime story and escape narrative; “Dulce Domum” turns towards the ache of remembered domestic detail; “The Piper at the Gates of Dawn” enters a numinous register unlike the courtroom or banquet scenes around it. The variety is structural. Friendship has to work across different appetites for safety, movement, excitement and wonder.',
-      'The landscape has changed since Grahame’s day. Boats, horse-drawn vehicles, trains and motor cars occupy the same Edwardian world, and the new machine changes how older road users experience distance and danger. Toad treats transport as fashion and self-display; Rat treats the river as a practised way of life; Mole gradually learns that exploration and attachment need not cancel one another. Retaking Toad Hall defeats the stoats and weasels; whether Toad has learned anything is another matter.'
+      'Grahame wrote about Toad in one way and about Mole and Rat in another. Toad’s chapters are farce: he steals a car, is sent to prison, escapes in a washerwoman’s clothes and is chased across the country. In between come chapters in which very little happens, about a winter walk, a smell that reminds Mole of his old home, a voice from the sea, and a meeting with the god Pan. ‘Dulce Domum’ and ‘The Piper at the Gates of Dawn’ do not read as if they belonged to the same book as the trial and the railway chase, and many readers have liked one half much better than the other.',
+      'It is an Edwardian book, with boats, carts, trains, a canal barge and the first motor cars. Rat is content with his boat. Toad takes up each new way of travelling because it is new, and drops it as soon as he has seen another. Mole likes to explore, and finds out on a snowy night how much he had cared for the home he left. When Toad has lost Toad Hall to the stoats and weasels, his friends win it back for him, though they are not sure that he has learned anything.'
     ],
-    movementHeading: 'The River Bank, the Wild Wood and Toad Hall.',
-    movementDeck: 'The twelve chapters alternate outward adventure with increasingly exact accounts of home.',
-    archiveHeading: 'Grahame and the book as it first appeared.',
-    archiveDeck: 'Frederick Hollyer’s portrait and the restrained 1908 cover keep the book’s author and first material form distinct from its later illustrated afterlife.',
-    closeReadingHeading: 'Mole leaves his spring-cleaning, Toad hears a motor car, and the animals meet Pan.',
-    closeReadingDeck: 'Mole’s rebellion, Toad’s motor-car cry and the riverbank revelation show how sharply the novel changes register without losing its world.',
-    sourcesHeading: 'From family letters to the first edition.',
-    sourcesDeck: 'Manuscript catalogues, the Bank of England archive and early-edition records trace the book from private storytelling into print.',
+    movementHeading: 'The River Bank, the Wild Wood and Toad Hall',
+    movementDeck: 'The story is told in twelve chapters, in which the adventures of Toad alternate with those of Rat and Mole.',
+    archiveHeading: 'Grahame and the book as it first appeared',
+    archiveDeck: 'A photograph of Grahame by Frederick Hollyer, and the cover of the first edition of 1908.',
+    closeReadingHeading: 'Rat’s boat, Toad’s motor car and the god Pan',
+    closeReadingDeck: 'Three short passages, from the first, second and seventh chapters.',
+    sourcesHeading: 'From family letters to the first edition',
+    sourcesDeck: 'Records of Grahame’s manuscripts, of his career at the Bank of England and of the first edition.',
     movements: [
       {
         title: 'The River Bank',
         body: [
-          'Mole abandons spring-cleaning, reaches the river and meets Rat. The picnic establishes a life organised by water, weather and competent routine. Toad immediately offers a rival ideal, the open road in a canary-yellow caravan, then abandons it when the motor car passes in dust and noise.',
-          'The sequence distinguishes curiosity from mere novelty. Mole wants to learn a world and its practices; Toad wants the next object intensely enough to forget the previous one. Their different forms of desire shape everything that follows.'
+          'Mole gives up his spring-cleaning, comes to the river and meets the Water Rat, who takes him for a picnic and invites him to stay. A few months later they visit Toad at Toad Hall. He has given up boats, and carries them off with him in a canary-yellow caravan. On the third day a motor car runs it into the ditch, and Toad has no more use for caravans.',
+          'Mole and Toad are both fond of new things. Mole is modest about it, and is willing to be taught by Rat how to row and swim. Toad wants to have whatever he has just seen, and has soon forgotten what he had before.'
         ]
       },
       {
         title: 'Wild Wood, Mole End and the hidden river',
         body: [
-          'Mole’s attempt to find Badger alone leads to snow, fear and rescue. Badger’s underground house shows that even the Wild Wood can hold a home, if you know the way and are welcome. On the way home Mole smells his own neglected house, and Rat turns back to help him find it.',
-          'The search for the lost Portly carries Rat and Mole farther into the landscape at dawn. “The Piper at the Gates of Dawn” does not supply information they can keep; awe, protection and merciful forgetting make the river briefly larger than the social world of the animals.'
+          'Mole sets out alone to call on Badger, and is lost in the Wild Wood in the snow. Rat comes to look for him, and they stumble on Badger’s front door. Badger is surly to strangers and very kind to his friends, and they stay the night. In December, on another walk, Mole smells the house that he left in the spring. He breaks down in tears, and Rat turns back with him to find it.',
+          'In the summer Otter’s small son Portly is lost, and Rat and Mole search for him all night in their boat. At dawn they follow the sound of piping to an island, and find him asleep at the feet of Pan. In a moment they have forgotten what they saw, and take him home to his father.'
         ]
       },
       {
         title: 'Toad’s fall, escape and homecoming',
         body: [
-          'The friends’ attempts to restrain Toad fail because he converts every warning into another performance. Theft and dangerous driving lead to trial and prison; disguise, train travel, a barge and a stolen horse make his escape a rapid tour through the transport culture he has disrupted.',
-          'Badger, Rat and Mole have meanwhile lost Toad Hall to the Wild Wooders. The secret-passage recovery demands cooperation and planning, qualities Toad normally resists. His modesty at the end is partly real and partly another act, and the reform stays comic.'
+          'Badger, Rat and Mole try to cure Toad of motor cars, and lock him in his bedroom. He escapes, steals a car, and is sent to prison for twenty years. The gaoler’s daughter helps him to get away in the clothes of her aunt, who is a washerwoman. He travels home by railway engine and canal barge, and on a horse that he has stolen, and boasts all the way.',
+          'While he was away the stoats and weasels have driven out Badger and Mole and taken possession of Toad Hall. The four friends go in by a secret passage while the weasels are at dinner, and drive them out. At the banquet afterwards Toad is so modest that his guests are astonished, and he notices with pleasure how much they are astonished.'
         ]
       }
     ],
@@ -652,29 +652,29 @@ module.exports = {
         phrase: 'simply messing about in boats',
         title: 'Messing about in boats',
         body: [
-          'Rat’s sentence stretches and circles as though language itself were drifting on the water. “Messing about” dignifies activity without a productive goal: handling the boat, watching weather and sharing food are enough. The speech is affectionate but not solemn, because distraction promptly sends the boat into the bank.',
-          'That interruption keeps the river ideal practical. Rat’s love of the river involves skill, accidents and upkeep.'
+          'Mole has never been in a boat. Rat says that there is nothing ‘half so much worth doing as simply messing about in boats’. ‘Messing about’ means doing nothing in particular. He goes on talking, forgets to look where he is going, and runs the boat into the bank.',
+          'He falls on his back with his heels in the air, and gets up laughing. Later in the chapter Mole seizes the oars, although he has been told that he must have lessons first, and turns the boat over.'
         ]
       },
       {
         phrase: 'Poop-poop!',
         title: 'Toad and the motor car',
         body: [
-          'The motor car first arrives as sound: a rising hum and brazen warning that displaces the caravan. Toad repeats its horn-call until imitation becomes possession. Before he can drive responsibly, the machine has already reorganised his attention and speech.',
-          'The childish syllables make the obsession funny, yet the plot records material consequences: damaged vehicles, frightened road users, court proceedings and prison. Sound bridges fantasy and danger.'
+          'Toad, Rat and Mole are travelling with a horse and caravan. A motor car comes past so fast that the horse is frightened and the caravan falls into a ditch. ‘Poop-poop!’ is the sound of the horn. Toad sits in the road and repeats it.',
+          'Rat is shouting that he will report the driver. Toad wants a car of his own. He buys one after another and crashes them. When his friends ask him to promise never to touch a car again he refuses.'
         ]
       },
       {
         phrase: 'the Friend and Helper',
         title: 'The Piper at the Gates of Dawn',
         body: [
-          'In the Piper chapter the animals meet a presence that frightens them and makes them feel safe. The title avoids a fixed proper name inside the scene, allowing the experience to remain larger than a single explanatory system.',
-          'They find Portly, but cannot retain the revelation as a usable story. Forgetfulness protects them from longing that ordinary life could not satisfy. Afterwards Pan lets them forget what they saw.'
+          'Rat and Mole are looking for Portly, Otter’s youngest child, who is lost. They follow the sound of pipes to an island in the river. They see a figure with horns and hooves, and the baby otter asleep between them. This is Pan, the Greek god of the countryside. Grahame does not use his name.',
+          'A breeze blows in their faces and they forget what they have seen. Grahame says that the god makes them forget so that the memory will not spoil their happiness afterwards. Rat finds hoof-marks in the grass and does not know what made them.'
         ]
       }
     ],
-    contextHeading: 'Family letters, a banking career and the Edwardian road.',
-    contextDeck: 'The book grew from intimate storytelling but was revised into a formally varied novel at a moment of rapid transport change.',
+    contextHeading: 'Family letters, the Bank of England and the Motor Car Act',
+    contextDeck: 'Grahame told stories about Toad to his son, and then wrote them in letters, before he made a book of them.',
     contexts: [
       {
         label: 'Composition',
@@ -689,7 +689,7 @@ module.exports = {
         title: 'The Bank of England and retirement in 1908',
         body: [
           'Grahame entered the Bank of England in 1879 and rose to become its Secretary in 1898. He resigned in June 1908, and the novel appeared on 8 October.',
-          'It is tempting to read the river as Grahame’s escape from the Bank. But he knew regular work well, and his animals value habit, home and loyal friends as much as freedom.'
+          'It has often been said that the river was his escape from the Bank. There may be some truth in it. His animals certainly do no work, though they are very fond of regular habits.'
         ]
       },
       {
@@ -697,7 +697,7 @@ module.exports = {
         title: 'Road law, speed and the first edition',
         body: [
           'The Motor Car Act 1903 introduced national registration and driving licences and set a twenty-mile-per-hour maximum. Toad’s offences are exaggerated for comedy, but arguments about speed and road danger were already current in 1908.',
-          'The 1908 Methuen edition had only a frontispiece, by W. Graham Robertson. E. H. Shepard’s drawings of 1931 fixed how most readers now picture the animals, but the first readers met them without pictures.'
+          'The only picture inside the Methuen edition of 1908 was a frontispiece by W. Graham Robertson. Most readers now think of the animals as E. H. Shepard drew them in 1931.'
         ]
       }
     ],
@@ -705,7 +705,7 @@ module.exports = {
       { date: 'Spring 1907', title: 'Letters to Mouse', body: 'Grahame begins sending the surviving animal-story letters to his son Alastair.' },
       { date: 'June 1908', title: 'Retirement', body: 'He resigns as Secretary of the Bank of England after a long career.' },
       { date: '8 October 1908', title: 'First publication', body: 'Methuen publishes The Wind in the Willows in London.' },
-      { date: '1931', title: 'Shepard’s illustrations', body: 'E. H. Shepard’s drawings begin the most influential illustrated afterlife of the book.' }
+      { date: '1931', title: 'Shepard’s illustrations', body: 'E. H. Shepard illustrates the book. His drawings have been reprinted ever since.' }
     ],
     gallery: [
       {
@@ -733,76 +733,76 @@ module.exports = {
   },
 
   'the-yellow-wallpaper-and-the-giant-wistaria': {
-    heading: 'Two stories about houses and what they hide.',
+    heading: 'Two stories set in old houses',
     introduction: [
-      'The Yellow Wall-Paper and The Giant Wistaria have a precise reason to share a volume. They appeared in The New England Magazine seven months apart, under Gilman’s married byline, Charlotte Perkins Stetson. Each puts a woman’s hidden suffering inside a house; each has a confident male doctor who misses the truth; and in each, the decoration is part of the evidence. Wallpaper, vine, well, barred window, damaged floor and hidden writing are not interchangeable symbols. They are material things through which power leaves a trace.',
-      'The stories use very different forms. The Yellow Wall-Paper is a secret first-person record whose gaps mark interruption and surveillance. As the narrator’s world contracts, her reading of the room becomes more intricate. The Giant Wistaria begins in colonial New England, jumps forward more than a century and briefly adopts the sociable manner of a summer house-party ghost story. Its characters receive separate fragments of a buried history, and physical repair finally becomes excavation. Reading the pair together reveals two ways a house can function as an archive.'
+      'Both stories came out in *The New England Magazine* within seven months of each other, under the name that Gilman used during her first marriage. In each of them an old house has been let for the summer, and in each a young mother has been shut up in it by people who say that they are acting for her good. *The Giant Wistaria* is a ghost story of a fairly traditional kind. *The Yellow Wall-Paper* begins with the narrator hoping that hers will be one too.',
+      'They are told in very different ways. *The Yellow Wall-Paper* is a secret journal, and we know only what the narrator tells us, though we often understand it better than she does. *The Giant Wistaria* is told from the outside, with a short scene in colonial times followed by a house-party about a hundred years later. The visitors joke about ghosts, compare their dreams and look down the well. What they find there and under the porch is not explained to them, and the reader, who has overheard the family on the night before they were to sail, can only guess at the rest.'
     ],
-    movementHeading: 'A hidden journal and a buried household history.',
-    movementDeck: 'One story follows consciousness from the inside; the other distributes clues across time, witnesses and objects.',
-    archiveHeading: 'Gilman, the paper and the magazine page.',
-    archiveDeck: 'The portrait, period wallpaper and illustrated New England Magazine page recover the people and printed surfaces surrounding both stories.',
-    closeReadingHeading: 'Writing, pattern and the well.',
-    closeReadingDeck: 'The paired phrases show the paper as a refuge and a trap, and a joking proverb leading to the discovery of a household’s history.',
-    sourcesHeading: 'The stories, the medical record and Gilman’s account.',
-    sourcesDeck: 'Periodical text, manuscript comparison and institutional histories keep direct evidence separate from anecdotes repeated after publication.',
+    movementHeading: 'What happens in the two stories',
+    movementDeck: 'Two of these sections deal with *The Yellow Wall-Paper* and the third with *The Giant Wistaria*.',
+    archiveHeading: 'Gilman, wallpaper and the magazine',
+    archiveDeck: 'A portrait of Gilman, a wallpaper of the 1890s and a page from *The New England Magazine*.',
+    closeReadingHeading: 'Three phrases from the stories',
+    closeReadingDeck: 'Two phrases from *The Yellow Wall-Paper*, one about each of its two kinds of paper, and a joke from *The Giant Wistaria*.',
+    sourcesHeading: 'The stories, the rest cure and Gilman’s own account',
+    sourcesDeck: 'Sources for the texts of the stories, the rest cure and the history of their publication.',
     movements: [
       {
         title: 'Prescription, room and secret page',
         body: [
-          'The narrator of The Yellow Wall-Paper introduces the rented estate, John’s combined authority as husband and physician, and her own need to write without being discovered. She prefers another room, but John selects the former nursery. The bars, rings and damaged surfaces can be explained as features of children’s use, yet confinement teaches her to read them differently.',
-          'Journal breaks coincide with possible discovery. The form makes pressure visible: the narrator must stop when John or Jennie approaches, so readers receive the evidence that domestic supervision allows her to preserve.'
+          'The narrator describes the house, her husband’s opinion of her health and the treatment that he has ordered. She is not to work or write until she is well. She would like a pretty room downstairs, and John chooses the old nursery at the top of the house, which has barred windows, rings in the walls and a paper that she detests. She supposes that the bars were put there for little children.',
+          'She writes when she is alone, and stops when John or his sister Jennie is coming. She asks for the paper to be changed, for a visit to her cousins, and at last to be taken away, and John refuses her each time with great affection.'
         ]
       },
       {
         title: 'Pattern, figure and identification',
         body: [
-          'The wallpaper first appears as offensive colour and failed design. Prolonged attention gives it depth: a dim shape becomes a woman, the outer pattern becomes bars, and changing light alters what can be seen. Smell and touch join sight as the paper seems to follow the narrator beyond the room.',
-          'By the final day she is no longer simply observing the woman behind the pattern. Tearing the paper becomes collaboration and identification. When she says she has ‘got out’, she is resisting and she is breaking down, and the ending does not separate the two.'
+          'At first she dislikes the paper for its colour and for the badness of its design. She begins to follow the pattern for something to do. A second pattern appears behind the first, and becomes a woman; at night the front pattern turns to bars. The paper has a smell, which goes with her about the house and even out of doors.',
+          'On the last night she helps the woman to pull down the paper, and the next day she locks the door in order to finish it. By the time John gets in she speaks as though she were the woman herself. She tells him that she has got out, and it is true in the only sense that she now cares about. The room has been cleared, the door has been opened, and she is creeping round the wall and does not want to leave it.'
         ]
       },
       {
         title: 'Prelude, house party and excavation',
         body: [
-          'The Giant Wistaria opens with an unmarried young mother imprisoned by her family, denied her child and threatened with a forced marriage. The story then leaps to a modern group renting the decayed house for summer amusement. Their jokes about haunting do not prepare them for evidence that belongs to a specific woman and child.',
-          'Dreams and discoveries are distributed: a hurried figure, a red cross, a chain, the well and the cellar do not yield one complete supernatural explanation. Workmen expose the infant’s remains and a woman’s bones held among the vine’s roots. The conclusion recovers material truth while leaving parts of the sequence untold.'
+          'In the prelude a young woman begs her mother to give her back her baby. Her father has decided that the child is to be left behind in the town, and that she must marry a cousin whom she dislikes before they sail for England. Otherwise she will never leave her room. About a century later George and Jenny rent the house for the summer with two other couples, and Jenny is sure that it must be haunted.',
+          'Jenny hears a chain rattling in the night. Jack dreams of a frightened woman with a red cross at her neck, and George sees her by the well in the cellar. They draw up the bucket for a joke and find the body of a very young baby. At the same moment the workmen who are mending the porch uncover the bones of a woman, still wearing the cross, in the roots of the vine. We are not told how either of them died.'
         ]
       }
     ],
     closeReadings: [
       {
         phrase: 'dead paper and a great relief',
-        title: 'Two kinds of reading',
+        title: 'The journal',
         body: [
-          'The narrator can confide in writing because the page cannot diagnose, contradict or report her. “Dead” paper temporarily protects a living account. The room contains another paper that appears increasingly animate, until the narrator spends more energy deciphering the wall than recording herself.',
-          'As John’s watching and her exhaustion shorten the journal entries, the story she reads in the wallpaper grows, until it has taken over the journal.'
+          'The narrator has been told not to write, and keeps a journal in secret. She calls it ‘dead paper’ because it cannot tell anyone what she says. She writes that her husband, John, is a doctor, and that perhaps this is one reason why she does not get well faster.',
+          'John has ordered rest, fresh air and food, and no work. She disagrees, and thinks that work and company would do her good. After a few weeks she finds writing too tiring.'
         ]
       },
       {
         phrase: 'The faint figure behind',
-        title: 'Front pattern and sub-pattern',
+        title: 'The woman in the wallpaper',
         body: [
-          'Gilman borrows the language of wallpaper design to describe who controls the narrator. The conspicuous front pattern seems incoherent yet functions as bars; the faint shape behind carries an experience John cannot recognise because his explanation has already classified it as unreal.',
-          'The figure changes from one woman to many, and the narrator begins seeing creeping women outside. The room has not created a single neat allegory. It has concentrated attention until a private condition appears connected to a wider social pattern.'
+          'The wallpaper has two patterns. The front one is meaningless. Behind it she sees a figure like a woman, which ‘seemed to shake the pattern, just as if she wanted to get out’. At night the front pattern looks like bars.',
+          'Later she sees the woman creeping about in the garden by day, and says that there are sometimes ‘a great many’ women behind the pattern. She tears the paper off the wall to let the woman out. At the end she believes that she is the woman.'
         ]
       },
       {
         phrase: 'Truth lies hid in a well',
-        title: 'The opening joke',
+        title: 'The well',
         body: [
-          'In The Giant Wistaria, George’s proverb begins as playful Gothic talk. “Truth” is grammatically female before the household discovers the child in the well and the woman in the roots. The sentence thus predicts evidence the speaker does not yet take seriously.',
-          'The vine at the end is a handsome ornament with a “strangling” grip. Gilman makes inherited beauty depend on a concealed domestic history, then uses repair work (opening, clearing and dismantling) to bring that history back into view.'
+          'This is from ‘The Giant Wistaria’. Some friends have rented an old house and one of them has seen a ghost. ‘Truth lies hid in a well, and we must get her out,’ says George, and pulls up the bucket. It is an old proverb. There is a dead baby in the bucket.',
+          'At the beginning of the story, more than a hundred years earlier, a young unmarried woman has had a child, and her father wants to take her back to England and leave the child behind. At the end her skeleton is found under the roots of the wistaria.'
         ]
       }
     ],
-    contextHeading: 'The magazine, medical history and the text.',
-    contextDeck: 'The paired edition can separate surviving evidence from anecdotes that have hardened into certainty.',
+    contextHeading: 'The magazine, the rest cure and the text',
+    contextDeck: 'What is known about the writing of the stories, and what has only been repeated.',
     contexts: [
       {
         label: 'Publication',
         title: 'Seven months in The New England Magazine',
         body: [
-          'The Giant Wistaria appeared in June 1891; The Yellow Wall-Paper followed in January 1892. Both used forms of Gilman’s married name. In the magazine the stories sat among essays, fiction, illustrations and local history.',
+          '*The Giant Wistaria* appeared in June 1891 and *The Yellow Wall-Paper* in January 1892, both under forms of Gilman’s married name. She had written a ghost story some years earlier, and told a friend in 1890 that it had been given a prelude and was now called *The Giant Wistaria*. The magazine, whose editor was her uncle Edward Everett Hale, paid her fourteen dollars for it.',
           'The magazine pages are the first printed texts of both stories, and they settle the dates, bylines and spelling.'
         ]
       },
@@ -810,16 +810,16 @@ module.exports = {
         label: 'Medicine and memory',
         title: 'Gilman’s 1913 account',
         body: [
-          'Gilman connected The Yellow Wall-Paper with her experience of S. Weir Mitchell’s rest cure. In a 1913 essay she recalled instructions to restrict intellectual work and avoid pen, brush or pencil, and described abandoning that regimen after her condition worsened. She also insisted that the fiction contained embellishment and that she had not experienced its hallucinations.',
-          'Her claim that Mitchell later changed his treatment after reading the story was something she said she had been told. The essay, written twenty years on, is good evidence of what she meant the story to do, and weaker evidence for that anecdote.'
+          'In 1887 Gilman was treated for depression by S. Weir Mitchell of Philadelphia, whose rest cure was famous. In an essay of 1913 she recalled that he had sent her home with instructions to live as domestic a life as possible, to have two hours’ intellectual life a day, and never to touch pen, brush or pencil again. She obeyed him for about three months and came, she says, very near to losing her reason. She adds that she never had hallucinations, and that the story has its ‘embellishments and additions’.',
+          'She says in the same essay that she sent Mitchell a copy, and that she heard many years later that he had altered his treatment because of it. This is often repeated as a fact. It rests on her word alone, and she was reporting what somebody else had told her.'
         ]
       },
       {
         label: 'Textual history',
         title: 'The Wall-Paper and the Wistaria',
         body: [
-          'The magazine heading of January 1892 prints The Yellow Wall-Paper with a hyphen; later editions often print Wallpaper. Gilman’s surviving manuscript and the magazine text differ in places, and the edition notes where.',
-          'The Giant Wistaria is set in two periods: a colonial prelude in which a young mother is hidden away in disgrace, and a present-day summer in which visitors to the same house find what was left of her.'
+          'The magazine printed the title as *The Yellow Wall-Paper*, with a hyphen. Later editions often leave it out, and the magazine itself was not consistent about the word inside the story. Gilman’s manuscript also survives and differs from the printed text in places, and the edition notes where.',
+          'The prelude of *The Giant Wistaria* is in the English of the seventeenth or eighteenth century, or an imitation of it, with ‘thou’ and ‘thee’, and the rest is in the slang of 1890. There is a mistake in it that a gardener would notice, since the plant was not brought to Europe or America until the nineteenth century.'
         ]
       }
     ],
@@ -827,7 +827,7 @@ module.exports = {
       { date: 'Summer 1890', title: 'The Wall-Paper written', body: 'The National Library of Medicine dates composition to a Pasadena heat wave after Gilman’s separation.' },
       { date: 'June 1891', title: 'The Giant Wistaria', body: 'The New England Magazine prints the story under the name Charlotte P. Stetson.' },
       { date: 'January 1892', title: 'The Yellow Wall-Paper', body: 'The same magazine publishes the illustrated periodical text.' },
-      { date: 'October 1913', title: 'Gilman looks back', body: 'The Forerunner prints “Why I Wrote The Yellow Wallpaper,” her retrospective account of purpose and treatment.' }
+      { date: 'October 1913', title: 'Gilman looks back', body: 'Her essay ‘Why I Wrote The Yellow Wallpaper’ is printed in her own magazine, *The Forerunner*.' }
     ],
     gallery: [
       {
@@ -847,7 +847,7 @@ module.exports = {
       {
         src: '/assets/book-context/giant-wistaria-new-england-magazine-1891.jpg', width: 1000, height: 974,
         alt: 'Illustrated page from the 1891 New England Magazine publication of The Giant Wistaria',
-        caption: 'An illustrated page from The Giant Wistaria in The New England Magazine, preserving the story’s first periodical setting.',
+        caption: 'An illustrated page from *The Giant Wistaria* in *The New England Magazine* for June 1891.',
         credit: 'The New England Magazine, June 1891; Internet Archive Book Images via Wikimedia Commons',
         sourceUrl: 'https://commons.wikimedia.org/wiki/File:The_New_England_magazine_(1891)_(14763778805).jpg', license: 'No known copyright restrictions'
       }
@@ -864,46 +864,46 @@ module.exports = {
   },
 
   'the-great-gatsby': {
-    heading: 'Nick’s account, told in nine chapters.',
+    heading: 'Nick’s account, told in nine chapters',
     introduction: [
-      'The Great Gatsby gives no neutral view of the Jazz Age. Nick Carraway tells the story after leaving the East, arranging a summer of encounters into a retrospective judgement. Information arrives out of order: Gatsby first appears as a silhouette, then as rumour, host and former lover, and only later as James Gatz. We meet the invention before the history underneath it. Nick’s selection (what he withholds, reconstructs and finally condemns) is part of the novel’s action.',
-      'Place performs an equally exact function. East Egg, West Egg, Manhattan, the valley of ashes and the Midwest distinguish inherited position, new money, labour, spectacle and retreat. Cars, trains, telephones, advertising and illicit alcohol keep those spaces connected while distributing risk unequally. Gatsby can cross the bay and fill a house, but he cannot make Daisy’s intervening life disappear. The tragedy grows from treating time as something wealth and performance ought to be able to purchase.'
+      'Nick Carraway tells the story about two years after it happened, when he has gone back to the Midwest, and he does not tell it in order. We see Gatsby first as a figure on a lawn, and then hear the rumours about him. He is a host in the third chapter and a nervous lover in the fifth, and only in the sixth do we learn that he was born James Gatz. Nick says that he was told this much later in the summer, and that he has moved it forward to put an end to the rumours. He has arranged the rest with the same care, and it is reasonable to ask what else he has moved, and why.',
+      'Everybody in the novel can be placed on a map. The Buchanans live in East Egg, among families who have been rich for some time, and Gatsby and Nick in West Egg, among people who have not. Myrtle and George Wilson live beside the ash-heaps on the road to New York, and New York is where Tom goes to meet Myrtle and where Gatsby does his business. All the main characters come from further west, as Nick points out in the last chapter, and he wonders whether this made them unfit for life in the East. Gatsby’s house is directly across the water from Daisy’s. He has bought it for that reason, and it is as near as he can get for five years.'
     ],
-    movementHeading: 'The story, chapter by chapter.',
-    movementDeck: 'Fitzgerald discloses Gatsby in layers, then makes the retrospective narrator judge what the summer revealed.',
-    archiveHeading: 'Fitzgerald and New York in 1922.',
-    archiveDeck: 'A 1917 portrait and a Fifth Avenue roof garden photographed in 1922 place the retrospective story beside its author’s generation and urban setting.',
-    closeReadingHeading: 'Judgement, distance and class.',
-    closeReadingDeck: 'Nick’s opening claim, the changing scale of the green light and Daisy’s voice show how the novel makes interpretation part of its action.',
-    sourcesHeading: 'The manuscript, the first edition and the law.',
-    sourcesDeck: 'Princeton’s drafts, the public-domain text and primary records for Prohibition and copyright provide the evidence behind this account.',
+    movementHeading: 'The story, chapter by chapter',
+    movementDeck: 'The nine chapters cover one summer, from June to the early autumn of 1922.',
+    archiveHeading: 'Fitzgerald and New York in 1922',
+    archiveDeck: 'Fitzgerald in uniform in 1917, the year in which Gatsby meets Daisy, and a New York roof garden in the summer of the novel.',
+    closeReadingHeading: 'Judgement, distance and class',
+    closeReadingDeck: 'Three short passages: Nick on his own habits, the green light, and Gatsby on Daisy’s voice.',
+    sourcesHeading: 'Sources',
+    sourcesDeck: 'Fitzgerald’s drafts at Princeton, a public-domain text of the novel, and records of Prohibition and copyright.',
     movements: [
       {
         title: 'Arrival and social division',
         body: [
-          'Nick rents in West Egg, visits Tom and Daisy Buchanan across the bay and sees Gatsby reaching towards a distant light. The next journey crosses the valley of ashes to George Wilson’s garage and then to Tom and Myrtle’s Manhattan apartment. The movement from polished dinner to violent party makes class power spatial before the plot explains it.',
-          'Nick claims reserve while recording gestures, voices, rooms and racial talk with sharp evaluation. The reader’s first task is therefore not to label him reliable or unreliable once and for all, but to notice how declared tolerance gives him access to other people’s confidences.'
+          'Nick takes a house in West Egg, has dinner with Tom and Daisy Buchanan across the bay, and comes home to see Gatsby stretching out his arms towards a light. In the second chapter Tom takes him to George Wilson’s garage among the ash-heaps, and on to the flat in Manhattan where he meets George’s wife. The first of these evenings is polite and tense. The second ends with Tom breaking Myrtle’s nose, and nobody seems to think that anything will be done about it.',
+          'Nick has said on the first page that he reserves judgement. He then describes Tom’s body, Daisy’s voice and Jordan’s chin in ways that leave little doubt of what he thinks. He does listen, however, and people tell him things. By the end of the second chapter he has learned about two marriages from people who had no business to discuss them.'
         ]
       },
       {
         title: 'Spectacle, rumour and reunion',
         body: [
-          'Gatsby’s party is assembled from music, colour, movement and names. Nick meets his host only after hearing contradictory biographies, so Gatsby exists socially as a collective story before he speaks for himself. Jordan’s account of Daisy gives the spectacle its private purpose.',
-          'The reunion at Nick’s cottage moves through rain, embarrassment, a nearly broken clock and clearing weather. Gatsby’s mansion then becomes a theatre of proof. Once Daisy is physically present, the distant green light becomes an ordinary dock light and loses some of its imaginative force.'
+          'Nick goes to one of Gatsby’s parties, hears that he has killed a man and that he was a German spy, and talks for some time to a stranger who turns out to be Gatsby. The next chapter has his own account of himself, which Nick finds hard to believe. Then Jordan tells Nick about Louisville in 1917, and he understands what the parties are for.',
+          'Gatsby and Daisy meet again at Nick’s cottage, in pouring rain, and Gatsby knocks Nick’s clock off the mantelpiece and catches it. Half an hour later they are both happy. He takes her over his house and shows her everything that he owns. When he tells her about the green light at the end of her dock, Nick supposes that it has stopped meaning anything to him, since she is standing beside him.'
         ]
       },
       {
         title: 'The Plaza and the accident',
         body: [
-          'The history of James Gatz arrives only after Gatsby’s performances have been established. On the hottest day of the summer they drive to the Plaza Hotel, where Gatsby demands that Daisy tell Tom she never loved him. Tom’s inherited position proves harder to displace than Gatsby’s possessions suggest.',
-          'The exchanged cars carry that struggle back through the valley of ashes. Myrtle’s death depends on ownership, mistaken recognition and transferred responsibility, binding the novel’s social geography to its fatal mechanics.'
+          'In Chapter VI we learn about James Gatz, and hear Gatsby say that he can repeat the past. In Chapter VII, on the hottest day of the summer, Tom, Daisy, Gatsby, Jordan and Nick take a suite at the Plaza Hotel. Gatsby asks Daisy to say that she has never loved her husband. She tries, and cannot. Tom then tells her where Gatsby’s money comes from, and is so sure of having won that he sends the two of them home together.',
+          'They had changed cars on the way into town, so that Tom was driving Gatsby’s yellow one when he stopped at the garage. Myrtle saw it. When it comes past again in the evening she runs out to stop it, thinking that Tom is inside. Daisy is driving, with Gatsby beside her, and she does not stop. Gatsby tells Nick that he will say it was he.'
         ]
       },
       {
         title: 'Aftermath',
         body: [
-          'Gatsby waits for a telephone call that does not come. Nick reconstructs the first courtship after its failure, then confronts Gatsby’s death, the nearly empty funeral and the return of people able to retreat into money. His judgement becomes explicit only when action can no longer be repaired.',
-          'The final shore enlarges one man’s backward-looking project into a meditation on beginnings and repetition. Gatsby is often taken as the American Dream in person, but what he wants is a fresh start, and what he means by it is recovering a past he has partly invented.'
+          'Gatsby waits for Daisy to telephone, and she does not. George Wilson, who has found out whose car it was, shoots him in his swimming pool and then shoots himself. Nick arranges the funeral, and hardly anyone comes. When he meets Tom in October he learns that it was Tom who gave Wilson the name. He knows that Daisy was driving, and does not tell him.',
+          'In the last pages Nick lies on the beach, and thinks about the Dutch sailors who came there three hundred years before. The passage has made many readers take Gatsby as a figure of the American Dream. It is worth looking closely at what he does want. He is not trying to make a new life. He would like to go back to 1917 and have the same one over again, with one thing put right.'
         ]
       }
     ],
@@ -912,36 +912,36 @@ module.exports = {
         phrase: 'reserve all judgments',
         title: 'Nick’s claim to reserve judgement',
         body: [
-          'The opening presents suspended judgement as advice and personal habit. Yet Nick’s narration assigns moral, aesthetic and social value constantly. The contradiction is productive: reserving judgement makes him a receiver of confidences, while writing later allows him to order those confidences into a verdict.',
-          'Readers can ask where Nick’s patience turns into complicity, where his disgust becomes insight, and which characters he describes only from the outside.'
+          'Nick Carraway tells the story. He says that his father taught him not to criticise other people, and that because of this they tell him their secrets. Then he says that there is a limit to it. When he came back from the East he wanted the world to stand ‘at a sort of moral attention forever’. He makes an exception for Gatsby.',
+          'He is Daisy’s cousin. He arranges for her to meet Gatsby at his house, and does not tell her about Tom’s affair with Myrtle Wilson. At the end he does not tell Tom that Daisy was driving the car.'
         ]
       },
       {
         phrase: 'minute and far away',
         title: 'The green light',
         body: [
-          'At first the light is real, small and barely distinguishable before Nick knows what it means to Gatsby. After the reunion, it becomes simply a light on Daisy’s dock and one of Gatsby’s enchanted objects has diminished. The final page enlarges it again within Nick’s historical meditation.',
-          'Its function changes because distance changes. The object does not carry one fixed symbolic definition; it measures the relation between desire, knowledge and reach.'
+          'At the end of the first chapter Nick sees Gatsby on his lawn at night, stretching out his arms towards a green light across the water. It is ‘minute and far away’. ‘Minute’ means very small. We learn later that it is on the end of Daisy’s dock.',
+          'In Chapter V Gatsby tells Daisy about it. Nick says that it had once seemed as close to her ‘as a star to the moon’, and that now it is only a light on a dock. On the last page Nick calls it ‘the orgiastic future that year by year recedes before us’.'
         ]
       },
       {
         phrase: 'Her voice is full of money',
         title: 'Daisy’s voice',
         body: [
-          'Gatsby identifies inherited ease as a quality of sound. Daisy’s attraction cannot be separated from protection, continuity and a confidence formed by wealth. The sentence is more exact than a catalogue of expensive objects because it makes class appear embodied and apparently effortless.',
-          'Gatsby can acquire a mansion, shirts and a spectacular car, but the voice exposes why accumulation cannot reproduce Daisy’s position. His performance remains audible as performance to those secure enough to dismiss it.'
+          'Nick has been trying to say what is unusual about Daisy’s voice. ‘Her voice is full of money’, says Gatsby. He means that she sounds like someone who has always been rich.',
+          'Gatsby was born poor. He met Daisy in Louisville in 1917, when he was a soldier. She waited for a time and then married Tom Buchanan, whose family was very rich. Gatsby has bought his house so that he can be near her.'
         ]
       }
     ],
-    contextHeading: 'Revision, Prohibition and the novel’s revival.',
-    contextDeck: 'The finished novel emerged from radical rewriting and reached its present reputation only after its first readership had passed.',
+    contextHeading: 'Writing, Prohibition and reception',
+    contextDeck: 'How the book was written, what the law was in 1922, and how a novel that sold rather badly became one that nearly everybody has read.',
     contexts: [
       {
         label: 'Composition',
         title: 'From pencil manuscript to Trimalchio galleys',
         body: [
           'Fitzgerald began planning a third novel in 1922 and wrote most of it in France in 1924. The manuscript and proofs at Princeton show that his corrections went far beyond proofreading: in the galley proofs, set under the title Trimalchio and revised over the winter of 1924–25, he moved whole passages and changed when the reader learns about Gatsby’s past.',
-          'Before the novel was finished he wrote to his editor, Maxwell Perkins, asking him to keep Francis Cugat’s jacket design for him: “I’ve written it into the book.” Readers have usually taken him to mean the eyes of Doctor T. J. Eckleburg.'
+          'Before the novel was finished he wrote to his editor, Maxwell Perkins, asking him to keep Francis Cugat’s jacket design for him: ‘I’ve written it into the book.’ Readers have usually taken him to mean the eyes of Doctor T. J. Eckleburg.'
         ]
       },
       {

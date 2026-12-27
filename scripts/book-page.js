@@ -492,7 +492,7 @@ function restructureBookPage(html, ctx) {
   let editionNote = '';
   for (let index = 0; index < blocks.length; index++) {
     const block = blocks[index];
-    if (isSectionTitle(block) && (KICKER_RULES[kickerOf(block)]?.role === 'edition' || /^(what this astor edition contains|text and supporting material)/i.test(headingOf(block)))) {
+    if (isSectionTitle(block) && (KICKER_RULES[kickerOf(block)]?.role === 'edition' || /^(what this (?:astor )?edition contains|text and supporting material)/i.test(headingOf(block)))) {
       const found = editionContents(blocks, index);
       editionList = editionList || found.list;
       editionNote = editionNote || found.note;

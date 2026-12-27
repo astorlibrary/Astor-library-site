@@ -1122,6 +1122,17 @@ main[data-design="library"] em {
   }
 }
 
+/* The narrowest phones: "Enlightenment" and "Renaissance" stay whole. */
+@media (max-width: 359px) {
+  .al-browse-index a {
+    padding: 14px 12px;
+  }
+
+  .al-browse-index strong {
+    font-size: 16px;
+  }
+}
+
 @media (max-width: 359px) {
   .al-library-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1997,6 +2008,15 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   gap: 16px 32px;
 }
 
+/* One group of cards after another keeps the space between two cards. */
+.al-history > :is(.timeline, .catalogue-essays, .book-context-essays, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) + :is(.timeline, .catalogue-essays, .book-chronology, .book-reading, .book-depth-grid, .prose-card, .catalogue-essay) {
+  margin-top: 20px;
+}
+
+.al-history h2 + .book-details {
+  margin-top: 16px;
+}
+
 /* The other shapes a book's own history sections take: grids of short
    essays, records and documents. Each grid sets its pieces two to a row,
    each piece a white card; prose on its own reads at a comfortable measure. */
@@ -2212,6 +2232,20 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
 
 .al-work-sources .source-list a {
   width: fit-content;
+}
+
+/* Sources that carry a note: one to a line, with the note under the name. */
+.al-work-sources .book-source-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.al-work-sources .book-source-grid a {
+  width: fit-content;
+}
+
+.al-work-sources .book-source-grid :is(strong, span) {
+  display: block;
 }
 
 .al-work-foot {
@@ -2948,6 +2982,11 @@ main[data-design="library"] .al-guide-band:not(.is-home) h1 {
   gap: 16px;
   border-bottom: 1px solid var(--al-line);
   scroll-margin-top: calc(var(--guide-sticky-top, 0px) + var(--guide-jump-height, 0px) + 16px);
+}
+
+/* A name ("Supernumerary", "The churchyard") needs more room than "1.1". */
+.al-guide .guide-scenes.is-named > div {
+  grid-template-columns: 150px minmax(0, 1fr);
 }
 
 .al-guide .guide-scenes dt {
@@ -3708,6 +3747,12 @@ main[data-design="library"] .al-guide-band:not(.is-home) h1 {
   .al-guide .guide-scenes > div {
     grid-template-columns: 48px minmax(0, 1fr);
     gap: 10px;
+  }
+
+  /* On a phone the name sits above its summary. */
+  .al-guide .guide-scenes.is-named > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
   }
 
   .al-guide .guide-dates dl > div {
@@ -7248,6 +7293,10 @@ main.al-hub-passages .passage-card p {
     grid-column: 1;
     grid-row: auto;
   }
+
+  main.al-passage .passage-classroom > h2 {
+    margin-bottom: 24px;
+  }
 }
 
 /* site.js moves to a reader's note below this width. */
@@ -7811,5 +7860,17 @@ main.al-hub-author .author-sources .source-list {
     display: inline-flex;
     align-items: center;
     font-size: 17px;
+  }
+}
+
+/* A long link or a run-together word ("coldtonguecoldham…") goes on to the
+   next line instead of past the edge of the screen. */
+@media (max-width: 700px) {
+  .al-guide .guide-more a {
+    white-space: normal;
+  }
+
+  .al-guide .guide-body {
+    overflow-wrap: break-word;
   }
 }

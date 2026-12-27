@@ -140,7 +140,7 @@ function formatPanel(book) {
   const headingId = `edition-formats-${book.slug}`;
   return `${formatStart}
 <section class="edition-format-panel" aria-labelledby="${headingId}">
-  <div class="edition-format-intro"><p class="kicker">Available formats</p><h2 id="${headingId}">Paperback and hardback.</h2></div>
+  <div class="edition-format-intro"><p class="kicker">Available formats</p><h2 id="${headingId}">Paperback and hardback</h2></div>
   <div class="edition-format-grid">
     <article class="edition-format-card is-paperback" id="paperback-edition"><a class="edition-format-cover" href="${escapeHtml(book.paperbackPurchaseUrl)}" aria-label="View the paperback edition of ${title}"><img src="${assetPath(book.paperbackImage)}" alt="Astor Library ${title} paperback cover" loading="lazy"></a><div class="edition-format-copy"><p class="edition-format-label">Paperback edition</p><h3><em>${title}</em></h3><p>The Astor paperback, with everything described on this page.</p><a class="button primary" href="${escapeHtml(book.paperbackPurchaseUrl)}">Buy / view the paperback edition</a></div></article>
     <article class="edition-format-card is-hardback" id="hardback-edition"><a class="edition-format-cover" href="${escapeHtml(book.purchaseUrl)}" aria-label="View the hardback edition of ${title}"><img src="${assetPath(book.image)}" alt="Astor Library ${title} hardback cover" loading="lazy"></a><div class="edition-format-copy"><p class="edition-format-label">Hardback edition</p><h3><em>${title}</em></h3><p>${escapeHtml(book.editorial)}</p><a class="button secondary" href="${escapeHtml(book.purchaseUrl)}">Buy / view the hardback edition</a></div></article>

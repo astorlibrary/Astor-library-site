@@ -40,7 +40,7 @@ function start() {
     }
     const link = document.createElement('a');
     link.href = '/explore/?q=' + encodeURIComponent(input.value.trim());
-    link.textContent = 'Search the whole site for “' + input.value.trim() + '”';
+    link.textContent = 'Search the whole site for ‘' + input.value.trim() + '’';
     status.append('No guide has that title or writer. ', link, '.');
   }
 

@@ -4170,3 +4170,11 @@ html body .astor-qx .astor-chip { min-height: 36px; padding: 0 12px; border-colo
 html body .astor-qx .astor-chip:hover { border-color: var(--h-rubric); background: none; color: var(--h-rubric); }
 html body .astor-qx .astor-qx-clear { min-height: 36px; color: var(--h-ink-muted); font: 400 16px/1.2 var(--h-serif); }
 html body .astor-qx .astor-qx-clear:hover { color: var(--h-rubric); }
+
+/* A run-together word ("coldtonguecoldham…") in a quotation goes on to the
+   next line on a phone instead of past the edge of the screen. */
+@media (max-width: 700px) {
+  body {
+    overflow-wrap: break-word;
+  }
+}

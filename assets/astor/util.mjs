@@ -165,20 +165,19 @@ export async function fetchJson(url, isWhole = null) {
   throw lastError;
 }
 
-// A line in curly quotation marks. A line that is one speech keeps its own
-// marks; a line with speech and narration in it ("“Are there no prisons?”
-// asked Scrooge.") has its marks turned to single ones, so they nest instead
-// of doubling. Only double marks are touched: a leading apostrophe is usually
-// an elision ('Tis).
+// A line in curly quotation marks, in the house style: single outside, double
+// inside. A line that is one speech loses its own marks to the outer pair; a
+// line with speech and narration in it ("“Are there no prisons?” asked
+// Scrooge.") keeps them. A leading apostrophe is usually an elision ('Tis),
+// so only a pair of curly single marks is treated as a quotation.
 export function quoted(text) {
   const line = String(text || '').trim();
   const marks = (line.match(/[“”"]/g) || []).length;
   const whole = line.match(/^[“"]([^“”"]*)[”"]$/);
-  if (whole) return '“' + whole[1] + '”';
+  const nested = value => value.replace(/‘([^‘]*?)’(?!\p{L})/gu, '“$1”');
+  if (whole) return '‘' + nested(whole[1]) + '’';
   // One mark at an end is a speech that runs on past the excerpt.
-  if (marks === 1 && /^[“"]|[”"]$/.test(line)) return '“' + line.replace(/^[“"]|[”"]$/, '') + '”';
-  const nested = line
-    .replace(/“/g, '‘').replace(/”/g, '’')
-    .replace(/(^|[\s(\[—–-])"/g, '$1‘').replace(/"/g, '’');
-  return '“' + nested + '”';
+  if (marks === 1 && /^[“"]|[”"]$/.test(line)) return '‘' + nested(line.replace(/^[“"]|[”"]$/, '')) + '’';
+  if (!marks) return '‘' + nested(line) + '’';
+  return '‘' + line.replace(/(^|[\s(\[—–-])"/g, '$1“').replace(/"/g, '”') + '’';
 }

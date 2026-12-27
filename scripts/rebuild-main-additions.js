@@ -39,7 +39,9 @@ function escapeHtml(value) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+    .replace(/'/g, '&#39;')
+    // The records may mark titles with <em>; everything else is escaped.
+    .replace(/&lt;(\/?)em&gt;/g, '<$1em>');
 }
 
 function paragraph(value) {
@@ -109,14 +111,14 @@ function bookPage(book) {
 
   return `<!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Study | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck))}"><link rel="stylesheet" href="/assets/styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${escapeHtml(book.title)} | Text, Context and Study | Astor Library</title><meta name="description" content="${escapeHtml(firstSentence(book.deck.replace(/<\/?em>/g, '')))}"><link rel="stylesheet" href="/assets/styles.css"></head>
 <body>${header()}
 <main id="main-content" class="page-wrap astor-book-record">
   <nav class="book-breadcrumb" aria-label="Breadcrumb"><a href="/library/">All books</a><span aria-hidden="true">/</span><a href="${escapeHtml(book.collectionHref)}">${escapeHtml(book.collection)}</a><span aria-hidden="true">/</span><span aria-current="page">${escapeHtml(book.title)}</span></nav>
   <section class="page-intro astor-book-hero"><div><p class="kicker">${escapeHtml(book.author)}</p><h1>${escapeHtml(book.title)}</h1><p class="deck">${escapeHtml(book.deck)}</p></div><aside class="source-note astor-book-cover"><img src="${book.image}" alt="Astor Library ${escapeHtml(book.title)} cover"><div><p><strong>Astor Library edition</strong><br>${escapeHtml(book.editionKind)}</p>${heroActions}</div></aside></section>
   <nav class="page-contents" aria-label="On this page"><strong>On this page</strong><div><a href="#edition">Edition contents</a><a href="#movement">Plot and structure</a><a href="#reading">Critical reading</a><a href="#context">Context and form</a><a href="#figures">Characters</a><a href="#questions">Study questions</a><a href="#sources">Sources</a></div></nav>
   <section class="quick-facts" aria-label="${escapeHtml(book.title)} facts">${facts}</section>
-  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this Astor edition contains.</h2><p>The edition contains the complete ${workLabel}, summaries, explanatory notes, and material on its form, publication history and interpretation.</p></section>
+  <section class="section-title" id="edition"><p class="kicker">Edition contents</p><h2>What this edition contains</h2><p>The edition contains the complete ${workLabel}, summaries, explanatory notes, and material on its form, publication history and interpretation.</p></section>
   <section class="timeline"><article class="edition-card new-edition"><img src="${book.image}" alt="Astor Library ${escapeHtml(book.title)} cover"><div><p class="year">${escapeHtml(book.genre)} · ${escapeHtml(book.year)}</p><h2><em>${escapeHtml(book.title)}</em>, ${escapeHtml(book.author)}</h2>${book.edition.map(paragraph).join('')}${editionActions}</div></article></section>
   <section class="section-title" id="movement"><p class="kicker">The shape of the work</p><h2>${escapeHtml(book.movementTitle)}</h2><p>${escapeHtml(book.movementIntro)}</p></section>
   <section class="astor-movement-grid">${movements}</section>
@@ -126,9 +128,9 @@ function bookPage(book) {
   <section class="astor-context-grid">${contexts}</section>
   <section class="section-title" id="figures"><p class="kicker">Characters and speakers</p><h2>${escapeHtml(book.figuresTitle)}</h2></section>
   <section class="astor-character-grid">${figures}</section>
-  <section class="section-title" id="questions"><p class="kicker">Study questions</p><h2>Questions for analysis and discussion.</h2><p>Answer each question with quotations or precise references to the work.</p></section>
+  <section class="section-title" id="questions"><p class="kicker">Study questions</p><h2>Questions for discussion</h2><p>Answer each question with quotations or precise references to the work.</p></section>
   <section class="astor-question-grid">${questions}</section>
-  <section class="section-title" id="sources"><p class="kicker">Sources</p><h2>Texts, archives and further reading.</h2><p>Early editions, historical sources and criticism.</p></section>
+  <section class="section-title" id="sources"><p class="kicker">Sources</p><h2>Texts and further reading</h2><p>Early editions, historical sources and criticism.</p></section>
   <nav class="source-list" aria-label="${escapeHtml(book.title)} sources">${sources}</nav>
   <nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top <span aria-hidden="true">&uarr;</span></a><a href="${escapeHtml(book.collectionHref)}">More in ${escapeHtml(book.collection)}</a><a href="/study/">Study editions</a><a href="/explore/">Search the library <span aria-hidden="true">&rarr;</span></a></nav>
 </main>
@@ -163,7 +165,7 @@ function updateCollection(relative, books) {
   }
 
   const divider = relative === 'shakespeare/index.html'
-    ? '<div class="section-title shakespeare-poem-divider"><p class="kicker">Shakespeare in print</p><h2>Two poems that made his name in print.</h2><p><em>Venus and Adonis</em> and <em>The Rape of Lucrece</em> were among Shakespeare&rsquo;s first named appearances in print. Read beside the plays, they open a different scale of voice, argument and classical story.</p></div>\n'
+    ? '<div class="section-title shakespeare-poem-divider"><p class="kicker">Shakespeare in print</p><h2>Venus and Adonis and The Rape of Lucrece</h2><p><em>Venus and Adonis</em> (1593) and <em>The Rape of Lucrece</em> (1594) were the first works to be printed with Shakespeare&rsquo;s name in them.</p></div>\n'
     : '';
   const block = blockStart + '\n' + divider + books.map(catalogueCard).join('\n') + '\n' + blockEnd + '\n';
   const mainClose = html.lastIndexOf('</main>');

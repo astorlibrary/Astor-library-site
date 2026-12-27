@@ -205,7 +205,7 @@ function sitting(book, meta, mode, only = null) {
       track,
       el('p', { class: 'rx-score' }, [el('b', { text: String(knew) }), ' known'])
     ]));
-    if (anyway && position === 0 && !turned) page.append(el('p', { class: 'rx-deck-note', text: 'Nothing due today — here are lines you’ve met before.' }));
+    if (anyway && position === 0 && !turned) page.append(el('p', { class: 'rx-deck-note', text: 'Nothing is due today. Here are some lines you have met before.' }));
 
     // The card: a front and a back on one sheet, turned in three dimensions.
     const front = el('div', { class: 'rx-flip-face is-front', 'aria-hidden': String(turned) });
@@ -222,7 +222,7 @@ function sitting(book, meta, mode, only = null) {
       put(front, badge.cloneNode(true),
         el('p', { class: 'rx-flip-cue' }, [el('span', { class: 'rx-label', text: 'The moment' }), el('span', { text: where })]),
         quotation.context ? el('p', { class: 'rx-flip-context', text: quotation.context }) : null,
-        el('blockquote', { class: 'rx-flip-line is-start' }, [el('p', { text: '“' + opening.replace(/^[“"]/, '') + ' …”' })]),
+        el('blockquote', { class: 'rx-flip-line is-start' }, [el('p', { text: '‘' + opening.replace(/^[“"]/, '') + ' …’' })]),
         el('p', { class: 'rx-flip-prompt', text: 'Say the rest of the line, then turn.' }));
     } else {
       put(front, badge.cloneNode(true),

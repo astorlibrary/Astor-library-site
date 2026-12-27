@@ -151,7 +151,7 @@ module.exports.push(
   { name: 'Weedon Grossmith', href: '/authors/weedon-grossmith/', birthDate: '1854', deathDate: '1919', profileType: 'catalogue', description: 'Weedon Grossmith (1854–1919), painter and comic actor, wrote The Diary of a Nobody with his brother George and drew its illustrations.' },
   { name: 'Jack London', href: '/authors/jack-london/', birthDate: '1876', deathDate: '1916', profileType: 'catalogue', description: 'Jack London (1876–1916) joined the Klondike gold rush in 1897 and wrote The Call of the Wild and White Fang out of what he saw there.' },
   { name: 'Wilkie Collins', href: '/authors/wilkie-collins/', birthDate: '1824', deathDate: '1889', profileType: 'catalogue', description: 'Wilkie Collins (1824–1889), Dickens’s friend and collaborator, wrote The Woman in White (1860) and The Moonstone (1868).' },
-  { name: 'Stephen Crane', href: '/authors/stephen-crane/', birthDate: '1871', deathDate: '1900', profileType: 'catalogue', description: 'Stephen Crane (1871–1900) wrote The Red Badge of Courage before he had seen a battle, and survived the shipwreck behind “The Open Boat”.' },
+  { name: 'Stephen Crane', href: '/authors/stephen-crane/', birthDate: '1871', deathDate: '1900', profileType: 'catalogue', description: 'Stephen Crane (1871–1900) wrote The Red Badge of Courage before he had seen a battle, and survived the shipwreck behind ‘The Open Boat’.' },
   { name: 'E. Nesbit', href: '/authors/e-nesbit/', birthDate: '1858', deathDate: '1924', profileType: 'catalogue', description: 'E. Nesbit (1858–1924), one of the founders of the Fabian Society, wrote The Railway Children (1906) and ghost stories for adults.' },
   { name: 'Algernon Blackwood', href: '/authors/algernon-blackwood/', birthDate: '1869', deathDate: '1951', profileType: 'catalogue', description: 'Algernon Blackwood (1869–1951) drew The Willows from a canoe trip down the Danube and The Wendigo from hunting trips in the Canadian woods.' },
   { name: 'Jerome K. Jerome', href: '/authors/jerome-k-jerome/', birthDate: '1859', deathDate: '1927', profileType: 'catalogue', description: 'Jerome K. Jerome (1859–1927), a former railway clerk and actor, wrote Three Men in a Boat (1889) from his own trips on the Thames.' }
@@ -167,13 +167,13 @@ module.exports.push(
   { name: 'E. F. Benson', href: '/authors/e-f-benson/', birthDate: '1867', deathDate: '1940', profileType: 'catalogue', description: 'E. F. Benson (1867–1940), the archbishop’s son best known for Mapp and Lucia, wrote ghost stories throughout his long career.' },
   { name: 'Joseph Conrad', href: '/authors/joseph-conrad/', birthDate: '1857', deathDate: '1924', profileType: 'catalogue', description: 'Joseph Conrad (1857–1924), a Polish-born master mariner who wrote in his third language, took Heart of Darkness from his own voyage up the Congo.' },
   { name: 'Alexander Pope', href: '/authors/alexander-pope/', birthDate: '1688', deathDate: '1744', profileType: 'catalogue', description: 'Alexander Pope (1688–1744), barred as a Catholic from university and public life, made his name with An Essay on Criticism and The Rape of the Lock.' },
-  { name: 'Nikolai Gogol', href: '/authors/nikolai-gogol/', birthDate: '1809', deathDate: '1852', profileType: 'catalogue', description: 'Nikolai Gogol (1809–1852), the Ukrainian-born satirist of St Petersburg’s clerks, published “The Overcoat” in 1842.' },
+  { name: 'Nikolai Gogol', href: '/authors/nikolai-gogol/', birthDate: '1809', deathDate: '1852', profileType: 'catalogue', description: 'Nikolai Gogol (1809–1852), the Ukrainian-born satirist of St Petersburg’s clerks, published ‘The Overcoat’ in 1842.' },
   { name: 'William Blake', href: '/authors/william-blake/', birthDate: '1757', deathDate: '1827', profileType: 'catalogue', description: 'William Blake (1757–1827), engraver, poet and painter, printed and hand-coloured Songs of Innocence and of Experience himself.' }
 );
 
 
 // Explicit memberships avoid splitting a personal name or treating a translator,
-// an uncertain attribution or the words “and others” as another author.
+// an uncertain attribution or the words "and others" as another author.
 module.exports.bookContributors = {
   '/books/lyrical-ballads/': ['William Wordsworth', 'Samuel Taylor Coleridge'],
   '/books/the-diary-of-a-nobody/': ['George Grossmith', 'Weedon Grossmith'],

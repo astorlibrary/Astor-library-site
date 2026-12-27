@@ -271,7 +271,7 @@ export function themeMatch(book, random = Math.random) {
       const carried = new Set(quotation.themes.map(id => byId.get(id)?.name).filter(Boolean));
       return makeChoice({
         id: 'theme:' + book.slug + ':' + quotation.id,
-        stem: 'Which theme does this line carry?',
+        stem: 'Which theme does this line belong to?',
         quote: quotation.text,
         correct: theme.name,
         distractors: names.filter(name => !carried.has(name)),

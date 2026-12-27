@@ -191,7 +191,7 @@ function renderCommonplace() {
     class: 'button secondary', type: 'button', text: 'Copy all',
     onclick: async event => {
       const text = entries.map(entry =>
-        '“' + entry.text + '”\n— ' + (entry.reference || entry.book || '') + (entry.note ? '\n' + entry.note : '')
+        '‘' + entry.text + '’\n— ' + (entry.reference || entry.book || '') + (entry.note ? '\n' + entry.note : '')
       ).join('\n\n');
       try {
         await navigator.clipboard.writeText(text);
@@ -204,7 +204,7 @@ function renderCommonplace() {
   exportRow.append(el('button', {
     class: 'button secondary', type: 'button', text: 'Download as text',
     onclick: () => download('astor-commonplace-book.txt', entries.map(entry =>
-      '“' + entry.text + '”\n— ' + (entry.reference || entry.book || '') + (entry.note ? '\n' + entry.note : '')
+      '‘' + entry.text + '’\n— ' + (entry.reference || entry.book || '') + (entry.note ? '\n' + entry.note : '')
     ).join('\n\n'))
   }));
   mounts.commonplace.append(exportRow);
