@@ -171,7 +171,7 @@ module.exports = [
     deck: "Seven years into the Trojan War, the Trojan prince Troilus spends one night with Cressida, and the next morning she is handed over to the Greeks in exchange for a prisoner. In the Greek camp, Achilles sulks in his tent and Thersites insults everyone.",
     edition: [
       "This Astor Library edition contains the complete play with scene summaries, line numbering and explanatory notes. The notes identify the people and places from the legend of Troy that Shakespeare expected his audience to know, and help with a plot that moves quickly between the city and the Greek camp.",
-      "The introduction describes the two stories that Shakespeare combined: the war at Troy, and the medieval love story of Troilus and Cressida, which is not in Homer. It also explains the odd history of the 1609 quarto and the play’s place in the First Folio, and discusses why people have never agreed about whether to call it a comedy, a history, a tragedy or a satire.",
+      "The introduction describes the two stories that Shakespeare combined: the war at Troy, and the medieval love story of Troilus and Cressida, which is not in Homer. It also explains the odd history of the 1609 quarto and the play’s place in the First Folio. It discusses why people have never agreed about whether to call it a comedy, a history, a tragedy or a satire.",
       "The close readings look at Cressida’s position when she is sent to the Greeks, at Ulysses’s speech on degree, and at Hector’s decision to keep Helen. They also follow the play’s language of price and value, which is used of Helen, of Cressida and of honour."
     ],
     facts: [

@@ -33,7 +33,7 @@ The work is on the branch `claude/wonderful-maxwell-umishm`. Nothing has been de
 | Study edition pages | 36 | 36 |
 | **Total** | **1,156** | **1,093** |
 
-1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,195,472 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
+1,082 of these changed by more than ten words. The site had 1,323,179 words before and has 1,193,677 now. The cut is mostly in the close readings and the notes on quotations, where interpretation was taken out.
 
 The guide pages are generated from 109 records, which hold 7,805 separate pieces of writing:
 
@@ -62,7 +62,7 @@ Counting each of these once, with the 175 daily questions and every page that is
 
 ## What was found
 
-576 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
+583 problems are recorded in `BY-TITLE.md`. About twenty-five concern style, layout or quotation marks. The rest are errors of fact, words given to the wrong speaker, events put in the wrong place, miscounts, and claims with nothing to support them. Some of the more serious ones:
 
 - *The Moonstone*: three passages said that the diamond was stolen from Somnauth in the eleventh century. In the novel the moon-god escapes that attack, and the diamond is seized some seven hundred years later.
 - *Much Ado About Nothing*: a line of Claudio’s was printed as an example of Beatrice’s anger.
@@ -84,6 +84,8 @@ The technique named beside a quotation is also the right answer in the technique
 Every guide also prints its own definition of the literary terms it uses. All 746 were read, and 494 were rewritten in plain words because they were abstract, tried to be clever or did not agree with the site’s glossary.
 
 The notes on single chapters and scenes were often lists of images without a verb, which meant nothing to a reader who did not know the book. 485 were rewritten as sentences that say who does what, and several mistakes were corrected on the way. In *A Connecticut Yankee*, for example, two chapters had been given events that belong to the opening section.
+
+The notes on characters, themes and techniques were read again after the close readings had been rewritten, because many still explained what a character ‘represents’ or closed with a clever phrase. Entries in 54 guides and 60 paragraphs on 23 author pages were replaced with short statements of fact.
 
 In the character map each link between two characters is printed beside a name, and many of the old labels did not make sense there: ‘knights him, and comes to lean on him Philip Faulconbridge’. 363 were reworded, and each link now shows both names.
 
@@ -110,17 +112,17 @@ In the character map each link between two characters is printed beside a name, 
 ## For the publisher to decide
 
 1. *The Comedy of Errors*: the close reading prints ‘falling there’, as in the Folio; the Project Gutenberg text has ‘failing there’. Which does the Astor edition print?
-2. AQA set texts: the notes say that the lists were checked in July 2026. They should be confirmed for the 2027 examinations. The site has no guide to *An Inspector Calls*, and *Animal Farm* has a book page but no guide.
+2. AQA set texts: settled for now. The site’s list was compared with AQA’s specification on 27 December 2026. The six plays and seven novels are the same, and none has a last examination date. The site has no guide to *An Inspector Calls*, and *Animal Farm* has a book page but no guide.
 3. *Anne of Green Gables*: the guide quotes a text with British spelling, while the edition keeps the American spelling of 1908.
 4. Readings that differ between editions, to be compared with the Astor text: ‘orgiastic’ or ‘orgastic’ (*The Great Gatsby*), ‘handbag’ or ‘hand-bag’ (*The Importance of Being Earnest*), ‘The Customhouse’ or ‘The Custom-House’ (*The Scarlet Letter*), and ‘a woman’s patience’ or ‘a Woman’s patience’ (*The Woman in White*).
 5. The Fourth of July collection page does not list *Common Sense and The American Crisis*, although the homepage feature for the season advertises it.
 6. `Great Expectations Intro.jpg` is only 100 by 154 pixels. A better original is needed.
-7. Eighteen production photographs on seven Shakespeare pages are loaded from the servers of the Royal Shakespeare Company and the Almeida Theatre. Has permission been given for them?
+7. Eighteen production photographs on seven Shakespeare pages are loaded from the servers of the Royal Shakespeare Company and the Almeida Theatre. Settled: on 27 December 2026 the publisher confirmed that permission has been given.
 
 ## Not covered
 
 - Text that is in the repository but on no published page: the long essays in `study/*/index.html` and the copy in `scripts/subject-data.js`. It was not edited, and it should be audited before it is ever published.
-- 114 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
+- 90 particular uncertainties are listed by title in `BY-TITLE.md`. Most concern stage and film history, the story of a book's publication, or critics who are paraphrased and could not be consulted.
 - The seven stories that M. R. James published after his 1925 volume could not be checked against a text.
 - Picture credits were read for sense, and were not checked with each library that holds a picture.
 

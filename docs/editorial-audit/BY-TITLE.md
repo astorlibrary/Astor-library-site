@@ -42,15 +42,18 @@ Status: reviewed and corrected.
 - 'Two wills and an annuity' as motives for murder is true of only one case.
 - The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen.
 - ‘By the time they reach it it is on fire’ needed a comma.
+- The book page repeated the story that Paget’s brother Walter was the model for Holmes; it now adds that another brother, Henry, denied it.
 
 **Checked against:**
 
 - Text of the stories (Standard Ebooks)
 - https://alistaird221b.blogspot.com/2012/12/the-copper-beeches-autobiographical-or.html
+- https://en.wikipedia.org/wiki/Sidney_Paget
+- https://www.victorianweb.org/art/illustration/pagets/index.html
 
 **Still uncertain:**
 
-- Paget’s brother as the model for Holmes and the twenty thousand cancelled subscriptions are traditional statements not traced to a source, and the site says ‘is said to’ of both.
+- The twenty thousand cancelled subscriptions are often reported and were not traced to a source; the site says ‘are said to have’.
 
 ### The Adventures of Tom Sawyer
 
@@ -106,10 +109,7 @@ Status: reviewed and corrected.
 
 - Text of the book (Standard Ebooks)
 - https://schnark.github.io/lewis-carroll/html/aaiw/preface.html
-
-**Still uncertain:**
-
-- The history of mock turtle soup is from general knowledge.
+- https://en.wikipedia.org/wiki/Mock_turtle_soup
 
 ### All’s Well That Ends Well
 
@@ -143,16 +143,17 @@ Status: reviewed and corrected.
 **Found:**
 
 - Three book titles were in roman type.
+- The book page said that Louisiana made Christmas a legal holiday in 1837; the law made it a day of public rest on which debts did not fall due.
 
 **Checked against:**
 
 - https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas
 - https://en.wikipedia.org/wiki/The_Birds%27_Christmas_Carol
+- https://home.heinonline.org/blog/2023/12/the-12-bizarre-laws-of-christmas
 
 **Still uncertain:**
 
-- Louisiana’s law of 1837 is given in many accounts; the statute was not seen.
-- The date at which Louisiana made Christmas a holiday is given as 1837; some lists say 1838.
+- Louisiana’s law of 1837 is described from an account by HeinOnline, which cites the session laws; the statute itself was not seen.
 
 ### American Ghost Stories
 
@@ -336,6 +337,7 @@ Status: reviewed and corrected.
 - The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered.
 - The timeline said that Dostoevsky died a few months after the book edition; it was about two months.
 - A note on Book IX said that Dmitri had a borrowed pistol; the pistols are his own, and he had pawned them.
+- The book page said that Dostoevsky called Book V the most important part of the novel; his word was the culminating point, and he later said the same of Book VI.
 
 **Checked against:**
 
@@ -343,10 +345,11 @@ Status: reviewed and corrected.
 - https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)
 - https://en.wikipedia.org/wiki/The_Brothers_Karamazov
 - https://orthochristian.com/134783.html
+- https://rvb.ru/dostoevski/tocvol15.htm (letters to Lyubimov, 10 May and 7 August 1879 and 8 November 1880)
 
 **Still uncertain:**
 
-- Bakhtin and the letters to Lyubimov are from general knowledge.
+- Bakhtin’s argument is paraphrased from general knowledge.
 
 ### The Call of the Wild
 
@@ -692,11 +695,14 @@ Status: reviewed and corrected.
 
 **What was done:** Book page and close reading rewritten.
 
-**Checked against:** https://www.gutenberg.org/ebooks/66871
+**Checked against:**
+
+- https://www.gutenberg.org/ebooks/66871
+- https://teara.govt.nz/en/zoomify/31056/katherine-mansfields-will
 
 **Still uncertain:**
 
-- The wording of Mansfield’s will and the date of composition of “The Fly” (February 1922) are from general knowledge.
+- The date of composition of ‘The Fly’ (February 1922) is from general knowledge.
 
 ### Dracula
 
@@ -794,11 +800,10 @@ Status: reviewed.
 
 - The account of the Countess left out how she stops the king (the two knives).
 
-**Checked against:** Project Gutenberg text of the play (ebook 1770)
+**Checked against:**
 
-**Still uncertain:**
-
-- Capell's edition of 1760 is cited from general reference knowledge.
+- Project Gutenberg text of the play (ebook 1770)
+- https://en.wikipedia.org/wiki/Edward_III_(play)
 
 ### Ethan Frome
 
@@ -1024,11 +1029,10 @@ Status: reviewed.
 
 - The note on ‘Amurath’ gave the wrong background (Murad III succeeded in 1574 and had his brothers killed).
 
-**Checked against:** MIT/Globe text of the play
+**Checked against:**
 
-**Still uncertain:**
-
-- The count of eight passages found in the Folio and not in the quarto is general knowledge.
+- MIT/Globe text of the play
+- https://assets.cambridge.org/97805218/69263/excerpt/9780521869263_excerpt.pdf
 
 ### Henry IV, Parts 1 and 2
 
@@ -1418,11 +1422,15 @@ Status: reviewed.
 - Placed the murders in the soliloquies
 - A quotation cut short inside its own speech marks was printed with single marks inside single marks; the shared function is corrected, which also put right one in The Great Gatsby.
 
-**Checked against:** https://shakespeare.mit.edu/macbeth/full.html
+**Checked against:**
+
+- https://shakespeare.mit.edu/macbeth/full.html
+- https://www.shakespeare-navigators.ewu.edu/macbeth/Holinshed/Holin265.html
+- https://en.wikipedia.org/wiki/Macbeth_(1971_film)
 
 **Still uncertain:**
 
-- Holinshed's Duncan as younger and weaker, the Genesis 9:6 proverb and Polanski's ending are stated from general reference knowledge and have not been checked against the originals in this audit
+- The comparison of ‘blood will have blood’ with Genesis 9:6 is from general knowledge.
 
 ### The Man Who Was Thursday
 
@@ -1442,10 +1450,7 @@ Status: reviewed and corrected.
 
 - https://www.gutenberg.org/ebooks/1695
 - https://www3.dbu.edu/mitchell/chesterton_thursday_2.htm
-
-**Still uncertain:**
-
-- The date of Chesterton’s introduction to Job (1907) is from general knowledge.
+- https://archive.spectator.co.uk/article/13th-july-1907/25/some-books-of-the-week
 
 ### Measure for Measure
 
@@ -1492,10 +1497,7 @@ Status: reviewed.
 - https://www.shakespearesglobe.com/learn/secondary-schools/playing-shakespeare-with-deutsche-bank/the-merchant-of-venice-playing-shakespeare/context-and-themes/shylock-a-history/
 - https://en.wikipedia.org/wiki/Charles_Macklin
 - https://www.gutenberg.org/ebooks/5085
-
-**Still uncertain:**
-
-- Irving’s production of 1879 is from general knowledge.
+- https://en.wikipedia.org/wiki/The_Merchant_of_Venice
 
 ### The Merry Wives of Windsor
 
@@ -1637,10 +1639,7 @@ Status: reviewed and corrected.
 - Standard Ebooks text
 - https://mendelson.org/VirginiaWoolf/MrsDalloway-Introduction.pdf
 - https://wellcomecollection.org/works/e9jzreay
-
-**Still uncertain:**
-
-- Woolf’s diary is paraphrased from general knowledge.
+- https://ndsu.edu/pubweb/~cinichol/252/WoolfDiaryEntryonDalloway.htm
 
 ### Much Ado About Nothing
 
@@ -1661,10 +1660,7 @@ Status: reviewed.
 - https://www.rsc.org.uk/much-ado-about-nothing/past-productions
 - https://archive.spectator.co.uk/article/17th-april-1976/27/theatre
 - https://theartsdesk.com/theatre/much-ado-about-nothing-rsc-stratford-messina-fc-scores-bardic-football-field
-
-**Still uncertain:**
-
-- Details of the 2012 film are from general knowledge.
+- https://en.wikipedia.org/wiki/Much_Ado_About_Nothing_(2012_film)
 
 ### Narrative of the Life of Frederick Douglass
 
@@ -1699,12 +1695,14 @@ Status: reviewed and corrected.
 
 - A note said that every sentence of the opening begins in the same way; the first three do.
 
-**Checked against:** Project Gutenberg eBook 36034 (Garnett)
+**Checked against:**
+
+- Project Gutenberg eBook 36034 (Garnett)
+- https://rvb.ru/dostoevski/01text/vol15/01text/428.htm (letter to Mikhail Dostoevsky, 26 March 1864)
 
 **Still uncertain:**
 
-- The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge.
-- Dostoevsky’s complaint that the censor cut the religious argument is from general knowledge.
+- The allusions to Diderot and Plato are from general knowledge.
 
 ### The Odyssey
 
@@ -1756,12 +1754,12 @@ Status: reviewed.
 - Said the handkerchief passes through five pairs of hands (six)
 - Said Emilia is the first person to contradict Othello in Cyprus
 - Called Iago's last speech a couplet
+- Said that Fishburne was the first Black actor to play Othello in a major English-language film; the claim that sources support is the first African American in a film from a major studio
 
-**Checked against:** https://shakespeare.mit.edu/othello/full.html
+**Checked against:**
 
-**Still uncertain:**
-
-- Fishburne as the first Black actor in a major English-language film of the play follows standard film reference works
+- https://shakespeare.mit.edu/othello/full.html
+- https://www.empireonline.com/people/laurence-fishburne/17/
 
 ### The Overcoat
 
@@ -1888,10 +1886,7 @@ Status: reviewed and corrected.
 
 - Text of the novel
 - https://en.wikipedia.org/wiki/Pride_and_Prejudice
-
-**Still uncertain:**
-
-- AQA listing is dated 'checked July 2026' on the page and has not been rechecked: FOR THE PUBLISHER.
+- https://www.aqa.org.uk/subjects/english/gcse/english-literature-8702/specification/subject-content/shakespeare-and-the-19th-century-novel
 
 ### The Prince
 
@@ -1910,10 +1905,11 @@ Status: reviewed and corrected.
 - https://www.gutenberg.org/ebooks/1232
 - https://iep.utm.edu/machiave/
 - https://iris.unitn.it/retrieve/5770428c-bae9-4d36-a89f-c947296df041/Tegli_inglese_Mordeglia.pdf
+- https://en.wikipedia.org/wiki/The_Prince
 
 **Still uncertain:**
 
-- Gentillet’s book of 1576 and Isaiah Berlin’s essay of 1972 are from general knowledge.
+- Isaiah Berlin’s argument of 1972 is paraphrased from general knowledge.
 
 ### The Puritan
 
@@ -2017,16 +2013,14 @@ Status: reviewed and corrected.
 - The close reading said that Jim Conklin dies by the roadside; he dies in a field.
 - The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece.
 - Hasbrouck was called the regiment’s officer. He is the lieutenant of Henry’s company.
+- The book page said only that a good deal of the 1951 film was cut; it now gives the length, 69 minutes.
 
 **Checked against:**
 
 - Standard Ebooks text
 - https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage
 - https://www.poetryfoundation.org/poets/stephen-crane
-
-**Still uncertain:**
-
-- The history of the 1951 film is from general knowledge.
+- https://catalog.afi.com/Catalog/moviedetails/50262
 
 ### Richard II
 
@@ -2047,10 +2041,7 @@ Status: reviewed.
 - Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened
 - https://www.shakespeare.org.uk/explore-shakespeare/blogs/two-understated-productions-richard-ii/
 - https://www.londontheatre.co.uk/reviews/richard-ii
-
-**Still uncertain:**
-
-- Details of An Age of Kings are from general knowledge.
+- https://en.wikipedia.org/wiki/An_Age_of_Kings
 
 ### Richard III
 
@@ -2073,10 +2064,7 @@ Status: reviewed.
 - https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii
 - https://www.gutenberg.org/ebooks/41609
 - https://www.thestage.co.uk/my-favourite-play/my-favourite-play-rupert-goold-richard-iii-shakespeare-barbican
-
-**Still uncertain:**
-
-- The 1990 National Theatre production is described from general knowledge.
+- https://en.wikipedia.org/wiki/Richard_III_(1995_film)
 
 ### The Rime of the Ancient Mariner
 
@@ -2417,16 +2405,17 @@ Status: reviewed and corrected.
 **Found:**
 
 - “Lotte” and “Charlotte” were used for the same character.
+- The book page gave Napoleon’s objection as certain in its details; Goethe’s own account says only that he called one passage unnatural.
 
 **Checked against:**
 
 - https://www.gutenberg.org/ebooks/2527
 - https://www.napoleon.org/en/history-of-the-two-empires/articles/erfurt-1808-the-emperor-honours-german-literature/
+- https://www.napoleon.org/histoire-des-2-empires/articles/recit-de-la-rencontre-de-napoleon-ier-et-de-goethe-a-erfurt-1808
 
 **Still uncertain:**
 
-- What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’.
-- Napoleon’s objection to one passage is reported by Goethe; which passage it was is not known for certain.
+- Goethe did not record which passage Napoleon objected to. That it was the scene at the count’s house is the usual view.
 
 ### Strange Case of Dr Jekyll and Mr Hyde
 
@@ -2440,13 +2429,16 @@ Status: reviewed.
 - Placed 'slowly losing hold' after the Regent's Park change
 - Said 'apelike' is the closest the book comes to describing Hyde (also 'troglodytic')
 - Said the Carew murder is the only event narrated as it happens
+- The London theme said that Utterson does not know whose door Hyde uses; he does know, and it is Enfield who does not at first.
 
-**Checked against:** https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde
+**Checked against:**
+
+- https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde
+- https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(1887_play)
 
 **Still uncertain:**
 
 - The family's account of a burned first draft rests on later testimony by Lloyd Osbourne and Fanny Stevenson
-- The link between the stage version and the Whitechapel murders is reported from general reference knowledge
 
 ### The Taming of the Shrew
 
@@ -2469,10 +2461,7 @@ Status: reviewed.
 - https://proscenium.org.uk/productions/assets/0267-taming-of-the-shrew/programme.pdf
 - https://muse.jhu.edu/article/31270/
 - https://asu.pressbooks.pub/the-kinky-renaissance/chapter/the-taming-of-the-shrew-and-sex-in-the-midst-of-the-street/
-
-**Still uncertain:**
-
-- That Pope added lines from A Shrew is from general knowledge.
+- https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew
 
 ### The Tempest
 
@@ -2557,10 +2546,7 @@ Status: reviewed.
 - https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av66359
 - https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2
 - https://www.rsc.org.uk/timon-of-athens/past-productions/timon-of-athens-timeline
-
-**Still uncertain:**
-
-- Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963.
+- https://internetshakespeare.uvic.ca/Theater/production/stage/3184/index.html
 
 ### Titus Andronicus
 
@@ -2632,10 +2618,8 @@ Status: reviewed and corrected.
 - Project Gutenberg eBook 102
 - https://www.gutenberg.org/ebooks/3185
 - https://archive.spectator.co.uk/article/20th-may-1955/26/books
-
-**Still uncertain:**
-
-- The history of fingerprinting (Herschel, Faulds, Galton) is from general knowledge.
+- https://www.nature.com/articles/022605a0
+- https://en.wikipedia.org/wiki/Francis_Galton
 
 ### Troilus and Cressida
 
@@ -2655,10 +2639,7 @@ Status: reviewed.
 - https://www.taylorfrancis.com/chapters/edit/10.4324/9780203965870-15/troilus-cressida-perils-presentism-kier-na-rya
 - https://journeys.dartmouth.edu/exploratoryshakespeare/?p=1010
 - https://archive.spectator.co.uk/article/20th-august-1954/25/william-poel
-
-**Still uncertain:**
-
-- The venue of Poel’s production (King’s Hall, Covent Garden) was not confirmed by the sources found.
+- https://assets.cambridge.org/97805217/96842/excerpt/9780521796842_excerpt.pdf
 
 ### The Turn of the Screw
 
@@ -2673,11 +2654,10 @@ Status: reviewed and corrected.
 - Mrs Grose was said to recognise the description of Quint ‘after being told what to expect’; the governess describes him and Mrs Grose supplies the name.
 - A note put Miles’s arrival on the day after the letter from the school, and another had Miss Jessel behind Flora instead of on the opposite bank.
 
-**Checked against:** https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page
+**Checked against:**
 
-**Still uncertain:**
-
-- The revisions for the New York Edition and James’s Preface are described from general knowledge.
+- https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page
+- https://en.wikipedia.org/wiki/The_Turn_of_the_Screw
 
 ### Twelfth Night
 
@@ -2815,11 +2795,10 @@ Status: reviewed and corrected.
 
 - The title of Dickens’s essay ‘A Christmas Tree’ had no quotation marks.
 
-**Checked against:** https://en.wikipedia.org/wiki/Christmas_card
+**Checked against:**
 
-**Still uncertain:**
-
-- The figures for the first card, a thousand copies at a shilling, are the V&A’s as reported.
+- https://en.wikipedia.org/wiki/Christmas_card
+- https://www.vam.ac.uk/articles/the-first-christmas-card
 
 ### Victorian Ghost Stories
 
@@ -3199,11 +3178,10 @@ Status: reviewed, minor or no change.
 
 **What was done:** Life and description read in full. Quotation marks made consistent where needed; no rewriting required.
 
-**Checked against:** https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm
+**Checked against:**
 
-**Still uncertain:**
-
-- His work as a reporter at Bow Street is from general knowledge.
+- https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm
+- https://en.wikipedia.org/wiki/George_Grossmith
 
 ### Author page: George Orwell
 
@@ -3800,9 +3778,11 @@ Status: reviewed and corrected.
 
 - The page said “The plays and novels on AQA’s GCSE English Literature list”, but the site has guides to only some of them (there is none to An Inspector Calls or Animal Farm)
 
+**Checked against:** https://www.aqa.org.uk/subjects/english/gcse/english-literature-8702/specification/subject-content/shakespeare-and-the-19th-century-novel
+
 **Still uncertain:**
 
-- The set-text lists were noted as checked in July 2026 for the 2026 series and should be confirmed with AQA for 2027.
+- The list on the site was compared with AQA’s specification on 27 December 2026: the six plays and seven novels are the same, and none has a last examination date. AQA can still change it.
 
 ### Across the site: italic titles
 
@@ -3859,15 +3839,13 @@ Status: reviewed, minor or no change.
 
 ### Across the site: pictures from other sites
 
-Status: reviewed, not edited: for the publisher to decide.
+Status: reviewed, not edited: settled by the publisher.
+
+**What was done:** The photographs were kept. On 27 December 2026 the publisher confirmed that permission has been given. The permissions themselves were not seen for this audit.
 
 **Found:**
 
-- Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows that permission was given. They were not removed.
-
-**Still uncertain:**
-
-- Whether the Royal Shakespeare Company, the Shakespeare Birthplace Trust or the Almeida Theatre has given permission for the photographs. If a theatre moves a file, its picture will also disappear from the page.
+- Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows whether permission was given. If a theatre moves a file, its picture will also disappear from the page.
 
 ### Across the site: plain words rewrite
 

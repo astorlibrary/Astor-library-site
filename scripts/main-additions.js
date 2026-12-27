@@ -98,7 +98,7 @@ module.exports = [
     year: 'c. 1592–93',
     genre: 'Tragedy',
     editionKind: 'Complete play with summaries, notes, textual history and material for further study.',
-    deck: 'Faustus, a scholar at Wittenberg, has read logic, medicine, law and divinity and is bored with all of them. He signs his soul over to Lucifer in his own blood in return for twenty-four years with Mephistopheles as his servant, and spends them mostly on tricks: pranks on the Pope, grapes out of season for a duchess, a sight of Helen of Troy.',
+    deck: 'Faustus, a scholar at Wittenberg, has read logic, medicine, law and divinity and is bored with all of them. He signs his soul over to Lucifer in his own blood in return for twenty-four years with Mephistopheles as his servant. He spends them mostly on tricks: pranks on the Pope, grapes out of season for a duchess, a sight of Helen of Troy.',
     facts: [
       { label: 'c. 1592–93', text: 'The date is uncertain. Many scholars favour these years, and others put the play as early as 1588–89. The first performances on record were at the Rose in 1594.' },
       { label: '1604 / 1616', text: 'The shorter A-text and substantially longer B-text preserve different early versions of the play.' },

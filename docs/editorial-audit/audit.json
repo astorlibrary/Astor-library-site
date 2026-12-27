@@ -78,12 +78,11 @@
    "books/a-victorian-christmas"
   ],
   "sources": [
-   "https://en.wikipedia.org/wiki/Christmas_card"
+   "https://en.wikipedia.org/wiki/Christmas_card",
+   "https://www.vam.ac.uk/articles/the-first-christmas-card"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The figures for the first card, a thousand copies at a shilling, are the V&A’s as reported."
-  ]
+  "uncertain": []
  },
  "a-yorkshire-tragedy": {
   "changes": "All copy rewritten in the source data.",
@@ -138,7 +137,8 @@
    "Jabez Wilson was called ruined; he is not.",
    "'Two wills and an annuity' as motives for murder is true of only one case.",
    "The charge against McCarthy was said to rest on an overheard cry; it rests on a quarrel that was seen.",
-   "‘By the time they reach it it is on fire’ needed a comma."
+   "‘By the time they reach it it is on fire’ needed a comma.",
+   "The book page repeated the story that Paget’s brother Walter was the model for Holmes; it now adds that another brother, Henry, denied it."
   ],
   "pages": [
    "data/books/adventures-of-sherlock-holmes.json",
@@ -147,11 +147,13 @@
   ],
   "sources": [
    "Text of the stories (Standard Ebooks)",
-   "https://alistaird221b.blogspot.com/2012/12/the-copper-beeches-autobiographical-or.html"
+   "https://alistaird221b.blogspot.com/2012/12/the-copper-beeches-autobiographical-or.html",
+   "https://en.wikipedia.org/wiki/Sidney_Paget",
+   "https://www.victorianweb.org/art/illustration/pagets/index.html"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Paget’s brother as the model for Holmes and the twenty thousand cancelled subscriptions are traditional statements not traced to a source, and the site says ‘is said to’ of both."
+   "The twenty thousand cancelled subscriptions are often reported and were not traced to a source; the site says ‘are said to have’."
   ]
  },
  "alices-adventures-in-wonderland": {
@@ -172,29 +174,29 @@
   ],
   "sources": [
    "Text of the book (Standard Ebooks)",
-   "https://schnark.github.io/lewis-carroll/html/aaiw/preface.html"
+   "https://schnark.github.io/lewis-carroll/html/aaiw/preface.html",
+   "https://en.wikipedia.org/wiki/Mock_turtle_soup"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The history of mock turtle soup is from general knowledge."
-  ]
+  "uncertain": []
  },
  "american-christmas-stories": {
   "changes": "Stiff or repeated sentences rewritten.",
   "issues": [
-   "Three book titles were in roman type."
+   "Three book titles were in roman type.",
+   "The book page said that Louisiana made Christmas a legal holiday in 1837; the law made it a day of public rest on which debts did not fall due."
   ],
   "pages": [
    "books/american-christmas-stories"
   ],
   "sources": [
    "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas",
-   "https://en.wikipedia.org/wiki/The_Birds%27_Christmas_Carol"
+   "https://en.wikipedia.org/wiki/The_Birds%27_Christmas_Carol",
+   "https://home.heinonline.org/blog/2023/12/the-12-bizarre-laws-of-christmas"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Louisiana’s law of 1837 is given in many accounts; the statute was not seen.",
-   "The date at which Louisiana made Christmas a holiday is given as 1837; some lists say 1838."
+   "Louisiana’s law of 1837 is described from an account by HeinOnline, which cites the session laws; the statute itself was not seen."
   ]
  },
  "american-ghost-stories": {
@@ -442,12 +444,11 @@
    "scripts/author-profiles.js"
   ],
   "sources": [
-   "https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm"
+   "https://gsarchive.net/whowaswho/G/GrossmithGeorge.htm",
+   "https://en.wikipedia.org/wiki/George_Grossmith"
   ],
   "status": "reviewed, minor or no change",
-  "uncertain": [
-   "His work as a reporter at Bow Street is from general knowledge."
-  ]
+  "uncertain": []
  },
  "author-george-orwell": {
   "changes": "Life read and lightly trimmed. The sections on reading the books, which were written as instructions to students (“track”, “ask”, “keep a record”), rewritten as statements about the texts. Double quotation marks changed to single.",
@@ -1339,12 +1340,11 @@
    "scripts/edition-section-overrides.json"
   ],
   "sources": [
-   "Project Gutenberg text of the play (ebook 1770)"
+   "Project Gutenberg text of the play (ebook 1770)",
+   "https://en.wikipedia.org/wiki/Edward_III_(play)"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Capell's edition of 1760 is cited from general reference knowledge."
-  ]
+  "uncertain": []
  },
  "ethan-frome": {
   "changes": "Record and close reading rewritten. Book page read and left as it was.",
@@ -1734,12 +1734,11 @@
   "sources": [
    "Standard Ebooks text",
    "https://mendelson.org/VirginiaWoolf/MrsDalloway-Introduction.pdf",
-   "https://wellcomecollection.org/works/e9jzreay"
+   "https://wellcomecollection.org/works/e9jzreay",
+   "https://ndsu.edu/pubweb/~cinichol/252/WoolfDiaryEntryonDalloway.htm"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "Woolf’s diary is paraphrased from general knowledge."
-  ]
+  "uncertain": []
  },
  "narrative-of-the-life-of-frederick-douglass": {
   "changes": "Record, book page and close reading rewritten.",
@@ -1776,12 +1775,12 @@
    "books/notes-from-underground"
   ],
   "sources": [
-   "Project Gutenberg eBook 36034 (Garnett)"
+   "Project Gutenberg eBook 36034 (Garnett)",
+   "https://rvb.ru/dostoevski/01text/vol15/01text/428.htm (letter to Mikhail Dostoevsky, 26 March 1864)"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The wording of Dostoevsky’s letter about the censor, and the allusions to Diderot and Plato, are from general knowledge.",
-   "Dostoevsky’s complaint that the censor cut the religious argument is from general knowledge."
+   "The allusions to Diderot and Plato are from general knowledge."
   ]
  },
  "oroonoko": {
@@ -1889,12 +1888,11 @@
   ],
   "sources": [
    "Text of the novel",
-   "https://en.wikipedia.org/wiki/Pride_and_Prejudice"
+   "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+   "https://www.aqa.org.uk/subjects/english/gcse/english-literature-8702/specification/subject-content/shakespeare-and-the-19th-century-novel"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "AQA listing is dated 'checked July 2026' on the page and has not been rechecked: FOR THE PUBLISHER."
-  ]
+  "uncertain": []
  },
  "puddnhead-wilson": {
   "changes": "Record rewritten where aphoristic or abstract. Book page read and left as it was.",
@@ -1913,12 +1911,12 @@
   "sources": [
    "Project Gutenberg eBook 102",
    "https://www.gutenberg.org/ebooks/3185",
-   "https://archive.spectator.co.uk/article/20th-may-1955/26/books"
+   "https://archive.spectator.co.uk/article/20th-may-1955/26/books",
+   "https://www.nature.com/articles/022605a0",
+   "https://en.wikipedia.org/wiki/Francis_Galton"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The history of fingerprinting (Herschel, Faulds, Galton) is from general knowledge."
-  ]
+  "uncertain": []
  },
  "pygmalion": {
   "changes": "Three overlapping descriptions merged.",
@@ -1938,7 +1936,8 @@
    "The context of the flag quotation said that Henry was taking the colours from a dying sergeant; the sentence comes just before the sergeant is hit, and he is dead when they seize it.",
    "The close reading said that Jim Conklin dies by the roadside; he dies in a field.",
    "The timeline put Crane’s remark to Conrad after his reports from Cuba in 1898. He made it in 1897, after the war in Greece.",
-   "Hasbrouck was called the regiment’s officer. He is the lieutenant of Henry’s company."
+   "Hasbrouck was called the regiment’s officer. He is the lieutenant of Henry’s company.",
+   "The book page said only that a good deal of the 1951 film was cut; it now gives the length, 69 minutes."
   ],
   "pages": [
    "data/books/red-badge-of-courage.json",
@@ -1948,12 +1947,11 @@
   "sources": [
    "Standard Ebooks text",
    "https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage",
-   "https://www.poetryfoundation.org/poets/stephen-crane"
+   "https://www.poetryfoundation.org/poets/stephen-crane",
+   "https://catalog.afi.com/Catalog/moviedetails/50262"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The history of the 1951 film is from general knowledge."
-  ]
+  "uncertain": []
  },
  "robinson-crusoe": {
   "changes": "Record, page copy in the generator data and close reading rewritten.",
@@ -2386,10 +2384,12 @@
   "pages": [
    "guides"
   ],
-  "sources": [],
+  "sources": [
+   "https://www.aqa.org.uk/subjects/english/gcse/english-literature-8702/specification/subject-content/shakespeare-and-the-19th-century-novel"
+  ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The set-text lists were noted as checked in July 2026 for the 2026 series and should be confirmed with AQA for 2027."
+   "The list on the site was compared with AQA’s specification on 27 December 2026: the six plays and seven novels are the same, and none has a last examination date. AQA can still change it."
   ]
  },
  "site:italic-titles": {
@@ -2463,9 +2463,11 @@
   ]
  },
  "site:pictures-from-other-sites": {
-  "changes": [],
+  "changes": [
+   "The photographs were kept. On 27 December 2026 the publisher confirmed that permission has been given. The permissions themselves were not seen for this audit."
+  ],
   "issues": [
-   "Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows that permission was given. They were not removed."
+   "Eighteen production photographs on these seven pages are loaded straight from the servers of the Royal Shakespeare Company (17) and the Almeida Theatre (1). They are credited. Nothing in the repository shows whether permission was given. If a theatre moves a file, its picture will also disappear from the page."
   ],
   "pages": [
    "books/a-midsummer-nights-dream",
@@ -2477,10 +2479,8 @@
    "books/romeo-and-juliet"
   ],
   "sources": [],
-  "status": "reviewed, not edited: for the publisher to decide",
-  "uncertain": [
-   "Whether the Royal Shakespeare Company, the Shakespeare Birthplace Trust or the Almeida Theatre has given permission for the photographs. If a theatre moves a file, its picture will also disappear from the page."
-  ]
+  "status": "reviewed, not edited: settled by the publisher",
+  "uncertain": []
  },
  "site:plain-words-rewrite": {
   "changes": [
@@ -2844,7 +2844,8 @@
   "issues": [
    "The note on 'one reptile will devour the other' left out that Ivan at once says he would not let his father be murdered.",
    "The timeline said that Dostoevsky died a few months after the book edition; it was about two months.",
-   "A note on Book IX said that Dmitri had a borrowed pistol; the pistols are his own, and he had pawned them."
+   "A note on Book IX said that Dmitri had a borrowed pistol; the pistols are his own, and he had pawned them.",
+   "The book page said that Dostoevsky called Book V the most important part of the novel; his word was the culminating point, and he later said the same of Book VI."
   ],
   "pages": [
    "data/books/the-brothers-karamazov.json",
@@ -2854,11 +2855,12 @@
    "https://www.gutenberg.org/ebooks/28054",
    "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(novel)",
    "https://en.wikipedia.org/wiki/The_Brothers_Karamazov",
-   "https://orthochristian.com/134783.html"
+   "https://orthochristian.com/134783.html",
+   "https://rvb.ru/dostoevski/tocvol15.htm (letters to Lyubimov, 10 May and 7 August 1879 and 8 November 1880)"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Bakhtin and the letters to Lyubimov are from general knowledge."
+   "Bakhtin’s argument is paraphrased from general knowledge."
   ]
  },
  "the-chimes": {
@@ -2934,11 +2936,12 @@
    "passage-room/the-fly-he-could-not-remember"
   ],
   "sources": [
-   "https://www.gutenberg.org/ebooks/66871"
+   "https://www.gutenberg.org/ebooks/66871",
+   "https://teara.govt.nz/en/zoomify/31056/katherine-mansfields-will"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "The wording of Mansfield’s will and the date of composition of “The Fly” (February 1922) are from general knowledge."
+   "The date of composition of ‘The Fly’ (February 1922) is from general knowledge."
   ]
  },
  "the-duchess-of-malfi": {
@@ -3114,12 +3117,11 @@
   ],
   "sources": [
    "https://www.gutenberg.org/ebooks/1695",
-   "https://www3.dbu.edu/mitchell/chesterton_thursday_2.htm"
+   "https://www3.dbu.edu/mitchell/chesterton_thursday_2.htm",
+   "https://archive.spectator.co.uk/article/13th-july-1907/25/some-books-of-the-week"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The date of Chesterton’s introduction to Job (1907) is from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-metamorphosis": {
   "changes": "Book page and close reading rewritten.",
@@ -3227,11 +3229,12 @@
   "sources": [
    "https://www.gutenberg.org/ebooks/1232",
    "https://iep.utm.edu/machiave/",
-   "https://iris.unitn.it/retrieve/5770428c-bae9-4d36-a89f-c947296df041/Tegli_inglese_Mordeglia.pdf"
+   "https://iris.unitn.it/retrieve/5770428c-bae9-4d36-a89f-c947296df041/Tegli_inglese_Mordeglia.pdf",
+   "https://en.wikipedia.org/wiki/The_Prince"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "Gentillet’s book of 1576 and Isaiah Berlin’s essay of 1972 are from general knowledge."
+   "Isaiah Berlin’s argument of 1972 is paraphrased from general knowledge."
   ]
  },
  "the-puritan": {
@@ -3374,7 +3377,8 @@
  "the-sorrows-of-young-werther": {
   "changes": "Book page and close reading rewritten. The heroine is called Charlotte throughout, as in Boylan’s translation; the page had also used Lotte. Clipped paragraphs in the close reading joined up.",
   "issues": [
-   "“Lotte” and “Charlotte” were used for the same character."
+   "“Lotte” and “Charlotte” were used for the same character.",
+   "The book page gave Napoleon’s objection as certain in its details; Goethe’s own account says only that he called one passage unnatural."
   ],
   "pages": [
    "books/the-sorrows-of-young-werther",
@@ -3382,12 +3386,12 @@
   ],
   "sources": [
    "https://www.gutenberg.org/ebooks/2527",
-   "https://www.napoleon.org/en/history-of-the-two-empires/articles/erfurt-1808-the-emperor-honours-german-literature/"
+   "https://www.napoleon.org/en/history-of-the-two-empires/articles/erfurt-1808-the-emperor-honours-german-literature/",
+   "https://www.napoleon.org/histoire-des-2-empires/articles/recit-de-la-rencontre-de-napoleon-ier-et-de-goethe-a-erfurt-1808"
   ],
   "status": "reviewed and corrected",
   "uncertain": [
-   "What Napoleon objected to in the novel is from general knowledge; the page says ‘is said to’.",
-   "Napoleon’s objection to one passage is reported by Goethe; which passage it was is not known for certain."
+   "Goethe did not record which passage Napoleon objected to. That it was the scene at the count’s house is the usual view."
   ]
  },
  "the-tower": {
@@ -3417,12 +3421,11 @@
    "study/the-turn-of-the-screw"
   ],
   "sources": [
-   "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page"
+   "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/text/single-page",
+   "https://en.wikipedia.org/wiki/The_Turn_of_the_Screw"
   ],
   "status": "reviewed and corrected",
-  "uncertain": [
-   "The revisions for the New York Edition and James’s Preface are described from general knowledge."
-  ]
+  "uncertain": []
  },
  "the-two-noble-kinsmen": {
   "changes": "All copy rewritten in the source data. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the book-page essays.",
@@ -3894,12 +3897,11 @@
    "passage-room/henry-iv-part-2-uneasy-lies-the-head/"
   ],
   "sources": [
-   "MIT/Globe text of the play"
+   "MIT/Globe text of the play",
+   "https://assets.cambridge.org/97805218/69263/excerpt/9780521869263_excerpt.pdf"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "The count of eight passages found in the Folio and not in the quarto is general knowledge."
-  ]
+  "uncertain": []
  },
  "title:henry-v": {
   "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Study page also revised. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions, act summaries, language notes and book-page essays.",
@@ -3926,7 +3928,8 @@
    "Said the other half of the cane is found in Jekyll's house (it is in Hyde's rooms in Soho)",
    "Placed 'slowly losing hold' after the Regent's Park change",
    "Said 'apelike' is the closest the book comes to describing Hyde (also 'troglodytic')",
-   "Said the Carew murder is the only event narrated as it happens"
+   "Said the Carew murder is the only event narrated as it happens",
+   "The London theme said that Utterson does not know whose door Hyde uses; he does know, and it is Enfield who does not at first."
   ],
   "pages": [
    "data/books/jekyll-and-hyde.json",
@@ -3935,12 +3938,12 @@
    "passage-room/jekyll-duality"
   ],
   "sources": [
-   "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde"
+   "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde",
+   "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(1887_play)"
   ],
   "status": "reviewed",
   "uncertain": [
-   "The family's account of a burned first draft rests on later testimony by Lloyd Osbourne and Fanny Stevenson",
-   "The link between the stage version and the Whitechapel murders is reported from general reference knowledge"
+   "The family's account of a burned first draft rests on later testimony by Lloyd Osbourne and Fanny Stevenson"
   ]
  },
  "title:julius-caesar": {
@@ -4060,11 +4063,13 @@
    "passage-room/macbeth-unsex-me-here"
   ],
   "sources": [
-   "https://shakespeare.mit.edu/macbeth/full.html"
+   "https://shakespeare.mit.edu/macbeth/full.html",
+   "https://www.shakespeare-navigators.ewu.edu/macbeth/Holinshed/Holin265.html",
+   "https://en.wikipedia.org/wiki/Macbeth_(1971_film)"
   ],
   "status": "reviewed",
   "uncertain": [
-   "Holinshed's Duncan as younger and weaker, the Genesis 9:6 proverb and Polanski's ending are stated from general reference knowledge and have not been checked against the originals in this audit"
+   "The comparison of ‘blood will have blood’ with Genesis 9:6 is from general knowledge."
   ]
  },
  "title:measure-for-measure": {
@@ -4129,12 +4134,11 @@
    "MIT/Globe text of the play",
    "https://www.rsc.org.uk/much-ado-about-nothing/past-productions",
    "https://archive.spectator.co.uk/article/17th-april-1976/27/theatre",
-   "https://theartsdesk.com/theatre/much-ado-about-nothing-rsc-stratford-messina-fc-scores-bardic-football-field"
+   "https://theartsdesk.com/theatre/much-ado-about-nothing-rsc-stratford-messina-fc-scores-bardic-football-field",
+   "https://en.wikipedia.org/wiki/Much_Ado_About_Nothing_(2012_film)"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Details of the 2012 film are from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:othello": {
   "changes": 243,
@@ -4145,7 +4149,8 @@
    "Said Othello never asks how the handkerchief travelled (he asks Cassio in 5.2)",
    "Said the handkerchief passes through five pairs of hands (six)",
    "Said Emilia is the first person to contradict Othello in Cyprus",
-   "Called Iago's last speech a couplet"
+   "Called Iago's last speech a couplet",
+   "Said that Fishburne was the first Black actor to play Othello in a major English-language film; the claim that sources support is the first African American in a film from a major studio"
   ],
   "pages": [
    "data/books/othello.json",
@@ -4155,12 +4160,11 @@
    "passage-room/othello-trifles-proof"
   ],
   "sources": [
-   "https://shakespeare.mit.edu/othello/full.html"
+   "https://shakespeare.mit.edu/othello/full.html",
+   "https://www.empireonline.com/people/laurence-fishburne/17/"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Fishburne as the first Black actor in a major English-language film of the play follows standard film reference works"
-  ]
+  "uncertain": []
  },
  "title:richard-ii": {
   "changes": "Record rewritten field by field (108 edits); 133 edits on two pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries and act summaries.",
@@ -4179,12 +4183,11 @@
    "MIT/Globe text of the play",
    "Wikipedia, 'Richard II (play)' and 'Essex's Rebellion', for the date of the 1601 performance; the Folger page for Augustine Phillips's testimony could not be opened",
    "https://www.shakespeare.org.uk/explore-shakespeare/blogs/two-understated-productions-richard-ii/",
-   "https://www.londontheatre.co.uk/reviews/richard-ii"
+   "https://www.londontheatre.co.uk/reviews/richard-ii",
+   "https://en.wikipedia.org/wiki/An_Age_of_Kings"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Details of An Age of Kings are from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:richard-iii": {
   "changes": "Record, book page and close reading rewritten or edited entry by entry against the text of the play. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the character entries, theme introductions and act summaries. Clipped paragraphs in the close reading joined up.",
@@ -4205,12 +4208,11 @@
    "https://en.wikipedia.org/wiki/Richard_III_(1699_play)",
    "https://playbill.com/article/arthur-hughes-will-be-rscs-first-disabled-actor-to-play-richard-iii",
    "https://www.gutenberg.org/ebooks/41609",
-   "https://www.thestage.co.uk/my-favourite-play/my-favourite-play-rupert-goold-richard-iii-shakespeare-barbican"
+   "https://www.thestage.co.uk/my-favourite-play/my-favourite-play-rupert-goold-richard-iii-shakespeare-barbican",
+   "https://en.wikipedia.org/wiki/Richard_III_(1995_film)"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "The 1990 National Theatre production is described from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:romeo-and-juliet": {
   "changes": 201,
@@ -4289,12 +4291,11 @@
    "https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew_(1929_film)",
    "https://proscenium.org.uk/productions/assets/0267-taming-of-the-shrew/programme.pdf",
    "https://muse.jhu.edu/article/31270/",
-   "https://asu.pressbooks.pub/the-kinky-renaissance/chapter/the-taming-of-the-shrew-and-sex-in-the-midst-of-the-street/"
+   "https://asu.pressbooks.pub/the-kinky-renaissance/chapter/the-taming-of-the-shrew-and-sex-in-the-midst-of-the-street/",
+   "https://en.wikipedia.org/wiki/The_Taming_of_the_Shrew"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "That Pope added lines from A Shrew is from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:the-merchant-of-venice": {
   "changes": "Record rewritten field by field (102 edits); 120 edits on three pages. Second reading: strings of short sentences with the same opening were joined up by hand, with facts and quotations kept, in the theme introductions. Clipped paragraphs in the close reading joined up.",
@@ -4317,12 +4318,11 @@
    "MIT/Globe text of the play",
    "https://www.shakespearesglobe.com/learn/secondary-schools/playing-shakespeare-with-deutsche-bank/the-merchant-of-venice-playing-shakespeare/context-and-themes/shylock-a-history/",
    "https://en.wikipedia.org/wiki/Charles_Macklin",
-   "https://www.gutenberg.org/ebooks/5085"
+   "https://www.gutenberg.org/ebooks/5085",
+   "https://en.wikipedia.org/wiki/The_Merchant_of_Venice"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Irving’s production of 1879 is from general knowledge."
-  ]
+  "uncertain": []
  },
  "title:the-tempest": {
   "changes": "Record rewritten field by field (90 edits); 90 edits on two pages.",
@@ -4405,12 +4405,11 @@
    "https://en.wikipedia.org/wiki/Timon_of_Athens",
    "https://learningonscreen.ac.uk/shakespeare/search/index.php/title/av66359",
    "https://archive.spectator.co.uk/article/4th-september-1999/38/theatre-2",
-   "https://www.rsc.org.uk/timon-of-athens/past-productions/timon-of-athens-timeline"
+   "https://www.rsc.org.uk/timon-of-athens/past-productions/timon-of-athens-timeline",
+   "https://internetshakespeare.uvic.ca/Theater/production/stage/3184/index.html"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "Sources disagree about whether Duke Ellington wrote the music in 1957 or 1963. The page follows 1963."
-  ]
+  "uncertain": []
  },
  "title:titus-andronicus": {
   "changes": "Record, book page and close reading edited entry by entry against the text. Accurate observations from the original notes were kept. Clipped paragraphs in the close reading joined up.",
@@ -4455,12 +4454,11 @@
    "Project Gutenberg text of the play",
    "https://www.taylorfrancis.com/chapters/edit/10.4324/9780203965870-15/troilus-cressida-perils-presentism-kier-na-rya",
    "https://journeys.dartmouth.edu/exploratoryshakespeare/?p=1010",
-   "https://archive.spectator.co.uk/article/20th-august-1954/25/william-poel"
+   "https://archive.spectator.co.uk/article/20th-august-1954/25/william-poel",
+   "https://assets.cambridge.org/97805217/96842/excerpt/9780521796842_excerpt.pdf"
   ],
   "status": "reviewed",
-  "uncertain": [
-   "The venue of Poel’s production (King’s Hall, Covent Garden) was not confirmed by the sources found."
-  ]
+  "uncertain": []
  },
  "title:twelfth-night": {
   "changes": "Record rewritten field by field (76 edits); 75 edits on two pages.",

@@ -26,7 +26,7 @@
       "difficulty": 2,
       "lengthNote": "Five staves and around 30,000 words, short enough to be read aloud in an evening, which is what Dickens did with it",
       "openingLine": "Marley was dead, to begin with.",
-      "summary": "On Christmas Eve the miserly Ebenezer Scrooge turns away his nephew, two charity collectors and any suggestion that the season should cost him money. That night the ghost of his dead partner, Jacob Marley, warns him that he must change, and three spirits show him his past, the Christmas other people are keeping without him, and a future in which nobody mourns his death. On Christmas morning he begins to live differently. Dickens called the five chapters staves, as if the story were a carol.",
+      "summary": "On Christmas Eve the miserly Ebenezer Scrooge turns away his nephew and two men collecting for the poor. That night the ghost of his dead partner, Jacob Marley, warns him that he must change. Three spirits show him his past, the Christmas that other people are keeping without him, and a future in which nobody mourns his death. On Christmas morning he begins to live differently. Dickens called the five chapters staves, as if the story were a carol.",
       "referenceStyle": "stave",
       "sourceText": {
         "label": "Standard Ebooks text of A Christmas Carol",
@@ -155,7 +155,7 @@
           "id": "scrooge",
           "name": "Ebenezer Scrooge",
           "role": "Moneylender, surviving partner of Scrooge and Marley",
-          "summary": "A rich and solitary man of business who will not give, lend or accept anything that might tie him to other people. He is quick-witted, and tries to joke and argue his way out of believing in Marley’s ghost. The first scenes the spirits show him, of his lonely childhood, are the first to make him weep. By the end he is generous to the people he had refused in Stave I.",
+          "summary": "Scrooge is a rich man of business who lives alone and gives nothing away. He is quick-witted, and tries to joke and argue his way out of believing in Marley’s ghost. He first weeps when the Ghost of Christmas Past shows him his lonely childhood. By the end he is generous to the people he had refused in Stave I.",
           "clue": "He argues that a ghost may be a crumb of cheese, reads his own name on a gravestone, and sends a clerk a turkey twice the size of the clerk’s youngest son.",
           "firstAppearance": "Stave I",
           "relationships": [
@@ -237,7 +237,7 @@
           "id": "tiny-tim",
           "name": "Tiny Tim",
           "role": "Bob Cratchit’s youngest son",
-          "summary": "The youngest of the Cratchits, who walks with a crutch and is carried on his father’s shoulder. He speaks very little. His father reports that he hoped people would notice him in church, because it might remind them on Christmas Day of ‘who made lame beggars walk’. Whether he will live is the question that most troubles Scrooge in Stave III, and Stave V answers it.",
+          "summary": "Tiny Tim is the youngest of the Cratchits. He walks with a crutch and is carried on his father’s shoulder. He speaks very little. His father reports that he hoped people would notice him in church, because it might remind them on Christmas Day of ‘who made lame beggars walk’. Scrooge asks in Stave III whether he will live. Stave V says that he does.",
           "clue": "He is carried on his father’s shoulder, hopes the congregation will notice his crutch, and is quoted in the last sentence of the book.",
           "firstAppearance": "Stave III",
           "relationships": [
@@ -260,7 +260,7 @@
           "id": "fred",
           "name": "Fred",
           "role": "Scrooge’s nephew",
-          "summary": "The cheerful son of Scrooge’s dead sister, Fan. He admits that Christmas has never put ‘a scrap of gold or silver’ in his pocket and says that it has done him good. Scrooge refuses his invitation every year, and Fred tells his guests that he means to go on asking. When Scrooge does come, Fred welcomes him at once.",
+          "summary": "Fred is the cheerful son of Scrooge’s dead sister, Fan. He admits that Christmas has never put ‘a scrap of gold or silver’ in his pocket and says that it has done him good. Scrooge refuses his invitation every year, and Fred tells his guests that he means to go on asking. When Scrooge does come, Fred welcomes him at once.",
           "clue": "He comes in glowing from the frost, argues that a season which has never made him any money has still done him good, and never stops inviting his uncle to dinner.",
           "firstAppearance": "Stave I",
           "relationships": [
@@ -293,7 +293,7 @@
           "id": "fezziwig",
           "name": "Mr Fezziwig",
           "role": "The master Scrooge was apprenticed to",
-          "summary": "A warm-hearted employer who shuts up shop on Christmas Eve and gives a dance for his workers, family and neighbours. When the spirit remarks that he has spent only a few pounds, Scrooge answers that the happiness he gives ‘is quite as great as if it cost a fortune’. Scrooge remembers him with affection.",
+          "summary": "Fezziwig is a warm-hearted employer. He shuts up shop on Christmas Eve and gives a dance for his workers, family and neighbours. When the spirit remarks that he has spent only a few pounds, Scrooge answers that the happiness he gives ‘is quite as great as if it cost a fortune’. Scrooge remembers him with affection.",
           "clue": "He calls a halt to work, has the shutters up in a minute, and clears a warehouse for a dance at very small expense.",
           "firstAppearance": "Stave II",
           "relationships": [
@@ -311,7 +311,7 @@
           "id": "ghost-past",
           "name": "The Ghost of Christmas Past",
           "role": "The first of the three spirits",
-          "summary": "A figure that looks both like a child and like an old man, with a bright light springing from its head. It asks Scrooge a few pointed questions but mostly lets him look. When he tries to blame it for what he has seen, it answers that these are shadows of things that have been, and ‘that they are what they are, do not blame me!’",
+          "summary": "It looks both like a child and like an old man, and a bright light springs from its head. It asks Scrooge a few pointed questions but mostly lets him look. When he tries to blame it for what he has seen, it answers that these are shadows of things that have been, and ‘that they are what they are, do not blame me!’",
           "clue": "It looks both young and old, it carries a branch of holly, and its light can be put out with a cap.",
           "firstAppearance": "Stave II",
           "relationships": [
@@ -329,7 +329,7 @@
           "id": "ghost-present",
           "name": "The Ghost of Christmas Present",
           "role": "The second of the three spirits",
-          "summary": "A giant in a green robe who sits among heaps of food and scatters good humour from his torch, especially on poor dinners. He is cheerful until Scrooge asks about Tiny Tim, when he turns Scrooge’s words about the surplus population against him. His life lasts only for the day, and he ages as Scrooge watches. Before he vanishes he shows Scrooge the children Ignorance and Want.",
+          "summary": "He is a giant in a green robe who sits among heaps of food and scatters good humour from his torch, especially on poor dinners. He is cheerful until Scrooge asks about Tiny Tim, when he repeats Scrooge’s words about the surplus population. His life lasts only for the day, and he ages as Scrooge watches. Before he vanishes he shows Scrooge the children Ignorance and Want.",
           "clue": "He sits on a throne of turkeys, geese and chestnuts, ages visibly in a single night, and keeps two starved children under his skirts.",
           "firstAppearance": "Stave III",
           "relationships": [
@@ -347,7 +347,7 @@
           "id": "ghost-future",
           "name": "The Ghost of Christmas Yet to Come",
           "role": "The third and last of the spirits",
-          "summary": "A tall figure in a black shroud that shows nothing of itself but one hand. It never speaks and answers questions only by pointing. Scrooge says that he fears it more than any spectre he has seen. At the grave, when he begs to be told that he can still change, the hand trembles.",
+          "summary": "It is a tall figure in a black shroud that shows nothing of itself but one hand. It never speaks, and answers questions only by pointing. Scrooge says that he fears it more than any spectre he has seen. At the grave, when he begs to be told that he can still change, the hand trembles.",
           "clue": "It is draped, silent, and does nothing throughout but extend one hand.",
           "firstAppearance": "Stave IV",
           "relationships": [
@@ -1143,7 +1143,7 @@
       "difficulty": 3,
       "lengthNote": "Forty-four chapters and a frame, about 119,000 words, ending in a postscript written by somebody else",
       "openingLine": "It was in Warwick Castle that I came across the curious stranger whom I am going to talk about.",
-      "summary": "Hank Morgan, a factory superintendent from Hartford, is hit on the head and wakes in Britain in 528. He saves himself from the stake by using an eclipse, becomes the king’s chief minister under the name of the Boss, and sets about introducing the nineteenth century: a patent office, schools, newspapers, and telephone wires strung through the forest. For much of its length the novel is a comedy about chivalry and American know-how. It grows darker when Hank travels among the poor and is sold as a slave, and it ends in a war against the Church and the knights in which twenty-five thousand men are killed.",
+      "summary": "Hank Morgan, a factory superintendent from Hartford, is hit on the head and wakes in Britain in 528. He saves himself from the stake by using an eclipse, and becomes the king’s chief minister under the name of the Boss. He sets up a patent office, schools and newspapers, and strings telephone wires through the forest. Much of the novel is a comedy about chivalry and American know-how. Later Hank travels among the poor and is sold as a slave. The book ends in a war against the Church and the knights, in which twenty-five thousand men are killed.",
       "referenceStyle": "chapter number, following the 1889 first edition",
       "sourceText": {
         "label": "Project Gutenberg text of A Connecticut Yankee in King Arthur’s Court (eBook 86)",
@@ -1589,7 +1589,7 @@
           "canonicalName": "Frame narrative",
           "definition": "A story inside which another story is told, usually by one of the characters.",
           "bookDefinition": "A story inside another story, here a manuscript that is given to the narrator.",
-          "inThisBook": "The Warwick frame lets Twain end the book twice: once with the Boss asleep in the cave, and once in a hotel bedroom at Warwick, where he dies calling for the wife whom he has left thirteen centuries behind."
+          "inThisBook": "The story proper is inside a frame set at Warwick, so the book ends twice. First the Boss is left asleep in the cave. Then he dies in a hotel bedroom at Warwick, calling for the wife whom he has left thirteen centuries behind."
         },
         {
           "id": "anachronism",
@@ -1637,7 +1637,7 @@
           "canonicalName": "Catalogue",
           "definition": "A long list. The writer names more items than the sense requires, usually for emphasis or for comedy.",
           "bookDefinition": "A long list, in which the number of items makes the point.",
-          "inThisBook": "Schools, a patent office, a newspaper, matches, soap, insurance, a stock exchange: the lists are comic because the items are so unlike one another, and because Hank is equally proud of them all."
+          "inThisBook": "Hank often lists what he has introduced: schools, a patent office, a newspaper, matches, soap, insurance, a stock exchange. The items have very little in common, and he is equally proud of them all."
         }
       ],
       "quotations": [
@@ -2420,14 +2420,14 @@
           "id": "reputation",
           "name": "Reputation",
           "canonicalName": "Reputation",
-          "summary": "Helmer thinks a great deal about how things look. He will not keep Krogstad because the man speaks to him familiarly in front of the staff, and when the letter arrives his first thought is for whether he might be suspected of prompting her.",
+          "summary": "Helmer thinks a great deal about how things look. He will not keep Krogstad because the man speaks to him familiarly in front of the staff. When the letter arrives he thinks first that people may suspect him of having prompted her.",
           "development": "Helmer is delighted with his new position in Act I. In Act II he refuses to keep Krogstad for fear of seeming to be ruled by his wife. In Act III he proposes that they should go on living together for the sake of appearances."
         },
         {
           "id": "duty",
           "name": "Duties to others and duties to oneself",
           "canonicalName": "Duty",
-          "summary": "In the last scene husband and wife sit at a table and argue about duty. Helmer names the duties of a wife and mother as though listing established facts; Nora accepts them as widely held opinions and says she must first find out whether they are true for her.",
+          "summary": "In the last scene husband and wife sit at a table and argue about duty. Helmer says that her most sacred duties are to her husband and children. Nora says that most people think so, and that she must first find out whether it is true for her.",
           "development": "Anne in Act II has given up her child because she needed the work. In Act III Helmer speaks of Nora’s ‘most sacred duties’ to her husband and children, and she answers that she has others just as sacred, to herself."
         },
         {
@@ -2484,7 +2484,7 @@
           "canonicalName": "The tarantella",
           "definition": "A dance performed inside the play, which the audience watches along with the characters.",
           "bookDefinition": "A dance performed inside the play, which the audience watches along with the characters.",
-          "inThisBook": "Nora rehearses the tarantella wildly to keep her husband from the letterbox; he corrects her steps, and tells her that she dances as if her life depended on it."
+          "inThisBook": "Nora rehearses the tarantella wildly to keep her husband from the letterbox. He corrects her steps, and tells her that she dances as if her life depended on it."
         },
         {
           "id": "parallel-plot",
@@ -4673,7 +4673,7 @@
           "id": "pap",
           "name": "Pap Finn",
           "role": "Huck’s father",
-          "summary": "A drunk who appears when he hears his son has money, sues for custody, and is granted it by a new judge who believes in the sanctity of the family. He beats Huck and locks him in a cabin. When he is drunk he makes a speech against the government, because in Ohio a free Black man who is a professor and can speak several languages is allowed to vote. Pap cannot read, and says that he will never vote again.",
+          "summary": "He is a drunk who appears when he hears his son has money, sues for custody, and is granted it by a new judge who believes in the sanctity of the family. He beats Huck and locks him in a cabin. When he is drunk he makes a speech against the government, because in Ohio a free Black man who is a professor and can speak several languages is allowed to vote. Pap cannot read, and says that he will never vote again.",
           "clue": "He cries over a kind judge and promises to reform, and the same night swaps his new coat for a jug of whisky.",
           "firstAppearance": "Chapter 5",
           "relationships": [
@@ -4843,7 +4843,7 @@
           "id": "books",
           "name": "Reading and romance",
           "canonicalName": "Reading and romance",
-          "summary": "Tom’s romances give the gang its oath, the caravan of Spaniards that turns out to be a Sunday-school picnic, and finally a three-week escape plan for a man whose chain could have been slipped off the leg of his bed. Emmeline Grangerford wrote verses about dead people whom she had never met, and the duke recites a version of ‘To be or not to be’ made up of odd lines from several plays. Twain had been making fun of this kind of thing since the 1860s.",
+          "summary": "Tom takes his ideas from adventure stories. They give the gang its oath, and a caravan of Spaniards that turns out to be a Sunday-school picnic. At the end they give him a three-week plan to free a man whose chain could have been slipped off the leg of his bed. Emmeline Grangerford wrote verses about dead people whom she had never met. The duke recites a version of ‘To be or not to be’ made up of odd lines from several plays.",
           "development": "Tom reads out the oath of his gang in Chapter 2. Huck describes Emmeline’s poems in Chapter 17. The escape in Chapters 34 to 40 is based on The Count of Monte Cristo and other books that Tom has read."
         }
       ],
@@ -4878,7 +4878,7 @@
           "canonicalName": "Episodic structure",
           "definition": "A story made up of separate adventures on a journey, instead of one continuous plot.",
           "bookDefinition": "A story made up of separate adventures on a journey, instead of one continuous plot.",
-          "inThisBook": "Feud, camp meeting, murder, mob, Shakespeare, funeral fraud: each landing brings a new set of characters, most of whom we do not meet again, and only Huck and Jim connect them."
+          "inThisBook": "The story is a series of separate episodes: a feud, a camp meeting, a murder, a mob, a Shakespeare performance and a false claim to an inheritance. Each landing brings a new set of characters, most of whom we do not meet again. Only Huck and Jim are in all of them."
         },
         {
           "id": "deadpan",
@@ -4894,7 +4894,7 @@
           "canonicalName": "The opening notice",
           "definition": "A notice before the story begins that tells the reader how, or how not, to read it.",
           "bookDefinition": "A notice before the story begins that tells the reader how, or how not, to read it.",
-          "inThisBook": "A Notice threatens prosecution, banishment and shooting for anyone who looks for motive, moral or plot; it is signed ‘By Order of the Author, Per G.G., Chief of Ordnance’."
+          "inThisBook": "The notice at the front threatens prosecution, banishment and shooting for anyone who looks for a motive, a moral or a plot. It is signed ‘By Order of the Author, Per G.G., Chief of Ordnance’."
         }
       ],
       "quotations": [
@@ -5771,7 +5771,7 @@
           "id": "john-watson",
           "name": "Dr John Watson",
           "role": "Army surgeon, friend, narrator",
-          "summary": "Watson has been an army surgeon in Afghanistan, and has recently married and gone back into practice. He tells the stories, and never pretends to have been cleverer than he was. He sees everything that Holmes sees and cannot make sense of it, so that the reader has the evidence and usually shares his bewilderment. He is brave and loyal, and will leave his patients at a moment’s notice. He is not blind to Holmes’s faults, and mentions his vanity and his coldness more than once.",
+          "summary": "Watson has been an army surgeon in Afghanistan, and has recently married and gone back into practice. He tells the stories. He sees what Holmes sees, usually cannot explain it, and says so. He is brave and loyal, and will leave his patients at a moment’s notice. He mentions Holmes’s vanity and his coldness more than once.",
           "clue": "He has gone up the same stairs some hundreds of times, and has never counted them.",
           "firstAppearance": "A Scandal in Bohemia",
           "relationships": [
@@ -5848,7 +5848,7 @@
           "id": "grimesby-roylott",
           "name": "Dr Grimesby Roylott",
           "role": "Physician, formerly of Calcutta, of Stoke Moran",
-          "summary": "The last of an old and ruined family, he practised as a doctor in Calcutta and went to prison there for beating his butler to death. His late wife’s money is his to use as long as her daughters do not marry. Doyle makes him physically enormous and has him bend a poker in the sitting room, so that nobody expects him to have chosen so small and quiet a weapon.",
+          "summary": "He is the last of an old and ruined family. He practised as a doctor in Calcutta and went to prison there for beating his butler to death. He loses part of his late wife’s money if either of her daughters marries. He is very large and strong. When he follows Helen to Baker Street he bends a poker in Holmes’s sitting room.",
           "clue": "He bends a steel poker in a detective’s sitting-room, lets a cheetah and a baboon roam his grounds, and keeps a saucer of milk on top of his safe.",
           "firstAppearance": "The Adventure of the Speckled Band",
           "relationships": [
@@ -5866,7 +5866,7 @@
           "id": "violet-hunter",
           "name": "Violet Hunter",
           "role": "Governess at the Copper Beeches",
-          "summary": "She is asked to cut her hair, wear a particular blue dress and sit with her back to a window, and since the salary is more than twice what she has been earning she agrees. She is quick and level-headed. By the time that Holmes arrives she has found out that a man is watching the house, discovered a coil of hair like her own in a locked drawer, and explored the wing that is kept shut up. Holmes says that she has acted like a very brave and sensible girl.",
+          "summary": "She is offered more than twice her last salary, on condition that she cuts her hair, wears a particular blue dress and sits with her back to a window. She accepts. By the time that Holmes arrives she has found out that a man is watching the house, discovered a coil of hair like her own in a locked drawer, and explored the wing that is kept shut up. Holmes says that she has acted like a very brave and sensible girl.",
           "clue": "She hides a piece of broken mirror in her handkerchief to find out what is going on behind her back.",
           "firstAppearance": "The Adventure of the Copper Beeches",
           "relationships": [
@@ -5884,7 +5884,7 @@
           "id": "neville-st-clair",
           "name": "Neville St. Clair",
           "role": "A gentleman of Lee, and the beggar Hugh Boone",
-          "summary": "A journalist who went out to research an article on begging, discovered how much better it paid than writing, and spent years changing his face in a room above an opium den. He is a good husband and father, and would rather be tried for his own murder than let his children know what he does.",
+          "summary": "He is a journalist who went out to research an article on begging and discovered that it paid better than writing. For years he has made himself up as a beggar in a room above an opium den. He is a good husband and father, and would rather be tried for his own murder than let his children know what he does.",
           "clue": "He leaves his villa at Lee every morning a gentleman, and spends the day in Threadneedle Street as a beggar with a twisted lip.",
           "firstAppearance": "The Man with the Twisted Lip",
           "relationships": [
@@ -5902,7 +5902,7 @@
           "id": "jabez-wilson",
           "name": "Jabez Wilson",
           "role": "Pawnbroker, of Saxe-Coburg Square",
-          "summary": "A slow, red-headed, thoroughly ordinary man who is paid four pounds a week to copy out an encyclopaedia and never wonders why. He tells Holmes about it with indignation, because the payments have stopped. It does not occur to him that anybody wanted him out of his shop.",
+          "summary": "Wilson is a red-headed pawnbroker who is paid four pounds a week to copy out an encyclopaedia. He comes to Holmes because the payments have stopped. It does not occur to him that anybody wanted him out of his shop.",
           "clue": "He copies out the Encyclopaedia Britannica for four pounds a week, and gets through Abbots, Archery, Armour, Architecture and Attica before the office shuts.",
           "firstAppearance": "The Red-Headed League",
           "relationships": [
@@ -5948,28 +5948,28 @@
           "id": "justice",
           "name": "Justice and testimony",
           "canonicalName": "Justice and mercy",
-          "summary": "Holmes is not a policeman, and is under no obligation to report what he discovers. He releases a thief at Christmas, keeps a dead man’s secret, tells a client nothing, and in one case can only tell a scoundrel to his face that nothing can touch him.",
+          "summary": "Holmes is not a policeman, and does not always report what he discovers. He lets a thief go at Christmas, and keeps the secret of a dying man who has confessed to a killing. He does not tell Mary Sutherland the truth about her fiancé. In that case he can only tell the culprit to his face that the law cannot touch him.",
           "development": "In ‘A Case of Identity’ he finds that the law can do nothing. In ‘The Boscombe Valley Mystery’ he keeps a murderer’s confession to himself, and in ‘The Blue Carbuncle’ he lets a thief go."
         },
         {
           "id": "respectability",
           "name": "Respectability",
           "canonicalName": "Respectability",
-          "summary": "Many of Holmes’s clients want to keep something secret: a photograph that would stop a king’s marriage, the loss of a coronet that was left with a banker, or how a husband really earns his money. Several of them ask Holmes to promise that nobody will hear about it.",
+          "summary": "Many of Holmes’s clients want to keep something secret. The King of Bohemia wants a photograph back before his marriage. A banker has lost part of a coronet that was left with him. Neville St. Clair does not want his wife to know how he earns his money. Several clients ask Holmes to promise that nobody will hear about it.",
           "development": "The king in the first story is afraid for his marriage. Neville St. Clair in the sixth goes to prison rather than give his name, and the banker in the eleventh is as much afraid of a public scandal as of losing the coronet."
         },
         {
           "id": "class",
           "name": "Class and money",
           "canonicalName": "Class and money",
-          "summary": "Almost every case has a figure in pounds at its centre: four pounds a week for copying, a hundred a year from an annuity, seven hundred a year from begging, fifty thousand pounds against a coronet. Doyle, who was himself living by his pen and counting what he earned, always tells us the sum.",
+          "summary": "Most of the cases involve money, and Doyle gives the sum. Jabez Wilson is paid four pounds a week for copying. Mary Sutherland has a hundred a year from her uncle. Neville St. Clair makes more than seven hundred a year by begging. A coronet is left with a banker as security for fifty thousand pounds.",
           "development": "Jabez Wilson is paid four pounds a week for copying in the second story. Dr Roylott stands to lose most of his income in the eighth, and Violet Hunter is offered a hundred and twenty pounds a year in the last, which she knows is far too much."
         },
         {
           "id": "marriage",
           "name": "Marriage and money",
           "canonicalName": "Marriage",
-          "summary": "A married woman could keep her own property after 1882, so that a daughter’s wedding might take a good income out of the house. A stepfather invents a fiancé to keep his stepdaughter’s income at home; a doctor needs his stepdaughters unmarried; a peer marries American mining money; a bride walks out of her own wedding breakfast.",
+          "summary": "After an Act of 1882 a married woman could keep her own property, so a daughter who married might take her income with her. A stepfather pretends to be a suitor in order to keep his stepdaughter’s income at home. Dr Roylott loses money if his stepdaughters marry. Lord St Simon marries an American with a large fortune, and she walks out of the wedding breakfast.",
           "development": "Stepfathers try to prevent a marriage in ‘A Case of Identity’ and ‘The Speckled Band’, and a father does so in ‘The Copper Beeches’. In ‘The Noble Bachelor’ a lord marries for money and loses his bride within an hour or two."
         },
         {
@@ -5987,7 +5987,7 @@
           "canonicalName": "The chain of inference",
           "definition": "A conclusion reached by a series of small observations, each of which the reader can check.",
           "bookDefinition": "A conclusion reached by a series of small observations, each of which the reader can check.",
-          "inThisBook": "It is usually told backwards. Holmes states the conclusion, is challenged, and then explains the steps, after which Watson, or the client, says that it was quite simple after all."
+          "inThisBook": "Holmes usually states the conclusion first, is challenged, and then explains the steps. Watson, or the client, then says that it was quite simple after all."
         },
         {
           "id": "retrospective-narration",
@@ -5995,7 +5995,7 @@
           "canonicalName": "Retrospective narration",
           "definition": "A narrator looking back on their own earlier life, and knowing more than they did at the time.",
           "bookDefinition": "An account given after the event by a narrator who already knows how it ends.",
-          "inThisBook": "Watson is writing these up from notes, sometimes years later, and says so. He could tell us the solution at once, and does not. We hear about each discovery at the point at which he heard of it himself."
+          "inThisBook": "Watson is writing these up from notes, sometimes years later, and says so. He does not give away the solution. We hear about each discovery at the point at which he heard of it himself."
         },
         {
           "id": "disguise",
@@ -6011,7 +6011,7 @@
           "canonicalName": "Frame narrative",
           "definition": "A story inside which another story is told, usually by one of the characters.",
           "bookDefinition": "A story inside which another story is told.",
-          "inThisBook": "Most cases contain a long uninterrupted first-person account by the client, inside Watson’s account, inside the collection, and the client has usually misunderstood some part of it."
+          "inThisBook": "Most cases contain a long account by the client, in the first person, which Watson reports. The client has usually misunderstood some part of it."
         },
         {
           "id": "red-herring",
@@ -6019,7 +6019,7 @@
           "canonicalName": "Misdirection",
           "definition": "A detail that seems important and leads the reader away from the truth.",
           "bookDefinition": "A detail that seems important and leads the reader away from the truth.",
-          "inThisBook": "The absurdity of the Red-Headed League is so funny that we hardly notice what Wilson says about his cellar. In ‘The Speckled Band’ the dying girl’s last words make everybody think of the gypsies camping in the grounds."
+          "inThisBook": "In ‘The Red-Headed League’ Wilson mentions, among other things, that his assistant is always diving down into the cellar. This is the main clue. In ‘The Speckled Band’ the dying girl’s last words make everybody think of the gypsies camping in the grounds."
         },
         {
           "id": "idiolect",
@@ -7125,14 +7125,14 @@
           "id": "school-and-memory",
           "name": "Lessons and memory",
           "canonicalName": "Lessons and memory",
-          "summary": "Alice has been taught a great many facts and poems, and is proud of them, but down here she cannot get them right. Her tables go wrong, her capitals are in the wrong countries, and the poems come out as different poems. She is more upset by this than by being nine feet tall. The Mock Turtle has been to a better school, with washing extra.",
+          "summary": "Alice has been taught a great many facts and poems, and is proud of them, but down here she cannot get them right. Her tables go wrong, her capitals are in the wrong countries, and the poems come out as different poems. The Mock Turtle tells her that his school was better than hers, because washing was one of the extras.",
           "development": "She fails in arithmetic, geography and Watts’s hymn in Chapter II, recites ‘Father William’ wrongly in Chapter V, and gets another of Watts’s poems wrong in Chapter X. In between she hears the Mock Turtle describe his lessons."
         },
         {
           "id": "dream",
           "name": "The dream and the waking",
           "canonicalName": "Dreams and waking",
-          "summary": "We are not told that Alice is dreaming until she wakes, although she falls asleep, or nearly, on her way down the hole. Carroll does not stop there. Her sister listens to the story, half dreams it herself, and knows all the time that the rattling teacups are sheep-bells and the Queen’s cries the voice of a shepherd boy.",
+          "summary": "We are not told that Alice is dreaming until she wakes, although she falls asleep, or nearly, on her way down the hole. Her sister listens to the story and then half dreams it herself. She knows all the time that the rattling teacups are sheep-bells and the Queen’s cries the voice of a shepherd boy.",
           "development": "Alice grows sleepy on the bank and again as she falls. At the end the cards that fly at her turn into dead leaves. Her sister then hears the sounds of Wonderland in the noises of the farmyard."
         }
       ],
@@ -7159,7 +7159,7 @@
           "canonicalName": "Puns and literalism",
           "definition": "Taking a word in its plainest sense, or in a sense that was not meant.",
           "bookDefinition": "Taking a word in its plainest sense, or in a sense that was not meant.",
-          "inThisBook": "A long tale becomes a long tail, a school tortoise taught us, and Alice’s ‘I can’t take more’ is answered with the impossibility of taking less than nothing."
+          "inThisBook": "The Mouse’s long tale becomes a long tail. The old Turtle was called Tortoise ‘because he taught us’. Alice says that she cannot take more tea because she has had none, and the Hatter answers that ‘it’s very easy to take more than nothing’."
         },
         {
           "id": "free-indirect-thought",
@@ -7167,7 +7167,7 @@
           "canonicalName": "Free indirect thought",
           "definition": "Narration that uses a character’s own words without marking them as speech.",
           "bookDefinition": "Narration that uses a character’s own words without marking them as speech.",
-          "inThisBook": "Alice’s judgements leak into the narrator’s sentences: the ‘poor little thing’ who sits down and cries is pitied by the narrator, in words that she might have used of herself."
+          "inThisBook": "The narrator sometimes uses words that might be Alice’s own. When she sits down and cries, the narrator calls her ‘the poor little thing’."
         },
         {
           "id": "dream-frame",
@@ -7183,7 +7183,7 @@
           "canonicalName": "Comic repetition",
           "definition": "A phrase or event repeated until the repetition itself becomes the joke.",
           "bookDefinition": "A phrase or event repeated until the repetition itself becomes the joke.",
-          "inThisBook": "‘Down, down, down’, the Queen’s standing order for beheadings and the Dormouse’s treacle are all funnier each time they come back."
+          "inThisBook": "Some words come back again and again: ‘Down, down, down’ in the first chapter, the Queen’s orders for beheadings, and the Dormouse’s treacle."
         }
       ],
       "quotations": [
@@ -7833,7 +7833,7 @@
       "difficulty": 4,
       "lengthNote": "Around 3,000 lines across twenty-three scenes, with Parolles, the Clown and the soldiers’ camp speaking largely in prose",
       "openingLine": "In delivering my son from me, I bury a second husband.",
-      "summary": "Helena, the orphaned daughter of a famous physician, has been brought up in the Countess of Rossillon’s household and is in love with the Countess’s son Bertram, who is far above her in rank. She cures the dying King of France with one of her father’s remedies and is allowed to choose a husband from the lords at court. She chooses Bertram, who is ordered into the marriage and leaves for the war in Florence that night, writing that she may call him husband only when she has the ring off his finger and a child of his to show. Helena follows him, finds the young woman he is trying to seduce, and takes her place in his bed. Beside this runs the unmasking of Bertram’s companion Parolles, a braggart whom his fellow officers blindfold and frighten into betraying everyone he knows.",
+      "summary": "Helena is the orphaned daughter of a famous physician, and has been brought up in the Countess of Rossillon’s household. She loves the Countess’s son Bertram, who is far above her in rank. She cures the dying King of France with one of her father’s remedies and is allowed to choose a husband from the lords at court. She chooses Bertram. He is ordered to marry her, and leaves for the war in Florence that night. He writes that she may call him husband only when she has the ring off his finger and a child of his to show. Helena follows him, finds the young woman he is trying to seduce, and takes her place in his bed. In the other plot Bertram’s boastful companion Parolles is blindfolded by his fellow officers, and betrays everyone he knows.",
       "referenceStyle": "act, scene and line of the Astor Library Edition",
       "sourceText": {
         "label": "Project Gutenberg text of the Complete Works of William Shakespeare (eBook 100)",
@@ -9113,7 +9113,7 @@
       "difficulty": 3,
       "lengthNote": "Ten complete stories, 1878 to 1925, with six parts of essays on the magazines, publishers and editors that carried them",
       "openingLine": "Henry had words with Edward in the study the night before Edward died,",
-      "summary": "Ten American ghost stories, first published between 1878 and 1925, nearly all of them in magazines. Crawford puts something cold and wet in the upper berth of a transatlantic liner; Bierce introduces his haunted house in the voice of the local paper; Glasgow’s nurse sees a child who is supposed to be dead; Freeman’s three sisters watch a shadow on the study wall; and Olivia Howard Dunbar tells her story from the other side, as a dead wife watching her husband and her sister fall in love. Seven of the ten writers are women, and the edition’s essays follow how the stories were bought, edited and kept in print.",
+      "summary": "Ten American ghost stories, first published between 1878 and 1925, nearly all of them in magazines. In Crawford’s there is something cold and wet in the upper berth of a transatlantic liner. Bierce describes a haunted house in the voice of the local paper. Glasgow’s nurse sees a child who is supposed to be dead, and Freeman’s three sisters watch a shadow on the study wall. Olivia Howard Dunbar’s narrator is a dead wife, who watches her husband and her sister fall in love. Seven of the ten writers are women. The edition’s essays follow how the stories were bought, edited and kept in print.",
       "referenceStyle": "story title, with the copy-text named at the head of each story",
       "sourceText": {
         "label": "Project Gutenberg text of Famous Modern Ghost Stories, ed. Dorothy Scarborough (eBook 15143)",
@@ -9209,7 +9209,7 @@
           "id": "frances",
           "name": "Frances",
           "role": "The narrator of ‘The Shell of Sense’, dead and still in her house",
-          "summary": "She comes back to find the room intolerably unchanged, then notices the small wrongs: windows shut too tight, her work-basket in disorder, her sister at her desk. Jealous, she keeps her husband and her sister apart for months, then makes one last great effort to bring them together.",
+          "summary": "Frances has died, and tells the story herself. She comes back to her room and finds it almost unchanged. Then she notices small differences, such as her work-basket in disorder and her sister at her desk. She is jealous, and keeps her husband and her sister apart for months. In the end she tries to bring them together.",
           "clue": "Notices that the gaps she left in her own bookshelves have not been filled.",
           "firstAppearance": "The Shell of Sense",
           "relationships": [
@@ -9261,7 +9261,7 @@
           "id": "allan",
           "name": "Allan",
           "role": "The widower",
-          "summary": "A sceptic with, in his wife’s words, ‘hard and fast denials of the invisible’, who feels a chill in the room he cannot account for. In the night Frances comes to him with a message: don’t let Theresa leave, take her and keep her.",
+          "summary": "In his wife’s words he has ‘hard and fast denials of the invisible’, but he feels a chill in the room that he cannot account for. In the night Frances comes to him with a message: he must not let Theresa leave.",
           "clue": "Says he can never understand, but he knows.",
           "firstAppearance": "The Shell of Sense",
           "relationships": [
@@ -9279,7 +9279,7 @@
           "id": "glynn-sisters",
           "name": "The Glynn sisters",
           "role": "Caroline, Rebecca Ann and Emma (Mrs Brigham), in ‘The Shadows on the Wall’",
-          "summary": "Three sisters in black in the family house where their brother Edward lies dead. They suspect their brother Henry and will not say so aloud. Freeman lets their conversation carry the story, and the shadow on the study wall arrives as something noticed over the sewing before it becomes a terror.",
+          "summary": "They are three sisters in black in the family house where their brother Edward lies dead. They suspect their brother Henry and will not say so aloud. Most of the story is their conversation over their sewing. They see a shadow on the study wall that nothing in the room could cast.",
           "clue": "Say that Henry had words with Edward the night before Edward died.",
           "firstAppearance": "The Shadows on the Wall",
           "relationships": [
@@ -9334,7 +9334,7 @@
           "id": "miss-randolph",
           "name": "Miss Randolph",
           "role": "The night nurse in ‘The Shadowy Third’",
-          "summary": "Young, Southern, just out of training and half in love with the surgeon who hires her. She sees his wife’s dead daughter more than once and ends the story ready to swear on her deathbed to what she saw.",
+          "summary": "She is young and Southern, has just finished her training, and is half in love with the surgeon who hires her. She sees his wife’s dead daughter more than once. At the end she is ready to swear on her deathbed to what she saw.",
           "clue": "Sees a child’s skipping-rope coiled on the stairs.",
           "firstAppearance": "The Shadowy Third",
           "relationships": [
@@ -9354,7 +9354,7 @@
           "id": "evidence",
           "name": "Proof",
           "canonicalName": "Evidence and testimony",
-          "summary": "Bierce begins with testimony and ends with a footprint; Freeman’s Henry tests the shadow by moving every piece of furniture; Dunbar’s husband believes a message he cannot explain. In each story somebody wants evidence, and in each the evidence is of a different kind.",
+          "summary": "In each story somebody wants evidence. Bierce begins with testimony and ends with a footprint. Freeman’s Henry tests the shadow by moving every piece of furniture. Dunbar’s husband believes a message that he cannot explain.",
           "development": "The early stories rely on witnesses and objects; in Dunbar’s two people compare what happened to each of them when the clock struck one, and find that it agrees."
         },
         {
@@ -9375,7 +9375,7 @@
           "id": "guilt",
           "name": "Guilt before a death",
           "canonicalName": "Guilt",
-          "summary": "Several stories turn on something done shortly before a death and never admitted: a quarrel in a study, a duel arranged as a trick, a child’s death her mother blames on her husband.",
+          "summary": "In several stories something was done shortly before a death and has never been admitted. There is a quarrel in a study, a duel arranged as a trick, and a child’s death that her mother blames on her husband.",
           "development": "No one is tried. The guilty die instead, and the stories leave open whether a ghost did it."
         },
         {
@@ -9389,7 +9389,7 @@
           "id": "narration",
           "name": "Who tells the story",
           "canonicalName": "Narration and storytelling",
-          "summary": "A clubman’s after-dinner yarn, a newspaper’s certainty, a nurse ready to swear on her deathbed, a dead woman’s first person. Each of these tellers wants to be believed, and each has a different reason for it.",
+          "summary": "The tellers include a man at a club after dinner, a local newspaper, a nurse who is ready to swear on her deathbed, and a dead woman. All of them want to be believed.",
           "development": "Dunbar’s story is told by the ghost herself, and in it the ghost does the kindest thing in the book."
         }
       ],
@@ -9416,7 +9416,7 @@
           "canonicalName": "Symbolic objects",
           "definition": "An object that the writer returns to several times, so that it comes to stand for an idea.",
           "bookDefinition": "A household object used as evidence, or to show what a character feels.",
-          "inThisBook": "A work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust and a skipping-rope on the stairs. In several of the stories it is something of this kind, which a housekeeper would notice first, that shows somebody has been there."
+          "inThisBook": "Small household things show that somebody has been there: a work-basket in disorder, gaps in a bookshelf, a shadow on a study wall, footprints in dust and a skipping-rope on the stairs."
         },
         {
           "id": "ellipsis",
@@ -9432,7 +9432,7 @@
           "canonicalName": "Frame narrative",
           "definition": "A story inside which another story is told, usually by one of the characters.",
           "bookDefinition": "A story told aloud by one character to others.",
-          "inThisBook": "Crawford’s Upper Berth is told over cigars, after dinner, to men who have run out of conversation, which lets the teller admit how frightened he was."
+          "inThisBook": "Crawford’s ‘The Upper Berth’ is told over cigars, after dinner, to men who have run out of conversation. The teller admits how frightened he was."
         },
         {
           "id": "gothic",
@@ -9440,7 +9440,7 @@
           "canonicalName": "Gothic machinery",
           "definition": "The usual properties of Gothic fiction, such as ruined houses, storms, locked rooms, ghosts and family secrets.",
           "bookDefinition": "The old haunted-house story set in newer, plainer houses.",
-          "inThisBook": "Studies, sickrooms, farmhouse closets, a steamship state-room, a shack on the plains. Few of these buildings are old, and hardly any are grand."
+          "inThisBook": "The stories are set in studies, sickrooms, farmhouse closets, a steamship state-room and a shack on the plains. Few of these buildings are old, and hardly any are grand."
         }
       ],
       "quotations": [
@@ -10184,14 +10184,14 @@
           "id": "imagination",
           "name": "Imagination",
           "canonicalName": "Imagination",
-          "summary": "Anne got through her early childhood by imagining things. She invented friends for herself, one in a glass bookcase door and another in an echo, and at Green Gables she gives everything a new name. Montgomery enjoys it, but she also makes a comedy of it. Anne frightens herself with a haunted wood that she has invented, and in order to act the part of Tennyson’s Elaine she sets off down the river in a leaking boat.",
+          "summary": "Anne got through her early childhood by imagining things. She invented friends for herself, one in a glass bookcase door and another in an echo, and at Green Gables she gives everything a new name. Some of it gets her into trouble. She frightens herself with a haunted wood that she has invented, and in order to act the part of Tennyson’s Elaine she sets off down the river in a leaking boat.",
           "development": "In the early chapters her imagination consoles her for the want of everything else. In the middle of the book it gets her into trouble. By the time she is fifteen she has begun to keep some of her thoughts to herself, because they are dear to her and she does not want them laughed at."
         },
         {
           "id": "language",
           "name": "Names",
           "canonicalName": "Language and naming",
-          "summary": "On the drive from the station Anne renames the neighbourhood, and her first act at Green Gables is to negotiate the spelling of her own name. She has been able to choose very little for herself, neither where she lived nor what she wore, but nobody can prevent her from calling a pond what she likes.",
+          "summary": "On the drive from the station Anne gives new names to the places that she passes. At Green Gables she asks to be called Cordelia. When Marilla refuses, she asks that her own name be spelled with an e.",
           "development": "Cordelia and the e in Chapter 3, the Lake of Shining Waters and the White Way of Delight on the drive, and Marilla goes on calling it Barry’s pond. In the last chapter the narrator uses Anne’s name for it."
         },
         {
@@ -10212,7 +10212,7 @@
           "id": "duty",
           "name": "Grief and sacrifice",
           "canonicalName": "Duty",
-          "summary": "Matthew dies in Chapter 37, with the newspaper report of the bank failure in his hand. Anne cannot cry at first, and is frightened by it. She has had very little happiness to lose until now. Her decision to stay with Marilla is called a sacrifice by other people. She will not have it called that, and she makes her plans with a good deal of pleasure.",
+          "summary": "Matthew dies in Chapter 37, with the newspaper report of the bank failure in his hand. Anne cannot cry at first, and is frightened by it. Other people call her decision to stay with Marilla a sacrifice. She will not have it called that, and she makes her plans with a good deal of pleasure.",
           "development": "In Chapter 36 everybody notices that Matthew looks tired. In Chapter 37 he dies, and Anne finds after a while that she can still laugh, and is ashamed of it until Mrs Allan speaks to her. In the last paragraph the narrator says that her horizons have closed in, and that she is content."
         }
       ],
@@ -10223,7 +10223,7 @@
           "canonicalName": "Free indirect style",
           "definition": "Third-person narration that takes on a character’s own words without saying so.",
           "bookDefinition": "Third-person narration that takes on a character’s own words without saying so.",
-          "inThisBook": "The narration shifts into Marilla’s vocabulary at the moments she would never speak aloud, such as her fear of what Mrs Rachel will say or her surprise at finding how fond she is of Anne. We often know what Marilla feels when Anne does not."
+          "inThisBook": "The narrator often gives Marilla’s thoughts in Marilla’s own words, such as her fear of what Mrs Rachel will say or her surprise at finding how fond she is of Anne. Anne does not know what Marilla is thinking."
         },
         {
           "id": "idiolect",
@@ -10231,7 +10231,7 @@
           "canonicalName": "Idiolect",
           "definition": "The way of speaking that belongs to one character, such as a favourite phrase or an odd turn of grammar.",
           "bookDefinition": "Giving each character a distinct and consistent way of speaking.",
-          "inThisBook": "Anne speaks in paragraphs, with long words that she has found in books; Matthew begins almost every sentence with ‘Well now’; Marilla answers in one flat line. A page of dialogue needs almost no attribution."
+          "inThisBook": "Anne speaks in paragraphs, with long words that she has found in books. Matthew begins almost every sentence with ‘Well now’. Marilla answers in one flat line. It is usually clear who is speaking."
         },
         {
           "id": "irony",
@@ -10239,7 +10239,7 @@
           "canonicalName": "Irony",
           "definition": "Saying one thing and meaning another, or a difference between what a character believes and what the reader knows.",
           "bookDefinition": "A narrator whose tone shows a judgement that is not stated.",
-          "inThisBook": "The first page describes a brook that grows well-conducted as it passes Mrs Rachel Lynde’s window. The narrator pretends to believe that even running water is afraid of her."
+          "inThisBook": "The first page describes a brook that becomes quiet and well-conducted as it passes Mrs Rachel Lynde’s door. The narrator explains that not even a brook could run past it ‘without due regard for decency and decorum’."
         },
         {
           "id": "allusion",
@@ -10247,7 +10247,7 @@
           "canonicalName": "Allusion",
           "definition": "A reference to another text, which can make a scene seem grander or funnier.",
           "bookDefinition": "A reference to another text, which can make a scene seem grander or funnier.",
-          "inThisBook": "Anne stages Tennyson’s Elaine in a leaky flat and nearly drowns, offers to recite ‘The Dog at His Master’s Grave’ at Sunday school, and closes the novel with a line of Browning. She is always hoping that life in Avonlea will turn out to be like the poems she has read."
+          "inThisBook": "Anne acts Tennyson’s Elaine in a leaking boat and nearly drowns, offers to recite ‘The Dog at His Master’s Grave’ at Sunday school, and closes the novel with a line of Browning."
         },
         {
           "id": "set-piece",
@@ -10263,7 +10263,7 @@
           "canonicalName": "The year as structure",
           "definition": "Marking the time of the story by the seasons and by yearly village events.",
           "bookDefinition": "Marking the time of the story by the seasons and by yearly village events.",
-          "inThisBook": "Blossom, harvest, the Sunday-school picnic, the winter concert and the examination timetable mark the passage of five years; chapters end with weather as often as with incident."
+          "inThisBook": "The story covers about five years. Time is marked by the apple blossom, the harvest, the Sunday-school picnic, the winter concert and the examinations."
         }
       ],
       "quotations": [
@@ -16009,7 +16009,7 @@
           "id": "outer-monstrosities",
           "name": "The Outer Monstrosities",
           "role": "What the defences are for",
-          "summary": "The name that Carnacki gives to the beings which he believes are waiting outside the human world and trying to get in. He never says what they look like.",
+          "summary": "This is the name that Carnacki gives to the beings which he believes are waiting outside the human world and trying to get in.",
           "clue": "Their nearness produces a spiritual sickness that is worse than physical pain.",
           "firstAppearance": "No. 1, The Gateway of the Monster",
           "relationships": [
@@ -16065,7 +16065,7 @@
           "name": "Admitting fear",
           "canonicalName": "Fear",
           "summary": "Carnacki describes his fear exactly: his hands sweat, his neck prickles, and he cannot think. He runs away more than once. He tells his friends all this without embarrassment, as part of the evidence.",
-          "development": "He is terrified in the Grey Room, and in the last story he is terrified in the chapel, where there turns out to be nothing but a machine."
+          "development": "He is terrified in the Grey Room, and again in the chapel in the last story, where the danger turns out to be a machine."
         }
       ],
       "techniques": [
@@ -16083,7 +16083,7 @@
           "canonicalName": "Refrain",
           "definition": "A line or phrase that is repeated at intervals.",
           "bookDefinition": "A phrase repeated at the same point in every story.",
-          "inThisBook": "Five of the stories end with ‘Out you go!’, and Dodgson calls it ‘the recognized formula’. After a hoof in a dark passage it is comforting to be sent home to bed."
+          "inThisBook": "Five of the stories end with ‘Out you go!’, and Dodgson calls it ‘the recognized formula’. Carnacki says it as he sends his friends home."
         },
         {
           "id": "symbolic-objects",
@@ -16107,7 +16107,7 @@
           "canonicalName": "Gothic machinery",
           "definition": "The usual properties of Gothic fiction, such as ruined houses, storms, locked rooms, ghosts and family secrets.",
           "bookDefinition": "Haunted-house stories in which the ghost is investigated as a job of work.",
-          "inThisBook": "Hodgson uses the settings of the traditional ghost story, among them an old manor, an Irish castle and a private chapel, and sends into them a man with a tape measure and a camera."
+          "inThisBook": "Hodgson uses the settings of the traditional ghost story, among them an old manor, an Irish castle and a private chapel. Carnacki goes into them with a tape measure and a camera."
         },
         {
           "id": "dialect",
@@ -16696,7 +16696,7 @@
           "id": "antipholus-ephesus",
           "name": "Antipholus of Ephesus",
           "role": "A merchant of Ephesus, married to Adriana",
-          "summary": "He is a respected merchant with a house and a wife, and in a single day he is locked out of the one, turned away by the other, arrested for debt and tied up as a madman. All the time he is telling the truth and nobody believes him, which is why he spends most of the play in a rage. His wife does have some reason to be jealous, for when he cannot get into his own house he goes to dine with the courtesan.",
+          "summary": "He is a respected merchant with a house and a wife. In a single day he is locked out of his house, turned away by his wife, arrested for debt and tied up as a madman. All the time he is telling the truth and nobody believes him, and he spends most of the play in a rage. His wife does have some reason to be jealous, for when he cannot get into his own house he goes to dine with the courtesan.",
           "clue": "He is locked out of his own house at dinner time, and sends for a crowbar.",
           "firstAppearance": "3.1",
           "relationships": [
@@ -23996,28 +23996,28 @@
           "name": "Appetite and habit",
           "canonicalName": "Appetite and habit",
           "summary": "Faustus says in Scene 5 that he serves his own appetite. Whenever he thinks of asking God to forgive him, the devils give him something to enjoy. They show him a dance, the Seven Deadly Sins, and Helen of Troy.",
-          "development": "Devils bring him crowns and rich clothes in Scene 5; the Sins are shown to him in Scene 6; he puts off his fears with a sleep in Scene 11; he asks for Helen in Scene 13."
+          "development": "Devils bring him crowns and rich clothes in Scene 5. The Sins are shown to him in Scene 6. He puts off his fears with a sleep in Scene 11, and asks for Helen in Scene 13."
         },
         {
           "id": "despair",
           "name": "Despair and repentance",
           "canonicalName": "Despair and repentance",
           "summary": "In the Christian teaching of the period, despair meant the belief that one’s sins were too great to be forgiven, and it was dangerous because it kept the sinner from asking. The Good Angel, the Old Man and the scholars all tell Faustus that God is merciful. He answers that his own case is beyond mercy. The play does not settle whether he is right.",
-          "development": "He resolves to ‘Despair in God’ in Scene 5; in Scene 13 he says ‘I do repent; and yet I do despair’; in Scene 14 he tells the scholars that his offence can never be pardoned."
+          "development": "He resolves to ‘Despair in God’ in Scene 5. In Scene 13 he says ‘I do repent; and yet I do despair’. In Scene 14 he tells the scholars that his offence can never be pardoned."
         },
         {
           "id": "religion",
           "name": "Grace, sin and the Reformation argument",
           "canonicalName": "Religion",
           "summary": "Wittenberg was the university where Martin Luther taught. Many Protestants in Marlowe’s time believed that people could be saved only by God’s grace, and that God had already decided who would be saved. The play does not say whether Faustus could have been saved. Critics do not agree.",
-          "development": "He leaves two verses of scripture unfinished in Scene 1; Lucifer tells him in Scene 6 that Christ cannot save him, ‘for he is just’; in Scene 14 he sees Christ’s blood in the sky and cannot reach it."
+          "development": "He leaves two verses of scripture unfinished in Scene 1. Lucifer tells him in Scene 6 that Christ cannot save him, ‘for he is just’. In Scene 14 he sees Christ’s blood in the sky and cannot reach it."
         },
         {
           "id": "time",
           "name": "Time",
           "canonicalName": "Time",
           "summary": "The bargain lasts for twenty-four years, and the play shows only a few days of them. The last hour is shown almost in full. The clock strikes eleven, then half past, and then twelve. Faustus asks for ‘a year, a month, a week’ or a day more.",
-          "development": "He proposes the term of twenty-four years himself in Scene 3, remarks on ‘the restless course That time doth run’ in Scene 11, and hears the clock strike in Scene 14."
+          "development": "He proposes the term of twenty-four years himself in Scene 3, and remarks on ‘the restless course That time doth run’ in Scene 11. He hears the clock strike in Scene 14."
         },
         {
           "id": "power",
@@ -24042,7 +24042,7 @@
           "canonicalName": "Blank verse",
           "definition": "Unrhymed iambic pentameter: lines of ten syllables with five stresses. Sentences often run on past the ends of the lines.",
           "bookDefinition": "Unrhymed iambic pentameter: lines of ten syllables with five stresses. Sentences often run on past the ends of the lines.",
-          "inThisBook": "Many of Marlowe’s lines are complete in themselves, and in Scene 1 they are heaped up into a list: ‘I’ll have them fly to India’, ‘I’ll have them read me strange philosophy’, ‘I’ll have them wall all Germany with brass’. The final speech breaks up the same metre with short lines, a line of Latin and cries that will not scan."
+          "inThisBook": "Many of Marlowe’s lines are complete in themselves. In Scene 1 several of them make a list: ‘I’ll have them fly to India’, ‘I’ll have them read me strange philosophy’, ‘I’ll have them wall all Germany with brass’. The final speech breaks the metre with short lines, a line of Latin and cries that will not scan."
         },
         {
           "id": "chorus",
@@ -25489,14 +25489,14 @@
           "id": "art-morality",
           "name": "Art and morality",
           "canonicalName": "Art and morality",
-          "summary": "The preface says that ‘there is no such thing as a moral or an immoral book’. Wilde wrote it to answer reviewers who had called the novel immoral. Yet the story itself might almost have been written to frighten us. A man does wrong, is damaged by a book, and comes to a bad end. Wilde admitted in a letter to a newspaper that there was a moral in it, and called this the only fault in the book.",
+          "summary": "The preface says that ‘there is no such thing as a moral or an immoral book’. Wilde wrote it to answer reviewers who had called the novel immoral. In the story a man does wrong, is damaged by a book, and comes to a bad end. Wilde admitted in a letter to a newspaper that there was a moral in it, and called this the only fault in the book.",
           "development": "Dorian lives as though life were an art. He admires his own calm, turns Sibyl’s death into a tragedy that he has watched, and is poisoned, as the narrator says, by a novel."
         },
         {
           "id": "double-life",
           "name": "The double life",
           "canonicalName": "The double life",
-          "summary": "Dorian is received in good houses, and spends other nights in taverns and opium dens under a false name. He enjoys the difference. He is not the only person in the novel with something to hide. Basil keeps back Dorian’s name, Alan Campbell has a secret that ruins him, and Lord Henry and his wife deceive each other as a matter of course.",
+          "summary": "Dorian is received in good houses, and spends other nights in taverns and opium dens under a false name. He enjoys the difference. Other people in the novel have something to hide as well. Basil keeps back Dorian’s name, Alan Campbell has a secret that ruins him, and Lord Henry and his wife deceive each other as a matter of course.",
           "development": "Basil confesses in the first chapter that he loves secrecy. Dorian locks up his picture in Chapter X, and in Chapter XV he sits at a dinner table a few hours after a dead body has been removed from his house."
         },
         {
@@ -26800,7 +26800,7 @@
           "name": "Blood and contagion",
           "canonicalName": "Blood and contagion",
           "summary": "Dracula boasts to Harker of the blood of his family. He lives by drinking other people’s, and those whom he has killed in this way become vampires too. The doctors try to save Lucy with blood from four men, and Arthur says that he feels as if they had been really married. When Dracula attacks Mina he makes her drink from a wound in his own chest, so that she will belong to him.",
-          "development": "The word is used for family and for descent in Chapter III, for medical treatment in Chapters X to XII, and for something like a horrible marriage in Chapter XXI."
+          "development": "The word is used for family and for descent in Chapter III. Chapters X to XII describe the transfusions. In Chapter XXI Dracula drinks Mina’s blood and makes her drink his."
         },
         {
           "id": "technology",
@@ -26845,7 +26845,7 @@
           "canonicalName": "Documentary form",
           "definition": "A narrative assembled entirely from papers, recordings and cuttings, with no outside narrator.",
           "bookDefinition": "A narrative assembled entirely from papers, recordings and cuttings, with no outside narrator.",
-          "inThisBook": "Journals, letters, telegrams, a ship’s log, a newspaper cutting, phonograph cylinders and a memorandum. Mina describes the Count’s death in her diary, and nobody tells us what became of him in between his appearances except the people who saw him."
+          "inThisBook": "The story is told in journals, letters, telegrams, a ship’s log, a newspaper cutting, phonograph cylinders and a memorandum. Mina describes the Count’s death in her diary. We know what he does only from the people who saw him."
         },
         {
           "id": "multiple-narrators",
@@ -26853,7 +26853,7 @@
           "canonicalName": "Multiple narrators",
           "definition": "Several first-person accounts, each limited to what that writer knew at the time.",
           "bookDefinition": "Several first-person accounts, each limited to what that writer knew at the time.",
-          "inThisBook": "Harker, Mina, Lucy, Seward and Van Helsing all write parts of the story. For half the book each of them knows something that the others need to know, and has no idea that it matters."
+          "inThisBook": "Harker, Mina, Lucy, Seward and Van Helsing all write parts of the story. For half the book each of them knows something that the others need to know, and does not realise it."
         },
         {
           "id": "dramatic-irony",
@@ -29690,7 +29690,7 @@
           "id": "isolation",
           "name": "Isolation",
           "canonicalName": "Isolation",
-          "summary": "The Frome farm is outside a village which is itself cut off for much of the year. Since the railway came, hardly anybody has gone past the door, and Ethan believes that this helped to destroy his mother. He has had to take down the ‘L’, the wing that joined the house to its barns, and the narrator sees in the reduced building an image of Ethan’s own body.",
+          "summary": "The Frome farm is outside a village which is itself cut off for much of the year. Since the railway came, hardly anybody has gone past the door, and Ethan believes that this helped to destroy his mother. He has had to take down the ‘L’, the wing that joined the house to its barns. The narrator compares the reduced building to Ethan’s own body.",
           "development": "Only the doctor and Mrs Hale still visit. Mrs Hale believes that the narrator is the first stranger to have entered the house for more than twenty years."
         }
       ],
@@ -29741,7 +29741,7 @@
           "canonicalName": "Understatement",
           "definition": "Describing terrible events in language that is deliberately too mild.",
           "bookDefinition": "Describing terrible events in language that is deliberately too mild.",
-          "inThisBook": "The villagers call the accident a ‘smash-up’, and Harmon Gow remarks that Ethan will ‘likely touch a hundred’ without seeing why this should shock anybody. Mrs Hale gives her opinion that Mattie ought to have died in the same mild voice in which she tells her other stories."
+          "inThisBook": "The villagers call the accident a ‘smash-up’, and Harmon Gow remarks that Ethan will ‘likely touch a hundred’. Mrs Hale gives her opinion that Mattie ought to have died in the same mild voice in which she tells her other stories."
         }
       ],
       "quotations": [
@@ -31825,7 +31825,7 @@
           "id": "pip",
           "name": "Pip",
           "role": "Philip Pirrip; narrator, blacksmith’s apprentice, then a gentleman on someone else’s money",
-          "summary": "Pip tells his own story as a middle-aged man and is hard on his younger self. The boy is ashamed of Joe, neglects him and avoids going home, and the narrator says so without excuses. He also describes the shame from within, so that we know what it felt like. His better actions include buying Herbert’s partnership in secret and standing by Magwitch when he has nothing to gain from it.",
+          "summary": "Pip tells his own story as a middle-aged man and is hard on his younger self. The boy is ashamed of Joe, neglects him and avoids going home, and the narrator says so without excuses. His better actions include buying Herbert’s partnership in secret and standing by Magwitch when he has nothing to gain from it.",
           "clue": "He could not pronounce his full name when he was small, and has been called by the short form of it ever since.",
           "firstAppearance": "Chapter 1",
           "relationships": [
@@ -32196,14 +32196,14 @@
           "id": "parents",
           "name": "Parents and substitutes",
           "canonicalName": "Parents and substitutes",
-          "summary": "Pip and Estella are both brought up by people who are not their parents. Pip has a harsh sister and a kind brother-in-law, and two older people take it on themselves to decide what will become of him. Magwitch calls himself Pip’s ‘second father’. Estella tells Miss Havisham that she is what she has been made. Each of the children has been used in somebody else’s quarrel with the world.",
+          "summary": "Pip and Estella are both brought up by people who are not their parents. Pip has a harsh sister and a kind brother-in-law, and two older people take it on themselves to decide what will become of him. Magwitch calls himself Pip’s ‘second father’. Estella tells Miss Havisham that she is what she has been made.",
           "development": "Miss Havisham instructs Estella to break men’s hearts in Chapter 12, and in Chapter 38 Estella is cold to her. Magwitch reveals himself in Chapter 39. In Chapters 50 and 51 Pip finds out that Magwitch is Estella’s father."
         },
         {
           "id": "memory",
           "name": "Memory and the older narrator",
           "canonicalName": "Memory",
-          "summary": "The narrator is much older than the Pip he describes, and knows how everything will turn out. He sometimes comments on his own past conduct, as he does at the end of Chapter 9 and the beginning of Chapter 14. He does not tell us in advance who his benefactor was. We share the young man’s mistake, although there are clues.",
+          "summary": "The narrator is much older than the Pip he describes, and knows how everything will turn out. He sometimes comments on his own past conduct, as he does at the end of Chapter 9 and the beginning of Chapter 14. He does not tell us in advance who his benefactor was, but there are clues.",
           "development": "The narrator stops at the end of Chapter 9 to speak about the ‘first link’ in a chain. In Chapter 27 he admits that he would have paid money to keep Joe away. At the end he says that he once thought Herbert unfit for business, and that the unfitness was perhaps in himself."
         }
       ],
@@ -32230,7 +32230,7 @@
           "canonicalName": "Symbolic objects",
           "definition": "An object that the writer returns to several times, so that it comes to stand for an idea.",
           "bookDefinition": "An object that keeps appearing, and that comes to have associations beyond its use.",
-          "inThisBook": "The file that Pip stole is shown to him by a stranger in Chapter 10. A leg-iron is the weapon in the attack on Mrs Joe. At Satis House the stopped clocks and the rotting bride-cake show that Miss Havisham has tried to make time stand still."
+          "inThisBook": "The file that Pip stole is shown to him by a stranger in Chapter 10. A leg-iron is the weapon in the attack on Mrs Joe. At Satis House every clock is stopped at twenty minutes to nine, and the bride-cake is rotting on the table."
         },
         {
           "id": "doubling",
@@ -32238,7 +32238,7 @@
           "canonicalName": "Doubling",
           "definition": "Characters who are made to resemble or mirror one another in some respects.",
           "bookDefinition": "Characters who are made to resemble or mirror one another in some respects.",
-          "inThisBook": "Miss Havisham and Magwitch each bring up a child, directly or from a distance, to settle an old score. Orlick, who is Pip’s age or a little older and works at the same forge, says aloud some of the resentments that Pip feels guilty about."
+          "inThisBook": "Miss Havisham and Magwitch each bring up a child, directly or from a distance, to settle an old score. Orlick and Pip work at the same forge. Orlick tells Pip that he was bullied and beaten while Pip was favoured."
         },
         {
           "id": "idiolect",
@@ -33009,7 +33009,7 @@
       "difficulty": 4,
       "lengthNote": "Four parts of eight to twelve chapters each, around 105,000 words, with prefatory documents by a publisher and by Gulliver himself",
       "openingLine": "My father had a small estate in Nottinghamshire: I was the third of five sons.",
-      "summary": "Lemuel Gulliver, a ship’s surgeon, describes four voyages between 1699 and 1715. He is shipwrecked in Lilliput, where the people are six inches high and he is taken for a giant. In Brobdingnag the people are giants, and he is shown at markets and kept as a pet by the queen. He then visits the flying island of Laputa and the countries near it, where he meets impractical scientists, the spirits of the dead and a race of immortals. His last voyage takes him to the Houyhnhnms, who are rational horses, and to the Yahoos, whom he recognises as human beings. He comes home unable to bear the smell of his own family. Swift has him report all this in the plain manner of a real travel book, without noticing how much of it tells against his own country and himself.",
+      "summary": "Lemuel Gulliver, a ship’s surgeon, describes four voyages between 1699 and 1715. He is shipwrecked in Lilliput, where the people are six inches high and he is taken for a giant. In Brobdingnag the people are giants, and he is shown at markets and kept as a pet by the queen. He then visits the flying island of Laputa and the countries near it, where he meets impractical scientists, the spirits of the dead and a race of immortals. His last voyage takes him to the Houyhnhnms, who are rational horses, and to the Yahoos, whom he recognises as human beings. He comes home unable to bear the smell of his own family. The book is written in the plain manner of a real travel book.",
       "referenceStyle": "part and chapter",
       "sourceText": {
         "label": "Standard Ebooks text of Gulliver’s Travels",
@@ -33345,7 +33345,7 @@
           "id": "don-pedro",
           "name": "Don Pedro de Mendez",
           "role": "The Portuguese captain who takes Gulliver home",
-          "summary": "Don Pedro’s ship picks up Gulliver after he has left the Houyhnhnms. He gives him food and clothes, puts up with his attempts to escape, takes him into his own house in Lisbon and lends him money for the journey home. Gulliver can hardly bear his smell. Swift lets us see how good a man he is, while Gulliver grants him only ‘some little portion of reason’, and this has made many readers doubt Gulliver’s final opinion of mankind.",
+          "summary": "Don Pedro’s ship picks up Gulliver after he has left the Houyhnhnms. He gives him food and clothes, puts up with his attempts to escape, takes him into his own house in Lisbon and lends him money for the journey home. Gulliver can hardly bear his smell, and grants him only ‘some little portion of reason’. Many readers have taken Don Pedro’s kindness as a reason to doubt Gulliver’s final opinion of mankind.",
           "clue": "A Portuguese captain, he takes a raving stranger into his own house in Lisbon and lends him twenty pounds.",
           "firstAppearance": "Part IV, Chapter XI",
           "relationships": [
@@ -33372,7 +33372,7 @@
           "id": "pride",
           "name": "Pride",
           "canonicalName": "Pride",
-          "summary": "In his last paragraph Gulliver says that he can put up with lawyers, pickpockets and politicians, but not with pride in a creature so full of faults. Pride is what he has met everywhere: in an emperor six inches high, in the scientists of Lagado, and in himself when he praised England to the king of Brobdingnag. By the end he is proud of having nothing in common with the rest of mankind.",
+          "summary": "In his last paragraph Gulliver says that he can put up with lawyers, pickpockets and politicians, but not with pride in a creature so full of faults. He has met pride in an emperor six inches high and in the scientists of Lagado. He showed it himself when he praised England to the king of Brobdingnag.",
           "development": "The emperor boasts of his titles in Part I; Gulliver boasts of his country in Part II; the Laputans think of nothing but their own calculations in Part III; Gulliver despises his neighbours in Part IV."
         },
         {
@@ -33411,7 +33411,7 @@
           "canonicalName": "Mock travel writing",
           "definition": "Imitating real travel books, with their dates, bearings, cargoes and vocabularies, to describe invented countries.",
           "bookDefinition": "Imitating real travel books, with their dates, bearings, cargoes and vocabularies, to describe invented countries.",
-          "inThisBook": "Each voyage begins with a ship, a date and a port, and the first edition had maps. William Dampier and other travellers had made books of this kind popular. Swift imitates their manner so closely that a reader has to be told by common sense, and not by the style, where the truth stops."
+          "inThisBook": "Each voyage begins with a ship, a date and a port, and the first edition had maps. William Dampier and other travellers had made books of this kind popular. Swift imitates their plain style."
         },
         {
           "id": "deadpan",
@@ -33427,7 +33427,7 @@
           "canonicalName": "Defamiliarisation",
           "definition": "Describing something familiar as if it were strange, without giving its usual name.",
           "bookDefinition": "Describing something familiar as if it were strange, without giving its usual name.",
-          "inThisBook": "The Lilliputian officers describe Gulliver’s watch as an engine that makes a noise like a water-mill. Later Gulliver describes lawyers to his master as a society of men brought up to prove that white is black. Each description is accurate as far as it goes, and leaves out the word that would make the thing seem normal."
+          "inThisBook": "The Lilliputian officers describe Gulliver’s watch as an engine that makes a noise like a water-mill. Later Gulliver describes lawyers to his master as a society of men brought up to prove that white is black. Neither description uses the ordinary word."
         },
         {
           "id": "escalation",
@@ -33435,7 +33435,7 @@
           "canonicalName": "Satirical escalation",
           "definition": "Putting things in order so that each is more shocking than the one before.",
           "bookDefinition": "Putting things in order so that each is more shocking than the one before.",
-          "inThisBook": "The rope-dancing and the eggs in Part I are easy to laugh at. The conversation about gunpowder in Part II is less so, and by Part IV the Houyhnhnms are debating whether to exterminate a human-looking race and the narrator sees nothing against it."
+          "inThisBook": "The satire becomes harsher. Part I makes fun of rope-dancing and a war about eggs. In Part II Gulliver offers the king gunpowder, and the king is horrified. In Part IV the Houyhnhnms debate whether to exterminate the Yahoos, who look like human beings, and Gulliver sees nothing wrong with it."
         },
         {
           "id": "false-document",
@@ -33443,7 +33443,7 @@
           "canonicalName": "Mock documents",
           "definition": "Prefaces, letters and publisher’s notes that pretend to prove that an invented story is true.",
           "bookDefinition": "Prefaces, letters and publisher’s notes that pretend to prove that an invented story is true.",
-          "inThisBook": "Sympson’s note says that Gulliver never told a lie. Gulliver’s letter says that Sympson has allowed the book to be falsified. A reader who takes them both at their word does not know what to believe before the first voyage has begun."
+          "inThisBook": "Sympson’s note says that Gulliver never told a lie. Gulliver’s letter says that Sympson has allowed the book to be falsified. The two cannot both be right."
         },
         {
           "id": "measurement",
@@ -33451,7 +33451,7 @@
           "canonicalName": "Exact measurement",
           "definition": "Giving precise numbers where a rough idea would be enough.",
           "bookDefinition": "Giving precise numbers where a rough idea would be enough.",
-          "inThisBook": "The Lilliputians work out from Gulliver’s height that he needs as much food as 1,724 of them. The spot on a Struldbrug’s forehead is the size of a silver threepence. Swift keeps up this kind of arithmetic in all four voyages, and it makes the impossible countries sound as if somebody had been there with a ruler."
+          "inThisBook": "The Lilliputians work out from Gulliver’s height that he needs as much food as 1,724 of them. The spot on a Struldbrug’s forehead is the size of a silver threepence. Swift gives figures of this kind in all four voyages."
         }
       ],
       "quotations": [
@@ -38418,7 +38418,7 @@
       "difficulty": 3,
       "lengthNote": "About 3,300 lines in five acts, with a speech by Rumour before the first act and an epilogue after the last",
       "openingLine": "Open your ears; for which of you will stop",
-      "summary": "The rebellion Hotspur led has failed at Shrewsbury, but the war goes on. Northumberland, Hotspur’s father, raises a second rising with the Archbishop of York and then withdraws to Scotland, and Prince John ends it at Gaultree Forest by promising the rebels redress and arresting them once their army has gone home. King Henry, sleepless and ill, fears what his son will be as king. Prince Hal keeps company with Falstaff less and less; Falstaff, older and poorer, recruits soldiers in Gloucestershire, borrows a thousand pounds from an old acquaintance, Justice Shallow, and rides to London when the King dies, expecting to be made great. The new King Henry V keeps the Lord Chief Justice who once sent him to prison, and in the street after his coronation tells Falstaff he does not know him.",
+      "summary": "The rebellion Hotspur led has failed at Shrewsbury, but the war goes on. Northumberland, Hotspur’s father, plans a second rising with the Archbishop of York and then withdraws to Scotland. Prince John ends it at Gaultree Forest: he promises the rebels redress, and arrests them once their army has gone home. King Henry is ill and cannot sleep, and fears what his son will be as king. Prince Hal keeps company with Falstaff less and less. Falstaff, older and poorer, recruits soldiers in Gloucestershire and borrows a thousand pounds from an old acquaintance, Justice Shallow. When the King dies he rides to London expecting to be made great. The new King Henry V keeps the Lord Chief Justice who once sent him to prison, and in the street after his coronation tells Falstaff he does not know him.",
       "referenceStyle": "act, scene and line of the Astor Library Edition, with Rumour’s induction numbered 1.0",
       "sourceText": {
         "label": "Project Gutenberg text of the Complete Works of William Shakespeare (eBook 100)",
@@ -38785,7 +38785,7 @@
           "id": "shallow",
           "name": "Justice Shallow",
           "role": "A country justice in Gloucestershire",
-          "summary": "A thin old man who knew Falstaff at Clement’s Inn fifty-five years ago, by his cousin Silence’s count, and talks endlessly of the wild days they had. Falstaff says that every third word is a lie. He presents the recruits, entertains Falstaff twice, and lends him a thousand pounds in the hope of advancement at court.",
+          "summary": "He is a thin old man who knew Falstaff at Clement’s Inn fifty-five years ago, by his cousin Silence’s count, and talks endlessly of the wild days they had. Falstaff says that every third word is a lie. He presents the recruits, entertains Falstaff twice, and lends him a thousand pounds in the hope of advancement at court.",
           "clue": "He asks in one breath whether an old archer is dead and what a yoke of bullocks fetches at Stamford fair.",
           "firstAppearance": "3.2",
           "relationships": [
@@ -38831,7 +38831,7 @@
           "id": "doll",
           "name": "Doll Tearsheet",
           "role": "Falstaff’s companion at the Boar’s Head",
-          "summary": "She fights Pistol with better insults than he has, calls Falstaff a muddy conger, and then sits on his knee and tells him she loves him better than any young man. She is arrested in the last act after a man has been killed.",
+          "summary": "She trades insults with Pistol, calls Falstaff a muddy conger, and then sits on his knee and tells him she loves him better than any young man. She is arrested in the last act after a man has been killed.",
           "clue": "She tells an old man to begin patching up his body for heaven, and is told not to speak like a death’s-head.",
           "firstAppearance": "2.4",
           "relationships": [
@@ -38857,7 +38857,7 @@
           "id": "pistol",
           "name": "Pistol",
           "role": "Falstaff’s ancient (ensign)",
-          "summary": "A swaggerer who talks in scraps of old plays, Latin and Italian. He is thrown downstairs at the Boar’s Head, rides to Gloucestershire with the news of the King’s death, and goes to the Fleet with Falstaff.",
+          "summary": "He is a swaggerer who talks in scraps of old plays, Latin and Italian. He is thrown downstairs at the Boar’s Head, rides to Gloucestershire with the news of the King’s death, and goes to the Fleet with Falstaff.",
           "clue": "He asks ‘Under which king?’ and quotes the playhouse on hollow pampered jades of Asia.",
           "firstAppearance": "2.4",
           "relationships": [
@@ -38876,7 +38876,7 @@
           "id": "lady-percy",
           "name": "Lady Percy",
           "role": "Hotspur’s widow",
-          "summary": "In one speech she remembers her husband so vividly that the young men of England copied even the thickness of his speech, and tells his father that he broke his word to his son. She persuades Northumberland not to fight.",
+          "summary": "She remembers in one speech how the young men of England copied her husband, even the thickness of his speech. She tells his father that he broke his word to his son, and persuades him not to fight.",
           "clue": "She says her husband was the glass in which the noble youth did dress themselves.",
           "firstAppearance": "2.3",
           "relationships": [
@@ -38894,7 +38894,7 @@
           "id": "feeble",
           "name": "Francis Feeble",
           "role": "A woman’s tailor, recruited by Falstaff",
-          "summary": "The one recruit who does not try to buy his way out. He answers Falstaff’s jokes about his trade with plain courage.",
+          "summary": "He is the one recruit who does not try to buy his way out. He answers Falstaff’s jokes about his trade with plain courage.",
           "clue": "He says a man can die but once and that ‘he that dies this year is quit for the next’.",
           "firstAppearance": "3.2",
           "relationships": [
@@ -40178,7 +40178,7 @@
           "canonicalName": "Anaphora",
           "definition": "Beginning successive clauses with the same word.",
           "bookDefinition": "Beginning successive clauses with the same word.",
-          "inThisBook": "In 1.2 Henry throws the Dauphin’s joke back at him by repeating the word: it will ‘mock out of their dear husbands; / Mock mothers from their sons, mock castles down’. In 4.3 the repeated ‘we’ puts the King and his soldiers on the same footing: ‘We few, we happy few, we band of brothers’."
+          "inThisBook": "In 1.2 Henry repeats the word ‘mock’ in his answer to the Dauphin’s joke: it will ‘mock out of their dear husbands; / Mock mothers from their sons, mock castles down’. In 4.3 he repeats ‘we’, and includes his soldiers in it: ‘We few, we happy few, we band of brothers’."
         },
         {
           "id": "juxtaposition",
@@ -41091,7 +41091,7 @@
           "id": "jane",
           "name": "Jane Eyre",
           "role": "Orphan, pupil, governess, heiress, narrator",
-          "summary": "Small, plain and poor by her own account, Jane does not think that this ought to matter, and says so to people who could dismiss her. She has a strong sense of justice from childhood, and argues with nearly everyone she respects. She wants to be loved and wants to be independent, and twice leaves a man who offers her only one of the two. As a narrator she is candid about her mistakes and her jealousy, and tells the reader when she has kept something back from the other characters.",
+          "summary": "Small, plain and poor by her own account, Jane does not think that this ought to matter, and says so to people who could dismiss her. She argues with nearly everyone she respects. She wants to be loved and wants to be independent, and she leaves both Rochester and St John Rivers rather than give up either. As a narrator she is candid about her mistakes and her jealousy, and tells the reader when she has kept something back from the other characters.",
           "clue": "She is locked in a red room at the age of ten, and teaches a French child at eighteen.",
           "firstAppearance": "Chapter 1",
           "relationships": [
@@ -41367,7 +41367,7 @@
           "id": "independence",
           "name": "Independence and equality",
           "canonicalName": "Independence",
-          "summary": "Jane asks for love and for equality, and will not take the first without the second. She tells Rochester in Chapter 23 that their spirits are equal, and once they are engaged she finds that jewels and silk dresses make her feel more like a possession. The difficulty is practical as well as moral, since he has everything and she has nothing. When she returns to him she has money, relations and a choice, and he is the one who needs help.",
+          "summary": "Jane asks for love and for equality, and will not take the first without the second. She tells Rochester in Chapter 23 that their spirits are equal. Once they are engaged he buys her jewels and silk dresses, and she dislikes it, since he has everything and she has nothing. When she returns to him she has money and relations of her own, and he is the one who needs help.",
           "development": "Jane tells Mrs Reed the truth in Chapter 4. She refuses to be Rochester’s mistress in Chapter 27 and St John’s wife in Chapter 35, and in Chapter 37 she can say that she is her own mistress."
         },
         {
@@ -41388,14 +41388,14 @@
           "id": "confinement",
           "name": "Rooms, locks and confinement",
           "canonicalName": "Confinement",
-          "summary": "At ten Jane is locked in the red-room for losing her temper. At eighteen she lives below a room in which another woman is locked up, and which nobody will explain to her. Critics since Gilbert and Gubar have compared the two: both are described as animals, and both have been put where the household need not think about them. The rooms in which Jane is shut up or shut out, window-seats, corridors, a doorstep in the rain, tell us at each stage how much freedom she has.",
+          "summary": "At ten Jane is locked in the red-room for losing her temper. At eighteen she lives below a room in which another woman is locked up, and which nobody will explain to her. Critics since Gilbert and Gubar have compared the two: both are described as animals, and both have been put where the household need not think about them.",
           "development": "Jane is locked up in Chapter 2. In Chapter 12 she looks out from the roof at Thornfield and wishes that she could see further. In Chapter 26 she is taken into the room where Bertha is kept."
         },
         {
           "id": "class",
           "name": "Class, money and the governess",
           "canonicalName": "Class and money",
-          "summary": "A governess had to be educated like a lady and was paid like an upper servant, and Blanche Ingram and her mother discuss the whole class of them in Jane’s hearing. Jane is acutely conscious of rank and is not free from snobbery herself, as she admits when she first sees her pupils at Morton. The novel is frank about money. Rochester married for it, on his father’s orders, and it is a legacy that makes Jane’s independence more than a state of mind.",
+          "summary": "A governess had to be educated like a lady and was paid like an upper servant. Blanche Ingram and her mother discuss the whole class of them in Jane’s hearing. Jane is acutely conscious of rank and is not free from snobbery herself, as she admits when she first sees her pupils at Morton. Rochester married for money, on his father’s orders. Jane becomes independent when an uncle leaves her a fortune.",
           "development": "At Gateshead Jane is told that she is less than a servant because she does nothing for her keep. At Thornfield she earns thirty pounds a year. In Chapter 33 she becomes rich."
         },
         {
@@ -42322,7 +42322,7 @@
           "id": "utterson",
           "name": "Gabriel John Utterson",
           "role": "Lawyer and friend of Jekyll, through whom most of the story is seen",
-          "summary": "An undemonstrative lawyer who drinks gin when he is alone to control his liking for wine, and who does not judge other people’s conduct. He is loyal to Jekyll and frightened of scandal on his behalf. He explains what he learns by the troubles he knows from his profession, chiefly blackmail and forgery. All the first eight chapters stay close to what he knows.",
+          "summary": "He is an undemonstrative lawyer who drinks gin when he is alone to control his liking for wine, and who does not judge other people’s conduct. He is loyal to Jekyll and frightened of scandal on his behalf. He explains what he learns by the troubles he knows from his profession, chiefly blackmail and forgery. All the first eight chapters stay close to what he knows.",
           "clue": "A lawyer who drinks gin alone ‘to mortify a taste for vintages’, and who takes his friend’s secret to be blackmail.",
           "firstAppearance": "Story of the Door",
           "relationships": [
@@ -42369,7 +42369,7 @@
           "id": "jekyll",
           "name": "Dr Henry Jekyll",
           "role": "Physician, and the author of the final statement",
-          "summary": "A wealthy and well-regarded doctor of about fifty, with ‘every mark of capacity and kindness’. From his youth he has hidden pleasures that he thought unworthy of his position, and he looks for a way to enjoy them without shame or risk. He says in his statement that Hyde was wholly evil, but that he himself remained the same mixture of good and bad as before. The only full account of what he did is his own.",
+          "summary": "He is a wealthy and well-regarded doctor of about fifty, with ‘every mark of capacity and kindness’. From his youth he has hidden pleasures that he thought unworthy of his position, and he looks for a way to enjoy them without shame or risk. He says in his statement that Hyde was wholly evil, but that he himself remained the same mixture of good and bad as before. The only full account of what he did is his own.",
           "clue": "A celebrated doctor of fifty who finds one morning that the hand on his bedclothes is not his own.",
           "firstAppearance": "Dr. Jekyll Was Quite at Ease",
           "relationships": [
@@ -42447,7 +42447,7 @@
           "id": "lanyon",
           "name": "Dr Hastie Lanyon",
           "role": "Physician, Jekyll’s contemporary and critic",
-          "summary": "A hearty, red-faced and successful doctor, once a close friend of Jekyll and Utterson. He fell out with Jekyll over ideas he calls ‘unscientific balderdash’. After he has seen Hyde turn into Jekyll he tells Utterson that he has had a shock and will never recover, and he dies soon afterwards.",
+          "summary": "He is a hearty, red-faced and successful doctor, once a close friend of Jekyll and Utterson. He fell out with Jekyll over ideas he calls ‘unscientific balderdash’. After he has seen Hyde turn into Jekyll he tells Utterson that he has had a shock and will never recover, and he dies soon afterwards.",
           "clue": "A red-faced doctor who dismisses his old friend’s ideas as balderdash, and who dies within weeks of seeing them proved.",
           "firstAppearance": "Search for Mr. Hyde",
           "relationships": [
@@ -42474,7 +42474,7 @@
           "id": "enfield",
           "name": "Richard Enfield",
           "role": "A well-known man about town, Utterson’s distant kinsman",
-          "summary": "A man about town and a distant relation of Utterson, who joins him every Sunday for a walk on which they hardly speak. He tells the story of Hyde and the child, and has a rule against asking questions about other people’s affairs. He is with Utterson again in ‘Incident at the Window’.",
+          "summary": "He is a man about town and a distant relation of Utterson, who joins him every Sunday for a walk on which they hardly speak. He tells the story of Hyde and the child, and has a rule against asking questions about other people’s affairs. He is with Utterson again in ‘Incident at the Window’.",
           "clue": "He tells the story that starts the whole investigation, and then agrees never to mention it again.",
           "firstAppearance": "Story of the Door",
           "relationships": [
@@ -42570,14 +42570,14 @@
           "id": "evidence",
           "name": "Documents and testimony",
           "canonicalName": "Evidence and testimony",
-          "summary": "Much of the evidence is on paper: a will, a cheque, a letter, two samples of handwriting, a sealed envelope and a written statement. Utterson collects them as a lawyer would. The last two chapters are documents by Lanyon and Jekyll, read after their writers have died or disappeared, so that nobody can ask them any questions.",
+          "summary": "Much of the evidence is on paper: a will, a cheque, a letter, two samples of handwriting, a sealed envelope and a written statement. Utterson collects them as a lawyer would. The last two chapters are documents by Lanyon and Jekyll, and are read after their writers have died or disappeared.",
           "development": "Utterson already holds the will in the second chapter. The letter from ‘Hyde’ and Lanyon’s envelope join it in his safe, and he goes home at the end of ‘The Last Night’ to read Lanyon’s narrative and Jekyll’s statement."
         },
         {
           "id": "city",
           "name": "London",
           "canonicalName": "London",
-          "summary": "Jekyll’s house has a handsome front door on a square of old houses and a neglected back door on a side street, and Utterson does not at first know that Enfield’s story concerns the same building. Hyde’s rooms are in Soho, which Utterson sees through a brown fog as ‘like a district of some city in a nightmare’. Lanyon lives in Cavendish Square, among other successful doctors.",
+          "summary": "Jekyll’s house has a handsome front door on a square of old houses and a neglected back door on a side street. Enfield does not know at first that they belong to the same house, and Utterson does. Hyde’s rooms are in Soho, which Utterson sees through a brown fog as ‘like a district of some city in a nightmare’. Lanyon lives in Cavendish Square, among other successful doctors.",
           "development": "The story begins at the back door and ends in the laboratory behind it. In between, Utterson visits the respectable front of the house, takes the police to Soho, and speaks to Jekyll from the court."
         },
         {
@@ -48620,7 +48620,7 @@
       "difficulty": 4,
       "lengthNote": "Twenty-three poems in 1798, opening with ‘The Rime of the Ancyent Marinere’ and closing with ‘Tintern Abbey’; the Astor edition adds poems from the 1800 volume",
       "openingLine": "It is an ancyent Marinere, And he stoppeth one of three.",
-      "summary": "Wordsworth and Coleridge published this book in 1798 without their names on it. Coleridge’s ‘Rime of the Ancyent Marinere’ comes first. Most of the other poems are by Wordsworth, and many are about people who had seldom been treated seriously in verse: a soldier’s widow on the roads, an old huntsman who cannot cut through a root, a shepherd who has sold all his sheep but one, a boy sent for the doctor who spends the night listening to the owls. The language is mostly plain and the metres are often those of ballads. The last poem, ‘Tintern Abbey’, is different, a meditation of about a hundred and sixty lines in blank verse on a return to the Wye.",
+      "summary": "Wordsworth and Coleridge published this book in 1798 without their names on it. Coleridge’s ‘Rime of the Ancyent Marinere’ comes first. Most of the other poems are by Wordsworth, and many are about poor people. They include a soldier’s widow on the roads, an old huntsman who cannot cut through a root, and a shepherd who has sold all his sheep but one. In another a boy is sent for the doctor and spends the night listening to the owls. The language is mostly plain and the metres are often those of ballads. The last poem, ‘Tintern Abbey’, is different. It is about a hundred and sixty lines of blank verse on a return to the Wye.",
       "referenceStyle": "poem title, and the Astor Library Edition’s line numbers where the poem is long enough to need them",
       "sourceText": {
         "label": "Project Gutenberg text of Lyrical Ballads, With a Few Other Poems (eBook 9622)",
@@ -48813,7 +48813,7 @@
           "id": "thorn-narrator",
           "name": "The narrator of ‘The Thorn’",
           "role": "A retired sea captain with time on his hands",
-          "summary": "Wordsworth explained in a note that he had imagined a retired captain of a small trading ship, a man of ‘slow faculties and deep feelings’, living in a village where he was not born. He is exact about the size of the pond and vague about everything that matters. He once took a woman in a cloak for a jutting crag, and ran towards her for shelter from the rain.",
+          "summary": "Wordsworth explained in a note that he had imagined a retired captain of a small trading ship, a man of ‘slow faculties and deep feelings’. He lives in a village where he was not born. He is exact about the size of the pond, and says that he does not know much else. He once took a woman in a cloak for a jutting crag, and ran towards her for shelter from the rain.",
           "clue": "He has measured the pond, and found it ‘three feet long, and two feet wide’.",
           "firstAppearance": "The Thorn",
           "relationships": [
@@ -49011,7 +49011,7 @@
           "canonicalName": "Blank verse",
           "definition": "Five-stress lines without rhyme, the metre of Milton and of English drama.",
           "bookDefinition": "Five-stress lines without rhyme, the metre of Milton and of English drama.",
-          "inThisBook": "Several poems in the book are in blank verse, among them ‘The Foster-Mother’s Tale’, ‘The Nightingale’ and ‘The Dungeon’. ‘Tintern Abbey’ is the longest of Wordsworth’s, and its sentences run on through many lines, with qualifications and second thoughts that would not fit into a ballad stanza."
+          "inThisBook": "Several poems in the book are in blank verse, which means unrhymed lines of ten syllables. Among them are ‘The Foster-Mother’s Tale’, ‘The Nightingale’ and ‘The Dungeon’. ‘Tintern Abbey’ is the longest of Wordsworth’s, and its sentences run on through many lines."
         },
         {
           "id": "dialogue",
@@ -49928,7 +49928,7 @@
           "id": "class",
           "name": "Belief",
           "canonicalName": "Class and money",
-          "summary": "James’s professors say that there are no such things as ghosts, and the servants and country people know better. He does not ask us to think that the uneducated are wiser in general. They have lived near the place for a long time, and have heard what happened to the last person who went there.",
+          "summary": "James’s professors say that there are no such things as ghosts, and the servants and country people know better. They have lived near the place for a long time, and have heard what happened to the last person who went there.",
           "development": "In the early stories the warnings are not understood. In ‘A Warning to the Curious’ the victim is told the whole legend, and digs all the same."
         },
         {
@@ -50636,7 +50636,7 @@
           "id": "duncan",
           "name": "Duncan",
           "role": "King of Scotland",
-          "summary": "A gracious and trusting king, who says of the traitor Cawdor that ‘he was a gentleman on whom I built an absolute trust’ just as Macbeth, the new Cawdor, comes in. Macbeth himself says that Duncan has been ‘clear in his great office’. In Holinshed’s Chronicles, Shakespeare’s source, Duncan is a younger man and a weak ruler, too lenient to keep order.",
+          "summary": "He is a gracious and trusting king, who says of the traitor Cawdor that ‘he was a gentleman on whom I built an absolute trust’ just as Macbeth, the new Cawdor, comes in. Macbeth himself says that Duncan has been ‘clear in his great office’. In Holinshed’s Chronicles, Shakespeare’s source, Duncan is a younger man and a weak ruler, too lenient to keep order.",
           "clue": "He says there is ‘no art / To find the mind’s construction in the face’, praises the sweet air at his host’s castle, and is murdered there that night.",
           "firstAppearance": "1.2",
           "relationships": [
@@ -50692,7 +50692,7 @@
           "id": "malcolm",
           "name": "Malcolm",
           "role": "Duncan’s elder son, Prince of Cumberland",
-          "summary": "Named heir in 1.4, which Macbeth at once treats as an obstacle. He leaves for England after his father’s murder and becomes cautious: he tests Macduff by describing himself as a worse ruler than Macbeth, and only takes it back when Macduff despairs of Scotland. He leads the army that defeats Macbeth and speaks the last lines of the play.",
+          "summary": "Duncan names him heir in 1.4, and Macbeth at once treats him as an obstacle. He leaves for England after his father’s murder and becomes cautious. He tests Macduff by describing himself as a worse ruler than Macbeth, and only takes it back when Macduff despairs of Scotland. He leads the army that defeats Macbeth and speaks the last lines of the play.",
           "clue": "He flees to England after his father’s murder, tests a loyal thane by slandering himself, and has his soldiers hew down boughs to carry before them.",
           "firstAppearance": "1.2",
           "relationships": [
@@ -50778,7 +50778,7 @@
           "id": "ambition",
           "name": "Ambition",
           "canonicalName": "Ambition",
-          "summary": "Macbeth’s ambition is in place before Lady Macbeth speaks to him: he starts at the witches’ greeting in 1.3 and asks the stars to hide his ‘black and deep desires’ in 1.4. The desire alone does not decide him. In 1.7 he sets it against his duties to Duncan as kinsman, subject and host, admits that ‘vaulting ambition’ is his only motive, and gives up the plan until his wife argues him round.",
+          "summary": "Macbeth’s ambition is in place before Lady Macbeth speaks to him. He starts at the witches’ greeting in 1.3 and asks the stars to hide his ‘black and deep desires’ in 1.4. In 1.7 he sets it against his duties to Duncan as kinsman, subject and host, and admits that ‘vaulting ambition’ is his only motive. He gives up the plan until his wife argues him round.",
           "development": "It is a thought in 1.3 and a matter for argument in 1.7. By 3.4 Macbeth says that he is so far ‘in blood’ that going back would be as tedious as going on, and his aim has changed from winning the crown to keeping it."
         },
         {
@@ -58025,7 +58025,7 @@
           "canonicalName": "Catalogue",
           "definition": "A long list. The writer names more items than the sense requires, usually for emphasis or for comedy.",
           "bookDefinition": "A long list, which gains its force from the number of its items.",
-          "inThisBook": "He lists a year’s allowance of clothing item by item: two coarse linen shirts, a pair of linen trousers, a jacket, a pair of winter trousers, one pair of stockings and one pair of shoes. No comment is needed for the reader to see how little it is."
+          "inThisBook": "He lists a year’s allowance of clothing item by item: two coarse linen shirts, a pair of linen trousers, a jacket, a pair of winter trousers, one pair of stockings and one pair of shoes. He makes no comment on it."
         },
         {
           "id": "biblical-allusion",
@@ -58756,7 +58756,7 @@
       "difficulty": 4,
       "lengthNote": "About 44,000 words in Garnett’s English: eleven chapters of argument, then ten chapters of story set some sixteen years earlier",
       "openingLine": "I am a sick man.... I am a spiteful man. I am an unattractive man.",
-      "summary": "A retired official of forty, living on a small legacy in a corner of St Petersburg, writes notes that he says nobody will read. In the first part he argues against the belief that people would behave well if only they understood their own interests. A man will choose to harm himself, he says, simply to prove that he is a man and not a piano-key. In the second he remembers what happened when he was twenty-four: a feud with an officer on the Nevsky, a disastrous farewell dinner, and a night with a young woman called Liza, whom he moves with a speech and then humiliates. He calls himself an anti-hero, and many later writers recognised themselves in him.",
+      "summary": "A retired official of forty, living on a small legacy in a corner of St Petersburg, writes notes that he says nobody will read. In the first part he argues against the belief that people would behave well if only they understood their own interests. A man will choose to harm himself, he says, simply to prove that he is a man and not a piano-key. In the second part he remembers what happened when he was twenty-four. He has a feud with an officer on the Nevsky, and a farewell dinner goes badly. He spends a night with a young woman called Liza, whom he moves with a speech and then humiliates. He calls himself an anti-hero.",
       "referenceStyle": "part and chapter, as the book numbers them: Part I (Underground), chapters I to XI; Part II (À Propos of the Wet Snow), chapters I to X",
       "sourceText": {
         "label": "Project Gutenberg text of White Nights and Other Stories, translated by Constance Garnett (eBook 36034)",
@@ -63002,7 +63002,7 @@
           "id": "class",
           "name": "Rank and connection",
           "canonicalName": "Class and money",
-          "summary": "Elizabeth is a gentleman’s daughter, as she tells Lady Catherine, but her mother’s family are in trade: one uncle is an attorney in Meryton, and another lives near his warehouses in Cheapside. Darcy speaks of this as a ‘degradation’ when he proposes to her. The uncle in trade, Mr Gardiner, turns out to be better bred than Lady Catherine, and Darcy comes to like and respect him. Austen keeps the distinctions of rank and asks whether people deserve theirs.",
+          "summary": "Elizabeth is a gentleman’s daughter, as she tells Lady Catherine, but her mother’s family are in trade: one uncle is an attorney in Meryton, and another lives near his warehouses in Cheapside. Darcy speaks of this as a ‘degradation’ when he proposes to her. The uncle in Cheapside, Mr Gardiner, turns out to be better bred than Lady Catherine, and Darcy comes to like and respect him.",
           "development": "Caroline Bingley laughs at the Cheapside uncle in Chapter 8. Darcy raises the same objection in his proposal in Chapter 34, meets the Gardiners in Chapter 43, and hears his own old arguments from his aunt’s report of her visit in Chapter 58."
         },
         {
@@ -63034,7 +63034,7 @@
           "canonicalName": "Free indirect style",
           "definition": "Third-person narration that takes on the thoughts and words of a character without saying ‘she thought’.",
           "bookDefinition": "Third-person narration that takes on the thoughts and words of a character without saying ‘she thought’.",
-          "inThisBook": "Much of the story is told as Elizabeth sees it, and her opinions are not always marked as hers. When we read in Chapter 17 that patience with Darcy was ‘injury to Wickham’, nobody warns us that this is only what she thinks. In Chapter 36, when she goes back over what he said, readers often go back too."
+          "inThisBook": "Much of the story is told as Elizabeth sees it, and her opinions are not always marked as hers. When we read in Chapter 17 that patience with Darcy was ‘injury to Wickham’, this is only what she thinks. In Chapter 36 she goes back over what Wickham said."
         },
         {
           "id": "irony",
@@ -64349,7 +64349,7 @@
           "canonicalName": "Symbolic objects",
           "definition": "An object that the writer returns to several times, so that it comes to stand for an idea.",
           "bookDefinition": "Objects that matter both to the plot and to the meaning of the book.",
-          "inThisBook": "The Indian knife belongs to the twins, is stolen by Tom, and is used to kill the Judge. The glass strips on which Wilson keeps his fingerprints seem to be the toys of an eccentric, until he holds them up in court."
+          "inThisBook": "The Indian knife belongs to the twins, is stolen by Tom, and is used to kill the Judge. The town laughs at Wilson for keeping fingerprints on strips of glass. At the trial he uses them to show who the murderer is."
         }
       ],
       "quotations": [
@@ -65281,7 +65281,7 @@
           "canonicalName": "Irony",
           "definition": "Saying one thing and meaning another, or a difference between what a character believes and what the reader knows.",
           "bookDefinition": "Saying one thing and meaning another, often the opposite.",
-          "inThisBook": "Henry wishes for a wound as proof of his courage, and is given one while running away. The regiment is chosen for its most famous charge because nobody thinks that it matters whether it is destroyed."
+          "inThisBook": "Henry wishes for a wound as proof of his courage, and is given one while running away. The regiment is chosen for its most famous charge because the officer in charge says that he can spare it best."
         },
         {
           "id": "epithets",
@@ -68950,7 +68950,7 @@
           "canonicalName": "Circumstantial realism",
           "definition": "Making an invented story believable by giving many ordinary details.",
           "bookDefinition": "Making an invented story believable by giving many ordinary details.",
-          "inThisBook": "He tells us what was on each raft, how many days it took him to make a plank, and how he burnt his first good pot by accident. Nobody would invent anything so dull, or so a reader is inclined to think."
+          "inThisBook": "He tells us what was on each raft, how many days it took him to make a plank, and how he burnt his first good pot by accident. The first edition gave the book as Crusoe’s own account, ‘written by himself’, and did not name Defoe."
         },
         {
           "id": "providential-reading",
@@ -70219,7 +70219,7 @@
           "canonicalName": "Oxymoron",
           "definition": "Two contradictory words put together in one phrase.",
           "bookDefinition": "Two contradictory words put together in one phrase.",
-          "inThisBook": "Romeo’s ‘loving hate’ and ‘cold fire’ in 1.1 are the common phrases of love poetry. In 3.2 Juliet calls him ‘beautiful tyrant’ and ‘damned saint’ when she has just learned that he has killed her cousin, and the contradictions describe what she actually feels."
+          "inThisBook": "Romeo’s ‘loving hate’ and ‘cold fire’ in 1.1 are common phrases of love poetry. In 3.2 Juliet calls him ‘beautiful tyrant’ and ‘damned saint’ when she has just learned that he has killed her cousin."
         },
         {
           "id": "light-dark",
@@ -71292,7 +71292,7 @@
           "id": "sense-and-sensibility",
           "name": "Sense and sensibility",
           "canonicalName": "Sense and sensibility",
-          "summary": "‘Sensibility’ meant the capacity to feel deeply, and was much admired in the fiction and poetry of the later eighteenth century. Marianne has it and is proud of it. Elinor has it too, as the narrator says on the first page on which she describes her, but thinks that other people should not have to suffer from it. The novel generally takes Elinor’s side. It also shows what her silence costs her, and gives Marianne most of the warmth.",
+          "summary": "‘Sensibility’ meant the capacity to feel deeply, and was much admired in the fiction and poetry of the later eighteenth century. Marianne has it and is proud of it. Elinor has it too, as the narrator says when she first describes her, but thinks that other people should not have to suffer from it. The novel generally takes Elinor’s side.",
           "development": "The sisters are described in the first chapter. Each of them loses the man she loves in the course of the story, Elinor in Chapter 22 and Marianne in Chapter 29. In Chapter 46 Marianne compares her own behaviour with her sister’s."
         },
         {
@@ -71320,7 +71320,7 @@
           "id": "performance",
           "name": "Performance and sincerity",
           "canonicalName": "Performance and sincerity",
-          "summary": "Marianne thinks that she can tell a man’s character from the way he reads poetry. Edward reads Cowper badly and Willoughby reads him well. Elinor points out that there are other things to know about a person, and asks a neighbour what Willoughby’s character is, without learning very much. His letter in Chapter 29 is insolent, and it turns out that his fiancée had made him copy it. His feelings for Marianne were real, and it made no difference to what he did.",
+          "summary": "Marianne thinks that she can tell a man’s character from the way he reads poetry. Edward reads Cowper badly and Willoughby reads him well. Elinor points out that there are other things to know about a person, and asks a neighbour what Willoughby’s character is, without learning very much. His letter in Chapter 29 is insolent, and it turns out that his fiancée had made him copy it. He was in love with Marianne, and he married Miss Grey for her money.",
           "development": "Marianne decides in Chapter 10 that Willoughby is all that she had imagined. In Chapter 29 she cannot believe that he wrote the letter. In Chapter 44 Elinor hears his side of it."
         },
         {
@@ -75127,7 +75127,7 @@
           "id": "horseman",
           "name": "The Headless Horseman",
           "role": "The Hessian trooper of the local stories",
-          "summary": "A cavalryman whose head was carried off by a cannon-ball in the Revolution, said to ride nightly in search of it and to be obliged to return to the churchyard before daybreak. We hear a good deal about him before anything is seen on the road, and Ichabod has been listening to stories about him all evening.",
+          "summary": "He is a cavalryman whose head was carried off by a cannon-ball in the Revolution. He is said to ride nightly in search of it, and to be obliged to return to the churchyard before daybreak. Ichabod has been listening to stories about him all evening before he meets a rider on the road.",
           "clue": "He throws his head at a schoolmaster, and in the morning somebody finds a broken pumpkin.",
           "firstAppearance": "The Legend of Sleepy Hollow",
           "relationships": [
@@ -75256,7 +75256,7 @@
           "name": "Money and land",
           "canonicalName": "Class and money",
           "summary": "Ichabod wants to marry a rich man’s daughter, sell the farm and move to the West. Tom Walker sells his soul for money, and grows rich by ruining other people. In ‘The Shadows on the Wall’ two brothers have quarrelled because one of them was living in the family house without paying for anything, and on the next day he is dead.",
-          "development": "Money is a joke in the first story and a serious matter in the second. In Freeman’s the quarrel about the house explains whose shadow it is."
+          "development": "Money is a joke in the first story and a serious matter in the second. In Freeman’s, the brothers’ quarrel about the house comes the night before Edward dies."
         }
       ],
       "techniques": [
@@ -75314,7 +75314,7 @@
           "canonicalName": "Gothic machinery",
           "definition": "The usual properties of Gothic fiction, such as ruined houses, storms, locked rooms, ghosts and family secrets.",
           "bookDefinition": "Gothic fiction adapted to a country that had no castles or ruined abbeys.",
-          "inThisBook": "Apart from Usher’s ancient house, there are no abbeys here and few curses older than the colony. These writers use the history that they had: a cavalryman from the Revolution, the witch trials at Salem, a cabin on the frontier."
+          "inThisBook": "Apart from Usher’s ancient house, there are no abbeys here and few curses older than the colony. These writers use American history: a cavalryman from the Revolution, the witch trials at Salem, a cabin on the frontier."
         }
       ],
       "quotations": [
@@ -75621,7 +75621,7 @@
       "difficulty": 2,
       "lengthNote": "Forty-five songs on fifty-four plates in a complete copy, nineteen of Innocence and twenty-six of Experience, with ‘A Divine Image’ often printed as a forty-sixth; the order of the plates varies from copy to copy",
       "openingLine": "Piping down the valleys wild,",
-      "summary": "Blake wrote, etched, printed and coloured these short songs himself. The Songs of Innocence of 1789 are sung by a Piper at a child’s request: lambs and shepherds, children at play, a little black boy, a chimney sweeper who dreams of an angel, and a God who shares every sorrow. In 1794 Blake joined them to the darker Songs of Experience under a new title, Shewing the Two Contrary States of the Human Soul. A Bard calls to a fallen Earth, a sweep in the snow blames God, Priest and King, a rose is sick, a garden of love is full of graves, a tiger burns in the forests of the night, and London’s streets echo with mind-forg’d manacles. Many poems answer one another across the two books.",
+      "summary": "Blake wrote, etched, printed and coloured these short songs himself. The Songs of Innocence of 1789 are sung by a Piper at a child’s request. They are about lambs and shepherds, children at play, a little black boy, a chimney sweeper who dreams of an angel, and a God who shares every sorrow. In 1794 Blake joined them to the darker Songs of Experience under a new title, Shewing the Two Contrary States of the Human Soul. These are about a chimney sweeper left in the snow, a sick rose, a tiger, a garden full of graves, and the poor of London. Many poems answer one another across the two books.",
       "referenceStyle": "poem title, with Innocence or Experience where two poems share a title",
       "sourceText": {
         "label": "The Poetical Works of William Blake, ed. John Sampson (Oxford: Clarendon Press, 1905), a verbatim text of the engraved originals, Internet Archive scan; with Project Gutenberg eBook 574",
@@ -79723,7 +79723,7 @@
           "id": "muff-potter",
           "name": "Muff Potter",
           "role": "The town drunk, tried for murder",
-          "summary": "He is persuaded by the real killer that he did it himself, and thanks the two boys who are letting him hang for the small kindnesses they smuggle through the jail window. His gratitude is what finally breaks Tom’s oath, and Tom goes to the lawyer on the night before he gives evidence.",
+          "summary": "The real killer persuades him that he did it himself. He is in jail and may be hanged, and he thanks Tom and Huck for passing him small gifts through the window. They know that he is innocent and have not said so. Tom feels guilty, and goes to the lawyer on the night before he gives evidence.",
           "clue": "Told he committed a murder he slept through, he believes it, and thanks the boys at the grating for tobacco and matches while they say nothing that would save him.",
           "firstAppearance": "Chapter 9",
           "relationships": [
@@ -79776,7 +79776,7 @@
           "id": "widow-douglas",
           "name": "The Widow Douglas",
           "role": "The kindest and richest person in St Petersburg",
-          "summary": "She is marked for mutilation by Injun Joe because her dead husband once had him horsewhipped, and she is saved by a boy who has no reason to care except that she was once kind to him. She means to give Huck a home and an education, and he is grateful, and runs away.",
+          "summary": "Injun Joe means to mutilate her because her dead husband once had him horsewhipped. Huck saves her, because she has been kind to him. She means to give him a home and an education. He is grateful, and runs away.",
           "clue": "Her house is at the top of the hill, she has ice-cream most days, and she is saved from a knife by a barefoot boy who will not give his name to the men he fetches.",
           "firstAppearance": "Chapter 5",
           "relationships": [
@@ -79851,7 +79851,7 @@
           "canonicalName": "Dialect",
           "definition": "Spelling, vocabulary and grammar that show where a speaker comes from, and often their class.",
           "bookDefinition": "Regional speech, shown by spelling and grammar.",
-          "inThisBook": "Huck’s speech is spelled as it sounds (’pears, widder, hain’t) against a narrator with a full literary vocabulary, who uses words like ‘adamantine’, and the change from one to the other is often funny."
+          "inThisBook": "Huck’s speech is spelled as it sounds, with words such as ‘widder’ and ‘hain’t’. The narrator has a full literary vocabulary and uses words like ‘adamantine’. The change from one to the other is often funny."
         },
         {
           "id": "irony",
@@ -79859,7 +79859,7 @@
           "canonicalName": "Irony",
           "definition": "Saying one thing and meaning another, or a difference between what a character believes and what the reader knows.",
           "bookDefinition": "A narrator whose tone shows a judgement that is not stated.",
-          "inThisBook": "The mayor and his wife are introduced ‘among other unnecessaries’, and the whitewashing law of human action is credited to a great and wise philosopher, ‘like the writer of this book’."
+          "inThisBook": "The mayor and his wife are introduced ‘among other unnecessaries’. After the trick with the fence the narrator says that ‘a great and wise philosopher, like the writer of this book’, would have understood why it worked."
         },
         {
           "id": "satire",
@@ -79867,7 +79867,7 @@
           "canonicalName": "Satire of institutions",
           "definition": "Comedy at the expense of institutions such as the school, the church and the law.",
           "bookDefinition": "Comedy at the expense of institutions such as the school, the church and the law.",
-          "inThisBook": "The Sunday school, the examination evening and the Cadets of Temperance each have a scene to themselves, and in each of them somebody is praised for seeming to be good."
+          "inThisBook": "The Sunday school, the examination evening and the Cadets of Temperance each have a scene to themselves. In each of them somebody is praised for seeming to be good."
         },
         {
           "id": "mock-heroic",
@@ -79875,7 +79875,7 @@
           "canonicalName": "Mock-heroic",
           "definition": "Describing small everyday events as if they belonged to an epic.",
           "bookDefinition": "Describing small everyday events as if they belonged to an epic.",
-          "inThisBook": "Three boys on a sandbar style themselves the Black Avenger of the Spanish Main, the Terror of the Seas and the Red-Handed, and go to bed because they are homesick."
+          "inThisBook": "Three boys on a sandbar call themselves the Black Avenger of the Spanish Main, the Terror of the Seas and the Red-Handed. Within a day they are homesick."
         },
         {
           "id": "set-piece",
@@ -79891,7 +79891,7 @@
           "canonicalName": "Melodrama",
           "definition": "Plotting like that of a popular stage play, with oaths, graveyards, disguises and buried treasure.",
           "bookDefinition": "Plotting like that of a popular stage play, with oaths, graveyards, disguises and buried treasure.",
-          "inThisBook": "A midnight murder, a framed innocent, a masked revenge and a treasure under a cross are the sort of thing that Tom has read about, and that audiences went to the theatre to see."
+          "inThisBook": "The plot has a midnight murder, an innocent man on trial, a revenge in disguise and a treasure under a cross. Tom has read about such things, and audiences went to the theatre to see them."
         }
       ],
       "quotations": [
@@ -80945,7 +80945,7 @@
           "canonicalName": "Foils",
           "definition": "Two characters whose differences show up more clearly because they are placed side by side.",
           "bookDefinition": "Two characters whose differences show up more clearly because they are placed side by side.",
-          "inThisBook": "Adèle and Mademoiselle Reisz are the two lives on offer, the adored mother and the unloved artist, and Edna is fond of both, and does not want to live like either of them."
+          "inThisBook": "Adèle is a much-loved mother and Mademoiselle Reisz is an unmarried pianist whom few people like. Edna is fond of both, and does not want to live like either of them."
         },
         {
           "id": "ellipsis",
@@ -80953,7 +80953,7 @@
           "canonicalName": "Ellipsis",
           "definition": "Leaving something out. It may be a word that the grammar would normally need, or an event that the narrator passes over.",
           "bookDefinition": "Leaving out important events, so that they happen between chapters.",
-          "inThisBook": "The night with Arobin and the drowning itself are handled by omission or by a change of scene, and readers still disagree about how far she intended to drown."
+          "inThisBook": "The night with Arobin is passed over by a change of scene, and the drowning is not stated. Readers still disagree about whether she intended to drown."
         }
       ],
       "quotations": [
@@ -81648,7 +81648,7 @@
       "difficulty": 4,
       "lengthNote": "Four parts of three books each and an epilogue: ninety-six chapters, about 350,000 words in Constance Garnett’s translation",
       "openingLine": "Alexey Fyodorovitch Karamazov was the third son of Fyodor Pavlovitch Karamazov, a land owner well known in our district in his own day, and still remembered among us owing to his gloomy and tragic death, which happened thirteen years ago, and which I shall describe in its proper place.",
-      "summary": "Fyodor Pavlovitch Karamazov, a rich old buffoon who neglected all his children, is murdered in his house one night, and his eldest son Dmitri, who had quarrelled with him over money and over the same woman, Grushenka, is tried for the crime. Dmitri is violent and generous, and ashamed of himself. Ivan, the second brother, is an unbeliever who will not accept a world in which children suffer, and has composed a poem about a Grand Inquisitor. The third, Alyosha, is a novice whom his dying elder, Father Zossima, sends out of the monastery. The servant Smerdyakov, rumoured to be Fyodor Pavlovitch’s son, has learned from Ivan that everything is lawful. The story also takes in the two women with whom the brothers are in love, the monks, and a poor captain whose little boy is dying. Dmitri is found guilty of a murder that he did not commit. After the boy’s funeral Alyosha talks to his schoolfellows about what a good memory from childhood can do.",
+      "summary": "Fyodor Pavlovitch Karamazov, a rich old buffoon who neglected all his children, is murdered in his house one night. His eldest son Dmitri is tried for the crime, because they had quarrelled over money and over the same woman, Grushenka. Dmitri is violent and generous, and ashamed of himself. Ivan, the second brother, is an unbeliever who will not accept a world in which children suffer, and has composed a poem about a Grand Inquisitor. The third, Alyosha, is a novice whom his dying elder, Father Zossima, sends out of the monastery. The servant Smerdyakov, rumoured to be Fyodor Pavlovitch’s son, has learned from Ivan that everything is lawful. The story also takes in the two women with whom the brothers are in love, the monks, and a poor captain whose little boy is dying. Dmitri is found guilty of a murder that he did not commit. After the boy’s funeral Alyosha talks to his schoolfellows about what a good memory from childhood can do.",
       "referenceStyle": "book and chapter, as Book V, chapter 5 for The Grand Inquisitor; the Epilogue’s three chapters as Epilogue, chapter 1 to 3",
       "sourceText": {
         "label": "The Brothers Karamazov, translated by Constance Garnett, Project Gutenberg eBook 28054",
@@ -86741,7 +86741,7 @@
           "id": "daisy",
           "name": "Daisy Mutlar",
           "role": "Lupin’s fiancée, and afterwards Mrs. Murray Posh",
-          "summary": "She is introduced as ‘the nicest, prettiest, and most accomplished girl’ Lupin ever met, and Pooter’s heart sinks the moment he sees her: a big young woman, he thinks at least eight years older than his son, and not even good-looking. She sings out of tune, and at supper she throws pellets of bread. She breaks off the engagement and renews it, and in March she marries a manufacturer of hats, who settles ten thousand pounds on her. We know what Lupin and Pooter say about her, and very little of what she says herself.",
+          "summary": "She is introduced as ‘the nicest, prettiest, and most accomplished girl’ Lupin ever met. Pooter’s heart sinks when he sees her. He thinks that she is a big young woman, at least eight years older than his son, and not even good-looking. She sings out of tune, and at supper she throws pellets of bread. She breaks off the engagement and renews it, and in March she marries a manufacturer of hats, who settles ten thousand pounds on her.",
           "clue": "She is engaged, disengaged, engaged again and married to somebody else, and says almost nothing in the diary throughout.",
           "firstAppearance": "Chapter VIII",
           "relationships": [
@@ -86769,7 +86769,7 @@
           "id": "posh",
           "name": "Murray Posh",
           "role": "Of Posh’s three-shilling hats; Lupin’s rival, and later his patron",
-          "summary": "A tall, fat, nervous young man who will not ride in a hansom, he takes no active part in the business that has made him rich and gives a long and interesting account of the difficulties of manufacturing cheap hats. He marries Daisy, loses six hundred pounds on Lupin’s tip, settles ten thousand each on his wife and his sister, and is finally engaged to be Lupin’s brother-in-law. Pooter goes home from Lupin’s dinner in his carriage, thinking about how rich he is.",
+          "summary": "He is a tall, fat, nervous young man who will not ride in a hansom. He takes no active part in the business that has made him rich, and gives a long account of the difficulties of manufacturing cheap hats. He marries Daisy, loses six hundred pounds on Lupin’s tip, and settles ten thousand each on his wife and his sister. In the end he is engaged to be Lupin’s brother-in-law. Pooter goes home from Lupin’s dinner in his carriage, thinking about how rich he is.",
           "clue": "The hat Lupin smashes in the hall, and the hat Lupin is wearing a fortnight later, both come from him.",
           "firstAppearance": "Chapter XV",
           "relationships": [
@@ -86797,7 +86797,7 @@
           "id": "burwin-fosselton",
           "name": "Mr. Burwin-Fosselton",
           "role": "Of the Holloway Comedians; an amateur actor who resembles Henry Irving",
-          "summary": "He cracks the Pooters’ round table by leaning on it, insists on the double name every time he is addressed, kicks Carrie’s shins under it, digs a piece out of Gowing’s neck in the middle of an imitation, and writes a two-page letter telling his host to acknowledge defeat and take his whipping gracefully. Pooter hands the letter to Lupin as proof of the man’s character, and Lupin replies that he read it before it was sent and thinks an apology is owed.",
+          "summary": "He leans on the Pooters’ round table and cracks it, kicks Carrie’s shins under it, and insists on the double name every time he is addressed. He digs a piece out of Gowing’s neck in the middle of an imitation. Then he writes a two-page letter telling his host to acknowledge defeat and take his whipping gracefully. Pooter hands the letter to Lupin as proof of the man’s character. Lupin replies that he read it before it was sent and thinks an apology is owed.",
           "clue": "He announces that he will bring the other make-up to-morrow night, and does.",
           "firstAppearance": "Chapter XI",
           "relationships": [
@@ -89206,7 +89206,7 @@
       "difficulty": 3,
       "lengthNote": "Nine chapters and fewer than fifty thousand words, short enough to read in an evening, and written to be",
       "openingLine": "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
-      "summary": "Nick Carraway comes from the Midwest to sell bonds in New York, and rents a small house on Long Island next to the mansion of Jay Gatsby. Gatsby gives large parties for people whom he does not know. Nick gradually learns that he was born James Gatz, on a farm in North Dakota, that he was in love with Nick’s cousin Daisy five years ago, and that he has bought the house in order to be across the bay from her. Daisy is now married to Tom Buchanan. By the end of the summer Tom’s mistress has been killed by a car that Daisy was driving, Gatsby has been shot by the woman’s husband, and Tom and Daisy have gone away.",
+      "summary": "Nick Carraway comes from the Midwest to sell bonds in New York, and rents a small house on Long Island next to the mansion of Jay Gatsby. Gatsby gives large parties for people whom he does not know. Nick gradually learns that he was born James Gatz, on a farm in North Dakota, and that he was in love with Nick’s cousin Daisy five years ago. He has bought the house in order to be across the bay from her. Daisy is now married to Tom Buchanan. By the end of the summer Tom’s mistress has been killed by a car that Daisy was driving, Gatsby has been shot by the woman’s husband, and Tom and Daisy have gone away.",
       "referenceStyle": "chapter",
       "sourceText": {
         "label": "Standard Ebooks text of The Great Gatsby",
@@ -91448,7 +91448,7 @@
       "difficulty": 2,
       "lengthNote": "Fifteen chapters, about 60,000 words; chapters VIII to X are Watson’s letters to Holmes and extracts from his diary",
       "openingLine": "Mr. Sherlock Holmes … was seated at the breakfast table.",
-      "summary": "Dr James Mortimer brings Sherlock Holmes an eighteenth-century manuscript about a spectral hound that has haunted the Baskervilles since the wicked Hugo, and the story of Sir Charles Baskerville, found dead in his yew alley with, some distance off, the footprints of a gigantic hound. The heir, Sir Henry, arrives from Canada, receives a warning made of words cut from The Times, and loses two boots in his hotel. Holmes sends Watson to Dartmoor with him, where Watson meets the naturalist Stapleton and his beautiful sister, follows a butler signalling on to the moor, and sees a stranger standing on a tor. The stranger is Holmes. Together they expose Stapleton, a Baskerville under a false name with a real hound painted with phosphorus, who vanishes into the Grimpen Mire.",
+      "summary": "Dr James Mortimer brings Sherlock Holmes an eighteenth-century manuscript about a spectral hound that is said to haunt the Baskervilles. He also describes how Sir Charles Baskerville was found dead in his yew alley, with the footprints of a gigantic hound some distance off. The heir, Sir Henry, arrives from Canada, receives a warning made of words cut from The Times, and loses two boots in his hotel. Holmes sends Watson to Dartmoor with him. Watson meets the naturalist Stapleton and his beautiful sister, sees the butler signalling on to the moor, and sees a stranger standing on a tor. The stranger is Holmes. Together they expose Stapleton, who is a Baskerville under a false name. He has used a real hound painted with phosphorus, and he disappears into the Grimpen Mire.",
       "referenceStyle": "chapter, numbered I to XV as the 1902 edition numbers them",
       "sourceText": {
         "label": "The Hound of the Baskervilles (London: George Newnes, 1902), two Internet Archive scans of the first edition",
@@ -96759,7 +96759,7 @@
           "id": "syme",
           "name": "Gabriel Syme",
           "role": "Poet, philosophical policeman, and the Thursday of the title",
-          "summary": "Syme comes from a family of cranks, every one of whom was in revolt against something, and he became respectable as his own way of rebelling. He saw a bomb go off in the street when he was young. He is quick at arguing, and has a sense of honour which gets him into trouble: he has promised Gregory not to tell the police where he is, and he keeps to it when he is alone among men who he believes are going to kill him. He is terrified through most of the book, and does not run away.",
+          "summary": "Syme comes from a family of cranks, every one of whom was in revolt against something, and he became respectable as his own way of rebelling. He saw a bomb go off in the street when he was young. He is quick at arguing, and keeps his word. He has promised Gregory not to tell the police where he is, and he does not break the promise when he is alone among men who he believes are going to kill him. He is terrified through most of the book, and does not run away.",
           "clue": "He tells a garden party that he is a poet of law and order, and is elected to an anarchist council the same night.",
           "firstAppearance": "Chapter I",
           "relationships": [
@@ -98866,7 +98866,7 @@
       "difficulty": 3,
       "lengthNote": "Around 195,000 words, written for thirty-two weekly instalments and divided among eleven separate narrators",
       "openingLine": "I address these lines⁠—written in India⁠—to my relatives in England.",
-      "summary": "Rachel Verinder is given a yellow diamond for her eighteenth birthday, and it disappears from her room in Yorkshire the same night. Her uncle took it by murder at the storming of Seringapatam in 1799, and three Brahmins have come to England to recover it. Two years later her cousin Franklin Blake asks everyone who had a part in the affair to write down what he or she saw, and the solution comes out of their separate accounts.",
+      "summary": "Rachel Verinder is given a yellow diamond for her eighteenth birthday, and it disappears from her room in Yorkshire the same night. Her uncle took it by murder at the storming of Seringapatam in 1799, and three Brahmins have come to England to recover it. Two years later her cousin Franklin Blake asks everyone who had a part in the affair to write down what he or she saw. These accounts make up the book.",
       "referenceStyle": "period and narrative, with the chapter where a narrative is divided",
       "sourceText": {
         "label": "Standard Ebooks text of The Moonstone",
@@ -106009,7 +106009,7 @@
       "difficulty": 4,
       "lengthNote": "The Rape of the Lock runs to 794 lines in five cantos and An Essay on Criticism to 744 lines in three parts, almost all in rhyming couplets of ten syllables",
       "openingLine": "What dire offence from am’rous causes springs,",
-      "summary": "Two poems by the young Alexander Pope. The Rape of the Lock began with a real quarrel: in 1711 Lord Petre cut off a lock of Arabella Fermor’s hair, and a friend of both Catholic families asked Pope for a poem that might laugh them out of it. Pope told the story as a mock epic. Belinda wakes from a dream sent by her guardian sylph, arms herself at her dressing table, sails up the Thames to Hampton Court and wins a game of ombre before the Baron cuts the curl with scissors lent by Clarissa. A gnome brings sighs and tears from the Cave of Spleen, the beaux and belles fight a battle with fans and snuff, and the lock rises to the stars. An Essay on Criticism, published in 1711, argues in verse about how poetry should be judged: follow Nature, learn from the ancients, beware of pride and of a little learning, and be a critic who is learned, candid and humane. Many of its lines have become proverbs.",
+      "summary": "This book has two poems by the young Alexander Pope. The Rape of the Lock began with a real quarrel. In 1711 Lord Petre cut off a lock of Arabella Fermor’s hair, and a friend of both Catholic families asked Pope for a poem that might laugh them out of it. Pope told the story as a mock epic. Belinda wakes from a dream sent by her guardian sylph, dresses, sails up the Thames to Hampton Court and wins a game of ombre. The Baron cuts off the curl with scissors lent by Clarissa. A gnome brings sighs and tears from the Cave of Spleen, the beaux and belles fight a battle with fans and snuff, and the lock rises to the stars. An Essay on Criticism, published in 1711, is a poem about how poetry should be judged. Pope tells critics to follow Nature, to learn from the ancients, and to beware of pride and of a little learning. Many of its lines have become proverbs.",
       "referenceStyle": "canto and line for The Rape of the Lock (Canto III, 21–22) and line for An Essay on Criticism (Essay, 215), following the line numbers of the Astor Library Edition, which agree with Parrott’s 1906 edition",
       "sourceText": {
         "label": "The Rape of the Lock and Other Poems, ed. Thomas Marc Parrott (Boston: Ginn, 1906), Project Gutenberg eBook 9800",
@@ -114262,7 +114262,7 @@
           "id": "simpson",
           "name": "Simpson",
           "role": "Cathcart’s nephew, a divinity student on his first trip into the bush",
-          "summary": "A Scottish student of divinity, on his first visit to the backwoods. He is alone with Défago when he is carried off, and he follows the tracks by himself. He is badly frightened, and behaves well. He measures one of the strides, though he knows that the answer must be wrong. In later life he is a clergyman, and speaks in a sermon of ‘savage and formidable Potencies lurking behind the souls of men’.",
+          "summary": "He is a Scottish student of divinity, on his first visit to the backwoods. He is alone with Défago when he is carried off, and he follows the tracks by himself. He is badly frightened, and behaves well. He measures one of the strides, though he knows that the answer must be wrong. In later life he is a clergyman, and speaks in a sermon of ‘savage and formidable Potencies lurking behind the souls of men’.",
           "clue": "Follows a trail alone in the snow and keeps measuring the distance between the footprints.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -114301,7 +114301,7 @@
           "id": "defago",
           "name": "Joseph Défago",
           "role": "A French-Canadian guide, the best woodsman in the party",
-          "summary": "Cheerful in a canoe, subject to fits of gloom nobody enquires about, and frightened of one particular lake. He knows more about the woods than anyone else in the party, and so it is alarming when he becomes afraid of them.",
+          "summary": "He is a French-Canadian guide, cheerful in a canoe and subject to fits of gloom that nobody asks about. He is frightened of one particular lake. He knows more about the woods than anyone else in the party.",
           "clue": "He sings the old songs of the voyageurs, and afterwards complains that his feet burn like fire.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -114339,7 +114339,7 @@
           "id": "cathcart",
           "name": "Dr Cathcart",
           "role": "A psychologist from Aberdeen, author of a book on collective hallucination",
-          "summary": "An Aberdeen doctor who studies the mind. He has explained cases of this kind before, and he reasons well. He tells Simpson that it was hallucination, and at the fire he tells the others that the figure is Défago, in a voice that shows he does not believe it. He looks after both of them through the night. Long afterwards he admits that he can make nothing of the smell.",
+          "summary": "He is an Aberdeen doctor who studies the mind. He has explained cases of this kind before, and he reasons well. He tells Simpson that it was hallucination, and at the fire he tells the others that the figure is Défago, in a voice that shows he does not believe it. He looks after both of them through the night. Long afterwards he admits that he can make nothing of the smell.",
           "clue": "Left one experience out of his own book because he had ‘played too intimate a part in it’.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -114366,7 +114366,7 @@
           "id": "hank",
           "name": "Hank Davis",
           "role": "The other guide, and Défago’s old partner",
-          "summary": "A rough, kind man who swears continually and has been Défago’s friend for twenty years. He knew that there were stories about Fifty Island Water, and he persuaded Défago to go there all the same. When the figure comes to the fire he shouts that it is not his friend. Then he collapses in tears, and has to be put into the tent.",
+          "summary": "He is a rough, kind man who swears continually and has been Défago’s friend for twenty years. He knew that there were stories about Fifty Island Water, and he persuaded Défago to go there all the same. When the figure comes to the fire he shouts that it is not his friend. Then he collapses in tears, and has to be put into the tent.",
           "clue": "Says there is no misunderstanding it, because it calls you by name.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -114393,7 +114393,7 @@
           "id": "punk",
           "name": "Punk",
           "role": "The party’s cook, an Indian who keeps the base camp",
-          "summary": "The cook, an Indian, who stays behind to look after the main camp. On the first night he gets up when everybody is asleep and goes down to the lake to smell the air. At the end he smells something as Défago comes in, and leaves at once. We are told very little of what he thinks. Blackwood says that he ‘knew what it all meant’, and describes him in terms that would not be used now.",
+          "summary": "He is the cook, an Indian, who stays behind to look after the main camp. On the first night he gets up when everybody is asleep and goes down to the lake to smell the air. At the end he smells something as Défago comes in, and leaves at once. We are told very little of what he thinks. Blackwood says that he ‘knew what it all meant’, and describes him in terms that would not be used now.",
           "clue": "He was cleaning fish by the lake when he caught the smell, and he covered a journey of three days without waiting for anybody.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -114448,35 +114448,35 @@
           "id": "nature",
           "name": "Wilderness",
           "canonicalName": "Nature",
-          "summary": "The forest is so large that the men in it hardly count. Blackwood keeps reminding us how far they are from anywhere. It is three days’ journey from the railway to the main camp, and Simpson and Défago go on from there by canoe.",
+          "summary": "Blackwood often says how large the forest is and how far the men are from anywhere. It is three days’ journey from the railway to the main camp, and Simpson and Défago go on from there by canoe.",
           "development": "Simpson is overwhelmed by its beauty as they cross the lake. After dark he begins to feel that it takes no notice of him. The next day he is alone in it, following the tracks."
         },
         {
           "id": "isolation",
           "name": "Isolation",
           "canonicalName": "Isolation",
-          "summary": "The party is divided in the second section so that the worst night can happen with only one witness, and Simpson spends the middle of the story entirely alone.",
+          "summary": "The party divides in the second section. Only Simpson is with Défago on the night that he disappears, and he spends the middle of the story entirely alone.",
           "development": "He has no witness to support him, and Cathcart tells him that it is just when a man is alone that he begins to imagine things."
         },
         {
           "id": "faith",
           "name": "Simpson’s faith",
           "canonicalName": "Faith",
-          "summary": "Simpson is training for the ministry and reaches instinctively for prayer, and the story neither mocks him nor rewards him. He feels that he is in the presence of something very old which his religion does not mention.",
+          "summary": "Simpson is training for the ministry, and prays when he is frightened. He feels that he is in the presence of something very old which his religion does not mention.",
           "development": "He prays when he is most afraid. When he is delirious he mixes up the fire and the feet with verses from the Bible, and years later he puts what he has learned into a sermon."
         },
         {
           "id": "knowledge",
           "name": "Explanations",
           "canonicalName": "Knowledge",
-          "summary": "A psychologist, a theology student, a bushman and a cook each have their own idea of what is happening, and they do not agree.",
+          "summary": "A doctor who studies the mind, a student of divinity, a bushman and a cook each have their own idea of what is happening. They do not agree.",
           "development": "Cathcart talks of hallucination, Simpson of prehistoric powers, and Hank of what the Indians say. Punk says nothing, and goes home."
         },
         {
           "id": "evidence",
           "name": "Tracks in snow",
           "canonicalName": "Evidence and testimony",
-          "summary": "What Simpson sees on the ground is harder to explain away than what he hears. There are two sets of tracks, and he measures the distance between them. The large ones have no sharp outline, like those of a hoof. The snow has a reddish tinge in some of them, and there is a strange smell.",
+          "summary": "Simpson finds two sets of tracks in the snow and measures the distance between them. The large ones have no sharp outline, like those of a hoof. The snow has a reddish tinge in some of them, and there is a strange smell.",
           "development": "At first the two sets of tracks run side by side, and only the large ones are strange. Then Défago’s strides become as long as the others, and at last his footprints have the same shape."
         },
         {
@@ -114517,7 +114517,7 @@
           "canonicalName": "Refrain",
           "definition": "A line or phrase that is repeated at intervals.",
           "bookDefinition": "A line repeated at intervals by different speakers.",
-          "inThisBook": "The cry about burning feet of fire comes down from the sky when Défago is carried off in section IV, again over Simpson’s search in section V, twice more over the camp in sections VII and VIII, and at last as a frostbitten man’s complaint that his feet burn like fire. The first time only Simpson hears it. By the last time three men have heard it, and a doctor has looked at the feet."
+          "inThisBook": "The cry about burning feet of fire is heard several times. It comes down from the sky when Défago is carried off in section IV, again over Simpson’s search in section V, and twice more over the camp in sections VII and VIII. At the end a frostbitten man complains that his feet burn like fire. The first time only Simpson hears the cry. By the last time three men have heard it, and a doctor has looked at the feet."
         },
         {
           "id": "dialect",
@@ -114525,7 +114525,7 @@
           "canonicalName": "Dialect",
           "definition": "Spelling, vocabulary and grammar that show where a speaker comes from, and often their class.",
           "bookDefinition": "Writing down how a character pronounces words, and the expressions that he uses.",
-          "inThisBook": "Hank’s swearing and clipped consonants set him against Cathcart’s careful Aberdeen sentences, and Défago speaks English in his own way, with French words in it."
+          "inThisBook": "Hank swears and drops his consonants, Dr Cathcart speaks careful Aberdeen English, and Défago speaks English in his own way, with French words in it."
         },
         {
           "id": "ellipsis",
@@ -114541,7 +114541,7 @@
           "canonicalName": "Gothic machinery",
           "definition": "The usual properties of Gothic fiction, such as ruined houses, storms, locked rooms, ghosts and family secrets.",
           "bookDefinition": "Gothic fear without the haunted house: the story takes place out of doors.",
-          "inThisBook": "A tent instead of a castle, snow instead of a crypt, and a guide instead of a servant. Nobody is shut in. The men are frightened because there is so much space round them."
+          "inThisBook": "The story takes place in tents and in the open, where many older ghost stories used a castle or a crypt. The men are frightened because there is so much space round them."
         },
         {
           "id": "retrospective-narration",
@@ -115188,7 +115188,7 @@
           "id": "narrator",
           "name": "The narrator",
           "role": "The Englishman telling the story, some years after the event",
-          "summary": "The man who tells the story. He has been on many journeys with the Swede. He is moved and frightened by the willows from the beginning, and says nothing about it, because he thinks that his friend would laugh. Next day he explains everything by the wind, and does not altogether believe his own explanations. He pulls the Swede out of the river on the second night, and saves his life.",
+          "summary": "He is the man who tells the story. He has been on many journeys with the Swede. He is moved and frightened by the willows from the beginning, and says nothing about it, because he thinks that his friend would laugh. Next day he explains everything by the wind, and does not altogether believe his own explanations. He pulls the Swede out of the river on the second night, and saves his life.",
           "clue": "Whistles without knowing it when he is completely baffled, and is ‘absolutely determined to find an explanation for everything’.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -115220,7 +115220,7 @@
           "id": "swede",
           "name": "The Swede",
           "role": "His companion, the practical one",
-          "summary": "A large, calm man, and an excellent canoeist, whom the narrator has always thought to have no imagination. He notices that the paddle has gone and the canoe is torn, and hears the humming all day before he mentions it. In the evening he says that he has been aware of another world all his life. He tells the narrator how they may escape, and later he is the one who tries to give himself up to it.",
+          "summary": "He is a large, calm man, and an excellent canoeist, whom the narrator has always thought to have no imagination. He notices that the paddle has gone and the canoe is torn, and hears the humming all day before he mentions it. In the evening he says that he has been aware of another world all his life. He tells the narrator how they may escape, and later he is the one who tries to give himself up to it.",
           "clue": "Tells his friend that their space touches ours at this spot by mere chance, having always been thought a man without imagination.",
           "firstAppearance": "Section I",
           "relationships": [
@@ -115295,7 +115295,7 @@
           "id": "victim",
           "name": "The body in the roots",
           "role": "A drowned man, found on the last morning",
-          "summary": "A peasant, who has been drowned only a few hours before. The Swede has said that they have found a victim ‘in our place’, and next morning he goes to look for one. The body is caught in the willow roots. When they touch it a humming rises from it into the air, and it is covered with small hollows. Before they can bury it the river carries it away.",
+          "summary": "He is a peasant, who has been drowned only a few hours before. The Swede has said that they have found a victim ‘in our place’, and next morning he goes to look for one. The body is caught in the willow roots. When they touch it a humming rises from it into the air, and it is covered with small hollows. Before they can bury it the river carries it away.",
           "clue": "Turns over and over on the waves like an otter as the current carries him off.",
           "firstAppearance": "Section V",
           "relationships": [
@@ -115368,7 +115368,7 @@
           "canonicalName": "Landscape",
           "definition": "The description of places and weather, where it affects the characters or shows how they feel.",
           "bookDefinition": "Long, exact description of a place, which here affects the story as much as any character does.",
-          "inThisBook": "The first section is almost entirely river and willows (current, sandbanks, the word on the map), and the river is spoken of as a creature that the two men have followed since it was a small stream. Blackwood had made the journey himself."
+          "inThisBook": "The first section is almost entirely about the river and the willows. The river is spoken of as a creature that the two men have followed since it was a small stream. Blackwood had made the journey himself."
         },
         {
           "id": "unreliable-narrator",
@@ -115392,7 +115392,7 @@
           "canonicalName": "Symbolic objects",
           "definition": "An object that the writer returns to several times, so that it comes to stand for an idea.",
           "bookDefinition": "Ordinary objects whose condition matters to the story.",
-          "inThisBook": "Two paddles, then one; a hull with a hole; a shrinking patch of sand. These are things that any canoeist would look at every morning, and the two men know at once what the loss of them means."
+          "inThisBook": "Two paddles become one, there is a hole in the canoe, and the patch of sand gets smaller. These are things that any canoeist would check every morning, and the two men know at once what the loss of them means."
         },
         {
           "id": "ellipsis",
@@ -117429,7 +117429,7 @@
           "canonicalName": "Broken syntax",
           "definition": "Sentences that break off, start again or are crowded with parentheses, because the speaker is disturbed.",
           "bookDefinition": "Sentences that break off, start again or are crowded with parentheses, because the speaker is disturbed.",
-          "inThisBook": "Leontes’s speeches in 1.2 and 2.1 are among the hardest in Shakespeare to follow. He leaves sentences unfinished, interrupts himself and uses words with several meanings, so that an audience has to struggle to keep up with him."
+          "inThisBook": "Leontes’s speeches in 1.2 and 2.1 are among the hardest in Shakespeare to follow. He leaves sentences unfinished, interrupts himself and uses words with several meanings."
         },
         {
           "id": "chorus",
@@ -117469,7 +117469,7 @@
           "canonicalName": "Tragicomic structure",
           "definition": "A play that comes close to tragedy and then ends happily.",
           "bookDefinition": "A play that comes close to tragedy and then ends happily.",
-          "inThisBook": "Two deaths and the abandoning of a baby are followed by the bear, and then by a comic speech in which the Shepherd’s son describes the shipwreck and the death of Antigonus in the same breath."
+          "inThisBook": "Two people die and a baby is abandoned before the bear appears. Then the Shepherd’s son describes the shipwreck and the death of Antigonus together, in a comic speech."
         }
       ],
       "quotations": [
@@ -118198,7 +118198,7 @@
           "id": "walter-hartright",
           "name": "Walter Hartright",
           "role": "A teacher of drawing, later the editor of the whole narrative",
-          "summary": "A drawing master of twenty-eight, honest and rather sensitive, who loves Laura and gives her up. He comes back from Central America a harder and more determined man. He finds out what has been done to her, compels Fosco to confess, and marries her. He has also collected and arranged the statements of all the other witnesses, and we have to remember that everything has passed through his hands.",
+          "summary": "He is a drawing master of twenty-eight, honest and rather sensitive, who loves Laura and gives her up. He comes back from Central America a harder and more determined man. He finds out what has been done to her, compels Fosco to confess, and marries her. He has also collected and arranged the statements of all the other witnesses, and we have to remember that everything has passed through his hands.",
           "clue": "He is walking back to London at midnight when a hand touches his shoulder, and he afterwards collects the statements of everybody concerned.",
           "firstAppearance": "The First Epoch, Chapter I",
           "relationships": [
@@ -118272,7 +118272,7 @@
           "id": "laura-fairlie",
           "name": "Laura Fairlie",
           "role": "Heiress of Limmeridge, later Lady Glyde",
-          "summary": "A gentle, truthful girl of twenty, who marries Sir Percival because her father wished it, though she has told him that she loves somebody else. She refuses to sign a paper that he will not let her read. After the asylum her memory is damaged and she is as helpless as a child, and Walter and Marian have to act for her. She is the only important person in the story who is not asked to write a narrative.",
+          "summary": "She is a gentle, truthful girl of twenty, who marries Sir Percival because her father wished it, though she has told him that she loves somebody else. She refuses to sign a paper that he will not let her read. After the asylum her memory is damaged and she is as helpless as a child, and Walter and Marian have to act for her. She is the only important person in the story who is not asked to write a narrative.",
           "clue": "Her name is on a gravestone in Cumberland while she is alive in London, and her own uncle will not believe that she is anyone but an impostor.",
           "firstAppearance": "The First Epoch, Chapter VIII",
           "relationships": [
@@ -118361,7 +118361,7 @@
           "id": "count-fosco",
           "name": "Count Fosco",
           "role": "An Italian exile, Sir Percival’s friend",
-          "summary": "An enormously fat Italian of about sixty, who moves silently, eats pastry, and lets white mice run about inside his waistcoat. He controls Sir Percival’s temper and does his thinking for him. He is polite to everybody, and Marian is afraid of him and cannot help being interested in him. The plan of exchanging the two women is his, and he is vain enough to write an account of it.",
+          "summary": "He is an enormously fat Italian of about sixty, who moves silently, eats pastry, and lets white mice run about inside his waistcoat. He controls Sir Percival’s temper and does his thinking for him. He is polite to everybody, and Marian is afraid of him and cannot help being interested in him. The plan of exchanging the two women is his, and he is vain enough to write an account of it.",
           "clue": "He keeps canaries and white mice, flatters his enemy in her own diary, and is found dead in Paris with the letter T cut on his left arm.",
           "firstAppearance": "The Second Epoch, Marian’s narrative",
           "relationships": [
@@ -118432,7 +118432,7 @@
           "id": "vincent-gilmore",
           "name": "Vincent Gilmore",
           "role": "The Fairlie family solicitor",
-          "summary": "An old lawyer, sensible and kind, and a little set in his ways. He does not altogether trust Sir Percival, and he sees that under the settlement Laura’s husband will be twenty thousand pounds richer if she dies. He tells her guardian so, and is not listened to, and he then does as he has been instructed.",
+          "summary": "He is an old lawyer, sensible and kind, and a little set in his ways. He does not altogether trust Sir Percival, and he sees that under the settlement Laura’s husband will be twenty thousand pounds richer if she dies. He tells her guardian so, and is not listened to, and he then does as he has been instructed.",
           "clue": "He tells Mr Fairlie to his face, and repeats it at the end of his narrative, that no daughter of his should be married under such a settlement.",
           "firstAppearance": "The First Epoch, Gilmore’s narrative",
           "relationships": [
@@ -118492,7 +118492,7 @@
           "id": "class-and-name",
           "name": "Rank, name and forgery",
           "canonicalName": "Rank, name and forgery",
-          "summary": "Sir Percival’s father never married his mother, and he has no more right to be a baronet than, as Walter says, the poorest labourer on the estate. He put this right by writing a false entry in the register of the church at Old Welmingham. When he did it a man could be hanged for the crime, and he could still be transported for life, and he dies in trying to destroy the evidence.",
+          "summary": "Sir Percival’s father never married his mother, so he has no right to be a baronet. He hid this by writing a false entry in the register of the church at Old Welmingham. When he did it a man could be hanged for the crime, and he could still be transported for life. He dies in trying to destroy the evidence.",
           "development": "On the first night Anne asks Walter whether he knows many baronets. He inspects the register in the Third Epoch, finds that the copy does not agree with it, and that night the vestry is burnt with Sir Percival inside it."
         }
       ],
@@ -118503,7 +118503,7 @@
           "canonicalName": "Multiple narrators",
           "definition": "Telling one story through a sequence of first-person accounts by different people.",
           "bookDefinition": "Telling one story through a sequence of first-person accounts by different people.",
-          "inThisBook": "Eleven narrators, from a solicitor and a housekeeper to a cook, a doctor and a headstone, each telling only what he or she knows. Mr Fairlie, Mrs Michelson and the cook are all comic in different ways, and none of them knows it."
+          "inThisBook": "Eleven narrators tell the story, among them a solicitor, a housekeeper, a cook and a doctor. An inscription on a tombstone counts as one of them. Each tells only what he or she knows. Mr Fairlie, Mrs Michelson and the cook are all comic in different ways, and none of them knows it."
         },
         {
           "id": "documentary-form",
@@ -119194,7 +119194,7 @@
       "difficulty": 3,
       "lengthNote": "Two short stories: about 6,000 words and 3,000 words, the first told in undated journal entries that get shorter as they go",
       "openingLine": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer.",
-      "summary": "A woman is brought to a rented country house to recover from what her husband, a physician, calls a slight hysterical tendency. She is forbidden to work or to write, and sleeps in an old nursery at the top of the house, where the windows are barred and the wallpaper revolts her. She keeps a secret journal, and as the weeks go by it is given over more and more to the paper, until she can see a woman behind the pattern who is trying to get out. In The Giant Wistaria a party of summer visitors rent an old house, joke about its ghosts, and come upon the remains of a mother and her baby.",
+      "summary": "A woman is brought to a rented country house to recover from what her husband, a physician, calls a slight hysterical tendency. She is forbidden to work or to write. She sleeps in an old nursery at the top of the house, where the windows are barred and the wallpaper disgusts her. She keeps a secret journal, and writes more and more about the paper. In the end she sees a woman behind the pattern who is trying to get out. In The Giant Wistaria a party of summer visitors rent an old house, joke about its ghosts, and come upon the remains of a mother and her baby.",
       "referenceStyle": "journal entry, identified by the phase of the story",
       "sourceText": {
         "label": "Project Gutenberg text of The Yellow Wallpaper (eBook 1952)",
@@ -119510,7 +119510,7 @@
           "id": "work",
           "name": "Work",
           "canonicalName": "Work",
-          "summary": "She believes that ‘congenial work, with excitement and change’ would do her good, and her work is writing. John calls it a habit of story-making, and says that it leads to excited fancies. She is allowed to do nothing, and the household is so well managed that nothing is left for her to do. The paper is the only thing in the house that needs any thought, and she gives it the whole of her attention.",
+          "summary": "She believes that ‘congenial work, with excitement and change’ would do her good, and her work is writing. John calls it a habit of story-making, and says that it leads to excited fancies. She is allowed to do nothing, and the household is so well managed that nothing is left for her to do. She spends her time looking at the wallpaper.",
           "development": "She says at first that she has written ‘in spite of them’, and that hiding it tires her. Soon the effort is greater than the relief. In the end, tearing the paper from the wall is what she calls her work."
         },
         {
@@ -119597,7 +119597,7 @@
           "canonicalName": "Ellipsis",
           "definition": "Leaving something out. It may be a word that the grammar would normally need, or an event that the narrator passes over.",
           "bookDefinition": "Gaps in the telling that the reader has to bridge.",
-          "inThisBook": "She mentions the baby twice and the birth not at all. When she says that she cries at nothing she leaves us to wonder what it is. In The Giant Wistaria nobody says how the mother and the child died, and the story ends without a guess."
+          "inThisBook": "She mentions the baby twice and the birth not at all. She says that she cries at nothing, and does not explain it. In The Giant Wistaria nobody says how the mother and the child died, and the story ends without a guess."
         }
       ],
       "quotations": [
@@ -121631,7 +121631,7 @@
       "difficulty": 4,
       "lengthNote": "Around 2,400 lines, which puts it among the shortest of the tragedies",
       "openingLine": "Good day, sir.",
-      "summary": "Timon is a rich Athenian who pays a friend’s way out of a debtors’ prison, provides a dowry so that his servant can marry, and gives jewels and horses to men who flatter him. His steward has known for some time that all his land is sold or mortgaged. When the bills arrive, every friend he asks for a loan makes an excuse. Timon invites them to another dinner, serves them warm water and throws it in their faces. He leaves Athens to live in a wood, hating everyone, and finds gold when he is digging for roots. He gives some of it to Alcibiades, who is marching against the city, and dies alone beside the sea.",
+      "summary": "Timon is a rich Athenian. He pays a friend’s way out of a debtors’ prison, provides money so that his servant can marry, and gives jewels and horses to men who flatter him. His steward has known for some time that all his land is sold or mortgaged. When the bills arrive, every friend he asks for a loan makes an excuse. Timon invites them to another dinner, serves them warm water and throws it in their faces. He leaves Athens to live in a wood, hating everyone, and finds gold when he is digging for roots. He gives some of it to Alcibiades, who is marching against the city, and dies alone beside the sea.",
       "referenceStyle": "act, scene and line of the Astor Library Edition",
       "sourceText": {
         "label": "Project Gutenberg text of the Complete Works of William Shakespeare (eBook 100)",
@@ -121940,7 +121940,7 @@
           "id": "lucullus",
           "name": "Lucullus",
           "role": "A lord of Athens, and the first friend asked",
-          "summary": "He comes downstairs expecting a silver basin and ewer, having dreamt of one the night before. Told that the box is empty and the request is for fifty talents, he explains that he has often dined with Timon on purpose to advise him to spend less, and offers Flaminius three small coins to wink at him and say he saw nobody.",
+          "summary": "He comes downstairs expecting a silver basin and ewer, having dreamt of one the night before. He is told that the box is empty and that Timon wants fifty talents. He explains that he has often dined with Timon on purpose to advise him to spend less. He offers Flaminius three small coins to say that he did not see him.",
           "clue": "He dreamt of silver plate the night before, and offers the messenger three coins to forget the visit.",
           "firstAppearance": "3.1",
           "relationships": [
@@ -127238,7 +127238,7 @@
           "id": "miss-ophelia",
           "name": "Miss Ophelia",
           "role": "St Clare’s cousin, from Vermont",
-          "summary": "A single woman of forty-five, exact, conscientious and very fond of order. She has always disapproved of slavery. She has never known any black people, and she shudders to see Eva kissing them. St Clare points this out to her, and she is honest enough to admit it. She teaches Topsy as a matter of duty, and learns from Eva that duty is not going to be enough.",
+          "summary": "She is a single woman of forty-five, exact, conscientious and very fond of order. She has always disapproved of slavery. She has never known any black people, and she shudders to see Eva kissing them. St Clare points this out to her, and she is honest enough to admit it. She teaches Topsy as a matter of duty, and learns from Eva that duty is not going to be enough.",
           "clue": "She confesses that she could never bear to have Topsy touch her, and is surprised to hear that Topsy has always known it.",
           "firstAppearance": "Chapter XV",
           "relationships": [
@@ -127436,7 +127436,7 @@
           "canonicalName": "Scriptural argument",
           "definition": "Quoting or echoing the Bible to support an argument.",
           "bookDefinition": "Quoting or echoing the Bible to support an argument.",
-          "inThisBook": "Characters throw scripture at each other for opposite purposes (a clergyman on the steamboat citing the curse on Canaan and a young man answering with the golden rule; Legree demanding ‘Servants, obey yer masters’), and all of them say that they believe in the same book."
+          "inThisBook": "Characters quote the Bible at each other for opposite purposes. On the steamboat a clergyman cites the curse on Canaan and a young man answers with the golden rule. Legree demands, ‘Servants, obey yer masters’. All of them say that they believe in the same book."
         },
         {
           "id": "serial-structure",
@@ -129443,7 +129443,7 @@
       "difficulty": 3,
       "lengthNote": "1,194 lines in 199 six-line stanzas rhyming ababcc",
       "openingLine": "Even as the sun with purple-colour’d face",
-      "summary": "Venus, goddess of love, falls for the young hunter Adonis as he sets out for the chase. She pulls him from his horse, holds him down, kisses him and argues with him: the god of war once begged for her love, beauty should be used before it fades, and he has a duty to father a child. Adonis blushes, sulks and refuses. His horse breaks free to chase a mare, stranding him with her, and by nightfall she has won one kiss and learned that he means to hunt the boar in the morning. He rejects her love as lust and leaves. At dawn she finds him killed by the boar. His blood becomes a purple and white flower, and Venus prophesies that love will always be joined with sorrow before she flies away to Paphos.",
+      "summary": "Venus, goddess of love, falls for the young hunter Adonis as he sets out for the chase. She pulls him from his horse, holds him down, kisses him and argues with him. She says that the god of war once begged for her love, that beauty should be used before it fades, and that he has a duty to father a child. Adonis blushes, sulks and refuses. His horse breaks free to chase a mare, and he is left with her. By nightfall she has won one kiss and learned that he means to hunt the boar in the morning. He calls her love lust, and leaves. At dawn she finds him killed by the boar. His blood becomes a purple and white flower. Venus prophesies that love will always be joined with sorrow, and flies away to Paphos.",
       "referenceStyle": "line numbers of the Astor Library Edition, which counts the poem’s 1,194 lines",
       "sourceText": {
         "label": "Project Gutenberg text of the Complete Works of William Shakespeare (eBook 100)",
@@ -131138,7 +131138,7 @@
           "id": "curate",
           "name": "The curate",
           "role": "A clergyman from Weybridge, met near Walton",
-          "summary": "He has lost his church and his parish in a single morning, and what he most wants is somebody to tell him why. The narrator is sorry for him at first and soon finds him unbearable. In the ruined house he weeps, talks aloud and eats food that was meant to last. Towards the end he accuses himself of having preached ‘acceptable folly’ and of having kept silent about the oppression of the poor. It is the most sensible thing that he says, and because he is shouting it he has to be stopped.",
+          "summary": "He has lost his church and his parish in a single morning, and wants somebody to tell him why. The narrator is sorry for him at first and soon finds him unbearable. In the ruined house he weeps, talks aloud and eats food that was meant to last. Towards the end he accuses himself of having preached ‘acceptable folly’ and of having kept silent about the oppression of the poor. He is shouting, and the narrator knocks him down with the handle of a chopper to keep the Martians from hearing.",
           "clue": "His church had been rebuilt only three years before.",
           "firstAppearance": "Book I, XIII",
           "relationships": [
@@ -131214,21 +131214,21 @@
           "id": "imperial-reversal",
           "name": "Imperial reversal",
           "canonicalName": "Imperial reversal",
-          "summary": "Early in the first chapter, before anything has landed, the narrator reminds his readers that European settlers had destroyed the people of Tasmania within fifty years. He asks what right we have to complain. The Martians have better weapons than the English, want their land, and do not think of them as people. This had been the experience of a good many nations that met the British Army in the nineteenth century, and Wells wished his readers to imagine what it was like.",
+          "summary": "Early in the first chapter, before anything has landed, the narrator reminds his readers that European settlers had destroyed the people of Tasmania within fifty years. He asks what right we have to complain. The Martians have better weapons than the English, want their land, and do not think of them as people. Wells dedicated the book to his brother Frank, and called it a ‘rendering of his idea’.",
           "development": "The comparison with Tasmania is in Book I, Chapter I. In the chapters about the flight from London it is the English who are the refugees, and in Book II the artilleryman supposes that men will be hunted, and some of them kept as pets."
         },
         {
           "id": "dethronement",
           "name": "Dethronement",
           "canonicalName": "Dethronement",
-          "summary": "The narrator says that he felt ‘a sense of dethronement’ when he came out of the ruined house. He had been used to thinking of human beings as the masters of the Earth, and he saw that they might be only one kind of animal among others. It is a feeling that many Victorians had had, less violently, when they read Darwin. The Martians go away, and it does not altogether leave him.",
+          "summary": "The narrator says that he felt ‘a sense of dethronement’ when he came out of the ruined house. He had been used to thinking of human beings as the masters of the Earth, and he saw that they might be only one kind of animal among others. In the last chapter he says that the war has left him with ‘an abiding sense of doubt and insecurity’.",
           "development": "In the first chapter men are as satisfied with themselves as the creatures under a microscope. The loss of that confidence is described in Book II, Chapter VI, and the epilogue suggests that we may be the better for having lost it."
         },
         {
           "id": "asymmetry",
           "name": "Technological asymmetry",
           "canonicalName": "Technological asymmetry",
-          "summary": "There is a great deal of courage in the book, and it makes almost no difference. The guns are destroyed before they can be reloaded, or the gunners are poisoned before they can fire. Two or three machines are put out of action, and the Martians change their tactics so that it shall not happen again. They do not even hate the people whom they are killing. The Black Smoke is compared to the smoke with which men clear out a wasps’ nest.",
+          "summary": "The soldiers are brave, and it makes almost no difference. The guns are destroyed before they can be reloaded, or the gunners are poisoned before they can fire. Two or three machines are put out of action, and the Martians change their tactics so that it shall not happen again. The Black Smoke is compared to the smoke with which men clear out a wasps’ nest.",
           "development": "A shell brings down one machine at Shepperton, and the Thunder Child destroys two off the coast of Essex. No other attack succeeds."
         },
         {
@@ -131260,7 +131260,7 @@
           "canonicalName": "Retrospective narration",
           "definition": "A narrator looking back on their own earlier life, and knowing more than they did at the time.",
           "bookDefinition": "A narrator telling, years later, events that he did not understand at the time.",
-          "inThisBook": "The narrator is writing six years later, and he often tells us what he did not know at the time. It makes the early chapters more alarming, since we are aware from the first page that the people on the common are in danger."
+          "inThisBook": "The narrator is writing six years later, and he often tells us what he did not know at the time. We know from the first page that the people on the common are in danger."
         },
         {
           "id": "second-witness",
@@ -131276,7 +131276,7 @@
           "canonicalName": "Real places",
           "definition": "Using real place names that a reader can find on a map.",
           "bookDefinition": "Using real place names that a reader can find on a map.",
-          "inThisBook": "Horsell, Weybridge, Barnet, Putney Hill and Primrose Hill can all be found on a map, and Wells had bicycled round the Surrey villages choosing places to destroy. Many of his first readers must have looked for their own street."
+          "inThisBook": "Horsell, Weybridge, Barnet, Putney Hill and Primrose Hill can all be found on a map. Wells had bicycled round the Surrey villages choosing places to destroy."
         },
         {
           "id": "scale-shift",
@@ -131284,7 +131284,7 @@
           "canonicalName": "Shift of scale",
           "definition": "Moving within a few sentences from the scale of planets to that of everyday life.",
           "bookDefinition": "Moving within a few sentences from the scale of planets to that of everyday life.",
-          "inThisBook": "In the first chapter the narrator is told that the thing he has seen is forty million miles away, and gets up to look for the soda-water siphon because he is thirsty."
+          "inThisBook": "In the first chapter the narrator looks at Mars through a telescope and says that it is more than forty million miles away. Soon afterwards he is thirsty, and feels his way in the dark to the table where the siphon stands."
         },
         {
           "id": "domestic-simile",
@@ -131292,7 +131292,7 @@
           "canonicalName": "Domestic similes",
           "definition": "Describing something unprecedented by comparing it with a familiar household object.",
           "bookDefinition": "Describing something unprecedented by comparing it with a familiar household object.",
-          "inThisBook": "The first fighting-machine is like a milking stool bowled along the ground, and the Black Smoke spreads over the map of London like ink on blotting paper. The comparisons are homely because the narrator has to make us see something that nobody has seen before."
+          "inThisBook": "The first fighting-machine is like a milking stool bowled along the ground, and the Black Smoke spreads over the map of London like ink on blotting paper. The narrator uses household things to describe something that nobody has seen before."
         },
         {
           "id": "scientific-register",
@@ -133295,7 +133295,7 @@
       "difficulty": 2,
       "lengthNote": "Four nights and a morning, about 20,000 words in Garnett’s English; the second night gives way to Nastenka’s own story",
       "openingLine": "It was a wonderful night, such a night as is only possible when we are young, dear reader.",
-      "summary": "A lonely young man who has lived in Petersburg for eight years without making a friend walks home one night along a canal and finds a girl crying at the railing. Over four nights he tells Nastenka what a dreamer is, she tells him about the lodger who promised to come back for her in a year, and he delivers her letter and falls in love with her. On the fourth night she agrees to marry him, and a minute later the lodger walks past. Dostoevsky called it a sentimental novel, and added that it came ‘from the reminiscences of a dreamer’.",
+      "summary": "A lonely young man who has lived in Petersburg for eight years without making a friend walks home one night along a canal and finds a girl crying at the railing. They meet on four nights. He tells Nastenka what a dreamer is. She tells him about the lodger who promised to come back for her in a year. He delivers her letter and falls in love with her. On the fourth night she agrees to marry him, and a minute later the lodger walks past. Dostoevsky called it a sentimental novel, and added that it came ‘from the reminiscences of a dreamer’.",
       "referenceStyle": "story’s own divisions: First Night, Second Night, Nastenka’s History, Third Night, Fourth Night and Morning",
       "sourceText": {
         "label": "Project Gutenberg text of White Nights and Other Stories, translated by Constance Garnett (eBook 36034)",
@@ -134992,7 +134992,7 @@
           "id": "class",
           "name": "Class, name and land",
           "canonicalName": "Class and money",
-          "summary": "Heathcliff has one name, no known family and no land, and Catherine is frank about what this means: if they married they would be beggars. When he comes back with money and good clothes, Edgar still suggests the kitchen as the place to receive him. Hareton shows the same thing in reverse. He belongs to the oldest family in the district, with his name carved over the door, and works in his own house as a labourer without wages. Birth settles less than who holds the deeds and who has been taught to read.",
+          "summary": "Heathcliff has one name, no known family and no land. Catherine says that if they married they would be beggars. When he comes back with money and good clothes, Edgar still suggests the kitchen as the place to receive him. Hareton belongs to the oldest family in the district, with his name carved over the door, and works in his own house as a labourer without wages.",
           "development": "The name of Hareton Earnshaw and the date 1500 are carved over the door in Chapter 1. By Chapter 17 the living Hareton has lost the house to Heathcliff, and in Chapter 34 it comes back to him."
         },
         {
@@ -135006,7 +135006,7 @@
           "id": "nature",
           "name": "Weather, moor and the two houses",
           "canonicalName": "Nature",
-          "summary": "Lockwood explains that ‘wuthering’ is a local word for stormy weather. The Heights stands on an exposed hilltop where the wind has bent the trees to one side; the Grange lies in the valley, in a park with a wall round it. Moving between them changes people. Five weeks at the Grange turn Catherine into a young lady, and when she is ill there years later she begs for the window to be opened so that she can feel the wind from the moor. Isabella makes the opposite journey and is miserable within a day.",
+          "summary": "Lockwood explains that ‘wuthering’ is a local word for stormy weather. The Heights stands on an exposed hilltop where the wind has bent the trees to one side. The Grange lies in the valley, in a park with a wall round it. Catherine stays at the Grange for five weeks and comes back a young lady. When she is ill there years later she begs for the window to be opened so that she can feel the wind from the moor. Isabella leaves the Grange for the Heights and is miserable within a day.",
           "development": "In Chapter 9 Catherine dreams that heaven is not her home and that she is glad to be back on the moor. In Chapter 12, when she is ill, she asks Nelly to open the window so that she can feel the wind. The last chapter ends on the moor in fine weather."
         },
         {
