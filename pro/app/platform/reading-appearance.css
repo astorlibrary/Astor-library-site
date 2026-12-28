@@ -1,0 +1,90 @@
+/* Appearance choices extend the approved reader without changing its source layout. */
+#app[data-reading-font=sans] .reading-text,
+#app[data-reading-font=sans] .scene-introduction p,
+#app[data-reading-font=sans] .note-body,
+#app[data-reading-font=sans] .note-sources,
+#app[data-reading-font=sans] .line-wrap-guide {
+  font-family: var(--sans);
+  letter-spacing: 0;
+}
+#app[data-reading-font=sans] .reading-text .editorial-title { font-family: var(--serif); }
+
+/* Standard preserves the original page measure outside focused reading. */
+body[data-reading-focus=on] #app[data-reading-measure=comfortable] .reader-layout .reading-page {
+  width: 100%;
+  max-width: min(100%, 40rem);
+  margin-inline: auto;
+}
+#app[data-reading-measure=narrow] .reader-layout .reading-page {
+  width: 100%;
+  max-width: min(100%, 34rem);
+  margin-inline: auto;
+}
+#app[data-reading-measure=wide] .reader-layout .reading-page {
+  width: 100%;
+  max-width: min(100%, 48rem);
+  margin-inline: auto;
+}
+@media (min-width: 1101px) {
+  body:not([data-reading-focus=on]) #app[data-annotations=off][data-reading-measure=narrow] .reader-layout {
+    grid-template-columns: 170px minmax(0, 34rem) 170px;
+  }
+  body:not([data-reading-focus=on]) #app[data-annotations=off][data-reading-measure=wide] .reader-layout {
+    grid-template-columns: 170px minmax(0, 48rem) 170px;
+  }
+}
+
+:root[data-reading-theme=sepia] {
+  --paper: #f2e8d4;
+  --paper-deep: #e8dcc4;
+  --ink: #302b24;
+  --muted: #6a5e4e;
+  --terra: #8c5735;
+  --wine: #6f3941;
+  --navy: #334351;
+  --rule: #cfc0a5;
+  --accent-wash: #e8dcc4;
+  color-scheme: light;
+}
+:root[data-reading-theme=sepia] .reader-toolbar,
+:root[data-reading-theme=sepia] .site-header { background: var(--paper); }
+:root[data-reading-theme=sepia] .editorial { background: var(--accent-wash); }
+
+.reading-motion-setting input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--terra); }
+.reading-motion-setting input:focus-visible { outline: 2px solid var(--terra); outline-offset: 4px; }
+.reading-appearance-controls .personal-setting select { min-height: 44px; }
+.reading-appearance-controls > .personal-dialog-intro { margin-top: 14px; }
+
+/* The existing text-size and annotation controls share one settings dialog. */
+.appearance-dialog{--appearance-inset:30px;max-height:calc(100dvh - 32px);overflow:auto;width:min(540px,calc(100% - 32px));padding:var(--appearance-inset);scroll-padding-block-start:max(96px,6em);scrollbar-gutter:stable}
+.appearance-dialog>.dialog-heading{position:sticky;top:calc(-1 * var(--appearance-inset));z-index:1;margin:calc(-1 * var(--appearance-inset)) calc(-1 * var(--appearance-inset)) 12px;padding:12px var(--appearance-inset);background:var(--paper);border-bottom:1px solid var(--rule);isolation:isolate}
+.appearance-dialog>.dialog-heading h2{min-width:0;line-height:1.4;overflow-wrap:anywhere}
+.appearance-dialog>.dialog-heading button{flex:0 0 44px;min-width:44px;min-height:44px;padding:0;display:grid;place-items:center;font:24px/1 var(--sans)}
+.reader-platform .appearance-dialog .reading-controls{display:block;flex-basis:auto;margin:0}
+.appearance-dialog .notes-toggle{display:flex;justify-content:space-between;width:100%;border-top:1px solid var(--rule);padding:16px 0;font:.95rem/1.6 var(--serif);min-height:56px}
+.appearance-dialog .type-controls{display:flex;align-items:center;gap:0;border-left:0;border-top:1px solid var(--rule);padding:12px 0;min-height:64px}
+.appearance-dialog .reading-setting-label{font:.95rem/1.6 var(--serif);margin-right:auto}
+.appearance-dialog .type-controls button{min-width:44px;min-height:44px;font-size:18px}
+.appearance-dialog .text-size{font:13px/1.6 var(--sans);width:48px}
+.appearance-dialog .reading-appearance-controls .personal-setting{padding:14px 0;min-height:64px;font-size:.95rem;gap:16px}
+.appearance-dialog .personal-setting select{font:13px/1.6 var(--sans);padding:9px 28px 9px 10px;max-width:60%;min-height:44px;border-radius:0}
+@media(max-width:480px){.appearance-dialog{--appearance-inset:22px;scrollbar-gutter:auto}.appearance-dialog .reading-appearance-controls .personal-setting{font-size:14px}.appearance-dialog .notes-toggle,.appearance-dialog .reading-setting-label{font-size:14px}}
+
+/* An account choice can reduce movement; it never overrides an OS preference. */
+:root[data-reading-reduce-motion=true],
+:root[data-reading-reduce-motion=true] *,
+:root[data-reading-reduce-motion=true] *::before,
+:root[data-reading-reduce-motion=true] *::after {
+  scroll-behavior: auto !important;
+  transition: none !important;
+  animation-duration: .01ms !important;
+  animation-iteration-count: 1 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root, *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -61,6 +61,7 @@ const navigationVersion = require('crypto').createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'assets/navigation.css')))
   .update(fs.readFileSync(path.join(root, 'assets/astor/palette.mjs')))
   .digest('hex').slice(0, 10);
+const { copyProApp, useProApp } = require('./build-pro');
 const outDir = path.join(root, 'dist');
 const SITE_URL = 'https://astorlibrary.com';
 const discoveryFile = path.join(root, 'assets', 'content-index.json');
@@ -2000,6 +2001,7 @@ function prepareHtml(html, source) {
   html = italiciseProseTitles(html, source);
   html = useLibraryDesign(html);
   html = useAppType(html, pageHref(source));
+  html = useProApp(html);
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
   return versionAssets(html);
@@ -2052,6 +2054,16 @@ function copyRecursive(source, destination) {
   // The thumbnail manifest is a build-time lookup only; publishing it would also
   // make every original upload look referenced to the dist image prune below.
   if (name === 'book-thumbnails.json') return;
+
+  // The Pro reader is published by scripts/build-pro.js, at an address that
+  // changes with its contents; its reading page has a shell of its own.
+  if (source === path.join(root, 'pro', 'app')) return copyProApp(outDir);
+  if (source === path.join(root, 'pro', 'links.json')) return;
+  if (source === path.join(root, 'pro', 'read', 'index.html')) {
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, useProApp(fs.readFileSync(source, 'utf8')));
+    return;
+  }
 
   if (stat.isDirectory()) {
     fs.mkdirSync(destination, { recursive: true });
@@ -2236,6 +2248,12 @@ fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting 
 
 /assets/samples/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/pro/app/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/pro/samples/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /account/*
   Cache-Control: private, no-store

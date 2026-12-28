@@ -1,0 +1,45 @@
+/* Compact reader chrome; the original book and annotation columns remain intact. */
+.reader-platform #platform-header{max-width:none;padding-inline:3.5rem;border-bottom:1px solid var(--rule)}
+.reader-platform .masthead{height:54px}
+.reader-platform .brand-name{font-size:20px}
+.reader-platform .brand-pro{font-size:13px}
+.reader-platform .brand img{height:30px;width:15px}
+.reader-platform .account-button{font-size:13px;padding:10px 0;border:0}
+.reader-platform .reader-toolbar{top:0;background:var(--paper);backdrop-filter:none}
+.reader-platform .toolbar-inner{gap:18px;min-height:56px;padding-block:6px}
+.reader-platform .current-section{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+.reader-platform .reader-search-trigger,.reader-platform .reader-settings-trigger{font:13px/1.6 var(--sans);white-space:nowrap;min-height:44px;padding:10px 0;text-decoration:none;color:var(--ink)}
+.reader-platform .reader-search-trigger{margin-left:auto}
+.reader-platform .reader-settings-trigger{margin-left:10px}
+.reader-platform .personal-tools-inner{justify-content:flex-end;gap:0 24px;padding-block:0}
+.reader-platform .personal-tools-inner button{min-height:44px;font:13px/1.5 var(--sans);padding:9px 0}
+@media(max-width:1100px){.reader-platform .toolbar-inner{flex-wrap:wrap}}
+@media(max-width:760px){.reader-platform #platform-header{padding-inline:20px}.reader-platform .masthead{height:48px}.reader-platform .brand-name{font-size:18px}.reader-platform .brand-pro{font-size:13px}.reader-platform .toolbar-inner{gap:0 22px;padding:4px 20px;min-height:52px}.reader-platform .current-section{display:none}.reader-platform .contents-button{order:0}.reader-platform .reader-search-trigger{order:1;margin-left:auto;font-size:13px}.reader-platform .reader-settings-trigger{order:2;margin-left:0}.reader-platform .reading-controls{order:3;flex-basis:100%;justify-content:center;margin-left:0}.reader-platform .reader-toolbar{position:relative}.reader-platform .personal-tools-inner{justify-content:space-between;gap:0 12px;padding:0 20px}.reader-platform .personal-tools-inner button{font-size:13px}}
+.edition-search-dialog{width:min(650px,calc(100% - 32px));max-height:calc(100dvh - 36px);padding:26px;background:var(--paper);color:var(--ink);border:1px solid var(--rule);overflow:auto}.edition-search-dialog::backdrop{background:#211d1a66}.edition-search-dialog h2{font:400 24px var(--serif)}.edition-search-dialog input{width:100%;border:0;border-bottom:1px solid var(--ink);background:transparent;padding:18px 0;font:16px var(--sans);color:var(--ink);border-radius:0}.search-count{font-size:13px;color:var(--muted);margin:18px 0}.edition-search-result{display:block;width:100%;text-align:left;border-top:1px solid var(--rule);padding:18px 0;line-height:1.8}.edition-search-result small{display:block;font:13px var(--sans);color:var(--muted);margin-bottom:10px}.edition-search-result>span{font:14px/1.8 var(--serif)}.edition-search-result mark{background:#e4d19a;color:#252823}.reader-platform .form-dialog p{margin-block:12px}
+.edition-search-label{display:block;font:13px/1.7 var(--sans);color:var(--muted);margin-top:22px}.edition-search-dialog #edition-query{padding:13px 0;font:18px/1.6 var(--serif);margin:4px 0 18px}.edition-search-options{display:flex;flex-wrap:wrap;gap:8px 22px;margin:6px 0 18px;font:13px/1.7 var(--sans);color:var(--muted)}.edition-search-options label{display:flex;align-items:center;gap:8px;min-width:0;max-width:100%}.edition-search-options select{min-width:0;max-width:240px;padding:9px 0;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;color:var(--ink);font:13px/1.6 var(--sans)}.edition-search-dialog>.small-print{font:13px/1.8 var(--sans);color:var(--muted)}.edition-search-result{overflow-wrap:anywhere}.edition-search-result small{line-height:1.8}.edition-search-pages{display:flex;justify-content:space-between;gap:16px;margin:24px 0 4px}.edition-search-pages button{min-height:44px;font:13px/1.6 var(--sans)}.edition-find-context{padding:10px max(24px,calc((100vw - 1328px)/2));display:flex;align-items:center;justify-content:space-between;gap:8px 24px;border-bottom:1px solid var(--rule);background:var(--paper-deep);font:13px/1.7 var(--sans)}.edition-find-status{color:var(--muted);overflow-wrap:anywhere}.edition-find-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;flex-shrink:0}.edition-find-controls button{min-height:36px;font:13px/1.6 var(--sans);padding:4px 0}.edition-find-controls button:last-child{font-size:22px;min-width:32px;color:var(--muted)}.edition-find-target{outline:1px solid var(--terra);outline-offset:4px}::highlight(astor-edition-find){background:#e7d392;color:inherit;text-decoration:underline;text-decoration-color:#996524}
+:root[data-reading-theme=night] ::highlight(astor-edition-find){background:#635125;color:inherit;text-decoration-color:#d7ab89}
+@media(max-width:760px){.edition-search-dialog{padding:22px}.edition-search-options{display:grid;gap:5px}.edition-search-options label{justify-content:space-between;gap:12px}.edition-search-options select{max-width:70%}.edition-find-context{padding:10px 22px;display:block}.edition-find-controls{justify-content:space-between;gap:6px 12px;margin-top:5px}.edition-find-controls button{min-height:44px}.edition-search-pages button{padding:10px 12px}}
+@media print{.edition-search-dialog,.edition-find-context{display:none!important}}
+.edition-find-context{position:sticky;z-index:4}
+/* Long annotations keep their original sheet and controls, with Close always reachable. */
+.reader-platform .notes-dialog{--note-inset-block:28px;--note-inset-inline:28px;scroll-padding-top:76px}
+.reader-platform .notes-dialog>.dialog-heading{position:sticky;top:calc(-1 * var(--note-inset-block));z-index:1;background:var(--paper);margin:calc(-1 * var(--note-inset-block)) calc(-1 * var(--note-inset-inline)) 18px;padding:12px var(--note-inset-inline);border-bottom:1px solid var(--rule);isolation:isolate}
+.reader-platform .notes-dialog>.dialog-heading button{flex:0 0 44px;min-height:44px;width:44px;height:44px;min-width:44px;padding:0;display:grid;place-items:center;font:24px/1 var(--sans)}
+@media(max-width:760px){.reader-platform .notes-dialog{--note-inset-block:20px;--note-inset-inline:25px}}
+/* Keep note labels and references readable at enlarged text settings. */
+.reader-platform .note-meta{flex-wrap:wrap;gap:6px 12px;line-height:1.6}
+.reader-platform .note-meta span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.reader-platform .note-body{overflow-wrap:anywhere}
+.reader-platform .note-sources{font-size:calc(.875rem * var(--reader-scale,1));line-height:1.75}
+.reader-platform .note-sources li+li{margin-top:10px}
+.reader-platform .note-navigation{border-top:1px solid var(--rule);padding-top:8px;gap:16px}
+.reader-platform .note-navigation button{padding:10px 4px;line-height:1.6;min-width:44px;text-align:left}
+.reader-platform .note-navigation button:last-child{text-align:right}
+.reader-platform .annotations-panel{overscroll-behavior-y:contain}
+.reader-platform .notes-dialog{scrollbar-gutter:stable}
+/* Find uses the same reachable heading as the other reader dialogs. */
+.edition-search-dialog{--search-inset:26px;scroll-padding-block-start:max(96px,6em);scrollbar-gutter:stable}
+.edition-search-dialog>.dialog-heading{position:sticky;top:calc(-1 * var(--search-inset));z-index:1;margin:calc(-1 * var(--search-inset)) calc(-1 * var(--search-inset)) 20px;padding:12px var(--search-inset);background:var(--paper);border-bottom:1px solid var(--rule);isolation:isolate}
+.edition-search-dialog>.dialog-heading h2{min-width:0;line-height:1.4;overflow-wrap:anywhere}
+.edition-search-dialog>.dialog-heading button{flex:0 0 44px;min-width:44px;min-height:44px;padding:0;display:grid;place-items:center;font:24px/1 var(--sans)}
+@media(max-width:760px){.edition-search-dialog{--search-inset:22px}}
