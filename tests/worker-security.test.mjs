@@ -147,12 +147,12 @@ test('Turnstile is optional only on local development origins', async () => {
   const local = await worker.fetch(new Request('http://localhost:8787/api/auth/config'), assetEnvironment({
     SITE_URL: 'http://localhost:8787'
   }));
-  assert.deepEqual(await local.json(), { turnstileRequired: false, turnstileSiteKey: '' });
+  assert.deepEqual(await local.json(), { configured: false, turnstileRequired: false, turnstileSiteKey: '' });
 
   const production = await worker.fetch(new Request('https://astorlibrary.com/api/auth/config'), assetEnvironment({
     SITE_URL: 'https://astorlibrary.com'
   }));
-  assert.deepEqual(await production.json(), { turnstileRequired: true, turnstileSiteKey: '' });
+  assert.deepEqual(await production.json(), { configured: false, turnstileRequired: true, turnstileSiteKey: '' });
 });
 
 test('a password reset requires a recent recovery authentication method', () => {

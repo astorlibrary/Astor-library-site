@@ -18,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const { topLevelBlocks } = require('./normalise-book-page');
+const { proPublic, proBooks } = require('./build-pro');
 
 // The colours each cover is printed in (scripts/build-edition-colours.mjs):
 // the plate behind the cover is drawn from them in editorial.css.
@@ -445,29 +446,20 @@ function editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml,
 }
 
 // Astor Pro: the complete text on screen, with the edition's annotations. It
-// is kept in the architecture but prints nothing until Pro opens: there is no
-// public placeholder. When it opens, give `href` the address. Then the place
-// on every book page with a study guide appears, and build-static.js adds Pro
-// to the contents line of the masthead (after Seasonal Library) and to the
-// colophon. `status`, if set, prints beside the name on book pages.
-const ASTOR_PRO = {
-  status: '',
-  name: 'Astor Pro',
-  // {title} is the book's title, set in italics.
-  note: 'The complete text of {title} to read on screen, with the edition’s annotations beside it.',
-  href: '',
-  action: 'Read it in Astor Pro'
-};
+// has no address, and so prints nothing anywhere, until scripts/pro-config.json
+// makes it public. Then a line appears on the page of every book that can be
+// read there, and build-static.js adds Pro to the contents line of the
+// masthead and to the colophon.
+const ASTOR_PRO = { name: 'Astor Pro', href: proPublic ? '/pro/' : '' };
 
-function astorProPlace(title) {
-  if (!ASTOR_PRO.href) return '';
-  const note = escapeHtml(ASTOR_PRO.note).replace('{title}', '<cite>' + escapeHtml(title) + '</cite>');
-  const action = ASTOR_PRO.href
-    ? '<p class="book-pro-action"><a href="' + escapeHtml(ASTOR_PRO.href) + '">' + escapeHtml(ASTOR_PRO.action) + '</a></p>'
-    : '';
-  return '<div class="book-pro" id="astor-pro"><p class="book-pro-head"><span class="book-pro-name">' + escapeHtml(ASTOR_PRO.name) + '</span>' +
-    (ASTOR_PRO.status ? '<span class="book-pro-status">' + escapeHtml(ASTOR_PRO.status) + '</span>' : '') + '</p>' +
-    '<p class="book-pro-note">' + note + '</p>' + action + '</div>';
+function astorProPlace(title, href) {
+  const edition = proBooks.get(href);
+  if (!edition) return '';
+  const name = '<cite>' + escapeHtml(title) + '</cite>';
+  return '<div class="book-pro" id="astor-pro"><p class="book-pro-note">' + (edition.sample
+    ? 'Read the opening of ' + name + ' on screen, with its notes, free. The whole book is in <a href="/pro/">Astor Pro</a>.'
+    : 'The whole of ' + name + ' can be read on screen, with its notes, in <a href="/pro/">Astor Pro</a>.') + '</p>' +
+    '<p class="book-pro-action"><a href="' + (edition.sample ? '/pro/read/' : '/pro/book/') + '?edition=' + edition.key + '">' + (edition.sample ? 'Read the opening' : 'See the contents') + '</a></p></div>';
 }
 
 function restructureBookPage(html, ctx) {
@@ -622,14 +614,10 @@ function restructureBookPage(html, ctx) {
       '<li><a href="/play/?book=' + escapeHtml(guideSlug) + '">Revise</a></li>' +
       '</ul>'
     : '';
-  // Astor Pro, the complete text to read on screen with its annotations:
-  // ASTOR_PRO above holds its wording and address. Until it has an address
-  // it prints nothing; then it appears on the pages of books that have a
-  // study guide.
   // The title as text, with entities such as &rsquo; turned back into
   // characters, so that escaping it again does not print the entity itself.
   const titleText = decodeBasic(plain(titleHtml));
-  const proNote = ctx.pro === false || !guideSlug ? '' : astorProPlace(titleText);
+  const proNote = ctx.pro === false ? '' : astorProPlace(titleText, book.href);
 
   const cover = coverSrc
     ? '<figure class="book-cover"><img src="' + escapeHtml(coverSrc) + '" alt="' + escapeHtml(titleText) + ', Astor Library edition" width="400" height="600"></figure>'

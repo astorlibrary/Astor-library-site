@@ -1,0 +1,82 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { createRequire } from 'node:module';
+import { validateEdition } from '../pro/app/reader/model.js';
+import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
+
+const require = createRequire(import.meta.url);
+const root = path.resolve(import.meta.dirname, '..');
+const read = name => fs.readFileSync(path.join(root, name), 'utf8');
+const catalogue = JSON.parse(read('pro/app/platform/catalogue.json')).editions;
+const samples = fs.readdirSync(path.join(root, 'pro/samples')).map(name => name.replace(/\.json$/, ''));
+
+test('the Pro page, the terms and the account page state what the checkout charges', () => {
+  const page = read('pro/index.html'), terms = read('pro/terms/index.html'), script = read('assets/pro.js');
+  for (const plan of Object.values(PLANS)) {
+    const form = page.match(new RegExp(`data-pro-plan="${plan.id}"[\\s\\S]*?</form>`))[0];
+    assert.ok(form.includes(`class="pro-price">${plan.price}`), plan.id);
+    assert.equal(/does not renew/.test(form), !plan.renews);
+    assert.equal(/Renews every month until you cancel/.test(form), plan.renews);
+    assert.ok(terms.includes(plan.price));
+  }
+  assert.ok(script.includes(`${PLANS.month.price} a month`));
+  assert.ok(page.includes(`within ${REFUND_DAYS} days`) && terms.includes(`${REFUND_DAYS} days from the day after you join`));
+  assert.equal(GRACE_DAYS, 7);
+  assert.ok(terms.includes('go on reading for seven days'));
+});
+
+test('the open part of the library is samples and a catalogue, and nothing more', () => {
+  assert.equal(new Set(catalogue.map(book => book.key)).size, catalogue.length);
+  for (const book of catalogue) {
+    assert.equal(book.sample, !NOT_AVAILABLE_IN[book.key], book.key);
+    assert.equal(samples.includes(book.key), book.sample, book.key);
+    if (book.href) assert.ok(fs.existsSync(path.join(root, book.href, 'index.html')), `${book.key} → ${book.href}`);
+    if (book.cover) assert.ok(fs.existsSync(path.join(root, 'pro/app', book.cover)), book.cover);
+  }
+  assert.equal(samples.length, catalogue.filter(book => book.sample).length);
+  for (const key of samples) {
+    const book = catalogue.find(item => item.key === key);
+    const sample = validateEdition(JSON.parse(read(`pro/samples/${key}.json`)));
+    const words = sample.sections.flatMap(section => section.blocks).reduce((sum, block) => sum + (JSON.stringify([block.text, block.lines?.map(line => line.text), block.parts?.map(part => part.text), block.paragraphs?.map(part => part.text)]).match(/[\p{L}\p{N}]+/gu) || []).length, 0);
+    assert.ok(words < 3_200, `${key} gives away ${words} words`);
+    assert.ok(sample.sample.of === book.sectionCount && sample.sections.reduce((sum, section) => sum + section.notes.length, 0) <= book.noteCount);
+  }
+});
+
+test('nothing on the site points to Pro until it is made public', () => {
+  const { ASTOR_PRO } = require('../scripts/book-page.js');
+  const { proPublic, useProLaunch, hideProPage } = require('../scripts/build-pro.js');
+  const config = JSON.parse(read('scripts/pro-config.json'));
+  if (config.public) { assert.ok(config.seller); assert.equal(ASTOR_PRO.href, '/pro/'); return; }
+  if (process.env.ASTOR_PRO_PREVIEW === '1') return;
+  assert.equal(proPublic, false);
+  assert.equal(ASTOR_PRO.href, '');
+  assert.equal(useProLaunch('a<!--pro--> secret<!--/pro--> b'), 'a b');
+  assert.match(hideProPage('<head></head>', '/pro/'), /noindex/);
+  assert.equal(hideProPage('<head></head>', '/books/'), '<head></head>');
+  assert.ok(!useProLaunch(read('privacy/index.html')).includes('Stripe'));
+});
+
+test('the reader asks for whole books only from the guarded address', () => {
+  const routes = read('pro/app/platform/routes.js');
+  assert.match(routes, /editionURL = .*\/api\/pro\/editions\//);
+  assert.match(routes, /searchIndexURL = .*\/api\/pro\/search\//);
+  for (const name of fs.readdirSync(path.join(root, 'pro/app/platform'))) assert.ok(!['search-index', 'content'].includes(name), name);
+  assert.ok(!fs.existsSync(path.join(root, 'pro/app/content')));
+});
+
+test('the reading page opens dark for a reader who has the site dark', async () => {
+  const page = read('pro/read/index.html');
+  assert.ok(page.indexOf('data-reading-theme') < page.indexOf('rel="stylesheet"'));
+  const { normaliseReadingAppearance } = await import('../pro/app/platform/reading-appearance.js');
+  const saved = { localStorage: globalThis.localStorage, matchMedia: globalThis.matchMedia };
+  try {
+    globalThis.localStorage = { getItem: () => 'dark' };
+    assert.equal(normaliseReadingAppearance({}).theme, 'night');
+    assert.equal(normaliseReadingAppearance({ theme: 'paper' }).theme, 'paper');
+    globalThis.localStorage = { getItem: () => 'light' };
+    assert.equal(normaliseReadingAppearance({}).theme, 'paper');
+  } finally { Object.assign(globalThis, saved); }
+});

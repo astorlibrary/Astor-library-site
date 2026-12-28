@@ -1,8 +1,16 @@
+/** The site's own light or dark choice, for a reader who has made none here. */
+function siteIsDark() {
+  try {
+    const theme = localStorage.getItem('astor-theme');
+    return theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+  } catch { return false; }
+}
+
 /** Validated appearance preferences; edition text and account storage stay outside this module. */
 export function normaliseReadingAppearance(value) {
   const settings = value && typeof value === 'object' && !Array.isArray(value) ? value : {};
   return {
-    theme: ['night', 'dark'].includes(settings.theme) ? 'night' : settings.theme === 'sepia' ? 'sepia' : 'paper',
+    theme: ['night', 'dark'].includes(settings.theme) ? 'night' : settings.theme === 'sepia' ? 'sepia' : settings.theme === undefined && siteIsDark() ? 'night' : 'paper',
     font: settings.font === 'sans' ? 'sans' : 'lora',
     measure: ['narrow', 'comfortable', 'wide'].includes(settings.measure) ? settings.measure : 'comfortable',
     lineSpacing: settings.lineSpacing === 'generous' ? 'generous' : 'standard',

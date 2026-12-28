@@ -1,0 +1,170 @@
+// Joining Astor Pro (/pro/) and looking after a membership (/account/).
+(() => {
+  const DAY = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/London' });
+  const day = value => DAY.format(new Date(value));
+  const SUPPORT = 'support@astorlibrary.com';
+
+  async function call(path, body) {
+    let response;
+    try {
+      response = await fetch(`/api/pro/${path}`, body === undefined ? { credentials: 'same-origin', cache: 'no-store' }
+        : { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    } catch { throw new Error('We could not reach Astor Library. Check your connection and try again.'); }
+    const value = await response.json().catch(() => ({}));
+    if (!response.ok) throw Object.assign(new Error(value.error || 'Something went wrong. Try again.'), { status: response.status });
+    return value;
+  }
+
+  function say(element, message, kind = 'status') {
+    if (!element) return;
+    element.textContent = message;
+    element.hidden = !message;
+    element.dataset.kind = kind;
+  }
+
+  // ---- The Pro page ---------------------------------------------------------
+
+  async function setupJoin(section) {
+    const status = section.querySelector('[data-pro-status]');
+    const forms = [...section.querySelectorAll('[data-pro-plan]')];
+    const stop = message => { for (const form of forms) form.querySelector('button').disabled = true; say(status, message); };
+    let session;
+    const known = call('session').then(value => {
+      session = value;
+      if (value.entitlement?.active) {
+        const renews = value.entitlement.membership.renews;
+        say(status, `You are a member. ${renews ? 'You can look after your membership on your account page.' : `Your membership runs until ${day(value.entitlement.membership.accessUntil)}.`}`);
+      } else if (!value.sales.open) stop('Membership is not open yet. The opening of every book is free to read now.');
+      else if (!value.sales.here) stop('Membership is on sale only in the United Kingdom for now. The opening of every book is free to read wherever you are.');
+    }).catch(error => say(status, error.message, 'error'));
+    for (const form of forms) {
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        await known;
+        if (!session) return;
+        if (!session.user) {
+          window.location.assign(`/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
+          return;
+        }
+        const button = form.querySelector('button');
+        button.disabled = true;
+        say(status, 'Opening the payment page…');
+        try {
+          window.location.assign((await call('checkout', { plan: form.dataset.proPlan })).url);
+        } catch (error) {
+          say(status, error.message, 'error');
+          button.disabled = false;
+        }
+      });
+    }
+    // Coming back from the payment page with the browser's Back button.
+    window.addEventListener('pageshow', event => { if (event.persisted) { for (const form of forms) form.querySelector('button').disabled = false; say(status, ''); } });
+  }
+
+  // ---- The account page --------------------------------------------------------
+
+  function setupMembership(section) {
+    const body = section.querySelector('[data-membership-body]');
+    const status = section.querySelector('[data-membership-status]');
+    const make = (tag, text, className) => { const node = document.createElement(tag); if (text) node.textContent = text; if (className) node.className = className; return node; };
+    const link = (text, href, className) => { const node = make('a', text, className); node.href = href; return node; };
+    const act = (text, className, action) => {
+      const node = make('button', text, className); node.type = 'button';
+      node.addEventListener('click', async () => {
+        node.disabled = true; say(status, 'One moment…');
+        try { await action(); } catch (error) { say(status, error.message, 'error'); node.disabled = false; }
+      });
+      return node;
+    };
+    let session;
+
+    function draw(message = '') {
+      const { entitlement } = session, membership = entitlement?.membership, active = entitlement?.active;
+      body.replaceChildren();
+      const actions = make('div', '', 'account-actions'), lines = [];
+      if (!membership) {
+        lines.push('You do not have a membership. The opening of every book is free to read.');
+        actions.append(link('See membership', '/pro/#join', 'account-secondary'));
+      } else if (!active) {
+        lines.push(`Your membership ended on ${day(membership.accessUntil)}. Your notes are still in your account.`);
+        actions.append(link('Join again', '/pro/#join', 'account-secondary'));
+      } else {
+        const paid = membership.source === 'stripe';
+        if (membership.status === 'past_due') {
+          lines.push(`Your last payment did not go through. You can go on reading until ${day(membership.accessUntil)}. We will try the card again before then; if it has changed, tell us the new one.`);
+        } else if (membership.renews) {
+          lines.push(`Monthly membership, £2.99 a month. The next payment is on ${day(membership.periodEnd)}.`);
+        } else {
+          lines.push(`Your membership runs until ${day(membership.accessUntil)}. It will not renew and no more money will be taken.`);
+        }
+        actions.append(link('Go to the library', '/pro/library/', 'account-secondary'));
+        if (paid && (membership.renews || membership.status === 'past_due')) actions.append(act('Change card', 'account-secondary', async () => { window.location.assign((await call('card', {})).url); }));
+        if (paid && membership.renews) actions.append(act('Cancel membership', 'account-secondary', () => ask(
+          `Your membership will stop on ${day(membership.periodEnd)}. You can read until then, and nothing more will be taken.`,
+          'Yes, cancel it', async () => {
+            const result = await call('cancel', {}); Object.assign(session.entitlement, result);
+            draw(`Cancelled. You can read until ${day(result.membership.accessUntil)}. We have sent you an email to confirm it.`);
+          })));
+        else if (paid && membership.plan === 'month' && membership.status !== 'past_due') actions.append(act('Keep my membership', 'account-secondary', async () => {
+          Object.assign(session.entitlement, await call('resume', {}));
+          draw('Your membership will renew as before.');
+        }));
+        if (entitlement.refundable) actions.append(act('Get a full refund', 'account-secondary', () => ask(
+          'Your membership will end now and the whole payment will go back to your card, usually within five to ten days.',
+          'Yes, refund me', async () => {
+            Object.assign(session.entitlement, { refundable: false }, await call('refund', {}));
+            draw('Your membership has ended and your money is on its way back to your card.');
+          })));
+      }
+      for (const line of lines) body.append(make('p', line));
+      body.append(actions);
+      say(status, message);
+    }
+
+    // A second step in the page itself, for anything that cannot be undone by
+    // pressing the same button again.
+    function ask(question, confirm, action) {
+      const box = make('div', '', 'membership-confirm');
+      box.append(make('p', question));
+      const buttons = make('div', '', 'account-actions');
+      const yes = act(confirm, 'account-submit', action);
+      const no = make('button', 'No, go back', 'account-secondary'); no.type = 'button';
+      no.addEventListener('click', () => draw());
+      buttons.append(yes, no); box.append(buttons);
+      body.replaceChildren(box); say(status, ''); yes.focus();
+    }
+
+    async function load() {
+      const params = new URLSearchParams(window.location.search), joined = params.get('joined');
+      session = await call('session');
+      // Nothing about Pro is shown until it is on sale, unless it concerns you.
+      if (!session.user || !(session.sales.open || session.entitlement?.membership || joined)) return;
+      section.hidden = false;
+      if (!joined) { draw(); if (window.location.hash === '#membership') section.scrollIntoView(); return; }
+      window.history.replaceState(null, '', `${window.location.pathname}#membership`);
+      section.scrollIntoView();
+      say(status, 'Checking your payment…');
+      for (let attempt = 0; attempt < 6; attempt += 1) {
+        const result = await call('confirm', { session: joined });
+        if (result.outcome === 'joined') {
+          session = await call('session');
+          draw('Thank you. Your membership has begun, and a confirmation is on its way to your email address.');
+          return;
+        }
+        await new Promise(resolve => { setTimeout(resolve, 2500); });
+      }
+      draw('Your payment has not been confirmed yet. It can take a few minutes; load this page again shortly.');
+    }
+    load().catch(error => { if (!section.hidden || window.location.hash === '#membership') { section.hidden = false; say(status, `${error.message} If you need help, write to ${SUPPORT}.`, 'error'); } });
+  }
+
+  const join = document.querySelector('[data-pro-join]');
+  if (join) setupJoin(join);
+  const membership = document.querySelector('[data-account-membership]');
+  if (membership) {
+    const signedIn = document.querySelector('[data-account-signed-in]');
+    // account.js shows this part of the page once it knows who is here.
+    if (!signedIn.hidden) setupMembership(membership);
+    else new MutationObserver((_, observer) => { if (!signedIn.hidden) { observer.disconnect(); setupMembership(membership); } }).observe(signedIn, { attributes: true, attributeFilter: ['hidden'] });
+  }
+})();

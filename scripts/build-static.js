@@ -61,7 +61,7 @@ const navigationVersion = require('crypto').createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'assets/navigation.css')))
   .update(fs.readFileSync(path.join(root, 'assets/astor/palette.mjs')))
   .digest('hex').slice(0, 10);
-const { copyProApp, useProApp } = require('./build-pro');
+const { copyProApp, useProApp, useProLaunch, hideProPage } = require('./build-pro');
 const outDir = path.join(root, 'dist');
 const SITE_URL = 'https://astorlibrary.com';
 const discoveryFile = path.join(root, 'assets', 'content-index.json');
@@ -1932,6 +1932,7 @@ function italiciseProseTitles(html, source) {
 }
 
 function prepareHtml(html, source) {
+  html = hideProPage(html, pageHref(source));
   html = currentSeasonHero(html, source);
   html = currentHomeFeature(html, source);
   html = currentHomeSections(html, source);
@@ -2001,7 +2002,7 @@ function prepareHtml(html, source) {
   html = italiciseProseTitles(html, source);
   html = useLibraryDesign(html);
   html = useAppType(html, pageHref(source));
-  html = useProApp(html);
+  html = useProLaunch(useProApp(html));
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
   return versionAssets(html);

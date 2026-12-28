@@ -1,5 +1,7 @@
 # Astor Library accounts
 
+Astor Pro, the paid library, is built on these accounts and has a guide of its own: `docs/ASTOR-PRO.md`.
+
 The site uses Supabase Auth for email/password accounts and a Cloudflare Worker for same-origin session cookies. Nothing on the site needs an account; an account holds the sign-in email and the marketing choice.
 
 The slide guides that accounts once unlocked were retired in December 2026. Their files are in `archive/slide-guides/` (outside the build), the Worker answers their old addresses from `worker/retired-guides.mjs` (301 to a written equivalent or 410), and `/api/account/library` and `/api/account/resource` now return 410. The `resource_library_items` table and its rows are left exactly as they were: no table is dropped and no migration has been added. Account deletion still removes them through the existing cascade.

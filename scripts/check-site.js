@@ -1208,7 +1208,8 @@ if (fs.existsSync(distDir)) {
         seen.set(value, fileName);
       }
     }
-    if (html.includes('<main')) {
+    // The Pro reader (pro/read/) has a shell of its own, without the masthead.
+    if (html.includes('<main') && fileName !== path.join('pro', 'read', 'index.html')) {
       if (!html.includes('/assets/site.js')) failures.push('dist/' + fileName + ' is missing site.js');
       if (!html.includes('/assets/navigation.css')) failures.push('dist/' + fileName + ' is missing navigation.css');
       if (!redirect && !html.includes('/assets/auth.js')) failures.push('dist/' + fileName + ' is missing auth.js');

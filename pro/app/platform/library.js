@@ -18,7 +18,7 @@ import { getReplacementBackup } from './record-recovery.js';
 import { indexLibraryActivity, filterLibraryActivity, libraryActivityCounts } from './library-activity.js';
 import { mountCatalogueCards, reconcileCatalogueChildren, catalogueFocus, restoreCatalogueFocus } from './catalogue-cards.js';
 import { isMember, whenAccountReady } from './account.js';
-const root = document.querySelector('#library-main');
+const root = document.querySelector('#main-content');
 let searchAccessSnapshot;
 window.addEventListener('astor:account-change', () => { if (['library','shelf','reading'].includes(view) && grid) { renderResults(); updateCatalogueHeading(); } });
 window.addEventListener('astor:account-change', event => { searchAccessSnapshot = JSON.stringify(event.detail?.entitlement || null); });

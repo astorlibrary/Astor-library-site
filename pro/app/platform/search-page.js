@@ -7,7 +7,7 @@ import { subscribe } from './storage.js';
 import { whenAccountReady } from './account.js';
 
 const INTRODUCTION = 'Search book text and annotations.';
-const root = document.querySelector('#search-main');
+const root = document.querySelector('#main-content');
 const TIMEOUT = 30_000;
 let accessSnapshot, resetAccess;
 window.addEventListener('astor:account-change', event => {

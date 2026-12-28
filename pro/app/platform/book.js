@@ -8,7 +8,7 @@ import { indexLibraryActivity } from './library-activity.js';
 import { mountEditionContents } from './edition-contents.js';
 import { readEditionContentsLocation, writeEditionContentsLocation } from './edition-location.js';
 
-const root = document.querySelector('#book-main');
+const root = document.querySelector('#main-content');
 mountShell();
 mountFooter();
 

@@ -51,4 +51,36 @@ function copyProApp(outDir) {
   }
 }
 
-module.exports = { copyProApp, useProApp, proAppBase: base };
+// ---- Before and after launch ---------------------------------------------------
+
+// scripts/pro-config.json says whether Pro is public. Until it is, the pages are
+// built (so they can be tried) but nothing links to them and search engines are
+// told to leave them out. ASTOR_PRO_PREVIEW=1 builds the site as it will be.
+const config = JSON.parse(fs.readFileSync(path.join(__dirname, 'pro-config.json'), 'utf8'));
+const proPublic = config.public === true || process.env.ASTOR_PRO_PREVIEW === '1';
+if (config.public === true && !config.seller) {
+  throw new Error('scripts/pro-config.json: Astor Pro cannot be public until "seller" gives the legal name and postal address of whoever sells it.');
+}
+const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+/** Words about Pro on other pages are kept between comments until it is public. */
+function useProLaunch(html) {
+  html = proPublic ? html.replace(/<!--\/?pro-->/g, '') : html.replace(/<!--pro-->[\s\S]*?<!--\/pro-->/g, '');
+  return html.replace('<!--pro-seller-->', config.seller
+    ? 'Astor Pro is sold by ' + escape(config.seller) + '.'
+    : 'The name and postal address of the seller will be printed here before membership opens.');
+}
+
+/** The pages at /pro/ and /pro/terms/ are for search engines only once public. */
+function hideProPage(html, href) {
+  return proPublic || !/^\/pro\//.test(href) || /name="robots"/.test(html) ? html : html.replace('</head>', '<meta name="robots" content="noindex, follow"></head>');
+}
+
+/** Where on this site each printed book can be read, by the book page's address. */
+const proBooks = new Map();
+if (proPublic) {
+  const catalogue = JSON.parse(fs.readFileSync(path.join(source, 'platform', 'catalogue.json'), 'utf8')).editions;
+  for (const book of catalogue) if (book.href) proBooks.set(book.href, { key: book.key, notes: book.noteCount, sample: book.sample });
+}
+
+module.exports = { copyProApp, useProApp, useProLaunch, hideProPage, proPublic, proBooks, proAppBase: base };
