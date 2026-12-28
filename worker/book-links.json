@@ -114,6 +114,50 @@
         }
       }
     },
+    "a-midsummer-nights-dream-hardback": {
+      "title": "A Midsummer Night's Dream",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HTFY8GDT",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HTFY8GDT",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HTFY8GDT",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HTFY8GDT",
+          "kind": "product"
+        }
+      }
+    },
+    "a-midsummer-nights-dream-kindle": {
+      "title": "A Midsummer Night's Dream",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HFBJXMH2",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HFBJXMH2",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HFBJXMH2",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HFBJXMH2",
+          "kind": "product"
+        }
+      }
+    },
     "a-midsummer-nights-dream-expanded-scholarly-edition": {
       "title": "A Midsummer Night’s Dream — Expanded Scholarly Edition",
       "format": "Paperback",
@@ -541,16 +585,16 @@
           "kind": "product"
         },
         "US": {
-          "url": "https://www.amazon.com/s?k=B0HN7L9J8F",
-          "kind": "search"
+          "url": "https://www.amazon.com/dp/B0HN7L9J8F",
+          "kind": "product"
         },
         "CA": {
-          "url": "https://www.amazon.ca/s?k=B0HN7L9J8F",
-          "kind": "search"
+          "url": "https://www.amazon.ca/dp/B0HN7L9J8F",
+          "kind": "product"
         },
         "AU": {
-          "url": "https://www.amazon.com.au/s?k=B0HN7L9J8F",
-          "kind": "search"
+          "url": "https://www.amazon.com.au/dp/B0HN7L9J8F",
+          "kind": "product"
         }
       }
     },
@@ -1851,6 +1895,50 @@
         }
       }
     },
+    "hamlet-hardback": {
+      "title": "Hamlet",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRB4VZJP",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRB4VZJP",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRB4VZJP",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRB4VZJP",
+          "kind": "product"
+        }
+      }
+    },
+    "hamlet-kindle": {
+      "title": "Hamlet",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRVX3WFC",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRVX3WFC",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRVX3WFC",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRVX3WFC",
+          "kind": "product"
+        }
+      }
+    },
     "hamlet-expanded-scholarly-edition": {
       "title": "Hamlet — Expanded Scholarly Edition",
       "format": "Paperback",
@@ -2379,6 +2467,28 @@
         }
       }
     },
+    "julius-caesar-hardback": {
+      "title": "Julius Caesar",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HV82517K",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HV82517K",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HV82517K",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HV82517K",
+          "kind": "product"
+        }
+      }
+    },
     "julius-caesar-study": {
       "title": "Julius Caesar",
       "format": "Paperback · study edition",
@@ -2463,6 +2573,28 @@
         },
         "AU": {
           "url": "https://www.amazon.com.au/dp/B0FG84KTS9",
+          "kind": "product"
+        }
+      }
+    },
+    "king-lear-hardback": {
+      "title": "King Lear",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HTFXQ2GV",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HTFXQ2GV",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HTFXQ2GV",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HTFXQ2GV",
           "kind": "product"
         }
       }
@@ -2683,6 +2815,28 @@
         },
         "AU": {
           "url": "https://www.amazon.com.au/dp/B0GPHPD6BN",
+          "kind": "product"
+        }
+      }
+    },
+    "macbeth-hardback": {
+      "title": "Macbeth",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRB39KLH",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRB39KLH",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRB39KLH",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRB39KLH",
           "kind": "product"
         }
       }
@@ -3105,6 +3259,51 @@
         }
       }
     },
+    "much-ado-about-nothing-hardback": {
+      "title": "Much Ado About Nothing",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HX922Z92",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HX922Z92",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HX922Z92",
+          "kind": "product"
+        },
+        "AU": {
+          "kind": "unavailable"
+        }
+      },
+      "fallbackCountry": "US",
+      "note": "This hardback is not listed on Amazon Australia."
+    },
+    "much-ado-about-nothing-kindle": {
+      "title": "Much Ado About Nothing",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HXT32ZJS",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HXT32ZJS",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HXT32ZJS",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HXT32ZJS",
+          "kind": "product"
+        }
+      }
+    },
     "much-ado-about-nothing-study": {
       "title": "Much Ado About Nothing",
       "format": "Paperback · study edition",
@@ -3233,6 +3432,28 @@
         },
         "AU": {
           "url": "https://www.amazon.com.au/dp/B0H6QSQN5W",
+          "kind": "product"
+        }
+      }
+    },
+    "othello-hardback": {
+      "title": "Othello",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HS36XNQ6",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HS36XNQ6",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HS36XNQ6",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HS36XNQ6",
           "kind": "product"
         }
       }
@@ -3677,6 +3898,51 @@
         }
       }
     },
+    "richard-iii-hardback": {
+      "title": "Richard III",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HX93MRKW",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HX93MRKW",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HX93MRKW",
+          "kind": "product"
+        },
+        "AU": {
+          "kind": "unavailable"
+        }
+      },
+      "fallbackCountry": "US",
+      "note": "This hardback is not listed on Amazon Australia."
+    },
+    "richard-iii-kindle": {
+      "title": "Richard III",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HXWG1L8H",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HXWG1L8H",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HXWG1L8H",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HXWG1L8H",
+          "kind": "product"
+        }
+      }
+    },
     "richard-iii-study": {
       "title": "Richard III",
       "format": "Paperback · study edition",
@@ -3783,6 +4049,28 @@
         },
         "AU": {
           "url": "https://www.amazon.com.au/dp/B0FXVB26WT",
+          "kind": "product"
+        }
+      }
+    },
+    "romeo-and-juliet-hardback": {
+      "title": "Romeo and Juliet",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRZH6YRT",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRZH6YRT",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRZH6YRT",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRZH6YRT",
           "kind": "product"
         }
       }
@@ -5305,6 +5593,28 @@
         }
       }
     },
+    "the-rape-of-lucrece-and-venus-and-adonis-hardback": {
+      "title": "Venus and Adonis and The Rape of Lucrece",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HHSCG6J2",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HHSCG6J2",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HHSCG6J2",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HHSCG6J2",
+          "kind": "product"
+        }
+      }
+    },
     "the-rape-of-lucrece-kindle": {
       "title": "The Rape of Lucrece",
       "format": "Kindle",
@@ -5987,6 +6297,28 @@
         }
       }
     },
+    "twelfth-night-hardback": {
+      "title": "Twelfth Night",
+      "format": "Hardback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HV8PXYGT",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HV8PXYGT",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HV8PXYGT",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HV8PXYGT",
+          "kind": "product"
+        }
+      }
+    },
     "twelfth-night-study": {
       "title": "Twelfth Night",
       "format": "Paperback · study edition",
@@ -6471,6 +6803,402 @@
       },
       "fallbackCountry": "US",
       "note": "The UK product page is currently unavailable. The Astor paperback is listed on Amazon US, Canada and Australia."
+    },
+    "the-age-of-innocence-kindle": {
+      "title": "The Age of Innocence",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0H9ST6X4D",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0H9ST6X4D",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0H9ST6X4D",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0H9ST6X4D",
+          "kind": "product"
+        }
+      }
+    },
+    "the-age-of-innocence": {
+      "title": "The Age of Innocence",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRZB4LQ2",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRZB4LQ2",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRZB4LQ2",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRZB4LQ2",
+          "kind": "product"
+        }
+      }
+    },
+    "the-autobiography-of-an-ex-colored-man-kindle": {
+      "title": "The Autobiography of an Ex-Colored Man",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HR6164W9",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HR6164W9",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HR6164W9",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HR6164W9",
+          "kind": "product"
+        }
+      }
+    },
+    "the-autobiography-of-an-ex-colored-man": {
+      "title": "The Autobiography of an Ex-Colored Man",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HR65D3C3",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HR65D3C3",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HR65D3C3",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HR65D3C3",
+          "kind": "product"
+        }
+      }
+    },
+    "emma-kindle": {
+      "title": "Emma",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HR1ZSQN7",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HR1ZSQN7",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HR1ZSQN7",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HR1ZSQN7",
+          "kind": "product"
+        }
+      }
+    },
+    "emma": {
+      "title": "Emma",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HR21T9FJ",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HR21T9FJ",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HR21T9FJ",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HR21T9FJ",
+          "kind": "product"
+        }
+      }
+    },
+    "harlem-shadows-kindle": {
+      "title": "Harlem Shadows",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HQTGDHSD",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HQTGDHSD",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HQTGDHSD",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HQTGDHSD",
+          "kind": "product"
+        }
+      }
+    },
+    "harlem-shadows": {
+      "title": "Harlem Shadows",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HQTK73PS",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HQTK73PS",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HQTK73PS",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HQTK73PS",
+          "kind": "product"
+        }
+      }
+    },
+    "the-thirty-nine-steps-kindle": {
+      "title": "The Thirty-Nine Steps",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HWQBGQYN",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HWQBGQYN",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HWQBGQYN",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HWQBGQYN",
+          "kind": "product"
+        }
+      }
+    },
+    "the-thirty-nine-steps": {
+      "title": "The Thirty-Nine Steps",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HWKVHCLP",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HWKVHCLP",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HWKVHCLP",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HWKVHCLP",
+          "kind": "product"
+        }
+      }
+    },
+    "persuasion-kindle": {
+      "title": "Persuasion",
+      "format": "Kindle",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HWR6HXSB",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HWR6HXSB",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HWR6HXSB",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HWR6HXSB",
+          "kind": "product"
+        }
+      }
+    },
+    "persuasion": {
+      "title": "Persuasion",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HWXVWMG4",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HWXVWMG4",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HWXVWMG4",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HWXVWMG4",
+          "kind": "product"
+        }
+      }
+    },
+    "hard-times": {
+      "title": "Hard Times",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HTJ2X9HX",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HTJ2X9HX",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HTJ2X9HX",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HTJ2X9HX",
+          "kind": "product"
+        }
+      }
+    },
+    "incidents-in-the-life-of-a-slave-girl": {
+      "title": "Incidents in the Life of a Slave Girl",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HRZCKRPN",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HRZCKRPN",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HRZCKRPN",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HRZCKRPN",
+          "kind": "product"
+        }
+      }
+    },
+    "my-antonia": {
+      "title": "My Ántonia",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HSW7TQ6G",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HSW7TQ6G",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HSW7TQ6G",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HSW7TQ6G",
+          "kind": "product"
+        }
+      }
+    },
+    "north-and-south": {
+      "title": "North and South",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HV5MJC6L",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HV5MJC6L",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HV5MJC6L",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HV5MJC6L",
+          "kind": "product"
+        }
+      }
+    },
+    "orlando": {
+      "title": "Orlando",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HVD2ZX1W",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HVD2ZX1W",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HVD2ZX1W",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HVD2ZX1W",
+          "kind": "product"
+        }
+      }
+    },
+    "silas-marner": {
+      "title": "Silas Marner",
+      "format": "Paperback",
+      "destinations": {
+        "GB": {
+          "url": "https://www.amazon.co.uk/dp/B0HTFS2Z62",
+          "kind": "product"
+        },
+        "US": {
+          "url": "https://www.amazon.com/dp/B0HTFS2Z62",
+          "kind": "product"
+        },
+        "CA": {
+          "url": "https://www.amazon.ca/dp/B0HTFS2Z62",
+          "kind": "product"
+        },
+        "AU": {
+          "url": "https://www.amazon.com.au/dp/B0HTFS2Z62",
+          "kind": "product"
+        }
+      }
     }
   }
 }

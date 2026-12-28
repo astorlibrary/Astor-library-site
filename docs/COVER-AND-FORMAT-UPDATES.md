@@ -11,7 +11,7 @@ On 25 October 2026, the introduced Frankenstein buying row was corrected to `Fra
 
 ## Hardbacks withdrawn from the current catalogue
 
-The hardbacks of The War of the Worlds, The Chimes, The Haunted Man and the Ghost’s Bargain, The Cricket on the Hearth and The Call of the Wild are no longer listed in the hardback collection or their books’ format choices. Their paperback/Kindle editions remain where already listed. The five original cover files are preserved as source assets. Their established `/go/...-hardback` routes remain registered for existing bookmarks, but the current website no longer advertises those routes.
+The hardbacks of The War of the Worlds and The Call of the Wild are no longer listed in the hardback collection or their books’ format choices. Their paperback/Kindle editions remain where already listed. The original cover files are preserved as source assets. The Chimes, The Haunted Man and the Ghost’s Bargain and The Cricket on the Hearth were withdrawn with them and relisted on 28 December 2026 with the covers and ASINs the owner supplied. Their established `/go/...-hardback` routes remain registered for existing bookmarks, but the current website no longer advertises those routes.
 
 The format generator removes an old paired paperback/hardback panel whenever that book is absent from the active hardback registry. Deleting a registry record is therefore sufficient to retire its panel on the next library rebuild.
 
@@ -80,3 +80,16 @@ The owner explicitly rejected Amazon search links and noted that availability ca
 `worker/book-links.json` now marks only the UK listing unavailable, uses direct `/dp/B0HN5BYSMR` destinations for the US, Canada and Australia, and declares `fallbackCountry: US`. The shared redirect handler uses that verified product fallback only for an ordinary visit without an explicit country. A deliberate `?country=GB` request still reports the unavailable UK listing, and `?choose=1` remains an explicit store picker. The Pygmalion page’s description link also points directly to Amazon US. No Pygmalion search destination remains.
 
 Regression coverage exercises actual Pygmalion redirects from the UK, US, Canada, Australia, an unsupported country and no country; explicit available stores; and the deliberate UK/store-chooser paths. Normal buying links must return 302 to an exact product page, without rendering a chooser or search results.
+
+## Thirty titles and 41 formats · 28 December 2026
+
+The owner supplied a table of 41 formats (12 paperbacks, 18 hardbacks, 11 Kindle editions), the 30 KDP descriptions and a folder of 31 covers.
+
+- **New pages.** The twelve new paperbacks are in `scripts/december-catalogue-data.json` and are built by `scripts/rebuild-october-catalogue.js` with the October books.
+- **Descriptions.** `scripts/book-descriptions.json` holds the supplied descriptions word for word, as paragraphs and lists. They are printed whole: as the Introduction on a page that has no other, and otherwise under the formats of the edition they describe. Do not shorten or reword them. Two missing spaces were put back (“A Christmas Carol became” in the Haunted Man and “North and South follows”). `replacesContents` leaves out an older short contents list that says the same thing.
+- **Covers.** `Main Cover` is the paperback and the Kindle, `Hardcover` the hardback. The files are as supplied. Where a file replaced one of the same name, `REPLACED` in `scripts/generate-book-thumbnails.js` gives its thumbnails new addresses, because thumbnails are cached for a year.
+- **Links.** Every ASIN was opened on Amazon UK, US, Canada and Australia. All are product links, except that the Much Ado About Nothing (B0HX922Z92) and Richard III (B0HX93MRKW) hardbacks are not on Amazon Australia. Those two follow the Pygmalion pattern: `unavailable` for Australia, with the US listing as the fallback.
+- **Files matched by their artwork.** `Romeo and Juliet Main Cover.png` is the hardback design shown on Amazon for B0HRZH6YRT, so it is stored as `Romeo and Juliet Hardcover.png` and the paperback cover is unchanged. `Dickens at Christmas.png` is the hardback design for B0G4QF7KZB and is stored as `Dickens at Christmas Hardcover.png`.
+- **Not applied.** `Rime of the Ancient Mariner Hardcover.png` was supplied without an entry in the table, so the existing hardback cover (B0HH9VL27T) stays until the owner confirms the change. The file is in commit `4ed69ae`.
+
+Kindle page counts were not supplied and are not shown. `tests/december-catalogue.test.mjs` checks every format, cover, link and description.

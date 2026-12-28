@@ -13,10 +13,8 @@ import septemberCatalogue from '../scripts/september-catalogue-data.json' with {
 const require = createRequire(import.meta.url);
 const release = require('../scripts/format-release-data');
 const { coverFormat } = require('../scripts/book-edition-schema');
-const retiredHardbacks = [
-  'war-of-the-worlds', 'the-chimes', 'the-haunted-man-and-the-ghosts-bargain',
-  'cricket-on-the-hearth', 'call-of-the-wild'
-];
+// The three Dickens hardbacks withdrawn with these were relisted in December 2026.
+const retiredHardbacks = ['war-of-the-worlds', 'call-of-the-wild'];
 
 test('withdrawn hardbacks disappear from current choices while their existing links remain usable', () => {
   for (const slug of retiredHardbacks) {
@@ -68,9 +66,11 @@ test('new formats use their own exact ASINs and conservative regional destinatio
     assert.equal(rows[0].url, `https://astorlibrary.com/go/${route}`);
     assert.equal(catalogue.books[route].format, format);
     assert.deepEqual(Object.keys(catalogue.books[route].destinations).sort(), ['AU', 'CA', 'GB', 'US']);
+    // All four stores' listings for this hardback were read on 28 December 2026.
+    const everyStore = route === 'american-christmas-stories-hardback';
     for (const [country, destination] of Object.entries(catalogue.books[route].destinations)) {
       const url = new URL(destination.url);
-      if (country === 'GB') {
+      if (country === 'GB' || everyStore) {
         assert.equal(destination.kind, 'product');
         assert.equal(url.pathname, `/dp/${asin}`);
       } else {

@@ -57,6 +57,14 @@ const REMADE = new Set([
   '/Frankenstein%20Introduced.png'
 ]);
 
+// Artwork replaced under the same file name, with the date it changed. The
+// date is part of the thumbnail's name, for the same reason.
+const REPLACED = new Map([
+  ['/A%20Victorian%20Christmas%20Hardcover.png', '2026-12-28'],
+  ['/Dickens%20at%20Christmas%20Hardcover.png', '2026-12-28'],
+  ['/The%20Chimes%20Hardcover.png', '2026-12-28']
+]);
+
 // sips on a Mac, ImageMagick elsewhere. Covers are resized by height so every
 // thumbnail keeps the 2:3 shape of the book.
 function resize(sourceFile, target, height, quality) {
@@ -84,7 +92,7 @@ for (const item of items) {
     .replace(/[^a-z0-9]+/gi, '-')
     .replace(/^-|-$/g, '')
     .toLowerCase() || 'catalogue-image';
-  const hash = crypto.createHash('sha1').update(sourceHref + (REMADE.has(sourceHref) ? ' 960' : '')).digest('hex').slice(0, 8);
+  const hash = crypto.createHash('sha1').update(sourceHref + (REMADE.has(sourceHref) ? ' 960' : '') + (REPLACED.has(sourceHref) ? ' ' + REPLACED.get(sourceHref) : '')).digest('hex').slice(0, 8);
   const fileName = slug + '-' + hash + '.jpg';
   const smallFileName = slug + '-' + hash + '-360.jpg';
 

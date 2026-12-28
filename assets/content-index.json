@@ -1,12 +1,12 @@
 {
   "counts": {
-    "books": 161,
-    "authors": 107,
+    "books": 173,
+    "authors": 111,
     "studyEditions": 41,
     "collections": 12,
     "passages": 90,
     "seasons": 9,
-    "entries": 420
+    "entries": 436
   },
   "books": [
     {
@@ -75,7 +75,7 @@
       "href": "/books/a-midsummer-nights-dream/",
       "image": "/4A5A73B5-A856-4507-94DD-FC862EC2F9A7.png",
       "imageAlt": "Astor Library A Midsummer Night's Dream cover",
-      "search": "A Midsummer Night’s Dream William Shakespeare Shakespeare Hermia’s father wants her to marry Demetrius, so she runs into the woods outside Athens with Lysander. Law and marriage The lovers The fairies The play within the play A Midsummer Night’s Dream, William Shakespeare Background Text and early publication The First Quarto, printed for Thomas Fisher The Second Quarto, with a false date First Folio Sources and story traditions Pyramus and Thisbe Theseus, Hippolyta and court authority Puck and Robin Goodfellow Aristocrats and artisans Worlds of the play The law Fuseli’s painting The mechanicals’ play Key dates Probable composition period Francis Meres record First Quarto Pepys at the King’s Theatre Performance history Madame Vestris at Covent Garden Peter Brook and the white box Erica Whyman’s A Play for the Nation The Bridge Theatre Music, opera and screen versions Mendelssohn Britten’s opera Hollywood film Michael Hoffman film Four groups of characters The court and the law The fairies’ quarrel The mechanicals Six key moments The ending Sources and further reading Standard or expanded scholarship.",
+      "search": "A Midsummer Night’s Dream William Shakespeare Shakespeare Hermia’s father wants her to marry Demetrius, so she runs into the woods outside Athens with Lysander. Law and marriage The lovers The fairies The play within the play A Midsummer Night’s Dream, William Shakespeare Background Text and early publication The First Quarto, printed for Thomas Fisher The Second Quarto, with a false date First Folio Sources and story traditions Pyramus and Thisbe Theseus, Hippolyta and court authority Puck and Robin Goodfellow Aristocrats and artisans Worlds of the play The law Fuseli’s painting The mechanicals’ play Key dates Probable composition period Francis Meres record First Quarto Pepys at the King’s Theatre Performance history Madame Vestris at Covent Garden Peter Brook and the white box Erica Whyman’s A Play for the Nation The Bridge Theatre Music, opera and screen versions Mendelssohn Britten’s opera Hollywood film Michael Hoffman film Four groups of characters The court and the law The fairies’ quarrel The mechanicals Six key moments The ending Sources and further reading Standard or expanded scholarship. Paperback and hardback A Midsummer Night’s Dream",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -581,6 +581,20 @@
     {
       "type": "book",
       "typeLabel": "Book",
+      "title": "Emma",
+      "author": "Jane Austen",
+      "collection": "Romantic & Regency",
+      "description": "First published in December 1815, Jane Austen’s Emma follows Emma Woodhouse, a wealthy young woman whose attempts to arrange the romantic lives of her friends and neighbours lead to a succession of misunderstandings.",
+      "href": "/books/emma/",
+      "image": "/Emma%20Main%20Cover.png",
+      "imageAlt": "Emma — Astor paperback cover",
+      "search": "Emma Jane Austen Romantic & Regency First published in December 1815, Jane Austen’s Emma follows Emma Woodhouse, a wealthy young woman whose attempts to arrange the romantic lives of her friends and neighbours lead to a succession of misunderstandings.",
+      "authorHref": "/authors/jane-austen/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
       "title": "Ethan Frome",
       "author": "Edith Wharton",
       "collection": "American Classics",
@@ -659,7 +673,7 @@
       "href": "/books/hamlet/",
       "image": "/Hamlet.png",
       "imageAlt": "Astor Library Hamlet cover",
-      "search": "Hamlet William Shakespeare Shakespeare Hamlet comes home from university for his father’s funeral and finds his mother already married to his uncle Claudius, the new king. Hamlet, William Shakespeare Denmark Text and publication The First Quarto (Q1) The Second Quarto (Q2) First Folio Sources and revenge tragedy The story of Amleth Ghost, murder and delay The Mousetrap Elsinore, spying and court politics The Ghost Claudius and Hamlet Reynaldo and Ophelia Images, memory and afterlife Millais’s Ophelia Hamlet on stage Sarah Bernhardt Key dates Probable composition period Stationers’ Register First Quarto Second Quarto Stage and screen adaptations Restoration stage Richard Burton and Broadway David Warner and Peter Hall at the RSC Film and television Films in modern settings Six key moments Hamlet’s delay Testing the Ghost Fear of the afterlife Action and inaction Who owns the ending? Sources and further reading Standard or expanded scholarship.",
+      "search": "Hamlet William Shakespeare Shakespeare Hamlet comes home from university for his father’s funeral and finds his mother already married to his uncle Claudius, the new king. Hamlet, William Shakespeare Denmark Text and publication The First Quarto (Q1) The Second Quarto (Q2) First Folio Sources and revenge tragedy The story of Amleth Ghost, murder and delay The Mousetrap Elsinore, spying and court politics The Ghost Claudius and Hamlet Reynaldo and Ophelia Images, memory and afterlife Millais’s Ophelia Hamlet on stage Sarah Bernhardt Key dates Probable composition period Stationers’ Register First Quarto Second Quarto Stage and screen adaptations Restoration stage Richard Burton and Broadway David Warner and Peter Hall at the RSC Film and television Films in modern settings Six key moments Hamlet’s delay Testing the Ghost Fear of the afterlife Action and inaction Who owns the ending? Sources and further reading Standard or expanded scholarship. Paperback and hardback Hamlet",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -679,6 +693,34 @@
       "imageAlt": "Astor Library Hamlet — Expanded Scholarly Edition cover",
       "search": "Hamlet — Expanded Scholarly Edition William Shakespeare Shakespeare Hamlet survives in three early texts, the quartos of 1603 and 1604–5 and the 1623 Folio, and they differ by hundreds of lines. What this edition contains Hamlet The story The text and the essays Three subjects Evidence and action Text and version Four centuries on stage Publication, text and historical context The three early texts The conflated text Letters and documents Standard or expanded scholarship.",
       "authorHref": "/shakespeare/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "Hard Times",
+      "author": "Charles Dickens",
+      "collection": "Victorian",
+      "description": "Set in the fictional industrial town of Coketown, Charles Dickens’s Hard Times examines the lives of the Gradgrind family, the wealthy manufacturer Josiah Bounderby and the factory worker Stephen Blackpool.",
+      "href": "/books/hard-times/",
+      "image": "/Hard%20Times%20Main%20Cover.png",
+      "imageAlt": "Hard Times — Astor paperback cover",
+      "search": "Hard Times Charles Dickens Victorian Set in the fictional industrial town of Coketown, Charles Dickens’s Hard Times examines the lives of the Gradgrind family, the wealthy manufacturer Josiah Bounderby and the factory worker Stephen Blackpool.",
+      "authorHref": "/authors/charles-dickens/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "Harlem Shadows",
+      "author": "Claude McKay",
+      "collection": "American Classics",
+      "description": "Published by Harcourt, Brace in 1922, Claude McKay’s Harlem Shadows is one of the landmark poetry collections of the Harlem Renaissance.",
+      "href": "/books/harlem-shadows/",
+      "image": "/Harlem%20Shadows%20Main%20Cover.png",
+      "imageAlt": "Harlem Shadows — Astor paperback cover",
+      "search": "Harlem Shadows Claude McKay American Classics Published by Harcourt, Brace in 1922, Claude McKay’s Harlem Shadows is one of the landmark poetry collections of the Harlem Renaissance.",
+      "authorHref": "/authors/#claude-mckay",
       "subjects": []
     },
     {
@@ -866,6 +908,20 @@
     {
       "type": "book",
       "typeLabel": "Book",
+      "title": "Incidents in the Life of a Slave Girl",
+      "author": "Harriet Jacobs",
+      "collection": "American Classics",
+      "description": "First published in Boston in 1861, Incidents in the Life of a Slave Girl is Harriet Jacobs’s firsthand account of enslavement in North Carolina and her struggle to secure freedom for herself and her children.",
+      "href": "/books/incidents-in-the-life-of-a-slave-girl/",
+      "image": "/Incidents%20in%20the%20life%20of%20a%20slave%20girl%20main%20cover.png",
+      "imageAlt": "Incidents in the Life of a Slave Girl — Astor paperback cover",
+      "search": "Incidents in the Life of a Slave Girl Harriet Jacobs American Classics First published in Boston in 1861, Incidents in the Life of a Slave Girl is Harriet Jacobs’s firsthand account of enslavement in North Carolina and her struggle to secure freedom for herself and her children.",
+      "authorHref": "/authors/#harriet-jacobs",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
       "title": "Jane Eyre",
       "author": "Charlotte Brontë",
       "collection": "Victorian",
@@ -887,7 +943,7 @@
       "href": "/books/julius-caesar/",
       "image": "/Julius%20Caesar%20Main%20Cover.png",
       "imageAlt": "Julius Caesar — Astor paperback cover",
-      "search": "Julius Caesar William Shakespeare Shakespeare Caesar comes home from his victory over Pompey’s sons, and Cassius works on Brutus until he agrees to join the conspiracy. Text and supporting material Conspiracy, assassination and civil war The first printed text Plutarch and Roman history Speeches and the public audience Private scenes and supporting characters Reading this edition Texts and publication records",
+      "search": "Julius Caesar William Shakespeare Shakespeare Caesar comes home from his victory over Pompey’s sons, and Cassius works on Brutus until he agrees to join the conspiracy. Text and supporting material Conspiracy, assassination and civil war The first printed text Plutarch and Roman history Speeches and the public audience Private scenes and supporting characters Reading this edition Texts and publication records Paperback and hardback Julius Caesar",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -926,7 +982,7 @@
       "href": "/books/king-lear/",
       "image": "/King%20Lear.png",
       "imageAlt": "Astor Library King Lear cover",
-      "search": "King Lear William Shakespeare Shakespeare Lear gives away his kingdom to the two daughters who flatter him and disowns Cordelia, who will not. The division of the kingdom Quarto and Folio Versions of the play King Lear, William Shakespeare A kingdom divided Text and publication The First Quarto, True Chronicle Historie The Second Quarto, Pavier’s reprint The First Folio, The Tragedie of King Lear Source history Geoffrey, Holinshed and the Leir story Mirror for Magistrates and Spenser Sidney’s Arcadia and Gloucester Harsnett, Poor Tom and the fiends Visual history Benjamin West’s Lear and Cordelia Poole’s painting of the ending The storm Performance timeline Earlier King Leir Court performance Nahum Tate’s History of King Lear Macready and the Fool restored John Gielgud at the Old Vic Trevor Nunn’s RSC Lear Trevor Nunn and Ian McKellen Gregory Doran and Antony Sher Stage and screen adaptations Language and interpretation Sources and further reading Standard or expanded scholarship.",
+      "search": "King Lear William Shakespeare Shakespeare Lear gives away his kingdom to the two daughters who flatter him and disowns Cordelia, who will not. The division of the kingdom Quarto and Folio Versions of the play King Lear, William Shakespeare A kingdom divided Text and publication The First Quarto, True Chronicle Historie The Second Quarto, Pavier’s reprint The First Folio, The Tragedie of King Lear Source history Geoffrey, Holinshed and the Leir story Mirror for Magistrates and Spenser Sidney’s Arcadia and Gloucester Harsnett, Poor Tom and the fiends Visual history Benjamin West’s Lear and Cordelia Poole’s painting of the ending The storm Performance timeline Earlier King Leir Court performance Nahum Tate’s History of King Lear Macready and the Fool restored John Gielgud at the Old Vic Trevor Nunn’s RSC Lear Trevor Nunn and Ian McKellen Gregory Doran and Antony Sher Stage and screen adaptations Language and interpretation Sources and further reading Standard or expanded scholarship. Paperback and hardback King Lear",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -1025,7 +1081,7 @@
       "href": "/books/macbeth/",
       "image": "/FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png",
       "imageAlt": "Astor Library Macbeth cover",
-      "search": "Macbeth William Shakespeare Shakespeare Three witches greet Macbeth on a heath as the future King of Scotland. Macbeth, William Shakespeare The text and its sources Forman’s account and the First Folio The historical Macbeth James I, Banquo and the Porter On stage, 1660–1900 Davenant’s Restoration Macbeth and Pepys Garrick, Pritchard and Siddons Macready, Forrest and the Astor Place Riot Verdi’s opera Macbeth Henry Irving, Ellen Terry and Sargent On stage since 1900 Barry Jackson and Orson Welles Trevor Nunn’s production, with Ian McKellen and Judi Dench Later RSC productions Yaël Farber at the Almeida Theatre Max Webster at the Donmar Warehouse Other modern productions On screen Major screen versions Sources Standard or expanded scholarship.",
+      "search": "Macbeth William Shakespeare Shakespeare Three witches greet Macbeth on a heath as the future King of Scotland. Macbeth, William Shakespeare The text and its sources Forman’s account and the First Folio The historical Macbeth James I, Banquo and the Porter On stage, 1660–1900 Davenant’s Restoration Macbeth and Pepys Garrick, Pritchard and Siddons Macready, Forrest and the Astor Place Riot Verdi’s opera Macbeth Henry Irving, Ellen Terry and Sargent On stage since 1900 Barry Jackson and Orson Welles Trevor Nunn’s production, with Ian McKellen and Judi Dench Later RSC productions Yaël Farber at the Almeida Theatre Max Webster at the Donmar Warehouse Other modern productions On screen Major screen versions Sources Standard or expanded scholarship. Paperback and hardback Macbeth",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -1127,13 +1183,27 @@
       "href": "/books/much-ado-about-nothing/",
       "image": "/Much%20Ado%20About%20Nothing.png",
       "imageAlt": "Astor Library Much Ado About Nothing cover",
-      "search": "Much Ado About Nothing William Shakespeare Shakespeare Beatrice and Benedick, who both say that they will never marry, are tricked into love by their friends, while Don John’s trick breaks off the wedding of Claudio and Hero. Merry war The trick Hero’s disgrace The ending Much Ado About Nothing, William Shakespeare Messina Text and early publication First Quarto First Folio Sources and dramatic design The slandered bride plot Shakespeare’s dramatic invention Leonato’s house Dogberry and the Watch How the deceptions work The gulling scenes Benedick in the orchard The window scene Hero’s false death Characters Leonato’s niece A soldier from Padua Reputation A young lord from Florence Don Pedro’s brother The constable Performance history Stratford and the RSC Christopher Luscombe’s Love’s Labour’s Won Iqbal Khan’s production, set in Delhi Roy Alexander Weise’s futuristic production Michael Longhurst’s production Screen versions and later adaptations Kenneth Branagh film Joss Whedon film Public Theater / PBS Sources and further reading",
+      "search": "Much Ado About Nothing William Shakespeare Shakespeare Beatrice and Benedick, who both say that they will never marry, are tricked into love by their friends, while Don John’s trick breaks off the wedding of Claudio and Hero. Merry war The trick Hero’s disgrace The ending Much Ado About Nothing, William Shakespeare Messina Text and early publication First Quarto First Folio Sources and dramatic design The slandered bride plot Shakespeare’s dramatic invention Leonato’s house Dogberry and the Watch How the deceptions work The gulling scenes Benedick in the orchard The window scene Hero’s false death Characters Leonato’s niece A soldier from Padua Reputation A young lord from Florence Don Pedro’s brother The constable Performance history Stratford and the RSC Christopher Luscombe’s Love’s Labour’s Won Iqbal Khan’s production, set in Delhi Roy Alexander Weise’s futuristic production Michael Longhurst’s production Screen versions and later adaptations Kenneth Branagh film Joss Whedon film Public Theater / PBS Sources and further reading Paperback and hardback Much Ado About Nothing",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
           "title": "Comedy and comic form"
         }
       ]
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "My Ántonia",
+      "author": "Willa Cather",
+      "collection": "American Classics",
+      "description": "First published in 1918, Willa Cather’s My Ántonia follows Jim Burden and Ántonia Shimerda, a young Bohemian immigrant, as they grow up on the Nebraska prairie.",
+      "href": "/books/my-antonia/",
+      "image": "/My%20Antonia%20Main%20Cover.png",
+      "imageAlt": "My Ántonia — Astor paperback cover",
+      "search": "My Ántonia Willa Cather American Classics First published in 1918, Willa Cather’s My Ántonia follows Jim Burden and Ántonia Shimerda, a young Bohemian immigrant, as they grow up on the Nebraska prairie.",
+      "authorHref": "/authors/#willa-cather",
+      "subjects": []
     },
     {
       "type": "book",
@@ -1159,6 +1229,20 @@
     {
       "type": "book",
       "typeLabel": "Book",
+      "title": "North and South",
+      "author": "Elizabeth Gaskell",
+      "collection": "Victorian",
+      "description": "First serialised in Charles Dickens’s Household Words between 1854 and 1855, Elizabeth Gaskell’s North and South follows Margaret Hale as she moves from rural Hampshire to the fictional industrial town of Milton-Northern.",
+      "href": "/books/north-and-south/",
+      "image": "/North%20and%20South%20Main%20Cover.png",
+      "imageAlt": "North and South — Astor paperback cover",
+      "search": "North and South Elizabeth Gaskell Victorian First serialised in Charles Dickens’s Household Words between 1854 and 1855, Elizabeth Gaskell’s North and South follows Margaret Hale as she moves from rural Hampshire to the fictional industrial town of Milton-Northern.",
+      "authorHref": "/authors/#elizabeth-gaskell",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
       "title": "Notes from Underground",
       "author": "Fyodor Dostoevsky",
       "collection": "Russian",
@@ -1168,6 +1252,20 @@
       "imageAlt": "Notes from Underground — Astor paperback cover",
       "search": "Notes from Underground Fyodor Dostoevsky Russian A retired official in St Petersburg writes notes that he says nobody will read. Text and supporting material Two parts Chernyshevsky and the crystal palace Publication The narrator and his readers Later readers Constance Garnett’s translation and this edition Texts and publication records",
       "authorHref": "/authors/fyodor-dostoevsky/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "Orlando",
+      "author": "Virginia Woolf",
+      "collection": "Modern Classics",
+      "description": "First published in 1928, Virginia Woolf’s Orlando: A Biography follows a young Elizabethan aristocrat whose extraordinary life spans more than three centuries, during which Orlando changes sex and witnesses successive periods of English history.",
+      "href": "/books/orlando/",
+      "image": "/Orlando%20Main%20Cover.png",
+      "imageAlt": "Orlando — Astor paperback cover",
+      "search": "Orlando Virginia Woolf Modern Classics First published in 1928, Virginia Woolf’s Orlando: A Biography follows a young Elizabethan aristocrat whose extraordinary life spans more than three centuries, during which Orlando changes sex and witnesses successive periods of English history.",
+      "authorHref": "/authors/#virginia-woolf",
       "subjects": []
     },
     {
@@ -1198,7 +1296,7 @@
       "href": "/books/othello/",
       "image": "/Othello.png",
       "imageAlt": "Astor Library Othello cover",
-      "search": "Othello William Shakespeare Shakespeare Othello, a Moorish general in the service of Venice, has secretly married Desdemona. The Senate The garrison The handkerchief Quarto and Folio Othello, William Shakespeare At a glance Text and early publication First Quarto First Folio Modern editions Source history Hecatommithi Two settings Ottoman context Early modern terms Power, trust and interpretation Desdemona and her father Motives and improvisation Reputation and office The handkerchief and the truth Characters General and husband Brabantio’s daughter and Othello’s wife Othello’s ensign Iago’s wife On stage Whitehall and the King’s Men Margaret Hughes and Desdemona Kean, Booth, Salvini and Irving Iqbal Khan at the RSC Clint Dyer at the National Theatre Screen versions Orson Welles Laurence Olivier Oliver Parker O Sources and further reading Standard or expanded scholarship.",
+      "search": "Othello William Shakespeare Shakespeare Othello, a Moorish general in the service of Venice, has secretly married Desdemona. The Senate The garrison The handkerchief Quarto and Folio Othello, William Shakespeare At a glance Text and early publication First Quarto First Folio Modern editions Source history Hecatommithi Two settings Ottoman context Early modern terms Power, trust and interpretation Desdemona and her father Motives and improvisation Reputation and office The handkerchief and the truth Characters General and husband Brabantio’s daughter and Othello’s wife Othello’s ensign Iago’s wife On stage Whitehall and the King’s Men Margaret Hughes and Desdemona Kean, Booth, Salvini and Irving Iqbal Khan at the RSC Clint Dyer at the National Theatre Screen versions Orson Welles Laurence Olivier Oliver Parker O Sources and further reading Standard or expanded scholarship. Paperback and hardback Othello",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -1277,6 +1375,20 @@
     {
       "type": "book",
       "typeLabel": "Book",
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "collection": "Romantic & Regency",
+      "description": "Jane Austen’s final completed novel follows Anne Elliot, who is reunited with Captain Frederick Wentworth eight years after being persuaded to end their engagement.",
+      "href": "/books/persuasion/",
+      "image": "/Persuasion%20Main%20Cover.png",
+      "imageAlt": "Persuasion — Astor paperback cover",
+      "search": "Persuasion Jane Austen Romantic & Regency Jane Austen’s final completed novel follows Anne Elliot, who is reunited with Captain Frederick Wentworth eight years after being persuaded to end their engagement.",
+      "authorHref": "/authors/jane-austen/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
       "title": "Pride and Prejudice",
       "author": "Jane Austen",
       "collection": "Romantic & Regency",
@@ -1330,7 +1442,7 @@
       "href": "/books/richard-iii/",
       "image": "/Richard%20III.png",
       "imageAlt": "Astor Library Richard III cover",
-      "search": "Richard III William Shakespeare Shakespeare ‘Now is the winter of our discontent’: in the first speech of the play Richard, Duke of Gloucester, tells the audience that he means to be a villain, and then does exactly what he said. Quarto and Folio Performance Tudor historians Richard on stage Richard III, William Shakespeare At a glance Text and publication First quarto Further quartos First Folio Sources and historical shaping More’s History of King Richard III Chronicle source Edward Hall The True Tragedy of Richard III Richard’s rise The opening soliloquy The wooing of Lady Anne The princes Buckingham’s fall Characters Duke of Gloucester, later king Widow of Henry VI Richard’s brother Edward IV’s queen Richard’s ally Henry Tudor, later Henry VII On stage Richard Burbage David Garrick Edmund Kean and Henry Irving Bill Alexander’s production, with Antony Sher Michael Boyd’s complete history cycle Roxana Silbert’s production, with Jonjo O’Neill Gregory Doran’s production, with Arthur Hughes Adaptations Colley Cibber’s adaptation Modern political productions Casting Richard Screen versions Laurence Olivier Richard Loncraine and Ian McKellen The Hollow Crown Sources and further reading",
+      "search": "Richard III William Shakespeare Shakespeare ‘Now is the winter of our discontent’: in the first speech of the play Richard, Duke of Gloucester, tells the audience that he means to be a villain, and then does exactly what he said. Quarto and Folio Performance Tudor historians Richard on stage Richard III, William Shakespeare At a glance Text and publication First quarto Further quartos First Folio Sources and historical shaping More’s History of King Richard III Chronicle source Edward Hall The True Tragedy of Richard III Richard’s rise The opening soliloquy The wooing of Lady Anne The princes Buckingham’s fall Characters Duke of Gloucester, later king Widow of Henry VI Richard’s brother Edward IV’s queen Richard’s ally Henry Tudor, later Henry VII On stage Richard Burbage David Garrick Edmund Kean and Henry Irving Bill Alexander’s production, with Antony Sher Michael Boyd’s complete history cycle Roxana Silbert’s production, with Jonjo O’Neill Gregory Doran’s production, with Arthur Hughes Adaptations Colley Cibber’s adaptation Modern political productions Casting Richard Screen versions Laurence Olivier Richard Loncraine and Ian McKellen The Hollow Crown Sources and further reading Paperback and hardback Richard III",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -1362,7 +1474,7 @@
       "href": "/books/romeo-and-juliet/",
       "image": "/Romeo%20and%20Juliet.png",
       "imageAlt": "Astor Library Romeo and Juliet cover",
-      "search": "Romeo and Juliet William Shakespeare Shakespeare Romeo, a Montague, gets into the Capulets’ party in a mask and falls in love with Juliet, their daughter. The story in brief Sonnet and courtship The quartos Staging Verona At a glance Text and publication The First Quarto, An Excellent conceited Tragedie The Second Quarto, ‘corrected, augmented, and amended’ Later quartos First Folio Sources and story history Pyramus and Thisbe Da Porto, Bandello and Boaistuau Arthur Brooke’s Romeus and Juliet William Painter’s Palace of Pleasure Language and structure The sonnet form The shared sonnet Comedy and danger Time, speech and decision Productions in pictures The first meeting Peter Brook’s young lovers In the tomb Michael Bogdanov’s modern Verona The balcony Music, dance and adaptation Screen versions George Cukor Renato Castellani Franco Zeffirelli Baz Luhrmann’s Romeo + Juliet Later films Sources and further reading",
+      "search": "Romeo and Juliet William Shakespeare Shakespeare Romeo, a Montague, gets into the Capulets’ party in a mask and falls in love with Juliet, their daughter. The story in brief Sonnet and courtship The quartos Staging Verona At a glance Text and publication The First Quarto, An Excellent conceited Tragedie The Second Quarto, ‘corrected, augmented, and amended’ Later quartos First Folio Sources and story history Pyramus and Thisbe Da Porto, Bandello and Boaistuau Arthur Brooke’s Romeus and Juliet William Painter’s Palace of Pleasure Language and structure The sonnet form The shared sonnet Comedy and danger Time, speech and decision Productions in pictures The first meeting Peter Brook’s young lovers In the tomb Michael Bogdanov’s modern Verona The balcony Music, dance and adaptation Screen versions George Cukor Renato Castellani Franco Zeffirelli Baz Luhrmann’s Romeo + Juliet Later films Sources and further reading Paperback and hardback Romeo and Juliet",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -1480,6 +1592,20 @@
       "imageAlt": "Astor Library Shakespeare’s Sonnets cover",
       "search": "Shakespeare’s Sonnets William Shakespeare Shakespeare All 154 sonnets, in the order Thomas Thorpe printed them in 1609. What this edition contains Shakespeare’s Sonnets The Sonnets of 1609 The text and the notes Themes in the Sonnets Sonnets in groups Time and verse Who are the people? Publication, text and historical context Earlier printings and a later rearrangement The sonnet form Linked poems Paperback and hardback",
       "authorHref": "/shakespeare/",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "collection": "Victorian",
+      "description": "First published in 1861, George Eliot’s Silas Marner: The Weaver of Raveloe follows a solitary linen-weaver whose life is transformed by the loss of his savings and the unexpected arrival of a child.",
+      "href": "/books/silas-marner/",
+      "image": "/Silas%20Marner%20Main%20Cover.png",
+      "imageAlt": "Silas Marner — Astor paperback cover",
+      "search": "Silas Marner George Eliot Victorian First published in 1861, George Eliot’s Silas Marner: The Weaver of Raveloe follows a solitary linen-weaver whose life is transformed by the loss of his savings and the unexpected arrival of a child.",
+      "authorHref": "/authors/#george-eliot",
       "subjects": []
     },
     {
@@ -1626,6 +1752,34 @@
     {
       "type": "book",
       "typeLabel": "Book",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "collection": "American Classics",
+      "description": "Set among the wealthy families of 1870s New York, Edith Wharton’s The Age of Innocence follows Newland Archer, a young lawyer engaged to May Welland, whose growing attachment to the unconventional Countess Ellen Olenska threatens the expectations of his social circle.",
+      "href": "/books/the-age-of-innocence/",
+      "image": "/The%20Age%20of%20Innocence%20Main%20Cover.png",
+      "imageAlt": "The Age of Innocence — Astor paperback cover",
+      "search": "The Age of Innocence Edith Wharton American Classics Set among the wealthy families of 1870s New York, Edith Wharton’s The Age of Innocence follows Newland Archer, a young lawyer engaged to May Welland, whose growing attachment to the unconventional Countess Ellen Olenska threatens the expectations of his social circle.",
+      "authorHref": "/authors/#edith-wharton",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "The Autobiography of an Ex-Colored Man",
+      "author": "James Weldon Johnson",
+      "collection": "American Classics",
+      "description": "First published anonymously in 1912, The Autobiography of an Ex-Colored Man follows an unnamed musician whose ability to pass as white forces him to confront questions of racial identity, opportunity and belonging in America.",
+      "href": "/books/the-autobiography-of-an-ex-colored-man/",
+      "image": "/The%20Autobiography%20of%20an%20Ex-coloured%20Man%20Main%20Cover.png",
+      "imageAlt": "The Autobiography of an Ex-Colored Man — Astor paperback cover",
+      "search": "The Autobiography of an Ex-Colored Man James Weldon Johnson American Classics First published anonymously in 1912, The Autobiography of an Ex-Colored Man follows an unnamed musician whose ability to pass as white forces him to confront questions of racial identity, opportunity and belonging in America.",
+      "authorHref": "/authors/#james-weldon-johnson",
+      "subjects": []
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
       "title": "The Awakening",
       "author": "Kate Chopin",
       "collection": "American Classics",
@@ -1704,7 +1858,7 @@
       "href": "/books/the-chimes/",
       "image": "/The%20Chimes%20Main%20Cover.png",
       "imageAlt": "Astor Library The Chimes cover",
-      "search": "The Chimes Charles Dickens Victorian Trotty Veck, a London ticket-porter, has heard so much about the faults of the poor that he wonders whether they have any right to a New Year. What this edition contains The Chimes The story The text and the notes Subjects in the story Talking about the poor The vision The quarters",
+      "search": "The Chimes Charles Dickens Victorian Trotty Veck, a London ticket-porter, has heard so much about the faults of the poor that he wonders whether they have any right to a New Year. What this edition contains The Chimes The story The text and the notes Subjects in the story Talking about the poor The vision The quarters Paperback and hardback",
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
@@ -1743,7 +1897,7 @@
       "href": "/books/cricket-on-the-hearth/",
       "image": "/Cricket%20on%20the%20Hearth.png",
       "imageAlt": "Astor Library The Cricket on the Hearth cover",
-      "search": "The Cricket on the Hearth Charles Dickens Victorian John Peerybingle, a carrier, is married to Dot, who is much younger than him, and a cricket sings on their hearth. What this edition contains The Cricket on the Hearth, Charles Dickens The cricket, the window and the toys The cricket Evidence and misreading Caleb’s toys Principal characters Questions for analysis and discussion The three Chirps Home, work and the stories people tell Caleb’s love for Bertha Tackleton Trust Sources and further reading",
+      "search": "The Cricket on the Hearth Charles Dickens Victorian John Peerybingle, a carrier, is married to Dot, who is much younger than him, and a cricket sings on their hearth. What this edition contains The Cricket on the Hearth, Charles Dickens The cricket, the window and the toys The cricket Evidence and misreading Caleb’s toys Principal characters Questions for analysis and discussion The three Chirps Home, work and the stories people tell Caleb’s love for Bertha Tackleton Trust Sources and further reading Paperback and hardback The Cricket on the Hearth",
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
@@ -1842,7 +1996,7 @@
       "href": "/books/the-haunted-man-and-the-ghosts-bargain/",
       "image": "/The%20Haunted%20Man%20and%20the%20Ghost%27s%20Bargain%20Main%20Cover.png",
       "imageAlt": "Astor Library The Haunted Man and the Ghost’s Bargain cover",
-      "search": "The Haunted Man and the Ghost’s Bargain Charles Dickens Victorian Redlaw, a chemist and lecturer, is visited by a phantom that looks exactly like him and offers to take away his painful memories. What this edition contains The Haunted Man and the Ghost’s Bargain The story The text and the notes Subjects in the story Memory and sympathy Knowledge and experiment Stage afterlife",
+      "search": "The Haunted Man and the Ghost’s Bargain Charles Dickens Victorian Redlaw, a chemist and lecturer, is visited by a phantom that looks exactly like him and offers to take away his painful memories. What this edition contains The Haunted Man and the Ghost’s Bargain The story The text and the notes Subjects in the story Memory and sympathy Knowledge and experiment Stage afterlife Paperback and hardback",
       "authorHref": "/authors/charles-dickens/",
       "subjects": [
         {
@@ -2166,7 +2320,7 @@
       "href": "/books/the-rape-of-lucrece-and-venus-and-adonis/",
       "image": "/The%20Rape%20of%20Lucrece%20and%20Venus%20and%20Adonis%20Main%20Cover.png",
       "imageAlt": "Astor Library The Rape of Lucrece and Venus and Adonis cover",
-      "search": "The Rape of Lucrece and Venus and Adonis William Shakespeare Shakespeare Shakespeare’s two long poems, written while plague had closed the London theatres in 1592–94 and both dedicated to the young Earl of Southampton. What this edition contains The Rape of Lucrece and Venus and Adonis The two poems The text Three subjects to follow Desire and refusal Violence and testimony Print and reputation Venus and Adonis The Rape of Lucrece Verse forms",
+      "search": "The Rape of Lucrece and Venus and Adonis William Shakespeare Shakespeare Shakespeare’s two long poems, written while plague had closed the London theatres in 1592–94 and both dedicated to the young Earl of Southampton. What this edition contains The Rape of Lucrece and Venus and Adonis The two poems The text Three subjects to follow Desire and refusal Violence and testimony Print and reputation Venus and Adonis The Rape of Lucrece Verse forms Paperback and hardback",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -2312,6 +2466,20 @@
           "title": "Comedy and comic form"
         }
       ]
+    },
+    {
+      "type": "book",
+      "typeLabel": "Book",
+      "title": "The Thirty-Nine Steps",
+      "author": "John Buchan",
+      "collection": "Modern Classics",
+      "description": "Set in May and June 1914, John Buchan’s The Thirty-Nine Steps follows Richard Hannay, a mining engineer who becomes implicated in an international conspiracy shortly before the outbreak of the First World War.",
+      "href": "/books/the-thirty-nine-steps/",
+      "image": "/Thirty-Nine%20steps%20main%20cover.png",
+      "imageAlt": "The Thirty-Nine Steps — Astor paperback cover",
+      "search": "The Thirty-Nine Steps John Buchan Modern Classics Set in May and June 1914, John Buchan’s The Thirty-Nine Steps follows Richard Hannay, a mining engineer who becomes implicated in an international conspiracy shortly before the outbreak of the First World War.",
+      "authorHref": "/authors/#john-buchan",
+      "subjects": []
     },
     {
       "type": "book",
@@ -2645,7 +2813,7 @@
       "href": "/books/twelfth-night/",
       "image": "/Twelfth%20Night%20Main%20Cover.jpg",
       "imageAlt": "Astor Library Twelfth Night cover",
-      "search": "Twelfth Night William Shakespeare Shakespeare Shipwrecked on the coast of Illyria, and believing her twin brother drowned, Viola dresses as a young man and goes to work for Duke Orsino, who sends her to woo the Countess Olivia for him. What this edition contains Twelfth Night, William Shakespeare The plot Viola becomes Cesario Viola and Olivia Malvolio gulled Yellow stockings and crossed identities Sebastian Language and form Viola Love and imagination Festivity and punishment Date, sources and stage history Twelfth Night Gender on the early modern stage The Middle Temple performance The main characters Olivia Orsino Malvolio Feste Questions for discussion When is Cesario most real? Has the trick against Malvolio gone too far? What survives the ending? Texts and further reading",
+      "search": "Twelfth Night William Shakespeare Shakespeare Shipwrecked on the coast of Illyria, and believing her twin brother drowned, Viola dresses as a young man and goes to work for Duke Orsino, who sends her to woo the Countess Olivia for him. What this edition contains Twelfth Night, William Shakespeare The plot Viola becomes Cesario Viola and Olivia Malvolio gulled Yellow stockings and crossed identities Sebastian Language and form Viola Love and imagination Festivity and punishment Date, sources and stage history Twelfth Night Gender on the early modern stage The Middle Temple performance The main characters Olivia Orsino Malvolio Feste Questions for discussion When is Cesario most real? Has the trick against Malvolio gone too far? What survives the ending? Texts and further reading Paperback and hardback",
       "authorHref": "/shakespeare/",
       "subjects": [
         {
@@ -3079,7 +3247,7 @@
       "href": "/authors/charles-dickens/",
       "image": "/A%20Christmas%20Carol.png",
       "imageAlt": "Astor Library A Christmas Carol cover",
-      "bookCount": 7,
+      "bookCount": 8,
       "books": [
         {
           "title": "A Christmas Carol",
@@ -3104,6 +3272,14 @@
           "imageAlt": "Astor Library Great Expectations cover",
           "collection": "Victorian",
           "description": "Pip, an orphan brought up by his sister and her husband, the blacksmith Joe Gargery, helps an escaped convict on the marshes one Christmas Eve."
+        },
+        {
+          "title": "Hard Times",
+          "href": "/books/hard-times/",
+          "image": "/Hard%20Times%20Main%20Cover.png",
+          "imageAlt": "Hard Times — Astor paperback cover",
+          "collection": "Victorian",
+          "description": "Set in the fictional industrial town of Coketown, Charles Dickens’s Hard Times examines the lives of the Gradgrind family, the wealthy manufacturer Josiah Bounderby and the factory worker Stephen Blackpool."
         },
         {
           "title": "The Chimes",
@@ -3138,7 +3314,7 @@
           "description": "Elizabeth Gaskell was paid £10 for ‘The Old Nurse’s Story’, written for the Christmas number of Household Words in 1852."
         }
       ],
-      "search": "Charles Dickens A Christmas Carol Dickens at Christmas Great Expectations The Chimes The Cricket on the Hearth The Haunted Man and the Ghost’s Bargain Victorian Ghost Stories Victorian Victorian Victorian Victorian Victorian Victorian Victorian"
+      "search": "Charles Dickens A Christmas Carol Dickens at Christmas Great Expectations Hard Times The Chimes The Cricket on the Hearth The Haunted Man and the Ghost’s Bargain Victorian Ghost Stories Victorian Victorian Victorian Victorian Victorian Victorian Victorian Victorian"
     },
     {
       "type": "author",
@@ -3257,12 +3433,20 @@
       "type": "author",
       "typeLabel": "Writer",
       "title": "Claude McKay",
-      "description": "Home to Harlem.",
+      "description": "Harlem Shadows and Home to Harlem.",
       "href": "/authors/#claude-mckay",
-      "image": "/Home%20to%20Harlem%20Main%20Cover.png",
-      "imageAlt": "Home to Harlem — Astor paperback cover",
-      "bookCount": 1,
+      "image": "/Harlem%20Shadows%20Main%20Cover.png",
+      "imageAlt": "Harlem Shadows — Astor paperback cover",
+      "bookCount": 2,
       "books": [
+        {
+          "title": "Harlem Shadows",
+          "href": "/books/harlem-shadows/",
+          "image": "/Harlem%20Shadows%20Main%20Cover.png",
+          "imageAlt": "Harlem Shadows — Astor paperback cover",
+          "collection": "American Classics",
+          "description": "Published by Harcourt, Brace in 1922, Claude McKay’s Harlem Shadows is one of the landmark poetry collections of the Harlem Renaissance."
+        },
         {
           "title": "Home to Harlem",
           "href": "/books/home-to-harlem/",
@@ -3272,7 +3456,7 @@
           "description": "Jake Brown deserts from the American army in France, works his way home, and spends his first night in Harlem with a girl whom he meets in a cabaret."
         }
       ],
-      "search": "Claude McKay Home to Harlem American Classics"
+      "search": "Claude McKay Harlem Shadows Home to Harlem American Classics American Classics"
     },
     {
       "type": "author",
@@ -3420,11 +3604,11 @@
       "type": "author",
       "typeLabel": "Writer",
       "title": "Edith Wharton",
-      "description": "American Ghost Stories and Ethan Frome.",
+      "description": "American Ghost Stories, Ethan Frome and The Age of Innocence.",
       "href": "/authors/#edith-wharton",
       "image": "/American%20Ghost%20Stories%20Main%20Cover.png",
       "imageAlt": "American Ghost Stories — Astor paperback cover",
-      "bookCount": 2,
+      "bookCount": 3,
       "books": [
         {
           "title": "American Ghost Stories",
@@ -3441,9 +3625,17 @@
           "imageAlt": "Astor Library Ethan Frome cover",
           "collection": "American Classics",
           "description": "A young engineer spending a winter in the Massachusetts village of Starkfield notices Ethan Frome, lame and bent at fifty-two, and wants to know what happened to him."
+        },
+        {
+          "title": "The Age of Innocence",
+          "href": "/books/the-age-of-innocence/",
+          "image": "/The%20Age%20of%20Innocence%20Main%20Cover.png",
+          "imageAlt": "The Age of Innocence — Astor paperback cover",
+          "collection": "American Classics",
+          "description": "Set among the wealthy families of 1870s New York, Edith Wharton’s The Age of Innocence follows Newland Archer, a young lawyer engaged to May Welland, whose growing attachment to the unconventional Countess Ellen Olenska threatens the expectations of his social circle."
         }
       ],
-      "search": "Edith Wharton American Ghost Stories Ethan Frome American Classics American Classics"
+      "search": "Edith Wharton American Ghost Stories Ethan Frome The Age of Innocence American Classics American Classics American Classics"
     },
     {
       "type": "author",
@@ -3512,12 +3704,20 @@
       "type": "author",
       "typeLabel": "Writer",
       "title": "Elizabeth Gaskell",
-      "description": "Victorian Ghost Stories.",
+      "description": "North and South and Victorian Ghost Stories.",
       "href": "/authors/#elizabeth-gaskell",
-      "image": "/Victorian%20Ghost%20Stories%20Main%20Cover.png",
-      "imageAlt": "Astor Library Victorian Ghost Stories cover",
-      "bookCount": 1,
+      "image": "/North%20and%20South%20Main%20Cover.png",
+      "imageAlt": "North and South — Astor paperback cover",
+      "bookCount": 2,
       "books": [
+        {
+          "title": "North and South",
+          "href": "/books/north-and-south/",
+          "image": "/North%20and%20South%20Main%20Cover.png",
+          "imageAlt": "North and South — Astor paperback cover",
+          "collection": "Victorian",
+          "description": "First serialised in Charles Dickens’s Household Words between 1854 and 1855, Elizabeth Gaskell’s North and South follows Margaret Hale as she moves from rural Hampshire to the fictional industrial town of Milton-Northern."
+        },
         {
           "title": "Victorian Ghost Stories",
           "href": "/books/victorian-ghost-stories/",
@@ -3527,7 +3727,7 @@
           "description": "Elizabeth Gaskell was paid £10 for ‘The Old Nurse’s Story’, written for the Christmas number of Household Words in 1852."
         }
       ],
-      "search": "Elizabeth Gaskell Victorian Ghost Stories Victorian"
+      "search": "Elizabeth Gaskell North and South Victorian Ghost Stories Victorian Victorian"
     },
     {
       "type": "author",
@@ -3758,6 +3958,27 @@
     {
       "type": "author",
       "typeLabel": "Writer",
+      "title": "George Eliot",
+      "description": "Silas Marner.",
+      "href": "/authors/#george-eliot",
+      "image": "/Silas%20Marner%20Main%20Cover.png",
+      "imageAlt": "Silas Marner — Astor paperback cover",
+      "bookCount": 1,
+      "books": [
+        {
+          "title": "Silas Marner",
+          "href": "/books/silas-marner/",
+          "image": "/Silas%20Marner%20Main%20Cover.png",
+          "imageAlt": "Silas Marner — Astor paperback cover",
+          "collection": "Victorian",
+          "description": "First published in 1861, George Eliot’s Silas Marner: The Weaver of Raveloe follows a solitary linen-weaver whose life is transformed by the loss of his savings and the unexpected arrival of a child."
+        }
+      ],
+      "search": "George Eliot Silas Marner Victorian"
+    },
+    {
+      "type": "author",
+      "typeLabel": "Writer",
       "title": "George Grossmith",
       "description": "George Grossmith (1847–1912), the comic star of Gilbert and Sullivan’s Savoy operas, wrote The Diary of a Nobody with his brother Weedon.",
       "href": "/authors/george-grossmith/",
@@ -3859,6 +4080,27 @@
         }
       ],
       "search": "Harriet Beecher Stowe Uncle Tom’s Cabin American Classics"
+    },
+    {
+      "type": "author",
+      "typeLabel": "Writer",
+      "title": "Harriet Jacobs",
+      "description": "Incidents in the Life of a Slave Girl.",
+      "href": "/authors/#harriet-jacobs",
+      "image": "/Incidents%20in%20the%20life%20of%20a%20slave%20girl%20main%20cover.png",
+      "imageAlt": "Incidents in the Life of a Slave Girl — Astor paperback cover",
+      "bookCount": 1,
+      "books": [
+        {
+          "title": "Incidents in the Life of a Slave Girl",
+          "href": "/books/incidents-in-the-life-of-a-slave-girl/",
+          "image": "/Incidents%20in%20the%20life%20of%20a%20slave%20girl%20main%20cover.png",
+          "imageAlt": "Incidents in the Life of a Slave Girl — Astor paperback cover",
+          "collection": "American Classics",
+          "description": "First published in Boston in 1861, Incidents in the Life of a Slave Girl is Harriet Jacobs’s firsthand account of enslavement in North Carolina and her struggle to secure freedom for herself and her children."
+        }
+      ],
+      "search": "Harriet Jacobs Incidents in the Life of a Slave Girl American Classics"
     },
     {
       "type": "author",
@@ -4034,13 +4276,50 @@
     {
       "type": "author",
       "typeLabel": "Writer",
+      "title": "James Weldon Johnson",
+      "description": "The Autobiography of an Ex-Colored Man.",
+      "href": "/authors/#james-weldon-johnson",
+      "image": "/The%20Autobiography%20of%20an%20Ex-coloured%20Man%20Main%20Cover.png",
+      "imageAlt": "The Autobiography of an Ex-Colored Man — Astor paperback cover",
+      "bookCount": 1,
+      "books": [
+        {
+          "title": "The Autobiography of an Ex-Colored Man",
+          "href": "/books/the-autobiography-of-an-ex-colored-man/",
+          "image": "/The%20Autobiography%20of%20an%20Ex-coloured%20Man%20Main%20Cover.png",
+          "imageAlt": "The Autobiography of an Ex-Colored Man — Astor paperback cover",
+          "collection": "American Classics",
+          "description": "First published anonymously in 1912, The Autobiography of an Ex-Colored Man follows an unnamed musician whose ability to pass as white forces him to confront questions of racial identity, opportunity and belonging in America."
+        }
+      ],
+      "search": "James Weldon Johnson The Autobiography of an Ex-Colored Man American Classics"
+    },
+    {
+      "type": "author",
+      "typeLabel": "Writer",
       "title": "Jane Austen",
       "description": "Jane Austen (1775–1817), a Hampshire rector’s daughter, published four novels anonymously in her lifetime, among them Sense and Sensibility and Pride and Prejudice.",
       "href": "/authors/jane-austen/",
-      "image": "/Pride%20and%20Prejudice.png",
-      "imageAlt": "Astor Library Pride and Prejudice cover",
-      "bookCount": 2,
+      "image": "/Emma%20Main%20Cover.png",
+      "imageAlt": "Emma — Astor paperback cover",
+      "bookCount": 4,
       "books": [
+        {
+          "title": "Emma",
+          "href": "/books/emma/",
+          "image": "/Emma%20Main%20Cover.png",
+          "imageAlt": "Emma — Astor paperback cover",
+          "collection": "Romantic & Regency",
+          "description": "First published in December 1815, Jane Austen’s Emma follows Emma Woodhouse, a wealthy young woman whose attempts to arrange the romantic lives of her friends and neighbours lead to a succession of misunderstandings."
+        },
+        {
+          "title": "Persuasion",
+          "href": "/books/persuasion/",
+          "image": "/Persuasion%20Main%20Cover.png",
+          "imageAlt": "Persuasion — Astor paperback cover",
+          "collection": "Romantic & Regency",
+          "description": "Jane Austen’s final completed novel follows Anne Elliot, who is reunited with Captain Frederick Wentworth eight years after being persuaded to end their engagement."
+        },
         {
           "title": "Pride and Prejudice",
           "href": "/books/pride-and-prejudice/",
@@ -4058,7 +4337,7 @@
           "description": "When Mr Dashwood dies, his estate goes to his son by his first marriage, and his widow and three daughters move to a cottage in Devon on a small income."
         }
       ],
-      "search": "Jane Austen Pride and Prejudice Sense and Sensibility Romantic & Regency Romantic & Regency"
+      "search": "Jane Austen Emma Persuasion Pride and Prejudice Sense and Sensibility Romantic & Regency Romantic & Regency Romantic & Regency Romantic & Regency"
     },
     {
       "type": "author",
@@ -4101,6 +4380,27 @@
         }
       ],
       "search": "Johann Wolfgang von Goethe The Sorrows of Young Werther Romantic & Regency"
+    },
+    {
+      "type": "author",
+      "typeLabel": "Writer",
+      "title": "John Buchan",
+      "description": "The Thirty-Nine Steps.",
+      "href": "/authors/#john-buchan",
+      "image": "/Thirty-Nine%20steps%20main%20cover.png",
+      "imageAlt": "The Thirty-Nine Steps — Astor paperback cover",
+      "bookCount": 1,
+      "books": [
+        {
+          "title": "The Thirty-Nine Steps",
+          "href": "/books/the-thirty-nine-steps/",
+          "image": "/Thirty-Nine%20steps%20main%20cover.png",
+          "imageAlt": "The Thirty-Nine Steps — Astor paperback cover",
+          "collection": "Modern Classics",
+          "description": "Set in May and June 1914, John Buchan’s The Thirty-Nine Steps follows Richard Hannay, a mining engineer who becomes implicated in an international conspiracy shortly before the outbreak of the First World War."
+        }
+      ],
+      "search": "John Buchan The Thirty-Nine Steps Modern Classics"
     },
     {
       "type": "author",
@@ -5055,11 +5355,11 @@
       "type": "author",
       "typeLabel": "Writer",
       "title": "Virginia Woolf",
-      "description": "A Room of One’s Own, Mrs Dalloway and To the Lighthouse.",
+      "description": "A Room of One’s Own, Mrs Dalloway, Orlando and To the Lighthouse.",
       "href": "/authors/#virginia-woolf",
       "image": "/A%20Room%20of%20One%27s%20Own%20Main%20COver.png",
       "imageAlt": "Astor Library A Room of One’s Own cover",
-      "bookCount": 3,
+      "bookCount": 4,
       "books": [
         {
           "title": "A Room of One’s Own",
@@ -5078,6 +5378,14 @@
           "description": "On a Wednesday in June 1923, Clarissa Dalloway walks through Westminster to buy flowers for the party she is giving that evening."
         },
         {
+          "title": "Orlando",
+          "href": "/books/orlando/",
+          "image": "/Orlando%20Main%20Cover.png",
+          "imageAlt": "Orlando — Astor paperback cover",
+          "collection": "Modern Classics",
+          "description": "First published in 1928, Virginia Woolf’s Orlando: A Biography follows a young Elizabethan aristocrat whose extraordinary life spans more than three centuries, during which Orlando changes sex and witnesses successive periods of English history."
+        },
+        {
           "title": "To the Lighthouse",
           "href": "/books/to-the-lighthouse/",
           "image": "/To%20The%20Lighthouse.png",
@@ -5086,7 +5394,7 @@
           "description": "Mrs Ramsay tells her youngest son that they will sail to the lighthouse tomorrow if the weather is fine, and her husband says that it will not be."
         }
       ],
-      "search": "Virginia Woolf A Room of One’s Own Mrs Dalloway To the Lighthouse Modern Classics Modern Classics Modern Classics"
+      "search": "Virginia Woolf A Room of One’s Own Mrs Dalloway Orlando To the Lighthouse Modern Classics Modern Classics Modern Classics Modern Classics"
     },
     {
       "type": "author",
@@ -5213,11 +5521,11 @@
       "type": "author",
       "typeLabel": "Writer",
       "title": "Willa Cather",
-      "description": "American Christmas Stories.",
+      "description": "American Christmas Stories and My Ántonia.",
       "href": "/authors/#willa-cather",
       "image": "/American%20Christmas%20Stories%20Main%20Cover.png",
       "imageAlt": "American Christmas Stories — Astor paperback cover",
-      "bookCount": 1,
+      "bookCount": 2,
       "books": [
         {
           "title": "American Christmas Stories",
@@ -5226,9 +5534,17 @@
           "imageAlt": "American Christmas Stories — Astor paperback cover",
           "collection": "American Classics",
           "description": "‘A Visit from St. Nicholas’, usually credited to Clement Clarke Moore, appeared without a name in the Troy Sentinel in December 1823 and gave Santa Claus eight named reindeer."
+        },
+        {
+          "title": "My Ántonia",
+          "href": "/books/my-antonia/",
+          "image": "/My%20Antonia%20Main%20Cover.png",
+          "imageAlt": "My Ántonia — Astor paperback cover",
+          "collection": "American Classics",
+          "description": "First published in 1918, Willa Cather’s My Ántonia follows Jim Burden and Ántonia Shimerda, a young Bohemian immigrant, as they grow up on the Nebraska prairie."
         }
       ],
-      "search": "Willa Cather American Christmas Stories American Classics"
+      "search": "Willa Cather American Christmas Stories My Ántonia American Classics American Classics"
     },
     {
       "type": "author",
@@ -6449,7 +6765,21 @@
         "/books/victorian-ghost-stories/",
         "/books/edgar-allan-poe-selected-tales/",
         "/books/american-christmas-stories/",
-        "/books/american-ghost-stories/"
+        "/books/american-ghost-stories/",
+        "/books/a-midsummer-nights-dream/",
+        "/books/cricket-on-the-hearth/",
+        "/books/hamlet/",
+        "/books/julius-caesar/",
+        "/books/king-lear/",
+        "/books/macbeth/",
+        "/books/much-ado-about-nothing/",
+        "/books/othello/",
+        "/books/richard-iii/",
+        "/books/romeo-and-juliet/",
+        "/books/the-chimes/",
+        "/books/the-haunted-man-and-the-ghosts-bargain/",
+        "/books/the-rape-of-lucrece-and-venus-and-adonis/",
+        "/books/twelfth-night/"
       ],
       "search": "Hardback Editions Astor Library hardback editions of epic, Shakespeare, Victorian and American literature, each shown beside its paperback on the book’s own page."
     },

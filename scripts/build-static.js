@@ -7,6 +7,7 @@ const { bookEditionSchemas, paperbackEditionSchema } = require('./book-edition-s
 const septemberCatalogue = require('./september-catalogue-data.json');
 const conciseCatalogue = require('./concise-catalogue-data.json');
 const octoberCatalogue = require('./october-catalogue-data.json');
+const decemberCatalogue = require('./december-catalogue-data.json');
 const { seasons, booksFor, hrefFor } = require('./seasonal-helpers');
 const { loadBooks } = require('./book-data');
 const { accentFor, motifSvg, motifSvgByName, motifName, identityFor } = require('./book-motifs');
@@ -277,7 +278,7 @@ function addBookStructuredData(html, source) {
   const { book, collection } = context;
   if (!book) return html;
   const pairedFormats = hardbacks.find(edition => edition.href === book.href);
-  const suppliedPaperback = [...septemberCatalogue, ...conciseCatalogue, ...octoberCatalogue].find(edition => edition.href === book.href && edition.format === 'paperback');
+  const suppliedPaperback = [...septemberCatalogue, ...conciseCatalogue, ...octoberCatalogue, ...decemberCatalogue].find(edition => edition.href === book.href && edition.format === 'paperback');
   const editionImageUrl = filename => absoluteUrl(optimisedImage('/' + encodeURIComponent(filename).replace(/'/g, '%27')));
   const bookAuthors = authorProfileData.authorNamesForBook(book).map(name => ({
     '@type': name === 'Astor Library' ? 'Organization' : 'Person',

@@ -9,7 +9,8 @@
 
   const toolkitFilter = document.querySelector('[data-toolkit-filter]');
   const grid = cards[0].parentElement;
-  const fold = text => text.toLocaleLowerCase().replace(/[’‘]/g, "'");
+  // Accents are optional, so "My Antonia" finds My Ántonia.
+  const fold = text => text.toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[’‘]/g, "'");
   const titleOf = card => fold(card.querySelector('h2, h3')?.textContent || '');
   let activeCollection = 'all';
   let toolkitOnly = false;

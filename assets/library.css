@@ -1476,6 +1476,39 @@ main[data-design="library"] .al-work-nav-title {
   padding-left: 1.1em;
 }
 
+/* An edition's description, in the publisher's own words: under its formats
+   where the page has an introduction, and otherwise as the introduction. */
+.al-work-description {
+  margin-top: 8px;
+  grid-column: 2;
+  max-width: 68ch;
+  color: var(--al-ink-2);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.al-work-description p + p,
+.al-work-description p + ul,
+.al-work-description ul + p {
+  margin-top: 14px !important;
+}
+
+.al-work-description ul,
+.al-work-deck ul {
+  margin: 0;
+  padding-left: 1.1em;
+}
+
+.al-work-deck ul {
+  font-size: clamp(20px, 1.6vw, 23px);
+  line-height: 1.55;
+}
+
+.al-work-deck p + ul,
+.al-work-deck ul + p {
+  margin-top: 16px !important;
+}
+
 /* The editions of a work, each a band between rules: its name and what it
    contains at the left, its formats at the right. The first format of the
    page's own edition has the one filled button; the other links to buy are
@@ -2277,6 +2310,10 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   .al-edition {
     grid-template-columns: minmax(0, 1fr);
     gap: 18px;
+  }
+
+  .al-work-description {
+    grid-column: 1;
   }
 
   .al-work-cover {
@@ -7803,6 +7840,7 @@ main.al-hub-author .author-sources .source-list {
 
   .al-feature-text,
   .al-work-deck p,
+  .al-work-deck ul,
   .al-work-summary {
     font-size: 18px;
   }

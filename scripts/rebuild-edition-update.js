@@ -336,13 +336,15 @@ function addChoiceToStandard(book) {
   const standard = counterpartDetails[book.counterpart];
   const file = path.join(root, book.counterpart.replace(/^\//, ''), 'index.html');
   let html = fs.readFileSync(file, 'utf8');
-  html = html.replace(new RegExp(choiceStart + '[\\s\\S]*?' + choiceEnd, 'g'), '');
+  // The page is read back on the next rebuild, so the space around the block goes
+  // with it and does not grow.
+  html = html.replace(new RegExp('\\s*' + choiceStart + '[\\s\\S]*?' + choiceEnd + '\\s*', 'g'), '\n');
   const block = `${choiceStart}<section class="edition-choice-band" aria-labelledby="expanded-choice-${book.slug}"><div class="section-title"><p class="kicker">Choose an edition</p><h2 id="expanded-choice-${book.slug}">Standard or expanded scholarship.</h2><p>This is the standard Astor edition. The Expanded Scholarly Edition has more on the history of the text, the criticism and the performances.</p></div><div class="edition-choice-grid"><a href="${book.counterpart}" aria-current="page"><img src="${standard.image}" alt="Astor Library ${escapeHtml(standard.title)} standard edition cover" loading="lazy"><span><b>Standard Astor edition</b><strong><em>${escapeHtml(standard.title)}</em></strong><small>Complete text with reading support</small></span></a><a href="/books/${book.slug}/"><img src="${assetPath(book.image)}" alt="Astor Library ${escapeHtml(book.shortTitle)} Expanded Scholarly Edition cover" loading="lazy"><span><b>Expanded Scholarly Edition</b><strong><em>${escapeHtml(book.shortTitle)}</em></strong><small>Extended criticism, textual and performance history</small></span></a></div></section>${choiceEnd}`;
   const endNav = html.indexOf('<nav class="book-end-nav"');
   const mainClose = html.lastIndexOf('</main>');
   const insertion = endNav !== -1 ? endNav : mainClose;
   if (insertion === -1) throw new Error('Could not add edition choice to ' + book.counterpart);
-  html = html.slice(0, insertion) + block + html.slice(insertion);
+  html = html.slice(0, insertion).replace(/\s*$/, '\n') + block + html.slice(insertion);
   fs.writeFileSync(file, html);
 }
 

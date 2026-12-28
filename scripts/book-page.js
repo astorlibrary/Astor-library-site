@@ -26,6 +26,9 @@ function readAsset(name) {
   const file = path.join(__dirname, '..', 'assets', name);
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
 }
+// Each edition's full description, word for word as the publisher supplied it
+// (paragraphs, and lists of what the edition contains).
+const DESCRIPTIONS = require('./book-descriptions.json');
 const COVER_COLOURS = readAsset('edition-colours.json');
 const COVER_ACCENTS = readAsset('book-accents.json');
 
@@ -132,6 +135,15 @@ function inner(block, tag, cls) {
     ? new RegExp('<' + tag + '\\b[^>]*class="[^"]*\\b' + cls + '\\b[^"]*"[^>]*>([\\s\\S]*?)</' + tag + '>', 'i')
     : new RegExp('<' + tag + '\\b[^>]*>([\\s\\S]*?)</' + tag + '>', 'i');
   return (block.match(pattern) || [])[1] || '';
+}
+
+// Straight apostrophes are set as the rest of the site sets them; nothing else
+// in a supplied description is touched.
+function descriptionHtml(blocks) {
+  const set = text => escapeHtml(text.replace(/'/g, '’'));
+  return blocks.map(block => Array.isArray(block)
+    ? '<ul>' + block.map(item => '<li>' + set(item) + '</li>').join('') + '</ul>'
+    : '<p>' + set(block) + '</p>').join('');
 }
 
 // Headings that name the book's own study material. Where a study guide
@@ -381,7 +393,7 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml, { allC
 // standard one). Each has a name, what it contains, and its formats to buy.
 const EXPANDED_NOTE = 'The complete play, with more on its text, criticism, context and performance history.';
 const STANDARD_NOTE = 'The complete play with notes, in a shorter volume.';
-function editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml, otherEditionLink, expanded }) {
+function editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml, description, otherEditionLink, expanded }) {
   const all = formats || [];
   const rows = (list, options) => formatRows(list, coverSrc, editionList, titleText, detailsHtml, { underHeading: true, ...options });
   const study = all.filter(format => /study/i.test(format.format));
@@ -398,6 +410,7 @@ function editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml,
     kind: expanded ? 'expanded' : 'standard',
     name: expanded ? 'Expanded Scholarly Edition' : own.filter(format => format.format === 'Paperback').length > 1 ? 'Standard annotated editions' : 'Standard annotated edition',
     about: aboutStudy || aboutOne ? '' : editionHtml,
+    description,
     rows: rows(own, { allCovers: true })
   }];
   if (single.length) {
@@ -632,10 +645,16 @@ function restructureBookPage(html, ctx) {
   // assembled there from the same material.
   if (ctx.workPage) {
     const { workPage } = require('./work-page');
-    const editions = editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml, otherEditionLink, expanded: /-expanded-scholarly-edition\/$/.test(String(ctx.href || book.href || '')) });
+    // A page with an introduction of its own prints the description with the
+    // edition it describes. On a page whose introduction is a paragraph of the
+    // description, the whole description is the introduction.
+    const supplied = DESCRIPTIONS[String(ctx.href || book.href || '').split('/')[2]];
+    const description = supplied ? descriptionHtml(supplied.blocks) : '';
+    const introducesPage = description && decks.length > 0 && decks.every(deck => plain(description).includes(plain(deck).replace(/&#39;/g, '’')));
+    const editions = editionGroups({ formats, coverSrc, editionList, titleText, detailsHtml, editionHtml: supplied?.replacesContents ? '' : editionHtml, description: introducesPage ? '' : description, otherEditionLink, expanded: /-expanded-scholarly-edition\/$/.test(String(ctx.href || book.href || '')) });
     const keptHtml = kept.map(section => section.replace(/<p class="year">([^<]*)<\/p>/g, (whole, text) => (/\d/.test(text) ? whole : '')));
     const page = workPage({
-      book, titleHtml, titleText, authorHtml: author, decks, editions, coverSrc,
+      book, titleHtml, titleText, authorHtml: author, introHtml: introducesPage ? description : decks.map(deck => '<p>' + deck + '</p>').join(''), editions, coverSrc,
       kept: keptHtml, sourcesHtml, passages, seasons, record: ctx.record, guideSlug, collectionHref,
       related: ctx.related || [], proNote, cards: ctx.cards || {},
       plate: plateAttributes(String(ctx.href || book.href || '').split('/')[2] || '')

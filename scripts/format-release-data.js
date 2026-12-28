@@ -553,7 +553,7 @@ const hardbacks = [
     author: 'William Shakespeare',
     collection: 'Shakespeare',
     collectionHref: '/shakespeare/',
-    image: "Shakespeare's Sonnets Hardback.png",
+    image: "Shakespeare's Sonnets Hardcover9.png",
     purchaseUrl: 'https://astorlibrary.com/go/shakespeares-sonnets-hardback',
     paperbackImage: "Shakespeare's Sonnets Main Cover.png",
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/shakespeares-sonnets',
@@ -933,7 +933,7 @@ const octoberHardbacks = [
     author: 'Various authors',
     collection: 'American Classics',
     collectionHref: '/american/',
-    image: 'American Christmas Stories Hardcover.png',
+    image: 'American Christmas Stories Hardcover8d.png',
     purchaseUrl: 'https://astorlibrary.com/go/american-christmas-stories-hardback',
     paperbackImage: 'American Christmas Stories Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/american-christmas-stories',
@@ -956,6 +956,207 @@ const octoberHardbacks = [
   }
 ];
 
-hardbacks.push(...require('./september-catalogue-data.json').filter(book => book.format === 'hardcover'), ...octoberHardbacks);
+// Eleven new Shakespeare hardbacks, and three Dickens hardbacks relisted at the
+// owner's request. Each line of description is taken from the edition's own.
+const decemberHardbacks = [
+  {
+    href: '/books/a-midsummer-nights-dream/',
+    slug: 'a-midsummer-nights-dream',
+    title: 'A Midsummer Night’s Dream',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: "Midsummer Night's Dream Hardcover.png",
+    purchaseUrl: 'https://astorlibrary.com/go/a-midsummer-nights-dream-hardback',
+    paperbackImage: '4A5A73B5-A856-4507-94DD-FC862EC2F9A7.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/a-midsummer-nights-dream',
+    deck: 'Shakespeare’s most enchanting comedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    editorial: '116 pages · Published 1 December 2026 · ISBN 9798147835586.'
+  },
+  {
+    href: '/books/cricket-on-the-hearth/',
+    slug: 'cricket-on-the-hearth',
+    title: 'The Cricket on the Hearth',
+    author: 'Charles Dickens',
+    collection: 'Victorian',
+    collectionHref: '/victorian/',
+    image: 'The Cricket on the Hearth Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/cricket-on-the-hearth-hardback',
+    paperbackImage: 'Cricket on the Hearth.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/cricket-on-the-hearth',
+    deck: 'First published in 1845, The Cricket on the Hearth: A Fairy Tale of Home is the third of Charles Dickens’s five Christmas Books.',
+    editorial: '147 pages · Published 4 September 2026 · ISBN 9798171880569.'
+  },
+  {
+    href: '/books/hamlet/',
+    slug: 'hamlet',
+    title: 'Hamlet',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Hamlet Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/hamlet-hardback',
+    paperbackImage: 'Hamlet.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/hamlet',
+    deck: 'Shakespeare’s greatest tragedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    editorial: '214 pages · Published 11 November 2026 · ISBN 9798141562211.'
+  },
+  {
+    href: '/books/julius-caesar/',
+    slug: 'julius-caesar',
+    title: 'Julius Caesar',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Julius Caesar Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/julius-caesar-hardback',
+    paperbackImage: 'Julius Caesar Main Cover.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/julius-caesar',
+    deck: 'First printed in the 1623 First Folio, Julius Caesar is one of Shakespeare’s most famous Roman tragedies.',
+    editorial: '153 pages · Published 8 December 2026 · ISBN 9798150116610.'
+  },
+  {
+    href: '/books/king-lear/',
+    slug: 'king-lear',
+    title: 'King Lear',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'King Lear Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/king-lear-hardback',
+    paperbackImage: 'King Lear.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/king-lear',
+    deck: 'First printed in quarto in 1608 and then in a substantially different Folio text in 1623, King Lear is one of Shakespeare’s major tragedies.',
+    editorial: '196 pages · Published 1 December 2026 · ISBN 9798147837122.'
+  },
+  {
+    href: '/books/macbeth/',
+    slug: 'macbeth',
+    title: 'Macbeth',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Macbeth Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/macbeth-hardback',
+    paperbackImage: 'FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/macbeth',
+    deck: 'Shakespeare’s darkest tragedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    editorial: '156 pages · Published 11 November 2026 · ISBN 9798141559662.'
+  },
+  {
+    href: '/books/much-ado-about-nothing/',
+    slug: 'much-ado-about-nothing',
+    title: 'Much Ado About Nothing',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Much Ado About Nothing Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/much-ado-about-nothing-hardback',
+    paperbackImage: 'Much Ado About Nothing.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/much-ado-about-nothing',
+    deck: 'First printed in quarto in 1600, Much Ado About Nothing is one of Shakespeare’s most popular comedies.',
+    editorial: '134 pages · Published 17 December 2026 · ISBN 9798153644974.'
+  },
+  {
+    href: '/books/othello/',
+    slug: 'othello',
+    title: 'Othello',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Othello Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/othello-hardback',
+    paperbackImage: 'Othello.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/othello',
+    deck: 'Othello, first recorded in performance at Whitehall in 1604, is Shakespeare’s tragedy of a Venetian general whose marriage is destroyed by deception.',
+    editorial: '190 pages · Published 17 November 2026 · ISBN 9798143513051.'
+  },
+  {
+    href: '/books/richard-iii/',
+    slug: 'richard-iii',
+    title: 'Richard III',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Richard III Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/richard-iii-hardback',
+    paperbackImage: 'Richard III.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/richard-iii',
+    deck: 'First printed in quarto in 1597 and later included in the 1623 First Folio, Richard III is one of Shakespeare’s most famous history plays.',
+    editorial: '196 pages · Published 22 December 2026 · ISBN 9798153647944.'
+  },
+  {
+    href: '/books/romeo-and-juliet/',
+    slug: 'romeo-and-juliet',
+    title: 'Romeo and Juliet',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Romeo and Juliet Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/romeo-and-juliet-hardback',
+    paperbackImage: 'Romeo and Juliet.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/romeo-and-juliet',
+    deck: 'First printed in quarto in 1597, Romeo and Juliet is Shakespeare’s most famous tragedy of young love.',
+    editorial: '175 pages · Published 17 November 2026 · ISBN 9798143513808.'
+  },
+  {
+    href: '/books/the-chimes/',
+    slug: 'the-chimes',
+    title: 'The Chimes',
+    author: 'Charles Dickens',
+    collection: 'Victorian',
+    collectionHref: '/victorian/',
+    image: 'The Chimes Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/the-chimes-hardback',
+    paperbackImage: 'The Chimes Main Cover.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-chimes',
+    deck: 'Charles Dickens’s The Chimes is a supernatural Christmas story about poverty, social responsibility and the consequences of teaching people to despise themselves.',
+    editorial: '140 pages · Published 4 September 2026 · ISBN 9798171884864.'
+  },
+  {
+    href: '/books/the-haunted-man-and-the-ghosts-bargain/',
+    slug: 'the-haunted-man-and-the-ghosts-bargain',
+    title: 'The Haunted Man and the Ghost’s Bargain',
+    author: 'Charles Dickens',
+    collection: 'Victorian',
+    collectionHref: '/victorian/',
+    image: "Haunted Man and the Ghost's Bargain Hardcover.png",
+    purchaseUrl: 'https://astorlibrary.com/go/the-haunted-man-and-the-ghosts-bargain-hardback',
+    paperbackImage: "The Haunted Man and the Ghost's Bargain Main Cover.png",
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-haunted-man-and-the-ghosts-bargain',
+    deck: 'Charles Dickens’s The Haunted Man and the Ghost’s Bargain is a Christmas ghost story about memory, suffering and the consequences of trying to erase the past.',
+    editorial: '145 pages · Published 4 September 2026 · ISBN 9798171877156.'
+  },
+  {
+    href: '/books/the-rape-of-lucrece-and-venus-and-adonis/',
+    slug: 'the-rape-of-lucrece-and-venus-and-adonis',
+    title: 'The Rape of Lucrece and Venus and Adonis',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Venus and Adonis and the Rape of Lucrece Hardcover.png',
+    purchaseUrl: 'https://astorlibrary.com/go/the-rape-of-lucrece-and-venus-and-adonis-hardback',
+    paperbackImage: 'The Rape of Lucrece and Venus and Adonis Main Cover.png',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-rape-of-lucrece-and-venus-and-adonis',
+    deck: 'Before Shakespeare became the defining playwright of English literature, he established his reputation in print through two long narrative poems: Venus and Adonis, published in 1593, and The Rape of Lucrece, published the following year.',
+    editorial: '260 pages · Published 4 September 2026 · ISBN 9798171873639.'
+  },
+  {
+    href: '/books/twelfth-night/',
+    slug: 'twelfth-night',
+    title: 'Twelfth Night',
+    author: 'William Shakespeare',
+    collection: 'Shakespeare',
+    collectionHref: '/shakespeare/',
+    image: 'Twelfth Night Hardcover00.png',
+    purchaseUrl: 'https://astorlibrary.com/go/twelfth-night-hardback',
+    paperbackImage: 'Twelfth Night Main Cover.jpg',
+    paperbackPurchaseUrl: 'https://astorlibrary.com/go/twelfth-night',
+    deck: 'Probably written around 1601, Twelfth Night, or What You Will is Shakespeare’s comedy of shipwreck, disguise, mistaken identity and desires that refuse to follow the expected pattern.',
+    editorial: '131 pages · Published 8 December 2026 · ISBN 9798150202832.'
+  }
+];
 
-module.exports = { books, hardbacks, octoberHardbacks };
+hardbacks.push(...require('./september-catalogue-data.json').filter(book => book.format === 'hardcover'), ...octoberHardbacks, ...decemberHardbacks);
+
+module.exports = { books, hardbacks, octoberHardbacks, decemberHardbacks };
