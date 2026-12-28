@@ -2,11 +2,13 @@
 
 Every picture used in the Seasonal Library, the homepage seasonal supplement and the pages of individual works. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.
 
-The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py), and for the four pictures added in December 2026 in [`artwork/add.py`](artwork/add.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows the pictures of the first redesign at a glance.
+The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py), and for the four pictures added in December 2026 in [`artwork/add.py`](artwork/add.py), and for the homepage's occasions in [`artwork/add_occasions.py`](artwork/add_occasions.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows the pictures of the first redesign at a glance.
 
 ## How rights were checked
 
 - **The Metropolitan Museum of Art (Open Access).** Each object record was read through the Met's collection API and used only where `isPublicDomain` is true. The Met releases these images under CC0, so they may be used commercially without permission or fee.
+- **The Cleveland Museum of Art (Open Access).** Each record was read through the museum's Open Access API and used only where its share licence is CC0, which permits commercial use without permission or fee.
+- **New York Public Library, via the Internet Archive.** The 1894 *Pride and Prejudice* is recorded by the Archive as `NOT_IN_COPYRIGHT`. Hugh Thomson died in 1920.
 - **Wellcome Collection.** Each image's licence was read from the Wellcome catalogue API. All of them carry the Public Domain Mark, which means no known copyright restrictions and permits commercial use.
 - **Smithsonian (National Portrait Gallery and Smithsonian American Art Museum).** Each record was read through the Smithsonian Open Access API and used only where the record and its image are both marked CC0, which permits commercial use without permission or fee.
 - **British Library.** The scans on Wikimedia Commons are the Library's own releases, of 1843 plates. *Mr Fezziwig's Ball* is marked CC0. *Marley's Ghost* is marked public domain.
@@ -44,7 +46,7 @@ Held by: Wellcome Collection, London, 21811i. [Record](https://wellcomecollectio
 Licence: Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Commercial use: Yes. Wellcome Collection marks this work as free of known copyright restrictions (Public Domain Mark): free for any use, including commercial.  
 Attribution basis: As catalogued by the holding institution.  
 Credit line: George Cruikshank, Doctor Dee resuscitating Guy Fawkes, 1841. Wellcome Collection, London (21811i).  
-Note: Catalogued by Wellcome as ‘John Dee and Edward Kelley attend to the wounded Guy Fawkes’. Etched lettering: ‘Doctor Dee resuscitating Guy Fawkes’.  
+Note: Catalogued by Wellcome as ‘John Dee and Edward Kelley attend to the wounded Guy Fawkes’. Etched lettering: ‘Doctor Dee recuscitating Guy Fawkes’, so spelt on the plate.  
 Files: `/assets/art/bonfire-night/cruikshank-dee-guy-fawkes-1841-800.jpg` (262 KB), `/assets/art/bonfire-night/cruikshank-dee-guy-fawkes-1841-1600.jpg` (1600×2179, 918 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
 
 **The execution of the eight surviving conspirators of the Gunpowder Plot**  
@@ -53,7 +55,7 @@ Held by: Wellcome Collection, London, 43489i. [Record](https://wellcomecollectio
 Licence: Public Domain Mark 1.0 (https://creativecommons.org/publicdomain/mark/1.0/). Commercial use: Yes. Wellcome Collection marks this work as free of known copyright restrictions (Public Domain Mark): free for any use, including commercial.  
 Attribution basis: As catalogued by the holding institution.  
 Credit line: Claes Jansz. Visscher, The execution of the eight surviving conspirators of the Gunpowder Plot, 1606. Wellcome Collection, London (43489i).  
-Note: A Dutch news print made within months of the executions of January 1606.  
+Note: A Dutch news print of the executions of 30 and 31 January 1606. The lettering is in Latin.  
 Files: `/assets/art/bonfire-night/visscher-execution-1606-800.jpg` (156 KB), `/assets/art/bonfire-night/visscher-execution-1606-1600.jpg` (1600×1126, 574 KB). Resized; converted to sRGB. Colour and tone unaltered.
 
 ### Christmas
@@ -170,7 +172,7 @@ Files: `/assets/art/autumn/palmer-rising-moon-800.jpg` (88 KB), `/assets/art/aut
 
 **The Headless Horseman Pursuing Ichabod Crane**  
 John Quidor (1801–1881), 1858. Oil on canvas.  
-Held by: Smithsonian American Art Museum, Washington, DC, 1994.120. [Record](https://americanart.si.edu/collections/search/artwork/?id=34285) · [Source image](https://ids.si.edu/ids/deliveryService?id=SAAM-1994.120_1)  
+Held by: Smithsonian American Art Museum, Washington, DC, 1994.120. [Record](https://americanart.si.edu/artwork/headless-horseman-pursuing-ichabod-crane-34285) · [Source image](https://ids.si.edu/ids/deliveryService?id=SAAM-1994.120_1)  
 Licence: CC0 1.0 (Smithsonian Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Smithsonian releases Open Access images under CC0: free for any use, including commercial, without permission.  
 Attribution basis: As catalogued by the holding institution.  
 Credit line: John Quidor, The Headless Horseman Pursuing Ichabod Crane, 1858. Smithsonian American Art Museum, Washington, DC, Museum purchase made possible in part by the Catherine Walden Myer Endowment, the Julia D. Strong Endowment, and the Director's Discretionary Fund (1994.120).  
@@ -302,6 +304,62 @@ Attribution basis: As catalogued by the holding institution.
 Credit line: E. W. Bouvé Lithography Co., The Fugitive’s Song, sheet-music cover dedicated to Frederick Douglass, 1845. National Portrait Gallery, Smithsonian Institution, Washington, DC (NPG.2014.29.1).  
 Note: Catalogued by the National Portrait Gallery as ‘Frederick Douglass’. Published in Boston in the year of Douglass’s Narrative. Lettered: ‘The Fugitive’s Song, words composed and respectfully dedicated, in token of confident esteem to Frederick Douglass, a Graduate from the “Peculiar Institution”, for his fearless advocacy, signal ability and wonderful success in behalf of his brothers in bonds’.  
 Files: `/assets/art/fourth-of-july/bouve-fugitives-song-1845-800.jpg` (157 KB), `/assets/art/fourth-of-july/bouve-fugitives-song-1845-1600.jpg` (1600×2178, 617 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+### Occasions on the homepage
+
+**Title page to Songs of Innocence**  
+William Blake (1757–1827), 1789, this copy printed about 1825. Relief etching printed in orange-brown ink, coloured by hand in watercolour and shell gold.  
+Held by: The Metropolitan Museum of Art, New York, 17.10.3. [Record](https://www.metmuseum.org/art/collection/search/347889) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP816576.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: William Blake, Title page to Songs of Innocence, 1789, printed about 1825. The Metropolitan Museum of Art, New York, Rogers Fund, 1917 (17.10.3).  
+Note: A woman sits under an apple tree with two children at her knee, reading from a book in her lap.  
+Files: `/assets/art/occasions/blake-innocence-title-1789-800.jpg` (195 KB), `/assets/art/occasions/blake-innocence-title-1789-1600.jpg` (1600×2431, 554 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**Introduction to Songs of Innocence**  
+William Blake (1757–1827), 1789, this copy printed about 1825. Relief etching printed in orange-brown ink, coloured by hand in watercolour and shell gold.  
+Held by: The Metropolitan Museum of Art, New York, 17.10.4. [Record](https://www.metmuseum.org/art/collection/search/347901) · [Source image](https://images.metmuseum.org/CRDImages/dp/original/DP816577.jpg)  
+Licence: CC0 1.0 (Met Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Met releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: William Blake, Introduction to Songs of Innocence, 1789, printed about 1825. The Metropolitan Museum of Art, New York, Rogers Fund, 1917 (17.10.4).  
+Note: The poem beginning ‘Piping down the valleys wild’. Blake wrote, etched, printed and coloured the page himself.  
+Files: `/assets/art/occasions/blake-innocence-introduction-1789-800.jpg` (206 KB), `/assets/art/occasions/blake-innocence-introduction-1789-1600.jpg` (1600×2223, 579 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**Heading to Chapter XXXIV of Pride and Prejudice** (detail)  
+Hugh Thomson (1860–1920), 1894. Pen drawing reproduced by line block, from Jane Austen, Pride and Prejudice (London: George Allen, 1894), page 235.  
+Held by: New York Public Library (scan on the Internet Archive), prideprejudice00aust, leaf n264. [Record](https://archive.org/details/prideprejudice00aust/page/n264/mode/1up) · [Source image](https://archive.org/download/prideprejudice00aust/page/n264_w1800.jpg)  
+Licence: Public domain (Internet Archive: ‘NOT_IN_COPYRIGHT’). Commercial use: Yes. The book was published in 1894 and the artist died in 1920, so copyright has expired; the Internet Archive records the scan as not in copyright, and under UK law (THJ Systems v Sheridan [2023] EWCA Civ 1354) a faithful scan of a two-dimensional public-domain work attracts no new copyright.  
+Attribution basis: Named on the book’s title page as its illustrator.  
+Credit line: Hugh Thomson, Heading to Chapter XXXIV of Pride and Prejudice, 1894. New York Public Library (prideprejudice00aust, leaf n264).  
+Note: Darcy calls on Elizabeth at the Hunsford parsonage, a few moments before his first proposal. Shown here: the drawing, without the opening lines of the chapter printed under it.  
+Files: `/assets/art/occasions/thomson-pride-prejudice-ch34-1894-800.jpg` (93 KB), `/assets/art/occasions/thomson-pride-prejudice-ch34-1894-1600.jpg` (1600×1387, 249 KB). Cropped to the printed area (detail); resized; converted to sRGB. Colour and tone unaltered.
+
+**And Now They Never Meet in Grove or Green**  
+Arthur Rackham (1867–1939), 1908. Pen and ink and watercolour on illustration board.  
+Held by: The Cleveland Museum of Art, 1954.651. [Record](https://clevelandart.org/art/1954.651) · [Source image](https://openaccess-cdn.clevelandart.org/1954.651/1954.651_print.jpg)  
+Licence: CC0 1.0 (Cleveland Museum of Art Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Cleveland Museum of Art releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: Arthur Rackham, And Now They Never Meet in Grove or Green, 1908. The Cleveland Museum of Art, Gift of Mrs Don Hunter (1954.651).  
+Note: A drawing for the edition of A Midsummer Night’s Dream published by William Heinemann in 1908. Puck speaks the line in Act II, Scene i, of the quarrel between Oberon and Titania.  
+Files: `/assets/art/occasions/rackham-grove-or-green-1908-800.jpg` (182 KB), `/assets/art/occasions/rackham-grove-or-green-1908-1600.jpg` (1600×2276, 623 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**Returning to the Trenches**  
+C. R. W. Nevinson (1889–1946), 1916. Drypoint.  
+Held by: The Cleveland Museum of Art, 1991.63. [Record](https://clevelandart.org/art/1991.63) · [Source image](https://openaccess-cdn.clevelandart.org/1991.63/1991.63_print.jpg)  
+Licence: CC0 1.0 (Cleveland Museum of Art Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Cleveland Museum of Art releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: C. R. W. Nevinson, Returning to the Trenches, 1916. The Cleveland Museum of Art, Edwin R. and Harriet Pelton Perkins Memorial Fund (1991.63).  
+Note: Soldiers on the march to the front. Nevinson was turned down by the army on grounds of health and served from the autumn of 1914 with an ambulance unit in northern France and Belgium.  
+Files: `/assets/art/occasions/nevinson-returning-to-the-trenches-1916-800.jpg` (84 KB), `/assets/art/occasions/nevinson-returning-to-the-trenches-1916-1600.jpg` (1600×1055, 266 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
+
+**Thanksgiving Day: The Dinner**  
+Winslow Homer (1836–1910), 27 November 1858. Wood engraving, from Harper’s Weekly.  
+Held by: The Cleveland Museum of Art, 1942.1215.a. [Record](https://clevelandart.org/art/1942.1215.a) · [Source image](https://openaccess-cdn.clevelandart.org/1942.1215.a/1942.1215.a_print.jpg)  
+Licence: CC0 1.0 (Cleveland Museum of Art Open Access) (https://creativecommons.org/publicdomain/zero/1.0/). Commercial use: Yes. The Cleveland Museum of Art releases Open Access images under CC0: free for any use, including commercial, without permission.  
+Attribution basis: As catalogued by the holding institution.  
+Credit line: Winslow Homer, Thanksgiving Day: The Dinner, 27 November 1858. The Cleveland Museum of Art, Purchase from the J. H. Wade Fund (1942.1215.a).  
+Note: Printed five years before Lincoln’s proclamation, when the date of Thanksgiving was still set by each state.  
+Files: `/assets/art/occasions/homer-thanksgiving-dinner-1858-800.jpg` (138 KB), `/assets/art/occasions/homer-thanksgiving-dinner-1858-1600.jpg` (1600×1167, 552 KB). Cropped to the printed area; resized; converted to sRGB. Colour and tone unaltered.
 
 ### Individual works: Macbeth
 

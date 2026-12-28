@@ -141,7 +141,9 @@ function useHubDesign(html, href, discovery) {
   let number = '';
   if (kind === 'collection') {
     const books = (main.match(/<article class="[^"]*\bcollection-entry\b/g) || []).length;
-    if (books) number = count(books, 'book', 'books');
+    // The Shakespeare page lists the standard editions; the scholarly editions
+    // and the Apocrypha, counted with them in the catalogue, have their own.
+    if (books) number = href === '/shakespeare/' ? count(books, 'standard edition', 'standard editions') : count(books, 'book', 'books');
   } else if (kind === 'hardbacks' || kind === 'author') {
     number = count((main.match(/<article class="hub-book\b/g) || []).length, 'book', 'books');
   } else if (kind === 'study') {

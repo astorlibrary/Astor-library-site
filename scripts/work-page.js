@@ -129,7 +129,8 @@ function workPage(parts) {
 
   // The editions that exist, one after another: at the left the edition's
   // name and what it contains, at the right its formats, each with its details
-  // and the link to buy it, with the edition's description under them. A work
+  // and the link to buy it, with the edition's description under them, folded until
+  // it is asked for: the page has already introduced the work. A work
   // with one edition needs no name for it.
   if (editions.length) {
     const several = editions.length > 1;
@@ -142,7 +143,7 @@ function workPage(parts) {
         (edition.about ? '<div class="al-work-edition-note">' + edition.about + '</div>' : '') +
         (edition.page ? '<p class="al-edition-page"><a class="book-format-more" href="' + esc(edition.page) + '">' + esc(edition.pageName) + '</a></p>' : '') + '</div>' +
         (edition.rows ? '<ul class="al-work-formats astor-buy-list">' + edition.rows + '</ul>' : '') +
-        (edition.description ? '<div class="al-work-description">' + edition.description + '</div>' : '') + '</div>').join('') +
+        (edition.description ? '<details class="al-work-about"><summary>Publisher’s description</summary><div class="al-work-description">' + edition.description + '</div></details>' : '') + '</div>').join('') +
       (proNote || '') + '</div></section>');
   }
 
