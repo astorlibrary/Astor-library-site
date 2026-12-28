@@ -101,9 +101,9 @@ node scripts/pro/correct-note.mjs ~/path/to/astor-pro macbeth-revised act-1-scen
 
 Many corrections can go in one file; see the top of `scripts/pro/correct-note.mjs`. Then publish as above. Readers have the new wording the next time they open the book, within an hour.
 
-**References.** Publishing tidies the references under the notes, so that a reader sees “Astor Library edition, Chapter IX” and not which PDF page was open when the note was written. The patterns are at the top of `scripts/pro/library.mjs`. The notes themselves are never altered by it.
+**References.** Publishing tidies the references under the notes, so that a reader sees “Astor Library edition, Chapter IX” and not which PDF page was open when the note was written. The patterns are at the top of `scripts/pro/library.mjs`. It also turns straight quotation marks in the notes into curly ones. No word of a note is altered by either.
 
-**Copyright.** A book goes in only if its text, and its translation if it has one, may be sold in every country membership is sold in. In the UK that means the author *and* the translator died more than seventy years before the first of January just gone. Books that are free here and not elsewhere are listed in `NOT_AVAILABLE_IN` in `worker/pro/plans.mjs`; they are closed to readers in those countries and have no public sample. A few open-licence translations carry conditions of their own.
+**Copyright.** A book goes in only if its text, and its translation if it has one, may be sold in every country membership is sold in. The *edition* counts as well as the author: a play three hundred years out of copyright can still have been copied from a modern editor’s text whose terms do not allow it to be sold. Keep a note of where each text came from. In the UK that means the author *and* the translator died more than seventy years before the first of January just gone. Books that are free here and not elsewhere are listed in `NOT_AVAILABLE_IN` in `worker/pro/plans.mjs`; they are closed to readers in those countries and have no public sample. A few open-licence translations carry conditions of their own.
 
 **Kindle.** A book enrolled in KDP Select may not be sold or given away in digital form anywhere else while it is enrolled. That includes membership here and, beyond a tenth of the text, a sample. Check that box for each title before adding it.
 

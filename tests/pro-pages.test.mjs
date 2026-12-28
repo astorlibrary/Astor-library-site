@@ -5,7 +5,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
-import { privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
+import { curlQuotes, privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
 import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
@@ -83,7 +83,17 @@ test('the reading page opens dark for a reader who has the site dark', async () 
   } finally { Object.assign(globalThis, saved); }
 });
 
-test('publishing holds a book back when told to, and tidies references without touching notes', () => {
+test('publishing sets curly quotation marks in the notes', () => {
+  const set = (straight, curly) => { assert.equal(curlQuotes(straight), curly); assert.equal(curlQuotes(straight).length, straight.length); };
+  set("'Sirrah' is the Duke's word ('boy').", '‘Sirrah’ is the Duke’s word (‘boy’).');
+  set("the mockers' joke: ''Tis new to thee'", 'the mockers’ joke: ‘’Tis new to thee’');
+  set("'bear up and board 'em' means drink up; 'em' is short for them", '‘bear up and board ’em’ means drink up; ‘em’ is short for them');
+  set("speak to th' mariners. Fall to 't", 'speak to th’ mariners. Fall to ’t');
+  set('sworn "With this hand."', 'sworn “With this hand.”');
+  set('‘Already curly’, and it’s left alone', '‘Already curly’, and it’s left alone');
+});
+
+test('publishing holds a book back when told to, and tidies references without changing a word of the notes', () => {
   assert.equal(tidyReference('Emma, supplied Astor edition · Chapter X · physical PDF page(s) 149, 150'), 'Emma, Astor Library edition · Chapter X');
   assert.equal(tidyReference('Webster’s Unabridged Dictionary, entry ‘fugitive’ (historical senses checked against the sentence).'), 'Webster’s Unabridged Dictionary, entry ‘fugitive’');
   assert.equal(tidyReference('Plutarch, Life of Antony, ch. 33'), 'Plutarch, Life of Antony, ch. 33');
@@ -102,6 +112,6 @@ test('publishing holds a book back when told to, and tidies references without t
     assert.deepEqual([...library.editions.keys()], ['open-book']);
     assert.ok(![...privateFiles(folder, library).keys()].some(name => name.includes('held-book')));
     const bodies = value => value.sections.flatMap(section => section.notes.map(note => note.body));
-    assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample));
+    assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample).map(curlQuotes));
   } finally { fs.rmSync(folder, { recursive: true }); }
 });

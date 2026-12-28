@@ -55,6 +55,35 @@ export function tidyReferences(edition) {
   return edition;
 }
 
+// Words that begin with an apostrophe, where a quotation is not being opened.
+const ELISION = /^(?:t(?:is|was|were|will|would|wixt|ween|isn|wasn)?|em|th|gainst|scapes?|gan|d|ll|s|ve|ld|re|sblood|pothecar(?:y|ies))(?!\p{L})('?)/iu;
+
+/** Straight quotation marks made curly. The length never changes, so italics marked by position stay put. */
+export function curlQuotes(text) {
+  let out = '', quoting = false;
+  for (let index = 0; index < text.length; index += 1) {
+    const mark = text[index], rest = text.slice(index + 1);
+    if (mark !== "'" && mark !== '"') { out += mark; if (mark === '‘') quoting = true; continue; }
+    const opens = (!out || /[\s([—–‘“/]$/.test(out)) && /^[^\s,.;:!?)\]—–]/.test(rest);
+    if (mark === '"') { out += opens ? '“' : '”'; continue; }
+    // 'em' on its own is a word being quoted. Inside a quotation it is an elision.
+    const elided = rest.match(ELISION);
+    if (opens && !(elided && (quoting || !elided[1]))) { out += '‘'; quoting = true; continue; }
+    out += '’';
+    if (!elided && !/^\p{L}/u.test(rest)) quoting = false;
+  }
+  return out;
+}
+
+/** The same edition with curly quotation marks in its notes, summaries and scene settings. */
+export function tidyQuotes(edition) {
+  for (const section of edition.sections) {
+    for (const field of ['summary', 'location']) if (typeof section[field] === 'string') section[field] = curlQuotes(section[field]);
+    for (const note of section.notes) note.body = curlQuotes(note.body);
+  }
+  return edition;
+}
+
 /** Reads and checks a source folder: platform/catalogue.json, content/, assets/. */
 export function readLibrary(folder) {
   const catalogue = JSON.parse(fs.readFileSync(path.join(folder, 'platform', 'catalogue.json'), 'utf8'));
@@ -74,7 +103,7 @@ export function readLibrary(folder) {
     if (!fs.existsSync(file)) { say('the edition is missing from content/'); continue; }
     try {
       const raw = fs.readFileSync(file, 'utf8');
-      const edition = tidyReferences(validateEdition(JSON.parse(raw)));
+      const edition = tidyQuotes(tidyReferences(validateEdition(JSON.parse(raw))));
       if (edition.id !== book.id) say(`the edition calls itself ${edition.id}, the catalogue ${book.id}`);
       if (edition.title !== book.title) say(`the edition is titled “${edition.title}”, the catalogue “${book.title}”`);
       for (const source of illustrations(edition)) if (!fs.existsSync(path.join(folder, source))) say(`the picture ${source} is missing`);
