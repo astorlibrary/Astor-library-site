@@ -3857,17 +3857,17 @@ Status: reviewed and corrected.
 
 Status: reviewed, minor or no change.
 
-**What was done:** Long file names no longer run past the edge of a phone screen
+**What was done:**
+
+- Long file names no longer run past the edge of a phone screen
+- All 128 pictures now kept on the site were looked at beside their captions, and one caption was corrected
 
 **Found:**
 
 - The note on Cruikshank’s plate quoted its lettering as ‘resuscitating’; the plate reads ‘recuscitating’. The note on Visscher’s print said that it was made within months of the executions, which the Wellcome’s record does not say.
+- A picture of p. 340 of Holinshed’s Chronicles (1587) on the Richard II page was called a title page. It is a page of text on the removal of Edward II in 1327.
 
 **Checked against:** The records of the Metropolitan Museum of Art (19 pictures) and the Wellcome Collection (4)
-
-**Still uncertain:**
-
-- About eighty of the pictures from Wikimedia Commons were checked by their records only, and were not looked at beside their captions.
 
 ### Across the site: pictures from other sites
 
