@@ -17,10 +17,53 @@ const SAMPLE_LONGEST = 2600;
 export const hashOf = value => createHash('sha256').update(value).digest('hex').slice(0, 20);
 const countWords = value => (String(value).match(/[\p{L}\p{N}]+/gu) || []).length;
 
+// The references under a note were written while the editions were being made,
+// and some still speak of that: which scan was "supplied", which page of a PDF
+// was open, how a word was checked. A reader needs the book and the place.
+const REFERENCE_TIDY = [
+  [/\s*\((?:historical senses? checked against the sentence|passage interpretation)\)/gi, ''],
+  [/[;,·]?\s*Astor Pro addition(?:, \d{1,2} \w+ \d{4})?/g, ''],
+  [/[:.;]\s*(?:Editorial )?close reading of the marked (?:passage|words?)\.?/gi, ''],
+  [/\.\s*Vocabulary explained in its local context\.?/gi, ''],
+  [/;\s*close reading and language explanation by Astor Pro/gi, ''],
+  [/\.\s*Passage interpretation by Astor Pro/gi, ''],
+  [/^Supplied (?=[A-Z])/, ''],
+  [/\.\s*Place identification; historical framing by Astor Pro\.?/gi, ''],
+  [/\bsupplied Astor (?:Library |Annotated )?(?:Edition|proof)\b/gi, 'Astor Library edition'],
+  [/\bAstor Library Edition\b/g, 'Astor Library edition'],
+  [/\bsupplied Astor (?=[A-Z])/gi, 'Astor Library edition of '],
+  [/[,·]?\s*(?:physical )?PDF (?:page\(s\)|pages?|pp?\.)\s*[\divxlc]+(?:\s*[–,-]\s*[\divxlc]+)*\b/gi, ''],
+  [/\bprinted (?=pages?\b|pp?\.)/g, ''],
+  [/\bpp\. (?=\d+\b(?!\s*[–,-]\s*\d))/g, 'p. '],
+  [/\(Project Gutenberg \d+\)/g, '(Project Gutenberg)'],
+  [/\(\s*\)/g, ''], [/\s+([,.;)])/g, '$1'], [/\s{2,}/g, ' ']
+];
+
+export function tidyReference(title) {
+  const tidied = REFERENCE_TIDY.reduce((text, [pattern, replacement]) => text.replace(pattern, replacement), title).trim();
+  return tidied.replace(/[.,;:·\s]+$/, '').replace(/^astor/, 'Astor') || title;
+}
+
+/** The same edition with its references tidied. No word of a note is changed. */
+export function tidyReferences(edition) {
+  for (const section of edition.sections) for (const note of section.notes) {
+    if (!note.sources) continue;
+    const seen = new Set();
+    note.sources = note.sources.map(source => ({ ...source, title: tidyReference(source.title) }))
+      .filter(source => { const key = source.title + (source.url || ''); return !seen.has(key) && seen.add(key); });
+  }
+  return edition;
+}
+
 /** Reads and checks a source folder: platform/catalogue.json, content/, assets/. */
 export function readLibrary(folder) {
   const catalogue = JSON.parse(fs.readFileSync(path.join(folder, 'platform', 'catalogue.json'), 'utf8'));
   const problems = [], editions = new Map(), keys = new Set(), ids = new Set();
+  const listed = new Set(catalogue.editions.map(book => `${book.key}.json`));
+  // A book marked "held": true stays in the folder and is not published at all:
+  // no reader, no search, no sample, no mention of it.
+  const held = catalogue.editions.filter(book => book.held).map(book => book.key);
+  catalogue.editions = catalogue.editions.filter(book => !book.held);
   for (const book of catalogue.editions) {
     const say = message => problems.push(`${book.key}: ${message}`);
     if (!/^[a-z][a-z0-9-]*$/.test(book.key) || keys.has(book.key)) { say('the key is missing, repeated or not in lower case'); continue; }
@@ -31,7 +74,7 @@ export function readLibrary(folder) {
     if (!fs.existsSync(file)) { say('the edition is missing from content/'); continue; }
     try {
       const raw = fs.readFileSync(file, 'utf8');
-      const edition = validateEdition(JSON.parse(raw));
+      const edition = tidyReferences(validateEdition(JSON.parse(raw)));
       if (edition.id !== book.id) say(`the edition calls itself ${edition.id}, the catalogue ${book.id}`);
       if (edition.title !== book.title) say(`the edition is titled “${edition.title}”, the catalogue “${book.title}”`);
       for (const source of illustrations(edition)) if (!fs.existsSync(path.join(folder, source))) say(`the picture ${source} is missing`);
@@ -39,9 +82,8 @@ export function readLibrary(folder) {
     } catch (error) { say(error.message); }
     if (book.cover && !fs.existsSync(path.join(folder, book.cover))) say(`the cover ${book.cover} is missing`);
   }
-  const listed = new Set(catalogue.editions.map(book => `${book.key}.json`));
   for (const name of fs.readdirSync(path.join(folder, 'content'))) if (name.endsWith('.json') && !listed.has(name)) problems.push(`${name}: in content/ but not in the catalogue`);
-  return { catalogue, editions, problems };
+  return { catalogue, editions, problems, held };
 }
 
 export function illustrations(edition) {

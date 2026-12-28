@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
+import { privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
 import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
@@ -79,4 +81,27 @@ test('the reading page opens dark for a reader who has the site dark', async () 
     globalThis.localStorage = { getItem: () => 'light' };
     assert.equal(normaliseReadingAppearance({}).theme, 'paper');
   } finally { Object.assign(globalThis, saved); }
+});
+
+test('publishing holds a book back when told to, and tidies references without touching notes', () => {
+  assert.equal(tidyReference('Emma, supplied Astor edition · Chapter X · physical PDF page(s) 149, 150'), 'Emma, Astor Library edition · Chapter X');
+  assert.equal(tidyReference('Webster’s Unabridged Dictionary, entry ‘fugitive’ (historical senses checked against the sentence).'), 'Webster’s Unabridged Dictionary, entry ‘fugitive’');
+  assert.equal(tidyReference('Plutarch, Life of Antony, ch. 33'), 'Plutarch, Life of Antony, ch. 33');
+
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'pro-library-'));
+  try {
+    const sample = JSON.parse(fs.readFileSync(path.join(root, 'pro/samples/macbeth.json'), 'utf8'));
+    for (const name of ['platform', 'content']) fs.mkdirSync(path.join(folder, name));
+    const edition = key => ({ ...sample, id: `${key}-edition`, sections: sample.sections.map(section => ({ ...section, blocks: section.blocks.filter(block => !block.src) })) });
+    for (const key of ['open-book', 'held-book']) fs.writeFileSync(path.join(folder, 'content', `${key}.json`), JSON.stringify(edition(key)));
+    fs.writeFileSync(path.join(folder, 'platform/catalogue.json'), JSON.stringify({ editions: [
+      { key: 'open-book', id: 'open-book-edition', title: sample.title }, { key: 'held-book', id: 'held-book-edition', title: sample.title, held: true }] }));
+    const library = readLibrary(folder);
+    assert.deepEqual(library.problems, []);
+    assert.deepEqual(library.held, ['held-book']);
+    assert.deepEqual([...library.editions.keys()], ['open-book']);
+    assert.ok(![...privateFiles(folder, library).keys()].some(name => name.includes('held-book')));
+    const bodies = value => value.sections.flatMap(section => section.notes.map(note => note.body));
+    assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample));
+  } finally { fs.rmSync(folder, { recursive: true }); }
 });

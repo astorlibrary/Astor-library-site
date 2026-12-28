@@ -32,6 +32,7 @@ console.log(`Reading ${source}`);
 const library = readLibrary(source);
 if (library.problems.length) stop(`\n${library.problems.length} to put right before publishing:\n  ${library.problems.join('\n  ')}`);
 console.log(`${library.editions.size} editions, all in order.`);
+if (library.held.length) console.log(`Held back, and not published: ${library.held.join(', ')}`);
 
 // ---- The public files ---------------------------------------------------------
 

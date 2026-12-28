@@ -159,6 +159,8 @@ function passageHub(html) {
       (head, name, id) => '<div class="passage-room-head"><h2 id="' + id + '">' + name + '</h2></div>');
     body = body.replace(/<i class="passage-card-form">[\s\S]*?<\/i>|<span class="passage-card-number">[\s\S]*?<\/span>|<b>Read with the notes <span aria-hidden="true">&rarr;<\/span><\/b>/g, '');
     body = stripHeadingStops(stripLabels(body));
+    // "Scene 1" stays on one line on a narrow card.
+    body = body.replace(/>[^<]+</g, text => text.replace(/\b(Act|Scene|Chapter|Stave|Book|Part|Canto) (?=(?:\d+|[IVXLC]+)\b)/g, '$1&nbsp;'));
     return open + body + close;
   });
 }

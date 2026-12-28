@@ -90,7 +90,7 @@ It checks every edition before doing anything: that each note is attached to wor
 
 **To add a book:** put its file in `content/`, its pictures in `assets/` and its entry in `platform/catalogue.json`; add its page on this site to `pro/links.json`; run `--write` and `--upload`; commit what changed here.
 
-**To take a book out:** remove it from the catalogue and from `content/`, and run both again.
+**To hold a book back,** while its rights are being cleared for example, add `"held": true` to its entry in `platform/catalogue.json` and run both again. It stays in the folder, and nothing of it is published: no text, no sample, no search results. **To take it out for good,** remove it from the catalogue and from `content/`.
 
 **To correct a note:**
 
@@ -100,6 +100,8 @@ node scripts/pro/correct-note.mjs ~/path/to/astor-pro macbeth-revised act-1-scen
 ```
 
 Many corrections can go in one file; see the top of `scripts/pro/correct-note.mjs`. Then publish as above. Readers have the new wording the next time they open the book, within an hour.
+
+**References.** Publishing tidies the references under the notes, so that a reader sees “Astor Library edition, Chapter IX” and not which PDF page was open when the note was written. The patterns are at the top of `scripts/pro/library.mjs`. The notes themselves are never altered by it.
 
 **Copyright.** A book goes in only if its text, and its translation if it has one, may be sold in every country membership is sold in. In the UK that means the author *and* the translator died more than seventy years before the first of January just gone. Books that are free here and not elsewhere are listed in `NOT_AVAILABLE_IN` in `worker/pro/plans.mjs`; they are closed to readers in those countries and have no public sample. A few open-licence translations carry conditions of their own.
 
