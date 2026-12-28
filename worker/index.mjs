@@ -1,6 +1,8 @@
 import { handleBookRedirect, handleStoreCountry } from './book-redirects.mjs';
 import { createServerClient } from '@supabase/ssr';
 import { parseCookie, stringifySetCookie } from 'cookie';
+import { createProHandler } from './pro/handler.mjs';
+import { PASS_COOKIE } from './pro/pass.mjs';
 import { retiredGuides } from './retired-guides.mjs';
 import {
   createRecoveryCapability,
@@ -296,6 +298,7 @@ async function handleAuth(request, env, action) {
   if (action === 'config') {
     const turnstileRequired = !isLocalOrigin(request, env) || Boolean(env.TURNSTILE_SITE_KEY || env.TURNSTILE_SECRET_KEY);
     return json({
+      configured: configured(env),
       turnstileRequired,
       turnstileSiteKey: turnstileRequired ? String(env.TURNSTILE_SITE_KEY || '') : ''
     });
@@ -353,7 +356,7 @@ async function handleAuth(request, env, action) {
   if (action === 'sign-out') {
     await supabase.auth.signOut({ scope: 'local' });
     if (client.recoveryCapability()) client.clearRecoveryCapability();
-    return apply(json({ ok: true, authenticated: false }));
+    return apply(json({ ok: true, authenticated: false }, 200, { 'Set-Cookie': `${PASS_COOKIE}=; Path=/api/pro; Max-Age=0; HttpOnly; SameSite=Lax` }));
   }
 
   if (action === 'recover') {
@@ -499,6 +502,7 @@ async function handleAccountDelete(request, env) {
     throw new PublicError('Sign in again before deleting your account.', 403);
   }
 
+  await pro.endBeforeDeletion(env, supabase);
   const { error } = await supabase.rpc('delete_my_account');
   if (error) {
     const message = String(error.message || '').toLocaleLowerCase();
@@ -608,7 +612,13 @@ async function handleRetiredGuides(request, env, url, pathname) {
   return new Response(request.method === 'HEAD' ? null : html, { status: 410, headers: goneHeaders('text/html; charset=utf-8') });
 }
 
+const pro = createProHandler({ json, PublicError, assertSameOrigin, createRequestClient, configured, publicOrigin });
+
 export default {
+  async scheduled(event, env, context) {
+    context.waitUntil(pro.nightly(env, new Date(event.scheduledTime)).then(report => console.log('Astor Pro nightly', JSON.stringify(report))));
+  },
+
   async fetch(request, env) {
     const bookRedirect = handleBookRedirect(request) || handleStoreCountry(request);
     if (bookRedirect) return bookRedirect;
@@ -625,6 +635,7 @@ export default {
         const action = pathname.slice('/api/auth/'.length).replace(/\/+$/, '');
         return await handleAuth(request, env, action);
       }
+      if (pathname.startsWith('/api/pro/')) return await pro.handle(request, env, pathname);
       return env.ASSETS.fetch(request);
     } catch (error) {
       const apply = requestResponseAppliers.get(request);

@@ -1,0 +1,164 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { createProWorld } from './helpers/pro-world.mjs';
+import { GRACE_DAYS, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
+
+const BOOK = '{"id":"macbeth","sections":[]}';
+const EMAIL = 'reader@example.test';
+
+async function world(t, overrides) {
+  const w = await createProWorld(overrides);
+  t.after(() => w.close());
+  await w.addReader(EMAIL);
+  w.putFile('editions/macbeth.json', BOOK, { gzip: true, hash: 'abc123' });
+  const reader = w.browser();
+  await reader.signIn(EMAIL);
+  return Object.assign(w, { reader });
+}
+const open = async reader => (await reader.call('/api/pro/editions/macbeth')).status;
+async function join(w, plan, reader = w.reader) {
+  const checkout = await reader.post('/api/pro/checkout', { plan });
+  assert.equal(checkout.status, 200, JSON.stringify(checkout.body));
+  const id = [...w.stripe.sessions.keys()].at(-1);
+  w.pay(id);
+  return id;
+}
+const onlySub = w => [...w.stripe.subscriptions.values()][0];
+
+test('a monthly membership: bought, opened, renewed, cancelled and run out', async t => {
+  const w = await world(t);
+  assert.equal(await open(w.reader), 402);
+  await join(w, 'month');
+  assert.equal(await open(w.reader), 402, 'nothing opens until Stripe has reported the payment');
+  for (const result of await w.deliverAll()) assert.equal(result.status, 200, JSON.stringify(result));
+  assert.equal(await open(w.reader), 200);
+  assert.equal(w.mail.length, 1);
+  assert.match(w.mail[0].text, /£2\.99 a month/);
+  assert.match(w.mail[0].text, /cancel at any time on your account page/);
+
+  await w.passDays(31);
+  w.rollPeriod(onlySub(w).id); await w.deliverAll();
+  assert.equal(await open(w.reader), 200, 'the renewal carries access on');
+  assert.equal(w.mail.length, 1, 'an ordinary renewal does not write to the reader');
+
+  const cancelled = await w.reader.post('/api/pro/cancel');
+  assert.equal(cancelled.body.active, true);
+  assert.equal(cancelled.body.membership.renews, false);
+  await w.deliverAll();
+  assert.match(w.mail.at(-1).subject, /cancelled/);
+  assert.match(w.mail.at(-1).text, /You can go on reading until/);
+  assert.equal(await open(w.reader), 200, 'the month paid for is still theirs');
+
+  await w.passDays(32);
+  assert.equal(await open(w.reader), 402, 'access stops on the date, before any message arrives');
+  w.rollPeriod(onlySub(w).id); await w.deliverAll();
+  const session = await w.reader.call('/api/pro/session');
+  assert.equal(session.body.entitlement.active, false);
+  assert.equal(session.body.entitlement.membership.status, 'ended');
+  assert.equal(w.mail.length, 2, 'the end already announced is not announced twice');
+});
+
+test('a cancellation can be undone before the month ends', async t => {
+  const w = await world(t);
+  await join(w, 'month'); await w.deliverAll();
+  await w.reader.post('/api/pro/cancel');
+  const resumed = await w.reader.post('/api/pro/resume');
+  assert.equal(resumed.body.membership.renews, true);
+  assert.equal(onlySub(w).cancel_at_period_end, false);
+});
+
+test('a year: paid once, does not renew, ends, and can be extended near the end', async t => {
+  const w = await world(t);
+  await join(w, 'year'); await w.deliverAll();
+  const { body } = await w.reader.call('/api/pro/session');
+  assert.equal(body.entitlement.membership.renews, false);
+  const days = (Date.parse(body.entitlement.membership.accessUntil) - Date.now()) / 86_400_000;
+  assert.ok(days > 364 && days < 367, String(days));
+  assert.equal(w.stripe.subscriptions.size, 0, 'nothing exists at Stripe that could charge again');
+  assert.match(w.mail[0].text, /does not renew/);
+
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'year' })).status, 409, 'not twice by accident');
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month' })).status, 409);
+  await w.passDays(300);
+  await join(w, 'year'); await w.deliverAll();
+  const extended = (await w.reader.call('/api/pro/session')).body.entitlement.membership;
+  const left = (Date.parse(extended.accessUntil) - Date.now()) / 86_400_000;
+  assert.ok(left > 425 && left < 435, `the new year follows the old one: ${left}`);
+  await w.passDays(440);
+  assert.equal(await open(w.reader), 402);
+});
+
+test('a declined card buys nothing', async t => {
+  const w = await world(t);
+  await w.reader.post('/api/pro/checkout', { plan: 'month' });
+  assert.deepEqual(w.pay([...w.stripe.sessions.keys()][0], 'declined'), { declined: true });
+  assert.deepEqual(await w.deliverAll(), []);
+  assert.equal(await open(w.reader), 402);
+});
+
+test('a failed renewal: grace, then the end; or a new card and back to normal', async t => {
+  const w = await world(t);
+  await join(w, 'month'); await w.deliverAll();
+  await w.passDays(31);
+  w.rollPeriod(onlySub(w).id, { paid: false }); await w.deliverAll();
+  let membership = (await w.reader.call('/api/pro/session')).body.entitlement;
+  assert.equal(membership.membership.status, 'past_due');
+  assert.equal(membership.active, true, 'a member is not locked out on the day a card fails');
+  assert.equal((await w.reader.post('/api/pro/card')).body.url, 'https://billing.stripe.test/card');
+
+  onlySub(w).status = 'active';
+  await w.deliver(['invoice.paid', { parent: { subscription_details: { subscription: onlySub(w).id } } }]);
+  membership = (await w.reader.call('/api/pro/session')).body.entitlement;
+  assert.equal(membership.membership.status, 'active');
+
+  await w.passDays(31);
+  w.rollPeriod(onlySub(w).id, { paid: false }); await w.deliverAll();
+  await w.passDays(GRACE_DAYS + 1);
+  assert.equal(await open(w.reader), 402, 'an unpaid month is not a free month');
+  const sub = onlySub(w);
+  sub.status = 'canceled'; sub.canceled_at = sub.ended_at = Math.floor(Date.now() / 1000); sub.cancellation_details = { reason: 'payment_failed' };
+  await w.deliver(['customer.subscription.deleted', structuredClone(sub)]);
+  assert.match(w.mail.at(-1).text, /could not take the last payment/);
+});
+
+test('a refund within the first fortnight, for each kind of membership', async t => {
+  for (const plan of ['month', 'year']) {
+    const w = await world(t);
+    await join(w, plan); await w.deliverAll();
+    await w.passDays(REFUND_DAYS);
+    assert.equal((await w.reader.call('/api/pro/session')).body.entitlement.refundable, true);
+    const refund = await w.reader.post('/api/pro/refund');
+    assert.equal(refund.status, 200, JSON.stringify(refund.body));
+    assert.equal(refund.body.active, false);
+    assert.equal([...w.stripe.charges.values()][0].refunded, true);
+    assert.equal(await open(w.reader), 402);
+    await w.deliverAll();
+    const letters = w.mail.filter(letter => /refund/i.test(letter.subject));
+    assert.equal(letters.length, 1, `${plan}: one letter about the refund`);
+    assert.match(letters[0].text, new RegExp(`refunded ${PLANS[plan].price}`));
+    assert.equal((await w.reader.post('/api/pro/refund')).status, 409);
+    assert.equal([...w.stripe.subscriptions.values()].every(sub => sub.status === 'canceled'), true);
+    await w.close();
+  }
+});
+
+test('no self-service refund after the fortnight', async t => {
+  const w = await world(t);
+  await join(w, 'year'); await w.deliverAll();
+  await w.passDays(REFUND_DAYS + 2);
+  assert.equal((await w.reader.post('/api/pro/refund')).status, 409);
+  assert.equal(await open(w.reader), 200);
+});
+
+test('a refund or dispute made in the Stripe dashboard ends a year', async t => {
+  for (const type of ['charge.refunded', 'charge.dispute.created']) {
+    const w = await world(t);
+    await join(w, 'year'); await w.deliverAll();
+    const [intent, charge] = [...w.stripe.charges][0];
+    await w.deliver(['charge.refunded', { ...charge, refunded: false, amount_refunded: 500 }]);
+    assert.equal(await open(w.reader), 200, 'a part refund changes nothing');
+    await w.deliver([type, { ...charge, refunded: true, payment_intent: intent }]);
+    assert.equal(await open(w.reader), 402);
+    await w.close();
+  }
+});
