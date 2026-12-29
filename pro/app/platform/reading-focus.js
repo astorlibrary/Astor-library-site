@@ -43,14 +43,9 @@ export function initReadingFocus({ reader, layout } = {}) {
     dialog.querySelector('.mobile-note-detail .note-lemma')?.focus({ preventScroll: true });
     return true;
   }
-  function explicitNote() {
-    const noteId = new URL(location.href).searchParams.get('note');
-    if (noteId) showNote(noteId, sourceAnchor(noteId));
-  }
   function enter() {
     if (destroyed || active || modal()) return false;
     layout.preserve(() => setPresentation(true));
-    explicitNote();
     return true;
   }
   function exit() {

@@ -15,32 +15,32 @@ function isWrapped(rects) {
 }
 
 /**
- * In a wide measure the next speaker's words start where the previous part ends.
+ * In a wide measure the next speaker's name and words start where the previous part ends.
  * If that cannot fit, the entire group uses the explicit compact treatment.
- * Never squeeze type, create a new source number, or overlap a speaker label.
+ * Never squeeze type, create a new source number, or push a speaker's name off the page.
  */
 export function layoutSharedLines(root) {
   for (const group of root.querySelectorAll('.shared-verse')) {
     group.classList.remove('shared-compact');
     const rows = [...group.querySelectorAll('.shared-part')];
-    for (const row of rows) row.querySelector('.words').style.removeProperty('margin-inline-start');
+    for (const row of rows) row.style.removeProperty('--shared-start');
     let compact = group.clientWidth < 520;
     for (let index = 1; index < rows.length && !compact; index++) {
       const previous = textRects(rows[index - 1].querySelector('.words'));
-      const line = rows[index].querySelector('.line-text');
       const words = rows[index].querySelector('.words');
-      const speaker = line.querySelector('.speaker');
+      const speaker = rows[index].querySelector('.speaker');
       if (!previous.length || isWrapped(previous)) { compact = true; break; }
-      const offset = previous.at(-1).right - line.getBoundingClientRect().left;
-      if (offset < (speaker?.getBoundingClientRect().width || 0) + 8 || offset > line.clientWidth - 24) {
+      const area = words.getBoundingClientRect(), offset = previous.at(-1).right - area.left;
+      const name = speaker ? textRects(speaker).reduce((width, rect) => width + rect.width, 0) : 0;
+      if (offset < 0 || offset > area.width - Math.max(24, name)) {
         compact = true; break;
       }
-      words.style.marginInlineStart = `${offset}px`;
+      rows[index].style.setProperty('--shared-start', `${offset}px`);
       if (isWrapped(textRects(words))) compact = true;
     }
     if (compact) {
       group.classList.add('shared-compact');
-      for (const row of rows) row.querySelector('.words').style.removeProperty('margin-inline-start');
+      for (const row of rows) row.style.removeProperty('--shared-start');
     }
   }
 }

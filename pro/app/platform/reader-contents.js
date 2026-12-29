@@ -1,8 +1,9 @@
 import { node, button } from './ui.js';
-import { createReaderContentsIndex, queryReaderContents } from './reader-contents-model.js';
+import { createReaderContentsIndex, queryReaderContents, READER_CONTENTS_PAGE_SIZE } from './reader-contents-model.js';
 import { currentReadingAnchor } from './reading-position.js';
 import { subscribe } from './storage.js';
 import { contentsSubtitle, contentsCount } from './edition-contents.js';
+import { contentsLines } from './section-label.js';
 
 /** Enhance the mounted reader's navigation; the original renderer still owns source changes. */
 export function initReaderContents({ edition, reader, layout, editionLabel = edition.title }) {
@@ -13,7 +14,7 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
   const originalTrigger = ['aria-controls', 'aria-expanded', 'aria-keyshortcuts'].map(name => [name, trigger.getAttribute(name)]);
   const originalId = dialog.id;
   const listen = (target, name, handler, options = {}) => target.addEventListener(name, handler, { ...options, signal: lifetime.signal });
-  let state = { query: '', group: 'all', page: Math.floor(reader.sectionIndex / 24) };
+  let state = { query: '', group: 'all', page: Math.floor(reader.sectionIndex / READER_CONTENTS_PAGE_SIZE) };
   let views = [], epoch = 0, destroyed = false, opening = null, lastSection;
   const otherModal = () => [...document.querySelectorAll('dialog:modal')].some(item => item !== dialog);
   const entryForCurrent = () => index.entries.find(entry => entry.section.id === reader.section.id);
@@ -25,35 +26,22 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
     const viewLifetime = new AbortController();
     const version = epoch, wrapper = node('div', `reader-contents-view reader-contents-${kind}`);
     const live = () => !destroyed && epoch === version && wrapper.isConnected;
-    const bibliography = node('header', 'reader-contents-bibliography');
-    bibliography.append(node('h2', 'nav-work-title', edition.title), node('p', 'nav-author', edition.author));
-    const current = node('div', 'reader-contents-current');
-    const currentLabel = node('p');
-    const reveal = button('Show', () => {
+    const reveal = button('', () => {
       if (!live()) return;
       const view = queryReaderContents(index, state, reader.section.id);
       if (!view.resetToCurrent) return;
       state = view.resetToCurrent; draw();
-      const selected = wrapper.querySelector('.section-link[aria-current="page"]');
-      selected?.focus({ preventScroll: true });
-      const scroller = kind === 'dialog' ? dialog : sidebar;
-      if (selected) {
-        const rect = selected.getBoundingClientRect(), area = scroller.getBoundingClientRect();
-        const heading = kind === 'dialog' ? dialog.querySelector(':scope > .dialog-heading')?.getBoundingClientRect() : null;
-        const visibleTop = Math.max(area.top + 16, heading ? heading.bottom + 12 : area.top + 16);
-        if (rect.top < visibleTop) scroller.scrollTop += rect.top - visibleTop;
-        else if (rect.bottom > area.bottom - 16) scroller.scrollTop += rect.bottom - area.bottom + 16;
-      }
-    }, 'reader-contents-reveal'); reveal.setAttribute('aria-label', 'Show current section'); current.append(currentLabel, reveal);
+      wrapper.querySelector('.section-link[aria-current="page"]')?.focus({ preventScroll: true });
+      showCurrent(kind);
+    }, 'reader-contents-reveal');
     const controls = node('div', 'reader-contents-controls');
-    const searchLabel = node('label', 'reader-contents-search', 'Find a section');
-    const search = node('input'); search.type = 'search'; search.maxLength = 200; search.autocomplete = 'off'; search.placeholder = 'Chapter, scene or poem';
-    search.setAttribute('aria-label', 'Find a section'); searchLabel.append(search);
-    const partLabel = node('label', 'reader-contents-part', 'Part');
+    const searchLabel = node('div', 'reader-contents-search');
+    const search = node('input'); search.type = 'search'; search.maxLength = 200; search.autocomplete = 'off'; search.placeholder = 'Find in the contents';
+    search.setAttribute('aria-label', 'Find in the contents'); searchLabel.append(search);
+    const partLabel = node('div', 'reader-contents-part');
     const part = node('select'); part.setAttribute('aria-label', 'Part'); part.append(new Option('All parts', 'all'));
     for (const group of index.groups) {
-      const range = group.start + 1 === group.end ? `${group.end}` : `${group.start + 1}–${group.end}`;
-      part.append(new Option(`${group.part || 'Ungrouped sections'} (${range})`, group.key));
+      part.append(new Option(group.part || index.entries[group.start].label, group.key));
     }
     partLabel.append(part); partLabel.hidden = index.groups.length < 2; controls.append(searchLabel, partLabel);
     const count = node('p', 'reader-contents-count'); count.setAttribute('role', 'status'); count.setAttribute('aria-atomic', 'true');
@@ -62,18 +50,19 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
     const previous = button('Previous sections', () => { if (live() && !previous.disabled) change({ page: state.page - 1 }); }, 'reader-contents-page-button');
     const position = node('span', 'reader-contents-page');
     const next = button('Next sections', () => { if (live() && !next.disabled) change({ page: state.page + 1 }); }, 'reader-contents-page-button');
-    pages.append(previous, position, next); wrapper.append(bibliography, current, controls, count, results, pages);
+    pages.append(previous, position, next); wrapper.append(controls, count, reveal, results, pages);
+    controls.hidden = index.entries.length < 8;
     if (edition.scope) wrapper.append(node('p', 'scope-note', `Reader preview\n${edition.scope} only`));
     search.addEventListener('input', () => { if (live()) change({ query: search.value, page: 0 }); }, { signal: viewLifetime.signal });
     part.addEventListener('change', () => { if (live()) change({ group: part.value, page: 0 }); }, { signal: viewLifetime.signal });
     target.replaceChildren(wrapper);
-    return { cleanup: () => viewLifetime.abort(), kind, wrapper, currentLabel, reveal, search, part, count, results, pages, previous, position, next };
+    return { cleanup: () => viewLifetime.abort(), kind, wrapper, reveal, search, part, count, results, pages, previous, position, next };
   }
   function updateCurrent(view, result) {
+    // The way back to the place being read, when a search or a page has hidden it.
     const entry = entryForCurrent();
-    view.currentLabel.textContent = entry ? `Reading · ${entry.readerLabel}` : 'The current section is unavailable.';
-    view.reveal.disabled = !result.current;
-    view.reveal.setAttribute('aria-describedby', view.currentLabel.id ||= `reader-contents-current-${view.kind}`);
+    view.reveal.hidden = !entry || result.currentVisible;
+    view.reveal.textContent = entry ? `Back to ${entry.readerLabel}` : '';
     for (const control of view.results.querySelectorAll('[data-section]')) {
       if (Number(control.dataset.section) === result.current?.index) control.setAttribute('aria-current', 'page');
       else control.removeAttribute('aria-current');
@@ -87,27 +76,28 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
       const focusedPager = [view.previous, view.next].includes(active) ? active : null;
       if (view.search.value !== state.query) view.search.value = state.query;
       view.part.value = state.group;
-      view.count.textContent = contentsCount(result);
+      view.count.textContent = contentsCount(result); view.count.classList.toggle('sr-only', !state.query && result.pageCount <= 1);
       view.count.setAttribute('aria-live', dialog.open && view.kind === 'sidebar' ? 'off' : 'polite');
       if (results) {
         view.results.replaceChildren();
         for (const group of result.groups) {
           const element = node('div', 'reader-contents-group'); element.dataset.contentsGroup = group.key;
           if (group.part) element.append(node('h3', 'reader-contents-group-title', group.part));
-          for (const entry of group.entries) {
+          const lines = contentsLines(group.entries, group.part);
+          for (const [place, entry] of group.entries.entries()) {
             const control = node('button', 'section-link'); control.type = 'button'; control.dataset.section = entry.index;
             control.setAttribute('aria-label', entry.readerLabel);
-            control.append(node('span', 'section-title', entry.label));
-            const subtitle = contentsSubtitle(entry);
+            control.append(node('span', 'section-title', lines[place].title));
+            const { detail } = lines[place], subtitle = detail ?? contentsSubtitle(entry);
             if (subtitle) control.append(node('span', 'reader-contents-section-title', subtitle));
-            if (entry.section.location) control.append(node('span', 'section-location', entry.section.location));
+            if (entry.section.location && detail === null) control.append(node('span', 'section-location', entry.section.location));
             element.append(control);
           }
           view.results.append(element);
         }
         if (!result.total) {
-          const empty = node('div', 'reader-contents-empty'); empty.append(node('p', '', 'Try another word, or show all sections.'));
-          empty.append(button('Show all sections', () => {
+          const empty = node('div', 'reader-contents-empty'); empty.append(node('p', '', 'Try another word.'));
+          empty.append(button('Show the whole contents', () => {
             if (!view.wrapper.isConnected || destroyed) return;
             change({ query: '', group: 'all', page: 0 }); view.search.focus({ preventScroll: true });
           }, 'reader-contents-reveal')); view.results.append(empty);
@@ -124,6 +114,14 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
       }
     }
   }
+  /** Bring the section being read into view in its own list, and nothing else. */
+  function showCurrent(kind) {
+    const view = views.find(item => item.kind === kind), selected = view?.wrapper.querySelector('.section-link[aria-current="page"]');
+    const scroller = kind === 'dialog' ? dialog : sidebar;
+    if (!selected || !scroller.clientHeight) return;
+    const rect = selected.getBoundingClientRect(), area = scroller.getBoundingClientRect();
+    if (rect.top < area.top + 90 || rect.bottom > area.bottom - 40) scroller.scrollTop += rect.top - area.top - Math.max(90, scroller.clientHeight * .35);
+  }
   function change(patch) { state = { ...state, ...patch }; draw(); }
   function mountViews() { for (const view of views) view.cleanup(); views = [createView(sidebar, 'sidebar'), createView(modalContents, 'dialog')]; draw(); }
   function synchronize() {
@@ -131,14 +129,14 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
     const entry = entryForCurrent();
     if (entry) {
       document.title = `${editionLabel} · ${entry.readerLabel} · Astor Pro`;
-      root.querySelector('.current-section').textContent = `${edition.title} / ${entry.readerLabel}`;
     }
     if (lastSection === reader.section.id) return;
     lastSection = reader.section.id;
     const follow = !dialog.open && !state.query && state.group === 'all' && !views.some(view => view.wrapper.contains(document.activeElement));
-    const page = Math.floor(reader.sectionIndex / 24), changed = follow && state.page !== page;
+    const page = Math.floor(reader.sectionIndex / READER_CONTENTS_PAGE_SIZE), changed = follow && state.page !== page;
     if (changed) state = { ...state, page };
     draw({ results: changed });
+    if (follow) showCurrent('sidebar');
   }
   function returnToReading(session) {
     if (destroyed || session.epoch !== epoch || session.navigating || session.sectionId !== reader.section.id || otherModal()) return;
@@ -171,9 +169,11 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
         if (result.resetToCurrent) state = result.resetToCurrent;
       }
       draw({ results: state.page !== previousPage }); dialog.showModal(); trigger.setAttribute('aria-expanded', 'true');
-      dialog.scrollTop = 0;
+      dialog.scrollTop = 0; showCurrent('dialog');
     }
-    views.find(view => view.kind === 'dialog').search.focus({ preventScroll: true }); return true;
+    const view = views.find(item => item.kind === 'dialog');
+    // A phone's keyboard would cover the list: go to the place being read there.
+    (matchMedia('(pointer: coarse)').matches || !view.search.getClientRects().length ? view.wrapper.querySelector('.section-link[aria-current="page"]') || view.search : view.search).focus({ preventScroll: true }); return true;
   }
   listen(root, 'click', event => {
     const target = event.target.closest?.('button'); if (!target || !root.contains(target)) return;
@@ -211,7 +211,7 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
   const observer = new MutationObserver(synchronize); observer.observe(root.querySelector('#reading-text'), { childList: true });
   const unsubscribe = subscribe((_records, detail) => {
     if (detail.reason !== 'scope') return;
-    ++epoch; close({ boundary: true }); state = { query: '', group: 'all', page: Math.floor(reader.sectionIndex / 24) }; mountViews();
+    ++epoch; close({ boundary: true }); state = { query: '', group: 'all', page: Math.floor(reader.sectionIndex / READER_CONTENTS_PAGE_SIZE) }; mountViews();
   });
   mountViews(); synchronize();
   return {
@@ -221,10 +221,6 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
       if (destroyed) return; close({ boundary: true }); destroyed = true; ++epoch;
       lifetime.abort(); unsubscribe(); observer.disconnect(); for (const view of views) view.cleanup();
       for (const { target, nodes } of original) target.replaceChildren(...nodes);
-      for (const control of root.querySelectorAll('.edition-nav [data-section],.dialog-contents [data-section]')) {
-        if (Number(control.dataset.section) === reader.sectionIndex) control.setAttribute('aria-current', 'page'); else control.removeAttribute('aria-current');
-      }
-      for (const group of root.querySelectorAll('.edition-nav .contents-part,.dialog-contents .contents-part')) group.open = group.dataset.part === reader.section.part;
       for (const [name, value] of originalTrigger) { if (value === null) trigger.removeAttribute(name); else trigger.setAttribute(name, value); }
       dialog.id = originalId;
     },

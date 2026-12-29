@@ -43,9 +43,17 @@ export function prepareReadingTools(root) {
   let tools = root.querySelector('.personal-reading-tools');
   if (!tools) {
     tools = el('div', 'personal-reading-tools'); tools.hidden = true;
-    tools.setAttribute('aria-label', 'Your reading tools');
+    tools.setAttribute('role', 'group'); tools.setAttribute('aria-label', 'Your reading tools');
     tools.append(el('div', 'personal-tools-inner'));
-    root.querySelector('.reader-toolbar').after(tools);
+    // One bar where there is room; on a narrow screen a second row, which
+    // scrolls away with the page.
+    const wide = matchMedia('(min-width: 1101px)');
+    const place = () => {
+      const focused = tools.contains(document.activeElement) ? document.activeElement : null;
+      if (wide.matches) root.querySelector('.toolbar-inner').append(tools); else root.querySelector('.reader-toolbar').after(tools);
+      focused?.focus({ preventScroll: true });
+    };
+    wide.addEventListener('change', place); place();
   }
   return { tools, toolsInner: tools.querySelector('.personal-tools-inner') };
 }
@@ -62,14 +70,14 @@ export function initReadingTools({ edition, reader, navigation: sourceNavigation
   function button(label, action, className = '') {
     const node = el('button', className, label); node.type = 'button'; node.dataset.personalAction = action; return node;
   }
-  const shelfButton = button('Save book', 'save');
+  const shelfButton = button('Save', 'save');
   const bookmarkButton = button('Bookmark', 'bookmark'); bookmarkButton.setAttribute('aria-label', 'Bookmark place');
   const notebookButton = button('Notebook', 'notebook'); notebookButton.setAttribute('aria-haspopup', 'dialog');
   const appearanceButton = button('Settings', 'appearance', 'reader-settings-trigger'); appearanceButton.setAttribute('aria-label', 'Reading settings'); appearanceButton.setAttribute('aria-haspopup', 'dialog');
   toolsInner.prepend(shelfButton, bookmarkButton, notebookButton);
   root.querySelector('.toolbar-inner').append(appearanceButton);
   tools.hidden = false;
-  const live = el('p', 'personal-tools-status'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); tools.append(live); live.hidden = true;
+  const live = el('p', 'personal-tools-status'); live.setAttribute('role', 'status'); live.setAttribute('aria-live', 'polite'); root.append(live); live.hidden = true;
   function announce(message, persistent = false) {
     clearTimeout(statusTimer);
     const show = () => { live.textContent = message; live.hidden = false; };
@@ -95,7 +103,6 @@ export function initReadingTools({ edition, reader, navigation: sourceNavigation
     return node;
   }
   const notebook = dialog('Your notebook', 'notebook-dialog');
-  notebook.append(el('p', 'personal-dialog-intro', 'Your bookmarks, highlights and notes for this book.'));
   const notebookFilters = { query: '', section: 'all', kind: 'all', color: 'all', sort: 'recent', page: 0 };
   const notebookControls = el('div', 'personal-notebook-controls');
   const searchLabel = el('label', 'personal-notebook-search', 'Find in your saved passages');
@@ -119,7 +126,7 @@ export function initReadingTools({ edition, reader, navigation: sourceNavigation
   const notebookPaging = el('div', 'personal-notebook-paging');
   const previousEntries = button('Previous entries', 'previous-entries'), nextEntries = button('Next entries', 'next-entries');
   previousEntries.setAttribute('aria-controls', notebookList.id); nextEntries.setAttribute('aria-controls', notebookList.id); notebookPaging.append(previousEntries, nextEntries);
-  const fullNotebook = el('a', 'personal-full-notebook', 'Open full notebook →'); fullNotebook.href = `/pro/library/?view=notebook&edition=${encodeURIComponent(edition.id)}`;
+  const fullNotebook = el('a', 'personal-full-notebook', 'All your notebooks'); fullNotebook.href = `/pro/library/?view=notebook&edition=${encodeURIComponent(edition.id)}`;
   notebook.append(notebookControls, notebookCount, notebookList, notebookPaging, fullNotebook);
   listen(notebookSearch, 'input', () => { notebookFilters.query = notebookSearch.value; notebookFilters.page = 0; renderNotebook(); });
   let editionMarks = [], notebookDirty = true, marksSignature = '', hasMarkState = false;
@@ -338,7 +345,7 @@ export function initReadingTools({ edition, reader, navigation: sourceNavigation
   }
   function applyState(data = loadLibrary(), reason = '') {
     const saved = data.saved.includes(edition.id);
-    shelfButton.textContent = saved ? 'Saved' : 'Save book'; shelfButton.setAttribute('aria-pressed', String(saved));
+    shelfButton.textContent = saved ? 'Saved' : 'Save'; shelfButton.setAttribute('aria-pressed', String(saved));
     shelfButton.setAttribute('aria-label', saved ? 'Remove book from my books' : 'Save book to my books');
     for (const control of [shelfButton, bookmarkButton, notebookButton, appearanceButton]) control.disabled = !identityReady;
     const nextAppearance = normaliseReadingAppearance(data.settings);

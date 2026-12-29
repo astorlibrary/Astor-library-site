@@ -21,19 +21,19 @@ export function initReaderSearch({edition,reader,navigation}) {
   const trigger=button('Find',()=>open(),'reader-search-trigger');trigger.setAttribute('aria-label','Find in edition');trigger.setAttribute('aria-haspopup','dialog');toolbar.append(trigger);
   const dialog=node('dialog','edition-search-dialog');dialog.setAttribute('aria-labelledby','edition-search-title');
   dialog.id='edition-search';trigger.setAttribute('aria-controls',dialog.id);trigger.setAttribute('aria-expanded','false');
-  const header=node('div','dialog-heading'),title=node('h2','','Find in this edition');title.id='edition-search-title';
+  const header=node('div','dialog-heading'),title=node('h2','','Find in this book');title.id='edition-search-title';
   header.append(title,button('×',()=>closeSearch(),'dialog-close'));header.lastElementChild.setAttribute('aria-label','Close search');
-  const label=node('label','edition-search-label','Words or a passage');label.htmlFor='edition-query';
+  const label=node('label','edition-search-label sr-only','Words or a passage');label.htmlFor='edition-query';
   const input=node('input');input.id='edition-query';input.type='search';input.maxLength=200;input.placeholder=`Search ${edition.title}`;input.autocomplete='off';
   const filters=node('div','edition-search-options');
   function choice(text,name,options) {
     const label=node('label','',text),select=node('select');select.setAttribute('aria-label',name);
     for(const [value,text]of options)select.append(new Option(text,value));label.append(select);filters.append(label);return select;
   }
-  const material=choice('Search','Search material',[['both','Text & edition notes'],['text','Reading text'],['notes','Edition notes']]);
+  const material=choice('Search','Search material',[['both','Text and notes'],['text','Text'],['notes','Notes']]);
   const matching=choice('Match','Search matching',[['phrase','Words in this order'],['all','All these words']]);
-  const section=choice('Within','Search within section',[['','The whole edition'],...edition.sections.map(section=>[section.id,sourceLabel(section.part,section.label)])]);
-  const hint=node('p','small-print','Find whole words. Accents and curly apostrophes need not match exactly; phrases can continue across source lines within a section.');
+  const section=choice('Within','Search within section',[['','The whole book'],...edition.sections.map(section=>[section.id,sourceLabel(section.part,section.label)])]);
+  const hint=node('p','small-print','Whole words only. Accents and apostrophes need not match.');
   const count=node('p','search-count');count.setAttribute('role','status');
   const results=node('div','edition-search-results');results.setAttribute('aria-label','Matching passages');
   const retry=button('Try search again',()=>requestPage(offset),'outline-button');retry.hidden=true;
@@ -45,8 +45,8 @@ export function initReaderSearch({edition,reader,navigation}) {
   const strip=node('section','edition-find-context');strip.hidden=true;strip.setAttribute('aria-label','Find in edition matches');
   const stripStatus=node('p','edition-find-status');stripStatus.setAttribute('role','status');
   const stripControls=node('div','edition-find-controls');
-  const previous=button('← Previous',()=>step(-1));previous.setAttribute('aria-label','Previous match');
-  const next=button('Next →',()=>step(1));next.setAttribute('aria-label','Next match');
+  const previous=button('Previous',()=>step(-1));previous.setAttribute('aria-label','Previous match');
+  const next=button('Next',()=>step(1));next.setAttribute('aria-label','Next match');
   const back=button('Search results',()=>open(undefined,{focusResult:true}));
   const dismiss=button('×',clearActive);dismiss.setAttribute('aria-label','Dismiss search matches');
   stripControls.append(previous,next,back,dismiss);strip.append(stripStatus,stripControls);
@@ -94,7 +94,7 @@ export function initReaderSearch({edition,reader,navigation}) {
     count.textContent=total?`${total.toLocaleString()} ${total===1?'match':'matches'} · ${offset+1}–${offset+page.length} shown`:'No matches. Try fewer words or another section.';
     for(const [index,item]of page.entries()){
       const control=button('',()=>visit(item,offset+index),'edition-search-result');control.dataset.resultId=item.id;
-      control.append(node('small','',[sourceLabel(item.part,item.sectionLabel),item.kind==='note'?'Edition note':'Reading text'].join(' · ')));
+      control.append(node('small','',[sourceLabel(item.part,item.sectionLabel),item.kind==='note'?'Note':''].filter(Boolean).join(' · ')));
       const snippet=node('span');let from=0;
       for(const [start,end]of item.snippet.ranges){snippet.append(document.createTextNode(item.snippet.text.slice(from,start)),node('mark','',item.snippet.text.slice(start,end)));from=end;}
       snippet.append(document.createTextNode(item.snippet.text.slice(from)));control.append(snippet);results.append(control);
@@ -102,7 +102,7 @@ export function initReaderSearch({edition,reader,navigation}) {
     previousPage.hidden=offset===0;nextPage.hidden=offset+page.length>=total;pages.hidden=previousPage.hidden&&nextPage.hidden;
   }
   function clearHighlight(){matchRange=null;globalThis.CSS?.highlights?.delete('astor-edition-find');for(const element of reader.root.querySelectorAll('.edition-find-target'))element.classList.remove('edition-find-target');}
-  function unitElement(id){return document.getElementById(id)||(reader.section.titleUnit?.id===id?reader.root.querySelector('#section-heading'):null);}
+  function unitElement(id){return document.getElementById(id)||(reader.section.titleUnit?.id===id?reader.root.querySelector('#section-heading .words'):null);}
   function applyHighlight() {
     clearHighlight();if(!active||active.item.sectionId!==reader.section.id)return;
     const ranges=[];
@@ -133,7 +133,7 @@ export function initReaderSearch({edition,reader,navigation}) {
     const item=page[index-offset];if(item)visit(item,index);else requestPage(Math.floor(index/PAGE_SIZE)*PAGE_SIZE,{activateIndex:index});
   }
   function clearActive(){active=null;matchVisible=false;cancelAnimationFrame(layoutFrame);clearHighlight();updateStrip();if(history.state?.[HISTORY_KEY]){const state={...history.state};delete state[HISTORY_KEY];history.replaceState(state,'',location.href);}}
-  function changed(){stop();clearActive();page=[];total=0;offset=0;signature='';results.replaceChildren();pages.hidden=true;retry.hidden=true;hint.textContent=matching.value==='all'?'Find these words near one another in the same section or edition note.':'Find whole words. Accents and curly apostrophes need not match exactly; phrases can continue across source lines within a section.';count.textContent=input.value.trim()?'Searching this edition…':'Enter a word or phrase to search.';if(input.value.trim())timer=setTimeout(()=>requestPage(),160);}
+  function changed(){stop();clearActive();page=[];total=0;offset=0;signature='';results.replaceChildren();pages.hidden=true;retry.hidden=true;hint.textContent=matching.value==='all'?'Find these words near one another in the same section or edition note.':'Whole words only. Accents and apostrophes need not match.';count.textContent=input.value.trim()?'Searching this edition…':'Enter a word or phrase to search.';if(input.value.trim())timer=setTimeout(()=>requestPage(),160);}
   function open(value,{focusResult=false}={}) {
     if(closed)return;
     const other=document.querySelector('dialog:modal');if(other&&other!==dialog)return;

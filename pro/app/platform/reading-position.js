@@ -97,7 +97,7 @@ export function createReadingNavigation({ edition, reader, onRestore = () => {},
       if (!reader.preferences.notes) { reader.preferences.notes = true; reader.applyPreferences(); }
       reader.noteIndex = index; reader.updateNote();
       if (reader.mobile.matches && !reader.notesDialog.open) reader.notesDialog.showModal();
-      reader.root.querySelector(reader.mobile.matches ? '.mobile-note-detail .note-lemma' : '.note-detail .note-lemma')?.focus({ preventScroll: true });
+      reader.focusNote();
     }
   }
   function sourceElement(unitId){return unitId&&(document.getElementById(unitId)||unitId===reader.section.titleUnit?.id&&reader.root.querySelector('#section-heading'));}
