@@ -115,3 +115,8 @@ test('publishing holds a book back when told to, and tidies references without c
     assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample).map(curlQuotes));
   } finally { fs.rmSync(folder, { recursive: true }); }
 });
+
+test('the Pro page does not promise more editions than are on offer', () => {
+  const promised = Number(read('pro/index.html').match(/more than (\d+) Astor editions/)?.[1]);
+  assert.ok(promised < catalogue.length, `${promised} promised, ${catalogue.length} on offer`);
+});
