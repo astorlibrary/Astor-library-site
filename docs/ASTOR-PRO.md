@@ -19,6 +19,32 @@ Astor Pro is the library of whole books to read on screen. It lives at `/pro/`. 
 
 A whole book is sent only after the database has said that this reader has a membership today. A signed cookie then lets the same reader fetch pictures and search files for half an hour without asking again. It also lets members go on reading if the database is briefly out of reach.
 
+## How it looks
+
+Pro is set in the rest of the site's design. It has no palette, type or
+components of its own where the site already has one.
+
+- **The library, My books, the notebook and search** open on the navy band the
+  site's catalogue opens on, with the same search field, filters, covers and
+  row of colours for the collections. `pro/app/platform/pages.css` holds what
+  Pro adds; the rest comes from `assets/library.css`.
+- **A book's page and the reader** open on a band in the colour of the book's
+  cover. `scripts/pro-plates.js` takes the colour, the cover and the study
+  guide from the records the site's own book pages use, and the build writes
+  them to `platform/plates.json`, so a new cover reaches Pro by itself.
+- **The reader** is laid out as the close readings are: the speaker's name on
+  its own line, line numbers at the left, a thin line under each phrase with a
+  note, and all of the section's notes beside the text in the order of the
+  text. The column of notes moves with the page
+  (`pro/app/reader/notes-column.js`). A note is numbered by its line where the
+  lines are numbered, and otherwise in order (`pro/app/reader/notes.js`).
+- **Headings** that an edition prints in capitals are shown in title case
+  (`headingCase` in `section-label.js`). The files are not changed.
+- **The public page** is made of the homepage's sections. Its passage and two
+  notes are the ones in the Macbeth edition, and a test keeps them the same.
+  The pictures of the reader in `assets/pro/` are photographs of Great
+  Expectations, Chapter I; take them again if the reader changes.
+
 ## Two switches
 
 They are separate so that everything can be tried before anyone sees it.
