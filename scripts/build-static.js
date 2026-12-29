@@ -2244,14 +2244,17 @@ fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting 
 /assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
+# New files arrive here with each release. While a release is spreading, a file can
+# briefly be "not found", and these rules cover that answer too. A short life with a
+# long background refresh stays quick and lets a wrong answer put itself right.
 /assets/book-thumbs/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=300, stale-while-revalidate=31536000
 
 /assets/samples/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
 /pro/app/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=300, stale-while-revalidate=31536000
 
 /pro/samples/*
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
