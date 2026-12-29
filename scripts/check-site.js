@@ -326,7 +326,9 @@ const seasonalBooks = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'cont
 const seasonalThumbnails = JSON.parse(fs.readFileSync(path.join(root, 'assets', 'book-thumbnails.json'), 'utf8'));
 function checkSeasonalHero(hero, where) {
   if (!/<h2 class="al-feature-title" id="home-season-title">[^<]+<\/h2>/.test(hero)) failures.push(where + ' is missing its title');
-  if (!/class="al-feature-when">[^<]+/.test(hero)) failures.push(where + ' is missing the dates it covers');
+  // A season prints its months; an occasion names its day above the title.
+  const season = /class="al-feature-kicker">The Seasonal Library</.test(hero);
+  if (season ? !/class="al-feature-when">[^<]+/.test(hero) : !/class="al-feature-kicker">[^<]+/.test(hero)) failures.push(where + ' is missing the dates it covers');
   const pictureImages = countMatches(hero.match(/<figure class="al-feature-picture"[\s\S]*?<\/figure>/)?.[0] || '', /<img\b/g);
   if (countMatches(hero, /<img\b/g) - pictureImages !== 6) failures.push(where + ' must show each of its six books once, with its cover');
   if (!/data-home-occasion hidden/.test(hero)) failures.push(where + ' is missing its place for an occasion note');
@@ -1206,7 +1208,8 @@ if (fs.existsSync(distDir)) {
         seen.set(value, fileName);
       }
     }
-    if (html.includes('<main')) {
+    // The Pro reader (pro/read/) has a shell of its own, without the masthead.
+    if (html.includes('<main') && fileName !== path.join('pro', 'read', 'index.html')) {
       if (!html.includes('/assets/site.js')) failures.push('dist/' + fileName + ' is missing site.js');
       if (!html.includes('/assets/navigation.css')) failures.push('dist/' + fileName + ' is missing navigation.css');
       if (!redirect && !html.includes('/assets/auth.js')) failures.push('dist/' + fileName + ' is missing auth.js');

@@ -8,6 +8,8 @@
 // setting: a plain title and introduction, plain section headings, the books
 // as a list with their covers, and dates only where they are dates.
 
+const { openingSentences } = require('./text-excerpt');
+
 function plain(html) {
   return String(html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -55,7 +57,7 @@ function bookEntry({ href, image, alt, title, meta, copy, links }) {
     '<a class="hub-book-cover" href="' + href + '" tabindex="-1" aria-hidden="true"><img src="' + image + '" alt="' + (alt || '') + '" loading="lazy" decoding="async"></a>' +
     '<div><h3><a href="' + href + '">' + title + '</a></h3>' +
     (meta ? '<p class="hub-book-meta">' + meta + '</p>' : '') +
-    (copy ? '<p>' + copy + '</p>' : '') +
+    (copy ? '<p>' + openingSentences(copy) + '</p>' : '') +
     (links ? '<p class="hub-book-links">' + links + '</p>' : '') +
     '</div></article>';
 }
@@ -157,6 +159,8 @@ function passageHub(html) {
       (head, name, id) => '<div class="passage-room-head"><h2 id="' + id + '">' + name + '</h2></div>');
     body = body.replace(/<i class="passage-card-form">[\s\S]*?<\/i>|<span class="passage-card-number">[\s\S]*?<\/span>|<b>Read with the notes <span aria-hidden="true">&rarr;<\/span><\/b>/g, '');
     body = stripHeadingStops(stripLabels(body));
+    // "Scene 1" stays on one line on a narrow card.
+    body = body.replace(/>[^<]+</g, text => text.replace(/\b(Act|Scene|Chapter|Stave|Book|Part|Canto) (?=(?:\d+|[IVXLC]+)\b)/g, '$1&nbsp;'));
     return open + body + close;
   });
 }

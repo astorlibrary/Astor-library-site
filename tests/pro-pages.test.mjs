@@ -1,0 +1,117 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import { createRequire } from 'node:module';
+import { validateEdition } from '../pro/app/reader/model.js';
+import { curlQuotes, privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
+import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
+
+const require = createRequire(import.meta.url);
+const root = path.resolve(import.meta.dirname, '..');
+const read = name => fs.readFileSync(path.join(root, name), 'utf8');
+const catalogue = JSON.parse(read('pro/app/platform/catalogue.json')).editions;
+const samples = fs.readdirSync(path.join(root, 'pro/samples')).map(name => name.replace(/\.json$/, ''));
+
+test('the Pro page, the terms and the account page state what the checkout charges', () => {
+  const page = read('pro/index.html'), terms = read('pro/terms/index.html'), script = read('assets/pro.js');
+  for (const plan of Object.values(PLANS)) {
+    const form = page.match(new RegExp(`data-pro-plan="${plan.id}"[\\s\\S]*?</form>`))[0];
+    assert.ok(form.includes(`class="pro-price">${plan.price}`), plan.id);
+    assert.equal(/does not renew/.test(form), !plan.renews);
+    assert.equal(/Renews every month until you cancel/.test(form), plan.renews);
+    assert.ok(terms.includes(plan.price));
+  }
+  assert.ok(script.includes(`${PLANS.month.price} a month`));
+  assert.ok(page.includes(`within ${REFUND_DAYS} days`) && terms.includes(`${REFUND_DAYS} days from the day after you join`));
+  assert.equal(GRACE_DAYS, 7);
+  assert.ok(terms.includes('go on reading for seven days'));
+});
+
+test('the open part of the library is samples and a catalogue, and nothing more', () => {
+  assert.equal(new Set(catalogue.map(book => book.key)).size, catalogue.length);
+  for (const book of catalogue) {
+    assert.equal(book.sample, !NOT_AVAILABLE_IN[book.key], book.key);
+    assert.equal(samples.includes(book.key), book.sample, book.key);
+    if (book.href) assert.ok(fs.existsSync(path.join(root, book.href, 'index.html')), `${book.key} → ${book.href}`);
+    if (book.cover) assert.ok(fs.existsSync(path.join(root, 'pro/app', book.cover)), book.cover);
+  }
+  assert.equal(samples.length, catalogue.filter(book => book.sample).length);
+  for (const key of samples) {
+    const book = catalogue.find(item => item.key === key);
+    const sample = validateEdition(JSON.parse(read(`pro/samples/${key}.json`)));
+    const words = sample.sections.flatMap(section => section.blocks).reduce((sum, block) => sum + (JSON.stringify([block.text, block.lines?.map(line => line.text), block.parts?.map(part => part.text), block.paragraphs?.map(part => part.text)]).match(/[\p{L}\p{N}]+/gu) || []).length, 0);
+    assert.ok(words < 3_200, `${key} gives away ${words} words`);
+    assert.ok(sample.sample.of === book.sectionCount && sample.sections.reduce((sum, section) => sum + section.notes.length, 0) <= book.noteCount);
+  }
+});
+
+test('nothing on the site points to Pro until it is made public', () => {
+  const { ASTOR_PRO } = require('../scripts/book-page.js');
+  const { proPublic, useProLaunch, hideProPage } = require('../scripts/build-pro.js');
+  const config = JSON.parse(read('scripts/pro-config.json'));
+  if (config.public) { assert.ok(config.seller); assert.equal(ASTOR_PRO.href, '/pro/'); return; }
+  if (process.env.ASTOR_PRO_PREVIEW === '1') return;
+  assert.equal(proPublic, false);
+  assert.equal(ASTOR_PRO.href, '');
+  assert.equal(useProLaunch('a<!--pro--> secret<!--/pro--> b'), 'a b');
+  assert.match(hideProPage('<head></head>', '/pro/'), /noindex/);
+  assert.equal(hideProPage('<head></head>', '/books/'), '<head></head>');
+  assert.ok(!useProLaunch(read('privacy/index.html')).includes('Stripe'));
+});
+
+test('the reader asks for whole books only from the guarded address', () => {
+  const routes = read('pro/app/platform/routes.js');
+  assert.match(routes, /editionURL = .*\/api\/pro\/editions\//);
+  assert.match(routes, /searchIndexURL = .*\/api\/pro\/search\//);
+  for (const name of fs.readdirSync(path.join(root, 'pro/app/platform'))) assert.ok(!['search-index', 'content'].includes(name), name);
+  assert.ok(!fs.existsSync(path.join(root, 'pro/app/content')));
+});
+
+test('the reading page opens dark for a reader who has the site dark', async () => {
+  const page = read('pro/read/index.html');
+  assert.ok(page.indexOf('data-reading-theme') < page.indexOf('rel="stylesheet"'));
+  const { normaliseReadingAppearance } = await import('../pro/app/platform/reading-appearance.js');
+  const saved = { localStorage: globalThis.localStorage, matchMedia: globalThis.matchMedia };
+  try {
+    globalThis.localStorage = { getItem: () => 'dark' };
+    assert.equal(normaliseReadingAppearance({}).theme, 'night');
+    assert.equal(normaliseReadingAppearance({ theme: 'paper' }).theme, 'paper');
+    globalThis.localStorage = { getItem: () => 'light' };
+    assert.equal(normaliseReadingAppearance({}).theme, 'paper');
+  } finally { Object.assign(globalThis, saved); }
+});
+
+test('publishing sets curly quotation marks in the notes', () => {
+  const set = (straight, curly) => { assert.equal(curlQuotes(straight), curly); assert.equal(curlQuotes(straight).length, straight.length); };
+  set("'Sirrah' is the Duke's word ('boy').", '‘Sirrah’ is the Duke’s word (‘boy’).');
+  set("the mockers' joke: ''Tis new to thee'", 'the mockers’ joke: ‘’Tis new to thee’');
+  set("'bear up and board 'em' means drink up; 'em' is short for them", '‘bear up and board ’em’ means drink up; ‘em’ is short for them');
+  set("speak to th' mariners. Fall to 't", 'speak to th’ mariners. Fall to ’t');
+  set('sworn "With this hand."', 'sworn “With this hand.”');
+  set('‘Already curly’, and it’s left alone', '‘Already curly’, and it’s left alone');
+});
+
+test('publishing holds a book back when told to, and tidies references without changing a word of the notes', () => {
+  assert.equal(tidyReference('Emma, supplied Astor edition · Chapter X · physical PDF page(s) 149, 150'), 'Emma, Astor Library edition · Chapter X');
+  assert.equal(tidyReference('Webster’s Unabridged Dictionary, entry ‘fugitive’ (historical senses checked against the sentence).'), 'Webster’s Unabridged Dictionary, entry ‘fugitive’');
+  assert.equal(tidyReference('Plutarch, Life of Antony, ch. 33'), 'Plutarch, Life of Antony, ch. 33');
+
+  const folder = fs.mkdtempSync(path.join(os.tmpdir(), 'pro-library-'));
+  try {
+    const sample = JSON.parse(fs.readFileSync(path.join(root, 'pro/samples/macbeth.json'), 'utf8'));
+    for (const name of ['platform', 'content']) fs.mkdirSync(path.join(folder, name));
+    const edition = key => ({ ...sample, id: `${key}-edition`, sections: sample.sections.map(section => ({ ...section, blocks: section.blocks.filter(block => !block.src) })) });
+    for (const key of ['open-book', 'held-book']) fs.writeFileSync(path.join(folder, 'content', `${key}.json`), JSON.stringify(edition(key)));
+    fs.writeFileSync(path.join(folder, 'platform/catalogue.json'), JSON.stringify({ editions: [
+      { key: 'open-book', id: 'open-book-edition', title: sample.title }, { key: 'held-book', id: 'held-book-edition', title: sample.title, held: true }] }));
+    const library = readLibrary(folder);
+    assert.deepEqual(library.problems, []);
+    assert.deepEqual(library.held, ['held-book']);
+    assert.deepEqual([...library.editions.keys()], ['open-book']);
+    assert.ok(![...privateFiles(folder, library).keys()].some(name => name.includes('held-book')));
+    const bodies = value => value.sections.flatMap(section => section.notes.map(note => note.body));
+    assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample).map(curlQuotes));
+  } finally { fs.rmSync(folder, { recursive: true }); }
+});

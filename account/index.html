@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="/assets/account.css">
 <script src="/assets/auth.js" defer></script>
 <script src="/assets/account.js" defer></script>
+<script src="/assets/pro.js" defer></script>
 </head>
 <body>
 <header class="site-header"><a class="brand" href="/" aria-label="Astor Library home"><span class="word">ASTOR</span><img class="torch-mark" src="/assets/astor-torch.svg" alt=""><span class="word">LIBRARY</span></a><nav class="nav" aria-label="Primary navigation"><a class="nav-link" href="/explore/">Explore</a><a class="nav-link" href="/library/">Books</a><a class="nav-link" href="/study/">Study editions</a></nav></header>
@@ -51,13 +52,18 @@
       </div>
       <section class="account-signed-in" data-account-signed-in aria-labelledby="my-account-title" hidden>
         <header class="account-dashboard-heading">
-          <p class="kicker">Signed in</p>
-          <h2 id="my-account-title">Your account</h2>
+          <h2 class="al-sr" id="my-account-title">Your account</h2>
           <p class="account-dashboard-email">Signed in as <strong data-account-email></strong></p>
         </header>
 
+        <section class="account-library-section account-membership" id="membership" aria-labelledby="account-membership-title" data-account-membership hidden>
+          <header><h3 id="account-membership-title">Astor Pro membership</h3></header>
+          <div data-membership-body></div>
+          <p class="account-status" data-membership-status role="status" hidden></p>
+        </section>
+
         <section class="account-library-section account-settings-section" aria-labelledby="account-settings-title">
-          <header><p class="kicker">Settings</p><h3 id="account-settings-title">Account settings</h3><p>Your sign-in email, your email choice and your password. An account has no public profile.</p></header>
+          <header><h3 id="account-settings-title">Settings</h3></header>
           <div class="account-settings-grid">
             <form class="account-form account-setting-card" data-consent-form>
               <h4>Astor Library email</h4>
@@ -85,7 +91,7 @@
             <summary>Delete this account</summary>
             <div class="account-danger-content">
               <h4>Delete your account</h4>
-              <p>This permanently removes your account, your email choice and everything stored with the account. It cannot be undone.</p>
+              <p>This permanently removes your account, your email choice and everything stored with the account. It cannot be undone.</p><!--pro--><p>That includes your Astor Pro notes, bookmarks and reading places; <a href="/pro/library/?view=account">download them</a> first if you want to keep them. A membership that renews is ended, and no more payments are taken.</p><!--/pro-->
               <form class="account-delete-form" data-delete-account-form novalidate>
                 <label for="delete-account-password">Current password</label>
                 <input id="delete-account-password" name="password" type="password" autocomplete="current-password" minlength="8" required>

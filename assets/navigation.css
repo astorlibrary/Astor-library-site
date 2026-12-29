@@ -985,6 +985,16 @@ html:not([data-theme]) .al-colophon [data-theme-toggle] {
   .al-colophon-groups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  /* The same spacing, but the whole of it can be pressed. */
+  .al-colophon-group ul {
+    gap: 0;
+  }
+
+  .al-colophon-group a {
+    padding: 5px 0;
+    display: inline-block;
+  }
 }
 
 @media (max-width: 420px) {
@@ -1146,6 +1156,8 @@ input[type="search"]::-webkit-search-cancel-button:hover { background-color: var
 .astor-palette-hint:has(.astor-palette-all) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
 .astor-palette-all { color: var(--al-accent); font-weight: 700; text-underline-offset: 0.2em; }
 .astor-palette-all[hidden] { display: none; }
+/* There are no arrow keys on a phone. */
+@media (hover: none) and (pointer: coarse) { .astor-palette-hint > span { display: none; } }
 .astor-palette-hint.is-note { border-top: 0; padding: 8px 24px 4px; }
 
 /* What it takes to open a result: free on the web, a free account, a printed book. */

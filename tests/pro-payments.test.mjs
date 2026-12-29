@@ -1,0 +1,193 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { createProWorld } from './helpers/pro-world.mjs';
+
+const BOOK = '{"id":"macbeth","sections":[]}';
+const EMAIL = 'reader@example.test';
+
+async function world(t, overrides) {
+  const w = await createProWorld(overrides);
+  t.after(() => w.close());
+  await w.addReader(EMAIL);
+  w.putFile('editions/macbeth.json', BOOK, { gzip: true, hash: 'abc123' });
+  const reader = w.browser();
+  await reader.signIn(EMAIL);
+  return Object.assign(w, { reader });
+}
+const open = async reader => (await reader.call('/api/pro/editions/macbeth')).status;
+async function join(w, plan, reader = w.reader) {
+  const checkout = await reader.post('/api/pro/checkout', { plan });
+  assert.equal(checkout.status, 200, JSON.stringify(checkout.body));
+  const id = [...w.stripe.sessions.keys()].at(-1);
+  w.pay(id);
+  return id;
+}
+const onlySub = w => [...w.stripe.subscriptions.values()][0];
+
+test('messages from Stripe may come twice, late or out of order', async t => {
+  const w = await world(t);
+  const id = await join(w, 'year');
+  const [message] = w.stripe.queue.splice(0);
+  const first = await w.deliver(message);
+  const again = await w.deliver(message, { id: first.id });
+  assert.equal(again.body.outcome, 'duplicate');
+  const resent = await w.deliver(message);
+  assert.equal(resent.body.outcome, 'already');
+  assert.equal((await w.database.db.query('select count(*)::int as n from public.pro_memberships')).rows[0].n, 1);
+  assert.equal(w.mail.length, 1, 'one letter, however often the message comes');
+  assert.ok(id);
+
+  const m = await world(t);
+  await join(m, 'month');
+  await m.deliverAll(list => list.reverse());
+  m.rollPeriod(onlySub(m).id); m.stripe.queue.splice(0);
+  await m.reader.post('/api/pro/cancel');
+  await m.deliverAll(list => list.reverse());
+  const { membership } = (await m.reader.call('/api/pro/session')).body.entitlement;
+  assert.equal(membership.renews, false, 'a late message cannot bring back an older state');
+  await m.close();
+});
+
+test('coming back from the payment page opens the library before the message arrives', async t => {
+  const w = await world(t);
+  const id = await join(w, 'year');
+  const confirmed = await w.reader.post('/api/pro/confirm', { session: id });
+  assert.equal(confirmed.body.outcome, 'joined');
+  assert.equal(await open(w.reader), 200);
+  assert.equal(w.mail.length, 0);
+  await w.deliverAll();
+  assert.equal(w.mail.length, 1, 'the letter still goes');
+  assert.equal((await w.database.db.query('select count(*)::int as n from public.pro_memberships')).rows[0].n, 1);
+
+  await w.addReader('second@example.test');
+  const other = w.browser(); await other.signIn('second@example.test');
+  assert.equal((await other.post('/api/pro/confirm', { session: id })).status, 404, 'nobody can claim another reader’s payment');
+  assert.equal(await open(other), 402);
+});
+
+test('an unpaid checkout cannot be confirmed', async t => {
+  const w = await world(t);
+  await w.reader.post('/api/pro/checkout', { plan: 'year' });
+  const id = [...w.stripe.sessions.keys()][0];
+  assert.equal((await w.reader.post('/api/pro/confirm', { session: id })).body.outcome, 'pending');
+  assert.equal(await open(w.reader), 402);
+});
+
+test('two tabs cannot both be paid for, and a member is not sold a second renewal', async t => {
+  const w = await world(t);
+  await w.reader.post('/api/pro/checkout', { plan: 'month' });
+  await w.reader.post('/api/pro/checkout', { plan: 'month' });
+  const [first, second] = [...w.stripe.sessions.values()];
+  assert.equal(first.status, 'expired');
+  assert.throws(() => w.pay(first.id));
+  w.pay(second.id); await w.deliverAll();
+  assert.equal(w.stripe.customers.size, 1);
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month' })).status, 409);
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'year' })).status, 409);
+});
+
+test('a message that could not be dealt with is left for Stripe to send again', async t => {
+  const w = await world(t);
+  await join(w, 'year');
+  const [message] = w.stripe.queue.splice(0);
+  w.down.mail = true;
+  const failed = await w.deliver(message);
+  assert.equal(failed.status, 500);
+  assert.equal(await open(w.reader), 200, 'the reader has what they paid for meanwhile');
+  w.down.mail = false;
+  assert.equal((await w.deliver(message, { id: failed.id })).status, 200);
+  assert.equal(w.mail.length, 1);
+
+  const m = await world(t);
+  await join(m, 'month');
+  const messages = m.stripe.queue.splice(0);
+  m.down.stripe = true;
+  const down = await m.deliver(messages[0]);
+  assert.equal(down.status, 500);
+  m.down.stripe = false;
+  assert.equal((await m.deliver(messages[0], { id: down.id })).body.outcome, 'applied');
+  await m.close();
+});
+
+test('forged, stale and altered messages are refused', async t => {
+  const w = await world(t);
+  const id = await join(w, 'year');
+  const session = w.stripe.sessions.get(id);
+  const raw = JSON.stringify({ id: 'evt_forged', type: 'checkout.session.completed', livemode: false, data: { object: session } });
+  const send = headers => w.browser().call('/api/pro/webhook', { method: 'POST', raw, headers });
+  assert.equal((await send({})).status, 400);
+  assert.equal((await send({ 'Stripe-Signature': 't=1,v1=00' })).status, 400);
+  assert.equal((await send({ 'Stripe-Signature': w.sign(raw, Math.floor(Date.now() / 1000), 'whsec_other') })).status, 400);
+  assert.equal((await send({ 'Stripe-Signature': w.sign(raw, Math.floor(Date.now() / 1000) - 3600) })).status, 400);
+  assert.equal((await send({ 'Stripe-Signature': w.sign(raw + ' ') })).status, 400);
+  assert.equal(await open(w.reader), 402);
+  const live = JSON.stringify({ id: 'evt_live', type: 'checkout.session.completed', livemode: true, data: { object: session } });
+  const response = await w.browser().call('/api/pro/webhook', { method: 'POST', raw: live, headers: { 'Stripe-Signature': w.sign(live) } });
+  assert.equal(response.body.outcome, 'ignored', 'a live message does nothing while the site holds a test key');
+});
+
+test('the shop stays shut unless everything is in place', async t => {
+  for (const [name, overrides] of Object.entries({
+    'nothing said': { PRO_SALES: undefined }, 'closed': { PRO_SALES: 'closed' }, 'a live key in test mode': { STRIPE_SECRET_KEY: 'sk_live_abc' },
+    'a test key in live mode': { PRO_SALES: 'live' }, 'no mail': { RESEND_API_KEY: '' }, 'no seller named': { PRO_SELLER: '' },
+    'a short pass secret': { PRO_PASS_SECRET: 'short' }, 'not a tester': { PRO_TESTERS: 'someone@example.test' }
+  })) {
+    const w = await world(t, overrides);
+    assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month' })).status, 503, name);
+    assert.equal((await w.reader.call('/api/pro/session')).body.sales.open, false, name);
+    assert.equal(w.calls.stripe.length, 0, `${name}: Stripe is not called`);
+    await w.close();
+  }
+});
+
+test('the order states the price, the renewal and the refund before the reader pays', async t => {
+  const w = await world(t);
+  await w.reader.post('/api/pro/checkout', { plan: 'month' });
+  await w.reader.post('/api/pro/checkout', { plan: 'year' });
+  const [month, year] = [...w.stripe.sessions.values()].map(session => session.params);
+  assert.equal(month.line_items[0].price_data.unit_amount, '299');
+  assert.equal(month.line_items[0].price_data.recurring.interval, 'month');
+  assert.equal(month.submit_type, 'pay');
+  assert.match(month.custom_text.submit.message, /each month until you cancel/);
+  assert.equal(year.line_items[0].price_data.unit_amount, '2400');
+  assert.equal(year.mode, 'payment');
+  assert.match(year.custom_text.submit.message, /does not renew/);
+  const abroad = w.browser({ country: 'FR' }); await abroad.signIn(EMAIL);
+  assert.equal((await abroad.post('/api/pro/checkout', { plan: 'year' })).status, 403);
+});
+
+test('deleting an account ends its subscription first, and removes every record', async t => {
+  const w = await world(t);
+  await join(w, 'month'); await w.deliverAll();
+  const erase = () => w.reader.post('/api/account/delete', { confirmation: 'DELETE', password: 'correct horse' });
+  w.down.stripe = true;
+  assert.equal((await erase()).status, 502);
+  assert.equal((await w.database.db.query('select count(*)::int as n from auth.users')).rows[0].n, 1, 'an account still being charged is not deleted');
+  w.down.stripe = false;
+  const deleted = await erase();
+  assert.equal(deleted.status, 200, JSON.stringify(deleted.body));
+  assert.equal(onlySub(w).status, 'canceled');
+  for (const table of ['auth.users', 'public.pro_memberships', 'public.pro_customers', 'public.pro_reading_state', 'private.pro_daily_opens']) {
+    assert.equal((await w.database.db.query(`select count(*)::int as n from ${table}`)).rows[0].n, 0, table);
+  }
+  for (const result of await w.deliverAll()) assert.equal(result.status, 200, 'messages about a deleted reader are taken quietly');
+});
+
+test('the nightly run reminds, tidies and keeps a copy', async t => {
+  const w = await world(t);
+  await join(w, 'month'); await w.deliverAll();
+  await w.nightly();
+  assert.equal(w.mail.length, 1, 'no reminder in the first month');
+  for (let month = 0; month < 5; month += 1) { await w.passDays(30); w.rollPeriod(onlySub(w).id); await w.deliverAll(); }
+  await w.passDays(24);
+  w.down.mail = true; await w.nightly(); w.down.mail = false;
+  assert.equal(w.mail.length, 1);
+  await w.nightly(); await w.nightly();
+  const reminders = w.mail.filter(letter => /next payment/.test(letter.subject));
+  assert.equal(reminders.length, 1, 'one reminder, sent once the mail service is back');
+  assert.match(reminders[0].text, /cancel on your account page before/);
+  const copies = [...w.files.keys()].filter(name => name.startsWith('backups/'));
+  assert.equal(copies.length, 1);
+  assert.equal(JSON.parse(w.files.get(copies[0]).body).rows[0].memberships.length, 1);
+  assert.equal((await w.browser().call(`/api/pro/${copies[0]}`)).status, 404, 'the copies have no address');
+});

@@ -207,6 +207,9 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
   const { usedByWorks, picture: workPicture } = require('./work-art');
   const used = new Set(Object.values(design.collections).flatMap(c => [c.home, ...c.plates]));
   for (const work of usedByWorks()) for (const id of work.ids) used.add(id);
+  // Pictures that open the homepage on an occasion and hang nowhere else.
+  const occasions = calendar.themes.filter(t => t.feature && t.feature.image);
+  for (const t of occasions) used.add(t.feature.image);
   const groups = inCalendarOrder.map(s => {
     const c = design.collections[s.slug];
     const ids = [...c.plates, c.home];
@@ -221,6 +224,17 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
         (p.note ? '<p class="credits-note">' + e(p.note) + '</p>' : '') + '</div></li>';
     }).join('') + '</ol></section>';
   }).join('');
+  const occasionItems = occasions.filter(t => design.art.get(t.feature.image)?.collection === 'occasions');
+  const occasionGroup = '<section class="credits-group" id="occasions"><h2>Occasions on the homepage</h2><ol class="credits-list">' + occasionItems.map(t => {
+    const p = design.picture(t.feature.image);
+    return '<li><img src="' + e(p.small.path) + '" width="' + p.small.width + '" height="' + p.small.height + '" alt="" loading="lazy" decoding="async"><div>' +
+      '<p class="credits-title"><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '</p>' +
+      '<p>On the homepage: ' + e(t.feature.period) + '.</p>' +
+      '<p>' + e(p.artist) + (p.artist_dates ? ' (' + e(p.artist_dates) + ')' : '') + ', ' + e(p.date) + '. ' + e(p.medium) + '.</p>' +
+      '<p>' + e(p.attribution) + ' <a href="' + e(p.object_url) + '">Catalogue record</a>.</p>' +
+      '<p class="credits-licence">' + e(p.licence) + '.' + (p.licence_url ? ' <a href="' + e(p.licence_url) + '">Licence</a>.' : '') + '</p>' +
+      (p.note ? '<p class="credits-note">' + e(p.note) + '</p>' : '') + '</div></li>';
+  }).join('') + '</ol></section>';
   // The pictures on the works' own pages, after the collections.
   const titles = new Map(index.books.map(b => [b.href.split('/')[2], b.title]));
   const workGroups = usedByWorks().map(work => '<section class="credits-group" id="work-' + e(work.slug) + '"><h2><a href="/books/' + e(work.slug) + '/">' + e(titles.get(work.slug) || work.slug) + '</a></h2><ol class="credits-list">' + work.ids.map((id, i) => {
@@ -243,10 +257,10 @@ const buildDate = process.env.ASTOR_HOME_DATE ? new Date(process.env.ASTOR_HOME_
     '<main class="season-page credits-page" id="main-content"><header class="season-index-head"><div class="season-wrap"><h1>Picture credits</h1>' +
     '<p class="season-deck">The pictures in the Seasonal Library and on the books’ own pages are historical prints, drawings and printed pages, reproduced from public collections.</p></div></header>' +
     '<div class="season-wrap season-content"><section class="season-introduction credits-rights"><h2>The rights</h2><div>' +
-    '<p>Pictures from The Metropolitan Museum of Art are released by the Museum under Creative Commons Zero, and those from Wellcome Collection carry the Public Domain Mark: both may be used for any purpose. The British Library released its scans of the 1843 <cite>Christmas Carol</cite> plates, and the 1845 <cite>Chimes</cite> pages come from the University of California Libraries’ copy on the Internet Archive, recorded there as not in copyright.</p>' +
+    '<p>Pictures from The Metropolitan Museum of Art and The Cleveland Museum of Art are released by the museums under Creative Commons Zero, and those from Wellcome Collection carry the Public Domain Mark: both may be used for any purpose. The British Library released its scans of the 1843 <cite>Christmas Carol</cite> plates, and the 1845 <cite>Chimes</cite> pages come from the University of California Libraries’ copy on the Internet Archive, recorded there as not in copyright.</p>' +
     '<p>Every artist here died more than seventy years ago. In the United Kingdom a faithful photograph or scan of a flat work that is out of copyright does not create a new copyright, so the reproductions are as free to use as the originals.</p>' +
     '<p>Pictures are cropped to the printed area and resized, and nothing else is changed: no retouching, recolouring or redrawing. Where a crop leaves out part of a picture, the caption says ‘detail’. Where an artist did not sign a plate, the credit says how the attribution was made.</p></div></section>' +
-    groups + workGroups + '</div></main>' + footer;
+    groups + occasionGroup + workGroups + '</div></main>' + footer;
   fs.mkdirSync('picture-credits', { recursive: true });
   fs.writeFileSync('picture-credits/index.html', page);
 }
@@ -300,9 +314,11 @@ function heroData(theme) {
 }
 // The feature that opens the homepage. A season prints the picture kept for
 // the homepage (never the one that heads the collection's own page) at full
-// height beside the copy, with its six books in a band beneath; an occasion
-// between seasons (Easter, Shakespeare's birthday and the rest) has no
-// picture of its own, so its six covers stand beside the copy instead.
+// height beside the copy, with its six books in a band beneath. An occasion
+// between seasons (New Year, Easter, Shakespeare's birthday and the rest)
+// names its picture in homepage.json: a page or an upright print is shown
+// whole, as a plate on the band's colour (is-plate). An occasion that names
+// none has its six covers beside the copy instead.
 function homeHero(theme) {
   const h = heroData(theme);
   if (h.shelf.length !== 6) throw new Error('Calendar theme ' + theme.slug + ' needs a shelf of six');
@@ -310,18 +326,20 @@ function homeHero(theme) {
   const p = d ? design.picture(d.home) : h.image ? design.picture(h.image) : null;
   const books = '<ul class="al-feature-books">' + h.shelf.map(item => '<li><a href="' + e(item.href) + '">' + cover(book(item.href), ' decoding="async"') + '<strong>' + item.title + '</strong>' + (item.label ? '<small>' + e(item.label) + '</small>' : '') + '</a></li>').join('') + '</ul>';
   const shelf = '<nav class="al-feature-shelf" aria-labelledby="home-season-shelf"><div class="al-feature-shelf-inner"><h3 id="home-season-shelf">' + e(h.shelfTitle || 'Six books') + '</h3>' + books + '</div></nav>';
-  const actions = '<p class="al-feature-actions">' + (h.cta ? '<a class="al-button" href="' + e(h.cta.href) + '">' + e(h.cta.text) + '</a>' : '') + '<a class="al-arrow" href="/seasons/">All ' + seasonCount + ' collections</a></p>';
+  const actions = '<p class="al-feature-actions">' + (h.cta ? '<a class="al-button" href="' + e(h.cta.href) + '">' + e(h.cta.text) + '</a>' : '') + '<a class="al-arrow" href="/seasons/">' + (h.collection ? 'All ' + seasonCount + ' collections' : 'The Seasonal Library') + '</a></p>';
   const copy = '<div class="al-feature-copy">' +
     '<p class="al-feature-kicker">' + e(h.kicker) + '</p>' +
     '<h2 class="al-feature-title" id="home-season-title">' + headline(h.headline) + '</h2>' +
     '<p class="al-feature-text">' + e(h.deck) + '</p>' +
-    '<p class="al-feature-when">' + e(h.period) + '</p>' +
+    // An occasion's kicker already gives its day; the days it opens the
+    // homepage are the calendar's business, not the reader's.
+    (h.collection ? '<p class="al-feature-when">' + e(h.period) + '</p>' : '') +
     '<p class="al-feature-occasion" data-home-occasion hidden></p>' +
     actions + '</div>';
   const picture = p ? '<figure class="al-feature-picture">' +
     '<img src="' + e(p.large.path) + '" srcset="' + e(p.small.path) + ' ' + p.small.width + 'w, ' + e(p.large.path) + ' ' + p.large.width + 'w" sizes="(min-width: 1120px) 46vw, 100vw" width="' + p.large.width + '" height="' + p.large.height + '" alt="' + e(p.alt) + '" fetchpriority="high" decoding="async">' +
     '<figcaption><cite>' + e(p.title) + '</cite>' + (p.detail ? ' (detail)' : '') + '. ' + e(p.artist) + ', ' + e(p.date) + '</figcaption></figure>' : '';
-  const shape = p ? ' is-' + design.orientation(p) : ' is-type';
+  const shape = !p ? ' is-type' : !d && design.orientation(p) !== 'landscape' ? ' is-plate' : ' is-' + design.orientation(p);
   return '<section class="al-feature al-theme-' + e(theme.slug) + shape + '" data-home-theme="' + e(theme.slug) + '"' + (h.varied ? '' : ' data-home-single-collection') + ' aria-labelledby="home-season-title">' +
     '<div class="al-feature-grid">' + copy + (p ? picture : '<div class="al-feature-beside">' + shelf + '</div>') + '</div>' +
     (p ? shelf : '') + '</section>';

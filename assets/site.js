@@ -600,3 +600,57 @@
     if (event.key === KEY && (event.newValue === 'light' || event.newValue === 'dark')) apply(event.newValue);
   });
 })();
+
+// On a phone, a book's history can run to twenty screens. Each part of it, and
+// the list of sources, folds away behind its own heading. Wider screens, and
+// readers without scripts, have the page as it was written.
+(() => {
+  if (!window.matchMedia || !window.matchMedia('(max-width: 700px)').matches) return;
+
+  function fold(heading, contents, bodyClass) {
+    const part = document.createElement('details');
+    const summary = document.createElement('summary');
+    const body = document.createElement('div');
+    part.className = 'al-fold';
+    body.className = `al-fold-body ${bodyClass}`.trim();
+    heading.before(part);
+    summary.append(heading);
+    body.append(...contents);
+    part.append(summary, body);
+    return part;
+  }
+
+  const history = document.querySelector('.al-work-history .al-history');
+  const titles = history ? [...history.querySelectorAll(':scope > .al-history-title')] : [];
+  if (titles.length > 1 && history.scrollHeight > 1600) {
+    for (const title of titles) {
+      const contents = [];
+      for (let next = title.nextSibling; next && !titles.includes(next); next = next.nextSibling) contents.push(next);
+      fold(title, contents, 'al-history');
+    }
+    history.classList.remove('al-history');
+  }
+
+  const sources = document.querySelector('.al-work-sources');
+  const sourcesTitle = sources && sources.querySelector(':scope > h2');
+  if (sourcesTitle && sources.scrollHeight > 500) {
+    const contents = [];
+    for (let next = sourcesTitle.nextSibling; next; next = next.nextSibling) contents.push(next);
+    fold(sourcesTitle, contents, '');
+  }
+
+  // A link to something inside a folded part opens it.
+  function openTarget() {
+    let target = null;
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (error) { return; }
+    const part = target && target.closest('.al-fold');
+    if (part && !part.open) {
+      part.open = true;
+      target.scrollIntoView();
+    }
+  }
+  if (document.querySelector('.al-fold')) {
+    if (location.hash) openTarget();
+    window.addEventListener('hashchange', openTarget);
+  }
+})();

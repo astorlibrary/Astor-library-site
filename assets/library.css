@@ -334,6 +334,10 @@ main[data-design="library"] em {
   font: 400 14px/1.4 var(--al-sans);
 }
 
+.al-feature-picture figcaption {
+  text-wrap: balance;
+}
+
 .al-feature-picture figcaption cite {
   font-style: italic;
 }
@@ -424,9 +428,18 @@ main[data-design="library"] em {
   padding-right: max(24px, calc((100vw - var(--al-wide)) / 2));
 }
 
+/* Set so that the longest title, "Remembrance Day", keeps to its column. */
+.al-feature.is-landscape .al-feature-title {
+  font-size: clamp(40px, 4.6vw, 68px) !important;
+}
+
+.al-feature.is-landscape .al-feature-copy {
+  padding: 56px 56px 56px 0;
+}
+
 .al-feature.is-landscape .al-feature-picture {
   min-height: 0;
-  padding: 72px 0;
+  padding: 56px 0;
   justify-content: center;
 }
 
@@ -442,6 +455,43 @@ main[data-design="library"] em {
   padding: 12px 0 0;
   background: none;
   color: var(--x-soft);
+}
+
+/* An occasion's upright picture is a whole page or print, shown as a plate on
+   the band's colour. Its height is held, so the band and the first of its
+   books share the opening screen. */
+.al-feature.is-plate .al-feature-grid {
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  min-height: 0;
+  gap: 64px;
+  padding-right: max(24px, calc((100vw - var(--al-wide)) / 2));
+}
+
+.al-feature.is-plate .al-feature-copy {
+  padding: 56px 0;
+}
+
+.al-feature.is-plate .al-feature-picture {
+  min-height: 0;
+  padding: 44px 0 28px;
+  justify-content: center;
+  align-items: center;
+}
+
+.al-feature.is-plate .al-feature-picture img {
+  width: auto;
+  max-width: 100%;
+  max-height: clamp(380px, 62vh, 600px);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.36);
+}
+
+.al-feature.is-plate .al-feature-picture figcaption {
+  position: static;
+  max-width: 30em;
+  padding: 14px 0 0;
+  background: none;
+  color: var(--x-soft);
+  text-align: center;
 }
 
 /* An occasion without a picture: its six covers stand beside the copy. */
@@ -601,6 +651,13 @@ main[data-design="library"] em {
 
 .al-reading-text.is-verse {
   font-size: clamp(21px, 1.8vw, 25px);
+}
+
+.al-reading-text .cue {
+  display: block;
+  margin: 0 0 4px;
+  color: var(--al-ink-2);
+  font: 700 0.72em/1.3 var(--al-sans);
 }
 
 .al-reading-text mark {
@@ -1004,6 +1061,37 @@ main[data-design="library"] em {
 
   .al-feature.is-landscape .al-feature-picture {
     padding: 0;
+  }
+
+  .al-feature.is-landscape .al-feature-copy {
+    padding: 28px 20px 40px;
+  }
+
+  .al-feature.is-landscape .al-feature-title {
+    font-size: clamp(38px, 5.6vw, 48px) !important;
+  }
+
+  .al-feature.is-plate .al-feature-grid {
+    padding: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .al-feature.is-plate .al-feature-copy {
+    padding: 28px 20px 40px;
+  }
+
+  .al-feature.is-plate .al-feature-picture {
+    padding: 24px 20px 0;
+  }
+
+  .al-feature.is-plate .al-feature-picture img {
+    max-height: min(44vh, 400px);
+    max-height: min(44svh, 400px);
+  }
+
+  .al-feature.is-plate .al-feature-picture figcaption {
+    padding: 10px 0 0;
   }
 
   .al-feature.is-landscape .al-feature-picture figcaption {
@@ -1476,11 +1564,27 @@ main[data-design="library"] .al-work-nav-title {
   padding-left: 1.1em;
 }
 
-/* An edition's description, in the publisher's own words: under its formats
-   where the page has an introduction, and otherwise as the introduction. */
-.al-work-description {
+/* An edition's description, in the publisher's own words: folded under its
+   formats where the page has an introduction, and otherwise the introduction. */
+.al-work-about {
   margin-top: 8px;
   grid-column: 2;
+}
+
+.al-work-about > summary {
+  width: fit-content;
+  padding: 10px 0;
+  color: var(--al-accent);
+  font: 600 17px/1.4 var(--al-sans);
+  cursor: pointer;
+}
+
+.al-work-about > summary:hover {
+  text-decoration: underline;
+}
+
+.al-work-description {
+  margin-top: 8px;
   max-width: 68ch;
   color: var(--al-ink-2);
   font-size: 18px;
@@ -1968,10 +2072,20 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
   margin-top: 0 !important;
 }
 
+/* Cards of very different lengths run down two columns, so that a short one
+   leaves no gap beside a long one. */
 .al-history .timeline {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  columns: 2;
+  column-gap: 20px;
+}
+
+.al-history .timeline > * {
+  margin-bottom: 20px;
+  break-inside: avoid;
+}
+
+.al-history .timeline > :only-child {
+  column-span: all;
 }
 
 .al-history .prod-card {
@@ -2312,7 +2426,7 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     gap: 18px;
   }
 
-  .al-work-description {
+  .al-work-about {
     grid-column: 1;
   }
 
@@ -2345,7 +2459,10 @@ main[data-design="library"] .astor-buy-button.is-unavailable {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  .al-history .timeline,
+  .al-history .timeline {
+    columns: 1;
+  }
+
   .al-history :is(.book-depth-grid, .astor-context-grid, .catalogue-essays, .astor-reading-grid, .reading-grid, .text-grid, .astor-movement-grid, .astor-character-grid, .book-context-essays, .book-grid, .book-close-reading-grid, .book-movement-grid, .portrait-grid, .book-document-gallery, .record-list, .book-details) {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -5328,15 +5445,6 @@ main.al-hub .study-card p:not([class]) {
   line-height: 1.55;
 }
 
-/* The first lines of each description; the rest is on the book's page. */
-main.al-hub :is(.collection-entry, .hub-book) > div > p:not([class]) {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 5;
-  line-clamp: 5;
-}
-
 main.al-hub :is(.collection-entry-links, .hub-book-links) {
   margin-top: auto !important;
   padding-top: 20px;
@@ -5439,7 +5547,7 @@ main.al-hub .shakespeare-reading-room-head h2 {
   line-height: 1.1;
 }
 
-main.al-hub .shakespeare-reading-room-head > div:last-child {
+main.al-hub .shakespeare-reading-room-head > div + div {
   display: flex;
   flex-direction: column;
   color: var(--al-ink-2);
@@ -5447,7 +5555,7 @@ main.al-hub .shakespeare-reading-room-head > div:last-child {
   text-align: right;
 }
 
-main.al-hub .shakespeare-reading-room-head > div:last-child strong {
+main.al-hub .shakespeare-reading-room-head > div + div strong {
   color: var(--al-ink);
   font-weight: 700;
 }
@@ -6136,7 +6244,7 @@ main.al-hub .catalog-empty {
     font-size: 16px;
   }
 
-  main.al-hub .shakespeare-reading-room-head > div:last-child {
+  main.al-hub .shakespeare-reading-room-head > div + div {
     text-align: left;
   }
 
@@ -7910,5 +8018,133 @@ main.al-hub-author .author-sources .source-list {
 
   .al-guide .guide-body {
     overflow-wrap: break-word;
+  }
+}
+
+/* Long pages on a phone: a shelf of 173 covers runs three abreast, the genre
+   index on the Shakespeare page is five links to the shelves below it, and a
+   book's history opens a part at a time (assets/site.js makes the parts). */
+.al-fold {
+  border-top: 1px solid var(--al-rule);
+}
+
+.al-fold:last-child {
+  border-bottom: 1px solid var(--al-rule);
+}
+
+.al-fold > summary {
+  min-height: 60px;
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  list-style: none;
+  cursor: pointer;
+}
+
+.al-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.al-fold > summary::after {
+  width: 10px;
+  height: 10px;
+  margin-right: 4px;
+  flex: none;
+  border: solid var(--al-accent);
+  border-width: 0 2px 2px 0;
+  content: "";
+  transform: translateY(-3px) rotate(45deg);
+}
+
+.al-fold[open] > summary::after {
+  transform: translateY(3px) rotate(225deg);
+}
+
+.al-fold > summary :is(h2, h3) {
+  margin: 0 !important;
+  font-size: 21px;
+}
+
+.al-fold > summary:focus-visible {
+  outline: 3px solid var(--al-accent);
+  outline-offset: 3px;
+}
+
+.al-fold-body {
+  padding: 8px 0 32px;
+}
+
+@media (max-width: 700px) {
+  main.al-hub .catalog-grid[data-view="covers"] {
+    grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+    gap: 32px 14px;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-cover {
+    margin-bottom: 12px;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-collection {
+    display: none;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-card :is(h2, h3) {
+    font-size: 16px;
+    line-height: 1.2;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-author {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 14px;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-meta {
+    margin-top: 2px !important;
+    font-size: 14px;
+  }
+
+  main.al-hub .catalog-grid[data-view="covers"] .catalog-meta a {
+    padding: 6px 0;
+    display: inline-block;
+  }
+
+  main.al-hub .shakespeare-reading-table {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+  }
+
+  main.al-hub .shakespeare-reading-table article {
+    margin: 0;
+    padding: 0;
+  }
+
+  main[data-design="library"].al-hub .shakespeare-reading-table article > a {
+    display: none;
+  }
+
+  main.al-hub .shakespeare-reading-table h3 {
+    margin: 0;
+  }
+
+  main[data-design="library"].al-hub .shakespeare-reading-table h3 a {
+    padding: 8px 0;
+    display: inline-block;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+
+  :is(.book-breadcrumb, .al-work-routes, .guide-more, .guide-quote-tags, .book-end-nav) a {
+    padding-block: 5px;
+  }
+
+  .book-breadcrumb {
+    align-items: center;
   }
 }

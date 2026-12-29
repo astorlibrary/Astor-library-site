@@ -2,14 +2,16 @@
 import json, os
 root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 inv = json.load(open(os.path.join(root, 'assets/art/inventory.json')))
-order = ['bonfire-night', 'christmas', 'halloween', 'autumn', 'winter', 'spring', 'summer', 'valentines-day', 'fourth-of-july', 'works']
+order = ['bonfire-night', 'christmas', 'halloween', 'autumn', 'winter', 'spring', 'summer', 'valentines-day', 'fourth-of-july', 'occasions', 'works']
 names = {'bonfire-night': 'A Victorian Bonfire Night', 'christmas': 'Christmas', 'halloween': 'Halloween', 'autumn': 'Autumn', 'winter': 'Winter',
-         'spring': 'Spring', 'summer': 'Summer', 'valentines-day': "Valentine's Day", 'fourth-of-july': 'Fourth of July', 'works': 'Individual works: Macbeth'}
+         'spring': 'Spring', 'summer': 'Summer', 'valentines-day': "Valentine's Day", 'fourth-of-july': 'Fourth of July', 'occasions': 'Occasions on the homepage', 'works': 'Individual works: Macbeth'}
 L = ["# Artwork inventory\n",
 "Every picture used in the Seasonal Library, the homepage seasonal supplement and the pages of individual works. Each one is a genuine historical print, drawing or printed page, held by a named institution and checked individually for commercial use. Nothing is generated, redrawn or retouched.\n",
-"The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py), and for the four pictures added in December 2026 in [`artwork/add.py`](artwork/add.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows the pictures of the first redesign at a glance.\n",
+"The machine-readable record is [`assets/art/inventory.json`](../../assets/art/inventory.json). The site reads captions and credits from it, so this page and the published credits cannot drift apart. The crops and the encoding settings are in [`artwork/catalogue.py`](artwork/catalogue.py) and [`artwork/process.py`](artwork/process.py), and for the four pictures added in December 2026 in [`artwork/add.py`](artwork/add.py), and for the homepage's occasions in [`artwork/add_occasions.py`](artwork/add_occasions.py); this page is written by [`artwork/write_md.py`](artwork/write_md.py). [`artwork-contact-sheet.jpg`](artwork-contact-sheet.jpg) shows the pictures of the first redesign at a glance.\n",
 "## How rights were checked\n",
 "- **The Metropolitan Museum of Art (Open Access).** Each object record was read through the Met's collection API and used only where `isPublicDomain` is true. The Met releases these images under CC0, so they may be used commercially without permission or fee.",
+"- **The Cleveland Museum of Art (Open Access).** Each record was read through the museum's Open Access API and used only where its share licence is CC0, which permits commercial use without permission or fee.",
+"- **New York Public Library, via the Internet Archive.** The 1894 *Pride and Prejudice* is recorded by the Archive as `NOT_IN_COPYRIGHT`. Hugh Thomson died in 1920.",
 "- **Wellcome Collection.** Each image's licence was read from the Wellcome catalogue API. All of them carry the Public Domain Mark, which means no known copyright restrictions and permits commercial use.",
 "- **Smithsonian (National Portrait Gallery and Smithsonian American Art Museum).** Each record was read through the Smithsonian Open Access API and used only where the record and its image are both marked CC0, which permits commercial use without permission or fee.",
 "- **British Library.** The scans on Wikimedia Commons are the Library's own releases, of 1843 plates. *Mr Fezziwig's Ball* is marked CC0. *Marley's Ghost* is marked public domain.",

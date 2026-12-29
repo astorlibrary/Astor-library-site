@@ -45,7 +45,13 @@ const alt = {
   'quidor-headless-horseman-1858': 'Moonlight on a forest road: Ichabod Crane clings to his bolting white horse as the headless rider on a black horse lifts a pumpkin to throw.',
   'holst-frankenstein-1831': 'The creature sits up on the floor of a dark study among bones and an open book, staring at his own body, while Victor Frankenstein looks back in horror from the doorway.',
   'bouve-fugitives-song-1845': 'A sheet-music cover: Frederick Douglass, barefoot in a striped shirt with a bundle on a stick, flees through woods while riders follow on the far bank of a river. The dedication to him is lettered beneath.',
-  'leech-chimes-new-years-dance-1845': 'A printed page: neighbours dance in the New Year, led by an old man and a stout woman in a bonnet, while a man beats a drum above them. Lines of the story run beside the picture.'
+  'leech-chimes-new-years-dance-1845': 'A printed page: neighbours dance in the New Year, led by an old man and a stout woman in a bonnet, while a man beats a drum above them. Lines of the story run beside the picture.',
+  'blake-innocence-title-1789': 'Beneath the painted words ‘Songs of Innocence’, a woman sits under an apple tree with a book open in her lap while two children lean in to read it.',
+  'blake-innocence-introduction-1789': 'A hand-lettered page: the poem ‘Introduction’, which begins ‘Piping down the valleys wild’, between two columns of twisting stems coloured orange, green and blue.',
+  'thomson-pride-prejudice-ch34-1894': 'In a neat parlour, Darcy stands by the fireplace, leaning forward with his hands clasped, and Elizabeth looks up at him from an armchair.',
+  'rackham-grove-or-green-1908': 'Titania in a blowing blue cloak and Oberon in a red one confront each other on a windy hillside under storm clouds, with fairies crouching in the grass.',
+  'nevinson-returning-to-the-trenches-1916': 'A dense column of soldiers with rifles and heavy packs leans forward on the march, drawn in sharp overlapping angles so that they run together.',
+  'homer-thanksgiving-dinner-1858': 'A large family sits at a long table while a man standing at the head carves the turkey, with children eating at a small table in front.'
 };
 
 // home: the picture the homepage prints while the collection is in season.

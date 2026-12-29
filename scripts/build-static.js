@@ -16,7 +16,7 @@ const { plainHubPage } = require('./hub-pages');
 const { useHubDesign } = require('./hub-design');
 const { usePassageDesign } = require('./passage-design');
 const { passageRoutes } = require('./passage-routes');
-const { searchDescription } = require('./text-excerpt');
+const { openingSentences, searchDescription } = require('./text-excerpt');
 const { astorHomeCalendar } = require('./home-calendar-rules');
 const { astorHomeFeature } = require('./home-feature-rules');
 const { leadingSeason, withLeader } = require('./season-order');
@@ -61,6 +61,7 @@ const navigationVersion = require('crypto').createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'assets/navigation.css')))
   .update(fs.readFileSync(path.join(root, 'assets/astor/palette.mjs')))
   .digest('hex').slice(0, 10);
+const { copyProApp, useProApp, useProLaunch, hideProPage } = require('./build-pro');
 const outDir = path.join(root, 'dist');
 const SITE_URL = 'https://astorlibrary.com';
 const discoveryFile = path.join(root, 'assets', 'content-index.json');
@@ -792,7 +793,9 @@ function shakespeareByGenre(html) {
     .map(([name, links]) => '<article><h3><a href="#' + genreId(name) + '">' + name + '</a></h3>' + links.join('') + '</article>').join('') + '</div>';
   html = html
     .replace(/<div class="shakespeare-reading-table">[\s\S]*?<\/div>(?=<div class="button-row">)/, table)
-    .replace('<h2 id="shakespeare-room-title">Browse the plays by genre.</h2>', '<h2 id="shakespeare-room-title">The plays and poems by genre</h2>');
+    .replace('<h2 id="shakespeare-room-title">Browse the plays by genre.</h2>', '<h2 id="shakespeare-room-title">The plays and poems by genre</h2>')
+    // The heading and the page's own count already say both of these.
+    .replace(/(<div class="shakespeare-reading-room-head"><div>)<p class="kicker">[^<]*<\/p>(<h2\b[^>]*>[^<]*<\/h2><\/div>)<div>[\s\S]*?<\/div>(?=<\/div>)/, '$1$2');
 
   // The shelf below the panel had run in the order the editions were added
   // to the catalogue (Julius Caesar, Romeo and Juliet, Henry VI Part 3, Much
@@ -856,7 +859,7 @@ function markCollectionPage(html, source) {
       '<a class="collection-entry-cover" href="' + escapeHtml(page) + '" tabindex="-1" aria-hidden="true">' + image + '</a>' +
       '<div><' + titleTag + '><a href="' + escapeHtml(page) + '"><em>' + escapeHtml(book.title) + '</em></a></' + titleTag + '>' +
       (author ? '<p class="collection-entry-author">' + author + '</p>' : '') +
-      '<p>' + description + '</p>' +
+      '<p>' + openingSentences(description) + '</p>' +
       (buy ? '<p class="collection-entry-links"><a href="' + escapeHtml(buy) + '" rel="noopener">Buy on Amazon</a></p>' : '') +
       '</div></article>';
   });
@@ -909,7 +912,7 @@ function plainSpecialistShelf(html) {
       return '<article class="specialist-volume-card collection-entry">' +
         '<a class="collection-entry-cover" href="' + page + '" tabindex="-1" aria-hidden="true">' + image + '</a>' +
         '<div>' + volume + '<h2><a href="' + page + '">' + name + '</a></h2>' +
-        '<p>' + description + '</p>' +
+        '<p>' + openingSentences(description) + '</p>' +
         (links ? '<p class="collection-entry-links">' + links + '</p>' : '') +
         '</div></article>';
     });
@@ -1548,6 +1551,9 @@ const LISTED_TITLES = POSSESSIVE_TITLES.concat([
 // italics only where the sentence means the work. Each phrase is matched as
 // written, and the parts in braces are the titles.
 const TITLE_PHRASES = [
+  'In {Mrs Dalloway} a veteran',
+  'counted as his, with {Edward III}',
+  'is in {Michael Robartes and the Dancer}',
   'letter to {The Times}',
   'cut from {The Times}',
   'pasted from {The Times}',
@@ -1926,6 +1932,7 @@ function italiciseProseTitles(html, source) {
 }
 
 function prepareHtml(html, source) {
+  html = hideProPage(html, pageHref(source));
   html = currentSeasonHero(html, source);
   html = currentHomeFeature(html, source);
   html = currentHomeSections(html, source);
@@ -1995,6 +2002,7 @@ function prepareHtml(html, source) {
   html = italiciseProseTitles(html, source);
   html = useLibraryDesign(html);
   html = useAppType(html, pageHref(source));
+  html = useProLaunch(useProApp(html));
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
   return versionAssets(html);
@@ -2047,6 +2055,16 @@ function copyRecursive(source, destination) {
   // The thumbnail manifest is a build-time lookup only; publishing it would also
   // make every original upload look referenced to the dist image prune below.
   if (name === 'book-thumbnails.json') return;
+
+  // The Pro reader is published by scripts/build-pro.js, at an address that
+  // changes with its contents; its reading page has a shell of its own.
+  if (source === path.join(root, 'pro', 'app')) return copyProApp(outDir);
+  if (source === path.join(root, 'pro', 'links.json')) return;
+  if (source === path.join(root, 'pro', 'read', 'index.html')) {
+    fs.mkdirSync(path.dirname(destination), { recursive: true });
+    fs.writeFileSync(destination, useProApp(fs.readFileSync(source, 'utf8')));
+    return;
+  }
 
   if (stat.isDirectory()) {
     fs.mkdirSync(destination, { recursive: true });
@@ -2231,6 +2249,12 @@ fs.writeFileSync(path.join(outDir, '_headers'), `# Astor Library static hosting 
 
 /assets/samples/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/pro/app/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/pro/samples/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
 /account/*
   Cache-Control: private, no-store

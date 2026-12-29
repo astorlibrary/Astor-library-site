@@ -93,7 +93,9 @@ test('every built page picks its theme before any stylesheet and offers the togg
       if (entry.isDirectory()) { if (entry.name !== 'assets') walk(full); } else if (entry.name.endsWith('.html')) pages.push(full);
     }
   };
+  // The Pro reader has its own light, sepia and night pages (tests/pro-pages.test.mjs).
   walk('dist');
+  pages.splice(0, pages.length, ...pages.filter(page => page !== path.join('dist', 'pro', 'read', 'index.html')));
   assert.ok(pages.length > 100);
   for (const page of pages) {
     const html = read(page);
@@ -157,7 +159,9 @@ test('every built page runs the guard after its stylesheets and before the body'
       if (entry.isDirectory()) { if (entry.name !== 'assets') walk(full); } else if (entry.name.endsWith('.html')) pages.push(full);
     }
   };
+  // The Pro reader has its own light, sepia and night pages (tests/pro-pages.test.mjs).
   walk('dist');
+  pages.splice(0, pages.length, ...pages.filter(page => page !== path.join('dist', 'pro', 'read', 'index.html')));
   for (const page of pages) {
     const html = read(page);
     if (/http-equiv=["']refresh["']/i.test(html)) continue;

@@ -1052,3 +1052,19 @@ html body .account-delete-form label { color: var(--h-ink-soft); font: 500 17px/
 html body .account-delete-form label strong { color: var(--h-ink); font-weight: 400; letter-spacing: 0.04em; }
 /* Change sign-in email sat flush against the password field above it. */
 html body .account-setting-card input:not([type="checkbox"]) + .account-submit { margin-top: 20px; }
+
+/* Signed in, on a phone: the dashboard's own rule had taken the side margins
+   away, and the text ran to the edge of the screen. */
+@media (max-width: 420px) {
+  html body .account-shell.is-dashboard .account-main { padding: 0 16px; }
+}
+
+html body .account-membership [data-membership-body] > p,
+html body .account-membership .membership-confirm > p {
+  max-width: 40em;
+  margin: 0 0 18px;
+  font: 400 17px/1.55 var(--h-serif);
+}
+
+html body .account-membership .account-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+html body .account-membership > header h3 { margin-bottom: 10px; }

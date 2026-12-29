@@ -51,4 +51,18 @@ function searchDescription(value, deck = '', min = 90, max = 160) {
   return result;
 }
 
-module.exports = { firstSentence, sentences, searchDescription };
+// A card prints the opening of the book's description, in whole sentences; the
+// rest is on the book's own page. The first sentence is always whole, and the
+// next are added while together they stay about four lines long.
+function openingSentences(html, most = 150) {
+  const [first = '', ...rest] = sentences(String(html).trim());
+  const length = value => value.replace(/<[^>]+>/g, '').replace(/&[#\w]+;/g, 'x').length;
+  let text = first;
+  for (const next of rest) {
+    if (length(text + ' ' + next) > most) break;
+    text += ' ' + next;
+  }
+  return text;
+}
+
+module.exports = { firstSentence, sentences, openingSentences, searchDescription };
