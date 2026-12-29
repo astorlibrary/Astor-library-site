@@ -36,7 +36,9 @@ export function createNotesColumn({ panel, list, text }) {
     const along = to > from ? Math.max(0, Math.min(1, (line - from) / (to - from))) : 0;
     if (set !== null && Math.abs(panel.scrollTop - set) > 1.5) drift += panel.scrollTop - set;
     drift = Math.abs(drift) < 1 ? 0 : drift * .9;
-    panel.scrollTop = limit(start + along * (end - start) - (line - area.top) + drift);
+    // Nothing has gone by at the head of the section, so the first note is still first.
+    const gone = Math.max(0, Math.min(1, (area.top - top(text)) / (line - area.top)));
+    panel.scrollTop = limit(gone * (start + along * (end - start) - (line - area.top)) + drift);
     set = panel.scrollTop;
   }
   function follow() { frame ||= requestAnimationFrame(place); }

@@ -297,7 +297,7 @@ export function initReadingTools({ edition, reader, navigation: sourceNavigation
     const marks = queryNotebook(editionMarks, { ...notebookFilters, books: [edition], edition: edition.id, sourceOrder });
     notebookFilters.page = Math.max(0, Math.min(notebookFilters.page, Math.ceil(marks.length / 40) - 1));
     const offset = notebookFilters.page * 40;
-    notebookCount.textContent = marks.length ? `${offset + 1}–${Math.min(offset + 40, marks.length)} of ${marks.length} ${marks.length === 1 ? 'entry' : 'entries'}` : 'No matching entries';
+    notebookCount.textContent = marks.length ? `${marks.length > 40 ? `${offset + 1}–${Math.min(offset + 40, marks.length)} of ` : ''}${marks.length} ${marks.length === 1 ? 'entry' : 'entries'}` : 'No matching entries';
     notebookPaging.hidden = marks.length <= 40; previousEntries.disabled = offset === 0; nextEntries.disabled = offset + 40 >= marks.length;
     notebookControls.hidden = !editionMarks.length;
     notebookList.replaceChildren();

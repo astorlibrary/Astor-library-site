@@ -27,7 +27,7 @@ let view = ['shelf','notebook','account','reading','browse'].includes(params.get
 const defaultSort=view==='reading'?'recent':'title';
 let books = [], limit = /^\d+$/.test(params.get('show')||'')?Math.max(24,Math.min(10000,Number(params.get('show')))):24, query = (params.get('q') || '').slice(0,200), filter = ['all','novel','drama','poetry','seasonal'].includes(params.get('kind'))?params.get('kind'):'all', sort = ['title','author',...(['shelf','reading'].includes(view)?['recent']:[])].includes(params.get('sort'))?params.get('sort'):defaultSort;
 let collection=params.get('collection')||'',author=params.get('author')||'';
-let grid, resultCount, more, continueArea, editorialShelf, headingTitle, headingLede, facetSummary, refinementSummary;
+let grid, resultCount, more, continueArea, editorialShelf, headingTitle, headingLede, facetSummary, refinementSummary, catalogueTools;
 const activityLabels = [['all','All saved books'],['with-place','With a reading place'],['without-place','Without a reading place'],['with-passages','With saved passages'],['with-notes','With my notes']];
 let activity = view==='shelf' && activityLabels.some(([value])=>value===params.get('activity')) ? params.get('activity') : 'all';
 let layout = params.get('layout')==='catalogue' ? 'catalogue' : 'covers';
@@ -119,7 +119,7 @@ function render() {
   const display=node('div','catalogue-display catalog-view');display.setAttribute('role','group');display.setAttribute('aria-label','Display books');
   for(const [value,label]of [['covers','Covers'],['catalogue','List']]){const control=button(label,()=>{layout=value;setLayout();for(const child of display.querySelectorAll('button'))child.setAttribute('aria-pressed',String(child===control));updateURL();});control.setAttribute('aria-pressed',String(layout===value));display.append(control);}
   const kinds=node('div','pro-band-row');kinds.append(filters,display);
-  tools.append(row,kinds,refinements,facetSummary);
+  tools.append(row,kinds,refinements,facetSummary);catalogueTools=tools;
 
   if(view!=='reading'){continueArea=node('section','continue-area');continueArea.setAttribute('aria-label','Continue reading');root.append(continueArea);renderContinue();}
   const catalogue=node('section','catalogue-section');catalogue.id='catalogue';catalogue.setAttribute('aria-label','Books');
@@ -174,6 +174,8 @@ function renderResults(snapshot = loadLibrary()){
   const index=indexLibraryActivity(books,state),base=filterCatalogue(books,{query,kind:filter,collection,author,sort,view,saved:state.saved,progress:state.progress});
   const matches=filterLibraryActivity(base,{index,activity:view==='shelf'?activity:'all',sort:['shelf','reading'].includes(view)?sort:'title'});
   if(activityField){activityField.disabled=!catalogueReady;const counts=libraryActivityCounts(base,index);for(const option of activityField.options){const label=activityLabels.find(([value])=>value===option.value)[1];option.textContent=`${label} (${counts[option.value]})`;}activityField.value=activity;}
+  // With nothing saved, or nothing read, there is nothing to look through.
+  if(catalogueTools)catalogueTools.hidden=['shelf','reading'].includes(view)&&catalogueReady&&!books.some(book=>view==='shelf'?state.saved?.includes?.(book.id):state.progress?.[book.id]);
   updateCatalogueHeading();if(editorialShelf)editorialShelf.hidden=Boolean(query.trim()||filter!=='all'||collection||author);facetSummary.hidden=!collection&&!author;const facetCount=Number(Boolean(collection))+Number(Boolean(author))+Number(view==='shelf'&&activity!=='all');refinementSummary.textContent=`Filters${facetCount?` (${facetCount})`:''}`;
   const nextFacets=JSON.stringify([collection,author]);if(facetSignature!==nextFacets){facetSignature=nextFacets;facetSummary.replaceChildren();
   for(const [name,value]of [['collection',collection],['author',author]])if(value){const clear=button(value.length>70?value.slice(0,67)+'…':value,()=>{if(name==='collection')collection='';else author='';const field=root.querySelector(`[aria-label="${name==='collection'?'Collection':'Author'}"]`);if(field)field.value='';limit=24;renderResults();updateURL();if(field?.getClientRects().length)field.focus({preventScroll:true});else refinementSummary.focus({preventScroll:true});},'catalogue-filter-clear');clear.title=value;clear.setAttribute('aria-label',`Remove ${name} filter: ${value}`);clear.append(node('span','', ' ×'));facetSummary.append(clear);}}

@@ -36,7 +36,7 @@ export function initReaderContents({ edition, reader, layout, editionLabel = edi
     }, 'reader-contents-reveal');
     const controls = node('div', 'reader-contents-controls');
     const searchLabel = node('div', 'reader-contents-search');
-    const search = node('input'); search.type = 'search'; search.maxLength = 200; search.autocomplete = 'off'; search.placeholder = 'Find in the contents';
+    const search = node('input'); search.type = 'search'; search.maxLength = 200; search.autocomplete = 'off'; search.placeholder = 'Find a section';
     search.setAttribute('aria-label', 'Find in the contents'); searchLabel.append(search);
     const partLabel = node('div', 'reader-contents-part');
     const part = node('select'); part.setAttribute('aria-label', 'Part'); part.append(new Option('All parts', 'all'));

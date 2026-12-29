@@ -205,6 +205,8 @@
   #app[data-annotations="off"][data-reading-measure="wide"] .reader-layout { grid-template-columns: 184px minmax(0, 52rem) minmax(0, 184px); }
 }
 body[data-reading-focus="on"] :is(.edition-nav, .annotations-panel) { display: none; }
+/* The bar keeps the way back, the book and place, the type settings and the way out. */
+body[data-reading-focus="on"] :is(.contents-button, .reader-search-trigger, .personal-reading-tools, .reader-account, .reader-band-cover) { display: none; }
 body[data-reading-focus="on"] #app .reader-layout { grid-template-columns: minmax(0, 1fr); }
 body[data-reading-focus="on"] .reading-page { width: 100%; max-width: 42rem; margin-inline: auto; }
 
