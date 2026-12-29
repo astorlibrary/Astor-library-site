@@ -7,8 +7,9 @@
 //
 // corrections.json is a list of { "edition", "note", "was", "body" }. "was" is
 // the note as it stood, so that a correction never lands on a note somebody has
-// since rewritten. The edition is checked before it is saved. Then run
-// publish.mjs to send it to readers.
+// since rewritten. It can be a list, for a note that has been corrected before.
+// The edition is checked before it is saved. Then run publish.mjs to send it to
+// readers.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
@@ -35,7 +36,7 @@ if (values.find) {
     if (!editions.has(item.edition)) editions.set(item.edition, read(item.edition));
     const target = notesOf(editions.get(item.edition)).find(({ note }) => note.id === item.note)?.note;
     if (!target) { problems.push(`${item.edition}: there is no note ${item.note}`); continue; }
-    if (item.was !== undefined && item.was !== target.body && target.body !== item.body) { problems.push(`${item.edition} ${item.note}: the note has changed since this correction was written`); continue; }
+    if (item.was !== undefined && ![item.was, item.body].flat().includes(target.body)) { problems.push(`${item.edition} ${item.note}: the note has changed since this correction was written`); continue; }
     target.body = item.body.trim();
     // Italic and bold are marked by position, so they go when the words do.
     if (target.bodyMarks) delete target.bodyMarks;
