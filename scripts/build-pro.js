@@ -67,8 +67,8 @@ const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 function useProLaunch(html) {
   html = proPublic ? html.replace(/<!--\/?pro-->/g, '') : html.replace(/<!--pro-->[\s\S]*?<!--\/pro-->/g, '');
   return html.replace('<!--pro-seller-->', config.seller
-    ? 'Astor Pro is sold by ' + escape(config.seller) + '.'
-    : 'The name and postal address of the seller will be printed here before membership opens.');
+    ? 'Astor Pro is published by ' + escape(config.seller) + '.'
+    : 'The name and postal address of the publisher will be printed here before membership opens.');
 }
 
 /** The pages at /pro/ and /pro/terms/ are for search engines only once public. */

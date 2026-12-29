@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import test from 'node:test';
 import { createProWorld } from './helpers/pro-world.mjs';
 
@@ -148,12 +149,49 @@ test('the order states the price, the renewal and the refund before the reader p
   assert.equal(month.line_items[0].price_data.unit_amount, '299');
   assert.equal(month.line_items[0].price_data.recurring.interval, 'month');
   assert.equal(month.submit_type, 'pay');
-  assert.match(month.custom_text.submit.message, /each month until you cancel/);
   assert.equal(year.line_items[0].price_data.unit_amount, '2400');
   assert.equal(year.mode, 'payment');
-  assert.match(year.custom_text.submit.message, /does not renew/);
-  const abroad = w.browser({ country: 'FR' }); await abroad.signIn(EMAIL);
-  assert.equal((await abroad.post('/api/pro/checkout', { plan: 'year' })).status, 403);
+  // The payment page is Stripe's own, so the promise is made beside the button.
+  const page = fs.readFileSync(new URL('../pro/index.html', import.meta.url), 'utf8');
+  assert.match(page, /<input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2\.99<\/span> every month until I cancel/);
+  assert.match(page, /It does not renew, so there is nothing to cancel/);
+  assert.match(page, /within 14 days and you can have all your money back/);
+});
+
+test('membership is sold across the world, in dollars with tax added in America and in sterling with tax included elsewhere', async t => {
+  const w = await world(t);
+  const visit = async country => { const reader = w.browser({ country }); await reader.signIn(EMAIL); return reader; };
+  for (const [country, prices, currency, year, month, tax] of [
+    ['GB', { year: '£24', month: '£2.99', note: '' }, 'gbp', '2400', '299', 'inclusive'],
+    ['US', { year: '$29.99', month: '$3.99', note: 'plus any sales tax' }, 'usd', '2999', '399', 'exclusive'],
+    ['FR', { year: '£24', month: '£2.99', note: 'or the same in your own currency' }, 'gbp', '2400', '299', 'inclusive'],
+    ['BR', { year: '£24', month: '£2.99', note: 'or the same in your own currency' }, 'gbp', '2400', '299', 'inclusive']
+  ]) {
+    const reader = await visit(country);
+    const shop = (await reader.call('/api/pro/session')).body.sales;
+    assert.equal(shop.here, true, country);
+    assert.deepEqual(shop.prices, prices, country);
+    for (const [plan, amount] of [['year', year], ['month', month]]) {
+      assert.equal((await reader.post('/api/pro/checkout', { plan })).status, 200, `${country} ${plan}`);
+      const order = [...w.stripe.sessions.values()].at(-1).params, price = order.line_items[0].price_data;
+      assert.deepEqual([price.currency, price.unit_amount, price.tax_behavior, order.managed_payments.enabled], [currency, amount, tax, 'true'], `${country} ${plan}`);
+    }
+  }
+  const refused = await visit('KP');
+  assert.equal((await refused.call('/api/pro/session')).body.sales.here, false);
+  assert.equal((await refused.post('/api/pro/checkout', { plan: 'year' })).status, 403);
+});
+
+test('an American member is told the dollar price, wherever they read', async t => {
+  const w = await world(t);
+  const home = w.browser({ country: 'US' }); await home.signIn(EMAIL);
+  await home.post('/api/pro/checkout', { plan: 'month' });
+  w.pay([...w.stripe.sessions.keys()].at(-1));
+  await w.deliverAll();
+  assert.match(w.mail[0].text, /at \$3\.99 a month, plus any sales tax\./);
+  assert.match(w.mail[0].text, /LINK\.COM\*/);
+  assert.equal((await home.call('/api/pro/session')).body.price, '$3.99 a month, plus any sales tax');
+  assert.equal((await w.reader.call('/api/pro/session')).body.price, '$3.99 a month, plus any sales tax', 'the price does not change on a trip to Britain');
 });
 
 test('deleting an account ends its subscription first, and removes every record', async t => {

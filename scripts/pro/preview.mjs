@@ -62,7 +62,7 @@ function payPage(url) {
     return Response.redirect(session.params.success_url.replace('{CHECKOUT_SESSION_ID}', session.id), 303);
   }
   const line = session.params.line_items[0].price_data;
-  return new Response(`<!doctype html><meta name="viewport" content="width=device-width"><title>Stand-in payment page</title><body style="font:18px/1.6 system-ui;max-width:34rem;margin:4rem auto;padding:0 1rem"><h1>Stand-in payment page</h1><p>£${(line.unit_amount / 100).toFixed(2)}${line.recurring ? ' a month' : ''}</p><p>${session.params.custom_text.submit.message}</p>${choice ? '<p><strong>The card was declined.</strong></p>' : ''}<p><a href="?card=good">Pay with a good card</a> · <a href="?card=declined">Pay with a card that is declined</a> · <a href="${session.params.cancel_url}">Go back</a></p>`, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+  return new Response(`<!doctype html><meta name="viewport" content="width=device-width"><title>Stand-in payment page</title><body style="font:18px/1.6 system-ui;max-width:34rem;margin:4rem auto;padding:0 1rem"><h1>Stand-in payment page</h1><p>${line.currency === 'usd' ? '$' : '£'}${(line.unit_amount / 100).toFixed(2)}${line.recurring ? ' a month' : ''}${line.tax_behavior === 'exclusive' ? ', plus any sales tax' : ''}</p>${choice ? '<p><strong>The card was declined.</strong></p>' : ''}<p><a href="?card=good">Pay with a good card</a> · <a href="?card=declined">Pay with a card that is declined</a> · <a href="${session.params.cancel_url}">Go back</a></p>`, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
 }
 
 http.createServer(async (incoming, outgoing) => {

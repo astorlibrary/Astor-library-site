@@ -93,7 +93,7 @@ export function membershipFromSubscription(subscription, now = new Date()) {
   const stops = seconds(subscription.cancel_at) || (subscription.cancel_at_period_end ? end : null);
   const base = {
     kind: 'membership', source: 'stripe', userId: user, externalId: subscription.id,
-    plan: subscription.metadata.plan || 'month', startedAt: iso(seconds(subscription.start_date) || seconds(subscription.created)),
+    plan: subscription.metadata.plan || 'month', prices: subscription.metadata.prices || 'gb', startedAt: iso(seconds(subscription.start_date) || seconds(subscription.created)),
     periodEnd: iso(end), providerAt: now.toISOString()
   };
   if (['active', 'trialing'].includes(subscription.status)) {
@@ -114,6 +114,6 @@ export function passFromCheckout(session, plan, now = new Date()) {
   return {
     kind: 'pass', source: 'stripe', userId: user, externalId: session.id,
     paymentRef: typeof session.payment_intent === 'string' ? session.payment_intent : session.payment_intent?.id,
-    plan: plan.id, months: plan.months, providerAt: now.toISOString()
+    plan: plan.id, prices: session.metadata.prices || 'gb', months: plan.months, providerAt: now.toISOString()
   };
 }

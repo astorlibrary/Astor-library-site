@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Astor Pro: annotated books to read on screen | Astor Library</title>
-  <meta name="description" content="The complete text of more than 140 Astor editions to read on screen, with the notes beside the lines they explain. The opening of every book is free.">
+  <meta name="description" content="The complete text of more than 160 Astor editions to read on screen, with the notes beside the lines they explain. The opening of every book is free.">
   <link rel="canonical" href="https://astorlibrary.com/pro/">
   <link rel="stylesheet" href="/assets/pro.css">
   <script defer src="/assets/pro.js"></script>
@@ -14,7 +14,7 @@
 <main id="main-content" class="pro-home" data-design="library">
   <section class="pro-opening">
     <h1>The whole book, with the notes beside it.</h1>
-    <div><p class="pro-opening-lede">Astor Pro has the complete text of more than 140 Astor editions to read on a phone, tablet or computer. The opening of every book is free, and you do not need an account to read it.</p>
+    <div><p class="pro-opening-lede">Astor Pro has the complete text of more than 160 Astor editions to read on a phone, tablet or computer. The opening of every book is free, and you do not need an account to read it.</p>
     <p class="pro-buttons"><a class="al-button" href="/pro/library/">Browse the library</a><a class="al-button is-quiet" href="#join">Membership</a></p></div>
   </section>
 
@@ -69,14 +69,17 @@
     <div class="pro-plans">
       <form class="pro-plan" data-pro-plan="year">
         <h3>A year</h3>
-        <p class="pro-price">£24</p>
+        <p class="pro-price"><span data-pro-price="year">£24</span></p>
+        <p class="pro-price-note" data-pro-price-note hidden></p>
         <p>One payment for twelve months. It does not renew, so there is nothing to cancel.</p>
         <button class="al-button" type="submit">Join for a year</button>
       </form>
       <form class="pro-plan" data-pro-plan="month">
         <h3>Month by month</h3>
-        <p class="pro-price">£2.99 <small>a month</small></p>
+        <p class="pro-price"><span data-pro-price="month">£2.99</span> <small>a month</small></p>
+        <p class="pro-price-note" data-pro-price-note hidden></p>
         <p>Renews every month until you cancel, which you can do on your account page.</p>
+        <label class="pro-consent"><input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2.99</span> every month until I cancel.</span></label>
         <button class="al-button" type="submit">Join by the month</button>
       </form>
     </div>
@@ -84,9 +87,9 @@
     <ul class="pro-facts">
       <li>Change your mind within 14 days and you can have all your money back, for any reason, from your account page.</li>
       <li>You need an Astor Library account, and to be 18 or over to pay. A parent or guardian can join for a younger reader.</li>
-      <li>Membership is on sale in the United Kingdom only for now. It does not include printed books.</li>
+      <li>You can join from almost anywhere in the world. Membership does not include printed books.</li>
       <li>If you leave, your notes stay in your account and you can still download them.</li>
-      <li>Payment is handled by Stripe. We never see your card number.</li>
+      <li>Payment is handled by Stripe, through its service Link. Your card statement will show LINK.COM* and our name. We never see your card number.</li>
     </ul>
     <p class="pro-more"><a href="/pro/terms/">Membership terms</a></p>
   </section>

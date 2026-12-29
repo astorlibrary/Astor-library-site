@@ -31,11 +31,17 @@
     let session;
     const known = call('session').then(value => {
       session = value;
+      for (const price of section.querySelectorAll('[data-pro-price]')) price.textContent = value.sales.prices[price.dataset.proPrice];
+      const { note } = value.sales.prices;
+      for (const line of section.querySelectorAll('[data-pro-price-note]')) {
+        line.textContent = note && `${note[0].toUpperCase()}${note.slice(1)}.`;
+        line.hidden = !note;
+      }
       if (value.entitlement?.active) {
         const renews = value.entitlement.membership.renews;
         say(status, `You are a member. ${renews ? 'You can look after your membership on your account page.' : `Your membership runs until ${day(value.entitlement.membership.accessUntil)}.`}`);
       } else if (!value.sales.open) stop('Membership is not open yet. The opening of every book is free to read now.');
-      else if (!value.sales.here) stop('Membership is on sale only in the United Kingdom for now. The opening of every book is free to read wherever you are.');
+      else if (!value.sales.here) stop('Stripe, which takes our payments, cannot take one from the country you are in. The opening of every book is free to read wherever you are.');
     }).catch(error => say(status, error.message, 'error'));
     for (const form of forms) {
       form.addEventListener('submit', async event => {
@@ -93,7 +99,7 @@
         if (membership.status === 'past_due') {
           lines.push(`Your last payment did not go through. You can go on reading until ${day(membership.accessUntil)}. We will try the card again before then; if it has changed, tell us the new one.`);
         } else if (membership.renews) {
-          lines.push(`Monthly membership, £2.99 a month. The next payment is on ${day(membership.periodEnd)}.`);
+          lines.push(`Monthly membership at ${session.price}. The next payment is on ${day(membership.periodEnd)}.`);
         } else {
           lines.push(`Your membership runs until ${day(membership.accessUntil)}. It will not renew and no more money will be taken.`);
         }

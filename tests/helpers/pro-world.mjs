@@ -122,7 +122,12 @@ export async function createProWorld(overrides = {}) {
     if (method === 'POST' && path === 'checkout/sessions') {
       const line = params.line_items[0];
       if (!stripe.customers.has(params.customer)) return refuse(400, 'resource_missing', 'No such customer');
-      if (line.price_data.currency !== 'gbp' || line.price_data.product !== 'prod_test') return refuse(400, 'bad', 'price');
+      if (!['gbp', 'usd'].includes(line.price_data.currency) || line.price_data.product !== 'prod_test') return refuse(400, 'bad', 'price');
+      // What Stripe does not allow when it is the seller:
+      // https://docs.stripe.com/payments/managed-payments/update-checkout
+      if (params.managed_payments?.enabled !== 'true') return refuse(400, 'bad', 'not sold through Managed Payments');
+      const barred = ['adaptive_pricing', 'automatic_tax', 'tax_id_collection', 'payment_method_configuration', 'payment_method_types', 'excluded_payment_method_types', 'customer_update', 'shipping_address_collection', 'shipping_options', 'custom_text', 'invoice_creation'].filter(name => params[name]);
+      if (barred.length || params.payment_intent_data?.statement_descriptor || params.payment_intent_data?.receipt_email || params.subscription_data?.invoice_settings) return refuse(400, 'parameter_unknown', `not with Managed Payments: ${barred}`);
       if ((params.mode === 'subscription') !== Boolean(line.price_data.recurring)) return refuse(400, 'bad', 'mode');
       const session = { id: make('cs_test'), object: 'checkout.session', mode: params.mode, status: 'open', payment_status: 'unpaid', customer: params.customer, metadata: params.metadata, amount_total: Number(line.price_data.unit_amount), params, url: 'https://checkout.stripe.test/pay' };
       stripe.sessions.set(session.id, session); return done(session);

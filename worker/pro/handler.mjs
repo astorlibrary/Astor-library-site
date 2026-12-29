@@ -7,7 +7,7 @@
 import { createClient } from '@supabase/supabase-js';
 import { parseCookie } from 'cookie';
 import { endingLetter, mailConfigured, reminderLetter, sendMail, welcomeLetter } from './mail.mjs';
-import { NOT_AVAILABLE_IN, PLANS, REFUND_DAYS, SALES_COUNTRIES, TERMS_VERSION } from './plans.mjs';
+import { NOT_AVAILABLE_IN, NOT_SOLD_IN, PLANS, PRICES, pricesFor, REFUND_DAYS, statedPrice, TERMS_VERSION } from './plans.mjs';
 import { issuePass, isValidPassSecret, PASS_COOKIE, readPass } from './pass.mjs';
 import { membershipFromSubscription, passFromCheckout, stripeClient, StripeError, verifyWebhook } from './stripe.mjs';
 
@@ -225,7 +225,8 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (request.method !== 'GET') throw new PublicError('Method not allowed.', 405);
     const sales = salesState(env);
     const country = countryOf(request);
-    const shop = { open: sales.open && sales.mode === 'live', here: !country || SALES_COUNTRIES.includes(country) };
+    const prices = pricesFor(country), list = PRICES[prices];
+    const shop = { open: sales.open && sales.mode === 'live', here: !NOT_SOLD_IN.includes(country), prices: { year: list.year.text, month: list.month.text, note: list.note } };
     if (!configured(env)) return json({ configured: false, user: null, entitlement: null, sales: shop });
     let client;
     try { client = readerClient(request, env); } catch { return json({ configured: true, user: null, entitlement: null, sales: shop }); }
@@ -237,6 +238,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const started = entitlement?.membership?.startedAt;
     return client.apply(json({
       configured: true, user: { id: user.id, email: user.email || '' }, sales: shop,
+      ...(entitlement?.membership ? { price: statedPrice('month', entitlement.membership.prices) } : {}),
       entitlement: entitlement && { ...entitlement, refundable: Boolean(entitlement.active && entitlement.membership.source === 'stripe' && withinRefund(started)) }
     }));
   }
@@ -270,7 +272,8 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const plan = PLANS[(await readBody(request, 4_096)).plan];
     if (!plan) throw new PublicError('Choose a membership first.', 400);
     const country = countryOf(request);
-    if (country && !SALES_COUNTRIES.includes(country)) throw new PublicError('Astor Pro is on sale only in the United Kingdom for now.', 403);
+    if (NOT_SOLD_IN.includes(country)) throw new PublicError('Stripe, which takes our payments, cannot take one from the country you are in.', 403);
+    const prices = pricesFor(country), list = PRICES[prices];
     const held = await ask(client, 'my_pro_billing');
     const renewing = (held.memberships || []).find(item => item.renews);
     if (renewing) {
@@ -295,19 +298,19 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     for (const session of open.data || []) await stripe.post(`checkout/sessions/${session.id}/expire`, {}).catch(() => {});
 
     const origin = publicOrigin(request, env);
-    const metadata = { user_id: user.id, plan: plan.id, terms: TERMS_VERSION };
+    const metadata = { user_id: user.id, plan: plan.id, prices, terms: TERMS_VERSION };
+    // Stripe is the seller: it adds and pays over sales tax and VAT, sends the
+    // receipt and answers disputes. In return it sets some of the page itself.
     const session = await stripe.post('checkout/sessions', {
+      managed_payments: { enabled: true },
       mode: plan.renews ? 'subscription' : 'payment',
-      customer, client_reference_id: user.id, metadata, locale: 'en-GB', submit_type: 'pay',
+      customer, client_reference_id: user.id, metadata, locale: 'auto', submit_type: 'pay',
       billing_address_collection: 'required',
       line_items: { 0: { quantity: 1, price_data: {
-        currency: 'gbp', unit_amount: plan.pence, product: env.STRIPE_PRODUCT,
+        currency: list.currency, unit_amount: list[plan.id].amount, tax_behavior: list.tax, product: env.STRIPE_PRODUCT,
         ...(plan.renews ? { recurring: { interval: 'month' } } : {})
       } } },
       ...(plan.renews ? { subscription_data: { metadata } } : { payment_intent_data: { metadata, description: `Astor Pro: ${plan.name}` } }),
-      custom_text: { submit: { message: plan.renews
-        ? `You pay ${plan.price} now and ${plan.price} each month until you cancel on your account page. Full refund within ${REFUND_DAYS} days.`
-        : `You pay ${plan.price} once, for twelve months. It does not renew. Full refund within ${REFUND_DAYS} days.` } },
       expires_at: Math.floor(Date.now() / 1000) + 31 * 60,
       success_url: `${origin}/account/?joined={CHECKOUT_SESSION_ID}#membership`,
       cancel_url: `${origin}/pro/#join`
@@ -424,7 +427,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
           ? await applySubscription(env, stripe, idOf(object.subscription), mark.eventId, mark.eventType)
           : await (async () => { const pass = passFromCheckout(object, plan); return pass ? record(env, { ...pass, ...mark }) : { outcome: 'unpaid' }; })();
         if (['duplicate', 'unpaid', 'ignored', 'no-account'].includes(result.outcome)) return result.outcome;
-        await writeTo(env, idOf(object.customer), `welcome-${object.id}`, details => welcomeLetter({ plan: plan.id, periodEnd: result.membership.periodEnd, ...details }));
+        await writeTo(env, idOf(object.customer), `welcome-${object.id}`, details => welcomeLetter({ plan: plan.id, prices: result.membership.prices, periodEnd: result.membership.periodEnd, ...details }));
         return result.outcome;
       }
       case 'customer.subscription.created':
@@ -536,7 +539,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (mailConfigured(env)) {
       for (const due of await bill(env, 'billing_claim_reminders', { p_limit: 15 })) {
         try {
-          const letter = reminderLetter({ plan: due.plan, periodEnd: due.periodEnd, origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin, seller: SELLER(env) });
+          const letter = reminderLetter({ plan: due.plan, prices: due.prices, periodEnd: due.periodEnd, origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin, seller: SELLER(env) });
           await sendMail(env, { to: due.email, key: `reminder-${due.id}-${due.periodEnd.slice(0, 10)}`, ...letter });
           report.reminders += 1;
         } catch (error) {
