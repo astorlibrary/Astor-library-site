@@ -11,7 +11,7 @@
    choice, or from the system setting when they have not made one. The toggle
    lives in the masthead and is wired up in site.js.
 
-   The dark page is a blue-black, like a book read by lamplight in a dark room,
+   The dark page is a green-black, like a book read by lamplight in a dark room,
    with the paper's colour turned into the ink. Covers and pictures are left as
    they are. */
 
@@ -79,26 +79,26 @@ html[data-theme="light"] {
     color-scheme: dark;
 
     /* Surfaces, from the page itself up to raised panels. */
-    --surface-paper: #121316;
-    --surface: #1c1e22;
-    --surface-sand: #23262b;
-    --surface-rgb: 28, 30, 34;
+    --surface-paper: #161d1c;
+    --surface: #202a27;
+    --surface-sand: #283330;
+    --surface-rgb: 32, 42, 39;
     /* Pastel tints (passage cards, status panels) keep their hue at low strength. */
     --tint-amount: 15%;
-    --tint-ground: #181a1d;
+    --tint-ground: #1c2320;
 
     /* Text: all above 4.5:1 on every surface above. */
-    --text: #eeece8;
-    --text-soft: #c9c6c0;
-    --text-muted: #a9a6a0;
-    --text-faint: #9a9386;
+    --text: #f5f0e6;
+    --text-soft: #d4d2c7;
+    --text-muted: #b6b7aa;
+    --text-faint: #aba79a;
     --line-rgb: 235, 229, 217;
 
-    /* The blue of links, and the green and gold, lightened to read on the dark
-       page. Text, paper and the blue are the current palette's dark values
+    /* The red of links, and the green and gold, lightened to read on the dark
+       page. Text, paper and the red are the current palette's dark values
        (navigation.css), written out so the contrast test can read them. */
-    --wine-text: #9db0ff;
-    --wine-rgb: 157, 176, 255;
+    --wine-text: #f0ab92;
+    --wine-rgb: 240, 171, 146;
     --gold-text: #dcc07e;
     --green-text: #93c9a5;
     --green-rgb: 120, 190, 150;
@@ -107,20 +107,20 @@ html[data-theme="light"] {
     --navy-rule: #7d9cc0;
 
     /* The house tokens. */
-    --h-paper: #121316;
-    --h-paper-sunk: #1c1e22;
-    --h-paper-raised: #23262b;
-    --h-ink: #eeece8;
-    --h-ink-soft: #c9c6c0;
-    --h-ink-muted: #a9a6a0;
-    --h-ink-faint: #9a9386;
+    --h-paper: #161d1c;
+    --h-paper-sunk: #202a27;
+    --h-paper-raised: #283330;
+    --h-ink: #f5f0e6;
+    --h-ink-soft: #d4d2c7;
+    --h-ink-muted: #b6b7aa;
+    --h-ink-faint: #aba79a;
     --h-rule: rgba(238, 236, 232, 0.16);
     --h-rule-strong: rgba(238, 236, 232, 0.34);
-    --h-rubric: #9db0ff;
-    /* Filled buttons keep white lettering, so they take a deeper blue than
+    --h-rubric: #f0ab92;
+    /* Filled buttons keep white lettering, so they take a deeper red than
        the links. */
-    --h-action: #2f4bd0;
-    --h-action-deep: #4060e6;
+    --h-action: #853528;
+    --h-action-deep: #a14d3f;
     --h-action-ink: #ffffff;
     --h-green: #93c9a5;
     --h-gold: #dcc07e;

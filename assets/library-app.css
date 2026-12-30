@@ -5,9 +5,8 @@
    astor-study.css and the older stylesheets. Their colours already come from
    the current palette through the house tokens in navigation.css. This file
    loads after all of them on those pages (the build marks their <main> with
-   al-app) and gives them the current type: the sans for headings, controls
-   and labels, the serif for the lines of the books themselves, large bold
-   headings and no small capitals or tracked letters.
+   al-app) and gives them the current type: Garamond for headings, Schibsted for
+   controls and labels, and Source Serif for passages and longer prose.
 
    Every rule is anchored on #main-content.al-app, so it outranks the older
    house rules without touching the header, the footer or any other page. */
@@ -32,7 +31,8 @@ html body #main-content.al-app :is(
 }
 
 html body #main-content.al-app h1 {
-  font-weight: 800 !important;
+  font-family: var(--al-display) !important;
+  font-weight: 450 !important;
   font-size: clamp(44px, 5.2vw, 76px) !important;
   line-height: 1.02 !important;
   letter-spacing: -0.03em !important;
@@ -40,7 +40,8 @@ html body #main-content.al-app h1 {
 }
 
 html body #main-content.al-app :is(h2, h3, h4) {
-  font-weight: 700 !important;
+  font-family: var(--al-display) !important;
+  font-weight: 550 !important;
   letter-spacing: -0.01em !important;
   text-wrap: balance;
 }
@@ -54,7 +55,7 @@ html body #main-content.al-app :is(input, select, textarea) {
 }
 
 html body #main-content.al-app :is(h1, h2, h3, h4) em {
-  font-family: var(--al-sans) !important;
+  font-family: var(--al-display) !important;
   font-style: italic;
 }
 
@@ -75,7 +76,7 @@ html body #main-content.al-app :is(label, legend, [class*="-label"]) {
 
 /* --- About, Privacy, Picture credits and the missing-page notices -------------
    The running text is the reading serif at the size of the rest of the
-   site; headings, labels, forms and links in rows are the sans. */
+   site; section titles use the display face. */
 
 html body #main-content.al-app-prose :is(
   .about-text, .about-lede, .privacy-notice, .account-intro, .credits-rights, .season-introduction,
@@ -132,5 +133,74 @@ html body #main-content.al-app :is(.kicker, .about-role) {
   html body #main-content.al-app-prose :is(.about-text, .privacy-notice, .credits-rights, .season-introduction) :is(p, li),
   html body #main-content.al-app-prose :is(.about-lede, .season-deck, .page-intro .deck, .account-intro > p:not(.kicker)) {
     font-size: 18px !important;
+  }
+}
+
+/* The publisher's introduction and the original library's reading room. */
+html body #main-content.about-page .about-intro {
+  max-width: none;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
+  gap: 20px 56px;
+  align-content: center;
+  padding-bottom: clamp(40px, 5vw, 68px);
+}
+html body #main-content.about-page .about-intro h1 {
+  align-self: end;
+  margin: 0;
+  font-size: clamp(54px, 5.6vw, 80px) !important;
+}
+html body #main-content.about-page .about-lede { margin: 0; }
+html body #main-content[data-frontispiece="astor-interior"] .about-intro::after {
+  content: "";
+  grid-area: 1 / 2 / 3 / 3;
+  aspect-ratio: 1200 / 897;
+  align-self: center;
+  margin: 6px;
+  background: url("/assets/plates/astor-interior.webp") center / contain no-repeat;
+  outline: 1px solid var(--al-line-2);
+  outline-offset: 5px;
+}
+html body #main-content.about-page .about-section {
+  border-top: 1px solid var(--al-line) !important;
+  padding-block: clamp(32px, 4vw, 52px);
+}
+html body #main-content.al-app.account-page .account-intro .kicker {
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: .12em !important;
+  color: var(--al-accent) !important;
+}
+html body #main-content.account-page .account-intro p:not(.kicker),
+html body #main-content.al-app .account-help {
+  font-family: var(--al-serif) !important;
+  font-size: 18px;
+}
+@media (max-width: 760px) {
+  html body #main-content.about-page .about-intro { grid-template-columns: minmax(0, 1fr); }
+  html body #main-content.about-page .about-intro h1 { font-size: clamp(40px, 11vw, 58px) !important; }
+  html body #main-content[data-frontispiece="astor-interior"] .about-intro::after {
+    grid-area: auto;
+    width: min(100% - 12px, 420px);
+    justify-self: center;
+  }
+}
+
+/* A reading-room print sits outside the signed-out form only on screens
+   with space for two columns. Account settings retain their own grid. */
+@media screen and (min-width: 940px) {
+  html body #main-content.account-page .account-shell[data-account-shell]:has([data-account-forms]:not([hidden])) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+    gap: 44px;
+  }
+  html body #main-content.account-page .account-shell[data-account-shell]:has([data-account-forms]:not([hidden]))::after {
+    content: "";
+    margin: 42px 6px 6px;
+    aspect-ratio: 1.37;
+    align-self: start;
+    background: url("/assets/plates/reading.webp") center / cover no-repeat;
+    outline: 1px solid var(--al-line-2);
+    outline-offset: 5px;
   }
 }

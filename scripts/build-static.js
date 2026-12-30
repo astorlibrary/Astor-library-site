@@ -40,11 +40,28 @@ function versionOf(assetPath) {
   return assetVersions.get(assetPath);
 }
 
+// Decorative plates for the collection and publisher openings. The register of
+// collection records, artists and permissions is in docs/frontispieces.md.
+const FRONTISPIECES = new Map([
+  ['/ancient-epic/', 'ancient-epic'],
+  ['/renaissance-early-modern/', 'renaissance-early-modern'],
+  ['/restoration-enlightenment/', 'restoration-enlightenment'],
+  ['/russian/', 'russian'],
+  ['/american/', 'american'],
+  ['/romantic-regency/', 'romantic-regency'],
+  ['/victorian/', 'victorian'],
+  ['/modern/', 'modern'],
+  ['/shakespeare/', 'hamlet'],
+  ['/shakespeare/expanded-scholarly-editions/', 'midsummer'],
+  ['/study/', 'printing'],
+  ['/about/', 'astor-interior']
+]);
+
 const VERSIONED_ASSETS = [
   '/assets/styles.css', '/assets/astor-study.css', '/assets/home.css', '/assets/seasons.css',
   '/assets/account.css', '/assets/site.js', '/assets/catalogue.js', '/assets/seasonal-theme.css',
   '/assets/theme.css', '/assets/editorial.css', '/assets/house.css', '/assets/library.css',
-  '/assets/library-app.css'
+  '/assets/library-app.css', '/assets/study-design.css', '/assets/pro.css'
 ];
 
 function versionAssets(html) {
@@ -2001,7 +2018,15 @@ function prepareHtml(html, source) {
   html = curlApostrophes(html);
   html = italiciseProseTitles(html, source);
   html = useLibraryDesign(html);
-  html = useAppType(html, pageHref(source));
+  const route = pageHref(source);
+  html = useAppType(html, route);
+  const plate = FRONTISPIECES.get(route);
+  if (plate) html = html.replace('<main ', '<main data-frontispiece="' + plate + '" ');
+  // Keep the theme-aware base stylesheet last for both generations of pages.
+  if (/^\/(?:guides|passage-room|explore|play|today)\//.test(route)) {
+    html = html.replace(/<link rel="stylesheet" href="\/assets\/(?:theme|library)\.css/, match =>
+      '<link rel="stylesheet" href="/assets/study-design.css">' + match);
+  }
   html = useProLaunch(useProApp(html));
   // Last of all, once every script and stylesheet this page will load has been
   // added: stamp each with a version taken from its contents.
