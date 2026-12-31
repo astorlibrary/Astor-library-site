@@ -105,8 +105,9 @@ export class Reader {
     this.root.querySelector('.section-lead').textContent = lead ? `${lead}, ` : '';
     this.root.querySelector('#section-heading').classList.toggle('is-long', lead.length + section.title.length > 34);
     this.root.querySelector('#section-heading .words').replaceChildren(section.titleUnit ? annotatedText(section.titleUnit, section, marks) : document.createTextNode(section.title));
-    // A title with notes of its own keeps the edition's text; only its capitals change.
-    const heading = this.root.querySelector('#section-heading .words'), cased = headingCase(section.title);
+    // A title with notes of its own keeps the edition's text; only its capitals change,
+    // and a dot between two parts stays on the line of the first.
+    const heading = this.root.querySelector('#section-heading .words'), cased = headingCase(section.title).replaceAll(' · ', '\u00a0· ');
     const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
     for (let at = 0; walker.nextNode(); at += walker.currentNode.data.length) walker.currentNode.data = cased.slice(at, at + walker.currentNode.data.length);
     this.root.querySelector('.location').textContent = section.location || '';
