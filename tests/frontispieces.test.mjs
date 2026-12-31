@@ -48,3 +48,17 @@ test('the browser gets a fresh version of study and membership styles on change'
     }
   }
 });
+
+test('each period in the illustrated index uses the plate of the linked collection', () => {
+  const section = read('dist/classic-literature/index.html').match(/<section class="classic-periods\b[\s\S]*?<\/section>/)?.[0];
+  const periods = [...section.matchAll(/<h3><a href="(\/[a-z-]+\/)"/g)].map(match => match[1]);
+  const css = read('dist/assets/library.css');
+  assert.ok(periods.length > 0);
+  for (const period of periods) {
+    const page = read('dist' + period + 'index.html');
+    const plate = page.match(/data-frontispiece="([a-z-]+)"/)?.[1];
+    assert.ok(plate, period);
+    const rule = css.split('}').find(item => item.includes('.classic-periods .hub-entry:has(a[href="' + period + '"])'));
+    assert.ok(rule?.includes('/assets/plates/' + plate + '.webp'), period);
+  }
+});
