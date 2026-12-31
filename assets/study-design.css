@@ -1,0 +1,497 @@
+/* Guides, close readings and the reference tools. Keep the print layouts,
+   sticky contents, hidden states and the original order of all controls. */
+@media screen {
+  /* The guide index: a title page with its finding aid beside it. */
+  #main-content.al-guides-home .al-guides-band {
+    background: var(--al-tint);
+    color: var(--al-ink);
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  #main-content.al-guides-home .al-guides-band .al-guide-band-text {
+    padding: clamp(22px, 2.5vw, 36px) 0 clamp(22px, 3.5vw, 52px);
+  }
+
+  #main-content.al-guides-home .al-guides-band .book-breadcrumb,
+  #main-content.al-guides-home .al-guides-count,
+  #main-content.al-guides-home .al-guides-band .guides-find-status {
+    color: var(--al-ink-2);
+  }
+
+  #main-content.al-guides-home .al-guides-band .book-breadcrumb a,
+  #main-content.al-guides-home .al-guides-band .guides-find-status a {
+    color: var(--al-accent) !important;
+  }
+
+  #main-content.al-guides-home .al-guides-band h1 {
+    color: var(--al-ink);
+    margin-top: 0;
+    font: 500 clamp(44px, 6vw, 88px)/1.03 var(--al-display);
+    letter-spacing: -.025em;
+  }
+
+  #main-content.al-guides-home .al-guides-count {
+    margin-top: 10px !important;
+    font: italic 400 20px/1.35 var(--al-serif);
+  }
+
+  #main-content.al-guides-home .guides-find {
+    margin-top: 22px;
+    min-width: 0;
+  }
+
+  #main-content.al-guides-home #guides-find-input,
+  #main-content.al-hub-passages #passage-filter-input {
+    min-height: 50px;
+    padding: 12px 16px;
+    border: 1px solid var(--al-line-2);
+    border-radius: 0;
+    background: var(--al-page);
+    color: var(--al-ink);
+    font: 400 18px/1.35 var(--al-serif);
+  }
+
+  #main-content.al-guides-home #guides-find-input::placeholder,
+  #main-content.al-hub-passages #passage-filter-input::placeholder {
+    color: var(--al-ink-3);
+  }
+
+  #main-content.al-guides-home .guides-find-status {
+    min-height: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #main-content.al-guides-home .guides-find-status:empty { margin-top: 0 !important; }
+
+  #main-content.al-guides-home .al-guides-ways,
+  #main-content.al-hub-passages .passage-hub-nav {
+    gap: 0 clamp(14px, 2vw, 32px);
+    margin: 6px 0 0;
+  }
+
+  #main-content.al-guides-home .al-guides-ways a,
+  #main-content.al-hub-passages .passage-hub-nav a {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    color: var(--al-accent);
+    font: 600 15px/1.3 var(--al-sans);
+    text-decoration: underline;
+    text-decoration-color: var(--al-line-2);
+    text-underline-offset: .28em;
+  }
+
+  #main-content.al-guides-home .al-guides-ways a:hover,
+  #main-content.al-hub-passages .passage-hub-nav a:hover {
+    text-decoration-color: currentColor;
+  }
+
+  #main-content.al-guides-home .guides-set {
+    background: var(--al-page);
+    padding: clamp(32px, 4vw, 60px) 0;
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  #main-content.al-guides-home .al-guides-head { margin-bottom: 28px; }
+  #main-content.al-guides-home .guides-set-note { margin-top: 6px !important; font-size: 18px; }
+  #main-content.al-guides-home .guides-set-list { gap: 36px clamp(16px, 2.5vw, 40px); }
+  #main-content.al-guides-home .guides-set-cover,
+  #main-content.al-guide .guide-cover img,
+  #main-content.al-passage .al-passage-cover img {
+    box-shadow: var(--al-shadow);
+  }
+
+  #main-content.al-guides-home .guides-set-list .guides-title,
+  #main-content.al-guides-home .al-guides-writer {
+    font: 600 clamp(20px, 1.8vw, 25px)/1.1 var(--al-display);
+  }
+
+  #main-content.al-guides-home .guides-set-list .guides-author,
+  #main-content.al-guides-home .guides-set-links { font-size: 15px; }
+  #main-content.al-guides-home .al-guides-titles { padding-top: clamp(32px, 4vw, 64px); }
+  #main-content.al-guides-home .guides-group h2 { color: var(--al-ink-2); }
+
+  /* The study guide itself. Titles on a dark ground, short running heads
+     inside the book, then the text and its examples on different papers. */
+  #main-content.al-guide .al-guide-band { background: var(--al-navy); }
+  #main-content.al-guide .al-guide-band-text { min-width: 0; }
+  #main-content.al-guide .al-guide-band.is-home .al-guide-band-text {
+    padding-block: clamp(22px, 2.5vw, 36px) clamp(30px, 4vw, 64px);
+  }
+
+  #main-content.al-guide .al-guide-band.is-home h1,
+  #main-content.al-guide .al-guide-band:not(.is-home) h1,
+  #main-content.al-passage .al-passage-band h1 {
+    color: var(--al-on-dark);
+    font: 500 clamp(40px, 5.8vw, 84px)/1.02 var(--al-display);
+    letter-spacing: -.022em;
+    overflow-wrap: anywhere;
+  }
+
+  #main-content.al-guide .al-guide-band:not(.is-home) h1 {
+    font-size: clamp(35px, 4.3vw, 60px);
+  }
+
+  #main-content.al-guide.guide-part .al-guide-band {
+    background: var(--al-tint);
+    border-bottom: 1px solid var(--al-line);
+  }
+
+  #main-content.al-guide.guide-part .al-guide-band h1 { color: var(--al-ink); }
+  #main-content.al-guide.guide-part .al-guide-band :is(.book-breadcrumb, .al-guide-kicker) { color: var(--al-ink-2); }
+  #main-content.al-guide.guide-part .al-guide-band :is(.book-breadcrumb, .al-guide-kicker) a {
+    color: var(--al-accent) !important;
+    text-decoration-color: var(--al-line-2);
+  }
+
+  #main-content.al-guide .al-guide-band .book-breadcrumb,
+  #main-content.al-passage .al-passage-band .book-breadcrumb {
+    color: var(--al-on-dark-2);
+    font-size: 14px;
+  }
+
+  #main-content.al-guide .al-guide-band .al-guide-kicker,
+  #main-content.al-passage .al-passage-kicker {
+    color: var(--al-on-dark-2);
+    font: 500 clamp(15px, 1.2vw, 17px)/1.4 var(--al-sans);
+    letter-spacing: .02em;
+  }
+
+  #main-content.al-guide .al-guide-picture figcaption,
+  #main-content.al-passage .al-passage-deck,
+  #main-content.al-passage .al-passage-facts { color: var(--al-on-dark-2); }
+  #main-content.al-guide .guide-intro { padding-block: clamp(28px, 4vw, 56px); }
+  #main-content.al-guide .guide-intro-grid { align-items: center; }
+  #main-content.al-guide .guide-summary { font-size: clamp(19px, 1.65vw, 23px); }
+  #main-content.al-guide .guide-dates-line { font-size: 15px; }
+  #main-content.al-guide .guide-links { margin-top: 24px !important; }
+  #main-content.al-guide .guide-contents { gap: 0 clamp(28px, 4vw, 58px); }
+  #main-content.al-guide .guide-contents a {
+    min-height: 0;
+    padding: 18px 0 24px;
+    flex-direction: row;
+    align-items: baseline;
+    gap: 16px;
+    border-top: 1px solid var(--al-line-2);
+    border-radius: 0;
+    background: none;
+    transition: border-color .15s;
+  }
+
+  #main-content.al-guide .guide-contents a::after { margin: 0; font-size: 20px; }
+  #main-content.al-guide .guide-contents a:hover { transform: none; box-shadow: none; border-color: var(--al-accent); }
+  #main-content.al-guide .guide-contents-name { font: 600 clamp(23px, 2.1vw, 30px)/1.12 var(--al-display); }
+  #main-content.al-guide .guide-contents-name small { margin-top: 6px; }
+
+  #main-content.al-guide .guide-toc ol a { font-size: 16px; }
+  #main-content.al-guide .guide-toc-title,
+  #main-content.al-passage .passage-running-head {
+    font: 600 13px/1.45 var(--al-sans);
+    letter-spacing: .075em;
+    text-transform: uppercase;
+  }
+
+  #main-content.al-guide .guide-entry,
+  #main-content.al-guide .guide-critic,
+  #main-content.al-guide .guide-quote {
+    margin: 0;
+    padding: clamp(22px, 2.4vw, 34px) 0;
+    border-top: 1px solid var(--al-line);
+    border-radius: 0;
+    background: none;
+  }
+
+  #main-content.al-guide .guide-quote:target { padding-inline: 20px; background: var(--al-tint); }
+  #main-content.al-guide .guide-example { border-left-width: 2px; }
+  #main-content.al-guide .guide-evidence-item { background: var(--al-tint); }
+  #main-content.al-guide .guide-find {
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+    background: transparent;
+    color: var(--al-ink);
+  }
+  #main-content.al-guide .guide-find label { font: 600 25px/1.1 var(--al-display); }
+  #main-content.al-guide .guide-find input {
+    min-width: 0;
+    min-height: 48px;
+    padding: 10px 12px;
+    border: 1px solid var(--al-line-2);
+    color: var(--al-ink);
+    background: var(--al-page);
+    font: 400 17px/1.4 var(--al-serif);
+  }
+  #main-content.al-guide .guide-find-themes { gap: 2px 16px; }
+  #main-content.al-guide .guide-find-themes .guide-label,
+  #main-content.al-guide .guide-find-status { color: var(--al-ink-2); }
+  #main-content.al-guide .guide-find-status button { border-color: var(--al-line-2); color: var(--al-accent); }
+  #main-content.al-guide .guide-find-themes a {
+    padding: 8px 0;
+    border: 0;
+    border-radius: 0;
+    color: var(--al-accent);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+    text-decoration-color: var(--al-line-2);
+  }
+  #main-content.al-guide .guide-find-themes a:is(:hover, [aria-current], [aria-pressed="true"], .is-current) {
+    background: none;
+    color: var(--al-ink);
+    text-decoration-color: var(--al-accent);
+    text-decoration-thickness: 2px;
+  }
+
+  /* A reading list and its marginalia. */
+  #main-content.al-hub-passages .al-hub-head { margin-bottom: clamp(26px, 3vw, 42px); }
+  #main-content.al-hub-passages .al-hub-head-inner { padding-block: clamp(28px, 3.5vw, 52px); }
+  #main-content.al-hub-passages .al-hub-head h1 {
+    max-width: 22em;
+    font-size: clamp(38px, 4.8vw, 72px);
+    line-height: 1.03;
+  }
+
+  #main-content.al-hub-passages .al-hub-count { margin-top: 14px !important; }
+  #main-content.al-hub-passages .passage-filter { margin-bottom: 0; }
+  #main-content.al-hub-passages .passage-room { padding-top: clamp(28px, 3vw, 44px); }
+  #main-content.al-hub-passages .passage-room-head { margin-bottom: 22px; }
+  #main-content.al-hub-passages .passage-card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 0 clamp(26px, 3vw, 46px);
+  }
+
+  #main-content.al-hub-passages .passage-card {
+    padding: 20px 0 28px;
+    background: transparent;
+    border-top: 1px solid var(--al-line-2);
+    border-radius: 0;
+  }
+
+  #main-content.al-hub-passages .passage-card:hover {
+    background: transparent;
+    border-top-color: var(--al-accent);
+  }
+
+  #main-content.al-hub-passages .passage-card small {
+    color: var(--al-accent);
+    font-size: 14px;
+  }
+
+  #main-content.al-hub-passages .passage-card blockquote {
+    font: 500 clamp(25px, 2vw, 30px)/1.14 var(--al-display);
+    text-wrap: pretty;
+  }
+
+  #main-content.al-passage .al-passage-band.has-cover[data-cover="pale"] { --hero-ground: var(--al-navy); }
+  #main-content.al-passage .al-passage-band-grid {
+    align-items: center;
+    padding-block: clamp(24px, 3vw, 42px) clamp(30px, 3.5vw, 52px);
+  }
+
+  #main-content.al-passage .al-passage-band h1 { font-size: clamp(34px, 5vw, 72px); }
+  #main-content.al-passage .al-passage-deck { margin-top: 18px !important; font-size: clamp(18px, 1.55vw, 21px); }
+  #main-content.al-passage .al-passage-facts { font-size: 15px; }
+
+  #main-content.al-passage .passage-spread { margin-top: clamp(32px, 4vw, 60px); }
+  #main-content.al-passage .passage-running-head { border-bottom: 1px solid var(--al-line-2); padding-bottom: 12px; }
+  #main-content.al-passage .passage-margin article { border-top: 1px solid var(--al-line); border-radius: 0; }
+  #main-content.al-passage .passage-text .cue { font: 600 .88em/1.35 var(--al-display); letter-spacing: .02em; }
+
+  @media (min-width: 800px) {
+    #main-content.al-guides-home .al-guide-band-text {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(320px, .85fr);
+      column-gap: 40px;
+      align-items: end;
+    }
+    #main-content.al-guides-home .book-breadcrumb { grid-column: 1/-1; margin-bottom: 28px; }
+    #main-content.al-guides-home .guides-find { grid-area: 2/2; margin-top: 0; }
+    #main-content.al-guides-home .al-guides-ways { grid-area: 3/2; }
+    #main-content.al-guides-home .al-guides-count { align-self: center; }
+  }
+
+  @media (min-width: 901px) {
+    #main-content.al-guide .al-guide-band.has-picture .al-guide-band-text { justify-content: center; }
+    #main-content.al-guide .al-guide-band.has-picture .book-breadcrumb { margin-bottom: 0; }
+    #main-content.al-guide .al-guide-band.has-picture .al-guide-picture img { min-height: 340px; max-height: 470px; }
+    #main-content.al-guide .guide-intro-grid { grid-template-columns: minmax(0, 1fr) 192px; }
+    #main-content.al-guide .guide-layout { padding-top: 40px; }
+    #main-content.al-guide .guide-jump { margin-bottom: 24px; }
+    #main-content.al-passage .al-passage-band-grid { grid-template-columns: minmax(0, 1fr) 190px; }
+  }
+
+  @media (max-width: 560px) {
+    #main-content.al-guide .guide-intro-grid { gap: 24px; }
+    #main-content.al-guide .guide-cover { justify-self: center; max-width: 126px; }
+    #main-content.al-guide .guide-contents a { padding-block: 16px 20px; }
+    #main-content.al-guide .guide-toc { margin-inline: -20px; padding-inline: 20px; }
+    #main-content.al-guide.guide-part .guide-body > .guide-jump { margin-inline: -20px; padding-inline: 20px; }
+    #main-content.al-guide .guide-layout { row-gap: 0; }
+    #main-content.al-guide .guide-body:not(:has(> .guide-jump)),
+    #main-content.al-guide .guide-body > .guide-find { padding-top: 24px; }
+    #main-content.al-guide.guide-part .guide-body > .guide-jump { margin-bottom: 18px; }
+    #main-content.al-hub-passages .al-hub-head-inner { display: block; }
+    #main-content.al-hub-passages .passage-hub-nav { gap: 0 18px; }
+  }
+}
+
+/* The interactive pages also load house.css and library-app.css. Match
+   their type selectors here, leaving map labels and answer states alone. */
+@media screen {
+  html body #main-content.al-app { padding-top: clamp(22px, 2.8vw, 40px); }
+  html body #main-content.al-app .book-breadcrumb { margin-bottom: 22px; font-size: 14px !important; }
+  html body #main-content.al-app .page-intro {
+    display: block;
+    padding: 0;
+    margin-bottom: clamp(24px, 2.7vw, 40px);
+  }
+
+  html body #main-content.al-app h1 {
+    font-weight: 500 !important;
+    font-size: clamp(40px, 5vw, 72px) !important;
+    line-height: 1.05 !important;
+  }
+  html body #main-content.al-app .page-intro h1 { margin-bottom: 0; max-width: none; }
+  html body #main-content.al-app .page-intro .deck {
+    max-width: 40em;
+    margin: 12px 0 0;
+    font-size: 19px;
+  }
+
+  html body #main-content.al-app :is(.page-intro .deck, .astor-term-definition, .astor-term-definition *,
+      .astor-qx-analysis, .astor-tl-detail, .astor-tl-written, .astor-note p, .astor-note p em,
+      .astor-compare-grid p, .today-deck, .today-feedback p, .rv-start-author, .rx-hub-note, .rx-hub-today-note) {
+    font-family: var(--al-serif) !important;
+  }
+
+  html body #main-content.al-app :is(.search-lead b, .search-group h2 span, .astor-letter, .astor-term-name,
+      .astor-note-title a, .astor-compare-heading h2 *, .astor-tl-year > .astor-tl-date, .astor-tl-title a,
+      .rx-hub-name, .rx-hub-today-name, .today-question em) {
+    font-family: var(--al-display) !important;
+    font-weight: 550 !important;
+    letter-spacing: -.01em !important;
+  }
+
+  html body #main-content.al-app :is(.search-also h2, .search-reference span, .search-browse h2,
+      .rv-start-kicker, .rx-hub-list h2, .today-date) {
+    color: var(--al-accent) !important;
+    font: 600 13px/1.45 var(--al-sans) !important;
+    text-transform: uppercase !important;
+    letter-spacing: .08em !important;
+  }
+
+  html body #main-content.al-app :is(.search-form input, #astor-quote-search, #astor-theme-query, #astor-technique-query) {
+    color: var(--al-ink);
+    font-family: var(--al-serif) !important;
+    font-size: 19px !important;
+  }
+
+  html body #main-content.al-app :is(.astor-chooser, .astor-qx, .astor-tl-controls) label {
+    font-size: 15px !important;
+    color: var(--al-ink-2);
+  }
+
+  html body #main-content.al-app :is(.astor-chooser, .astor-qx, .astor-tl-controls) select {
+    min-width: 0;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+  }
+
+  html body #main-content.al-app .book-end-nav { border-top: 1px solid var(--al-line) !important; }
+
+  /* The opening search, its three destinations and the subject index. */
+  #main-content.search-page .search-head { max-width: none; }
+  #main-content.search-page .search-form-row > * { min-height: 52px; }
+  #main-content.search-page .search-form button { font-size: 16px; }
+  #main-content.search-page #explore-count:empty { margin: 0; min-height: 0; }
+  #main-content.search-page .search-start { margin-top: clamp(24px, 3vw, 42px); }
+
+  html body #main-content.search-page .search-lead a {
+    border-top: 1px solid var(--al-line-2);
+    border-bottom: 0;
+    padding-block: 16px 20px;
+  }
+
+  html body #main-content.search-page .search-lead b { font-size: clamp(25px, 2.4vw, 34px); }
+  html body #main-content.search-page .search-also { padding-top: 18px; }
+  html body #main-content.search-page .search-also a,
+  html body #main-content.search-page .search-row-title {
+    font-family: var(--al-serif) !important;
+    font-size: clamp(18px, 1.5vw, 20px);
+  }
+
+  #main-content.search-page .search-reference { align-items: baseline; gap: 8px 18px; }
+  #main-content.search-page .search-reference a { text-decoration-color: var(--al-line-2); }
+  html body #main-content.search-page .search-browse {
+    margin-top: 34px;
+    border-top: 1px solid var(--al-line) !important;
+  }
+
+  #main-content.search-page .search-list img,
+  #main-content.al-app .rv-start-cover img { box-shadow: var(--al-shadow) !important; }
+
+  /* Reference pages: quiet labels, readable entries, ruled years. */
+  #main-content.al-app .astor-tl-controls { padding-bottom: 4px; }
+  html body #main-content.al-app #astor-timeline .astor-tl-century { border-top: 1px solid var(--al-line-2) !important; }
+  html body #main-content.al-app #astor-timeline .astor-tl-year + .astor-tl-year { border-top: 1px solid var(--al-line) !important; }
+  html body #main-content.al-app #astor-timeline .astor-tl-title { font-size: clamp(21px, 2vw, 26px); }
+  html body #main-content.al-app #astor-timeline .astor-tl-toggle { font-size: 15px !important; }
+  #main-content.al-app .astor-graph-wrap { padding-inline: 0; }
+  #main-content.al-app #astor-map-controls { gap: 12px 22px; }
+  #main-content.al-app .astor-qx-controls { padding-bottom: 4px; }
+  html body #main-content.al-app #astor-quote-results .astor-qx-card + .astor-qx-card {
+    border-top: 1px solid var(--al-line) !important;
+  }
+
+  /* Revision: distinguish the named activities from the descriptions. */
+  html body #main-content.al-app .rv-start-words h1 { font-size: clamp(34px, 4.5vw, 62px) !important; }
+  #main-content.al-app .rv-start { padding-bottom: 6px; }
+  html body #main-content.al-app .rx-hub-list li { border-top: 1px solid var(--al-line) !important; }
+  html body #main-content.al-app .rx-hub-name { font-size: 23px; }
+  html body #main-content.al-app .rx-hub-row { padding: 13px 0 16px; row-gap: 3px; }
+  html body #main-content.al-app .rx-hub-today {
+    padding: 22px;
+    gap: 5px 20px;
+    background: var(--al-tint);
+  }
+
+  html body #main-content.al-app .today-card { padding-top: 20px; border-top: 1px solid var(--al-line-2) !important; }
+  html body #main-content.al-app .today-question { font-size: clamp(26px, 2.5vw, 34px); line-height: 1.16; }
+  html body #main-content.al-app :is(.today-option-text, .rx-option-text) { font-family: var(--al-serif) !important; }
+  html body #main-content.al-app .today-option:not(:disabled):not(:hover) { border-color: var(--al-line-2); }
+
+  @media (min-width: 960px) {
+    #main-content.al-app .astor-qx-selects {
+      grid-template-columns: minmax(0, 1.45fr) repeat(4, minmax(0, 1fr));
+    }
+    #main-content.al-app .astor-qx-field { min-width: 0; }
+    #main-content.search-page .search-head {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      align-items: center;
+      gap: 0 40px;
+    }
+    #main-content.search-page .search-head h1 { margin: 0; }
+    #main-content.search-page #explore-count { grid-column: 2; }
+  }
+
+  @media (max-width: 560px) {
+    #main-content.search-page .search-form input { padding-inline: 12px; }
+    #main-content.search-page .search-form button { padding-inline: 16px; }
+    #main-content.search-page .search-reference span { width: 100%; }
+    html body #main-content.search-page .search-lead a { padding-block: 12px; }
+    #main-content.al-app .astor-tl-jump { gap: 4px 16px; }
+    #main-content.al-app .astor-tl-jump a { padding-block: 7px; }
+    #main-content.al-app .rv-start-go { row-gap: 8px; }
+    #main-content.al-app .rx-hub-more { margin-top: 18px; }
+  }
+
+  /* Leave room for the native clear control on narrow search fields. */
+  @media (max-width: 370px) {
+    #main-content.search-page .search-form input { padding-inline: 9px; }
+    #main-content.search-page .search-form button { padding-inline: 12px; }
+    #main-content.search-page .search-form input::placeholder,
+    #main-content.al-guide .guide-find input::placeholder { font-size: 16px; }
+    #main-content.al-guides-home .guides-set-list .guides-title { overflow-wrap: anywhere; }
+  }
+}

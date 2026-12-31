@@ -24,7 +24,6 @@ try {
   // The band of the website's own book pages: the cover, on its own colour.
   root.replaceChildren(); root.classList.add('al-work');
   const band = plateBand(node('header', 'al-work-hero has-cover'), book);
-  document.body.classList.add('has-band'); if (book.plate?.tone) { const bar = document.querySelector('#platform-header'); plateBand(bar, book); }
   const inner = node('div', 'al-wrap al-work-hero-text');
   const breadcrumb = node('nav', 'book-breadcrumb'); breadcrumb.setAttribute('aria-label', 'Breadcrumb');
   breadcrumb.append(link('Library', LIBRARY));

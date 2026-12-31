@@ -2,16 +2,15 @@
    footer and the search box.
 
    Every page loads this file. Pages built in the current design load
-   library.css after it and nothing else; older pages still load their own
+   library.css after it. Older pages still load their own
    stylesheets, and house.css points those stylesheets' tokens at the ones
    declared here, so they take the same type and colour. */
 
 /* --- Typefaces -----------------------------------------------------------------
 
    Source Serif 4 (Frank Grießhammer for Adobe) for reading, Schibsted
-   Grotesk (Schibsted Media) for headings, navigation and the interface.
-   Both under the SIL Open Font License: see fonts/OFL-*.txt. EB Garamond is
-   kept for the wordmark only, which is set in it. */
+   Grotesk (Schibsted Media) for controls, EB Garamond for titles and the
+   wordmark. All locally hosted under the SIL Open Font License. */
 
 @font-face {
   font-family: "Source Serif 4";
@@ -77,51 +76,59 @@
 }
 
 @font-face {
-  font-family: "Astor Wordmark";
+  font-family: "Astor Garamond";
   font-style: normal;
   font-weight: 400 800;
-  font-display: block;
+  font-display: swap;
   src: url("/assets/fonts/eb-garamond-latin.woff2") format("woff2-variations"), url("/assets/fonts/eb-garamond-latin.woff2") format("woff2");
-  unicode-range: U+0041-005A, U+0061-007A, U+0020;
+}
+
+@font-face {
+  font-family: "Astor Garamond";
+  font-style: italic;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("/assets/fonts/eb-garamond-italic-latin.woff2") format("woff2");
 }
 
 /* --- Colour ----------------------------------------------------------------------
 
-   White pages and near-black ink. One blue for links, buttons and the
-   current place; a deep navy and a warm grey for bands. The covers, the
-   collections' colours and the pictures supply the rest. Every ink clears
-   4.5:1 on every ground it is used on. */
+   A warm leaf, green-black ink and rubric red. Light and dark pages
+   share the same contrast hierarchy. */
 
 :root {
   --al-serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --al-sans: "Schibsted Grotesk", "Helvetica Neue", Arial, system-ui, sans-serif;
-  --al-mark: "Astor Wordmark", "EB Garamond", Garamond, Georgia, serif;
+  --al-display: "Astor Garamond", var(--al-serif);
+  --al-mark: var(--al-display);
+  --al-rule: var(--al-line);
+  --al-foil: #c3a371;
+  --al-shadow: 0 1px 2px #21190f26, 1px 5px 7px -3px #21190f25, 4px 12px 20px -8px #21190f30;
 
-  --al-page: #ffffff;
-  --al-ink: #16171a;
-  --al-ink-2: #44464b;
-  --al-ink-3: #5c5f65;
-  --al-line: rgba(22, 23, 26, 0.14);
-  --al-line-2: rgba(22, 23, 26, 0.3);
-  --al-tint: #f2f0ec;
-  --al-tint-2: #e7e3dc;
-  --al-accent: #2340c8;
-  --al-accent-deep: #1a2f96;
-  --al-accent-ink: #ffffff;
-  --al-accent-tint: #e9ecfa;
-  --al-navy: #0e1a3c;
-  --al-navy-2: #18265a;
-  --al-on-dark: #ffffff;
-  --al-on-dark-2: #c9cedd;
-  --al-focus: #2340c8;
-  /* The links to buy an edition, in a deeper ink than the accent. */
-  --al-buy: #1c2a6b;
-  --al-buy-deep: #0e1a3c;
-  --al-buy-ink: #ffffff;
+  --al-page: #faf8f2;
+  --al-ink: #1e2926;
+  --al-ink-2: #424c47;
+  --al-ink-3: #595e55;
+  --al-line: #d7d1c2;
+  --al-line-2: #999687;
+  --al-tint: #f1ede3;
+  --al-tint-2: #e8e2d4;
+  --al-accent: #853528;
+  --al-accent-deep: #64241d;
+  --al-accent-ink: #fffdf5;
+  --al-accent-tint: #f3e6dd;
+  --al-navy: #153834;
+  --al-navy-2: #234941;
+  --al-on-dark: #fffaf0;
+  --al-on-dark-2: #d7e0d8;
+  --al-focus: #a94b25;
+  --al-buy: #18413b;
+  --al-buy-deep: #0a2b27;
+  --al-buy-ink: #fffdf5;
 
-  --al-wide: 1320px;
+  --al-wide: 1240px;
   --al-gutter: max(20px, calc((100% - var(--al-wide)) / 2));
-  --al-radius: 4px;
+  --al-radius: 2px;
 
   /* The older stylesheets' house tokens, pointed at these (house.css maps
      their own tokens onto these in turn). */
@@ -152,24 +159,24 @@
 
 @media screen {
   html[data-theme="dark"] {
-    --al-page: #121316;
-    --al-ink: #eeece8;
-    --al-ink-2: #c9c6c0;
-    --al-ink-3: #a9a6a0;
+    --al-page: #161d1c;
+    --al-ink: #f5f0e6;
+    --al-ink-2: #d4d2c7;
+    --al-ink-3: #b6b7aa;
     --al-line: rgba(238, 236, 232, 0.16);
     --al-line-2: rgba(238, 236, 232, 0.34);
-    --al-tint: #1c1e22;
-    --al-tint-2: #26282d;
-    --al-accent: #9db0ff;
-    --al-accent-deep: #c3cfff;
-    --al-accent-ink: #0e1a3c;
-    --al-accent-tint: #1d2445;
-    --al-navy: #0a1230;
-    --al-navy-2: #141f4a;
-    --al-focus: #9db0ff;
-    --al-buy: #b8c5ff;
-    --al-buy-deep: #d6deff;
-    --al-buy-ink: #0e1a3c;
+    --al-tint: #202a27;
+    --al-tint-2: #293631;
+    --al-accent: #f0ab92;
+    --al-accent-deep: #ffd1b9;
+    --al-accent-ink: #172421;
+    --al-accent-tint: #442d26;
+    --al-navy: #0e2a26;
+    --al-navy-2: #14342e;
+    --al-focus: #f0ab92;
+    --al-buy: #bcdbc9;
+    --al-buy-deep: #d8f1e6;
+    --al-buy-ink: #172421;
   }
 }
 
@@ -239,7 +246,7 @@ main#main-content {
   z-index: 1200;
   background: var(--al-page);
   color: var(--al-ink);
-  border-bottom: 1px solid var(--al-line);
+  border-bottom: 3px double var(--al-line-2);
   font-family: var(--al-sans);
 }
 
@@ -335,7 +342,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
   border-radius: var(--al-radius);
   background: transparent;
   color: var(--al-ink-2);
-  font: 500 16px/1.2 var(--al-sans);
+  font: 500 14px/1.3 var(--al-sans);
   text-decoration: none;
   cursor: pointer;
 }
@@ -376,7 +383,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
   gap: 8px;
   border-radius: var(--al-radius);
   color: var(--al-ink);
-  font: 700 18px/1.1 var(--al-sans);
+  font: 500 21px/1.15 var(--al-display);
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
@@ -389,11 +396,11 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 
 .al-menu > summary::after {
   content: "";
-  width: 9px;
-  height: 9px;
+  width: 7px;
+  height: 7px;
   margin-top: -4px;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
   transform: rotate(45deg);
   transition: transform 0.15s ease;
 }
@@ -411,7 +418,8 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 
 .al-nav-main > li > a[aria-current],
 .al-menu.is-current > summary {
-  box-shadow: inset 0 -3px 0 var(--al-accent);
+  box-shadow: inset 0 -2px 0 var(--al-accent);
+  color: var(--al-accent);
   border-radius: 0;
 }
 
@@ -484,7 +492,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 .al-panel-figure figcaption strong {
   display: block;
   color: var(--al-ink);
-  font: 700 17px/1.3 var(--al-sans);
+  font: 550 20px/1.25 var(--al-display);
 }
 
 .al-panel-head {
@@ -498,13 +506,13 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 .al-panel-head h2 {
   margin: 0;
   color: var(--al-ink);
-  font: 700 30px/1.1 var(--al-sans);
+  font: 500 38px/1.1 var(--al-display);
   letter-spacing: -0.01em;
 }
 
 .al-panel-all {
   color: var(--al-accent);
-  font: 700 17px/1.3 var(--al-sans);
+  font: 550 20px/1.25 var(--al-display);
   text-decoration: none;
 }
 
@@ -527,7 +535,9 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 .al-panel-group h3 {
   margin: 0 0 10px;
   color: var(--al-ink-3);
-  font: 600 15px/1.3 var(--al-sans);
+  font: 600 12px/1.4 var(--al-sans);
+  text-transform: uppercase;
+  letter-spacing: .12em;
 }
 
 .al-panel-group ul {
@@ -553,7 +563,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 
 .al-panel-link strong {
   color: var(--al-accent);
-  font: 700 17px/1.3 var(--al-sans);
+  font: 550 20px/1.25 var(--al-display);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
@@ -847,7 +857,8 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 
 .al-colophon {
   margin-top: 0;
-  padding: 64px 0 40px;
+  padding: 58px 0 32px;
+  border-top: 4px double var(--al-foil);
   background: var(--al-navy);
   color: var(--al-on-dark);
   font-family: var(--al-sans);
@@ -878,6 +889,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 }
 
 .al-colophon-mark .astor-device {
+  color: var(--al-foil);
   width: 72px;
   height: 108px;
   display: block;
@@ -895,7 +907,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 .al-colophon-group h2 {
   margin: 0 0 14px;
   color: var(--al-on-dark);
-  font: 700 18px/1.2 var(--al-sans);
+  font: 500 24px/1.16 var(--al-display);
 }
 
 .al-colophon-group ul {
@@ -908,7 +920,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 
 .al-colophon a {
   color: var(--al-on-dark-2);
-  font: 400 16px/1.5 var(--al-sans);
+  font: 400 15px/1.55 var(--al-sans);
   text-decoration: none;
 }
 
@@ -1041,7 +1053,7 @@ html:not([data-theme]) .al-colophon [data-theme-toggle] {
   display: grid;
   align-items: start;
   justify-items: center;
-  background: rgba(14, 26, 60, 0.55);
+  background: rgba(17, 30, 27, 0.57);
   color: var(--al-ink);
 }
 
@@ -1059,7 +1071,7 @@ body:has(.astor-palette[open]) { overflow: hidden; }
   font: 600 16px/1.4 var(--al-sans);
 }
 
-.astor-palette-heading strong { font-weight: 600; }
+.astor-palette-heading strong { font: 500 25px/1.16 var(--al-display); }
 
 /* The clear button in a search field, drawn in the ink rather than in the
    browser's own blue. */
@@ -1092,12 +1104,13 @@ input[type="search"]::-webkit-search-cancel-button:hover { background-color: var
 .astor-palette-box {
   width: min(720px, 100%);
   max-height: 80dvh;
+  min-width: 0;
   min-height: 0;
   display: flex;
   flex-direction: column;
   overflow: hidden;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--al-radius);
   background: var(--al-page);
   box-shadow: 0 32px 64px rgba(14, 26, 60, 0.3);
 }
@@ -1113,7 +1126,7 @@ input[type="search"]::-webkit-search-cancel-button:hover { background-color: var
   border-radius: 0;
   background: transparent;
   color: var(--al-ink);
-  font: 500 26px/1.25 var(--al-sans);
+  font: 400 clamp(19px, 3.6vw, 24px)/1.3 var(--al-serif);
 }
 
 .astor-palette input::placeholder { color: var(--al-ink-3); }
@@ -1142,7 +1155,7 @@ input[type="search"]::-webkit-search-cancel-button:hover { background-color: var
   font: 500 14px/1.4 var(--al-sans);
 }
 
-.astor-palette-title { font: 600 18px/1.35 var(--al-sans); }
+.astor-palette-title { font: 550 21px/1.25 var(--al-display); }
 .astor-palette-title small { display: block; color: var(--al-ink-2); font: 400 16px/1.4 var(--al-serif); }
 
 .astor-palette-hint {
@@ -1171,4 +1184,30 @@ input[type="search"]::-webkit-search-cancel-button:hover { background-color: var
 
 @media print {
   .astor-palette { display: none !important; }
+}
+
+/* Keep utility links quiet, and let the primary navigation read as a line
+   of titles. The menu can still scroll independently on short displays. */
+@media (min-width: 1121px) {
+  .al-nav-utility li + li::before {
+    content: "";
+    display: inline-block;
+    height: .7em;
+    border-left: 1px solid var(--al-line-2);
+  }
+  .al-nav-main > li:last-child > a { padding-right: 0; }
+  .al-nav-utility li:last-child > a { padding-right: 0; }
+  .al-panel { max-height: calc(100dvh - 108px); overflow: auto; }
+  .al-panel-head { border-bottom: 1px solid var(--al-line); padding-bottom: 16px; }
+  .al-panel-group { min-width: 0; }
+  .al-panel-figure img.is-cover { box-shadow: var(--al-shadow); }
+}
+@media (max-width: 1120px) {
+  .al-nav-main > li > a, .al-menu > summary { font-size: 25px; }
+  .al-panel-link { padding: 10px 0; }
+  .al-panel-link strong { font-size: 19px; overflow-wrap: anywhere; }
+}
+@media (max-width: 359px) {
+  .al-wordmark .word { font-size: 16px; letter-spacing: .12em; }
+  .al-wordmark { gap: 6px; }
 }
