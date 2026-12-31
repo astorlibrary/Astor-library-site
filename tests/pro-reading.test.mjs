@@ -39,6 +39,11 @@ test('in a line shared between speakers only the words are moved across, never a
   for (const [, target] of layout.matchAll(/([\w.()'\[\] ]+)\.style\.setProperty\('--shared-start'/g)) assert.equal(target.trim(), 'words');
 });
 
+test('stage directions stand where the edition sets them', () => {
+  const css = read('pro/app/styles/reader.css');
+  for (const align of ['center', 'right']) assert.match(css, new RegExp(`\\.stageDirection\\[data-align="${align}"\\] \\{ text-align: ${align};`));
+});
+
 test('the contents say a shared opening once', () => {
   const lines = contentsLines(['The Story Begun by A · Chapter I', 'The Story Begun by A · Chapter II', 'Chapter I · In the Quarters'].map(label => ({ label })));
   assert.deepEqual(lines, [{ title: 'Chapter I', detail: 'The Story Begun by A' }, { title: 'Chapter II', detail: '' }, { title: 'Chapter I · In the Quarters', detail: null }]);

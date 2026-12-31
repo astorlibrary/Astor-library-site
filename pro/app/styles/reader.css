@@ -113,6 +113,8 @@
 .words.source-indented { margin-inline-start: var(--source-indent); }
 .speaker { display: block; margin: .35em 0 1px; color: var(--ink-2); font: 600 .88em/1.35 var(--display); letter-spacing: .02em; }
 .stageDirection { margin: .35em 0 .85em; color: var(--ink-2); font: italic 400 .86em/1.5 var(--serif); }
+/* Each direction stands where the edition sets it: most in the centre, many exits at the right. */
+.stageDirection[data-align="center"] { text-align: center; text-wrap: balance; }
 .stageDirection[data-align="right"] { text-align: right; }
 .reading-text sup { font-size: .67em; line-height: 0; vertical-align: super; }
 
