@@ -29,6 +29,16 @@ test('a section is headed by its own name, with what it belongs to beside or abo
   assert.deepEqual(sectionHeading({ part: 'Songs of Experience', title: 'London' }), { lead: '', above: 'Songs of Experience' });
 });
 
+test('in a line shared between speakers only the words are moved across, never a name', () => {
+  const rules = [...read('pro/app/styles/reader.css').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(([, selector, body]) => ({ selector: selector.trim(), body }));
+  const moved = rules.filter(rule => rule.body.includes('--shared-start'));
+  assert.ok(moved.length);
+  for (const { selector } of moved) assert.match(selector, /\.words$/, selector);
+  assert.deepEqual(rules.filter(rule => /\.shared-[\w-]+[^,]*\.speaker/.test(rule.selector)).map(rule => rule.selector), []);
+  const layout = read('pro/app/reader/shared-lines.js');
+  for (const [, target] of layout.matchAll(/([\w.()'\[\] ]+)\.style\.setProperty\('--shared-start'/g)) assert.equal(target.trim(), 'words');
+});
+
 test('the contents say a shared opening once', () => {
   const lines = contentsLines(['The Story Begun by A · Chapter I', 'The Story Begun by A · Chapter II', 'Chapter I · In the Quarters'].map(label => ({ label })));
   assert.deepEqual(lines, [{ title: 'Chapter I', detail: 'The Story Begun by A' }, { title: 'Chapter II', detail: '' }, { title: 'Chapter I · In the Quarters', detail: null }]);

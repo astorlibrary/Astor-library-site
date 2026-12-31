@@ -128,13 +128,11 @@
 /* A speech that a shared line opens, closes or interrupts is still one speech. */
 :is(.speech, .shared-verse):has(+ :is(.speech, .shared-verse) > :first-child > .line-text > .words:first-child) { margin-bottom: 0; }
 
-/* One line shared between speakers: each begins where the last one stopped. */
+/* One line shared between speakers: the words begin where the last ones stopped. Only the words
+   move. A speaker's name always keeps the margin that every other name keeps. */
 .shared-verse { margin-bottom: .62em; break-inside: avoid; }
 .shared-continuation .words { margin-inline-start: var(--shared-start, 0); padding: 0; text-indent: 0; }
-.shared-continuation .speaker { margin-inline-start: var(--shared-start, 0); white-space: nowrap; }
-.has-line-numbers .shared-continuation .speaker { margin-inline-start: calc(var(--number) + var(--shared-start, 0px)); }
 .shared-compact .shared-continuation .words { margin-inline-start: 1.4em; }
-.shared-compact .shared-continuation .speaker { white-space: normal; }
 
 /* A phrase with a note. Where the lines are not numbered its number follows it. */
 .annotation-anchor { padding: 0 1px; border-radius: 2px; color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--terra) 40%, transparent); text-decoration-thickness: 1px; text-underline-offset: .24em; cursor: pointer; transition: background-color .15s; }
@@ -242,7 +240,6 @@ body[data-reading-focus="on"] .reading-page { width: 100%; max-width: 42rem; mar
   .has-line-numbers .verse-line { grid-template-columns: minmax(0, 1fr) var(--number); }
   .has-line-numbers .words { grid-column: 1; }
   .has-line-numbers .speaker, .has-line-numbers > :not(.speech, .stanza, .sharedLine), .has-line-numbers .sharedLine > .stageDirection { margin-inline-start: 0; }
-  .has-line-numbers .shared-continuation .speaker { margin-inline-start: var(--shared-start, 0px); }
   .line-number { grid-column: 2; padding: 0; font-size: 13px; }
   .reading-footer { margin-top: 44px; }
   .section-nav-button { flex: 1 1 100%; justify-content: center; text-align: center; }
@@ -257,7 +254,7 @@ body[data-reading-focus="on"] .reading-page { width: 100%; max-width: 42rem; mar
 }
 
 @media print {
-  .reader-toolbar, .personal-reading-tools, .edition-nav, .annotations-panel, .mobile-notes-button, .section-navigation, .scene-introduction summary::after { display: none !important; }
+  .skip-link, .reader-toolbar, .personal-reading-tools, .edition-nav, .annotations-panel, .mobile-notes-button, .section-navigation, .scene-introduction summary::after { display: none !important; }
   .reader-band { background: none; color: #000000; }
   .reader-band :is(h1 a, .author, .part-label, .location) { color: #000000; }
   .reader-band-cover { display: none; }
