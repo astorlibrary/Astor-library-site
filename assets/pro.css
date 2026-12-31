@@ -1,5 +1,5 @@
 /* The public Astor Pro pages: /pro/ and /pro/terms/. The parts the homepage
-   already has (the close reading, the row of covers, the green band) are its own. */
+   already has (the close reading, the row of covers) are its own. */
 main.pro-home[data-design] { padding: 0; }
 main[data-design] .pro-opening { overflow: hidden; background: var(--al-navy); color: var(--al-on-dark); }
 main[data-design] .pro-opening .al-wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; }
@@ -7,8 +7,8 @@ main[data-design] .pro-opening-copy { padding: 80px 0; align-self: center; }
 main[data-design] .pro-opening h1 { margin: 0; color: var(--al-on-dark); font: 500 clamp(2.875rem, 5.3vw, 5rem)/1 var(--al-display); letter-spacing: -.028em; text-wrap: balance; }
 main[data-design] .pro-opening-lede { max-width: 30em; margin: 24px 0 0; color: var(--al-on-dark-2); font: 400 clamp(1.1875rem, 1.5vw, 1.375rem)/1.5 var(--al-serif); }
 main[data-design] .pro-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin: 34px 0 0; }
-main[data-design] :is(.pro-opening, .pro-plan) .al-button { border-color: var(--al-on-dark); background: var(--al-on-dark); color: #153834 !important; }
-main[data-design] :is(.pro-opening, .pro-plan) .al-button:hover { border-color: #e8e2d4; background: #e8e2d4; }
+main[data-design] .pro-opening .al-button { border-color: var(--al-on-dark); background: var(--al-on-dark); color: #153834 !important; }
+main[data-design] .pro-opening .al-button:hover { border-color: #e8e2d4; background: #e8e2d4; }
 main[data-design] .pro-opening .al-arrow { color: var(--al-on-dark); }
 /* The page runs off the foot of the band, as an open book runs off a table. */
 main[data-design] .pro-opening-picture { position: relative; min-height: min(600px, 74vh); }
@@ -16,21 +16,25 @@ main[data-design] .pro-opening-picture img { position: absolute; top: 72px; left
 
 main[data-design] .al-reading-text p + p { margin-top: .7em; }
 
-main[data-design] .pro-join { scroll-margin-top: 0; }
-main[data-design] .pro-join .al-wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 64px; align-items: start; }
-main[data-design] .pro-members ul { margin: 26px 0 0; padding: 0; list-style: none; display: grid; gap: 14px; color: var(--al-on-dark-2); font: 400 1.1875rem/1.5 var(--al-serif); }
-main[data-design] .pro-plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-main[data-design] .pro-plan { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; border-radius: var(--al-radius); background: var(--al-navy-2); }
-main[data-design] .pro-plan h3 { margin: 0; color: var(--al-on-dark); font: 500 1.75rem/1.2 var(--al-display); }
-main[data-design] .pro-price { margin: 6px 0 14px; color: var(--al-on-dark); font: 500 3.75rem/1.05 var(--al-display); letter-spacing: -.02em; }
-main[data-design] .pro-price small { font: 400 1.125rem/1.2 var(--al-serif); letter-spacing: 0; }
-main[data-design] .pro-plan p:not(.pro-price) { margin: 0 0 24px; color: var(--al-on-dark-2); font: 400 1.125rem/1.5 var(--al-serif); }
-main[data-design] .pro-plan p.pro-price-note { margin: -6px 0 12px; font: 500 1rem/1.4 var(--al-sans); }
-main[data-design] .pro-consent { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 24px; color: var(--al-on-dark); font: 400 1rem/1.45 var(--al-sans); }
-main[data-design] .pro-consent input { flex: none; width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--al-on-dark); }
-main[data-design] .pro-plan .al-button { width: 100%; margin-top: auto; }
-main[data-design] .pro-plan .al-button:disabled { border-color: transparent; background: rgba(255, 255, 255, .16); color: var(--al-on-dark) !important; cursor: default; }
-main[data-design] .pro-status { grid-column: 1 / -1; margin: 0; color: var(--al-on-dark); font: 500 1.0625rem/1.5 var(--al-sans); }
+/* Both terms, their amounts and their renewal conditions in aligned rows. */
+main[data-design] .pro-join { scroll-margin-top: 0; background: var(--al-tint); }
+main[data-design] .pro-members { display: grid; grid-template-columns: 27% minmax(0, 1fr); gap: 20px 40px; align-items: start; }
+main[data-design] .pro-members h2 { font-size: clamp(32px, 3.4vw, 44px); line-height: 1.08; }
+main[data-design] .pro-members ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 40px; color: var(--al-ink-2); font: 400 1.1875rem/1.5 var(--al-serif); text-wrap: pretty; }
+main[data-design] .pro-plans { margin-top: 44px; }
+main[data-design] .pro-plan { display: grid; grid-template-columns: 27% minmax(0, 1fr) 14rem; grid-template-rows: auto auto 1fr; gap: 0 40px; padding: 28px 0; border-top: 1px solid var(--al-line-2); }
+main[data-design] .pro-plan + .pro-plan { border-color: var(--al-line); }
+main[data-design] .pro-plan h3 { grid-column: 1; margin: 0; font: 500 1.5rem/1.2 var(--al-display); }
+main[data-design] .pro-price { grid-column: 1; margin: 4px 0 0; font: 500 3.25rem/1.05 var(--al-display); letter-spacing: -.02em; }
+main[data-design] .pro-price small { font: 400 1.125rem/1.2 var(--al-serif); letter-spacing: 0; white-space: nowrap; }
+main[data-design] .pro-plan p.pro-price-note { grid-column: 1; margin: 6px 0 0; font: 500 1rem/1.4 var(--al-sans); text-wrap: balance; }
+main[data-design] .pro-plan-terms { grid-column: 2; grid-row: 1 / 4; align-self: center; }
+main[data-design] .pro-plan-terms p { max-width: 31em; margin: 0; color: var(--al-ink-2); font: 400 1.1875rem/1.5 var(--al-serif); text-wrap: pretty; }
+main[data-design] .pro-consent { display: flex; gap: 12px; align-items: flex-start; margin: 14px 0 0; font: 400 1rem/1.45 var(--al-sans); text-wrap: balance; }
+main[data-design] .pro-consent input { flex: none; width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--al-accent); }
+main[data-design] .pro-plan .al-button { grid-column: 3; grid-row: 1 / 4; align-self: center; width: 100%; }
+main[data-design] .pro-plan .al-button:disabled { border-color: var(--al-line-2); background: transparent; color: var(--al-ink-2) !important; cursor: default; }
+main[data-design] .pro-status { margin: 0; padding: 14px 18px; border-inline-start: 3px solid var(--al-accent); background: var(--al-page); font: 500 1rem/1.5 var(--al-sans); }
 
 main[data-design] .pro-before .al-wrap { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 48px 96px; align-items: start; }
 main[data-design] .pro-before h2 { font-size: clamp(1.875rem, 2.7vw, 2.5rem); line-height: 1.08; }
@@ -49,16 +53,19 @@ main.pro-terms[data-design] section p + p { margin-top: 14px; }
 
 @media (max-width: 1080px) {
   main[data-design] .pro-opening .al-wrap { gap: 40px; }
-  main[data-design] .pro-join .al-wrap { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  main[data-design] .pro-members { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
-  main[data-design] .pro-opening .al-wrap, main[data-design] .pro-before .al-wrap, main[data-design] .pro-plans { grid-template-columns: minmax(0, 1fr); }
+  main[data-design] .pro-opening .al-wrap, main[data-design] .pro-before .al-wrap, main[data-design] .pro-members ul { grid-template-columns: minmax(0, 1fr); }
   main[data-design] .pro-opening .al-wrap { gap: 36px; }
   main[data-design] .pro-opening-copy { padding: 44px 0 0; }
   main[data-design] .pro-opening .al-button { width: 100%; }
   main[data-design] .pro-opening-picture { min-height: 0; height: 400px; }
   main[data-design] .pro-opening-picture img { top: 0; left: 50%; width: min(300px, 82%); transform: translateX(-50%); }
   main[data-design] .pro-members ul, main[data-design] .pro-before ul { font-size: 1.125rem; }
+  main[data-design] .pro-plans { margin-top: 32px; }
+  main[data-design] .pro-plan { display: block; }
+  main[data-design] .pro-plan-terms { margin: 12px 0 20px; }
   main.pro-terms[data-design] { padding-left: 20px; padding-right: 20px; }
   main.pro-terms[data-design] section { grid-template-columns: minmax(0, 1fr); margin-top: 28px; padding-top: 26px; }
   main.pro-terms[data-design] section > :not(h2) { grid-column: 1; }

@@ -64,7 +64,7 @@
     </ul>
   </div></section>
 
-  <section class="al-section al-study pro-join" id="join" aria-labelledby="pro-join-title" data-pro-join><div class="al-wrap">
+  <section class="al-section pro-join" id="join" aria-labelledby="pro-join-title" data-pro-join><div class="al-wrap">
     <div class="pro-members">
       <h2 id="pro-join-title">Membership</h2>
       <ul>
@@ -79,15 +79,19 @@
         <h3>A year</h3>
         <p class="pro-price"><span data-pro-price="year">£24</span></p>
         <p class="pro-price-note" data-pro-price-note hidden></p>
-        <p>One payment for twelve months. It does not renew, so there is nothing to cancel.</p>
+        <div class="pro-plan-terms">
+          <p>One payment for twelve months. It does not renew, so there is nothing to cancel.</p>
+        </div>
         <button class="al-button" type="submit">Join for a year</button>
       </form>
       <form class="pro-plan" data-pro-plan="month">
         <h3>Month by month</h3>
         <p class="pro-price"><span data-pro-price="month">£2.99</span> <small>a month</small></p>
         <p class="pro-price-note" data-pro-price-note hidden></p>
-        <p>Renews every month until you cancel, which you can do on your account page.</p>
-        <label class="pro-consent"><input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2.99</span> every month until I cancel.</span></label>
+        <div class="pro-plan-terms">
+          <p>Renews every month until you cancel, which you can do on your account page.</p>
+          <label class="pro-consent"><input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2.99</span> every month until I cancel.</span></label>
+        </div>
         <button class="al-button" type="submit">Join by the month</button>
       </form>
       <p class="pro-status" data-pro-status role="status" hidden></p>
