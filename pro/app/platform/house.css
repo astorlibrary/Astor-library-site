@@ -144,7 +144,7 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
 .pro-page main .edition-card a:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
 .pro-page main .edition-card h3 { margin-top: 15px; }
 .pro-page main .edition-card .book-author, .pro-page main .edition-main { color: var(--al-ink-2); text-decoration: none; }
-.pro-page main .edition-card .book-author { margin-top: 6px; font: 14px/1.45 var(--sans); }
+.pro-page main .edition-card .book-author { margin-top: 6px; font: italic 16px/1.38 var(--serif); text-wrap: pretty; }
 .pro-page main .book-actions { font: 500 14px/1.5 var(--sans); }
 .pro-page main .book-actions :is(a, button) { min-height: 44px; }
 .pro-page main .breadcrumb, .pro-page main .breadcrumbs { font: 14px/1.5 var(--sans); }
@@ -154,9 +154,9 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
 .pro-page main .book-detail, .pro-page main .book-contents { max-width: 68rem; margin-inline: auto; }
 .pro-page main .book-detail { grid-template-columns: clamp(160px, 20vw, 260px) minmax(0, 1fr); gap: clamp(30px, 5vw, 72px); align-items: center; }
 .pro-page main .breadcrumb { max-width: 68rem; margin: 0 auto 24px; }
-.pro-page main .detail-author, .pro-page main .detail-author a { font: 400 clamp(1.18rem, 2vw, 1.55rem)/1.32 var(--serif); color: var(--al-ink-2); }
+.pro-page main .detail-author, .pro-page main .detail-author a { font: italic 400 clamp(1.18rem, 2vw, 1.55rem)/1.25 var(--serif); color: var(--al-ink-2); }
 .pro-page main .detail-edition { font: 15px/1.5 var(--sans); color: var(--al-ink-3); }
-.pro-page main .detail-membership { font: 15px/1.6 var(--sans); color: var(--al-ink-2); margin: 16px 0 0; }
+.pro-page main .detail-membership { font: 1rem/1.5 var(--serif); color: var(--al-ink-2); margin: 16px 0 0; }
 .pro-page main .detail-meta { font: 14px/1.6 var(--sans); }
 .pro-page main .catalogue-filters button, .pro-page main .sort-label { font: 500 15px/1.4 var(--sans); }
 .pro-page main .library-heading { margin-bottom: 8px; }
@@ -197,7 +197,8 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
 }
 .pro-page :is(.book-cover, .type-cover) { filter: drop-shadow(1px 3px 3px rgb(20 24 18 / .14)); }
 .pro-page .edition-grid[data-layout=covers] .book-actions { flex-wrap: wrap; gap: 0 6px; margin-top: 10px; border-top: 1px solid var(--rule); }
-.pro-page .edition-grid[data-layout=covers] .save-book { padding-inline: 0; }
+.pro-page .edition-grid[data-layout=covers] .save-book { padding-inline: 0; color: var(--muted); }
+.pro-page .edition-grid[data-layout=covers] .save-book:is(:hover, [aria-pressed=true]) { color: var(--terra); }
 .pro-page .book-actions :is(a, button):hover { text-decoration: underline; text-underline-offset: .24em; }
 .pro-page .continue-area .continue-book h3 { font: 500 1.16rem/1.2 var(--pro-display); color: var(--ink); }
 .pro-page .continue-area .continue-book p { margin-top: 6px; }
@@ -207,7 +208,7 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
 .pro-page .book-contents { border-top-color: var(--al-line-2); }
 .pro-page main[data-design] .book-contents > h2 { margin-bottom: 22px; }
 .pro-page .book-contents .edition-contents-count { margin-block: 16px 8px; }
-.pro-page .book-contents .edition-contents a { font-size: 1.1rem; line-height: 1.4; color: var(--ink); }
+.pro-page .book-contents .edition-contents a { font: 500 1.32rem/1.3 var(--pro-display); color: var(--ink); }
 .pro-page .book-contents .edition-contents a:hover { color: var(--terra); text-decoration: underline; }
 .pro-page main .detail-edition { margin-top: 12px; }
 .pro-page main .detail-meta { flex-wrap: wrap; gap: 8px 20px; }
@@ -245,6 +246,7 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
   .pro-page .catalogue-refinements[open] summary { padding-left: 0; }
   .pro-page .catalogue-result-tools { margin: 0 0 14px; }
   .pro-page .edition-grid[data-layout=covers] { gap: 30px 22px; }
+  .pro-page main .edition-card .book-author { font-size: 15px; }
   .pro-page .continue-area { margin-block: 22px; }
   .pro-page .continue-area .section-top { display: flex; flex-wrap: wrap; gap: 8px 18px; }
   .pro-page .continue-list { margin-top: 12px; }
@@ -298,26 +300,11 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
 .reader-platform .reader-settings-trigger { order: 3; margin-left: 0; }
 .reader-platform .reader-search-trigger { order: 2; margin-left: auto; }
 .reader-platform .toolbar-inner { gap: 22px; }
-.reader-platform .current-section { font: 14px/1.4 var(--sans); }
-.reader-platform .work-heading h1 {
-  font: 500 clamp(2.55rem, 4.2vw, 3.7rem)/1.04 var(--pro-display);
-  letter-spacing: -.028em;
-  text-wrap: balance;
-  overflow-wrap: anywhere;
-}
-.reader-platform .work-heading .author { font-size: 1.04rem; font-style: italic; }
-.reader-platform .personal-reading-tools { background: var(--paper-deep); }
 .reader-platform .toolbar-inner .reader-home { font-weight: 600; }
 .reader-platform .reader-toolbar :is(a, button):hover { color: var(--terra); }
 .reader-platform .mobile-notes-button:focus-visible { outline-offset: -4px; }
-.reader-platform .reader-contents-view .nav-work-title { font: 500 1.55rem/1.1 var(--pro-display); }
-.reader-platform :is(.section-part, .scene-part, .section-title, .scene-heading, .act-label, .scene-label) { color: var(--ink); }
-.reader-platform .edition-name { font: 550 13px/1.4 var(--sans); letter-spacing: .09em; }
-#app[data-sample=true] .edition-name { text-transform: uppercase; color: var(--terra); }
 .reader-platform .annotations-panel h2,
 .reader-platform .dialog-heading h2 { font: 550 1.48rem/1.12 var(--pro-display); }
-.reader-platform :is(.annotations-panel, .notes-dialog) .note-lemma { font: italic 550 1.25rem/1.32 var(--serif); }
-.reader-platform .note-body { font-size: calc(1.0625rem * var(--reader-scale, 1)); line-height: 1.62; }
 
 @media (max-width: 760px) {
   /* Two rows of tools came to 140 pixels before a word of the book. One row
@@ -326,7 +313,6 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
   .reader-platform .reader-search-trigger { margin-left: 0; }
   .reader-platform .personal-tools-inner { justify-content: space-between; gap: 0 12px; padding: 0 16px; }
   .reader-platform .contents-button { gap: 6px; }
-  .reader-platform .reading-text { font-size: calc(1.1875rem * var(--reader-scale, 1)); }
   .sample-end { padding: 24px 20px 26px; }
 }
 @media (max-width: 380px) {
@@ -334,7 +320,7 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
   .reader-platform .toolbar-inner :is(a, button), .reader-platform .personal-tools-inner button { font-size: 13px; }
   .reader-platform .contents-button .contents-icon, .reader-platform .contents-button svg { display: none; }
 }
-@media (max-width: 475px) {
+@media (max-width: 369px) {
   body.reader-platform[data-reading-focus=on] .toolbar-inner {
     display: grid; grid-template-columns: repeat(3, auto);
     justify-content: space-between; gap: 0 8px; padding-inline: 16px;
@@ -361,4 +347,300 @@ html:root:not([data-reading-theme=sepia]):not([data-reading-theme=night]) {
   .reader-platform .mobile-note-count { background: none; font-size: .9rem; font-weight: 600; }
   .reader-platform .notes-dialog { border-radius: 0; }
 }
+
+/* The book and its margins. Only Standard has a new maximum line length.
+   The chosen Narrow, Wide and Focus measures remain with the appearance rules. */
+@media screen and (min-width: 1101px) {
+  body.reader-platform:not([data-reading-focus=on]) #app[data-annotations=on] .reader-layout {
+    grid-template-columns: clamp(164px, 15vw, 216px) minmax(0, 1fr) clamp(270px, 23vw, 326px);
+    column-gap: clamp(30px, 3.2vw, 52px);
+    padding-inline: clamp(28px, 3.4vw, 56px);
+    max-width: 1512px;
+  }
+  .reader-platform #app[data-reading-measure=comfortable] .reader-layout .reading-page {
+    width: 100%;
+    max-width: 41rem;
+    margin-inline: auto;
+  }
+  .reader-platform .edition-nav, .reader-platform .annotations-panel {
+    top: 85px;
+    max-height: calc(100dvh - 112px);
+    scrollbar-color: var(--rule) transparent;
+    min-width: 0;
+  }
+  .reader-platform .annotations-panel { padding-left: clamp(19px, 2vw, 32px); }
+}
+@media screen and (min-width: 761px) {
+  .reader-platform .reader-layout { padding-top: clamp(32px, 3vw, 46px); }
+  .reader-platform .toolbar-inner, .reader-platform .personal-tools-inner {
+    padding-inline: clamp(28px, 3.4vw, 56px);
+    max-width: 1512px;
+  }
+  .reader-platform .current-section {
+    color: var(--ink);
+    font: italic 17px/1.45 var(--serif);
+    text-align: center;
+    padding: 0 12px;
+    border: 0;
+  }
+  .reader-platform .personal-tools-inner { justify-content: center; gap: 0 32px; }
+}
+.reader-platform .personal-reading-tools {
+  background: color-mix(in srgb, var(--paper-deep) 62%, var(--paper));
+}
+.reader-platform .personal-tools-inner button { color: var(--muted); }
+.reader-platform .personal-tools-inner button:is(:hover, [aria-pressed=true]) { color: var(--terra); }
+
+/* Title page and division of the book. Keep long chapter titles in their
+   original case. The unlettered divider carries the publisher's torch. */
+.reader-platform .work-heading { margin-bottom: 16px; }
+.reader-platform .work-heading h1 {
+  font: 500 clamp(2.35rem, 4vw, 3.55rem)/1.04 var(--pro-display);
+  margin: 8px 0 6px;
+  letter-spacing: -.026em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.reader-platform .work-heading .author { font: italic 1.125rem/1.4 var(--serif); color: var(--muted); }
+.reader-platform .edition-name { font: 550 12px/1.4 var(--sans); letter-spacing: .12em; }
+#app[data-sample=true] .edition-name { text-transform: uppercase; color: var(--terra); }
+.reader-platform .scene-rule { margin: 12px auto; gap: 12px; width: 128px; }
+.reader-platform .scene-rule span {
+  display: block;
+  width: 12px;
+  height: 27px;
+  font-size: 0;
+  background: var(--terra);
+  mask: url("/assets/astor-header-mark.png") center / contain no-repeat;
+}
+.reader-platform .scene-heading { margin-bottom: 22px; }
+.reader-platform .scene-heading h2, .reader-platform .part-label {
+  font: 500 clamp(1.45rem, 2vw, 1.8rem)/1.15 var(--pro-display);
+  letter-spacing: .005em;
+  text-transform: none;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.reader-platform .scene-heading h2 { color: var(--ink); }
+.reader-platform .part-label { color: var(--terra); font-size: 1.2rem; }
+.reader-platform .location { margin-top: 6px; font-size: 1rem; }
+.reader-platform .location:empty { margin: 0; }
+.reader-platform .scene-heading:has(+ .scene-introduction:not([hidden])) { margin-bottom: 0; }
+.reader-platform .scene-introduction { margin: 5px 0 14px; }
+.reader-platform .scene-introduction summary {
+  min-height: 44px;
+  padding: 12px 8px;
+  font: 500 14px/1.4 var(--sans);
+  color: var(--terra);
+}
+.reader-platform .scene-introduction p {
+  margin: 0 0 24px;
+  font-size: calc(1.0625rem * var(--reader-scale, 1));
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+/* Verse, prose and stage directions keep distinct rhythms. The existing
+   shared-line renderer measures speaker and word positions in this face. */
+.reader-platform .reading-text {
+  font-size: calc(1.25rem * var(--reader-scale, 1));
+  line-height: 1.68;
+  letter-spacing: 0;
+  font-optical-sizing: auto;
+}
+.reader-platform .reading-text .paragraph {
+  margin-bottom: .82em;
+  line-height: inherit;
+  text-wrap: pretty;
+}
+.reader-platform .reading-text .speaker {
+  font-size: .78em;
+  font-weight: 550;
+  letter-spacing: .025em;
+  color: var(--terra);
+}
+/* A stepped continuation positions its speaker separately. Align the
+   smaller speaker type on the baseline of the continued words. */
+.reader-platform .shared-verse:not(.shared-compact) .shared-continuation .speaker { top: .31em; }
+.reader-platform .reading-text .stageDirection {
+  letter-spacing: 0;
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.reader-platform .stageDirection[data-align=center] { margin-right: 0; }
+.reader-platform .line-number { font: 450 .68em/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+.reader-platform .line-number.responsive-number { color: var(--muted); }
+.reader-platform .line-wrap-guide { text-align: center; text-wrap: balance; }
+.reader-platform .annotation-anchor {
+  text-decoration-color: color-mix(in srgb, var(--terra) 56%, transparent);
+  text-underline-offset: .16em;
+  text-decoration-skip-ink: auto;
+  border-radius: 0;
+}
+.reader-platform [data-annotations=on] .annotation-anchor:is(:hover, :focus-visible, .is-selected) {
+  text-decoration-color: var(--terra);
+  text-decoration-thickness: .08em;
+}
+@media (min-width: 761px) {
+  .reader-platform [data-kind=poetry] .reading-text:has(.stanza):not(:has(.paragraph)) {
+    max-width: 29em;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 760px) {
+  .reader-platform .reader-layout,
+  body.reader-platform[data-reading-focus=on] .reader-layout {
+    padding: 22px clamp(18px, 5.3vw, 32px) calc(72px + env(safe-area-inset-bottom));
+  }
+  .reader-platform .work-heading { margin-bottom: 10px; }
+  .reader-platform .work-heading h1 { font-size: clamp(2.1rem, 9.3vw, 2.85rem); margin: 5px 0 3px; }
+  .reader-platform .work-heading .author { font-size: 1rem; }
+  .reader-platform .scene-rule { width: 98px; margin-block: 8px; }
+  .reader-platform .scene-rule span { width: 10px; height: 22px; }
+  .reader-platform .scene-heading { margin-bottom: 18px; }
+  .reader-platform .scene-introduction { margin: 0 0 8px; }
+  .reader-platform .scene-introduction p { margin-bottom: 16px; }
+  .reader-platform .reading-text { font-size: calc(1.1875rem * var(--reader-scale, 1)); }
+  .reader-platform .reading-text .stageDirection { margin-bottom: 14px; }
+  .reader-platform .line-wrap-guide { margin-bottom: 15px; }
+  .reader-platform [data-kind=drama] .scene-heading:has(.part-label:not(:empty)) {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 3px 10px;
+    margin-top: 18px;
+  }
+  .reader-platform [data-kind=drama] .part-label:not(:empty) { font-size: 1.35rem; }
+  .reader-platform [data-kind=drama] .part-label:not(:empty) + .scene-rule {
+    width: 18px;
+    margin: 0;
+    align-self: center;
+    gap: 0;
+  }
+  .reader-platform [data-kind=drama] .part-label:not(:empty) + .scene-rule span { display: none; }
+  .reader-platform [data-kind=drama] .location { flex-basis: 100%; margin-top: 0; }
+}
+
+/* Beside the text, titles identify the book and italic lemmata identify
+   an annotation. Keep the numbers and controls in the navigation face. */
+.reader-platform .reader-contents-view .nav-work-title {
+  font: 500 1.56rem/1.08 var(--pro-display);
+  text-wrap: balance;
+}
+.reader-platform .reader-contents-view .nav-author { font: italic 1rem/1.4 var(--serif); }
+.reader-platform .reader-contents-current {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 14px 0 16px;
+  padding-block: 5px;
+}
+.reader-platform .reader-contents-current p { flex: 1 1 102px; font: 15px/1.4 var(--serif); }
+.reader-platform .reader-contents-reveal { text-underline-offset: 3px; }
+.reader-platform .reader-contents-controls input { font-size: 14px; }
+.reader-platform .reader-contents-group-title,
+.reader-platform .notes-index h3 { color: var(--terra); font: 550 13px/1.5 var(--sans); letter-spacing: .07em; }
+.reader-platform .reader-contents-view .section-title { font: 500 16px/1.35 var(--serif); }
+.reader-platform .reader-contents-view .section-location { line-height: 1.45; }
+.reader-platform .reader-contents-view .section-link[aria-current] {
+  background: transparent;
+  border-left-color: var(--terra);
+}
+.reader-platform .reader-contents-view .section-link[aria-current] .section-title {
+  color: var(--terra);
+  font-weight: 600;
+}
+.reader-platform .reader-contents-view .section-link:hover { background: var(--accent-wash); }
+.reader-platform .annotations-panel .panel-heading { align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.reader-platform .notes-hint { margin: 10px 0 20px; line-height: 1.45; text-wrap: pretty; }
+.reader-platform .selected-note { border-top-width: 1px; padding-top: 17px; }
+.reader-platform .note-meta {
+  font: 550 12px/1.55 var(--sans);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .075em;
+}
+.reader-platform :is(.annotations-panel, .notes-dialog) .note-lemma {
+  color: var(--terra);
+  font: italic 500 calc(1.28rem * var(--reader-scale, 1))/1.25 var(--serif);
+  margin: 10px 0;
+}
+.reader-platform .note-body { font-size: calc(1.0625rem * var(--reader-scale, 1)); letter-spacing: 0; line-height: 1.55; }
+.reader-platform .note-sources { line-height: 1.55; margin-top: 16px; }
+.reader-platform .note-sources li + li { margin-top: 6px; }
+.reader-platform .note-navigation { margin-top: 12px; border: none; padding-top: 0; }
+.reader-platform .note-navigation button { font: 550 14px/1.35 var(--sans); padding-inline: 0; }
+.reader-platform .note-navigation button:disabled {
+  color: var(--muted);
+  opacity: .78;
+}
+.reader-platform .notes-index { margin-top: 10px; padding-top: 20px; }
+.reader-platform .notes-index h3 { margin-bottom: 8px; }
+.reader-platform .note-index-link {
+  align-items: baseline;
+  gap: 9px;
+  padding: 10px 6px 10px 9px;
+  border-radius: 0;
+  border-left: 2px solid transparent;
+  font: 16px/1.45 var(--serif);
+}
+.reader-platform .index-line {
+  padding: 0;
+  min-width: 1.6em;
+  font: 500 13px/1.35 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.reader-platform .note-index-link.is-selected {
+  color: var(--terra);
+  border-left-color: currentColor;
+  background: var(--accent-wash);
+}
+.reader-platform .notes-dialog .dialog-heading { margin-bottom: 16px; }
+.reader-platform .notes-dialog .note-body { line-height: 1.58; }
+.reader-platform .notes-dialog .note-navigation { margin-bottom: -6px; }
+.reader-platform .appearance-dialog > .dialog-heading { margin-bottom: 0; }
+.reader-platform .appearance-dialog .notes-toggle { border-top: 0; }
+.reader-platform .appearance-dialog .personal-setting select { font-size: 14px; }
+.reader-platform .appearance-dialog :is(.notes-toggle, .reading-setting-label, .personal-setting) { font-size: 16px; }
+
+@media (max-width: 760px) {
+  .reader-platform .personal-tools-inner button { font-size: 13px; }
+  .reader-platform .reader-contents-controls input,
+  .reader-platform .edition-search-dialog input,
+  .reader-platform .reader-contents-controls select { font-size: 16px; }
+  .reader-platform .notes-dialog {
+    --note-inset-inline: clamp(18px, 5.3vw, 30px);
+    padding-inline: var(--note-inset-inline);
+  }
+  .reader-platform .notes-dialog > .dialog-heading { padding-block: 7px; }
+  .reader-platform .notes-dialog .note-navigation { margin-top: 10px; }
+  .reader-platform .notes-dialog .note-body { font-size: calc(1.1rem * var(--reader-scale, 1)); }
+  .reader-platform .appearance-dialog { --appearance-inset: clamp(15px, 5vw, 25px); }
+  .reader-platform .appearance-dialog .reading-appearance-controls .personal-setting { gap: 10px; padding: 7px 0; min-height: 60px; }
+  .reader-platform .appearance-dialog .type-controls { padding: 7px 0; min-height: 60px; }
+  .reader-platform .appearance-dialog .personal-setting select { padding-right: 16px; }
+}
+
+/* All six commands still fit across most phones in Focus. Use the
+   existing two-row arrangement when there is less space. */
+@media (min-width: 370px) and (max-width: 760px) {
+  body.reader-platform[data-reading-focus=on] .toolbar-inner {
+    display: flex;
+    gap: 0 7px;
+    padding-inline: 13px;
+  }
+  body.reader-platform[data-reading-focus=on] .toolbar-inner :is(button, a) {
+    font-size: 13px;
+    margin: 0;
+    min-height: 44px;
+  }
+  body.reader-platform[data-reading-focus=on] .contents-icon { display: none; }
+}
+@media (max-width: 360px) {
+  .reader-platform .appearance-dialog :is(.notes-toggle, .reading-setting-label, .personal-setting) { font-size: 14px; }
+}
+
 @media print { .pro-bar, .sample-end, .reader-home, .reader-account { display: none !important; } }
