@@ -82,8 +82,8 @@ export function mountCatalogueCards({ grid, books, view, fallback }) {
     const { info, notebook, read, save, remove } = bindings.get(item), place = activity?.place, section = activity?.section;
     const saved = state.saved.includes(book.id), resumable = Boolean(place && section);
     const sampleOnly = !resumable && book.sample && !isMember();
-    read.textContent = resumable ? 'Continue' : sampleOnly ? 'Free sample' : 'Read'; read.href = readerHref(book, resumable ? section.id : undefined, resumable ? place.unitId : undefined);
-    read.setAttribute('aria-label', `${resumable ? 'Continue reading' : sampleOnly ? 'Read the free sample of' : 'Read'} ${label(book)}`);
+    read.textContent = resumable ? 'Continue' : sampleOnly ? 'Sample' : 'Read'; read.href = readerHref(book, resumable ? section.id : undefined, resumable ? place.unitId : undefined);
+    read.setAttribute('aria-label', `${resumable ? 'Continue reading' : sampleOnly ? 'Read the sample of' : 'Read'} ${label(book)}`);
     save.textContent = saved ? 'Saved' : 'Save'; save.setAttribute('aria-pressed', String(saved));
     save.disabled = !ready; save.title = ready ? '' : 'Your books are still loading.';
     save.setAttribute('aria-label', `${saved ? 'Remove' : 'Save'} ${label(book)}${saved ? ' from' : ' to'} My books`);

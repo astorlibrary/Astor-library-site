@@ -41,7 +41,7 @@ try {
   const reader=new Reader(root,edition);reader.mount();root.removeAttribute('aria-busy');mountReaderShell(root,book);
   if(edition.sample){
     root.dataset.sample='true';
-    const label=root.querySelector('.edition-name');label.textContent='Free sample';label.hidden=false;
+    const label=root.querySelector('.edition-name');label.textContent='Sample';label.hidden=false;
     const ending=sampleEnd(book,edition.sample),place=()=>{ending.hidden=reader.sectionIndex!==edition.sections.length-1;};
     root.querySelector('.reading-footer').after(ending);place();
     const render=reader.renderSection.bind(reader);reader.renderSection=(...values)=>{const result=render(...values);place();return result;};

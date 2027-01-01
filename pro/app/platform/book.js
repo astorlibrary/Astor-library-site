@@ -45,7 +45,7 @@ try {
   personal.append(placeLabel, notebookLink);
   const readingLink = link('', readerHref(book), 'al-button book-reading-link');
   const membership = node('p', 'detail-membership');
-  membership.append(book.sample ? 'The opening is free. ' : '', link('Members', JOIN), ' can read the whole book, with all its notes.');
+  membership.append(link('Join', JOIN), ' to read the whole book.');
   let personalReady = false, personalGeneration = 0, resolvedReadiness;
   const savedButton = button('', () => {
     if (!personalReady || resolvedReadiness !== whenAccountReady() || !savedButton.isConnected) return;
@@ -60,7 +60,7 @@ try {
     const progress = section ? activity.place : null;
     savedButton.disabled = !personalReady || resolvedReadiness !== whenAccountReady();
     const sampleOnly = !progress && book.sample && !isMember();
-    readingLink.textContent = progress ? 'Continue reading' : sampleOnly ? 'Read the free sample' : 'Read';
+    readingLink.textContent = progress ? 'Continue reading' : sampleOnly ? 'Read the sample' : 'Read';
     membership.hidden = isMember();
     readingLink.href = readerHref(book, progress?.sectionId, progress?.unitId);
     readingLink.setAttribute('aria-label', `${readingLink.textContent}: ${editionName}`);

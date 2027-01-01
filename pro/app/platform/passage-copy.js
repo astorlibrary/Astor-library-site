@@ -30,7 +30,7 @@ export function openPassageCopy(citation, { focusTarget = document.activeElement
   }, 'solid-button');
   const select = button('Select text', () => { text.focus(); text.select(); status.textContent = 'The text is selected. Use Copy from your browser or keyboard.'; }, 'outline-button');
   actions.append(copy, select);
-  dialog.append(header, node('p', 'small-print', 'Checked against this Astor edition. The reference uses its supplied section and source line numbers where available.'), label, status, actions);
+  dialog.append(header, node('p', 'small-print', 'Section and line numbers are those of this Astor edition.'), label, status, actions);
   document.body.append(dialog); closeOnBackdrop(dialog);
   const unsubscribe = subscribe(() => { if (getStorageStatus().scope !== scope) close(false); });
   function cleanUp(restore = true) {

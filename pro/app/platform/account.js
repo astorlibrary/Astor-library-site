@@ -87,7 +87,7 @@ function renderAccount(){
     }else{
       accountBody.append(node('p','membership-line',membershipLine(entitlement)));
       const links=node('p','account-links');
-      links.append(link(entitlement?.active?'Manage membership':'See membership',entitlement?.active?`${ACCOUNT}#membership`:JOIN),link('Download or import your notes',`${LIBRARY}?view=account`));accountBody.append(links);
+      links.append(link(entitlement?.active?'Manage membership':'Join',entitlement?.active?`${ACCOUNT}#membership`:JOIN),link('Download or import your notes',`${LIBRARY}?view=account`));accountBody.append(links);
       if(getStorageStatus().cloud==='pending')accountBody.append(button('Save to your account now',async()=>{try{await connectState();message('Saved.');}catch{message('Your account could not be reached. Everything is still saved on this device.');}},'outline-button'));
     }
     const signout=button('Sign out',async()=>{if(busy)return;busy=true;try{await flushCloud().catch(()=>{});await request('/api/auth/sign-out',{method:'POST',body:'{}'});const finish=beginAccountReadiness();try{sync.disconnect();user=null;entitlement=null;conflict=null;setUserScope('guest');accountChanged();connection.textContent='Saved on this device';message('Signed out.');renderAccount();}finally{finish();}}catch{message('You could not be signed out. Try again.');}finally{busy=false;}},'text-button');accountBody.append(signout);return;
@@ -106,7 +106,7 @@ function renderAccount(){
     finally{busy=false;submit.disabled=false;}
   });const back=encodeURIComponent(location.pathname+location.search+location.hash),links=node('p','account-links');
   links.append(link('Create an account',`${ACCOUNT}?mode=register&next=${back}`),link('Forgotten your password?',`${ACCOUNT}recover/`));
-  accountBody.append(form,links,node('p','small-print','Notes you make before signing in stay in this browser. Your account keeps a separate notebook that follows you from one device to another.'));
+  accountBody.append(form,links,node('p','small-print','Notes made before you sign in stay in this browser.'));
 }
 let turnstilePromise;
 function loadTurnstile(){if(window.turnstile)return Promise.resolve();return turnstilePromise||=new Promise((resolve,reject)=>{const script=node('script');script.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';script.onload=resolve;script.onerror=reject;document.head.append(script);});}

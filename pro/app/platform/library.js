@@ -154,7 +154,7 @@ function renderBrowse(){
   input.addEventListener('input',()=>{drawAuthors();address();});tabs.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();let index=buttons.indexOf(document.activeElement);index=event.key==='Home'?0:event.key==='End'?buttons.length-1:(index+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;buttons[index].focus();draw(buttons[index].dataset.browseTab);});drawAuthors();draw(active,false);
 }
 function updateURL(){const url=new URL(location.href);for(const [name,value]of [['q',query],['kind',filter==='all'?'':filter],['collection',collection],['author',author],['sort',sort===defaultSort?'':sort],['show',limit>24?String(limit):''],['layout',layout==='catalogue'?'catalogue':''],['activity',view==='shelf'&&activity!=='all'?activity:'']])value?url.searchParams.set(name,value):url.searchParams.delete(name);history.replaceState(history.state,'',url);}
-function updateCatalogueHeading(){if(!headingTitle)return;const selected=view==='library'?(author?(author.length<=65?author:'Selected editions'):collection):'';headingTitle.textContent=view==='shelf'?'My books':view==='reading'?'Reading history':selected||'Library';headingLede.replaceChildren();headingLede.hidden=isMember()||!['library','shelf'].includes(view)||Boolean(selected);if(!headingLede.hidden&&view==='library')headingLede.append('The opening of every book is free. ',link('Members',JOIN),' can read every one to the end, with all its notes.');if(view==='shelf')headingLede.hidden=true;if(view==='library')document.title=`${selected||'Library'} · Astor Pro`;}
+function updateCatalogueHeading(){if(!headingTitle)return;const selected=view==='library'?(author?(author.length<=65?author:'Selected editions'):collection):'';headingTitle.textContent=view==='shelf'?'My books':view==='reading'?'Reading history':selected||'Library';headingLede.replaceChildren();headingLede.hidden=isMember()||!['library','shelf'].includes(view)||Boolean(selected);if(!headingLede.hidden&&view==='library')headingLede.append(link('Join',JOIN),' to read the books in full.');if(view==='shelf')headingLede.hidden=true;if(view==='library')document.title=`${selected||'Library'} · Astor Pro`;}
 function shortAuthor(author){return author.length>65 ? 'Various authors' : author;}
 function renderContinue(snapshot = loadLibrary()){
   if(!continueArea)return;
@@ -257,7 +257,7 @@ function renderNotebook() {
   const removedButton=button('Recently removed',()=>{const focus=notebookFocus();const controller=openRemovedRecords({books,returnFocus:()=>restoreNotebookFocus(focus)});notebookDialogs.add(controller.dialog);controller.dialog.addEventListener('close',()=>notebookDialogs.delete(controller.dialog),{once:true});},'catalog-filter');removedButton.setAttribute('aria-haspopup','dialog');
   exportButton.setAttribute('aria-haspopup', 'dialog'); headingActions.append(exportButton,removedButton);opening.inner.append(headingActions);const tools=opening.tools();
   const empty = node('div', 'notebook-empty');
-  empty.append(node('h2', '', 'Nothing saved yet'), node('p', '', 'Select any words while you are reading to highlight them or write a note. They are kept here, with your bookmarks.'), link('Browse the library', `${LIBRARY}#catalogue`, 'al-button'));
+  empty.append(node('h2', '', 'Nothing saved yet'), node('p', '', 'Select text in a book to highlight it or add a note.'), link('Browse the library', `${LIBRARY}#catalogue`, 'al-button'));
   const controls = node('div', 'notebook-controls');
   const searchLabel = node('label', 'notebook-query catalogue-search'), search = node('input');searchLabel.append(node('span','al-sr','Find in your notebook'));
   search.type = 'search'; search.value = notebookFilters.query; search.maxLength=200; search.autocomplete='off'; search.placeholder = 'Passage, note, title or author'; searchLabel.append(search); const row=node('div','catalog-search-row');row.append(searchLabel);controls.append(row);
@@ -396,7 +396,7 @@ function openNotebookExport() {
   if ([...notebookDialogs].some(dialog => dialog.open)) return;
   const scope = getStorageStatus().scope, all = loadLibrary().marks, selected = notebookEntries(all);
   const dialog = notebookDialog('Export your notebook', 'export');
-  dialog.append(node('p', '', 'Download your saved passages and notes. Use the complete backup to keep your saved books, reading places and reading settings too.'));
+  dialog.append(node('p', '', 'The full backup also keeps your saved books, reading places and settings.'));
   const choices = node('fieldset', 'notebook-export-scope'); choices.append(node('legend', '', 'Entries in the readable copy'));
   function choice(value, text, checked) { const label = node('label'), input = node('input'); input.type = 'radio'; input.name = 'notebook-export-scope'; input.value = value; input.checked = checked; label.append(input, document.createTextNode(text)); choices.append(label); return input; }
   const selection = choice('selection', `Current selection · ${selected.length} ${selected.length === 1 ? 'entry' : 'entries'}`, true);
@@ -415,13 +415,13 @@ function openNotebookExport() {
   const update = () => { markdown.disabled = html.disabled = !(selection.checked ? selected : all).length; };
   choices.addEventListener('change', update); update(); actions.append(markdown, html);
   const backup = button('Back up all reading records (JSON)', () => { if (getStorageStatus().scope === scope) downloadJSON(exportData(), 'astor-pro-records.json'); }, 'text-button');
-  dialog.append(choices, actions, node('p', 'small-print', 'Markdown opens in text and writing apps. Open the printable HTML copy in your browser and choose Print to print or save as a PDF. Readable copies are separate from the JSON backup used to restore your records.'), backup); dialog.showModal(); selection.focus();
+  dialog.append(choices, actions, node('p', 'small-print', 'To print or save a PDF, open the printable copy in your browser. Only the JSON backup can be imported again.'), backup); dialog.showModal(); selection.focus();
 }
 function renderPrivacy(){
   root.replaceChildren();pageKind('pro-records');openingBand('Reading records');
-  const article=node('article','reading-privacy');article.append(node('h2','','On this device'),node('p','','Your saved books, reading places, bookmarks, highlights and notes are stored in this browser. Your browser can clear this storage.'),node('h2','','Your Astor account'),node('p','','When you are signed in and synchronisation is connected, changes are also saved to your Astor account. Open Account to check the current status.'),node('h2','','Keep a backup'),node('p','','A backup includes your saved books, reading places, bookmarks, highlights, notes and reading settings. Importing a backup replaces the current reader’s records in this browser.'));
+  const article=node('article','reading-privacy');article.append(node('h2','','On this device'),node('p','','Your books, reading places, bookmarks, highlights and notes are saved in this browser. Clearing its data removes them.'),node('h2','','Your Astor account'),node('p','','When you are signed in, they are saved to your account too.'),node('h2','','Keep a backup'),node('p','','Importing a backup replaces what is saved here and in your account.'));
   const actions=node('div','dialog-actions');actions.append(button('Export reading records',()=>downloadJSON(exportData(),'astor-pro-records.json'),'solid-button'));
   const label=node('label','outline-button file-label','Import records');const input=node('input');input.type='file';input.accept='application/json,.json';input.addEventListener('change',()=>{const file=input.files?.[0];if(!file)return;openRecordImport(file,{focusTarget:input,onImported:refreshRecovery});input.value='';});label.append(input);actions.append(label);
   recoveryButton=button('Recover the previous copy',()=>openReplacementRecovery({focusTarget:recoveryButton,onImported:refreshRecovery}),'text-button');recoveryButton.setAttribute('aria-haspopup','dialog');actions.append(recoveryButton);
-  article.append(actions,node('p','small-print','Before an import, Astor keeps one previous copy for the current reader in this browser. Replacing records is reflected in your account if synchronisation is connected. Keep a downloaded export for a lasting backup.'),link('Astor Library privacy notice','/privacy/','al-arrow'));root.append(article);refreshRecovery();
+  article.append(actions,node('p','small-print','The last copy replaced is kept in this browser and can be recovered.'),link('Astor Library privacy notice','/privacy/','al-arrow'));root.append(article);refreshRecovery();
 }

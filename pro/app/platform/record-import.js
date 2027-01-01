@@ -55,8 +55,8 @@ function openRecordReview({ file, recovery, focusTarget = document.activeElement
   dismiss.setAttribute('aria-label', recovery ? 'Close record recovery' : 'Close record import');
   header.append(title, dismiss);
   const intro = node('p', '', recovery
-    ? 'Review the copy kept before the last replacement in this browser. Recovering it replaces your current records and keeps those current records as the next recovery copy.'
-    : 'Importing replaces your shelf, reading places, saved passages and settings for the current reader. A copy of the current records will be kept in this browser before anything is replaced.');
+    ? 'Recovering this copy replaces your current records, which are then kept in its place.'
+    : 'Importing replaces your saved books, reading places, passages and settings. A copy of the current ones is kept in this browser.');
   const fileLabel = node('p', 'small-print record-import-file');
   const preview = node('div', 'record-import-preview');
   const status = node('p', 'record-import-status'); status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
@@ -95,7 +95,7 @@ function openRecordReview({ file, recovery, focusTarget = document.activeElement
       row.append(cell, node('td', '', current[name].toLocaleString()), node('td', '', source[name].toLocaleString())); body.append(row);
     }
     table.append(caption, head, body);
-    preview.replaceChildren(table, node('p', 'small-print', 'A personal note may belong to a highlight or a bookmark. These counts can overlap. Reading settings are replaced too.'));
+    preview.replaceChildren(table, node('p', 'small-print', 'Notes are also counted with the highlight or bookmark they belong to.'));
     if (!(source.saved || source.reading || source.highlights || source.bookmarks)) preview.append(node('p', '', 'This copy has no saved editions, reading places or passages. Replacing your records with it will empty those records.'));
   }
   function reviewCurrent() {
@@ -114,7 +114,7 @@ function openRecordReview({ file, recovery, focusTarget = document.activeElement
     if (!currentOwner() || !ready) return;
     const records = loadLibrary();
     downloadJSON({ schemaVersion: STORAGE_VERSION, exportedAt: new Date().toISOString(), ...records }, 'astor-pro-records-before-import.json');
-    status.textContent = 'A download of your current records was requested. Keep the downloaded file somewhere safe; browser recovery stays on this device.';
+    status.textContent = 'Downloading your current records.';
     if (!same(records, expected) || !same(getRecordContext(), expectedContext)) requireReview();
   }
   function performReplacement() {
@@ -167,7 +167,7 @@ function openRecordReview({ file, recovery, focusTarget = document.activeElement
       }
       if (!currentOwner()) return;
       expected = loadLibrary(); expectedContext = getRecordContext(); ready = true; showCounts(); replace.disabled = false; backup.disabled = false;
-      status.textContent = 'The copy is ready to review. Download your current records as well if you would like a separate backup.';
+      status.textContent = 'The copy is ready to review.';
     } catch (error) {
       if (!currentOwner()) return;
       status.textContent = error?.message || 'The reading-records file could not be opened.';
