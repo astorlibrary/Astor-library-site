@@ -304,7 +304,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const session = await stripe.post('checkout/sessions', {
       managed_payments: { enabled: true },
       mode: plan.renews ? 'subscription' : 'payment',
-      customer, client_reference_id: user.id, metadata, locale: 'auto', submit_type: 'pay',
+      customer, client_reference_id: user.id, metadata, locale: 'auto',
       billing_address_collection: 'required',
       line_items: { 0: { quantity: 1, price_data: {
         currency: list.currency, unit_amount: list[plan.id].amount, tax_behavior: list.tax, product: env.STRIPE_PRODUCT,
@@ -393,6 +393,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (!held.customer) throw new PublicError('You have not paid by card on this account.', 409);
     const session = await stripeClient(env).post('billing_portal/sessions', {
       customer: held.customer, return_url: `${publicOrigin(request, env)}/account/#membership`,
+      ...(env.STRIPE_PORTAL ? { configuration: env.STRIPE_PORTAL } : {}),
       flow_data: { type: 'payment_method_update' }
     });
     return json({ url: session.url });

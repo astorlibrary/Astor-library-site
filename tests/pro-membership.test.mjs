@@ -105,6 +105,7 @@ test('a failed renewal: grace, then the end; or a new card and back to normal', 
   assert.equal(membership.membership.status, 'past_due');
   assert.equal(membership.active, true, 'a member is not locked out on the day a card fails');
   assert.equal((await w.reader.post('/api/pro/card')).body.url, 'https://billing.stripe.test/card');
+  assert.equal(w.calls.stripe.at(-1).params.configuration, 'bpc_test', 'the card page is the one made for Pro');
 
   onlySub(w).status = 'active';
   await w.deliver(['invoice.paid', { parent: { subscription_details: { subscription: onlySub(w).id } } }]);
