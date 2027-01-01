@@ -33,17 +33,21 @@ main[data-design] .pro-price small { font: 400 1.125rem/1.2 var(--al-serif); let
 main[data-design] .pro-plan p.pro-price-note { grid-column: 1; margin: 6px 0 0; font: 500 1rem/1.4 var(--al-sans); text-wrap: balance; }
 main[data-design] .pro-plan-terms { grid-column: 2; grid-row: 1 / 4; align-self: center; }
 main[data-design] .pro-plan-terms p { max-width: 31em; margin: 0; color: var(--al-ink-2); font: 400 1.1875rem/1.5 var(--al-serif); text-wrap: pretty; }
-main[data-design] .pro-consent { display: flex; gap: 12px; align-items: flex-start; margin: 14px 0 0; font: 400 1rem/1.45 var(--al-sans); text-wrap: balance; }
-main[data-design] .pro-consent input { flex: none; width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--al-accent); }
+main[data-design] .pro-agree { margin: 6px 0 0; scroll-margin: 96px 0 120px; color: var(--al-ink-2); font: 400 1rem/1.5 var(--al-sans); }
+main[data-design] .pro-agree summary { display: inline-flex; gap: 8px; align-items: center; min-height: 36px; cursor: pointer; font-size: .9375rem; list-style: none; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+main[data-design] .pro-agree summary::-webkit-details-marker { display: none; }
+main[data-design] .pro-agree summary::after { width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 1.5px 1.5px 0; content: ""; transform: rotate(45deg); }
+main[data-design] .pro-agree[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+main[data-design] .pro-agree p { max-width: 34em; margin: 8px 0 0; font: inherit; }
 main[data-design] .pro-plan .al-button { grid-column: 3; grid-row: 1 / 4; align-self: center; width: 100%; }
+main[data-design] .pro-plan:has(.pro-agree[open]) .al-button { align-self: end; }
 main[data-design] .pro-plan .al-button:disabled { border-color: var(--al-line-2); background: transparent; color: var(--al-ink-2) !important; cursor: default; }
 main[data-design] .pro-plan .pro-status { grid-column: 1 / -1; margin: 20px 0 0; }
 main[data-design] .pro-plan [hidden] { display: none; }
 main[data-design] .pro-status { margin: 0 0 28px; padding: 14px 18px; border-inline-start: 3px solid var(--al-accent); background: var(--al-page); font: 500 1rem/1.5 var(--al-sans); }
 
 main[data-design] .pro-before h2 { font-size: clamp(1.875rem, 2.7vw, 2.5rem); line-height: 1.08; }
-main[data-design] .pro-before p:not(.pro-more) { max-width: 42rem; margin: 20px 0 0; font: 400 1.1875rem/1.55 var(--al-serif); text-wrap: pretty; }
-main[data-design] .pro-more { margin: 24px 0 0; font: 600 1rem/1.3 var(--al-sans); }
+main[data-design] .pro-before p { max-width: 42rem; margin: 20px 0 0; font: 400 1.1875rem/1.55 var(--al-serif); text-wrap: pretty; }
 
 /* The terms, set as the privacy notice is: each heading beside its answer. */
 main.pro-terms[data-design] { max-width: 1040px; margin: 0 auto; padding: clamp(40px, 5vw, 64px) 24px 96px; }
@@ -69,10 +73,12 @@ main.pro-terms[data-design] section p + p { margin-top: 14px; }
   main[data-design] .pro-opening-books::-webkit-scrollbar { display: none; }
   main[data-design] .pro-opening-books li { flex: 0 0 38%; max-width: 190px; scroll-snap-align: start; }
   main[data-design] .pro-opening-books img { display: block; width: 100%; height: auto; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
-  main[data-design] .pro-pitch, main[data-design] .pro-before p:not(.pro-more) { font-size: 1.125rem; }
+  main[data-design] .pro-pitch, main[data-design] .pro-before p { font-size: 1.125rem; }
   main[data-design] .pro-plans { margin-top: 32px; }
   main[data-design] .pro-plan { display: block; }
-  main[data-design] .pro-plan-terms { margin: 12px 0 20px; }
+  main[data-design] .pro-plan-terms { margin: 12px 0 14px; }
+  main[data-design] .pro-agree summary { min-height: 44px; }
+  main[data-design] .pro-agree[open] { margin-bottom: 20px; }
   main.pro-terms[data-design] { padding-left: 20px; padding-right: 20px; }
   main.pro-terms[data-design] section { grid-template-columns: minmax(0, 1fr); margin-top: 28px; padding-top: 26px; }
   main.pro-terms[data-design] section > :not(h2) { grid-column: 1; }

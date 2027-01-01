@@ -27,7 +27,7 @@
   async function setupJoin(section) {
     const status = section.querySelector('[data-pro-status]');
     const forms = [...section.querySelectorAll('[data-pro-plan]')];
-    const stop = message => { for (const part of section.querySelectorAll('.pro-plan button, .pro-consent')) part.hidden = true; say(status, message); };
+    const stop = message => { for (const part of section.querySelectorAll('.pro-plan button, .pro-agree')) part.hidden = true; say(status, message); };
     // Before Pro is on sale: says so, and which account is signed in.
     const closed = user => {
       stop(user ? `Membership is not open yet. You are signed in as ${user.email}.` : 'Membership is not open yet. ');
@@ -37,6 +37,7 @@
       status.append(signIn);
     };
     let session;
+    const names = [], ready = [];
     const check = () => call('session').then(value => {
       session = value;
       say(status, '');
@@ -46,6 +47,7 @@
         line.textContent = note && `${note[0].toUpperCase()}${note.slice(1)}.`;
         line.hidden = !note;
       }
+      for (const name of names) name();
       if (value.entitlement?.active) {
         const renews = value.entitlement.membership.renews;
         say(status, `You are a member${renews ? '.' : ` until ${day(value.entitlement.membership.accessUntil)}.`}`);
@@ -53,23 +55,40 @@
       else if (!value.sales.here) stop('Stripe cannot take payments from the country you are in.');
     });
     const known = check().catch(error => say(status, error.message, 'error'));
-    const ready = [];
     for (const form of forms) {
       // The button itself answers, and any problem is explained beneath it: the
       // line above the prices is off the screen on a phone.
       const button = form.querySelector('button'), label = button.textContent, note = form.querySelector('[data-pro-note]');
-      const reset = () => { button.disabled = false; button.textContent = label; say(note, ''); };
-      ready.push(reset);
+      // The terms open when the reader asks for them, or else on pressing Join:
+      // either way they are on the page, and the button says what pressing it
+      // means, before anybody is sent to pay.
+      const terms = form.querySelector('[data-pro-agree]'), agree = 'Agree and continue';
+      let busy = false;
+      const name = () => { if (!busy) button.textContent = terms.open && session?.user ? agree : label; };
+      const reset = () => { busy = false; button.disabled = false; name(); say(note, ''); };
+      names.push(name); ready.push(reset);
+      terms.addEventListener('toggle', name);
       form.addEventListener('submit', async event => {
         event.preventDefault();
+        const agreed = button.textContent === agree;
+        busy = true;
         button.disabled = true;
         button.textContent = 'One moment…';
         say(note, '');
         try {
           await known;
           if (!session) await check();
-          window.location.assign(session.user ? (await call('checkout', { plan: form.dataset.proPlan })).url
-            : `/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
+          if (!session.user) window.location.assign(`/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
+          else if (agreed) window.location.assign((await call('checkout', { plan: form.dataset.proPlan, openNow: true })).url);
+          else {
+            terms.open = true;
+            reset();
+            // A double press must not agree to something nobody has seen.
+            button.disabled = true;
+            setTimeout(() => { button.disabled = false; }, 700);
+            terms.scrollIntoView({ block: 'nearest' });
+            terms.querySelector('summary').focus({ preventScroll: true });
+          }
         } catch (error) {
           reset();
           say(note, error.message, 'error');
@@ -128,12 +147,6 @@
           Object.assign(session.entitlement, await call('resume', {}));
           draw('Your membership will renew as before.');
         }));
-        if (entitlement.refundable) actions.append(act('Get a full refund', 'account-secondary', () => ask(
-          'Your membership will end now. The refund usually takes five to ten days.',
-          'Yes, refund me', async () => {
-            Object.assign(session.entitlement, { refundable: false }, await call('refund', {}));
-            draw('Refunded. Your membership has ended.');
-          })));
       }
       for (const line of lines) body.append(make('p', line));
       body.append(actions);
