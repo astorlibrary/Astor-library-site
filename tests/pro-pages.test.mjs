@@ -133,38 +133,58 @@ test('the Pro page does not promise more books or notes than are on offer', () =
   assert.ok(notes < held, `${notes} notes promised, ${held} in the library`);
 });
 
-// The join button, pressed once, in the page's own script with a small stand-in page.
-async function pressJoin(answers) {
-  const listeners = {}, asked = [], went = [];
+// The join button in the page's own script, with a small stand-in page. Joining
+// is two presses: the first opens the terms, the second agrees to them.
+async function pressJoin(answers, { presses = 2, open = false } = {}) {
+  const listeners = {}, asked = [], went = [], ordered = [], waits = [];
   const button = { textContent: 'Join monthly', disabled: false, hidden: false };
   const note = { textContent: '', hidden: true, dataset: {} }, status = { textContent: '', hidden: true, dataset: {}, append() {} };
-  const form = { dataset: { proPlan: 'month' }, elements: { now: { checked: true } }, querySelector: name => name === 'button' ? button : note, addEventListener: (_, run) => { listeners.submit = run; } };
+  const terms = { open, addEventListener: (_, run) => { listeners.toggle = run; }, scrollIntoView() {}, querySelector: () => ({ focus() {} }) };
+  const form = { dataset: { proPlan: 'month' }, querySelector: name => ({ button, '[data-pro-agree]': terms })[name] || note, addEventListener: (_, run) => { listeners.submit = run; } };
   const section = { querySelector: () => status, querySelectorAll: name => name === '[data-pro-plan]' ? [form] : [] };
-  const fetch = async url => {
+  const fetch = async (url, options) => {
     const area = url.split('/').at(-1); asked.push(area);
+    if (area === 'checkout') ordered.push(JSON.parse(options.body));
     const { status: code, body } = answers[area].length > 1 ? answers[area].shift() : answers[area][0];
     return { ok: code === 200, status: code, json: async () => body };
   };
   vm.runInNewContext(read('assets/pro.js'), {
-    fetch, Intl, document: { querySelector: name => name === '[data-pro-join]' ? section : null },
+    fetch, Intl, setTimeout: run => waits.push(run), document: { querySelector: name => name === '[data-pro-join]' ? section : null },
     window: { location: { assign: url => went.push(url) }, addEventListener() {} }
   });
-  const pressed = listeners.submit({ preventDefault() {} });
-  const atOnce = { text: button.textContent, disabled: button.disabled };
-  await pressed;
-  return { atOnce, button, note, asked, went };
+  const seen = [];
+  for (let press = 1; press <= presses; press += 1) {
+    const pressed = listeners.submit({ preventDefault() {} });
+    const atOnce = { text: button.textContent, disabled: button.disabled };
+    await pressed;
+    seen.push({ atOnce, text: button.textContent, disabled: button.disabled, open: terms.open, went: [...went], asked: [...asked] });
+    waits.splice(0).forEach(run => run());
+  }
+  return { seen, button, note, asked, went, ordered, terms };
 }
 const openTo = user => ({ status: 200, body: { user, entitlement: null, sales: { open: true, here: true, prices: { year: '£24', month: '£2.99', note: '' } } } });
 const paymentPage = { status: 200, body: { url: 'https://checkout.stripe.com/c/pay/test' } };
 
-test('one press of a join button is enough, and it says so at once', async () => {
-  const fine = await pressJoin({ session: [openTo({ id: 'u' })], checkout: [paymentPage] });
-  assert.deepEqual(fine.atOnce, { text: 'One moment…', disabled: true });
-  assert.deepEqual(fine.went, ['https://checkout.stripe.com/c/pay/test']);
+test('Join opens the terms first, and only agreeing to them leads to the payment page', async () => {
+  const { seen, ordered } = await pressJoin({ session: [openTo({ id: 'u' })], checkout: [paymentPage] });
+  assert.deepEqual(seen[0].atOnce, { text: 'One moment…', disabled: true }, 'the button answers at once');
+  // A double press is ignored: the button waits while the terms come into view.
+  assert.deepEqual([seen[0].open, seen[0].text, seen[0].disabled, seen[0].went, seen[0].asked], [true, 'Agree and continue', true, [], ['session']]);
+  assert.deepEqual(seen[1].atOnce, { text: 'One moment…', disabled: true });
+  assert.deepEqual(seen[1].went, ['https://checkout.stripe.com/c/pay/test']);
+  assert.deepEqual(ordered, [{ plan: 'month', openNow: true }]);
+
+  // Terms left open before the page knew who was reading: the button still said Join, so nothing was agreed.
+  const early = await pressJoin({ session: [openTo({ id: 'u' })], checkout: [paymentPage] }, { open: true, presses: 1 });
+  assert.deepEqual([early.button.textContent, early.ordered], ['Agree and continue', []]);
+
   // The first look at the account failed: the press asks again instead of doing nothing.
   const again = await pressJoin({ session: [{ status: 503, body: { error: 'Not now.' } }, openTo({ id: 'u' })], checkout: [paymentPage] });
   assert.deepEqual(again.asked, ['session', 'session', 'checkout']);
   assert.deepEqual(again.went, ['https://checkout.stripe.com/c/pay/test']);
+
+  const stranger = await pressJoin({ session: [openTo(null)] }, { presses: 1 });
+  assert.deepEqual([stranger.terms.open, stranger.went], [false, ['/account/?mode=register&next=%2Fpro%2F%23join']], 'nobody agrees to anything before they have an account');
 });
 
 test('a join that fails is explained by its button, which can be pressed again', async () => {
@@ -172,7 +192,7 @@ test('a join that fails is explained by its button, which can be pressed again',
   assert.deepEqual(refused.went, []);
   assert.equal(refused.note.textContent, 'The payment service did not answer as expected.');
   assert.equal(refused.note.hidden, false);
-  assert.deepEqual([refused.button.textContent, refused.button.disabled], ['Join monthly', false]);
+  assert.deepEqual([refused.button.textContent, refused.button.disabled], ['Agree and continue', false]);
   assert.equal(read('pro/index.html').match(/<button class="al-button" type="submit">[^<]+<\/button>\s*<p class="pro-status" data-pro-note role="status" hidden>/g).length, 2);
 });
 

@@ -75,7 +75,7 @@ Do these in order. Nothing before step 8 can take money.
 
 ### Cancelling and refunds
 
-A reader who joins asks for the library to open at once, and agrees that the right to cancel within 14 days ends when it does. That is allowed for digital content only if the reader says so with a tick of their own, and is sent written confirmation before the library opens ([guidance on subscription contracts](https://www.gov.uk/government/publications/subscription-contracts), section 6.2.3; for a year, [regulation 37](https://www.legislation.gov.uk/uksi/2013/3134/regulation/37) of the Consumer Contracts Regulations). So the order matters: the tick is checked by the Worker and kept with the order as `open_now`, and the welcome letter goes before the membership is recorded. Do not change either without reading those rules.
+A reader who joins asks for the library to open at once, and agrees that the right to cancel within 14 days ends when it does. That is allowed for digital content only if the reader agrees to exactly that, by an action of their own, and is sent written confirmation before the library opens. Accepting general terms and conditions does not count ([guidance on subscription contracts](https://www.gov.uk/government/publications/subscription-contracts), section 6.2.3; for a year, [regulation 37](https://www.legislation.gov.uk/uksi/2013/3134/regulation/37) of the Consumer Contracts Regulations). So the box of terms on the Pro page is closed until it is wanted, but pressing Join always opens it, and only then does the button say "Agree and continue". The Worker refuses an order without that agreement and keeps it with the order as `open_now`, and the welcome letter goes before the membership is recorded. Do not change either without reading those rules.
 
 Monthly members can always stop the renewal from their account page. Nobody can refund themselves. To refund somebody, refund the payment in Stripe: the library closes, the subscription ends and the letter is sent.
 
@@ -90,7 +90,7 @@ Use the test cards at <https://docs.stripe.com/testing>. Stripe's test clocks mo
 - [ ] A renewal, then a renewal that fails (`4000 0000 0000 0341`): reading goes on for seven days, then stops; the letter arrives.
 - [ ] Change the card from the account page.
 - [ ] Cancel, keep reading, undo the cancellation, cancel again and let the month run out.
-- [ ] Leave the box about opening the library at once unticked: nothing can be bought. Tick it: the welcome letter says what was agreed and carries the terms.
+- [ ] Press Join: the terms open, and nothing has been ordered. Press "Agree and continue": the payment page opens, and the welcome letter afterwards says what was agreed and carries the terms.
 - [ ] Buy a year; it does not renew. Its end closes the library, and the notes are still there.
 - [ ] Refund a payment from the Stripe dashboard, for a month and for a year; access ends, and the monthly subscription with it, without anything being done here.
 - [ ] Delete an account that has a monthly membership; the subscription ends in Stripe.

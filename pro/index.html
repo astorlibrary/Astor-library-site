@@ -87,7 +87,11 @@
         <p class="pro-price-note" data-pro-price-note hidden></p>
         <div class="pro-plan-terms">
           <p>Pay once and read for twelve months. It will not renew.</p>
-          <label class="pro-consent"><input type="checkbox" name="now" required> <span>Start reading now and give up my 14-day right to cancel. <a href="/pro/terms/">Membership terms</a></span></label>
+          <details class="pro-agree" data-pro-agree>
+            <summary>Read our terms and conditions</summary>
+            <p>You will be able to start reading as soon as you have paid. By agreeing to that, you give up the 14-day right to cancel.</p>
+            <p><a href="/pro/terms/">Read the full terms</a></p>
+          </details>
         </div>
         <button class="al-button" type="submit">Join for a year</button>
         <p class="pro-status" data-pro-note role="status" hidden></p>
@@ -97,9 +101,13 @@
         <p class="pro-price"><span data-pro-price="month">£2.99</span> <small>a month</small></p>
         <p class="pro-price-note" data-pro-price-note hidden></p>
         <div class="pro-plan-terms">
-          <p>Your membership renews each month until you cancel, which you can do from your account page at any time. Every six months we email you a reminder, up to two weeks before a payment.</p>
-          <label class="pro-consent"><input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2.99</span> every month until I cancel.</span></label>
-          <label class="pro-consent"><input type="checkbox" name="now" required> <span>Start reading now and give up my 14-day right to cancel for a refund. <a href="/pro/terms/">Membership terms</a></span></label>
+          <p>Your membership renews each month until you cancel, which you can do from your account page at any time.</p>
+          <details class="pro-agree" data-pro-agree>
+            <summary>Read our terms and conditions</summary>
+            <p>You pay <span data-pro-price="month">£2.99</span> today and the same every month until you cancel. Every six months we email you a reminder, up to two weeks before a payment.</p>
+            <p>You will be able to start reading as soon as you have paid. By agreeing to that, you give up the 14-day right to cancel for a refund. You can still stop your membership whenever you like.</p>
+            <p><a href="/pro/terms/">Read the full terms</a></p>
+          </details>
         </div>
         <button class="al-button" type="submit">Join monthly</button>
         <p class="pro-status" data-pro-note role="status" hidden></p>

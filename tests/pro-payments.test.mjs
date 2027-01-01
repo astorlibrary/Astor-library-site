@@ -155,11 +155,14 @@ test('the order states the price, the renewal and what is given up before the re
   assert.equal(year.mode, 'payment');
   // The payment page is Stripe's own, so the promise is made beside the button.
   const page = fs.readFileSync(new URL('../pro/index.html', import.meta.url), 'utf8');
-  assert.match(page, /<input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2\.99<\/span> every month until I cancel/);
-  assert.match(page, /Pay once and read for twelve months\. It will not renew/);
-  assert.equal(page.match(/<input type="checkbox" name="now" required> <span>Start reading now and give up my 14-day right to cancel(?: for a refund)?\. <a href="\/pro\/terms\/">Membership terms<\/a>/g).length, 2, 'for a year and for a month, and not ticked already');
-  assert.match(page, /Every six months we email you a reminder, up to two weeks before a payment/);
-  assert.equal(page.match(/refund/gi).length, 1, 'refunds are mentioned nowhere else');
+  const [forYear, forMonth] = ['year', 'month'].map(plan => page.match(new RegExp(`data-pro-plan="${plan}"[\\s\\S]*?</form>`))[0]);
+  const box = form => /<details class="pro-agree" data-pro-agree>\s*<summary>Read our terms and conditions<\/summary>([\s\S]*?)<\/details>/.exec(form)[1];
+  assert.match(forYear, /Pay once and read for twelve months\. It will not renew/);
+  assert.match(box(forYear), /start reading as soon as you have paid\. By agreeing to that, you give up the 14-day right to cancel\./);
+  assert.match(box(forMonth), /You pay <span data-pro-price="month">£2\.99<\/span> today and the same every month until you cancel\. Every six months we email you a reminder, up to two weeks before a payment\./);
+  assert.match(box(forMonth), /start reading as soon as you have paid\. By agreeing to that, you give up the 14-day right to cancel for a refund\./);
+  for (const form of [forYear, forMonth]) assert.match(box(form), /<a href="\/pro\/terms\/">Read the full terms<\/a>/);
+  assert.doesNotMatch(page.replace(/<details[\s\S]*?<\/details>/g, ''), /refund|14-day|14 days/i, 'nothing of this stands beside the prices');
 });
 
 test('membership is sold across the world, in dollars with tax added in America and in sterling with tax included elsewhere', async t => {
