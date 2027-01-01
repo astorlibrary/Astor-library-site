@@ -7,7 +7,7 @@ import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
 import { curlQuotes, privateFiles, readLibrary, sampleOf, tidyReference } from '../scripts/pro/library.mjs';
-import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, PRICES, REFUND_DAYS } from '../worker/pro/plans.mjs';
+import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, PRICES } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(import.meta.dirname, '..');
@@ -25,7 +25,8 @@ test('the Pro page, the terms and the account page state what the checkout charg
     for (const list of ['gb', 'us', 'world']) assert.ok(terms.includes(PRICES[list][plan.id].text), `${list} ${plan.id}`);
   }
   assert.ok(!/[£$]\d/.test(script), 'the script is told the price and does not state one of its own');
-  assert.ok(page.includes(`within ${REFUND_DAYS} days`) && terms.includes(`${REFUND_DAYS} days from the day after you join`));
+  assert.match(terms, /The law usually gives you 14 days to cancel[^<]*we ask you to agree that you lose that right once it opens\. We confirm this by email\./);
+  assert.doesNotMatch(script, /refund/i);
   assert.equal(GRACE_DAYS, 7);
   assert.ok(terms.includes('go on reading for seven days'));
 });
@@ -137,7 +138,7 @@ async function pressJoin(answers) {
   const listeners = {}, asked = [], went = [];
   const button = { textContent: 'Join monthly', disabled: false, hidden: false };
   const note = { textContent: '', hidden: true, dataset: {} }, status = { textContent: '', hidden: true, dataset: {}, append() {} };
-  const form = { dataset: { proPlan: 'month' }, querySelector: name => name === 'button' ? button : note, addEventListener: (_, run) => { listeners.submit = run; } };
+  const form = { dataset: { proPlan: 'month' }, elements: { now: { checked: true } }, querySelector: name => name === 'button' ? button : note, addEventListener: (_, run) => { listeners.submit = run; } };
   const section = { querySelector: () => status, querySelectorAll: name => name === '[data-pro-plan]' ? [form] : [] };
   const fetch = async url => {
     const area = url.split('/').at(-1); asked.push(area);

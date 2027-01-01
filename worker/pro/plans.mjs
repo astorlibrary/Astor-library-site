@@ -30,14 +30,11 @@ export function statedPrice(plan, prices) {
 // https://docs.stripe.com/payments/managed-payments/eligibility#restricted-countries
 export const NOT_SOLD_IN = Object.freeze(['AC', 'CN', 'CU', 'IR', 'KP', 'RU', 'SY', 'TA', 'XK']);
 
-// Full refund, for any reason, within this many days of joining.
-export const REFUND_DAYS = 14;
-
 // How long a member keeps access while a failed renewal is put right.
 export const GRACE_DAYS = 7;
 
 // Changed whenever /pro/terms/ changes in substance; kept with every order.
-export const TERMS_VERSION = '2026-12-29';
+export const TERMS_VERSION = '2027-01-01';
 
 // To close a book to readers in some countries, add its key and theirs, for
 // example 'some-book': ['US']. It then has no public sample either. None is

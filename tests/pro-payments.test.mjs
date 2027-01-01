@@ -17,7 +17,7 @@ async function world(t, overrides) {
 }
 const open = async reader => (await reader.call('/api/pro/editions/macbeth')).status;
 async function join(w, plan, reader = w.reader) {
-  const checkout = await reader.post('/api/pro/checkout', { plan });
+  const checkout = await reader.post('/api/pro/checkout', { plan, openNow: true });
   assert.equal(checkout.status, 200, JSON.stringify(checkout.body));
   const id = [...w.stripe.sessions.keys()].at(-1);
   w.pay(id);
@@ -55,9 +55,9 @@ test('coming back from the payment page opens the library before the message arr
   const confirmed = await w.reader.post('/api/pro/confirm', { session: id });
   assert.equal(confirmed.body.outcome, 'joined');
   assert.equal(await open(w.reader), 200);
-  assert.equal(w.mail.length, 0);
+  assert.equal(w.mail.length, 1, 'the letter has gone');
   await w.deliverAll();
-  assert.equal(w.mail.length, 1, 'the letter still goes');
+  assert.equal(w.mail.length, 1, 'and does not go twice');
   assert.equal((await w.database.db.query('select count(*)::int as n from public.pro_memberships')).rows[0].n, 1);
 
   await w.addReader('second@example.test');
@@ -68,7 +68,7 @@ test('coming back from the payment page opens the library before the message arr
 
 test('an unpaid checkout cannot be confirmed', async t => {
   const w = await world(t);
-  await w.reader.post('/api/pro/checkout', { plan: 'year' });
+  await w.reader.post('/api/pro/checkout', { plan: 'year', openNow: true });
   const id = [...w.stripe.sessions.keys()][0];
   assert.equal((await w.reader.post('/api/pro/confirm', { session: id })).body.outcome, 'pending');
   assert.equal(await open(w.reader), 402);
@@ -76,15 +76,15 @@ test('an unpaid checkout cannot be confirmed', async t => {
 
 test('two tabs cannot both be paid for, and a member is not sold a second renewal', async t => {
   const w = await world(t);
-  await w.reader.post('/api/pro/checkout', { plan: 'month' });
-  await w.reader.post('/api/pro/checkout', { plan: 'month' });
+  await w.reader.post('/api/pro/checkout', { plan: 'month', openNow: true });
+  await w.reader.post('/api/pro/checkout', { plan: 'month', openNow: true });
   const [first, second] = [...w.stripe.sessions.values()];
   assert.equal(first.status, 'expired');
   assert.throws(() => w.pay(first.id));
   w.pay(second.id); await w.deliverAll();
   assert.equal(w.stripe.customers.size, 1);
-  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month' })).status, 409);
-  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'year' })).status, 409);
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month', openNow: true })).status, 409);
+  assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'year', openNow: true })).status, 409);
 });
 
 test('a message that could not be dealt with is left for Stripe to send again', async t => {
@@ -103,10 +103,11 @@ test('a message that could not be dealt with is left for Stripe to send again', 
   await join(m, 'month');
   const messages = m.stripe.queue.splice(0);
   m.down.stripe = true;
-  const down = await m.deliver(messages[0]);
+  const joined = messages.find(([type]) => type === 'checkout.session.completed');
+  const down = await m.deliver(joined);
   assert.equal(down.status, 500);
   m.down.stripe = false;
-  assert.equal((await m.deliver(messages[0], { id: down.id })).body.outcome, 'applied');
+  assert.equal((await m.deliver(joined, { id: down.id })).body.outcome, 'applied');
   await m.close();
 });
 
@@ -134,17 +135,17 @@ test('the shop stays shut unless everything is in place', async t => {
     'a short pass secret': { PRO_PASS_SECRET: 'short' }, 'not a tester': { PRO_TESTERS: 'someone@example.test' }
   })) {
     const w = await world(t, overrides);
-    assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month' })).status, 503, name);
+    assert.equal((await w.reader.post('/api/pro/checkout', { plan: 'month', openNow: true })).status, 503, name);
     assert.equal((await w.reader.call('/api/pro/session')).body.sales.open, false, name);
     assert.equal(w.calls.stripe.length, 0, `${name}: Stripe is not called`);
     await w.close();
   }
 });
 
-test('the order states the price, the renewal and the refund before the reader pays', async t => {
+test('the order states the price, the renewal and what is given up before the reader pays', async t => {
   const w = await world(t);
-  await w.reader.post('/api/pro/checkout', { plan: 'month' });
-  await w.reader.post('/api/pro/checkout', { plan: 'year' });
+  await w.reader.post('/api/pro/checkout', { plan: 'month', openNow: true });
+  await w.reader.post('/api/pro/checkout', { plan: 'year', openNow: true });
   const [month, year] = [...w.stripe.sessions.values()].map(session => session.params);
   assert.equal(month.line_items[0].price_data.unit_amount, '299');
   assert.equal(month.line_items[0].price_data.recurring.interval, 'month');
@@ -156,7 +157,10 @@ test('the order states the price, the renewal and the refund before the reader p
   const page = fs.readFileSync(new URL('../pro/index.html', import.meta.url), 'utf8');
   assert.match(page, /<input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2\.99<\/span> every month until I cancel/);
   assert.match(page, /Pay once and read for twelve months\. It will not renew/);
-  assert.match(page, /within 14 days of joining, we will refund you in full/);
+  assert.equal(page.match(/<input type="checkbox" name="now" required> <span>Open the library as soon as I have paid\. I understand that I then lose my 14-day right to cancel for a refund\./g).length, 2, 'for a year and for a month, and not ticked already');
+  assert.equal(page.match(/The <a href="\/pro\/terms\/">membership terms<\/a> have the full details/g).length, 2);
+  assert.match(page, /Every six months we email you a reminder, up to two weeks before a payment/);
+  assert.equal(page.match(/refund/gi).length, 2, 'refunds are mentioned nowhere else');
 });
 
 test('membership is sold across the world, in dollars with tax added in America and in sterling with tax included elsewhere', async t => {
@@ -173,20 +177,20 @@ test('membership is sold across the world, in dollars with tax added in America 
     assert.equal(shop.here, true, country);
     assert.deepEqual(shop.prices, prices, country);
     for (const [plan, amount] of [['year', year], ['month', month]]) {
-      assert.equal((await reader.post('/api/pro/checkout', { plan })).status, 200, `${country} ${plan}`);
+      assert.equal((await reader.post('/api/pro/checkout', { plan, openNow: true })).status, 200, `${country} ${plan}`);
       const order = [...w.stripe.sessions.values()].at(-1).params, price = order.line_items[0].price_data;
       assert.deepEqual([price.currency, price.unit_amount, price.tax_behavior, order.managed_payments.enabled], [currency, amount, tax, 'true'], `${country} ${plan}`);
     }
   }
   const refused = await visit('KP');
   assert.equal((await refused.call('/api/pro/session')).body.sales.here, false);
-  assert.equal((await refused.post('/api/pro/checkout', { plan: 'year' })).status, 403);
+  assert.equal((await refused.post('/api/pro/checkout', { plan: 'year', openNow: true })).status, 403);
 });
 
 test('an American member is told the dollar price, wherever they read', async t => {
   const w = await world(t);
   const home = w.browser({ country: 'US' }); await home.signIn(EMAIL);
-  await home.post('/api/pro/checkout', { plan: 'month' });
+  await home.post('/api/pro/checkout', { plan: 'month', openNow: true });
   w.pay([...w.stripe.sessions.keys()].at(-1));
   await w.deliverAll();
   assert.match(w.mail[0].text, /at \$3\.99 a month, plus any sales tax\./);
@@ -229,4 +233,22 @@ test('the nightly run reminds, tidies and keeps a copy', async t => {
   assert.equal(copies.length, 1);
   assert.equal(JSON.parse(w.files.get(copies[0]).body).rows[0].memberships.length, 1);
   assert.equal((await w.browser().call(`/api/pro/${copies[0]}`)).status, 404, 'the copies have no address');
+});
+
+test('a reminder comes before the sixth payment, the twelfth, and so on', async t => {
+  const w = await world(t);
+  await join(w, 'month'); await w.deliverAll();
+  // Time is moved by moving the dates, so the letters are counted as they go.
+  const before = [];
+  let payments = 1, last;
+  w.hooks.mail = letter => { before.push(payments); last = letter.text; };
+  for (let day = 0; day < 400; day += 3) {
+    await w.passDays(3);
+    if (onlySub(w).items.data[0].current_period_end * 1000 < Date.now()) { w.rollPeriod(onlySub(w).id); await w.deliverAll(); payments += 1; }
+    await w.nightly();
+  }
+  // The first payment is for joining; the last in six months is the sixth renewal.
+  assert.deepEqual(before, [6, 12]);
+  assert.match(last, /renews on \d+ \w+ \d{4}, when we will take the next payment\. The price is £2\.99 a month, the same as last time\./);
+  assert.match(last, /The payment after this one is on \d+ \w+ \d{4}\./);
 });

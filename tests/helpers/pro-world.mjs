@@ -7,6 +7,7 @@
 // Stripe, so the same journeys are run once by hand in Stripe's test mode
 // before launch (docs/ASTOR-PRO.md).
 import { createHmac, randomUUID } from 'node:crypto';
+import fs from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import worker from '../../worker/index.mjs';
 import { BILLING_SECRET, createProDatabase } from './pro-database.mjs';
@@ -33,7 +34,7 @@ export async function createProWorld(overrides = {}) {
   const users = new Map();
   const mail = [];
   const calls = { supabase: 0, stripe: [] };
-  const down = { database: false, mail: false, stripe: false };
+  const down = { database: false, mail: false, stripe: false }, hooks = {};
   const files = new Map();
 
   const env = {
@@ -43,7 +44,10 @@ export async function createProWorld(overrides = {}) {
     PRO_PASS_SECRET: 'p'.repeat(48), PRO_BILLING_SECRET: BILLING_SECRET,
     STRIPE_SECRET_KEY: 'sk_test_abc', STRIPE_WEBHOOK_SECRET: 'whsec_test', STRIPE_PRODUCT: 'prod_test', STRIPE_PORTAL: 'bpc_test',
     RESEND_API_KEY: 're_test', MAIL_FROM: 'Astor Library <support@astorlibrary.com>',
-    ASSETS: { fetch: async request => new Response(`asset ${new URL(request.url).pathname}`, { status: 200 }) },
+    ASSETS: { fetch: async request => {
+      const { pathname } = new URL(request.url);
+      return new Response(pathname === '/pro/terms/' ? fs.readFileSync(new URL('../../pro/terms/index.html', import.meta.url)) : `asset ${pathname}`, { status: 200 });
+    } },
     PRO_CONTENT: {
       async getWithMetadata(name) {
         const file = files.get(name);
@@ -142,7 +146,7 @@ export async function createProWorld(overrides = {}) {
       if (barred.length || params.payment_intent_data?.statement_descriptor || params.payment_intent_data?.receipt_email || params.subscription_data?.invoice_settings) return refuse(400, 'parameter_unknown', `not with Managed Payments: ${barred}`);
       if ((params.mode === 'subscription') !== Boolean(line.price_data.recurring)) return refuse(400, 'bad', 'mode');
       if (params.mode === 'subscription' && !['subscribe', 'auto', undefined].includes(params.submit_type)) return refuse(400, 'bad', `You can not pass \`submit_type: '${params.submit_type}'\` in \`subscription\` mode.`);
-      const session = { id: make('cs_test'), object: 'checkout.session', mode: params.mode, status: 'open', payment_status: 'unpaid', customer: params.customer, metadata: params.metadata, amount_total: Number(line.price_data.unit_amount), params, url: 'https://checkout.stripe.test/pay' };
+      const session = { id: make('cs_test'), object: 'checkout.session', mode: params.mode, status: 'open', payment_status: 'unpaid', created: stripe.now, customer: params.customer, metadata: params.metadata, amount_total: Number(line.price_data.unit_amount), params, url: 'https://checkout.stripe.test/pay' };
       stripe.sessions.set(session.id, session); return done(session);
     }
     let match = /^checkout\/sessions\/(cs_[a-zA-Z0-9_]+)(\/expire)?$/.exec(path);
@@ -151,6 +155,16 @@ export async function createProWorld(overrides = {}) {
       if (!session) return refuse(404, 'resource_missing', 'No such session');
       if (match[2]) { if (session.status !== 'open') return refuse(400, 'bad', 'not open'); session.status = 'expired'; }
       return reply(session);
+    }
+    match = /^payment_intents\/(pi_\w+)$/.exec(path);
+    if (match && method === 'GET') {
+      const charge = stripe.charges.get(match[1]);
+      return charge ? reply({ id: match[1], object: 'payment_intent', customer: charge.customer }) : refuse(404, 'resource_missing', 'No such payment');
+    }
+    if (method === 'GET' && path === 'subscriptions') {
+      return reply({ data: [...stripe.subscriptions.values()].filter(sub => sub.customer === params.customer && sub.status !== 'canceled').map(sub => ({
+        ...sub, latest_invoice: params.expand?.[0] === 'data.latest_invoice.payments' ? { id: 'in_1', payments: { data: [{ status: 'paid', payment: { type: 'payment_intent', payment_intent: sub.intent } }] } } : 'in_1'
+      })) });
     }
     match = /^subscriptions\/(sub_\w+)$/.exec(path);
     if (match) {
@@ -166,18 +180,10 @@ export async function createProWorld(overrides = {}) {
         }
         if (params.metadata) Object.assign(sub.metadata, params.metadata);
         stripe.queue.push(['customer.subscription.updated', structuredClone(sub), before]);
-        return reply(params.expand ? { ...sub, latest_invoice: { id: 'in_1', payments: { data: [{ status: 'paid', payment: { type: 'payment_intent', payment_intent: sub.intent } }] } } } : sub);
+        return reply(sub);
       }
       if (method === 'DELETE') { endSubscription(sub, 'cancellation_requested'); return reply(sub); }
       return reply(sub);
-    }
-    if (method === 'POST' && path === 'refunds') {
-      const charge = stripe.charges.get(params.payment_intent);
-      if (!charge) return refuse(404, 'resource_missing', 'No such payment');
-      if (charge.refunded) return refuse(400, 'charge_already_refunded', 'already');
-      charge.refunded = true; charge.amount_refunded = charge.amount;
-      stripe.queue.push(['charge.refunded', structuredClone(charge)]);
-      return done({ id: make('re'), status: 'succeeded', payment_intent: params.payment_intent });
     }
     if (method === 'POST' && path === 'billing_portal/sessions') return reply({ id: 'bps_1', url: 'https://billing.stripe.test/card' });
     return refuse(404, 'unknown', path);
@@ -219,7 +225,7 @@ export async function createProWorld(overrides = {}) {
         items: { data: [{ current_period_start: stripe.now, current_period_end: period(stripe.now) }] }
       };
       stripe.subscriptions.set(sub.id, sub); session.subscription = sub.id;
-      stripe.queue.push(['customer.subscription.created', structuredClone(sub)], ['invoice.paid', { object: 'invoice', customer: sub.customer, parent: { subscription_details: { subscription: sub.id } } }]);
+      stripe.queue.push(['customer.subscription.created', structuredClone(sub)], ['invoice.paid', { object: 'invoice', billing_reason: 'subscription_create', customer: sub.customer, parent: { subscription_details: { subscription: sub.id } } }]);
     } else session.payment_intent = intent;
     stripe.queue.push(['checkout.session.completed', structuredClone(session)]);
     return { session };
@@ -231,7 +237,7 @@ export async function createProWorld(overrides = {}) {
     if (sub.cancel_at_period_end) { stripe.now = item.current_period_end; return endSubscription(sub, 'cancellation_requested'); }
     item.current_period_start = item.current_period_end; item.current_period_end = period(item.current_period_start);
     sub.status = paid ? 'active' : 'past_due';
-    stripe.queue.push([paid ? 'invoice.paid' : 'invoice.payment_failed', { object: 'invoice', customer: sub.customer, parent: { subscription_details: { subscription: subId } } }], ['customer.subscription.updated', structuredClone(sub), {}]);
+    stripe.queue.push([paid ? 'invoice.paid' : 'invoice.payment_failed', { object: 'invoice', billing_reason: 'subscription_cycle', customer: sub.customer, parent: { subscription_details: { subscription: subId } } }], ['customer.subscription.updated', structuredClone(sub), {}]);
   }
 
   /** Lets time pass everywhere: the database reads now() for real, so every stored date moves back instead. */
@@ -256,6 +262,7 @@ export async function createProWorld(overrides = {}) {
     if (url.origin === 'https://api.stripe.com') return stripeApi(url, options);
     if (url.origin === 'https://api.resend.com') {
       if (down.mail) return reply({ message: 'quota' }, 429);
+      if (hooks.mail) await hooks.mail(JSON.parse(options.body));
       const letter = { ...JSON.parse(options.body), key: new Headers(options.headers).get('Idempotency-Key') };
       if (!mail.some(sent => sent.key === letter.key)) mail.push(letter);
       return reply({ id: 'mail' });
@@ -306,7 +313,7 @@ export async function createProWorld(overrides = {}) {
   }
 
   return {
-    env, database, mail, calls, down, files, putFile, stripe, users, sign, deliver, deliverAll, pay, rollPeriod, passDays, browser, addReader,
+    env, database, mail, calls, down, hooks, files, putFile, stripe, users, sign, deliver, deliverAll, pay, rollPeriod, passDays, browser, addReader,
     accessToken: email => token(users.get(email)),
     nightly: async () => { let work; await worker.scheduled({ scheduledTime: Date.now() }, env, { waitUntil: promise => { work = promise; } }); return work; },
     close() { if (database.db.closed) return undefined; globalThis.fetch = realFetch; globalThis.Response = NodeResponse; return database.db.close(); }

@@ -6,8 +6,8 @@
 // serveContent() below, after the reader's membership has been checked.
 import { createClient } from '@supabase/supabase-js';
 import { parseCookie } from 'cookie';
-import { endingLetter, mailConfigured, reminderLetter, sendMail, welcomeLetter } from './mail.mjs';
-import { NOT_AVAILABLE_IN, NOT_SOLD_IN, PLANS, PRICES, pricesFor, REFUND_DAYS, statedPrice, TERMS_VERSION } from './plans.mjs';
+import { endingLetter, mailConfigured, reminderLetter, sendMail, termsAsText, welcomeLetter } from './mail.mjs';
+import { NOT_AVAILABLE_IN, NOT_SOLD_IN, PLANS, PRICES, pricesFor, statedPrice, TERMS_VERSION } from './plans.mjs';
 import { issuePass, isValidPassSecret, PASS_COOKIE, readPass } from './pass.mjs';
 import { membershipFromSubscription, passFromCheckout, stripeClient, StripeError, verifyWebhook } from './stripe.mjs';
 
@@ -235,17 +235,14 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (sales.open && sales.mode === 'test' && isTester(env, user.email)) Object.assign(shop, { open: true, test: true });
     let entitlement = null;
     try { entitlement = await ask(client, 'my_pro_membership'); } catch (error) { if (error.status !== 503) throw error; }
-    const started = entitlement?.membership?.startedAt;
     return client.apply(json({
       configured: true, user: { id: user.id, email: user.email || '' }, sales: shop,
       ...(entitlement?.membership ? { price: statedPrice('month', entitlement.membership.prices) } : {}),
-      entitlement: entitlement && { ...entitlement, refundable: Boolean(entitlement.active && entitlement.membership.source === 'stripe' && withinRefund(started)) }
+      entitlement
     }));
   }
 
   // ---- Buying and ending a membership --------------------------------------
-
-  const withinRefund = started => Date.now() < Date.parse(started) + (REFUND_DAYS + 1) * DAY;
 
   async function requireSales(request, env, client) {
     const sales = salesState(env);
@@ -269,8 +266,10 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
 
   async function handleCheckout(request, env, client) {
     const user = await requireSales(request, env, client);
-    const plan = PLANS[(await readBody(request, 4_096)).plan];
+    const wanted = await readBody(request, 4_096), plan = PLANS[wanted.plan];
     if (!plan) throw new PublicError('Choose a membership first.', 400);
+    // Only the reader can give up the fortnight's right to cancel, and only by saying so.
+    if (wanted.openNow !== true) throw new PublicError('Tick the box to open the library as soon as you have paid.', 400);
     const country = countryOf(request);
     if (NOT_SOLD_IN.includes(country)) throw new PublicError('Stripe, which takes our payments, cannot take one from the country you are in.', 403);
     const prices = pricesFor(country), list = PRICES[prices];
@@ -298,7 +297,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     for (const session of open.data || []) await stripe.post(`checkout/sessions/${session.id}/expire`, {}).catch(() => {});
 
     const origin = publicOrigin(request, env);
-    const metadata = { user_id: user.id, plan: plan.id, prices, terms: TERMS_VERSION };
+    const metadata = { user_id: user.id, plan: plan.id, prices, terms: TERMS_VERSION, open_now: 'agreed' };
     // Stripe is the seller: it adds and pays over sales tax and VAT, sends the
     // receipt and answers disputes. In return it sets some of the page itself.
     const session = await stripe.post('checkout/sessions', {
@@ -323,7 +322,33 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const subscription = await stripe.get(`subscriptions/${id}`);
     const membership = membershipFromSubscription(subscription, asked);
     if (!membership) return { outcome: 'ignored', subscription };
-    return { ...await record(env, { ...membership, eventId, eventType }), subscription };
+    const open = () => record(env, { ...membership, eventId, eventType });
+    const result = membership.status === 'active'
+      ? await welcomeThen(env, eventType, { id, customer: idOf(subscription.customer), at: subscription.created, ...membership }, open) : await open();
+    return { ...result, subscription };
+  }
+
+  async function applyPass(env, session, plan, eventId, eventType) {
+    const pass = passFromCheckout(session, plan);
+    if (!pass) return { outcome: 'unpaid' };
+    return welcomeThen(env, eventType, { id: session.id, customer: idOf(session.customer), at: session.created, ...pass }, () => record(env, { ...pass, eventId, eventType }));
+  }
+
+  // A reader loses the fortnight's right to cancel only if it has been
+  // confirmed in writing before the library opens, so the letter goes first. Its
+  // key means one copy, however often it is asked for. If the post is down the
+  // library opens all the same, and Stripe's message brings the letter later.
+  async function welcomeThen(env, eventType, { id, customer, at, plan, prices, periodEnd }, open) {
+    const bought = eventType.startsWith('checkout.');
+    let failed = null;
+    if (bought || Date.now() / 1000 - at < 23 * 3600) {
+      const terms = await env.ASSETS.fetch(new Request(new URL('/pro/terms/', env.SITE_URL || 'https://astorlibrary.com'))).then(page => page.text()).catch(() => '');
+      failed = await writeTo(env, customer, `welcome-${id}`, details => welcomeLetter({ plan, prices, periodEnd, terms: termsAsText(terms, details.origin), ...details })).then(() => null, error => error);
+    }
+    const result = await open();
+    if (failed && bought) throw failed;
+    if (failed) console.error('A welcome letter could not be sent yet', failed.message);
+    return result;
   }
 
   // Called when the reader comes back from the payment page, so that the
@@ -338,11 +363,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (session.status !== 'complete') return json({ outcome: 'pending' });
     const plan = PLANS[session.metadata.plan];
     if (session.mode === 'subscription') await applySubscription(env, stripe, session.subscription, `confirm:${id}`, 'confirm');
-    else {
-      const pass = plan && passFromCheckout(session, plan);
-      if (!pass) return json({ outcome: 'pending' });
-      await record(env, { ...pass, eventId: `confirm:${id}`, eventType: 'confirm' });
-    }
+    else if (!plan || (await applyPass(env, session, plan, `confirm:${id}`, 'confirm')).outcome === 'unpaid') return json({ outcome: 'pending' });
     return json({ outcome: 'joined', ...await ask(client, 'my_pro_membership') });
   }
 
@@ -358,35 +379,6 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     return json(await ask(client, 'my_pro_membership'));
   }
 
-  async function handleRefund(request, env, client) {
-    await requireStripe(env, client);
-    const membership = current(await ask(client, 'my_pro_billing')).find(item => withinRefund(item.startedAt));
-    if (!membership) throw new PublicError(`Refunds are open for ${REFUND_DAYS} days after joining. If something has gone wrong, write to support@astorlibrary.com.`, 409);
-    const stripe = stripeClient(env);
-    if (membership.externalId.startsWith('sub_')) {
-      const id = membership.externalId;
-      const subscription = await stripe.post(`subscriptions/${id}`, { metadata: { refunded: 'yes' }, expand: { 0: 'latest_invoice.payments' } });
-      const payment = subscription.latest_invoice?.payments?.data?.find(item => item.status === 'paid')?.payment?.payment_intent;
-      const intent = typeof payment === 'string' ? payment : payment?.id;
-      if (!intent) throw new PublicError('The refund could not be made automatically. Write to support@astorlibrary.com and we will do it for you.', 502);
-      await refundOnce(stripe, intent);
-      await stripe.remove(`subscriptions/${id}`);
-      await applySubscription(env, stripe, id, `reader:${crypto.randomUUID()}`, 'refund');
-    } else {
-      await refundOnce(stripe, membership.paymentRef);
-      await record(env, { kind: 'end-pass', source: 'stripe', paymentRef: membership.paymentRef, eventId: `reader:${crypto.randomUUID()}`, eventType: 'refund' });
-    }
-    return json({ refunded: true, ...await ask(client, 'my_pro_membership') });
-  }
-
-  async function refundOnce(stripe, intent) {
-    try {
-      await stripe.post('refunds', { payment_intent: intent, reason: 'requested_by_customer' }, { idempotencyKey: `refund:${intent}` });
-    } catch (error) {
-      if (error.code !== 'charge_already_refunded') throw error;
-    }
-  }
-
   async function handleCard(request, env, client) {
     await requireStripe(env, client);
     const held = await ask(client, 'my_pro_billing');
@@ -400,7 +392,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
   }
 
   const actions = {
-    checkout: handleCheckout, confirm: handleConfirm, refund: handleRefund, card: handleCard,
+    checkout: handleCheckout, confirm: handleConfirm, card: handleCard,
     cancel: (request, env, client) => handleRenewal(request, env, client, false),
     resume: (request, env, client) => handleRenewal(request, env, client, true)
   };
@@ -415,6 +407,20 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (contact?.email) await sendMail(env, { to: contact.email, key, ...letter({ origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin, seller: SELLER(env) }) });
   }
 
+  // Nobody reads on for a month they have had back. Whoever returns the money,
+  // here or at Link, the subscription it paid for stops; Stripe's message about
+  // that closes the library and sends the letter.
+  async function endPaidBy(stripe, payment, refunded) {
+    const { customer } = await stripe.get(`payment_intents/${payment}`);
+    if (!customer) return 'ignored';
+    const { data } = await stripe.get('subscriptions', { customer: idOf(customer), limit: 10, expand: { 0: 'data.latest_invoice.payments' } });
+    const paid = (data || []).find(item => item.latest_invoice?.payments?.data?.some(part => idOf(part.payment?.payment_intent) === payment));
+    if (!paid) return 'ignored';
+    if (refunded) await stripe.post(`subscriptions/${paid.id}`, { metadata: { refunded: 'yes' } });
+    await stripe.remove(`subscriptions/${paid.id}`);
+    return 'ended';
+  }
+
   async function handleEvent(env, event) {
     const stripe = stripeClient(env);
     const object = event.data.object;
@@ -426,12 +432,9 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
         if (!plan) return 'ignored';
         const result = object.mode === 'subscription'
           ? await applySubscription(env, stripe, idOf(object.subscription), mark.eventId, mark.eventType)
-          : await (async () => { const pass = passFromCheckout(object, plan); return pass ? record(env, { ...pass, ...mark }) : { outcome: 'unpaid' }; })();
-        if (['duplicate', 'unpaid', 'ignored', 'no-account'].includes(result.outcome)) return result.outcome;
-        await writeTo(env, idOf(object.customer), `welcome-${object.id}`, details => welcomeLetter({ plan: plan.id, prices: result.membership.prices, periodEnd: result.membership.periodEnd, ...details }));
+          : await applyPass(env, object, plan, mark.eventId, mark.eventType);
         return result.outcome;
       }
-      case 'customer.subscription.created':
       case 'customer.subscription.updated':
       case 'customer.subscription.deleted':
       case 'customer.subscription.paused':
@@ -451,6 +454,8 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
       }
       case 'invoice.paid':
       case 'invoice.payment_failed': {
+        // The first payment is dealt with above, where the letter is sent.
+        if (object.billing_reason === 'subscription_create') return 'ignored';
         const id = idOf(object.parent?.subscription_details?.subscription ?? object.subscription);
         return id ? (await applySubscription(env, stripe, id, mark.eventId, mark.eventType)).outcome : 'ignored';
       }
@@ -458,7 +463,9 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
       case 'charge.dispute.created': {
         // A charge refunded in part leaves the membership as it is.
         if (event.type === 'charge.refunded' && object.refunded !== true) return 'ignored';
-        const result = await record(env, { kind: 'end-pass', source: 'stripe', paymentRef: idOf(object.payment_intent) || '', ...mark });
+        const payment = idOf(object.payment_intent) || '';
+        const result = await record(env, { kind: 'end-pass', source: 'stripe', paymentRef: payment, ...mark });
+        if (result.outcome === 'ignored' && payment) return endPaidBy(stripe, payment, event.type === 'charge.refunded');
         if (event.type === 'charge.refunded' && ['ended', 'already'].includes(result.outcome)) {
           await writeTo(env, idOf(object.customer), `refund-${object.id}`, details => endingLetter({ plan: result.membership.plan, accessUntil: new Date().toISOString(), refunded: true, ...details }));
         }

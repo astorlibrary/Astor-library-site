@@ -14,7 +14,7 @@ Astor Pro is the library of whole books to read on screen. It lives at `/pro/`. 
 | Whole books, search index, illustrations | Cloudflare Workers KV, bound as `PRO_CONTENT`. Reached only through `/api/pro/…` |
 | Who may read what, payments, letters | `worker/pro/` |
 | Accounts, memberships, notes and places | Supabase: `supabase/migrations/20261228170000_astor_pro_membership.sql` |
-| Prices, refund period, countries | `worker/pro/plans.mjs` |
+| Prices and countries | `worker/pro/plans.mjs` |
 | Whether the site links to it | `scripts/pro-config.json` |
 
 A whole book is sent only after the database has said that this reader has a membership today. A signed cookie then lets the same reader fetch pictures and search files for half an hour without asking again. It also lets members go on reading if the database is briefly out of reach.
@@ -56,7 +56,7 @@ They are separate so that everything can be tried before anyone sees it.
 
 Do these in order. Nothing before step 8 can take money.
 
-1. **Database.** In Supabase, open the SQL editor and run `supabase/migrations/20261228170000_astor_pro_membership.sql`. It adds tables and functions and changes nothing that is there already.
+1. **Database.** In Supabase, open the SQL editor and run `supabase/migrations/20261228170000_astor_pro_membership.sql`, then `20270101190000_pro_reminder_timing.sql`. They add tables and functions and change nothing that is there already.
 2. **Two secrets.** Make two long random values (`openssl rand -hex 32`, twice). Keep them in a password manager. One is `PRO_BILLING_SECRET`; tell the database its fingerprint, not the value:
 
    ```sql
@@ -68,10 +68,16 @@ Do these in order. Nothing before step 8 can take money.
 3. **The private store.** This is done: the store is called `astor-pro-content`, and its id is in `wrangler.toml`. To start again with an empty one, run `pnpm wrangler kv namespace create astor-pro-content-2` and put the id it prints there instead.
 4. **The books.** See "Publishing books" below. The first upload is about 775 files and fits in one day of Cloudflare's free allowance.
 5. **Email.** Set up a sending address (`MAIL_FROM`, for example `Astor Library <hello@astorlibrary.com>`) with Resend and verify the domain. Members must be sent a record of what they bought, so sales will not open without this.
-6. **Stripe, in test mode.** Turn on [Managed Payments](https://dashboard.stripe.com/settings/managed-payments): Stripe is then the seller, and works out, collects and pays over sales tax and VAT in the [countries it covers](https://docs.stripe.com/payments/managed-payments/tax-compliance). In the countries it does not cover, tax remains the publisher's to deal with. Create one product called "Astor Pro" with no prices (the prices come from `plans.mjs`) and the category "Digital Books - viewable only - subscription - with conditional rights" (`txcd_10302003`). Under Business details, set the statement descriptor and a support email address that is read: Stripe writes to it about members' questions, and may refund a member if nobody answers within 48 hours. Add a webhook endpoint at `https://astorlibrary.com/api/pro/webhook` for these events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `customer.subscription.created`, `.updated`, `.deleted`, `.paused` and `.resumed`, `invoice.paid`, `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`. Make a [customer portal configuration](https://docs.stripe.com/api/customer_portal/configurations/create) that allows customers to update their payment method; its id is `STRIPE_PORTAL`. Under Billing → Subscriptions and emails, set failed payments to retry within one week and then **cancel the subscription**.
+6. **Stripe, in test mode.** Turn on [Managed Payments](https://dashboard.stripe.com/settings/managed-payments): Stripe is then the seller, and works out, collects and pays over sales tax and VAT in the [countries it covers](https://docs.stripe.com/payments/managed-payments/tax-compliance). In the countries it does not cover, tax remains the publisher's to deal with. Create one product called "Astor Pro" with no prices (the prices come from `plans.mjs`) and the category "Digital Books - viewable only - subscription - with conditional rights" (`txcd_10302003`). Under Business details, set the statement descriptor and a support email address that is read: Stripe writes to it about members' questions, and may refund a member if nobody answers within 48 hours. On the Managed Payments page, choose to be asked about refund requests; otherwise Stripe [approves eligible ones itself](https://docs.stripe.com/payments/managed-payments/how-it-works#refund-support). Add a webhook endpoint at `https://astorlibrary.com/api/pro/webhook` for these events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `customer.subscription.created`, `.updated`, `.deleted`, `.paused` and `.resumed`, `invoice.paid`, `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`. Make a [customer portal configuration](https://docs.stripe.com/api/customer_portal/configurations/create) that allows customers to update their payment method; its id is `STRIPE_PORTAL`. Under Billing → Subscriptions and emails, set failed payments to retry within one week and then **cancel the subscription**.
 7. **Settings on the Worker.** `pnpm wrangler secret put NAME` for each: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRODUCT`, `STRIPE_PORTAL`, `PRO_BILLING_SECRET`, `PRO_PASS_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `MAIL_REPLY_TO` (only if replies should go to a different address), `PRO_SELLER` (the same name and address as in `pro-config.json`), `PRO_TESTERS` (email addresses separated by commas), and `PRO_SALES` as `test`. `SITE_URL` is set already. If Cloudflare answers that the latest version is not deployed, a preview is newer than the live site: use `pnpm wrangler versions secret put NAME` instead, and the setting takes effect the next time the site is published.
 8. **Try everything in test mode** with the list below.
-9. **Go live.** Make the product, the webhook and a restricted key again in Stripe's live mode, replace the three `STRIPE_` settings, set `PRO_SALES` to `live`, then set `public` to `true` and publish the site. Buy a membership with a real card and refund it.
+9. **Go live.** Make the product, the webhook and a restricted key again in Stripe's live mode (write access to customers, checkout sessions, subscriptions and the customer portal; read access to payment intents and invoices; none to refunds), replace the three `STRIPE_` settings, set `PRO_SALES` to `live`, then set `public` to `true` and publish the site. Buy a membership with a real card and refund it.
+
+### Cancelling and refunds
+
+A reader who joins asks for the library to open at once, and agrees that the right to cancel within 14 days ends when it does. That is allowed for digital content only if the reader says so with a tick of their own, and is sent written confirmation before the library opens ([guidance on subscription contracts](https://www.gov.uk/government/publications/subscription-contracts), section 6.2.3; for a year, [regulation 37](https://www.legislation.gov.uk/uksi/2013/3134/regulation/37) of the Consumer Contracts Regulations). So the order matters: the tick is checked by the Worker and kept with the order as `open_now`, and the welcome letter goes before the membership is recorded. Do not change either without reading those rules.
+
+Monthly members can always stop the renewal from their account page. Nobody can refund themselves. To refund somebody, refund the payment in Stripe: the library closes, the subscription ends and the letter is sent.
 
 ### Things to try in test mode
 
@@ -84,9 +90,9 @@ Use the test cards at <https://docs.stripe.com/testing>. Stripe's test clocks mo
 - [ ] A renewal, then a renewal that fails (`4000 0000 0000 0341`): reading goes on for seven days, then stops; the letter arrives.
 - [ ] Change the card from the account page.
 - [ ] Cancel, keep reading, undo the cancellation, cancel again and let the month run out.
-- [ ] Refund within 14 days, for the month and for the year.
+- [ ] Leave the box about opening the library at once unticked: nothing can be bought. Tick it: the welcome letter says what was agreed and carries the terms.
 - [ ] Buy a year; it does not renew. Its end closes the library, and the notes are still there.
-- [ ] Refund a payment from the Stripe dashboard; access ends without anything being done here.
+- [ ] Refund a payment from the Stripe dashboard, for a month and for a year; access ends, and the monthly subscription with it, without anything being done here.
 - [ ] Delete an account that has a monthly membership; the subscription ends in Stripe.
 - [ ] Sign in on a phone and a computer; notes and places follow.
 - [ ] Signed out, open `/api/pro/editions/hamlet` and `/api/pro/search/manifest.json`: both must refuse.

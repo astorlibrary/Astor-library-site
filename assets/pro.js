@@ -40,6 +40,8 @@
     const check = () => call('session').then(value => {
       session = value;
       say(status, '');
+      // Nobody has anything to agree to before they have an account.
+      for (const form of forms) form.noValidate = !value.user;
       for (const price of section.querySelectorAll('[data-pro-price]')) price.textContent = value.sales.prices[price.dataset.proPrice];
       const { note } = value.sales.prices;
       for (const line of section.querySelectorAll('[data-pro-price-note]')) {
@@ -68,7 +70,7 @@
         try {
           await known;
           if (!session) await check();
-          window.location.assign(session.user ? (await call('checkout', { plan: form.dataset.proPlan })).url
+          window.location.assign(session.user ? (await call('checkout', { plan: form.dataset.proPlan, openNow: form.elements.now.checked })).url
             : `/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
         } catch (error) {
           reset();
@@ -128,12 +130,6 @@
           Object.assign(session.entitlement, await call('resume', {}));
           draw('Your membership will renew as before.');
         }));
-        if (entitlement.refundable) actions.append(act('Get a full refund', 'account-secondary', () => ask(
-          'Your membership will end now. The refund usually takes five to ten days.',
-          'Yes, refund me', async () => {
-            Object.assign(session.entitlement, { refundable: false }, await call('refund', {}));
-            draw('Refunded. Your membership has ended.');
-          })));
       }
       for (const line of lines) body.append(make('p', line));
       body.append(actions);
