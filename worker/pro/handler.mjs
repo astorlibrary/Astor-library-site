@@ -269,7 +269,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const wanted = await readBody(request, 4_096), plan = PLANS[wanted.plan];
     if (!plan) throw new PublicError('Choose a membership first.', 400);
     // Only the reader can give up the fortnight's right to cancel, and only by saying so.
-    if (wanted.openNow !== true) throw new PublicError('Tick the box to open the library as soon as you have paid.', 400);
+    if (wanted.openNow !== true) throw new PublicError('Tick the box to start reading now.', 400);
     const country = countryOf(request);
     if (NOT_SOLD_IN.includes(country)) throw new PublicError('Stripe, which takes our payments, cannot take one from the country you are in.', 403);
     const prices = pricesFor(country), list = PRICES[prices];

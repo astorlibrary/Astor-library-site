@@ -157,10 +157,9 @@ test('the order states the price, the renewal and what is given up before the re
   const page = fs.readFileSync(new URL('../pro/index.html', import.meta.url), 'utf8');
   assert.match(page, /<input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2\.99<\/span> every month until I cancel/);
   assert.match(page, /Pay once and read for twelve months\. It will not renew/);
-  assert.equal(page.match(/<input type="checkbox" name="now" required> <span>Open the library as soon as I have paid\. I understand that I then lose my 14-day right to cancel for a refund\./g).length, 2, 'for a year and for a month, and not ticked already');
-  assert.equal(page.match(/The <a href="\/pro\/terms\/">membership terms<\/a> have the full details/g).length, 2);
+  assert.equal(page.match(/<input type="checkbox" name="now" required> <span>Start reading now and give up my 14-day right to cancel(?: for a refund)?\. <a href="\/pro\/terms\/">Membership terms<\/a>/g).length, 2, 'for a year and for a month, and not ticked already');
   assert.match(page, /Every six months we email you a reminder, up to two weeks before a payment/);
-  assert.equal(page.match(/refund/gi).length, 2, 'refunds are mentioned nowhere else');
+  assert.equal(page.match(/refund/gi).length, 1, 'refunds are mentioned nowhere else');
 });
 
 test('membership is sold across the world, in dollars with tax added in America and in sterling with tax included elsewhere', async t => {

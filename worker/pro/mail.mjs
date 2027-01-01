@@ -46,7 +46,7 @@ export function welcomeLetter({ plan: planId, prices, periodEnd, terms, origin, 
         ? `You have a monthly membership at ${statedPrice(planId, prices)}. The next payment is on ${day(periodEnd)}, and it renews every month until you cancel.`
         : `You have paid for a year’s membership at ${statedPrice(planId, prices)}. It lasts for twelve months and does not renew. Your account page shows the day it ends: ${origin}/account/#membership`,
       plan.renews ? `You can cancel at any time on your account page, and read to the end of the month you have paid for: ${origin}/account/#membership` : '',
-      'When you joined, you asked us to open the library as soon as you had paid, and agreed that you would then lose your 14-day right to cancel for a refund. This email confirms it.',
+      'When you joined, you asked to start reading straight away and gave up your 14-day right to cancel for a refund. This email confirms it.',
       'Your receipt comes separately from Link, part of Stripe, which sells memberships for us. Your card statement will show LINK.COM* and our name.',
       `Astor Pro is published by ${seller}. Questions: support@astorlibrary.com`,
       terms ? `Please keep this email. These are the terms you agreed to:\n\n${terms}` : `Please keep this email. Membership terms: ${origin}/pro/terms/`

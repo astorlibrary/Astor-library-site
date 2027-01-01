@@ -25,7 +25,7 @@ test('the Pro page, the terms and the account page state what the checkout charg
     for (const list of ['gb', 'us', 'world']) assert.ok(terms.includes(PRICES[list][plan.id].text), `${list} ${plan.id}`);
   }
   assert.ok(!/[£$]\d/.test(script), 'the script is told the price and does not state one of its own');
-  assert.match(terms, /The law usually gives you 14 days to cancel[^<]*we ask you to agree that you lose that right once it opens\. We confirm this by email\./);
+  assert.match(terms, /The law usually gives you 14 days to cancel[^<]*we ask you to give up that right\. It ends when the library opens, and we confirm this by email\./);
   assert.doesNotMatch(script, /refund/i);
   assert.equal(GRACE_DAYS, 7);
   assert.ok(terms.includes('go on reading for seven days'));

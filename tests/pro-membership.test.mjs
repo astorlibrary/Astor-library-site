@@ -135,7 +135,7 @@ test('the library opens only when the reader gives up the 14 days, and after the
       if (messageFirst) await w.deliverAll();
       else assert.equal((await w.reader.post('/api/pro/confirm', { session: id })).body.outcome, 'joined');
       assert.equal(before.status, 402, `${plan}: still shut when the letter goes`);
-      assert.match(before.letter.text, /agreed that you would then lose your 14-day right to cancel for a refund\. This email confirms it\./);
+      assert.match(before.letter.text, /asked to start reading straight away and gave up your 14-day right to cancel for a refund\. This email confirms it\./);
       assert.equal(await open(w.reader), 200);
       await w.deliverAll(); await w.reader.post('/api/pro/confirm', { session: id });
       assert.equal(w.mail.length, 1, 'one letter');

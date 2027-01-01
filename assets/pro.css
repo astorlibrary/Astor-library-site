@@ -33,9 +33,8 @@ main[data-design] .pro-price small { font: 400 1.125rem/1.2 var(--al-serif); let
 main[data-design] .pro-plan p.pro-price-note { grid-column: 1; margin: 6px 0 0; font: 500 1rem/1.4 var(--al-sans); text-wrap: balance; }
 main[data-design] .pro-plan-terms { grid-column: 2; grid-row: 1 / 4; align-self: center; }
 main[data-design] .pro-plan-terms p { max-width: 31em; margin: 0; color: var(--al-ink-2); font: 400 1.1875rem/1.5 var(--al-serif); text-wrap: pretty; }
-main[data-design] .pro-consent { display: flex; gap: 12px; align-items: flex-start; margin: 14px 0 0; font: 400 1rem/1.45 var(--al-sans); text-wrap: balance; }
-main[data-design] .pro-consent input { flex: none; width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--al-accent); }
-main[data-design] .pro-plan-terms p.pro-plan-more { margin: 14px 0 0; font: 400 1rem/1.45 var(--al-sans); }
+main[data-design] .pro-consent { display: flex; gap: 10px; align-items: flex-start; margin: 12px 0 0; color: var(--al-ink-2); font: 400 .9375rem/1.4 var(--al-sans); text-wrap: pretty; }
+main[data-design] .pro-consent input { flex: none; width: 18px; height: 18px; margin: 1px 0 0; accent-color: var(--al-accent); }
 main[data-design] .pro-plan .al-button { grid-column: 3; grid-row: 1 / 4; align-self: center; width: 100%; }
 main[data-design] .pro-plan .al-button:disabled { border-color: var(--al-line-2); background: transparent; color: var(--al-ink-2) !important; cursor: default; }
 main[data-design] .pro-plan .pro-status { grid-column: 1 / -1; margin: 20px 0 0; }
