@@ -970,7 +970,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/a-midsummer-nights-dream-hardback',
     paperbackImage: '4A5A73B5-A856-4507-94DD-FC862EC2F9A7.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/a-midsummer-nights-dream',
-    deck: 'Shakespeare’s most enchanting comedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    deck: 'Two pairs of lovers, the fairies and Bottom’s company of players in a wood near Athens. The complete play, with scene summaries and notes.',
     editorial: '116 pages · Published 1 December 2026 · ISBN 9798147835586.'
   },
   {
@@ -984,7 +984,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/cricket-on-the-hearth-hardback',
     paperbackImage: 'Cricket on the Hearth.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/cricket-on-the-hearth',
-    deck: 'First published in 1845, The Cricket on the Hearth: A Fairy Tale of Home is the third of Charles Dickens’s five Christmas Books.',
+    deck: 'The third of Dickens’s five Christmas Books, published in December 1845: the carrier John Peerybingle, his young wife Dot and the cricket on their hearth.',
     editorial: '147 pages · Published 4 September 2026 · ISBN 9798171880569.'
   },
   {
@@ -998,7 +998,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/hamlet-hardback',
     paperbackImage: 'Hamlet.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/hamlet',
-    deck: 'Shakespeare’s greatest tragedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    deck: 'The ghost of Hamlet’s father asks him to avenge his murder. The complete play, with scene summaries and notes.',
     editorial: '214 pages · Published 11 November 2026 · ISBN 9798141562211.'
   },
   {
@@ -1012,7 +1012,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/julius-caesar-hardback',
     paperbackImage: 'Julius Caesar Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/julius-caesar',
-    deck: 'First printed in the 1623 First Folio, Julius Caesar is one of Shakespeare’s most famous Roman tragedies.',
+    deck: 'The murder of Caesar and the war that follows it. First printed in the Folio of 1623.',
     editorial: '153 pages · Published 8 December 2026 · ISBN 9798150116610.'
   },
   {
@@ -1026,7 +1026,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/king-lear-hardback',
     paperbackImage: 'King Lear.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/king-lear',
-    deck: 'First printed in quarto in 1608 and then in a substantially different Folio text in 1623, King Lear is one of Shakespeare’s major tragedies.',
+    deck: 'Lear gives his kingdom to two of his daughters and banishes the third. First printed in 1608, and in a different text in the Folio of 1623.',
     editorial: '196 pages · Published 1 December 2026 · ISBN 9798147837122.'
   },
   {
@@ -1040,7 +1040,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/macbeth-hardback',
     paperbackImage: 'FB3AE04E-B2F3-4AB6-96D5-49BF6CF4C298.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/macbeth',
-    deck: 'Shakespeare’s darkest tragedy in a clean, readable Astor Library Edition with scene summaries, notes and original introductory material.',
+    deck: 'Macbeth kills King Duncan and takes the crown of Scotland. The complete play, with scene summaries and notes.',
     editorial: '156 pages · Published 11 November 2026 · ISBN 9798141559662.'
   },
   {
@@ -1054,7 +1054,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/much-ado-about-nothing-hardback',
     paperbackImage: 'Much Ado About Nothing.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/much-ado-about-nothing',
-    deck: 'First printed in quarto in 1600, Much Ado About Nothing is one of Shakespeare’s most popular comedies.',
+    deck: 'Beatrice and Benedick, and the plot against Hero at Messina. First printed in quarto in 1600.',
     editorial: '134 pages · Published 17 December 2026 · ISBN 9798153644974.'
   },
   {
@@ -1068,7 +1068,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/othello-hardback',
     paperbackImage: 'Othello.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/othello',
-    deck: 'Othello, first recorded in performance at Whitehall in 1604, is Shakespeare’s tragedy of a Venetian general whose marriage is destroyed by deception.',
+    deck: 'Iago persuades Othello, a general in the service of Venice, that his wife is unfaithful. First recorded in performance at Whitehall in 1604.',
     editorial: '190 pages · Published 17 November 2026 · ISBN 9798143513051.'
   },
   {
@@ -1082,7 +1082,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/richard-iii-hardback',
     paperbackImage: 'Richard III.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/richard-iii',
-    deck: 'First printed in quarto in 1597 and later included in the 1623 First Folio, Richard III is one of Shakespeare’s most famous history plays.',
+    deck: 'Richard, Duke of Gloucester, takes the crown and dies at Bosworth. First printed in quarto in 1597.',
     editorial: '196 pages · Published 22 December 2026 · ISBN 9798153647944.'
   },
   {
@@ -1096,7 +1096,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/romeo-and-juliet-hardback',
     paperbackImage: 'Romeo and Juliet.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/romeo-and-juliet',
-    deck: 'First printed in quarto in 1597, Romeo and Juliet is Shakespeare’s most famous tragedy of young love.',
+    deck: 'Two families at war in Verona, and the secret marriage of their children. First printed in quarto in 1597.',
     editorial: '175 pages · Published 17 November 2026 · ISBN 9798143513808.'
   },
   {
@@ -1110,7 +1110,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/the-chimes-hardback',
     paperbackImage: 'The Chimes Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-chimes',
-    deck: 'Charles Dickens’s The Chimes is a supernatural Christmas story about poverty, social responsibility and the consequences of teaching people to despise themselves.',
+    deck: 'The second of Dickens’s Christmas Books, published in December 1844: an old ticket porter, Trotty Veck, and the goblins of the church bells.',
     editorial: '140 pages · Published 4 September 2026 · ISBN 9798171884864.'
   },
   {
@@ -1124,7 +1124,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/the-haunted-man-and-the-ghosts-bargain-hardback',
     paperbackImage: "The Haunted Man and the Ghost's Bargain Main Cover.png",
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-haunted-man-and-the-ghosts-bargain',
-    deck: 'Charles Dickens’s The Haunted Man and the Ghost’s Bargain is a Christmas ghost story about memory, suffering and the consequences of trying to erase the past.',
+    deck: 'The last of Dickens’s five Christmas Books, published in December 1848: a ghost offers the chemist Redlaw the loss of his painful memories.',
     editorial: '145 pages · Published 4 September 2026 · ISBN 9798171877156.'
   },
   {
@@ -1138,7 +1138,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/the-rape-of-lucrece-and-venus-and-adonis-hardback',
     paperbackImage: 'The Rape of Lucrece and Venus and Adonis Main Cover.png',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/the-rape-of-lucrece-and-venus-and-adonis',
-    deck: 'Before Shakespeare became the defining playwright of English literature, he established his reputation in print through two long narrative poems: Venus and Adonis, published in 1593, and The Rape of Lucrece, published the following year.',
+    deck: 'Shakespeare’s two long narrative poems: Venus and Adonis, published in 1593, and The Rape of Lucrece, published in 1594.',
     editorial: '260 pages · Published 4 September 2026 · ISBN 9798171873639.'
   },
   {
@@ -1152,7 +1152,7 @@ const decemberHardbacks = [
     purchaseUrl: 'https://astorlibrary.com/go/twelfth-night-hardback',
     paperbackImage: 'Twelfth Night Main Cover.jpg',
     paperbackPurchaseUrl: 'https://astorlibrary.com/go/twelfth-night',
-    deck: 'Probably written around 1601, Twelfth Night, or What You Will is Shakespeare’s comedy of shipwreck, disguise, mistaken identity and desires that refuse to follow the expected pattern.',
+    deck: 'Viola is shipwrecked in Illyria and serves the Duke disguised as a page. Written about 1601.',
     editorial: '131 pages · Published 8 December 2026 · ISBN 9798150202832.'
   }
 ];

@@ -18,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const { topLevelBlocks } = require('./normalise-book-page');
+const { detailRun } = require('./text-excerpt');
 const { proPublic, proBooks } = require('./build-pro');
 
 // The colours each cover is printed in (scripts/build-edition-colours.mjs):
@@ -368,7 +369,7 @@ function formatRows(formats, mainImage, listHtml, bookTitle, detailsHtml, { allC
     // Each item stays on one line, so a narrow screen breaks between them.
     const detailItems = formatDetails(format);
     const details = detailItems.length && !repeatsDetails(detailItems.join(' · '), detailsHtml)
-      ? '<p class="book-format-details">' + detailItems.map(item => '<span>' + escapeHtml(item) + '</span>').join('&nbsp;· ') + '</p>'
+      ? '<p class="book-format-details">' + detailRun(detailItems.map(item => '<span>' + escapeHtml(item) + '</span>'), '&nbsp;· ') + '</p>'
       : '';
     const thumb = format.image && (format.image !== mainImage || someCover)
       ? '<img class="book-format-cover" src="' + escapeHtml(format.image) + '" alt="" width="48" height="72" loading="lazy" decoding="async">'

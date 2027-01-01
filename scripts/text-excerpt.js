@@ -65,4 +65,12 @@ function openingSentences(html, most = 150) {
   return text;
 }
 
-module.exports = { firstSentence, sentences, openingSentences, searchDescription };
+// A run of short details, "Tragedy · Written c. 1599–1601 · First printed
+// 1603". With three or more, the last carries the dot before it, so that on a
+// phone it can start a line of its own and no line ends on a dot.
+function detailRun(items, dot) {
+  if (items.length < 3) return items.join(dot);
+  return items.slice(0, -1).join(dot) + '<span class="run-last"><span class="run-dot">' + dot + '</span>' + items[items.length - 1] + '</span>';
+}
+
+module.exports = { firstSentence, sentences, openingSentences, searchDescription, detailRun };

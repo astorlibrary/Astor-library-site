@@ -204,3 +204,11 @@ html body #main-content.al-app .account-help {
     outline-offset: 5px;
   }
 }
+
+/* One margin on a phone, as on the other pages, and headings that stand
+   closer to what they head. */
+@media (max-width: 560px) {
+  html body #main-content.al-app:not(.al-app-wide) { padding-inline: 20px; }
+  html body #main-content.al-app .page-intro { margin-bottom: 24px; padding: 0; }
+  html body #main-content.al-app > .section-title { margin: 36px 0 12px; padding-top: 22px; }
+}

@@ -14,7 +14,7 @@
 // book-page.js gathers the material from the book's page and calls
 // workPage() for the books listed in WORK_PAGES (build-static.js).
 
-const { firstSentence } = require('./text-excerpt');
+const { firstSentence, detailRun } = require('./text-excerpt');
 const { workArt } = require('./work-art');
 const { shortWrittenPhrase } = require('./written-phrase');
 
@@ -50,7 +50,7 @@ function formLine(record) {
   const parts = [kind ? kind.charAt(0).toUpperCase() + kind.slice(1) : ''];
   if (record.written) parts.push(shortWrittenPhrase(record.written));
   if (record.firstPublished) parts.push((Number(record.firstPublished) < 1700 ? 'First printed ' : 'First published ') + record.firstPublished);
-  return parts.filter(Boolean).join(' · ');
+  return parts.filter(Boolean);
 }
 
 // How the guide takes a reader through the work: a play goes scene by scene, A
@@ -103,7 +103,7 @@ function workPage(parts) {
   // A book without a picture of its own opens on its cover, large, on a
   // darker ground of the cover's own colour.
   const heroCover = !opening && coverSrc;
-  const facts = record ? '<p class="al-work-facts">' + esc(formLine(record)) + '</p>' : '';
+  const facts = record ? '<p class="al-work-facts">' + detailRun(formLine(record).map(esc), ' · ') + '</p>' : '';
   // A long title is set smaller, so that it stays a few lines and not six.
   const titleSize = titleText.length > 30 ? ' class="is-longer"' : titleText.length > 16 ? ' class="is-long"' : '';
   const titleBlock = '<p class="al-work-author">' + authorHtml + '</p><h1' + titleSize + '>' + titleHtml + '</h1>' + facts;

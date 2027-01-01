@@ -346,3 +346,6 @@ main[data-design="library"] .al-link-rows a { display: block; color: var(--al-in
   .pro-head { background: none; color: #000000; }
   main[data-design="library"] .pro-head h1 { color: #000000; }
 }
+
+/* On a phone a book's page opens like a title page, and its place is set with it. */
+@media (max-width: 560px) { main .detail-reading-place { width: 100%; text-align: center; } }

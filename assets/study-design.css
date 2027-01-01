@@ -106,7 +106,7 @@
     font: 600 clamp(20px, 1.8vw, 25px)/1.1 var(--al-display);
   }
 
-  #main-content.al-guides-home .guides-set-list .guides-author,
+  #main-content.al-guides-home .guides-author { font: italic 16px/1.3 var(--al-serif); }
   #main-content.al-guides-home .guides-set-links { font-size: 15px; }
   #main-content.al-guides-home .al-guides-titles { padding-top: clamp(32px, 4vw, 64px); }
   #main-content.al-guides-home .guides-group h2 { color: var(--al-ink-2); }
@@ -457,7 +457,11 @@
 
   html body #main-content.al-app .today-card { padding-top: 20px; border-top: 1px solid var(--al-line-2) !important; }
   html body #main-content.al-app .today-question { font-size: clamp(26px, 2.5vw, 34px); line-height: 1.16; }
-  html body #main-content.al-app :is(.today-option-text, .rx-option-text) { font-family: var(--al-serif) !important; }
+  html body #main-content.al-app :is(.today-option-text, .today-option-text *, .rx-option-text, .rx-option-text *, .today-deck *) {
+    font-family: var(--al-serif) !important;
+  }
+  html body #main-content.al-app .today-option-text :is(em, i) { font-weight: inherit !important; }
+  html body #main-content.al-app :is(h1, h2, h3, h4, .astor-tl-date, .astor-tl-title) { font-variant-numeric: lining-nums !important; }
   html body #main-content.al-app .today-option:not(:disabled):not(:hover) { border-color: var(--al-line-2); }
 
   @media (min-width: 960px) {

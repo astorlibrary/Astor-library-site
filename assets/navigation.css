@@ -603,7 +603,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 @media (max-width: 1120px) {
   .al-masthead-inner {
     min-height: 64px;
-    padding: 0 16px;
+    padding: 0 16px 0 24px;
     grid-template-columns: minmax(0, 1fr) auto auto;
     grid-template-rows: auto;
     column-gap: 4px;
@@ -802,7 +802,7 @@ html[data-theme="dark"] .al-wordmark .torch-mark {
 @media (max-width: 560px) {
   .al-masthead-inner {
     min-height: 56px;
-    padding: 0 10px 0 16px;
+    padding: 0 12px 0 20px;
   }
 
   .al-wordmark {
@@ -1006,6 +1006,12 @@ html:not([data-theme]) .al-colophon [data-theme-toggle] {
   .al-colophon-group a {
     padding: 5px 0;
     display: inline-block;
+  }
+}
+
+@media (max-width: 560px) {
+  .al-colophon-inner {
+    padding-inline: 20px;
   }
 }
 

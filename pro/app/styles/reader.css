@@ -51,7 +51,7 @@
 .work-heading h1 { font: italic 500 25px/1.2 var(--display); }
 .work-heading h1 a { color: var(--on-green); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: rgba(255, 255, 255, .45); text-underline-offset: .22em; }
 .work-heading h1 a:hover { text-decoration-color: #ffffff; }
-.work-heading .author { color: var(--on-green-2); }
+.work-heading .author { color: var(--on-green-2); font: 400 17px/1.35 var(--serif); }
 .edition-name { width: fit-content; margin-bottom: 16px; padding: 5px 12px; border-radius: 2px; background: var(--on-green); color: #1e2926; font: 600 14px/1.4 var(--sans); }
 .part-label { margin-top: 18px; color: var(--on-green-2); font: 500 17px/1.4 var(--sans); }
 .scene-heading h2 { max-width: 18em; margin-top: 10px; font: 500 clamp(42px, 5.4vw, 78px)/1.02 var(--display); letter-spacing: -.022em; text-wrap: balance; overflow-wrap: break-word; }
@@ -222,6 +222,8 @@ body[data-reading-focus="on"] .reading-page { width: 100%; max-width: 42rem; mar
   .personal-tools-inner { width: min(100% - 48px, 1320px); margin: 0 auto; height: auto; justify-content: flex-end; }
 }
 @media (max-width: 760px) {
+  /* At less than 16 pixels an iPhone enlarges the page when a field is tapped. */
+  .reader-contents-controls :is(input, select), .edition-search-dialog :is(input, select), .appearance-dialog select { font-size: 16px; }
   :root { --bar: 48px; --number: 2rem; }
   .toolbar-inner, .personal-tools-inner { width: min(100% - 40px, 1320px); gap: 0 12px; justify-content: space-between; font-size: 15px; }
   .reader-home, .contents-button, .reader-search-trigger, .reader-settings-trigger, .reader-account { flex: none; }

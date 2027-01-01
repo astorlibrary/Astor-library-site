@@ -109,6 +109,24 @@ function excerpt(passageHtml, isVerse) {
   return kept;
 }
 
+// Each line of verse is its own block, so that a line too long for a phone
+// turns over with an indent, as it does on the passage's own page. A phrase
+// marked across a line end is closed and opened again there.
+function setLines(paragraph, isVerse) {
+  if (!isVerse) return paragraph;
+  const open = [];
+  return paragraph.split(/<br\s*\/?>/).map(line => {
+    const before = open.map(tag => tag.again).join('');
+    for (const [, closing, name, rest] of line.matchAll(/<(\/?)([a-z]+)([^>]*)>/g)) {
+      if (closing) open.pop();
+      else open.push({ name, again: '<' + name + (name === 'mark' ? ' class="is-continued"' : rest) + '>' });
+    }
+    const after = open.slice().reverse().map(tag => '</' + tag.name + '>').join('');
+    const cue = (line.match(/^\s*<b class="cue">[\s\S]*?<\/b>/) || [''])[0];
+    return cue + '<span class="verse-line">' + before + line.slice(cue.length).trim() + after + '</span>';
+  }).join('');
+}
+
 function feature(slug) {
   const file = path.join(root, 'passage-room', slug, 'index.html');
   if (!fs.existsSync(file)) throw new Error('scripts/homepage.json names a close reading that does not exist: ' + slug);
@@ -131,7 +149,7 @@ function feature(slug) {
   // Two phrases keep their marks, so every number printed in the passage has
   // its note beneath it and the section stays short.
   let seen = 0;
-  const body = paragraphs.map(paragraph => '<p>' + paragraph
+  const body = paragraphs.map(paragraph => '<p>' + setLines(paragraph
     .replace(/<mark\b[^>]*data-passage-mark="[^"]+"[^>]*>([\s\S]*?)<\/mark>/g, (whole, inner) => {
       seen += 1;
       return seen <= 2 ? '<mark data-note="' + seen + '">' + inner + '</mark>' : inner.replace(/<sup>[\s\S]*?<\/sup>/g, '');
@@ -141,7 +159,7 @@ function feature(slug) {
     // number is tied to that punctuation, or to the phrase's last word, so it
     // never starts a line alone either.
     .replace(/(<sup>\d+<\/sup>)<\/mark>([,.;:!?”’]+)/g, '</mark><span class="passage-tie">$2$1</span>')
-    .replace(/([^\s<>]+)(<sup>\d+<\/sup>)<\/mark>/g, '<span class="passage-tie">$1$2</span></mark>') + '</p>').join('');
+    .replace(/([^\s<>]+)(<sup>\d+<\/sup>)<\/mark>/g, '<span class="passage-tie">$1$2</span></mark>'), isVerse) + '</p>').join('');
 
   const notes = used.map(key => {
     const note = spread.match(new RegExp('<article data-passage-note="' + key + '"><span>(\\d+)</span><h2>([\\s\\S]*?)</h2><p>([\\s\\S]*?)</p></article>'));
