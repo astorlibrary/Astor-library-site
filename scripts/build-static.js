@@ -161,9 +161,9 @@ function promoteFirstMainImage(html) {
 // measured across the site. Without them a phone took the 640px file for a
 // 72px cover (sizes was the declared width, or there was no srcset at all).
 const LIST_COVER_SIZES = {
-  'catalog-cover': '(max-width: 560px) 44vw, 200px',
-  'collection-entry-cover': '(max-width: 560px) 44vw, 260px',
-  'hub-book-cover': '(max-width: 560px) 44vw, 260px',
+  'catalog-cover': '(max-width: 560px) 30vw, 200px',
+  'collection-entry-cover': '(max-width: 560px) 31vw, 260px',
+  'hub-book-cover': '(max-width: 560px) 31vw, 260px',
   'al-hub-cover': '(max-width: 1100px) 120px, 150px',
   'guides-set-cover': '(max-width: 560px) 40vw, 180px',
   'explore-card-image': '64px',
@@ -1710,7 +1710,12 @@ const TITLE_PHRASES = [
   'for the {Poetical Works} of 1893', 'collected {Poetical Works} he oversaw',
   'out of Gogol’s {Overcoat}',
   // Carnacki's first stories appeared in a magazine whose name is also a word.
-  'for {The Idler} and', 'published in {The Idler} in 1910'
+  'for {The Idler} and', 'published in {The Idler} in 1910',
+  // The opening sentences on the collection shelves.
+  'Dickens’s {Hard Times} examines', 'Gaskell’s {North and South} follows', 'Eliot’s {Silas Marner: The Weaver of Raveloe} follows',
+  'Austen’s {Emma} follows', 'McKay’s {Harlem Shadows} is one', '{Incidents in the Life of a Slave Girl} is Harriet',
+  'Cather’s {My Ántonia} follows', 'Buchan’s {The Thirty-Nine Steps} follows', 'Woolf’s {Orlando: A Biography} follows',
+  'appeared in the {New England Magazine} seven months apart'
 ];
 // Timeline labels whose titles none of the lists above can catch: the name
 // is also a character, a role or a common word, or the title is a rare one.

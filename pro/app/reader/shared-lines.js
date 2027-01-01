@@ -16,31 +16,26 @@ function isWrapped(rects) {
 
 /**
  * In a wide measure the next speaker's words start where the previous part ends.
- * If that cannot fit, the entire group uses the explicit compact treatment.
- * Never squeeze type, create a new source number, or overlap a speaker label.
+ * Only the words move: a speaker's name stays at the left, as it does in every speech.
+ * Words with no room left there go as far across as they can on one row, and words longer
+ * than the measure hang from a small indent. A narrow measure uses the compact treatment.
+ * Never squeeze type or create a new source number.
  */
 export function layoutSharedLines(root) {
   for (const group of root.querySelectorAll('.shared-verse')) {
     group.classList.remove('shared-compact');
-    const rows = [...group.querySelectorAll('.shared-part')];
-    for (const row of rows) row.querySelector('.words').style.removeProperty('margin-inline-start');
-    let compact = group.clientWidth < 520;
-    for (let index = 1; index < rows.length && !compact; index++) {
-      const previous = textRects(rows[index - 1].querySelector('.words'));
-      const line = rows[index].querySelector('.line-text');
-      const words = rows[index].querySelector('.words');
-      const speaker = line.querySelector('.speaker');
-      if (!previous.length || isWrapped(previous)) { compact = true; break; }
-      const offset = previous.at(-1).right - line.getBoundingClientRect().left;
-      if (offset < (speaker?.getBoundingClientRect().width || 0) + 8 || offset > line.clientWidth - 24) {
-        compact = true; break;
-      }
-      words.style.marginInlineStart = `${offset}px`;
-      if (isWrapped(textRects(words))) compact = true;
-    }
-    if (compact) {
-      group.classList.add('shared-compact');
-      for (const row of rows) row.querySelector('.words').style.removeProperty('margin-inline-start');
+    const parts = [...group.querySelectorAll('.shared-part .words')];
+    for (const words of parts) words.style.removeProperty('--shared-start');
+    if (group.clientWidth < 520) { group.classList.add('shared-compact'); continue; }
+    for (const [index, words] of parts.entries()) {
+      const previous = index ? textRects(parts[index - 1]) : [];
+      if (!previous.length) continue;
+      const area = words.getBoundingClientRect(), own = textRects(words);
+      const end = previous.at(-1).right - area.left;
+      const length = own.length ? Math.max(...own.map(rect => rect.right)) - area.left : 0;
+      const room = isWrapped(own) ? 0 : area.width - length - 1;
+      const start = end <= room ? end : Math.max(room, 1.4 * parseFloat(getComputedStyle(words).fontSize));
+      words.style.setProperty('--shared-start', `${start}px`);
     }
   }
 }

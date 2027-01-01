@@ -3,6 +3,7 @@ import { execFileSync } from 'node:child_process';
 import test from 'node:test';
 import { gunzipSync } from 'node:zlib';
 import { issuePass, readPass } from '../worker/pro/pass.mjs';
+import { NOT_AVAILABLE_IN } from '../worker/pro/plans.mjs';
 import { createProWorld } from './helpers/pro-world.mjs';
 
 const EMAIL = 'reader@example.test';
@@ -101,12 +102,13 @@ test('signing out takes the pass away', async t => {
   assert.equal((await w.reader.call('/api/pro/images/tom-sawyer/plate-1.png')).status, 401);
 });
 
-test('a book still in copyright somewhere is not opened from there', async t => {
+test('every book opens wherever the member is reading', async t => {
   const w = await world(t);
-  assert.equal((await w.reader.call('/api/pro/editions/animal-farm')).status, 200);
-  const abroad = w.browser({ country: 'US' }); await abroad.signIn(EMAIL);
-  assert.equal((await abroad.call('/api/pro/editions/animal-farm')).status, 451);
-  assert.equal((await abroad.call('/api/pro/editions/macbeth')).status, 200, 'the rest of the library travels with the member');
+  assert.deepEqual(NOT_AVAILABLE_IN, {});
+  for (const country of ['GB', 'US', 'FR']) {
+    const reader = w.browser({ country }); await reader.signIn(EMAIL);
+    for (const book of ['animal-farm', 'macbeth']) assert.equal((await reader.call(`/api/pro/editions/${book}`)).status, 200, `${book} from ${country}`);
+  }
 });
 
 test('one account cannot be used to copy the library in a day', async t => {

@@ -6,7 +6,7 @@ import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
 import { curlQuotes, privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
-import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
+import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, PRICES, REFUND_DAYS } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(import.meta.dirname, '..');
@@ -18,12 +18,12 @@ test('the Pro page, the terms and the account page state what the checkout charg
   const page = read('pro/index.html'), terms = read('pro/terms/index.html'), script = read('assets/pro.js');
   for (const plan of Object.values(PLANS)) {
     const form = page.match(new RegExp(`data-pro-plan="${plan.id}"[\\s\\S]*?</form>`))[0];
-    assert.ok(form.includes(`class="pro-price">${plan.price}`), plan.id);
+    assert.ok(form.includes(`<p class="pro-price"><span data-pro-price="${plan.id}">${PRICES.gb[plan.id].text}</span>`), plan.id);
     assert.equal(/does not renew/.test(form), !plan.renews);
     assert.equal(/Renews every month until you cancel/.test(form), plan.renews);
-    assert.ok(terms.includes(plan.price));
+    for (const list of ['gb', 'us', 'world']) assert.ok(terms.includes(PRICES[list][plan.id].text), `${list} ${plan.id}`);
   }
-  assert.ok(script.includes(`${PLANS.month.price} a month`));
+  assert.ok(!/[£$]\d/.test(script), 'the script is told the price and does not state one of its own');
   assert.ok(page.includes(`within ${REFUND_DAYS} days`) && terms.includes(`${REFUND_DAYS} days from the day after you join`));
   assert.equal(GRACE_DAYS, 7);
   assert.ok(terms.includes('go on reading for seven days'));
@@ -114,4 +114,9 @@ test('publishing holds a book back when told to, and tidies references without c
     const bodies = value => value.sections.flatMap(section => section.notes.map(note => note.body));
     assert.deepEqual(bodies(library.editions.get('open-book').edition), bodies(sample).map(curlQuotes));
   } finally { fs.rmSync(folder, { recursive: true }); }
+});
+
+test('the Pro page does not promise more editions than are on offer', () => {
+  const promised = Number(read('pro/index.html').match(/more than (\d+) Astor editions/)?.[1]);
+  assert.ok(promised < catalogue.length, `${promised} promised, ${catalogue.length} on offer`);
 });

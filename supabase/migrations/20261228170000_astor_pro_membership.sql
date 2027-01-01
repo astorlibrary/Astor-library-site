@@ -27,6 +27,7 @@ create table if not exists public.pro_memberships (
   external_id text not null check (char_length(external_id) between 1 and 255),
   payment_ref text check (char_length(payment_ref) <= 255),
   plan text not null check (plan ~ '^[a-z][a-z0-9-]{0,39}$'),
+  prices text not null default 'gb' check (prices ~ '^[a-z]{2,10}$'), -- the price list it was bought from
   status text not null check (status in ('active', 'past_due', 'ended')),
   renews boolean not null default false,
   started_at timestamptz not null default now(),
@@ -91,7 +92,7 @@ $$;
 create or replace function private.pro_membership_json(m public.pro_memberships)
 returns jsonb language sql stable set search_path = '' as $$
   select jsonb_build_object(
-    'source', m.source, 'plan', m.plan, 'renews', m.renews,
+    'source', m.source, 'plan', m.plan, 'prices', m.prices, 'renews', m.renews,
     'status', case when private.pro_is_current(m) then m.status else 'ended' end,
     'startedAt', m.started_at, 'periodEnd', m.period_end, 'accessUntil', m.access_until);
 $$;
@@ -278,8 +279,8 @@ begin
     select max(m.access_until) into held from public.pro_memberships m
      where m.user_id = reader and private.pro_is_current(m) and m.renews = false;
     finish := greatest(now(), coalesce(held, now())) + make_interval(months => (p_event ->> 'months')::integer);
-    insert into public.pro_memberships (user_id, source, external_id, payment_ref, plan, status, renews, period_end, access_until, provider_at)
-    values (reader, p_event ->> 'source', p_event ->> 'externalId', p_event ->> 'paymentRef', p_event ->> 'plan', 'active', false,
+    insert into public.pro_memberships (user_id, source, external_id, payment_ref, plan, prices, status, renews, period_end, access_until, provider_at)
+    values (reader, p_event ->> 'source', p_event ->> 'externalId', p_event ->> 'paymentRef', p_event ->> 'plan', coalesce(p_event ->> 'prices', 'gb'), 'active', false,
             finish, finish, (p_event ->> 'providerAt')::timestamptz)
     on conflict (source, external_id) do nothing returning * into affected;
     if affected.id is not null then
@@ -292,12 +293,12 @@ begin
 
   if p_event ->> 'kind' <> 'membership' then raise exception 'unknown event kind' using errcode = '22023'; end if;
   insert into public.pro_memberships as m
-    (user_id, source, external_id, plan, status, renews, started_at, period_end, access_until, provider_at)
-  values (reader, p_event ->> 'source', p_event ->> 'externalId', p_event ->> 'plan', p_event ->> 'status',
+    (user_id, source, external_id, plan, prices, status, renews, started_at, period_end, access_until, provider_at)
+  values (reader, p_event ->> 'source', p_event ->> 'externalId', p_event ->> 'plan', coalesce(p_event ->> 'prices', 'gb'), p_event ->> 'status',
           (p_event ->> 'renews')::boolean, coalesce((p_event ->> 'startedAt')::timestamptz, now()),
           (p_event ->> 'periodEnd')::timestamptz, (p_event ->> 'accessUntil')::timestamptz, (p_event ->> 'providerAt')::timestamptz)
   on conflict (source, external_id) do update
-    set plan = excluded.plan, status = excluded.status, renews = excluded.renews, period_end = excluded.period_end,
+    set plan = excluded.plan, prices = excluded.prices, status = excluded.status, renews = excluded.renews, period_end = excluded.period_end,
         access_until = excluded.access_until, provider_at = excluded.provider_at, updated_at = now()
     where m.provider_at <= excluded.provider_at and m.user_id = excluded.user_id
   returning * into affected;
@@ -345,9 +346,9 @@ begin
      order by m.period_end limit least(greatest(p_limit, 1), 100) for update skip locked
   ), marked as (
     update public.pro_memberships m set last_reminder_at = now() from due where m.id = due.id
-    returning m.id, m.user_id, m.plan, m.period_end, due.previous
+    returning m.id, m.user_id, m.plan, m.prices, m.period_end, due.previous
   )
-  select coalesce(jsonb_agg(jsonb_build_object('id', marked.id, 'email', u.email, 'plan', marked.plan,
+  select coalesce(jsonb_agg(jsonb_build_object('id', marked.id, 'email', u.email, 'plan', marked.plan, 'prices', marked.prices,
            'periodEnd', marked.period_end, 'previous', marked.previous)), '[]'::jsonb)
     into claimed from marked join auth.users u on u.id = marked.user_id;
   return claimed;

@@ -4,6 +4,7 @@ import { initReadingTools, prepareReadingTools } from './platform/reading-tools.
 import { initReaderSearch } from './platform/reader-search.js';
 import { AccessError, contentResponse, renderAccessState, sampleEnd } from './platform/access.js';
 import { mountReaderShell, mountShell } from './platform/shell.js';
+import { setHeadings } from './platform/section-label.js';
 import { editionURL, sampleURL } from './platform/routes.js';
 import { whenAccountReady } from './platform/account.js';
 import { currentReadingAnchor, createReadingNavigation, resolveReadingTarget } from './platform/reading-position.js';
@@ -36,13 +37,14 @@ try {
   const catalogue=await getCatalogue();book=catalogue.find(b=>b.key===key)||null;
   if(!book)throw new AccessError('This edition is not in the catalogue.',404);
   const edition=await openEdition(book);
+  setHeadings(edition.sections);
   const reader=new Reader(root,edition);reader.mount();root.removeAttribute('aria-busy');mountReaderShell(root,book);
   if(edition.sample){
     root.dataset.sample='true';
-    root.querySelector('.edition-name').textContent='Free sample';
+    const label=root.querySelector('.edition-name');label.textContent='Free sample';label.hidden=false;
     const ending=sampleEnd(book,edition.sample),place=()=>{ending.hidden=reader.sectionIndex!==edition.sections.length-1;};
     root.querySelector('.reading-footer').after(ending);place();
-    const render=reader.renderSection.bind(reader);reader.renderSection=(...values)=>{const result=render(...values);root.querySelector('.edition-name').textContent='Free sample';place();return result;};
+    const render=reader.renderSection.bind(reader);reader.renderSection=(...values)=>{const result=render(...values);place();return result;};
     window.addEventListener('astor:account-change',event=>{if(event.detail?.signedIn&&event.detail.entitlement?.active)location.replace(`/pro/read/?edition=${encodeURIComponent(book.key)}${location.hash}`);});
   }
   // Source navigation is available while the private notebook is connecting.

@@ -8,6 +8,7 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const { proPlates } = require('./pro-plates');
 
 const root = path.join(__dirname, '..');
 const source = path.join(root, 'pro', 'app');
@@ -18,9 +19,14 @@ function filesIn(directory, base = '') {
     : entry.isDirectory() ? filesIn(path.join(directory, entry.name), base + entry.name + '/') : [base + entry.name]).sort();
 }
 
+const catalogue = JSON.parse(fs.readFileSync(path.join(source, 'platform', 'catalogue.json'), 'utf8')).editions;
+// Written at each build beside the catalogue: the covers and colours the site
+// gives these books (scripts/pro-plates.js).
+const written = new Map([['platform/plates.json', JSON.stringify(proPlates(catalogue))]]);
 const files = filesIn(source);
-const version = crypto.createHash('sha256').update(files.map(name =>
-  name + ':' + crypto.createHash('sha256').update(fs.readFileSync(path.join(source, name))).digest('hex')).join('\n')).digest('hex').slice(0, 12);
+const contents = name => written.has(name) ? written.get(name) : fs.readFileSync(path.join(source, name));
+const version = crypto.createHash('sha256').update([...files, ...written.keys()].map(name =>
+  name + ':' + crypto.createHash('sha256').update(contents(name)).digest('hex')).join('\n')).digest('hex').slice(0, 12);
 const base = '/pro/app/' + version + '/';
 
 // Everything a script imports, so the browser can fetch the lot at once.
@@ -44,10 +50,10 @@ function useProApp(html) {
 }
 
 function copyProApp(outDir) {
-  for (const name of files) {
+  for (const name of [...files, ...written.keys()]) {
     const target = path.join(outDir, base, name);
     fs.mkdirSync(path.dirname(target), { recursive: true });
-    fs.copyFileSync(path.join(source, name), target);
+    fs.writeFileSync(target, contents(name));
   }
 }
 
@@ -67,8 +73,8 @@ const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 function useProLaunch(html) {
   html = proPublic ? html.replace(/<!--\/?pro-->/g, '') : html.replace(/<!--pro-->[\s\S]*?<!--\/pro-->/g, '');
   return html.replace('<!--pro-seller-->', config.seller
-    ? 'Astor Pro is sold by ' + escape(config.seller) + '.'
-    : 'The name and postal address of the seller will be printed here before membership opens.');
+    ? 'Astor Pro is published by ' + escape(config.seller) + '.'
+    : 'The name and postal address of the publisher will be printed here before membership opens.');
 }
 
 /** The pages at /pro/ and /pro/terms/ are for search engines only once public. */
@@ -79,7 +85,6 @@ function hideProPage(html, href) {
 /** Where on this site each printed book can be read, by the book page's address. */
 const proBooks = new Map();
 if (proPublic) {
-  const catalogue = JSON.parse(fs.readFileSync(path.join(source, 'platform', 'catalogue.json'), 'utf8')).editions;
   for (const book of catalogue) if (book.href) proBooks.set(book.href, { key: book.key, notes: book.noteCount, sample: book.sample });
 }
 

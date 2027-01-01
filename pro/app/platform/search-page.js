@@ -6,7 +6,6 @@ import { readLibrarySearchLocation, writeLibrarySearchLocation } from './library
 import { subscribe } from './storage.js';
 import { whenAccountReady } from './account.js';
 
-const INTRODUCTION = 'Search book text and annotations.';
 const root = document.querySelector('#main-content');
 const TIMEOUT = 30_000;
 let accessSnapshot, resetAccess;
@@ -30,35 +29,37 @@ try {
   }
   stableOwner();
 
-  const heading = node('header', 'search-heading');
-  heading.append(node('h1', '', 'Search'), node('p', '', INTRODUCTION));
-  const form = node('form', 'search-page-form'); form.setAttribute('role', 'search'); form.setAttribute('aria-label', 'Search the editions');
+  root.className = 'search-main al-hub al-hub-catalogue';
+  const band = node('header', 'al-hub-head pro-head'), inner = node('div', 'al-hub-head-inner');
+  inner.append(node('h1', '', 'Search inside the books')); band.append(inner);
+  const form = node('form', 'search-page-form catalog-tools'); form.setAttribute('role', 'search'); form.setAttribute('aria-label', 'Search inside the books');
   const queryRow = node('div', 'search-query-row');
-  const label = node('label', 'library-search-label', 'Words, title or author');
+  const label = node('label', 'catalogue-search'); label.append(node('span', 'al-sr', 'Words, title or author'));
   const query = node('input'); query.type = 'search'; query.name = 'q'; query.maxLength = 200; query.autocomplete = 'off'; query.id = 'library-page-query';
-  query.placeholder = 'Enter words or a phrase'; query.setAttribute('aria-describedby', 'library-page-status'); label.append(query);
-  const submit = node('button', 'solid-button', 'Search'); submit.type = 'submit'; queryRow.append(label, submit);
-  const filters = node('div', 'library-search-options');
-  function selectField(text, accessibleName, entries) {
-    const label = node('label', '', text), field = node('select'); field.setAttribute('aria-label', accessibleName);
+  query.placeholder = 'A word, a phrase, a title or an author'; query.setAttribute('aria-describedby', 'library-page-status'); label.append(query);
+  const submit = node('button', 'al-button', 'Search'); submit.type = 'submit'; queryRow.append(label, submit);
+  const filters = node('div', 'catalogue-refinement-fields');
+  function selectField(accessibleName, entries) {
+    const group = node('span', 'pro-choice'), field = node('select'); field.setAttribute('aria-label', accessibleName);
     for (const [value, label] of entries) field.append(new Option(label, value));
-    label.append(field); filters.append(label); return field;
+    group.append(field); filters.append(group); return field;
   }
-  const scope = selectField('Search', 'Search material', [['both', 'Text & annotations'], ['text', 'Book text'], ['notes', 'Annotations']]);
-  const mode = selectField('Match', 'Search matching', [['phrase', 'Words in this order'], ['all', 'All these words']]);
-  const edition = selectField('Within', 'Search within edition', [['', 'The whole library'], ...catalogue.map(book => [book.key, searchEditionLabel(book, catalogue)])]);
-  const refinements = node('details', 'library-search-refinements'), refinementSummary = node('summary', '', 'Search options');
-  refinements.append(refinementSummary, filters); form.append(queryRow, refinements);
+  const scope = selectField('Search material', [['both', 'Text and notes'], ['text', 'Text only'], ['notes', 'Notes only']]);
+  const mode = selectField('Search matching', [['phrase', 'Words in this order'], ['all', 'All these words, in any order']]);
+  const edition = selectField('Search within edition', [['', 'Every book'], ...catalogue.map(book => [book.key, searchEditionLabel(book, catalogue)])]);
+  const refinements = node('details', 'library-search-refinements catalogue-refinements'), refinementSummary = node('summary', 'catalog-filter', 'Filters');
+  const narrow = matchMedia('(max-width: 720px)'); refinements.open = !narrow.matches; narrow.addEventListener('change', () => { refinements.open = !narrow.matches; });
+  refinements.append(refinementSummary, filters); form.append(queryRow, refinements); band.append(form);
   const area = node('section', 'search-page-results'); area.setAttribute('aria-labelledby', 'search-results-heading');
   const resultsHeading = node('h2', 'search-results-heading', 'Results'); resultsHeading.id = 'search-results-heading'; resultsHeading.tabIndex = -1; resultsHeading.hidden = true;
   const status = node('p', 'library-search-status'); status.id = 'library-page-status'; status.setAttribute('role', 'status'); status.setAttribute('aria-atomic', 'true');
-  const metadata = node('section', 'library-metadata-results'); metadata.setAttribute('aria-label', 'Matching titles and authors');
+  const metadata = node('section', 'library-metadata-results'); metadata.setAttribute('aria-label', 'Matching books');
   const passages = node('section', 'library-passage-results'); passages.setAttribute('aria-label', 'Matching passages'); passages.setAttribute('aria-busy', 'false');
   const paging = node('nav', 'search-page-paging'); paging.setAttribute('aria-label', 'Search result pages'); paging.hidden = true;
-  const previous = button('Previous results', previousPage, 'outline-button');
+  const previous = button('Previous results', previousPage, 'al-button is-quiet');
   const position = node('span', 'search-page-position');
-  const next = button('Next results', nextPage, 'outline-button'); paging.append(previous, position, next);
-  area.append(resultsHeading, status, metadata, passages, paging); root.replaceChildren(heading, form, area);
+  const next = button('Next results', nextPage, 'al-button is-quiet'); paging.append(previous, position, next);
+  area.append(resultsHeading, status, metadata, passages, paging); root.replaceChildren(band, area);
 
   function trail() {
     const value = history.state?.astorLibrarySearch;
@@ -82,7 +83,7 @@ try {
   }
   function updateOptionsSummary() {
     const count = Number(scope.value !== 'both') + Number(mode.value !== 'phrase') + Number(Boolean(edition.value));
-    refinementSummary.textContent = `Search options${count ? ` · ${count} selected` : ''}`;
+    refinementSummary.textContent = `Filters${count ? ` (${count})` : ''}`;
   }
   function stopAttempt({ terminate = false } = {}) {
     ++requestId; clearTimeout(deadline); deadline = undefined; focusRequest = undefined;
@@ -99,19 +100,19 @@ try {
     resultsHeading.hidden = false;
     status.textContent = message;
     const actions = node('div', 'search-page-error-actions');
-    if (!unavailable) actions.append(button('Try search again', () => runSearch({ focus: true }), 'outline-button'));
-    if (state.cursor || state.cursorInvalid) actions.append(button('Start search again', firstPage, 'outline-button'));
+    if (!unavailable) actions.append(button('Try search again', () => runSearch({ focus: true }), 'al-button is-quiet'));
+    if (state.cursor || state.cursorInvalid) actions.append(button('Start search again', firstPage, 'al-button is-quiet'));
     if ([401, 402].includes(statusCode)) actions.append(button('Your Astor account', () => {
       const account = document.querySelector('#account-dialog'); if (account && !hasModal()) account.showModal();
-    }, 'outline-button'));
+    }, 'al-button is-quiet'));
     passages.append(actions);
     if (focus && !hasModal() && [focus, document.body].includes(document.activeElement)) resultsHeading.focus({ preventScroll: true });
   }
   function drawMetadata() {
     const books = metadataMatches(catalogue, state.query, state.editionKey);
     if (!books.length) return;
-    metadata.append(node('h3', '', 'Titles & authors')); renderSearchTitles(metadata, books, catalogue);
-    if (!state.editionKey) metadata.append(link('Browse matching editions →', `/pro/library/?q=${encodeURIComponent(state.query)}#catalogue`, 'search-catalogue-link'));
+    metadata.append(node('h2', '', 'Books')); renderSearchTitles(metadata, books, catalogue);
+    if (!state.editionKey) metadata.append(link('See them in the library', `/pro/library/?q=${encodeURIComponent(state.query)}#catalogue`, 'al-arrow search-catalogue-link'));
   }
   function focusResults() {
     const invoker = focusRequest; focusRequest = undefined;
@@ -123,15 +124,15 @@ try {
     passages.setAttribute('aria-busy', 'false'); passages.replaceChildren();
     const count = renderSearchPassages(passages, result.results, catalogue);
     nextCursor = result.nextCursor || null;
-    resultsHeading.textContent = 'Results'; resultsHeading.hidden = false;
+    resultsHeading.textContent = 'In the text and notes'; resultsHeading.hidden = false;
     status.textContent = count
-      ? `${count} matching ${count === 1 ? 'passage' : 'passages'} on this page.${nextCursor ? ' Continue for more results.' : ' You have reached the end of this search.'}`
-      : nextCursor ? 'No matching passages in this part of the search. Continue to search further.' : 'No matching passages. Try another phrase or change Search options.';
+      ? `${count} ${count === 1 ? 'passage' : 'passages'}${nextCursor ? ' so far' : ''}`
+      : nextCursor ? 'No matching passages in this part of the search. Continue to search further.' : 'No matching passages. Try another phrase, or fewer words.';
     if (result.limitedByBudget && nextCursor) status.textContent += ' More of the library remains to be searched.';
     const previousPages = trail();
     previous.textContent = state.cursor && !previousPages.length ? 'First results' : 'Previous results';
     previous.disabled = !state.cursor; next.disabled = !nextCursor;
-    position.textContent = state.cursor ? 'Further in this search' : 'Beginning of this search';
+    position.textContent = '';
     paging.hidden = !state.cursor && !nextCursor;
     focusResults();
   }
@@ -157,7 +158,7 @@ try {
     stopAttempt(); clearResults(); resultsHeading.textContent = 'Results'; resultsHeading.hidden = !state.query.trim();
     const attempt = requestId;
     if (state.editionKey && !catalogue.some(book => book.key === state.editionKey)) {
-      showError('This edition is unavailable. Open Search options to choose another.', undefined, { unavailable: true }); return;
+      showError('This edition is unavailable. Choose another book.', undefined, { unavailable: true }); return;
     }
     if (state.cursorInvalid) {
       showError('This search address is unavailable. Start the search again to see its first results.', undefined, { unavailable: true }); return;

@@ -1,4 +1,4 @@
-import { node, link, readerHref, bookHref } from './ui.js';
+import { node, link, cover, readerHref, bookHref } from './ui.js';
 
 const hasSharedTitle=(book,catalogue)=>catalogue.some(other=>other.id!==book.id&&other.title===book.title);
 
@@ -15,7 +15,7 @@ export function searchSectionLabel(section){
 }
 
 const passageBookLabel=(book,catalogue)=>[book.title,...(hasSharedTitle(book,catalogue)?[book.author]:[])].filter(Boolean).join(' · ');
-const passageSourceLabel=(book,section,item)=>[book.edition,searchSectionLabel(section),item.kind==='note'?'Annotation':''].filter(Boolean).join(' · ');
+const passageSourceLabel=(book,section,item)=>[searchSectionLabel(section),item.kind==='note'?'Note':''].filter(Boolean).join(' · ');
 
 export function searchPassageLabel(book,section,item,catalogue){
   return [passageBookLabel(book,catalogue),passageSourceLabel(book,section,item)].filter(Boolean).join(' · ');
@@ -52,13 +52,13 @@ export function renderSearchPassages(root,items,catalogue,{heading=false}={}){
     const href=new URL(readerHref(book,section.id,item.unitId),location.href);
     if(item.kind==='note')href.searchParams.set('note',item.noteId);
     const result=link('',href.pathname+href.search+href.hash,'library-passage-result');
-    const source=node('small'),sourceLabel=passageSourceLabel(book,section,item);
+    const body=node('div','library-result-body'),source=node('small'),sourceLabel=passageSourceLabel(book,section,item);
     source.append(node('span','library-result-book',passageBookLabel(book,catalogue)));
     if(sourceLabel)source.append(node('span','sr-only',' · '),node('span','library-result-source',sourceLabel));
-    result.append(source);
     const snippet=node('p');
     for(const segment of searchSnippetSegments(item.snippet))snippet.append(segment.marked?node('mark','',segment.text):document.createTextNode(segment.text));
-    result.append(snippet);
+    const picture=node('span','library-result-cover');picture.setAttribute('aria-hidden','true');picture.append(cover(book));
+    body.append(source,snippet);result.append(picture,body);
     if(!count&&heading)root.append(node('h3','','Passages'));
     root.append(result);count++;
   }
@@ -70,7 +70,8 @@ export function renderSearchTitles(root,books,catalogue){
   for(const candidate of books){
     const book=source.get(candidate?.id);if(!book||seen.has(book.id))continue;
     seen.add(book.id);const result=link('',bookHref(book));
-    result.append(node('strong','',book.title),node('small','',[book.author,book.edition].filter(Boolean).join(' · ')));list.append(result);count++;
+    const picture=node('span','library-result-cover'),body=node('span','library-result-body');picture.setAttribute('aria-hidden','true');picture.append(cover(book));
+    body.append(node('strong','',book.title),node('small','',hasSharedTitle(book,catalogue)?[book.author,book.edition].filter(Boolean).join(' · '):book.author));result.append(picture,body);list.append(result);count++;
   }
   if(count)root.append(list);
   return count;

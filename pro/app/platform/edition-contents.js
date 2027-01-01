@@ -1,6 +1,8 @@
 import { node, button, link, readerHref } from './ui.js';
+import { contentsLines } from './section-label.js';
 
-export const EDITION_CONTENTS_PAGE_SIZE = 24;
+// Longer than any book here (the Sonnets have 154): a book's contents are one list.
+export const EDITION_CONTENTS_PAGE_SIZE = 200;
 const text = value => typeof value === 'string' ? value : '';
 const normalise = value => text(value).normalize('NFKD').replace(/\p{M}/gu, '').replace(/['‘’ʼ]/g, '').replace(/\s+/gu, ' ').trim().toLocaleLowerCase('en');
 const compact = value => text(value).toLocaleLowerCase('en').replace(/[^\p{L}\p{N}]/gu, '');
@@ -93,16 +95,15 @@ export function mountEditionContents(root, book, { initialState, onStateChange }
   let state = initialState, destroyed = false;
   const wrapper = node('div', 'edition-contents-browser');
   const controls = node('div', 'edition-contents-controls');
-  const searchLabel = node('label', 'edition-contents-search', 'Find in the contents');
+  const searchLabel = node('label', 'edition-contents-search');
   const search = node('input'); search.type = 'search'; search.maxLength = 200; search.autocomplete = 'off';
-  search.placeholder = 'A chapter, scene, poem or part'; search.setAttribute('aria-label', 'Find in the contents');
+  search.placeholder = 'Find in the contents'; search.setAttribute('aria-label', 'Find in the contents');
   searchLabel.append(search); controls.append(searchLabel);
-  const groupLabel = node('label', 'edition-contents-part', 'Part of the edition');
-  const groupField = node('select'); groupField.setAttribute('aria-label', 'Part of the edition');
+  const groupLabel = node('label', 'edition-contents-part');
+  const groupField = node('select'); groupField.setAttribute('aria-label', 'Part of the book');
   const all = node('option', '', 'All parts'); all.value = 'all'; groupField.append(all);
   for (const group of index.groups) {
-    const range = group.start + 1 === group.end ? String(group.end) : `${group.start + 1}–${group.end}`;
-    const option = node('option', '', `${group.part || 'Ungrouped sections'} (${range})`);
+    const option = node('option', '', group.part || 'Outside the parts');
     option.value = group.key; groupField.append(option);
   }
   groupLabel.hidden = index.groups.length < 2;
@@ -123,7 +124,8 @@ export function mountEditionContents(root, book, { initialState, onStateChange }
     // Controls keep their identity and native editing/focus state between queries.
     if (search.value !== state.query) search.value = state.query;
     groupField.value = state.group;
-    count.textContent = contentsCount(view);
+    // Said only when part of the list is showing; otherwise the list speaks for itself.
+    count.textContent = contentsCount(view); count.classList.toggle('sr-only', !state.query && view.pageCount <= 1);
     results.replaceChildren();
     for (const group of view.groups) {
       const element = node('div', 'edition-contents-group'); element.dataset.contentsGroup = group.key;
@@ -133,10 +135,11 @@ export function mountEditionContents(root, book, { initialState, onStateChange }
       }
       const list = node('ol', 'edition-contents');
       if (group.part) list.setAttribute('aria-label', group.part);
-      for (const entry of group.entries) {
+      const lines = contentsLines(group.entries, group.part);
+      for (const [place, entry] of group.entries.entries()) {
         const item = node('li'), target = link('', readerHref(book, entry.section.id));
-        target.setAttribute('aria-label', entry.destinationLabel); target.append(node('span', '', entry.label));
-        const subtitle = contentsSubtitle(entry);
+        target.setAttribute('aria-label', entry.destinationLabel); target.append(node('span', '', lines[place].title));
+        const subtitle = lines[place].detail ?? contentsSubtitle(entry);
         if (subtitle) {
           const title = node('small', 'edition-contents-section-title', subtitle);
           title.id = `edition-contents-title-${entry.index + 1}`;
@@ -148,10 +151,10 @@ export function mountEditionContents(root, book, { initialState, onStateChange }
     }
     if (!view.total) {
       const empty = node('div', 'edition-contents-empty');
-      empty.append(node('p', '', index.entries.length ? 'Try another word or return to all parts of the edition.' : 'This edition has no sections to display.'));
-      if (state.query || state.group !== 'all') empty.append(button('Clear contents filters', () => {
+      empty.append(node('p', '', index.entries.length ? 'Try another word, or show the whole of the contents.' : 'This book has no contents to show.'));
+      if (state.query || state.group !== 'all') empty.append(button('Show all the contents', () => {
         change({ query: '', group: 'all', page: 0 }); search.focus({ preventScroll: true });
-      }, 'text-link'));
+      }, 'al-button is-quiet'));
       results.append(empty);
     }
     paging.hidden = view.pageCount <= 1;

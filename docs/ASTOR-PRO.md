@@ -19,6 +19,32 @@ Astor Pro is the library of whole books to read on screen. It lives at `/pro/`. 
 
 A whole book is sent only after the database has said that this reader has a membership today. A signed cookie then lets the same reader fetch pictures and search files for half an hour without asking again. It also lets members go on reading if the database is briefly out of reach.
 
+## How it looks
+
+Pro is set in the rest of the site's design. It has no palette, type or
+components of its own where the site already has one.
+
+- **The library, My books, the notebook and search** open on the navy band the
+  site's catalogue opens on, with the same search field, filters, covers and
+  row of colours for the collections. `pro/app/platform/pages.css` holds what
+  Pro adds; the rest comes from `assets/library.css`.
+- **A book's page and the reader** open on a band in the colour of the book's
+  cover. `scripts/pro-plates.js` takes the colour, the cover and the study
+  guide from the records the site's own book pages use, and the build writes
+  them to `platform/plates.json`, so a new cover reaches Pro by itself.
+- **The reader** is laid out as the close readings are: the speaker's name on
+  its own line, line numbers at the left, a thin line under each phrase with a
+  note, and all of the section's notes beside the text in the order of the
+  text. The column of notes moves with the page
+  (`pro/app/reader/notes-column.js`). A note is numbered by its line where the
+  lines are numbered, and otherwise in order (`pro/app/reader/notes.js`).
+- **Headings** that an edition prints in capitals are shown in title case
+  (`headingCase` in `section-label.js`). The files are not changed.
+- **The public page** is made of the homepage's sections. Its passage and two
+  notes are the ones in the Macbeth edition, and a test keeps them the same.
+  The pictures of the reader in `assets/pro/` are photographs of Great
+  Expectations, Chapter I; take them again if the reader changes.
+
 ## Two switches
 
 They are separate so that everything can be tried before anyone sees it.
@@ -39,11 +65,11 @@ Do these in order. Nothing before step 8 can take money.
    ```
 
    The other is `PRO_PASS_SECRET`.
-3. **The private store.** `pnpm wrangler kv namespace create PRO_CONTENT`. Put the id it prints into `wrangler.toml`, and take the `#`s off the Astor Pro blocks there.
+3. **The private store.** This is done: the store is called `astor-pro-content`, and its id is in `wrangler.toml`. To start again with an empty one, run `pnpm wrangler kv namespace create astor-pro-content-2` and put the id it prints there instead.
 4. **The books.** See "Publishing books" below. The first upload is about 775 files and fits in one day of Cloudflare's free allowance.
 5. **Email.** Set up a sending address (`MAIL_FROM`, for example `Astor Library <hello@astorlibrary.com>`) with Resend and verify the domain. Members must be sent a record of what they bought, so sales will not open without this.
-6. **Stripe, in test mode.** Create one product called "Astor Pro" with no prices (the prices come from `plans.mjs`). Add a webhook endpoint at `https://astorlibrary.com/api/pro/webhook` for these events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `customer.subscription.created`, `.updated`, `.deleted`, `.paused` and `.resumed`, `invoice.paid`, `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`. In the customer portal settings allow customers to update their payment method. Under Billing → Subscriptions and emails, set failed payments to retry within one week and then **cancel the subscription**.
-7. **Settings on the Worker.** `pnpm wrangler secret put NAME` for each: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRODUCT`, `PRO_BILLING_SECRET`, `PRO_PASS_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `MAIL_REPLY_TO`, `PRO_SELLER` (the same name and address as in `pro-config.json`), `PRO_TESTERS` (email addresses separated by commas), and `PRO_SALES` as `test`. `SITE_URL` is set already.
+6. **Stripe, in test mode.** Turn on [Managed Payments](https://dashboard.stripe.com/settings/managed-payments): Stripe is then the seller, and works out, collects and pays over sales tax and VAT in the [countries it covers](https://docs.stripe.com/payments/managed-payments/tax-compliance). In the countries it does not cover, tax remains the publisher's to deal with. Create one product called "Astor Pro" with no prices (the prices come from `plans.mjs`) and the category "Digital Books - viewable only - subscription - with conditional rights" (`txcd_10302003`). Under Business details, set the statement descriptor and a support email address that is read: Stripe writes to it about members' questions, and may refund a member if nobody answers within 48 hours. Add a webhook endpoint at `https://astorlibrary.com/api/pro/webhook` for these events: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `customer.subscription.created`, `.updated`, `.deleted`, `.paused` and `.resumed`, `invoice.paid`, `invoice.payment_failed`, `charge.refunded`, `charge.dispute.created`. In the customer portal settings allow customers to update their payment method. Under Billing → Subscriptions and emails, set failed payments to retry within one week and then **cancel the subscription**.
+7. **Settings on the Worker.** `pnpm wrangler secret put NAME` for each: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRODUCT`, `PRO_BILLING_SECRET`, `PRO_PASS_SECRET`, `RESEND_API_KEY`, `MAIL_FROM`, `MAIL_REPLY_TO`, `PRO_SELLER` (the same name and address as in `pro-config.json`), `PRO_TESTERS` (email addresses separated by commas), and `PRO_SALES` as `test`. `SITE_URL` is set already. If Cloudflare answers that the latest version is not deployed, a preview is newer than the live site: use `pnpm wrangler versions secret put NAME` instead, and the setting takes effect the next time the site is published.
 8. **Try everything in test mode** with the list below.
 9. **Go live.** Make the product, the webhook and a restricted key again in Stripe's live mode, replace the three `STRIPE_` settings, set `PRO_SALES` to `live`, then set `public` to `true` and publish the site. Buy a membership with a real card and refund it.
 
@@ -52,6 +78,7 @@ Do these in order. Nothing before step 8 can take money.
 Use the test cards at <https://docs.stripe.com/testing>. Stripe's test clocks move a subscription forward by a month in a few seconds.
 
 - [ ] The payment page names the price, says whether it renews, and its button reads "Pay" or "Subscribe" with the price above it. (UK rules want it to be plain that pressing it means paying.)
+- [ ] Type an address in New York, one in California, one in France and one in London, and look at the tax. In America it is added to the dollar price; elsewhere it is part of the price. To see the page as an American reader does, visit from an American address (a VPN will do).
 - [ ] Join by the month; the library opens at once and the welcome letter arrives.
 - [ ] A declined card (`4000 0000 0000 0002`) and one that asks for confirmation (`4000 0025 0000 3155`).
 - [ ] A renewal, then a renewal that fails (`4000 0000 0000 0341`): reading goes on for seven days, then stops; the letter arrives.
@@ -103,7 +130,7 @@ Many corrections can go in one file; see the top of `scripts/pro/correct-note.mj
 
 **References.** Publishing tidies the references under the notes, so that a reader sees “Astor Library edition, Chapter IX” and not which PDF page was open when the note was written. The patterns are at the top of `scripts/pro/library.mjs`. It also turns straight quotation marks in the notes into curly ones. No word of a note is altered by either.
 
-**Copyright.** A book goes in only if its text, and its translation if it has one, may be sold in every country membership is sold in. The *edition* counts as well as the author: a play three hundred years out of copyright can still have been copied from a modern editor’s text whose terms do not allow it to be sold. Keep a note of where each text came from. In the UK that means the author *and* the translator died more than seventy years before the first of January just gone. Books that are free here and not elsewhere are listed in `NOT_AVAILABLE_IN` in `worker/pro/plans.mjs`; they are closed to readers in those countries and have no public sample. A few open-licence translations carry conditions of their own.
+**Copyright.** Before adding a book, check that its text, and its translation if it has one, may be sold in the countries membership is sold in, which is nearly all of them. The *edition* counts as well as the author: a play three hundred years out of copyright can still have been copied from a modern editor’s text whose terms do not allow it to be sold. Keep a note of where each text came from. In the UK that means the author *and* the translator died more than seventy years before the first of January just gone. In the United States a book published in the last 95 years is usually still in copyright, whenever its author died. To close a book to some countries, list it in `NOT_AVAILABLE_IN` in `worker/pro/plans.mjs`; it then has no public sample either. None is closed at present. A few open-licence translations carry conditions of their own.
 
 **Kindle.** A book enrolled in KDP Select may not be sold or given away in digital form anywhere else while it is enrolled. That includes membership here and, beyond a tenth of the text, a sample. Check that box for each title before adding it.
 

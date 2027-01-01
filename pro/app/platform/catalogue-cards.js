@@ -47,9 +47,13 @@ export function mountCatalogueCards({ grid, books, view, fallback }) {
   const label = book => book.title + (duplicates.has(book.id) ? ` · ${book.author} · ${book.edition}` : '');
   function create(book) {
     const owner = getStorageStatus().scope;
-    const item = node('li', 'edition-card'); item.dataset.editionId = book.id;
-    const main = link('', bookHref(book), 'edition-main');
-    main.append(cover(book), node('h3', '', book.title), node('p', 'book-author', book.author), node('p', 'book-meta', `${book.noteCount.toLocaleString('en-GB')} notes · ${book.kind === 'drama' ? 'Play' : book.kind === 'poetry' ? 'Poetry' : 'Prose'}`), node('p', `book-edition-label${duplicates.has(book.id) ? ' is-duplicate' : ''}`, book.edition));
+    const item = node('li', 'edition-card catalog-card'); item.dataset.editionId = book.id;
+    // One link for the keyboard and the screen reader; the cover is a second for the pointer.
+    const picture = link('', bookHref(book), 'catalog-cover'); picture.tabIndex = -1; picture.setAttribute('aria-hidden', 'true'); picture.append(cover(book));
+    const copy = node('div', 'catalog-card-copy'), heading = node('h2'); heading.append(link(book.title, bookHref(book), 'edition-main'));
+    const kind = book.kind === 'drama' ? 'Play' : book.kind === 'poetry' ? 'Poetry' : 'Prose';
+    copy.append(heading, node('p', 'catalog-author', book.author), node('p', 'catalog-formats', `${kind}, ${book.noteCount.toLocaleString('en-GB')} notes`));
+    if (duplicates.has(book.id)) copy.append(node('p', 'book-edition-label', book.edition));
     const info = node('p', 'book-personal-info'), notebook = link('', `${LIBRARY}?view=notebook`, 'book-notebook-link');
     const controls = node('div', 'book-actions'), read = link('', readerHref(book), 'read-link');
     const save = button('', () => {
@@ -57,7 +61,7 @@ export function mountCatalogueCards({ grid, books, view, fallback }) {
       toggleSaved(book.id);
       announce(`${label(book)} ${loadLibrary().saved.includes(book.id) ? 'saved to' : 'removed from'} My books.`);
     }, 'save-book'); save.dataset.editionId = book.id;
-    controls.append(read, save); item.append(main, info, notebook, controls);
+    controls.append(read, save); copy.append(info, notebook, controls); item.append(picture, copy);
     let remove;
     if (view === 'reading') {
       remove = button('Remove reading place', () => {
@@ -70,7 +74,7 @@ export function mountCatalogueCards({ grid, books, view, fallback }) {
           restoreCatalogueFocus(grid, remains ? token : { ...token, action: '.read-link' }, fallback);
         } });
       }, 'text-button remove-reading-place');
-      remove.dataset.readingPlaceId = book.id; remove.setAttribute('aria-label', `Remove reading place for ${label(book)}`); remove.setAttribute('aria-haspopup', 'dialog'); item.append(remove);
+      remove.dataset.readingPlaceId = book.id; remove.setAttribute('aria-label', `Remove reading place for ${label(book)}`); remove.setAttribute('aria-haspopup', 'dialog'); copy.append(remove);
     }
     bindings.set(item, { info, notebook, read, save, remove }); return item;
   }

@@ -21,16 +21,13 @@ run_worker_first = ["/go/*", "/api/*", "/resources", "/resources/*", "/presentat
 
 # ---- Astor Pro ---------------------------------------------------------------
 # The members' books are kept in a private store, never in this repository,
-# which is public. Both blocks stay switched off until the store exists,
-# because a deploy fails if it names a store that does not. To set it up, see
-# docs/ASTOR-PRO.md; then put the store's id here and remove the #s.
-#
-# [[kv_namespaces]]
-# binding = "PRO_CONTENT"
-# id = "the id that `wrangler kv namespace create` prints"
-#
+# which is public. The id below only names the store; it does not open it.
+# See docs/ASTOR-PRO.md.
+[[kv_namespaces]]
+binding = "PRO_CONTENT"
+id = "c48a3b3240ef4e2c86e24776aae86089"
+
 # Every night at 03:17: reminders to members whose membership renews, a copy of
 # members' records, and clearing out what is no longer needed.
-#
-# [triggers]
-# crons = ["17 3 * * *"]
+[triggers]
+crons = ["17 3 * * *"]

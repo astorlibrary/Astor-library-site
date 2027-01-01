@@ -1013,6 +1013,18 @@ under it, rather than squeezing the explanation into a narrow column. The
 search button is burgundy with its word in roman, like the other principal
 actions.
 
+## Astor Pro
+
+Pro was designed on its own, before the redesign, and kept its own look when
+it joined the site. Haydn asked for it to match the site's style and vision.
+Its pages were rebuilt from the site's sections instead of being recoloured:
+the catalogue band for the library, the cover-coloured band for books and the
+reader, the close reading's setting for the text and notes, and the homepage's
+sections for the public page. Removed with the old look: spaced capitals,
+labels over headings ("LINE 2 / 01 / 38"), counts beside things that show
+their own number, and a sentence under each heading saying what it was. No
+feature was removed. `docs/ASTOR-PRO.md` says where each part lives.
+
 ## Language
 
 The interface and introductory copy was checked against the brief's list of

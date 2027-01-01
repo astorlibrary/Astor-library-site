@@ -11,6 +11,8 @@ export const ACCOUNT = '/account/';
 export const PRIVACY = '/privacy/';
 
 export const catalogueURL = new URL('./catalogue.json', import.meta.url);
+// Written by the site's build (scripts/pro-plates.js).
+export const platesURL = new URL('./plates.json', import.meta.url);
 export const editionURL = key => `/api/pro/editions/${key}`;
 export const sampleURL = key => `/pro/samples/${key}.json`;
 export const searchIndexURL = file => `/api/pro/search/${file}`;

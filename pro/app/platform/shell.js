@@ -1,5 +1,5 @@
-import { node, link, button } from './ui.js';
-import { ABOUT, LIBRARY, SEARCH } from './routes.js';
+import { node, link, button, cover, plateBand } from './ui.js';
+import { ABOUT, BOOK, LIBRARY, SEARCH } from './routes.js';
 import { mountAccount } from './account.js';
 import { subscribe, getStorageStatus } from './storage.js';
 
@@ -29,7 +29,8 @@ export function mountShell(active = 'library') {
   mountAccount();
 }
 
-/** The way back to the library and the account, in the reader's own toolbar. */
+/** The way back to the library and the account, in the reader's own toolbar, and
+    the book's cover and colour in the band under it. */
 export function mountReaderShell(root, book) {
   const bar = root.querySelector('.toolbar-inner');
   if (!bar || bar.querySelector('.reader-home')) return;
@@ -38,7 +39,18 @@ export function mountReaderShell(root, book) {
   bar.prepend(home);
   const account = button('Account', openAccount, 'reader-account'); account.id = 'account-trigger';
   bar.append(account);
-  if (book) root.dataset.edition = book.key;
+  if (!book) return;
+  root.dataset.edition = book.key;
+  plateBand(root, book);
+  const page = `${BOOK}?edition=${encodeURIComponent(book.key)}`, title = root.querySelector('.work-heading h1');
+  if (title) title.replaceChildren(link(title.textContent, page));
+  if (book.plate?.cover) {
+    const picture = link('', page, 'reader-band-cover'); picture.tabIndex = -1; picture.setAttribute('aria-hidden', 'true');
+    picture.append(cover(book)); root.querySelector('.reader-band-inner')?.append(picture);
+  }
+  // The bar names the book and the place once the band has gone up the page.
+  const band = root.querySelector('.reader-band'), toolbar = root.querySelector('.reader-toolbar');
+  if (band && toolbar) new IntersectionObserver(([entry]) => toolbar.classList.toggle('is-over-band', entry.isIntersecting), { rootMargin: '-80px 0px 0px' }).observe(band);
 }
 
 function storageNotice() {

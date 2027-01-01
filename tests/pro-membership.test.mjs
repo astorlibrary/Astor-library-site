@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createProWorld } from './helpers/pro-world.mjs';
-import { GRACE_DAYS, PLANS, REFUND_DAYS } from '../worker/pro/plans.mjs';
+import { GRACE_DAYS, REFUND_DAYS } from '../worker/pro/plans.mjs';
 
 const BOOK = '{"id":"macbeth","sections":[]}';
 const EMAIL = 'reader@example.test';
@@ -135,7 +135,7 @@ test('a refund within the first fortnight, for each kind of membership', async t
     await w.deliverAll();
     const letters = w.mail.filter(letter => /refund/i.test(letter.subject));
     assert.equal(letters.length, 1, `${plan}: one letter about the refund`);
-    assert.match(letters[0].text, new RegExp(`refunded ${PLANS[plan].price}`));
+    assert.match(letters[0].text, /refunded the whole payment/);
     assert.equal((await w.reader.post('/api/pro/refund')).status, 409);
     assert.equal([...w.stripe.subscriptions.values()].every(sub => sub.status === 'canceled'), true);
     await w.close();

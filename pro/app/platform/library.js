@@ -1,7 +1,7 @@
 import { JOIN, LIBRARY, editionURL } from './routes.js';
 import { sectionLabel } from './section-label.js';
 import { loadLibrary, subscribe, exportData, getStorageStatus } from './storage.js';
-import { node, link, button, getCatalogue, normalise, cover, bookHref, readerHref, catalogueHref, announce, dateLabel, downloadJSON, downloadText, closeOnBackdrop, errorView } from './ui.js';
+import { node, link, button, getCatalogue, collectionPlate, normalise, cover, bookHref, readerHref, catalogueHref, announce, dateLabel, downloadJSON, downloadText, closeOnBackdrop, errorView } from './ui.js';
 import { catalogueCollections, catalogueAuthors, filterCatalogue } from './catalogue-browse.js';
 import { queryNotebook } from './notebook-query.js';
 import { mountShell, mountFooter } from './shell.js';
@@ -27,7 +27,7 @@ let view = ['shelf','notebook','account','reading','browse'].includes(params.get
 const defaultSort=view==='reading'?'recent':'title';
 let books = [], limit = /^\d+$/.test(params.get('show')||'')?Math.max(24,Math.min(10000,Number(params.get('show')))):24, query = (params.get('q') || '').slice(0,200), filter = ['all','novel','drama','poetry','seasonal'].includes(params.get('kind'))?params.get('kind'):'all', sort = ['title','author',...(['shelf','reading'].includes(view)?['recent']:[])].includes(params.get('sort'))?params.get('sort'):defaultSort;
 let collection=params.get('collection')||'',author=params.get('author')||'';
-let grid, resultCount, more, continueArea, editorialShelf, headingTitle, headingLede, facetSummary, refinementSummary;
+let grid, resultCount, more, continueArea, editorialShelf, headingTitle, headingLede, facetSummary, refinementSummary, catalogueTools;
 const activityLabels = [['all','All saved books'],['with-place','With a reading place'],['without-place','Without a reading place'],['with-passages','With saved passages'],['with-notes','With my notes']];
 let activity = view==='shelf' && activityLabels.some(([value])=>value===params.get('activity')) ? params.get('activity') : 'all';
 let layout = params.get('layout')==='catalogue' ? 'catalogue' : 'covers';
@@ -80,67 +80,81 @@ function refreshCatalogueOwner(){settleCatalogueOwner().then(current=>{if(curren
 function catalogueRecords(snapshot){return catalogueReady?snapshot:{saved:[],progress:{},marks:[],settings:snapshot.settings};}
 
 function refreshRecovery(){if(recoveryButton){const backup=getReplacementBackup();recoveryButton.hidden=!backup;recoveryButton.textContent=backup?`Recover the previous copy · ${dateLabel(backup.createdAt)}`:'Recover the previous copy';}}
+/** The band the page opens on, as the website's catalogue does: the title, then whatever finds a book. */
+function openingBand(title){
+  const band=node('section','al-hub-head pro-head'),inner=node('div','al-hub-head-inner'),text=node('div','al-hub-head-text');
+  const heading=node('h1','',title);text.append(heading);inner.append(text);band.append(inner);root.append(band);
+  return {band,inner,text,heading,tools:()=>{const tools=node('div','catalog-tools');band.append(tools);return tools;}};
+}
+function pageKind(...names){root.className=['library-main','al-hub','al-hub-catalogue',...names].join(' ');}
+/** A choice in the band: the wording of its first option says what it is. */
+function bandChoice(field,name){const group=node('span','pro-choice');field.setAttribute('aria-label',name);group.append(field);return group;}
 function render() {
   if (view === 'notebook') return renderNotebook();
   if (view === 'account') return renderPrivacy();
   if (view === 'browse') return renderBrowse();
-  root.replaceChildren();
-  const heading = node('div','library-heading');
-  const title = node('div');headingTitle=node('h1');headingLede=node('p','lede');title.append(headingTitle,headingLede);updateCatalogueHeading();
-  heading.append(title);root.append(heading);
-  if(view !== 'reading'){continueArea = node('section','continue-area'); continueArea.setAttribute('aria-label','Continue reading'); root.append(continueArea); renderContinue();}
-  
-  const catalogue = node('section','catalogue-section'); catalogue.id = 'catalogue';
-  const top = node('div','section-top');
-  const search = node('label','catalogue-search'); search.append(node('span','sr-only','Find a title or author'));
-  const input = node('input'); input.type = 'search'; input.placeholder = 'Find a title or author'; input.value = query; input.id = 'catalogue-search'; input.autocomplete = 'off';
-  input.maxLength=200;input.addEventListener('input',()=>{query=input.value;limit=24;renderResults();updateURL();}); search.append(input);top.append(search);catalogue.append(top);
-  const toolbar = node('div','catalogue-toolbar'); const filters = node('div','catalogue-filters'); filters.setAttribute('role','group'); filters.setAttribute('aria-label','Filter editions');
+  root.replaceChildren();pageKind('pro-shelf');
+  const opening=openingBand('');headingTitle=opening.heading;headingLede=node('p','al-hub-deck');opening.text.append(headingLede);updateCatalogueHeading();
+  const tools=opening.tools(),row=node('div','catalog-search-row');
+  const search=node('label','catalogue-search');search.append(node('span','al-sr','Find a title or author'));
+  const input=node('input');input.type='search';input.placeholder='Title or author';input.value=query;input.id='catalogue-search';input.autocomplete='off';
+  input.maxLength=200;input.addEventListener('input',()=>{query=input.value;limit=24;renderResults();updateURL();});search.append(input);
+  resultCount=node('p','result-count');resultCount.setAttribute('role','status');row.append(search,resultCount);
+
+  const filters=node('div','catalogue-filters catalog-filters');filters.setAttribute('role','group');filters.setAttribute('aria-label','Filter books');
   for (const [id,label] of [['all','All'],['novel','Prose'],['drama','Plays'],['poetry','Poetry'],['seasonal','Seasonal']]) {
-    const b = button(label,()=>{filter=id;limit=24;for(const x of filters.children)x.setAttribute('aria-pressed',String(x===b));renderResults();updateURL();});
+    const b=button(label,()=>{filter=id;limit=24;for(const x of filters.children)x.setAttribute('aria-pressed',String(x===b));renderResults();updateURL();},'catalog-filter');
     b.setAttribute('aria-pressed',String(filter===id));filters.append(b);
   }
-  const sortLabel = node('label','sort-label','Arrange by '); const select = node('select'); select.setAttribute('aria-label','Arrange editions');
-  for(const [value,label] of [...(['shelf','reading'].includes(view) ? [['recent','Most recently read']] : []),['title','Title'],['author','Author']]){const option=node('option','',label);option.value=value;select.append(option);} select.value=sort;
-  select.addEventListener('change',()=>{sort=select.value;limit=24;renderResults();updateURL();}); sortLabel.append(select);toolbar.append(filters,sortLabel);catalogue.append(toolbar);
-  const refinements=node('details','catalogue-refinements'),refinementFields=node('div','catalogue-refinement-fields');refinementSummary=node('summary','','Filters');refinements.append(refinementSummary,refinementFields);const narrow=matchMedia('(max-width:720px)');refinements.open=false;
-  function facet(label,values,value,change){const group=node('label','',label),field=node('select');field.setAttribute('aria-label',label);field.append(new Option(label==='Collection'?'All collections':'All authors',''));for(const entry of values)field.append(new Option(`${entry.name} (${entry.count})`,entry.name));if(value&&!values.some(entry=>entry.name===value))field.append(new Option(`Unavailable: ${value}`,value));field.value=value;field.addEventListener('change',()=>{change(field.value);limit=24;renderResults();updateURL();});group.append(field);refinementFields.append(group);}
-  if(view==='shelf'){const group=node('label','shelf-activity','Show');activityField=node('select');activityField.setAttribute('aria-label','Filter my books');for(const [value,label]of activityLabels)activityField.append(new Option(label,value));activityField.value=activity;activityField.addEventListener('change',()=>{activity=activityField.value;limit=24;renderResults();updateURL();});group.append(activityField);refinementFields.append(group);}
-  facet('Collection',catalogueCollections(books),collection,value=>{collection=value;});facet('Author',catalogueAuthors(books),author,value=>{author=value;});refinementFields.append(link('Browse authors & collections →',`${LIBRARY}?view=browse`,'text-link'));catalogue.append(refinements);
-  facetSummary=node('div','catalogue-active-filters');catalogue.append(facetSummary);
-  resultCount=node('p','result-count'); resultCount.setAttribute('role','status');grid=node('ul','edition-grid');grid.id='edition-results'; more=button('More editions',()=>{limit+=24;renderResults();updateURL();const firstNew=grid.children[limit-24]?.querySelector('a'); firstNew?.focus();},'more-button');
-  const resultsTools=node('div','catalogue-result-tools'),display=node('div','catalogue-display');display.setAttribute('role','group');display.setAttribute('aria-label','Display editions');display.append(node('span','catalogue-display-label','View'));
-  for(const [value,label]of [['covers','Covers'],['catalogue','List']]){const control=button(label,()=>{layout=value;grid.dataset.layout=layout;for(const child of display.querySelectorAll('button'))child.setAttribute('aria-pressed',String(child===control));updateURL();});control.setAttribute('aria-pressed',String(layout===value));display.append(control);}
-  resultsTools.append(resultCount,display);grid.dataset.layout=layout;
+  // Collection, author and order: open on a wide screen, behind one button on a phone.
+  const refinements=node('details','catalogue-refinements'),fields=node('div','catalogue-refinement-fields');refinementSummary=node('summary','catalog-filter','Filters');refinements.append(refinementSummary,fields);
+  const narrow=matchMedia('(max-width: 720px)');refinements.open=!narrow.matches;narrow.addEventListener('change',()=>{refinements.open=!narrow.matches;});
+  function facet(label,all,values,value,change){const field=node('select');field.append(new Option(all,''));for(const entry of values)field.append(new Option(`${entry.name} (${entry.count})`,entry.name));if(value&&!values.some(entry=>entry.name===value))field.append(new Option(`Unavailable: ${value}`,value));field.value=value;field.addEventListener('change',()=>{change(field.value);limit=24;renderResults();updateURL();});fields.append(bandChoice(field,label));}
+  if(view==='shelf'){activityField=node('select');for(const [value,label]of activityLabels)activityField.append(new Option(label,value));activityField.value=activity;activityField.addEventListener('change',()=>{activity=activityField.value;limit=24;renderResults();updateURL();});fields.append(bandChoice(activityField,'Filter my books'));}
+  facet('Collection','All collections',catalogueCollections(books),collection,value=>{collection=value;});facet('Author','All authors',catalogueAuthors(books),author,value=>{author=value;});
+  const select=node('select');for(const [value,label] of [...(['shelf','reading'].includes(view)?[['recent','Most recently read']]:[]),['title','Arranged by title'],['author','Arranged by author']])select.append(new Option(label,value));select.value=sort;
+  select.addEventListener('change',()=>{sort=select.value;limit=24;renderResults();updateURL();});fields.append(bandChoice(select,'Arrange books'));
+  fields.append(link('Authors and collections',`${LIBRARY}?view=browse`,'pro-band-link'));
+  facetSummary=node('div','catalogue-active-filters');
+  const display=node('div','catalogue-display catalog-view');display.setAttribute('role','group');display.setAttribute('aria-label','Display books');
+  for(const [value,label]of [['covers','Covers'],['catalogue','List']]){const control=button(label,()=>{layout=value;setLayout();for(const child of display.querySelectorAll('button'))child.setAttribute('aria-pressed',String(child===control));updateURL();});control.setAttribute('aria-pressed',String(layout===value));display.append(control);}
+  const kinds=node('div','pro-band-row');kinds.append(filters,display);
+  tools.append(row,kinds,refinements,facetSummary);catalogueTools=tools;
+
+  if(view!=='reading'){continueArea=node('section','continue-area');continueArea.setAttribute('aria-label','Continue reading');root.append(continueArea);renderContinue();}
+  const catalogue=node('section','catalogue-section');catalogue.id='catalogue';catalogue.setAttribute('aria-label','Books');
+  grid=node('ul','edition-grid catalog-grid');grid.id='edition-results';
+  const setLayout=()=>{grid.dataset.layout=layout;grid.dataset.view=layout==='catalogue'?'list':'covers';};setLayout();
+  more=button('More books',()=>{limit+=24;renderResults();updateURL();grid.children[limit-24]?.querySelector('.edition-main')?.focus();},'al-button is-quiet more-button');
   cards=mountCatalogueCards({grid,books,view,fallback:()=>{if(headingTitle){headingTitle.tabIndex=-1;headingTitle.focus({preventScroll:true});}}});
-  catalogue.append(resultsTools,grid,more);root.append(catalogue);renderResults();updateURL();
-  document.addEventListener('keydown',event=>{if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!document.querySelector('dialog:modal')&&!event.target.isContentEditable&&!/input|textarea|select/i.test(event.target.tagName)){event.preventDefault();input.focus();catalogue.scrollIntoView({block:'start'});}});
+  catalogue.append(grid,more);root.append(catalogue);renderResults();updateURL();
+  document.addEventListener('keydown',event=>{if(event.key==='/'&&!event.ctrlKey&&!event.metaKey&&!event.altKey&&!document.querySelector('dialog:modal')&&!event.target.isContentEditable&&!/input|textarea|select/i.test(event.target.tagName)){event.preventDefault();input.focus();input.scrollIntoView({block:'center'});}});
 }
 function renderBrowse(){
-  root.replaceChildren();
+  root.replaceChildren();pageKind('pro-browse');
   const collections=catalogueCollections(books),authors=catalogueAuthors(books);
-  const heading=node('div','library-heading'),intro=node('div');intro.append(node('p','quiet-label','Authors & collections'),node('h1','','Browse the library'),node('p','lede','Choose an author or collection.'));
-  const aside=node('div','library-heading-aside');aside.append(node('p','library-tally',`${books.length} editions\n${collections.length} collections`));const search=button('Search inside books',()=>{},'fulltext-search-trigger text-button');search.setAttribute('aria-haspopup','dialog');aside.append(search);heading.append(intro,aside);root.append(heading);
-  const tabs=node('div','browse-tabs');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Browse the library');
+  const opening=openingBand('Authors and collections');
+  const tabs=node('div','browse-tabs catalog-filters');tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Browse the library');opening.tools().append(tabs);
   const panels=new Map(),buttons=[];
   for(const [id,text]of [['collections','Collections'],['authors','Authors']]){
-    const tab=button(text,()=>draw(id));tab.id=`browse-tab-${id}`;tab.dataset.browseTab=id;tab.setAttribute('role','tab');tab.setAttribute('aria-controls',`browse-panel-${id}`);tabs.append(tab);buttons.push(tab);
+    const tab=button(text,()=>draw(id),'catalog-filter');tab.id=`browse-tab-${id}`;tab.dataset.browseTab=id;tab.setAttribute('role','tab');tab.setAttribute('aria-controls',`browse-panel-${id}`);tabs.append(tab);buttons.push(tab);
     const panel=node('section','browse-panel');panel.id=`browse-panel-${id}`;panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby',tab.id);panel.tabIndex=0;panels.set(id,panel);
   }
-  root.append(tabs,...panels.values());
-  const collectionPanel=panels.get('collections');collectionPanel.append(node('p','browse-introduction','A book may appear in more than one collection.'));
-  const collectionList=node('ul','collection-directory');
-  for(const entry of collections){const item=node('li'),target=link('',catalogueHref({collection:entry.name}),'collection-directory-link');target.append(node('h2','',entry.name),node('span','',`${entry.count} ${entry.count===1?'edition':'editions'}`),node('span','directory-arrow','→'));target.lastElementChild.setAttribute('aria-hidden','true');item.append(target);collectionList.append(item);}collectionPanel.append(collectionList);
-  const authorPanel=panels.get('authors'),authorControl=node('label','author-directory-search','Find an author');const input=node('input');input.type='search';input.placeholder='Author name';input.maxLength=200;input.autocomplete='off';input.value=params.get('tab')==='authors'?query:'';authorControl.append(input);
+  root.append(...panels.values());
+  const collectionList=node('ul','collection-directory al-browse-index');
+  // The website's own order of collections, each in its colour; the kinds of book after them.
+  const placed=collections.map(entry=>({...entry,plate:collectionPlate(entry.name)}));
+  for(const entry of [...placed.filter(entry=>entry.plate),...placed.filter(entry=>!entry.plate)]){const item=node('li',entry.plate?(entry.plate.light?'is-light':''):'is-plain'),target=link('',catalogueHref({collection:entry.name}),'collection-directory-link');if(entry.plate)target.style.setProperty('--swatch',entry.plate.colour);target.append(node('strong','',entry.name),node('span','',`${entry.count} ${entry.count===1?'book':'books'}`));item.append(target);collectionList.append(item);}panels.get('collections').append(collectionList);
+  const authorPanel=panels.get('authors'),authorControl=node('label','author-directory-search');authorControl.append(node('span','al-sr','Find an author'));const input=node('input');input.type='search';input.placeholder='Find an author';input.maxLength=200;input.autocomplete='off';input.value=params.get('tab')==='authors'?query:'';authorControl.append(input);
   const authorCount=node('p','result-count');authorCount.setAttribute('role','status');const authorList=node('ul','author-directory');authorPanel.append(authorControl,authorCount,authorList);
   let active=params.get('tab')==='authors'?'authors':'collections';
-  function drawAuthors(){const needle=normalise(input.value.trim()),entries=authors.filter(entry=>normalise(entry.name).includes(needle));authorCount.textContent=`${entries.length} ${entries.length===1?'author credit':'author credits'}`;authorList.replaceChildren();for(const entry of entries){const item=node('li'),target=link('',catalogueHref({author:entry.name}));target.append(node('span','author-directory-name',entry.name),node('small','',`${entry.count} ${entry.count===1?'edition':'editions'}`));item.append(target);authorList.append(item);}if(!entries.length){const empty=node('li','empty-state');empty.append(node('h2','','No authors found.'),node('p','','Try another name or part of the author credit.'));authorList.append(empty);}}
+  function drawAuthors(){const needle=normalise(input.value.trim()),entries=authors.filter(entry=>normalise(entry.name).includes(needle));authorCount.textContent=`${entries.length} ${entries.length===1?'author':'authors'}`;authorList.replaceChildren();for(const entry of entries){const item=node('li'),target=link('',catalogueHref({author:entry.name}));target.append(node('span','author-directory-name',entry.name),node('small','',`${entry.count} ${entry.count===1?'book':'books'}`));item.append(target);authorList.append(item);}if(!entries.length){const empty=node('li','empty-state');empty.append(node('h2','','No authors found.'),node('p','','Try another name, or part of one.'));authorList.append(empty);}}
   function address(){const url=new URL(location.href);active==='authors'?url.searchParams.set('tab','authors'):url.searchParams.delete('tab');active==='authors'&&input.value.trim()?url.searchParams.set('q',input.value):url.searchParams.delete('q');history.replaceState(history.state,'',url);}
   function draw(id,update=true){active=id;for(const tab of buttons){const selected=tab.dataset.browseTab===id;tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;panels.get(tab.dataset.browseTab).hidden=!selected;}if(update)address();}
   input.addEventListener('input',()=>{drawAuthors();address();});tabs.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();let index=buttons.indexOf(document.activeElement);index=event.key==='Home'?0:event.key==='End'?buttons.length-1:(index+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;buttons[index].focus();draw(buttons[index].dataset.browseTab);});drawAuthors();draw(active,false);
 }
 function updateURL(){const url=new URL(location.href);for(const [name,value]of [['q',query],['kind',filter==='all'?'':filter],['collection',collection],['author',author],['sort',sort===defaultSort?'':sort],['show',limit>24?String(limit):''],['layout',layout==='catalogue'?'catalogue':''],['activity',view==='shelf'&&activity!=='all'?activity:'']])value?url.searchParams.set(name,value):url.searchParams.delete(name);history.replaceState(history.state,'',url);}
-function updateCatalogueHeading(){if(!headingTitle)return;const selected=view==='library'?(author?(author.length<=65?author:'Selected editions'):collection):'';headingTitle.textContent=view==='shelf'?'My books':view==='reading'?'Reading history':selected||'Library';headingLede.replaceChildren();headingLede.hidden=isMember()||!['library','shelf'].includes(view)||Boolean(selected);if(!headingLede.hidden&&view==='library')headingLede.append('The opening of every book is free. ',link('Members',JOIN),' can read all of them, with every note.');if(view==='shelf')headingLede.hidden=true;if(view==='library')document.title=`${selected||'Library'} · Astor Pro`;}
+function updateCatalogueHeading(){if(!headingTitle)return;const selected=view==='library'?(author?(author.length<=65?author:'Selected editions'):collection):'';headingTitle.textContent=view==='shelf'?'My books':view==='reading'?'Reading history':selected||'Library';headingLede.replaceChildren();headingLede.hidden=isMember()||!['library','shelf'].includes(view)||Boolean(selected);if(!headingLede.hidden&&view==='library')headingLede.append('The opening of every book is free. ',link('Members',JOIN),' can read every one to the end, with all its notes.');if(view==='shelf')headingLede.hidden=true;if(view==='library')document.title=`${selected||'Library'} · Astor Pro`;}
 function shortAuthor(author){return author.length>65 ? 'Various authors' : author;}
 function renderContinue(snapshot = loadLibrary()){
   if(!continueArea)return;
@@ -149,9 +163,9 @@ function renderContinue(snapshot = loadLibrary()){
   if(continueScope!==scope){continueArea.replaceChildren();continueList=null;continueScope=scope;}
   const index=indexLibraryActivity(books,state);
   const recent=filterLibraryActivity(books,{index,activity:'with-place',sort:'recent'}).slice(0,3);
-  if(!continueList){const top=node('div','section-top');top.append(node('h2','','Continue reading'),link('Reading history →',`${LIBRARY}?view=reading`,'text-link reading-history-link'));continueList=node('div','continue-list');continueArea.append(top,continueList);}
+  if(!continueList){const inner=node('div','continue-inner'),top=node('div','al-section-head');top.append(node('h2','','Continue reading'),link('Reading history',`${LIBRARY}?view=reading`,'al-arrow reading-history-link'));continueList=node('div','continue-list');inner.append(top,continueList);continueArea.append(inner);}
   const focus=catalogueFocus(continueList,'.continue-book'),existing=new Map([...continueList.children].map(item=>[item.dataset.editionId,item]));
-  const children=recent.map(book=>{const entry=index.get(book.id),section=entry.section;let target=existing.get(book.id);if(!target){target=link('','','continue-book');target.dataset.editionId=book.id;const detail=node('div');detail.append(node('h3','',editionLabel(book)),node('p'),node('small'));target.append(cover(book),detail,node('span','continue-arrow','↗'));}target.href=readerHref(book,section?.id,section?entry.place.unitId:undefined);target.querySelector('p').textContent=section?sectionLabel(section):'Saved place unavailable';target.querySelector('small').textContent=section?`Section ${book.sections.indexOf(section)+1} of ${book.sectionCount}`:'Open the edition';return target;});
+  const children=recent.map(book=>{const entry=index.get(book.id),section=entry.section;let target=existing.get(book.id);if(!target){target=link('','','continue-book');target.dataset.editionId=book.id;const detail=node('div');detail.append(node('h3','',book.title),node('p'),node('small'));target.setAttribute('aria-label',`Continue reading ${editionLabel(book)}`);detail.append(node('span','continue-go','Continue'));target.append(cover(book),detail);}target.href=readerHref(book,section?.id,section?entry.place.unitId:undefined);target.querySelector('p').textContent=section?sectionLabel(section):'Saved place unavailable';target.querySelector('small').textContent=section?[`${book.sections.indexOf(section)+1} of ${book.sectionCount}`,books.some(other=>other.title===book.title&&other.id!==book.id)?book.edition:''].filter(Boolean).join(' · '):'Open the book';return target;});
   reconcileCatalogueChildren(continueList,children);continueArea.hidden=!recent.length;restoreCatalogueFocus(continueList,focus,()=>{if(headingTitle){headingTitle.tabIndex=-1;headingTitle.focus({preventScroll:true});}},'.continue-book');
 }
 function renderResults(snapshot = loadLibrary()){
@@ -160,17 +174,19 @@ function renderResults(snapshot = loadLibrary()){
   const index=indexLibraryActivity(books,state),base=filterCatalogue(books,{query,kind:filter,collection,author,sort,view,saved:state.saved,progress:state.progress});
   const matches=filterLibraryActivity(base,{index,activity:view==='shelf'?activity:'all',sort:['shelf','reading'].includes(view)?sort:'title'});
   if(activityField){activityField.disabled=!catalogueReady;const counts=libraryActivityCounts(base,index);for(const option of activityField.options){const label=activityLabels.find(([value])=>value===option.value)[1];option.textContent=`${label} (${counts[option.value]})`;}activityField.value=activity;}
-  updateCatalogueHeading();if(editorialShelf)editorialShelf.hidden=Boolean(query.trim()||filter!=='all'||collection||author);facetSummary.hidden=!collection&&!author;const facetCount=Number(Boolean(collection))+Number(Boolean(author))+Number(view==='shelf'&&activity!=='all');refinementSummary.textContent=`Filters${facetCount?` · ${facetCount} selected`:''}`;
+  // With nothing saved, or nothing read, there is nothing to look through.
+  if(catalogueTools)catalogueTools.hidden=['shelf','reading'].includes(view)&&catalogueReady&&!books.some(book=>view==='shelf'?state.saved?.includes?.(book.id):state.progress?.[book.id]);
+  updateCatalogueHeading();if(editorialShelf)editorialShelf.hidden=Boolean(query.trim()||filter!=='all'||collection||author);facetSummary.hidden=!collection&&!author;const facetCount=Number(Boolean(collection))+Number(Boolean(author))+Number(view==='shelf'&&activity!=='all');refinementSummary.textContent=`Filters${facetCount?` (${facetCount})`:''}`;
   const nextFacets=JSON.stringify([collection,author]);if(facetSignature!==nextFacets){facetSignature=nextFacets;facetSummary.replaceChildren();
   for(const [name,value]of [['collection',collection],['author',author]])if(value){const clear=button(value.length>70?value.slice(0,67)+'…':value,()=>{if(name==='collection')collection='';else author='';const field=root.querySelector(`[aria-label="${name==='collection'?'Collection':'Author'}"]`);if(field)field.value='';limit=24;renderResults();updateURL();if(field?.getClientRects().length)field.focus({preventScroll:true});else refinementSummary.focus({preventScroll:true});},'catalogue-filter-clear');clear.title=value;clear.setAttribute('aria-label',`Remove ${name} filter: ${value}`);clear.append(node('span','', ' ×'));facetSummary.append(clear);}}
-  const countText=loading?(view==='shelf'?'Loading your books…':'Loading your reading history…'):`${matches.length} ${matches.length===1?'edition':'editions'}${query?` matching “${query.trim()}”`:''}`;
+  const countText=loading?(view==='shelf'?'Loading your books…':'Loading your reading history…'):`${matches.length} ${matches.length===1?'book':'books'}${query?` matching “${query.trim()}”`:''}`;
   if(resultCount.textContent!==countText)resultCount.textContent=countText;
   let empty;
   if(!matches.length&&!loading){
     const narrowed=Boolean(query.trim()||filter!=='all'||collection||author||activity!=='all');
-    if(!emptyCatalogue){const item=node('li','empty-state'),title=node('h3'),message=node('p'),clear=button('Clear filters',clearCatalogueFilters,'text-button'),explore=link('Browse the library',`${LIBRARY}#catalogue`,'text-link');item.append(title,message,clear,explore);emptyCatalogue={item,title,message,clear,explore};}
+    if(!emptyCatalogue){const item=node('li','empty-state'),title=node('h2'),message=node('p'),clear=button('Clear filters',clearCatalogueFilters,'al-button is-quiet'),explore=link('Browse the library',`${LIBRARY}#catalogue`,'al-button');item.append(title,message,clear,explore);emptyCatalogue={item,title,message,clear,explore};}
     empty=emptyCatalogue.item;
-    emptyCatalogue.title.textContent=view==='shelf'&&!narrowed?'No saved books':view==='reading'&&!narrowed?'No reading history':'No editions found.';
+    emptyCatalogue.title.textContent=view==='shelf'&&!narrowed?'No saved books yet':view==='reading'&&!narrowed?'Nothing here yet':'No books found';
     emptyCatalogue.message.textContent=view==='shelf'&&!narrowed?'Save a book from the library to add it here.':view==='reading'&&!narrowed?'Start reading a book to save your place here.':'Try another title or author, or clear the filters.';
     emptyCatalogue.clear.hidden=!narrowed;emptyCatalogue.explore.hidden=!['shelf','reading'].includes(view);
   }
@@ -234,38 +250,37 @@ function notebookDialog(title, kind) {
 }
 function renderNotebook() {
   root.replaceChildren();
-  const heading = node('div', 'library-heading'), title = node('div');
-  title.append(node('h1', '', 'Notebook'), node('p', 'lede', 'Your saved passages, bookmarks and notes.'));
-  const exportButton = button('Export your notebook', openNotebookExport, 'outline-button');
+  pageKind('pro-notebook');
+  const opening=openingBand('Notebook');
+  const exportButton = button('Export', openNotebookExport, 'catalog-filter');
   const headingActions=node('div','notebook-heading-actions');
-  const removedButton=button('Recently removed',()=>{const focus=notebookFocus();const controller=openRemovedRecords({books,returnFocus:()=>restoreNotebookFocus(focus)});notebookDialogs.add(controller.dialog);controller.dialog.addEventListener('close',()=>notebookDialogs.delete(controller.dialog),{once:true});},'text-button');removedButton.setAttribute('aria-haspopup','dialog');
-  exportButton.setAttribute('aria-haspopup', 'dialog'); headingActions.append(exportButton,removedButton);heading.append(title,headingActions); root.append(heading);
+  const removedButton=button('Recently removed',()=>{const focus=notebookFocus();const controller=openRemovedRecords({books,returnFocus:()=>restoreNotebookFocus(focus)});notebookDialogs.add(controller.dialog);controller.dialog.addEventListener('close',()=>notebookDialogs.delete(controller.dialog),{once:true});},'catalog-filter');removedButton.setAttribute('aria-haspopup','dialog');
+  exportButton.setAttribute('aria-haspopup', 'dialog'); headingActions.append(exportButton,removedButton);opening.inner.append(headingActions);const tools=opening.tools();
   const empty = node('div', 'notebook-empty');
-  empty.append(node('h2', '', 'No saved passages'), node('p', '', 'Select text while reading to highlight it or add a note. Bookmarks also appear here.'), link('Browse the library', `${LIBRARY}#catalogue`, 'solid-button'));
+  empty.append(node('h2', '', 'Nothing saved yet'), node('p', '', 'Select any words while you are reading to highlight them or write a note. They are kept here, with your bookmarks.'), link('Browse the library', `${LIBRARY}#catalogue`, 'al-button'));
   const controls = node('div', 'notebook-controls');
-  const searchLabel = node('label', 'notebook-query', 'Find in your notebook'), search = node('input');
-  search.type = 'search'; search.value = notebookFilters.query; search.maxLength=200; search.autocomplete='off'; search.placeholder = 'Passage, note, title or author'; searchLabel.append(search); controls.append(searchLabel);
-  const bar = node('div', 'notebook-bar');
-  function select(label, accessibleName, values) {
-    const group = node('label', '', label), input = node('select'); input.setAttribute('aria-label', accessibleName);
-    for (const [value, text] of values) input.append(new Option(text, value));
-    group.append(input); bar.append(group); return input;
+  const searchLabel = node('label', 'notebook-query catalogue-search'), search = node('input');searchLabel.append(node('span','al-sr','Find in your notebook'));
+  search.type = 'search'; search.value = notebookFilters.query; search.maxLength=200; search.autocomplete='off'; search.placeholder = 'Passage, note, title or author'; searchLabel.append(search); const row=node('div','catalog-search-row');row.append(searchLabel);controls.append(row);
+  const bar = node('div', 'notebook-bar catalogue-refinement-fields');
+  function select(accessibleName, values) {
+    const input = node('select'); for (const [value, text] of values) input.append(new Option(text, value));
+    bar.append(bandChoice(input, accessibleName)); return input;
   }
-  const edition = select('Edition ', 'Filter notebook by edition', [['all', 'All editions']]);
-  const section = select('Section ', 'Filter notebook by section', [['all', 'All sections']]);
-  const kind = select('Show ', 'Type of saved entry', [['all', 'All entries'], ['highlight', 'Highlights'], ['bookmark', 'Bookmarks'], ['notes', 'With personal notes']]);
-  const color = select('Colour ', 'Filter notebook by colour', [['all', 'All colours'], ['gold', 'Gold highlights'], ['sage', 'Sage highlights'], ['rose', 'Rose highlights']]);
-  const sort = select('Arrange by ', 'Arrange notebook', [['recent', 'Most recent'], ['oldest', 'Oldest first'], ['updated', 'Recently edited'], ['source', 'Edition & section']]);
+  const edition = select('Filter notebook by edition', [['all', 'All books']]);
+  const section = select('Filter notebook by section', [['all', 'All sections']]);
+  const kind = select('Type of saved entry', [['all', 'All entries'], ['highlight', 'Highlights'], ['bookmark', 'Bookmarks'], ['notes', 'With personal notes']]);
+  const color = select('Filter notebook by colour', [['all', 'All colours'], ['gold', 'Gold highlights'], ['sage', 'Sage highlights'], ['rose', 'Rose highlights']]);
+  const sort = select('Arrange notebook', [['recent', 'Newest first'], ['oldest', 'Oldest first'], ['updated', 'Recently edited'], ['source', 'In order of book']]);
   kind.value = notebookFilters.kind; color.value=notebookFilters.color; sort.value = notebookFilters.sort;
-  const refinements=node('details','notebook-refinements'),refinementSummary=node('summary','','Refine notebook');refinements.append(refinementSummary,bar);controls.append(refinements);
-  const narrow=matchMedia('(max-width:720px)');refinements.open=false;
-  const count = node('p', 'result-count'); count.setAttribute('role', 'status');
+  const refinements=node('details','notebook-refinements catalogue-refinements'),refinementSummary=node('summary','catalog-filter','Filters');refinements.append(refinementSummary,bar);controls.append(refinements);
+  const narrow=matchMedia('(max-width: 720px)');refinements.open=!narrow.matches;narrow.addEventListener('change',()=>{refinements.open=!narrow.matches;});
+  const count = node('p', 'result-count'); count.setAttribute('role', 'status');row.append(count);
   const list = node('div', 'notebook-list');
   const more = button('More saved passages', () => {
     const firstNew = notebookFilters.limit; notebookFilters.limit += 40; refreshNotebook(true);updateNotebookURL();
     list.children[firstNew]?.querySelector('a,button')?.focus();
-  }, 'more-button');
-  root.append(empty, controls, count, list, more);
+  }, 'al-button is-quiet more-button');
+  tools.append(controls); root.append(empty, list, more);
   notebookUI = { search, edition, section, kind, color, sort, controls, count, list, more, empty, exportButton, refinementSummary, scope: getStorageStatus().scope, editions: '', sections: '', signature: '' };
   for (const [input, name] of [[search, 'query'], [edition, 'edition'], [section,'section'], [kind, 'kind'], [color,'color'], [sort, 'sort']]) input.addEventListener(input === search ? 'input' : 'change', () => { notebookFilters[name] = input.value; if(name==='edition')notebookFilters.section='all';notebookFilters.limit = 40; refreshNotebook(true);updateNotebookURL(); });
   refreshNotebook(true);
@@ -286,14 +301,14 @@ function refreshNotebook(force = false) {
   ui.signature = signature;
   const ids = [...new Set(all.map(mark => mark.editionId))].sort((a,b)=>{const first=books.find(book=>book.id===a),second=books.find(book=>book.id===b);return(first?.title||a).localeCompare(second?.title||b,'en')||a.localeCompare(b,'en');}), editions = JSON.stringify([ids,notebookFilters.edition]);
   if (editions !== ui.editions) {
-    ui.edition.replaceChildren(new Option('All editions', 'all'));
+    ui.edition.replaceChildren(new Option('All books', 'all'));
     for (const id of ids) { const book = books.find(book => book.id === id); ui.edition.append(new Option(book ? editionLabel(book) : `Edition outside this library · ${id}`, id)); }
     if(notebookFilters.edition!=='all'&&!ids.includes(notebookFilters.edition)){const book=books.find(book=>book.id===notebookFilters.edition);ui.edition.append(new Option(book?editionLabel(book):`Edition outside this library · ${notebookFilters.edition}`,notebookFilters.edition));}
     ui.edition.value = notebookFilters.edition; ui.editions = editions;
   }
   const selectedBook=books.find(book=>book.id===notebookFilters.edition),sectionIds=[...new Set(all.filter(mark=>mark.editionId===notebookFilters.edition).map(mark=>mark.sectionId))],sections=JSON.stringify([notebookFilters.edition,notebookFilters.section,sectionIds]);
   if(sections!==ui.sections){
-    ui.section.replaceChildren(new Option(notebookFilters.edition==='all'?'Choose an edition first':'All sections','all'));
+    ui.section.replaceChildren(new Option(notebookFilters.edition==='all'?'All sections':'All sections','all'));
     const known=selectedBook?.sections||[];
     for(const item of known)ui.section.append(new Option(sectionLabel(item),item.id));
     for(const id of sectionIds)if(!known.some(item=>item.id===id))ui.section.append(new Option(`Saved section · ${id}`,id));
@@ -303,20 +318,21 @@ function refreshNotebook(force = false) {
   const focus = ui.list.contains(document.activeElement) ? notebookFocus() : null;
   const entries = notebookEntries(all);
   const selectedFacets=['edition','section','kind','color'].filter(name=>notebookFilters[name]!=='all').length;
-  ui.refinementSummary.textContent=`Refine notebook${selectedFacets?` · ${selectedFacets} selected`:''}`;
+  ui.refinementSummary.textContent=`Filters${selectedFacets?` (${selectedFacets})`:''}`;
   ui.controls.hidden = !all.length; ui.empty.hidden = Boolean(all.length); ui.count.hidden = !all.length;
   ui.count.textContent = `${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}${notebookFilters.query.trim() ? ` matching “${notebookFilters.query.trim()}”` : ''}`;
   ui.list.replaceChildren(); ui.more.hidden = entries.length <= notebookFilters.limit;
   if (!entries.length && all.length) {
-    const empty = node('div', 'empty-state'); empty.append(node('h3', '', 'No matching entries'), node('p', '', 'Try another word or clear the filters.'),button('Clear notebook filters',clearNotebookFilters,'text-button')); ui.list.append(empty);
+    const empty = node('div', 'empty-state'); empty.append(node('h2', '', 'Nothing matches'), node('p', '', 'Try another word, or clear the filters.'),button('Clear filters',clearNotebookFilters,'al-button is-quiet')); ui.list.append(empty);
   }
   for (const mark of entries.slice(0, notebookFilters.limit)) {
     const book = books.find(book => book.id === mark.editionId), section = book?.sections.find(section => section.id === mark.sectionId);
     const article = node('article', 'notebook-entry'); article.dataset.markId = mark.id;article.dataset.markKind=mark.kind||'highlight';if(mark.kind!=='bookmark')article.dataset.markColor=mark.color||'gold';
-    article.append(node('p', 'quiet-label', `${book ? editionLabel(book) : 'Edition outside this library'} · ${section ? sectionLabel(section) : 'Saved passage'}`), node('blockquote', '', mark.quote || 'Bookmarked place'));
+    const source = node('p', 'notebook-source'); source.append(node('strong', '', book ? editionLabel(book) : 'Edition outside this library'), node('span', '', section ? sectionLabel(section) : 'Saved passage'));
+    article.append(node('blockquote', '', mark.quote || 'Bookmarked place'), source);
     if (mark.note) article.append(node('p', 'personal-thought', mark.note));
     const actions = node('div', 'notebook-actions');
-    if (book) { const back = link('Return to passage ↗', readerHref(book, mark.sectionId, mark.unitId), 'text-link'); back.dataset.notebookAction = 'return'; actions.append(back); }
+    if (book) { const back = link('Go to the passage', readerHref(book, mark.sectionId, mark.unitId), 'al-arrow'); back.dataset.notebookAction = 'return'; actions.append(back); }
     else actions.append(node('span', '', 'This edition is not currently in the library.'));
     const edit = button('Edit note', () => editNote(mark), 'text-button'); edit.dataset.notebookAction = 'edit'; edit.setAttribute('aria-haspopup', 'dialog');
     if (book) { const copy = button('Copy with reference', () => copyNotebookPassage(mark, copy), 'text-button'); copy.dataset.notebookAction = 'copy'; copy.setAttribute('aria-haspopup', 'dialog'); actions.append(copy); }
@@ -402,10 +418,10 @@ function openNotebookExport() {
   dialog.append(choices, actions, node('p', 'small-print', 'Markdown opens in text and writing apps. Open the printable HTML copy in your browser and choose Print to print or save as a PDF. Readable copies are separate from the JSON backup used to restore your records.'), backup); dialog.showModal(); selection.focus();
 }
 function renderPrivacy(){
-  root.replaceChildren(node('h1','','Reading records'),node('p','lede','Export or restore your reading records.'));
+  root.replaceChildren();pageKind('pro-records');openingBand('Reading records');
   const article=node('article','reading-privacy');article.append(node('h2','','On this device'),node('p','','Your saved books, reading places, bookmarks, highlights and notes are stored in this browser. Your browser can clear this storage.'),node('h2','','Your Astor account'),node('p','','When you are signed in and synchronisation is connected, changes are also saved to your Astor account. Open Account to check the current status.'),node('h2','','Keep a backup'),node('p','','A backup includes your saved books, reading places, bookmarks, highlights, notes and reading settings. Importing a backup replaces the current reader’s records in this browser.'));
   const actions=node('div','dialog-actions');actions.append(button('Export reading records',()=>downloadJSON(exportData(),'astor-pro-records.json'),'solid-button'));
   const label=node('label','outline-button file-label','Import records');const input=node('input');input.type='file';input.accept='application/json,.json';input.addEventListener('change',()=>{const file=input.files?.[0];if(!file)return;openRecordImport(file,{focusTarget:input,onImported:refreshRecovery});input.value='';});label.append(input);actions.append(label);
   recoveryButton=button('Recover the previous copy',()=>openReplacementRecovery({focusTarget:recoveryButton,onImported:refreshRecovery}),'text-button');recoveryButton.setAttribute('aria-haspopup','dialog');actions.append(recoveryButton);
-  article.append(actions,node('p','small-print','Before an import, Astor keeps one previous copy for the current reader in this browser. Replacing records is reflected in your account if synchronisation is connected. Keep a downloaded export for a lasting backup.'),link('Astor Library privacy notice ↗','https://astorlibrary.com/privacy/','text-link'));root.append(article);refreshRecovery();
+  article.append(actions,node('p','small-print','Before an import, Astor keeps one previous copy for the current reader in this browser. Replacing records is reflected in your account if synchronisation is connected. Keep a downloaded export for a lasting backup.'),link('Astor Library privacy notice','/privacy/','al-arrow'));root.append(article);refreshRecovery();
 }
