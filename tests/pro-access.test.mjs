@@ -49,6 +49,12 @@ test('a member gets the whole edition, compressed, and it is never stored by a s
   assert.equal(response.status, 200);
   assert.equal(gunzipSync(Buffer.from(await response.arrayBuffer())).toString(), BOOK);
   assert.match(response.headers.get('Cache-Control'), /^private/);
+  // The search index is compressed too, and reaches a member by two routes: with a reading pass and without one.
+  for (const withPass of [true, false]) {
+    if (!withPass) for (const name of [...w.reader.jar.keys()]) if (!name.startsWith('sb-')) w.reader.jar.delete(name);
+    const index = await w.reader.request('/api/pro/search/manifest.json');
+    assert.equal(gunzipSync(Buffer.from(await index.arrayBuffer())).toString(), '{"files":[]}');
+  }
   assert.equal((await w.reader.call('/api/pro/editions/macbeth', { headers: { 'If-None-Match': 'W/"abc123"' } })).status, 304);
   for (const path of PRIVATE) assert.equal((await w.reader.call(path)).status, 200, path);
   assert.equal((await w.reader.call('/api/pro/editions/no-such-book')).status, 404);
