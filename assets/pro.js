@@ -37,8 +37,9 @@
       status.append(signIn);
     };
     let session;
-    const known = call('session').then(value => {
+    const check = () => call('session').then(value => {
       session = value;
+      say(status, '');
       for (const price of section.querySelectorAll('[data-pro-price]')) price.textContent = value.sales.prices[price.dataset.proPrice];
       const { note } = value.sales.prices;
       for (const line of section.querySelectorAll('[data-pro-price-note]')) {
@@ -50,29 +51,33 @@
         say(status, `You are a member${renews ? '.' : ` until ${day(value.entitlement.membership.accessUntil)}.`}`);
       } else if (!value.sales.open) closed(value.user);
       else if (!value.sales.here) stop('Stripe cannot take payments from the country you are in.');
-    }).catch(error => say(status, error.message, 'error'));
+    });
+    const known = check().catch(error => say(status, error.message, 'error'));
+    const ready = [];
     for (const form of forms) {
+      // The button itself answers, and any problem is explained beneath it: the
+      // line above the prices is off the screen on a phone.
+      const button = form.querySelector('button'), label = button.textContent, note = form.querySelector('[data-pro-note]');
+      const reset = () => { button.disabled = false; button.textContent = label; say(note, ''); };
+      ready.push(reset);
       form.addEventListener('submit', async event => {
         event.preventDefault();
-        await known;
-        if (!session) return;
-        if (!session.user) {
-          window.location.assign(`/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
-          return;
-        }
-        const button = form.querySelector('button');
         button.disabled = true;
-        say(status, 'Opening the payment page…');
+        button.textContent = 'One moment…';
+        say(note, '');
         try {
-          window.location.assign((await call('checkout', { plan: form.dataset.proPlan })).url);
+          await known;
+          if (!session) await check();
+          window.location.assign(session.user ? (await call('checkout', { plan: form.dataset.proPlan })).url
+            : `/account/?mode=register&next=${encodeURIComponent('/pro/#join')}`);
         } catch (error) {
-          say(status, error.message, 'error');
-          button.disabled = false;
+          reset();
+          say(note, error.message, 'error');
         }
       });
     }
     // Coming back from the payment page with the browser's Back button.
-    window.addEventListener('pageshow', event => { if (event.persisted) { for (const form of forms) form.querySelector('button').disabled = false; say(status, ''); } });
+    window.addEventListener('pageshow', event => { if (event.persisted) for (const reset of ready) reset(); });
   }
 
   // ---- The account page --------------------------------------------------------
