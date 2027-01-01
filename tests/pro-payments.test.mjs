@@ -148,7 +148,8 @@ test('the order states the price, the renewal and the refund before the reader p
   const [month, year] = [...w.stripe.sessions.values()].map(session => session.params);
   assert.equal(month.line_items[0].price_data.unit_amount, '299');
   assert.equal(month.line_items[0].price_data.recurring.interval, 'month');
-  assert.equal(month.submit_type, 'pay');
+  // Left to Stripe: the button says Pay for a year and Subscribe for a month.
+  assert.equal(month.submit_type, undefined);
   assert.equal(year.line_items[0].price_data.unit_amount, '2400');
   assert.equal(year.mode, 'payment');
   // The payment page is Stripe's own, so the promise is made beside the button.

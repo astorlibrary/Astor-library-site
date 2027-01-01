@@ -129,6 +129,7 @@ export async function createProWorld(overrides = {}) {
       const barred = ['adaptive_pricing', 'automatic_tax', 'tax_id_collection', 'payment_method_configuration', 'payment_method_types', 'excluded_payment_method_types', 'customer_update', 'shipping_address_collection', 'shipping_options', 'custom_text', 'invoice_creation'].filter(name => params[name]);
       if (barred.length || params.payment_intent_data?.statement_descriptor || params.payment_intent_data?.receipt_email || params.subscription_data?.invoice_settings) return refuse(400, 'parameter_unknown', `not with Managed Payments: ${barred}`);
       if ((params.mode === 'subscription') !== Boolean(line.price_data.recurring)) return refuse(400, 'bad', 'mode');
+      if (params.mode === 'subscription' && !['subscribe', 'auto', undefined].includes(params.submit_type)) return refuse(400, 'bad', `You can not pass \`submit_type: '${params.submit_type}'\` in \`subscription\` mode.`);
       const session = { id: make('cs_test'), object: 'checkout.session', mode: params.mode, status: 'open', payment_status: 'unpaid', customer: params.customer, metadata: params.metadata, amount_total: Number(line.price_data.unit_amount), params, url: 'https://checkout.stripe.test/pay' };
       stripe.sessions.set(session.id, session); return done(session);
     }

@@ -304,7 +304,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const session = await stripe.post('checkout/sessions', {
       managed_payments: { enabled: true },
       mode: plan.renews ? 'subscription' : 'payment',
-      customer, client_reference_id: user.id, metadata, locale: 'auto', submit_type: 'pay',
+      customer, client_reference_id: user.id, metadata, locale: 'auto',
       billing_address_collection: 'required',
       line_items: { 0: { quantity: 1, price_data: {
         currency: list.currency, unit_amount: list[plan.id].amount, tax_behavior: list.tax, product: env.STRIPE_PRODUCT,
