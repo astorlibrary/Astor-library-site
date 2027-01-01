@@ -174,3 +174,13 @@ test('a join that fails is explained by its button, which can be pressed again',
   assert.deepEqual([refused.button.textContent, refused.button.disabled], ['Join monthly', false]);
   assert.equal(read('pro/index.html').match(/<button class="al-button" type="submit">[^<]+<\/button>\s*<p class="pro-status" data-pro-note role="status" hidden>/g).length, 2);
 });
+
+test('the covers shown at the top of the Pro page on phones are books in the library', () => {
+  const list = /<ul class="pro-opening-books"[\s\S]*?<\/ul>/.exec(read('pro/index.html'))[0];
+  const books = [...list.matchAll(/edition=([a-z0-9-]+)"><img src="\/([^"]+)" alt="([^"]+)"/g)];
+  assert.equal(books.length, 6);
+  for (const [, key, cover, title] of books) {
+    assert.equal(catalogue.find(edition => edition.key === key)?.title, title);
+    assert.ok(fs.existsSync(path.join(root, cover)), cover);
+  }
+});

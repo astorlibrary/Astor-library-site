@@ -207,7 +207,10 @@ function createRequestClient(request, env) {
       }));
     }
     if (pendingCookies.length) headers.set('Cache-Control', 'private, no-store');
-    return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+    // A book is kept compressed. Made again without this, its answer would be
+    // compressed a second time by Cloudflare and no browser could read it.
+    const encodeBody = headers.has('Content-Encoding') ? 'manual' : 'automatic';
+    return new Response(response.body, { status: response.status, statusText: response.statusText, headers, encodeBody });
   }
 
   function setRecoveryCapability(value) {

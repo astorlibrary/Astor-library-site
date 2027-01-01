@@ -16,7 +16,19 @@ const SUPABASE = 'https://project.supabase.test';
 const DAY = 86_400;
 const b64 = value => Buffer.from(typeof value === 'string' ? value : JSON.stringify(value)).toString('base64url');
 
+// Cloudflare compresses an answer marked as gzip unless it is told, each time
+// the answer is made, that the body is compressed already. Node never does, so
+// a book compressed twice, which no browser can read, would pass unnoticed.
+const NodeResponse = globalThis.Response;
+class WorkersResponse extends NodeResponse {
+  constructor(body, init) {
+    const again = body && init?.encodeBody !== 'manual' && new Headers(init?.headers).get('Content-Encoding') === 'gzip';
+    super(again ? new NodeResponse(body).body.pipeThrough(new CompressionStream('gzip')) : body, init);
+  }
+}
+
 export async function createProWorld(overrides = {}) {
+  globalThis.Response = WorkersResponse;
   const database = await createProDatabase();
   const users = new Map();
   const mail = [];
@@ -297,6 +309,6 @@ export async function createProWorld(overrides = {}) {
     env, database, mail, calls, down, files, putFile, stripe, users, sign, deliver, deliverAll, pay, rollPeriod, passDays, browser, addReader,
     accessToken: email => token(users.get(email)),
     nightly: async () => { let work; await worker.scheduled({ scheduledTime: Date.now() }, env, { waitUntil: promise => { work = promise; } }); return work; },
-    close() { if (database.db.closed) return undefined; globalThis.fetch = realFetch; return database.db.close(); }
+    close() { if (database.db.closed) return undefined; globalThis.fetch = realFetch; globalThis.Response = NodeResponse; return database.db.close(); }
   };
 }

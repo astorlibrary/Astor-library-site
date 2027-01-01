@@ -13,6 +13,7 @@ main[data-design] .pro-opening .al-arrow { color: var(--al-on-dark); }
 /* The page runs off the foot of the band, as an open book runs off a table. */
 main[data-design] .pro-opening-picture { position: relative; min-height: min(600px, 74vh); }
 main[data-design] .pro-opening-picture img { position: absolute; top: 72px; left: 0; width: max(100%, 780px); height: auto; border-radius: 2px 2px 0 0; box-shadow: 0 24px 70px rgba(0, 0, 0, .5); }
+main[data-design] .pro-opening-books { display: none; }
 
 main[data-design] .al-reading-text p + p { margin-top: .7em; }
 
@@ -62,9 +63,12 @@ main.pro-terms[data-design] section p + p { margin-top: 14px; }
   main[data-design] .pro-opening .al-wrap { grid-template-columns: minmax(0, 1fr); }
   main[data-design] .pro-opening .al-wrap { gap: 36px; }
   main[data-design] .pro-opening-copy { padding: 44px 0 0; }
-  main[data-design] .pro-opening .al-button { width: 100%; }
-  main[data-design] .pro-opening-picture { min-height: 0; height: 400px; }
-  main[data-design] .pro-opening-picture img { top: 0; left: 50%; width: min(300px, 82%); transform: translateX(-50%); }
+  /* A page of the reader is too small to read here, so a phone has a row of covers. */
+  main[data-design] .pro-opening-picture { display: none; }
+  main[data-design] .pro-opening-books { display: flex; gap: 14px; margin: 0 -20px; padding: 0 20px 40px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding: 0 20px; list-style: none; }
+  main[data-design] .pro-opening-books::-webkit-scrollbar { display: none; }
+  main[data-design] .pro-opening-books li { flex: 0 0 38%; max-width: 190px; scroll-snap-align: start; }
+  main[data-design] .pro-opening-books img { display: block; width: 100%; height: auto; box-shadow: 0 6px 18px rgba(0, 0, 0, .35); }
   main[data-design] .pro-pitch, main[data-design] .pro-before p:not(.pro-more) { font-size: 1.125rem; }
   main[data-design] .pro-plans { margin-top: 32px; }
   main[data-design] .pro-plan { display: block; }
@@ -73,4 +77,10 @@ main.pro-terms[data-design] section p + p { margin-top: 14px; }
   main.pro-terms[data-design] section { grid-template-columns: minmax(0, 1fr); margin-top: 28px; padding-top: 26px; }
   main.pro-terms[data-design] section > :not(h2) { grid-column: 1; }
   main.pro-terms[data-design] h2 { grid-row: auto; margin-bottom: 10px; }
+}
+@media (max-width: 560px) {
+  main.pro-home .al-library-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 14px; }
+  main.pro-home .al-library-cover { margin-bottom: 10px; }
+  main.pro-home .al-library-list strong { font-size: 17px; }
+  main.pro-home .al-library-list .al-library-author { font-size: 14px; }
 }
