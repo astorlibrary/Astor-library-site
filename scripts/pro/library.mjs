@@ -137,9 +137,10 @@ export const hasSample = key => !NOT_AVAILABLE_IN[key];
 const blockWords = block => textUnits({ blocks: [block] }).reduce((sum, unit) => sum + countWords(unit.text), 0);
 
 // The start of a block that is too long to give whole: a poem or a speech ends
-// at a line that ends a sentence.
+// at a line that ends a sentence. A short stanza or speech is never cut in two.
+const SHORT_BLOCK_LINES = 20;
 function openingOf(block, limit) {
-  if (!block.lines || block.lines.length < 2) return null;
+  if (!block.lines || block.lines.length <= SHORT_BLOCK_LINES) return null;
   let taken = 0, end = 0;
   for (const [index, line] of block.lines.entries()) {
     taken += countWords(line.text);
