@@ -23,7 +23,7 @@ export function openReadingPlaceRemoval({ book, place, returnFocus, onRemoved } 
   header.append(title, dismiss);
   const edition = node('p', 'record-removal-note', metadata.title || 'This edition');
   const position = node('p', 'record-removal-meta');
-  const description = node('p', 'small-print', 'This removes its place from Continue reading. Your saved edition, bookmarks, highlights and notes will be kept. Reading this edition again will keep a new place.');
+  const description = node('p', 'small-print', 'Your bookmarks, highlights and notes will be kept.');
   const status = node('p', 'record-recovery-status'); status.setAttribute('role', 'status'); status.setAttribute('aria-live', 'polite');
   const changed = node('section', 'record-removal-changed'); changed.hidden = true; changed.setAttribute('aria-labelledby', `${id}-changed-title`);
   const latestTitle = node('h3', '', 'The place saved elsewhere'); latestTitle.id = `${id}-changed-title`;

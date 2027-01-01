@@ -27,7 +27,15 @@
   async function setupJoin(section) {
     const status = section.querySelector('[data-pro-status]');
     const forms = [...section.querySelectorAll('[data-pro-plan]')];
-    const stop = message => { for (const form of forms) form.querySelector('button').disabled = true; say(status, message); };
+    const stop = message => { for (const part of section.querySelectorAll('.pro-plan button, .pro-consent')) part.hidden = true; say(status, message); };
+    // Before Pro is on sale: says so, and which account is signed in.
+    const closed = user => {
+      stop(user ? `Membership is not open yet. You are signed in as ${user.email}.` : 'Membership is not open yet. ');
+      if (user) return;
+      const signIn = document.createElement('a');
+      signIn.href = `/account/?next=${encodeURIComponent('/pro/#join')}`; signIn.textContent = 'Sign in';
+      status.append(signIn);
+    };
     let session;
     const known = call('session').then(value => {
       session = value;
@@ -39,9 +47,9 @@
       }
       if (value.entitlement?.active) {
         const renews = value.entitlement.membership.renews;
-        say(status, `You are a member. ${renews ? 'You can look after your membership on your account page.' : `Your membership runs until ${day(value.entitlement.membership.accessUntil)}.`}`);
-      } else if (!value.sales.open) stop('Membership is not open yet. The opening of every book is free to read now.');
-      else if (!value.sales.here) stop('Stripe, which takes our payments, cannot take one from the country you are in. The opening of every book is free to read wherever you are.');
+        say(status, `You are a member${renews ? '.' : ` until ${day(value.entitlement.membership.accessUntil)}.`}`);
+      } else if (!value.sales.open) closed(value.user);
+      else if (!value.sales.here) stop('Stripe cannot take payments from the country you are in.');
     }).catch(error => say(status, error.message, 'error'));
     for (const form of forms) {
       form.addEventListener('submit', async event => {
@@ -89,24 +97,24 @@
       body.replaceChildren();
       const actions = make('div', '', 'account-actions'), lines = [];
       if (!membership) {
-        lines.push('You do not have a membership. The opening of every book is free to read.');
-        actions.append(link('See membership', '/pro/#join', 'account-secondary'));
+        lines.push('You do not have a membership.');
+        actions.append(link('Join', '/pro/#join', 'account-secondary'));
       } else if (!active) {
         lines.push(`Your membership ended on ${day(membership.accessUntil)}. Your notes are still in your account.`);
         actions.append(link('Join again', '/pro/#join', 'account-secondary'));
       } else {
         const paid = membership.source === 'stripe';
         if (membership.status === 'past_due') {
-          lines.push(`Your last payment did not go through. You can go on reading until ${day(membership.accessUntil)}. We will try the card again before then; if it has changed, tell us the new one.`);
+          lines.push(`Your last payment did not go through. We will try the card again. If that fails, your membership ends on ${day(membership.accessUntil)}.`);
         } else if (membership.renews) {
           lines.push(`Monthly membership at ${session.price}. The next payment is on ${day(membership.periodEnd)}.`);
         } else {
-          lines.push(`Your membership runs until ${day(membership.accessUntil)}. It will not renew and no more money will be taken.`);
+          lines.push(`Your membership runs until ${day(membership.accessUntil)}. It will not renew.`);
         }
         actions.append(link('Go to the library', '/pro/library/', 'account-secondary'));
         if (paid && (membership.renews || membership.status === 'past_due')) actions.append(act('Change card', 'account-secondary', async () => { window.location.assign((await call('card', {})).url); }));
         if (paid && membership.renews) actions.append(act('Cancel membership', 'account-secondary', () => ask(
-          `Your membership will stop on ${day(membership.periodEnd)}. You can read until then, and nothing more will be taken.`,
+          `Your membership will stop on ${day(membership.periodEnd)}. You will not be charged again.`,
           'Yes, cancel it', async () => {
             const result = await call('cancel', {}); Object.assign(session.entitlement, result);
             draw(`Cancelled. You can read until ${day(result.membership.accessUntil)}. We have sent you an email to confirm it.`);
@@ -116,10 +124,10 @@
           draw('Your membership will renew as before.');
         }));
         if (entitlement.refundable) actions.append(act('Get a full refund', 'account-secondary', () => ask(
-          'Your membership will end now and the whole payment will go back to your card, usually within five to ten days.',
+          'Your membership will end now. The refund usually takes five to ten days.',
           'Yes, refund me', async () => {
             Object.assign(session.entitlement, { refundable: false }, await call('refund', {}));
-            draw('Your membership has ended and your money is on its way back to your card.');
+            draw('Refunded. Your membership has ended.');
           })));
       }
       for (const line of lines) body.append(make('p', line));
@@ -154,7 +162,7 @@
         const result = await call('confirm', { session: joined });
         if (result.outcome === 'joined') {
           session = await call('session');
-          draw('Thank you. Your membership has begun, and a confirmation is on its way to your email address.');
+          draw('Thank you. You are now a member. We have emailed you a confirmation.');
           return;
         }
         await new Promise(resolve => { setTimeout(resolve, 2500); });

@@ -155,8 +155,8 @@ test('the order states the price, the renewal and the refund before the reader p
   // The payment page is Stripe's own, so the promise is made beside the button.
   const page = fs.readFileSync(new URL('../pro/index.html', import.meta.url), 'utf8');
   assert.match(page, /<input type="checkbox" name="renews" required> <span>I agree to pay <span data-pro-price="month">£2\.99<\/span> every month until I cancel/);
-  assert.match(page, /It does not renew, so there is nothing to cancel/);
-  assert.match(page, /within 14 days and you can have all your money back/);
+  assert.match(page, /One payment\. Does not renew/);
+  assert.match(page, /Full refund within 14 days, for any reason/);
 });
 
 test('membership is sold across the world, in dollars with tax added in America and in sterling with tax included elsewhere', async t => {

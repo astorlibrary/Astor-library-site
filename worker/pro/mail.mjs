@@ -23,16 +23,15 @@ export function welcomeLetter({ plan: planId, prices, periodEnd, origin, seller 
   return {
     subject: plan.renews ? 'Your Astor Pro membership' : 'Your year of Astor Pro',
     text: paragraphs([
-      'Thank you for joining Astor Pro. Every book in the library is now open on your account:',
+      'Thank you for joining Astor Pro. The library is here:',
       `${origin}/pro/library/`,
       plan.renews
-        ? `You have a monthly membership at ${statedPrice(planId, prices)}. The first payment has been taken. The next will be taken on ${day(periodEnd)}, and one each month after that until you cancel.`
-        : `You have paid for a year’s membership at ${statedPrice(planId, prices)}. It runs until ${day(periodEnd)}. It does not renew, and no other payment will be taken.`,
-      'Your receipt comes separately, from Link. Link is part of Stripe and sells memberships for us, so your card statement will show LINK.COM* followed by our name.',
-      plan.renews ? `You can cancel at any time on your account page. You keep your access to the end of the month you have paid for: ${origin}/account/#membership` : '',
-      `If you change your mind within ${REFUND_DAYS} days of joining, for any reason, you can end the membership on your account page and have all your money back. You can also write to support@astorlibrary.com.`,
-      'Your notes and bookmarks belong to you. They stay on your account if your membership ends, and you can download them whenever you like.',
-      `The full terms are at ${origin}/pro/terms/. Please keep this email: it is your record of the agreement.`,
+        ? `You have a monthly membership at ${statedPrice(planId, prices)}. The next payment is on ${day(periodEnd)}, and it renews every month until you cancel.`
+        : `You have paid for a year’s membership at ${statedPrice(planId, prices)}. It runs until ${day(periodEnd)} and does not renew.`,
+      'Your receipt comes separately from Link, part of Stripe, which sells memberships for us. Your card statement will show LINK.COM* and our name.',
+      plan.renews ? `You can cancel at any time on your account page, and read to the end of the month you have paid for: ${origin}/account/#membership` : '',
+      `You can have a full refund within ${REFUND_DAYS} days of joining, for any reason, from your account page or by writing to support@astorlibrary.com.`,
+      `Please keep this email as your record of the agreement. Membership terms: ${origin}/pro/terms/`,
       `Astor Pro is published by ${seller}. Questions: support@astorlibrary.com`
     ])
   };
@@ -44,13 +43,12 @@ export function endingLetter({ accessUntil, refunded, unpaid, origin, seller }) 
     subject: refunded ? 'Your Astor Pro refund' : unpaid ? 'Your Astor Pro membership has ended' : 'Your Astor Pro membership has been cancelled',
     text: paragraphs([
       refunded
-        ? `Your Astor Pro membership has ended and we have refunded the whole payment to the card you paid with. Banks usually take five to ten days to show it.`
+        ? `Your Astor Pro membership has ended and we have refunded the whole payment to your card. Banks usually take five to ten days to show it.`
         : unpaid
-          ? 'We could not take the last payment for your monthly Astor Pro membership, so it has ended. You do not owe anything, and we will not try the card again. You can join again whenever you like.'
+          ? 'We could not take the last payment for your monthly Astor Pro membership, so it has ended. You do not owe anything, and we will not try the card again.'
           : 'Your monthly Astor Pro membership has been cancelled. We will not take any more payments.',
       later ? `You can go on reading until ${day(accessUntil)}, the end of the month you have paid for.` : '',
       `Your notes and bookmarks are still on your account, and you can download them: ${origin}/pro/library/?view=account`,
-      'The study guides, close readings, quizzes and the opening of every book remain free.',
       `If this is not what you expected, write to support@astorlibrary.com. Astor Pro is published by ${seller}.`
     ])
   };
@@ -60,9 +58,9 @@ export function reminderLetter({ plan: planId, prices, periodEnd, origin, seller
   return {
     subject: `Astor Pro: your next payment is on ${day(periodEnd)}`,
     text: paragraphs([
-      `You have a monthly Astor Pro membership at ${statedPrice(planId, prices)}. The next payment will be taken on ${day(periodEnd)}, and one each month after that until you cancel.`,
-      `If you want to carry on, you need do nothing. If you don’t, cancel on your account page before ${day(periodEnd)} and that payment will not be taken: ${origin}/account/#membership`,
-      `We send this reminder about every six months to everyone whose membership renews. The terms are at ${origin}/pro/terms/.`,
+      `You have a monthly Astor Pro membership at ${statedPrice(planId, prices)}. The next payment is on ${day(periodEnd)}, and it renews every month until you cancel.`,
+      `To stop it, cancel on your account page before then: ${origin}/account/#membership`,
+      `We send this reminder about every six months. Membership terms: ${origin}/pro/terms/`,
       `Astor Pro is published by ${seller}. Questions: support@astorlibrary.com`
     ])
   };
