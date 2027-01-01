@@ -5,7 +5,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
-import { curlQuotes, privateFiles, readLibrary, tidyReference } from '../scripts/pro/library.mjs';
+import { curlQuotes, privateFiles, readLibrary, sampleOf, tidyReference } from '../scripts/pro/library.mjs';
 import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, PRICES, REFUND_DAYS } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
@@ -44,6 +44,14 @@ test('the open part of the library is samples and a catalogue, and nothing more'
     const words = sample.sections.flatMap(section => section.blocks).reduce((sum, block) => sum + (JSON.stringify([block.text, block.lines?.map(line => line.text), block.parts?.map(part => part.text), block.paragraphs?.map(part => part.text)]).match(/[\p{L}\p{N}]+/gu) || []).length, 0);
     assert.ok(words < 3_200, `${key} gives away ${words} words`);
     assert.ok(sample.sample.of === book.sectionCount && sample.sections.reduce((sum, section) => sum + section.notes.length, 0) <= book.noteCount);
+  }
+});
+
+test('a free opening stops at the end of a short stanza or speech, never inside it', () => {
+  for (const key of samples) {
+    const whole = JSON.parse(read(`pro/samples/${key}.json`)), last = sampleOf(whole).sections.at(-1).blocks.at(-1);
+    const source = whole.sections.flatMap(section => section.blocks).find(block => block.id === last.id);
+    if (source?.lines?.length <= 20) assert.equal(last.lines.length, source.lines.length, `${key} stops inside ${last.id}`);
   }
 });
 
