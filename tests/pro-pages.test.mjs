@@ -19,8 +19,8 @@ test('the Pro page, the terms and the account page state what the checkout charg
   for (const plan of Object.values(PLANS)) {
     const form = page.match(new RegExp(`data-pro-plan="${plan.id}"[\\s\\S]*?</form>`))[0];
     assert.ok(form.includes(`<p class="pro-price"><span data-pro-price="${plan.id}">${PRICES.gb[plan.id].text}</span>`), plan.id);
-    assert.equal(/Does not renew/.test(form), !plan.renews);
-    assert.equal(/Renews monthly\. Cancel any time/.test(form), plan.renews);
+    assert.equal(/It will not renew/.test(form), !plan.renews);
+    assert.equal(/renews each month until you cancel/.test(form), plan.renews);
     for (const list of ['gb', 'us', 'world']) assert.ok(terms.includes(PRICES[list][plan.id].text), `${list} ${plan.id}`);
   }
   assert.ok(!/[£$]\d/.test(script), 'the script is told the price and does not state one of its own');
@@ -124,7 +124,9 @@ test('publishing holds a book back when told to, and tidies references without c
   } finally { fs.rmSync(folder, { recursive: true }); }
 });
 
-test('the Pro page does not promise more editions than are on offer', () => {
-  const promised = Number(read('pro/index.html').match(/More than (\d+) annotated books/)?.[1]);
+test('the Pro page does not promise more books or notes than are on offer', () => {
+  const promised = Number(read('pro/index.html').match(/more than (\d+) classic books/)?.[1]);
   assert.ok(promised < catalogue.length, `${promised} promised, ${catalogue.length} on offer`);
+  const notes = Number(read('pro/index.html').match(/more than ([\d,]+) notes/)?.[1].replace(/,/g, '')), held = catalogue.reduce((sum, book) => sum + book.noteCount, 0);
+  assert.ok(notes < held, `${notes} notes promised, ${held} in the library`);
 });
