@@ -44,6 +44,24 @@ export function annotatedText(unit, section, marks) {
   return fragment;
 }
 
+/**
+ * Prose printed and numbered line by line: for each line, whether it goes on from the one before.
+ * A line that opens with a small letter does. Among such lines, so does one that the line above
+ * had no room for, or that takes up a sentence the line above left without a stop. Verse keeps its lines.
+ */
+export function runningLines({ lines, speaker = '', continued = false }) {
+  const openings = lines.map(line => line.text.replace(/^[\s‘’“”(\[—–]+/, ''));
+  const small = openings.map((text, index) => index > 0 && /^\p{Ll}/u.test(text));
+  if (!small.includes(true)) return [];
+  const lengths = lines.map((line, index) => line.text.length + (index || continued ? 0 : speaker.length + 1));
+  const measure = Math.max(...lengths);
+  return openings.map((text, index) => {
+    if (index === 0 || small[index]) return small[index];
+    const near = [...small.slice(Math.max(1, index - 3), index), ...small.slice(index + 1, index + 4)], share = near.filter(Boolean).length / (near.length || 1);
+    return share >= .4 && lengths[index - 1] + 1 + text.split(' ')[0].length >= measure * .86 || share >= .6 && /[\p{L}\d]$/u.test(lines[index - 1].text);
+  });
+}
+
 /** Same renderer composes drama speeches, novel paragraphs and poetry stanzas. */
 export function renderBlocks(section, interval, marks) {
   const fragment = document.createDocumentFragment();
@@ -109,8 +127,11 @@ export function renderBlocks(section, interval, marks) {
         }
       }
     } else if ('lines' in block) {
+      const running = block.type === 'speech' || block.prose ? runningLines(block) : [];
+      container.classList.toggle('is-prose', running.length > 0);
       for (const [index, unit] of block.lines.entries()) {
-        const row = el('div', 'verse-line');
+        const row = el('div', running[index] ? 'verse-line runs-on' : 'verse-line');
+        if (running[index]) container.append(document.createTextNode(' '));
         row.id = unit.id;
         if (unit.number) row.dataset.line = unit.number;
         const text = el('span', 'line-text');

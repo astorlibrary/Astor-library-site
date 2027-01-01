@@ -62,7 +62,7 @@
 .location { margin-top: 14px; color: var(--on-green-2); font: 400 20px/1.45 var(--serif); }
 .reader-band-cover { flex: 0 0 132px; }
 .reader-band-cover img { width: 100%; height: auto; display: block; box-shadow: 1px 2px 3px #17131038, 3px 9px 12px -5px #17131042, 6px 22px 32px -12px #17131066; }
-.reader-band :is(a, h2):focus-visible { outline: 3px solid var(--foil); outline-offset: 4px; }
+.reader-band a:focus-visible { outline: 3px solid var(--foil); outline-offset: 4px; }
 
 /* ---- The page: contents, text, notes ------------------------------------------------------------- */
 
@@ -243,6 +243,12 @@ body[data-reading-focus="on"] .reading-page { width: 100%; max-width: 42rem; mar
   .has-line-numbers .words { grid-column: 1; }
   .has-line-numbers .speaker, .has-line-numbers > :not(.speech, .stanza, .sharedLine), .has-line-numbers .sharedLine > .stageDirection { margin-inline-start: 0; }
   .line-number { grid-column: 2; padding: 0; font-size: 13px; }
+  /* Prose that the edition numbers line by line reads on here as one paragraph. */
+  .is-prose { position: relative; }
+  .has-line-numbers .is-prose { padding-inline-end: var(--number); }
+  .reading-text .is-prose :is(.verse-line, .line-text, .words) { display: inline; margin: 0; padding: 0; text-indent: 0; }
+  .is-prose .verse-line:not(.runs-on, :first-child)::before { content: "\A"; white-space: pre; }
+  .is-prose .line-number { position: absolute; right: 0; line-height: 1lh; }
   .reading-footer { margin-top: 44px; }
   .section-nav-button { flex: 1 1 100%; justify-content: center; text-align: center; }
   .section-nav-button.is-next { order: -1; }

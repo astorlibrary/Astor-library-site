@@ -5,6 +5,7 @@ import test from 'node:test';
 import { createRequire } from 'node:module';
 import { contentsLines, headingCase, sectionHeading } from '../pro/app/platform/section-label.js';
 import { noteNumbers, orderNotes } from '../pro/app/reader/notes.js';
+import { runningLines } from '../pro/app/reader/render.js';
 
 const require = createRequire(import.meta.url);
 const root = path.resolve(import.meta.dirname, '..');
@@ -37,6 +38,14 @@ test('in a line shared between speakers only the words are moved across, never a
   assert.deepEqual(rules.filter(rule => /\.shared-[\w-]+[^,]*\.speaker/.test(rule.selector)).map(rule => rule.selector), []);
   const layout = read('pro/app/reader/shared-lines.js');
   for (const [, target] of layout.matchAll(/([\w.()'\[\] ]+)\.style\.setProperty\('--shared-start'/g)) assert.equal(target.trim(), 'words');
+});
+
+test('prose printed line by line can be run together, and verse never is', () => {
+  const lines = (...texts) => texts.map(text => ({ text }));
+  assert.deepEqual(runningLines({ speaker: 'NORA.', lines: lines('Hide the Christmas Tree carefully, Helen. Be sure the', 'children do not see it until this evening, when it is dressed.') }), [false, true]);
+  assert.deepEqual(runningLines({ speaker: 'HAMLET.', lines: lines('I am but mad north-north-west; when the wind is southerly I know', 'a hawk from a handsaw, and every man that lives in the court of', 'Denmark knows as much.', 'To be, or not to be, that is the question:') }), [false, true, true, false]);
+  assert.deepEqual(runningLines({ speaker: 'DUKE ORSINO.', lines: lines('If music be the food of love, play on,', 'Give me excess of it; that, surfeiting,') }), []);
+  assert.match(read('pro/app/styles/reader.css'), /\.is-prose/);
 });
 
 test('stage directions stand where the edition sets them', () => {
