@@ -29,7 +29,7 @@ export async function createProWorld(overrides = {}) {
     TURNSTILE_SITE_KEY: 'site', TURNSTILE_SECRET_KEY: 'turnstile-secret', RECOVERY_COOKIE_SECRET: 'r'.repeat(48),
     PRO_SALES: 'test', PRO_TESTERS: 'reader@example.test, second@example.test', PRO_SELLER: 'Test Seller, 1 Test Street, London',
     PRO_PASS_SECRET: 'p'.repeat(48), PRO_BILLING_SECRET: BILLING_SECRET,
-    STRIPE_SECRET_KEY: 'sk_test_abc', STRIPE_WEBHOOK_SECRET: 'whsec_test', STRIPE_PRODUCT: 'prod_test',
+    STRIPE_SECRET_KEY: 'sk_test_abc', STRIPE_WEBHOOK_SECRET: 'whsec_test', STRIPE_PRODUCT: 'prod_test', STRIPE_PORTAL: 'bpc_test',
     RESEND_API_KEY: 're_test', MAIL_FROM: 'Astor Library <support@astorlibrary.com>',
     ASSETS: { fetch: async request => new Response(`asset ${new URL(request.url).pathname}`, { status: 200 }) },
     PRO_CONTENT: {

@@ -393,6 +393,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (!held.customer) throw new PublicError('You have not paid by card on this account.', 409);
     const session = await stripeClient(env).post('billing_portal/sessions', {
       customer: held.customer, return_url: `${publicOrigin(request, env)}/account/#membership`,
+      ...(env.STRIPE_PORTAL ? { configuration: env.STRIPE_PORTAL } : {}),
       flow_data: { type: 'payment_method_update' }
     });
     return json({ url: session.url });
