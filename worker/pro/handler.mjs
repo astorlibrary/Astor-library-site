@@ -6,7 +6,7 @@
 // serveContent() below, after the reader's membership has been checked.
 import { createClient } from '@supabase/supabase-js';
 import { parseCookie } from 'cookie';
-import { endingLetter, mailConfigured, reminderLetter, sendMail, termsAsText, welcomeLetter } from './mail.mjs';
+import { endingLetter, mailConfigured, reminderLetter, sendMail, welcomeLetter } from './mail.mjs';
 import { NOT_AVAILABLE_IN, NOT_SOLD_IN, PLANS, PRICES, pricesFor, statedPrice, TERMS_VERSION } from './plans.mjs';
 import { issuePass, isValidPassSecret, PASS_COOKIE, readPass } from './pass.mjs';
 import { membershipFromSubscription, passFromCheckout, stripeClient, StripeError, verifyWebhook } from './stripe.mjs';
@@ -342,13 +342,20 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     const bought = eventType.startsWith('checkout.');
     let failed = null;
     if (bought || Date.now() / 1000 - at < 23 * 3600) {
-      const terms = await env.ASSETS.fetch(new Request(new URL('/pro/terms/', env.SITE_URL || 'https://astorlibrary.com'))).then(page => page.text()).catch(() => '');
-      failed = await writeTo(env, customer, `welcome-${id}`, details => welcomeLetter({ plan, prices, periodEnd, terms: termsAsText(terms, details.origin), ...details })).then(() => null, error => error);
+      const terms = await termsToKeep(env);
+      failed = await writeTo(env, customer, `welcome-${id}`, details => welcomeLetter({ plan, prices, periodEnd, terms, ...details })).then(() => null, error => error);
     }
     const result = await open();
     if (failed && bought) throw failed;
     if (failed) console.error('A welcome letter could not be sent yet', failed.message);
     return result;
+  }
+
+  // The terms as a PDF (scripts/pro-terms-pdf.js), in base64 for the post.
+  async function termsToKeep(env) {
+    const page = await env.ASSETS.fetch(new Request(new URL('/pro/terms/terms.pdf', env.SITE_URL || 'https://astorlibrary.com'))).catch(() => null);
+    if (!page?.ok) return '';
+    return btoa(Array.from(new Uint8Array(await page.arrayBuffer()), byte => String.fromCharCode(byte)).join(''));
   }
 
   // Called when the reader comes back from the payment page, so that the

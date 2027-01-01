@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import test from 'node:test';
 import { createProWorld } from './helpers/pro-world.mjs';
+import { termsParts, termsPdf } from '../scripts/pro-terms-pdf.js';
+import { endingLetter, reminderLetter, welcomeLetter } from '../worker/pro/mail.mjs';
 import { GRACE_DAYS } from '../worker/pro/plans.mjs';
 
 const BOOK = '{"id":"macbeth","sections":[]}';
@@ -34,7 +37,7 @@ test('a monthly membership: bought, opened, renewed, cancelled and run out', asy
   assert.equal(await open(w.reader), 200);
   assert.equal(w.mail.length, 1);
   assert.match(w.mail[0].text, /£2\.99 a month/);
-  assert.match(w.mail[0].text, /cancel at any time on your account page/);
+  assert.match(w.mail[0].text, /until you cancel, which you can do at any time on your account page \(https:\/\/astorlibrary\.com\/account\/#membership\)/);
 
   await w.passDays(31);
   w.rollPeriod(onlySub(w).id); await w.deliverAll();
@@ -135,7 +138,7 @@ test('the library opens only when the reader gives up the 14 days, and after the
       if (messageFirst) await w.deliverAll();
       else assert.equal((await w.reader.post('/api/pro/confirm', { session: id })).body.outcome, 'joined');
       assert.equal(before.status, 402, `${plan}: still shut when the letter goes`);
-      assert.match(before.letter.text, /asked to start reading straight away and gave up your 14-day right to cancel for a refund\. This email confirms it\./);
+      assert.match(before.letter.text, /When you joined, you asked to start reading straight away and agreed that the 14-day right to cancel (?:for a refund )?no longer applies\. The membership terms are attached/);
       assert.equal(await open(w.reader), 200);
       await w.deliverAll(); await w.reader.post('/api/pro/confirm', { session: id });
       assert.equal(w.mail.length, 1, 'one letter');
@@ -144,14 +147,46 @@ test('the library opens only when the reader gives up the 14 days, and after the
   }
 });
 
-test('the letter keeps a copy of the terms, in plain words', async t => {
+test('the welcome says what a member can do, and brings the terms as a PDF', async t => {
   const w = await world(t);
   await join(w, 'year'); await w.deliverAll();
-  const { text } = w.mail[0];
-  assert.match(text, /These are the terms you agreed to:\n\nThese terms apply to memberships bought from/);
-  assert.match(text, /your account page \(https:\/\/astorlibrary\.com\/account\/#membership\)/);
-  for (const heading of ['Who you are buying from', 'What it costs', 'Cancelling', 'If something goes wrong', 'The law that applies']) assert.ok(text.includes(`\n\n${heading}\n\n`), heading);
-  assert.doesNotMatch(text, /<[a-z/!]|&[a-z]+;|undefined|\n{3}/);
+  const { subject, text, html, attachments } = w.mail[0];
+  assert.equal(subject, 'Welcome to Astor Pro');
+  assert.deepEqual(attachments.map(file => [file.filename, atob(file.content)]), [['Astor Pro membership terms.pdf', 'asset /pro/terms/terms.pdf']]);
+  for (const version of [text, html]) {
+    assert.equal(version.match(/14-day/g).length, 1, 'said once');
+    assert.ok(version.search(/14-day/) > version.search(/Your membership/), 'after what the reader has bought');
+    assert.doesNotMatch(version, /undefined|null|NaN|\]\(/);
+  }
+  assert.match(html, /<a href="https:\/\/astorlibrary\.com\/pro\/library\/"[^>]*>Start reading<\/a>/);
+});
+
+test('every letter has its pictures, whole links and the same words in both versions', () => {
+  const details = { origin: 'https://astorlibrary.com', seller: 'A <Publisher>' }, soon = new Date(Date.now() + 9e8).toISOString(), past = '2026-01-01T00:00:00Z';
+  const letters = [
+    ...['year', 'month'].flatMap(plan => ['gb', 'us', 'world'].map(prices => welcomeLetter({ plan, prices, periodEnd: soon, terms: 'eA==', ...details }))),
+    endingLetter({ accessUntil: soon, ...details }), endingLetter({ accessUntil: past, unpaid: true, ...details }), endingLetter({ accessUntil: past, refunded: true, ...details }),
+    reminderLetter({ plan: 'month', prices: 'gb', periodEnd: soon, ...details })
+  ];
+  const words = value => value.replace(/\s+/g, ' ').trim();
+  for (const { subject, text, html } of letters) {
+    const pictures = [...html.matchAll(/<img src="https:\/\/astorlibrary\.com(\/[^"]+)"[^>]*alt="[^"]+"/g)].map(match => match[1]);
+    assert.equal(pictures.length, html.match(/<img/g).length, subject);
+    for (const picture of pictures) assert.ok(fs.existsSync(new URL(`..${picture}`, import.meta.url)), picture);
+    for (const [, href] of html.matchAll(/href="([^"]*)"/g)) assert.match(href, /^(?:https:\/\/astorlibrary\.com\/|mailto:support@astorlibrary\.com$)/);
+    assert.ok(!html.includes('<Publisher>') && text.includes('A <Publisher>'), subject);
+    const page = words(html.replace(/<(?:title|style)[\s\S]*?<\/(?:title|style)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')).replace(/ ([.,])/g, '$1');
+    for (const line of text.split('\n\n')) assert.ok(page.includes(words(line.replace(/ \(https:[^)]+\)/g, '').replace(/: https:.*$/, ''))), `${subject}: ${line}`);
+  }
+});
+
+test('the terms can be made into a PDF, with nothing left out', async () => {
+  const html = fs.readFileSync(new URL('../pro/terms/index.html', import.meta.url), 'utf8');
+  const parts = termsParts(html), count = tag => html.match(new RegExp(`<${tag}[ >]`, 'g')).length;
+  assert.deepEqual(['h1', 'h2', 'p'].map(tag => parts.filter(part => part.tag === tag).length), ['h1', 'h2', 'p'].map(count));
+  for (const { text } of parts) assert.doesNotMatch(text, /[<>]|&[a-z]+;/);
+  const bytes = await termsPdf(html, fs.readFileSync(new URL('../assets/astor-device.png', import.meta.url)));
+  assert.equal(String.fromCharCode(...bytes.slice(0, 5)), '%PDF-');
 });
 
 test('a member cannot refund themselves', async t => {

@@ -195,7 +195,7 @@ test('an American member is told the dollar price, wherever they read', async t 
   await home.post('/api/pro/checkout', { plan: 'month', openNow: true });
   w.pay([...w.stripe.sessions.keys()].at(-1));
   await w.deliverAll();
-  assert.match(w.mail[0].text, /at \$3\.99 a month, plus any sales tax\./);
+  assert.match(w.mail[0].text, /Your membership is \$3\.99 a month, plus any sales tax\./);
   assert.match(w.mail[0].text, /LINK\.COM\*/);
   assert.equal((await home.call('/api/pro/session')).body.price, '$3.99 a month, plus any sales tax');
   assert.equal((await w.reader.call('/api/pro/session')).body.price, '$3.99 a month, plus any sales tax', 'the price does not change on a trip to Britain');
@@ -230,7 +230,7 @@ test('the nightly run reminds, tidies and keeps a copy', async t => {
   await w.nightly(); await w.nightly();
   const reminders = w.mail.filter(letter => /next payment/.test(letter.subject));
   assert.equal(reminders.length, 1, 'one reminder, sent once the mail service is back');
-  assert.match(reminders[0].text, /cancel on your account page before/);
+  assert.match(reminders[0].text, /cancel on your account page \(https:\/\/astorlibrary\.com\/account\/#membership\) before/);
   const copies = [...w.files.keys()].filter(name => name.startsWith('backups/'));
   assert.equal(copies.length, 1);
   assert.equal(JSON.parse(w.files.get(copies[0]).body).rows[0].memberships.length, 1);
@@ -251,6 +251,6 @@ test('a reminder comes before the sixth payment, the twelfth, and so on', async 
   }
   // The first payment is for joining; the last in six months is the sixth renewal.
   assert.deepEqual(before, [6, 12]);
-  assert.match(last, /renews on \d+ \w+ \d{4}, when we will take the next payment\. The price is £2\.99 a month, the same as last time\./);
+  assert.match(last, /We will take the next payment for Astor Pro on \d+ \w+ \d{4}\. The price is £2\.99 a month, the same as last time\./);
   assert.match(last, /The payment after this one is on \d+ \w+ \d{4}\./);
 });

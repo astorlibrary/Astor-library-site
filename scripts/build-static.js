@@ -79,6 +79,7 @@ const navigationVersion = require('crypto').createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'assets/astor/palette.mjs')))
   .digest('hex').slice(0, 10);
 const { copyProApp, useProApp, useProLaunch, hideProPage } = require('./build-pro');
+const { writeTermsPdf } = require('./pro-terms-pdf');
 const outDir = path.join(root, 'dist');
 const SITE_URL = 'https://astorlibrary.com';
 const discoveryFile = path.join(root, 'assets', 'content-index.json');
@@ -2337,3 +2338,5 @@ console.log('Static site copied to dist/ with ' + sitemapUrls.length + ' preferr
 if (prunedCount) {
   console.log('Left ' + prunedCount + ' unreferenced root images (' + (prunedBytes / 1024 / 1024).toFixed(0) + ' MB) out of dist/.');
 }
+
+writeTermsPdf(outDir).catch(error => { console.error(error); process.exitCode = 1; });
