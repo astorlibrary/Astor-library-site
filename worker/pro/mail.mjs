@@ -40,13 +40,13 @@ const LINK = /\[([^\]]+)\]\(([^)]+)\)/g;
  * A letter from its parts. A part is a sentence or two of text, or one of
  * { heading }, { button, href }, { picture, alt, height } and { small }.
  */
-function letter({ subject, preview, title, parts, origin, seller, covers = false }) {
+function letter({ subject, preview, title, parts, origin, covers = false }) {
   const url = href => href.startsWith('/') ? origin + href : href;
   // A date is kept on one line.
   const words = value => escape(value).replace(/\b(\d{1,2}) (?=(?:January|February|March|April|May|June|July|August|September|October|November|December)\b)/g, '$1\u00a0').replace(LINK, (_, label, href) => `<a href="${url(href)}" style="color:#853528;text-decoration:underline;">${label}</a>`);
   const paragraph = (value, style) => `<p style="margin:0 0 18px;color:#424c47;font-family:${SERIF};font-size:17px;line-height:1.6;${style || ''}">${words(value)}</p>`;
   const image = (name, height, alt) => `<img src="${origin}/assets/pro/${name}" width="600" height="${height}" alt="${escape(alt)}" style="display:block;width:100%;max-width:600px;height:auto;border:0;background:#153834;color:#fffaf0;font-family:${SERIF};font-size:20px;line-height:2;text-align:center;">`;
-  const foot = `Astor Pro is published by ${seller}. If you have a question, write to [support@astorlibrary.com](mailto:support@astorlibrary.com).`;
+  const foot = `Astor Pro is published by Astor Library. If you have a question, write to [support@astorlibrary.com](mailto:support@astorlibrary.com).`;
   const row = (content, padding) => `<tr><td class="pad" style="padding:${padding};">${content}</td></tr>`;
   const rows = [];
   let held = [];
@@ -88,11 +88,11 @@ ${rows.join('\n')}
  * days and bring a copy of the terms that they can keep (docs/ASTOR-PRO.md).
  * `terms` is the terms as a PDF, in base64.
  */
-export function welcomeLetter({ plan: planId, prices, periodEnd, terms, origin, seller }) {
+export function welcomeLetter({ plan: planId, prices, periodEnd, terms, origin }) {
   const plan = PLANS[planId], price = statedPrice(planId, prices);
   return {
     ...letter({
-      subject: 'Welcome to Astor Pro', title: 'Welcome to Astor Pro', covers: true, origin, seller,
+      subject: 'Welcome to Astor Pro', title: 'Welcome to Astor Pro', covers: true, origin,
       preview: 'You can now read every book in the library.',
       parts: [
         'Thank you for joining. You can now read more than 160 classic books from the first page to the last. All of Shakespeare’s plays are here, along with Dickens, Austen, the Brontës, Woolf and Homer.',
@@ -116,11 +116,11 @@ export function welcomeLetter({ plan: planId, prices, periodEnd, terms, origin, 
   };
 }
 
-export function endingLetter({ accessUntil, refunded, unpaid, origin, seller }) {
+export function endingLetter({ accessUntil, refunded, unpaid, origin }) {
   const later = new Date(accessUntil).getTime() > Date.now() + 60_000;
   const subject = refunded ? 'Your Astor Pro refund' : unpaid ? 'Your Astor Pro membership has ended' : 'Your Astor Pro membership has been cancelled';
   return letter({
-    subject, origin, seller,
+    subject, origin,
     title: refunded ? 'Your refund' : unpaid ? 'Your membership has ended' : 'Your membership has been cancelled',
     preview: later ? `You can go on reading until ${day(accessUntil)}.` : 'Your notes and bookmarks are still on your account.',
     parts: [
@@ -137,9 +137,9 @@ export function endingLetter({ accessUntil, refunded, unpaid, origin, seller }) 
   });
 }
 
-export function reminderLetter({ plan: planId, prices, periodEnd, origin, seller }) {
+export function reminderLetter({ plan: planId, prices, periodEnd, origin }) {
   return letter({
-    subject: `Astor Pro: your next payment is on ${day(periodEnd)}`, origin, seller,
+    subject: `Astor Pro: your next payment is on ${day(periodEnd)}`, origin,
     title: `Your membership renews on ${day(periodEnd)}`,
     preview: `The price is ${statedPrice(planId, prices)}, the same as last time.`,
     parts: [

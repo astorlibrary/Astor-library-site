@@ -162,7 +162,7 @@ test('the welcome says what a member can do, and brings the terms as a PDF', asy
 });
 
 test('every letter has its pictures, whole links and the same words in both versions', () => {
-  const details = { origin: 'https://astorlibrary.com', seller: 'A <Publisher>' }, soon = new Date(Date.now() + 9e8).toISOString(), past = '2026-01-01T00:00:00Z';
+  const details = { origin: 'https://astorlibrary.com' }, soon = new Date(Date.now() + 9e8).toISOString(), past = '2026-01-01T00:00:00Z';
   const letters = [
     ...['year', 'month'].flatMap(plan => ['gb', 'us', 'world'].map(prices => welcomeLetter({ plan, prices, periodEnd: soon, terms: 'eA==', ...details }))),
     endingLetter({ accessUntil: soon, ...details }), endingLetter({ accessUntil: past, unpaid: true, ...details }), endingLetter({ accessUntil: past, refunded: true, ...details }),
@@ -174,7 +174,7 @@ test('every letter has its pictures, whole links and the same words in both vers
     assert.equal(pictures.length, html.match(/<img/g).length, subject);
     for (const picture of pictures) assert.ok(fs.existsSync(new URL(`..${picture}`, import.meta.url)), picture);
     for (const [, href] of html.matchAll(/href="([^"]*)"/g)) assert.match(href, /^(?:https:\/\/astorlibrary\.com\/|mailto:support@astorlibrary\.com$)/);
-    assert.ok(!html.includes('<Publisher>') && text.includes('A <Publisher>'), subject);
+    assert.ok(text.includes('Astor Pro is published by Astor Library.'), subject);
     const page = words(html.replace(/<(?:title|style)[\s\S]*?<\/(?:title|style)>/g, '').replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')).replace(/ ([.,])/g, '$1');
     for (const line of text.split('\n\n')) assert.ok(page.includes(words(line.replace(/ \(https:[^)]+\)/g, '').replace(/: https:.*$/, ''))), `${subject}: ${line}`);
   }

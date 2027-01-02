@@ -639,6 +639,7 @@ export default {
         return await handleAuth(request, env, action);
       }
       if (pathname.startsWith('/api/pro/')) return await pro.handle(request, env, pathname);
+      if (pathname === '/pro/terms/') return await pro.terms(request, env);
       return env.ASSETS.fetch(request);
     } catch (error) {
       const apply = requestResponseAppliers.get(request);
