@@ -66,6 +66,7 @@ sup a { text-decoration: none; }
 /* Introduction and lists */
 .essay p { margin: 0; text-indent: 1.4em; }
 .essay h1 + p, .essay h2 + p, .essay h3 + p, .essay p.first { text-indent: 0; }
+.essay p.note { text-indent: 0; margin: 0 0 .7em; }
 .cast p { margin: .3em 0 0 1.5em; text-indent: -1.5em; text-align: left; }
 .cast p.scene { margin: 1em 0 0; text-indent: 0; }
 .plain p { margin: 0 0 .8em; text-indent: 0; text-align: left; }

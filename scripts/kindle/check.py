@@ -138,7 +138,7 @@ def check(source_path, epub_path, front_path=None):
                 else: backs[name, to] = a
     counts.update(internalLinks=links, webLinks=outside, markers=len(refs))
     notes = {(name, e.get('id')): e for name, root in docs.items() for e in root.iter(X + 'aside') if e.get(EP + 'type') == 'footnote'}
-    counts['notes'] = len(notes)
+    counts['notes'] = sum(not re.search(r'essay-\d+\.xhtml$', name) for name, _ in notes)
     targets = list(refs.values())
     for place, note in refs.items():
         if note not in notes: err('note links', 'marker %s does not open a note' % place[1]); continue
@@ -255,7 +255,7 @@ def check(source_path, epub_path, front_path=None):
     counts.update(lines=total_lines, characters=total_chars, verseLines=verse, proseParagraphs=prose)
 
     # ---- the notes, word for word --------------------------------------------------------------
-    found = {ident: e for (_, ident), e in notes.items()}
+    found = {ident: e for (name, ident), e in notes.items() if not re.search(r'essay-\d+\.xhtml$', name)}
     if len(found) != len(source_notes): err('notes', '%d in the source, %d in the edition' % (len(source_notes), len(found)))
     if len(set(seen_notes)) != len(source_notes): err('notes', '%d of %d notes can be reached from the text' % (len(set(seen_notes)), len(source_notes)))
     references = 0
@@ -293,10 +293,30 @@ def check(source_path, epub_path, front_path=None):
 
     # ---- the introduction ----------------------------------------------------------------------
     if front_path:
-        front = json.load(open(front_path, encoding='utf-8')); whole = plain(' '.join(' '.join(squash(''.join(p.itertext())) for p in root.iter() if p.tag in (X + 'p', X + 'h1', X + 'h3', X + 'h2')) for name, root in docs.items() if re.search(r'(essay-\d+|about|persons)\.xhtml$', name)))
-        pieces = [b.get('text') or b.get('heading') for essay in front.get('essays', []) for b in essay['blocks']] + [b['text'] for k in ('cast', 'text', 'imprint') for b in front.get(k, [])]
-        for piece in pieces:
-            if plain(piece) not in whole: err('introduction', 'missing: %r' % piece[:80])
+        front = json.load(open(front_path, encoding='utf-8')); rows = []
+        for name in spine:
+            if not re.search(r'(essay-\d+|about|persons)\.xhtml$', name): continue
+            for p in docs[name].iter():
+                if p.tag not in (X + 'p', X + 'h1', X + 'h2', X + 'h3'): continue
+                # the words without the note numbers, and where each number stands
+                text, marks = words(p); rows.append((name, plain(text), [m for m in marks], p))
+        row_words = [t for _, t, _, _ in rows]; place = -1
+        for essay in front.get('essays', []):
+            for b in [{'text': essay['title']}] + essay['blocks']:
+                want = plain(b.get('text') or b.get('heading'))
+                found = next((i for i in range(place + 1, len(rows)) if row_words[i] == want), None)
+                if found is None: err('introduction', 'missing or out of order: %r' % want[:80]); continue
+                place = found
+                sups = [''.join(x.itertext()) for x in rows[found][3].iter(X + 'sup')]
+                if sups != [str(n['number']) for n in b.get('notes', [])]: err('introduction', 'note numbers %s in %r' % (sups, want[:60]))
+            for n in essay.get('notes', []):
+                want = plain('%d. %s' % (n['number'], n['text'])); found = next((i for i in range(place + 1, len(rows)) if row_words[i] == want), None)
+                if found is None: err('introduction', 'note missing: %r' % want[:80])
+                else: place = found
+                counts['introductionNotes'] = counts.get('introductionNotes', 0) + 1
+        for b in [b for k in ('cast', 'text', 'imprint') for b in front.get(k, [])]:
+            if plain(b['text']) not in row_words: err('introduction', 'missing: %r' % b['text'][:80])
+        pieces = [b.get('text') or b.get('heading') for essay in front.get('essays', []) for b in essay['blocks'] + essay.get('notes', [])] + [b['text'] for k in ('cast', 'text', 'imprint') for b in front.get(k, [])]
         counts['introductionWords'] = sum(len(p.split()) for p in pieces)
     return report
 

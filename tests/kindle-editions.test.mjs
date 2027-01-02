@@ -37,6 +37,25 @@ test('the same book gives the same file', () => {
   assert.ok(make().equals(make()));
 });
 
+const front = {
+  cast: [{ text: 'HAMLET, Prince of Denmark', marks: [{ start: 8, end: 25, style: 'italic' }] }, { text: 'Scene: Elsinore.' }], text: [{ text: 'A modern-spelling text.' }],
+  essays: [{ title: 'Origins', blocks: [{ heading: 'An old story' }, { text: 'The story is old and Danish.', marks: [{ start: 13, end: 27, style: 'italic' }], notes: [{ at: 16, number: 1 }] }], notes: [{ number: 1, text: 'In Saxo.' }] }, { title: 'Stage History', blocks: [{ text: 'It is still acted.' }] }]
+};
+function checkFront(change) {
+  const edition = readEdition(fs.readFileSync(sample('hamlet'), 'utf8')), file = path.join(folder, 'front.epub'), made = structuredClone(front);
+  change(made);
+  fs.writeFileSync(path.join(folder, 'front.json'), JSON.stringify(front));
+  fs.writeFileSync(file, buildEdition({ edition, key: 'hamlet', front: made, modified: '2027-01-02T00:00:00Z' }));
+  const result = spawnSync('python3', [path.join(root, 'scripts/kindle/check.py'), sample('hamlet'), file, '--front', path.join(folder, 'front.json')], { encoding: 'utf8' });
+  return { passed: result.status === 0, said: result.stdout + result.stderr };
+}
+test('the introduction and cast list are carried over with their notes, and a change in them is found', () => {
+  const whole = checkFront(() => {}); assert.ok(whole.passed, whole.said); assert.match(whole.said, /"introductionNotes": 1/);
+  for (const change of [made => made.cast.pop(), made => made.essays.reverse(), made => { made.essays[0].notes[0].text = 'In Belleforest.'; }, made => { made.essays[0].blocks[1].text = 'The story is old and Norse.'; }, made => made.essays.pop()]) {
+    const { passed, said } = checkFront(change); assert.equal(passed, false, said); assert.match(said, /introduction/);
+  }
+});
+
 const speech = edition => edition.sections[0].blocks.find(block => block.type === 'speech' && block.lines.length > 2);
 const faults = {
   'a lost line': [edition => { const block = speech(edition), [gone] = block.lines.splice(1, 1); edition.sections[0].notes = edition.sections[0].notes.filter(note => !note.anchors.some(anchor => anchor.unitId === gone.id)); }, /text|notes/],

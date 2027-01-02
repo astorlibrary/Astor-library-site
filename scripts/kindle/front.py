@@ -15,6 +15,22 @@ ROMAN = re.compile(r'^[ivxlcdm]+$', re.I)
 SMALL = {'a', 'an', 'the', 'of', 'in', 'on', 'and', 'to', 'at', 'for', 'by', 'from', 'with', 'as', 'or', 'its', 'now'}
 
 
+PRINT_ONLY = re.compile(r'line number|numbering|keyed by line|printed line|numbered by|foot of (the|each) page|same page', re.I)
+# Words that begin with an apostrophe, and so do not open a quotation.
+CLIPPED = re.compile(r"(tis|twas|twere|twill|twould|tisn|em|gainst|scape|ware|pothecary|ld|th|s|ll|d|\d0s)\b", re.I)
+
+
+def curl(text):
+    """Quotation marks and apostrophes as Astor Pro sets them."""
+    out = ''
+    for i, c in enumerate(text):
+        opens = (i == 0 or text[i - 1] in ' ([—–/‘“\'"') and i + 1 < len(text) and not text[i + 1].isspace()
+        if c == "'": out += '‘' if opens and not CLIPPED.match(text[i + 1:]) else '’'
+        elif c == '"': out += '“' if opens else '”'
+        else: out += c
+    return out
+
+
 def rows_of(page):
     """The printed rows, each a list of pieces {text, x0, x1, size, italic, bold, space}."""
     chars = [c for c in page.chars if c['text'].strip() and c['text'] != '\xad']
@@ -42,7 +58,8 @@ def rows_of(page):
             if pieces and pieces[-1]['style'] == style: pieces[-1]['text'] += (' ' if space else '') + c['text']
             else: pieces.append({'text': c['text'], 'style': style, 'space': space})
             last = c
-        rows.append({'top': min(c['top'] for c in cs), 'bottom': line['bottom'], 'x0': cs[0]['x0'], 'x1': max(c['x1'] for c in cs), 'size': line['size'], 'pieces': pieces,
+        spaces = [b['x0'] - a['x1'] for a, b in zip(cs, cs[1:]) if .14 * b['size'] < b['x0'] - a['x1']]
+        rows.append({'word': sorted(spaces)[len(spaces) // 2] if spaces else 0, 'top': min(c['top'] for c in cs), 'bottom': line['bottom'], 'x0': cs[0]['x0'], 'x1': max(c['x1'] for c in cs), 'size': line['size'], 'pieces': pieces,
                      'gaps': [b['x0'] - a['x1'] for a, b in zip(cs, cs[1:])], 'chars': cs,
                      'text': ''.join((' ' if p['space'] else '') + p['text'] for p in pieces)})
     return rows
@@ -150,12 +167,14 @@ def read(pdf_path, content_path):
                 close(); current['blocks'].append({'raw': row['text'], 'sub': True, 'keep': True}); last = ('sub',); previous = None; continue
             if previous is None and paragraph:
                 # a paragraph running over the page
-                done = paragraph[-1]; full = done['x1'] >= paragraph_right - 6
-                if not full and re.search(r"[.!?:][’'”\")\]]*$", done['text']) or cast: close()
-                elif full and re.search(r"[.!?][’'”\")\]]*$", done['text']): problems.append('p%d: taken as one paragraph over the page: %r | %r' % (number, done['text'][-40:], row['text'][:40]))
+                done = paragraph[-1]; full = done['x1'] >= paragraph_right - 6; stop = re.search(r"[.!?:][’'”\")\]]*$", done['text'])
+                natural = collections.Counter(round(r['word'], 1) for n, rs in pages[start:] for r in rs if r['size'] == body and r['word'] and r['x1'] < paragraph_right - 30).most_common(1)
+                set_loose = natural and abs(done['word'] - natural[0][0]) > .15
+                if cast or stop and (not full or not set_loose): close()
+                elif full and stop: problems.append('p%d: taken as one paragraph over the page: %r | %r' % (number, done['text'][-40:], row['text'][:40]))
             elif previous is not None:
                 gap = row['bottom'] - previous['bottom']
-                if cast: fresh = row['x0'] < left + 6 and not (gap < lead * .97 and previous['x1'] > right - 60 and False)
+                if cast: fresh = row['x0'] < left + 6 or re.match(r'(the )?scene:', row['text'], re.I)
                 else: fresh = gap > 1.25 * lead or row['x0'] > left + 8 and previous['x0'] < left + 6 and not centred
                 if fresh: close()
             paragraph.append(row); paragraph_right = right; previous = row; last = ('text',)
@@ -175,13 +194,23 @@ def read(pdf_path, content_path):
             if note is None: problems.append('p%d: small type that is not a note: %r' % (number, words[:60])); paragraph.append(row); continue
             note['rows'].append(row)
     close()
-    # Dress the result.
+    # Dress the result. A Kindle book has notes, not footnotes, and its own account of how lines are numbered.
+    changed = []
+    def dress(block):
+        for word, new in (('footnotes', 'notes'), ('footnote', 'note'), ('Footnotes', 'Notes')):
+            while re.search(r'\b%s\b' % word, block['text']):
+                at = re.search(r'\b%s\b' % word, block['text']).start(); off = len(new) - len(word)
+                changed.append(block['text'][max(0, at - 40):at + len(word) + 20])
+                block['text'] = block['text'][:at] + new + block['text'][at + len(word):]
+                for m in block.get('marks', []): m['start'] += off * (m['start'] > at); m['end'] += off * (m['end'] > at)
+                for m in block.get('notes', []): m['at'] += off * (m['at'] > at)
+        block['text'] = curl(block['text']); return block
     front = {'castTitle': 'Persons of the Play', 'cast': [], 'text': [], 'imprint': [], 'essays': []}
     for section in sections:
         name = entries.get(letters(section['raw'])) or title_case(section['raw']); blocks = []
         for block in section['blocks']:
             if block.get('sub'): blocks.append({'heading': block['raw'] if block.get('keep') else title_case(block['raw'])})
-            else: blocks.append(block)
+            else: blocks.append(dress(block))
         notes = []
         for note in section.get('notes', []):
             made = join(note['rows'])
@@ -189,23 +218,36 @@ def read(pdf_path, content_path):
                 cut = re.match(r'^\d{1,2}[.\s ]*', made['text']).end() if re.match(r'^\d', made['text']) else 0
                 made = {'text': made['text'][cut:], 'marks': [{**m, 'start': max(0, m['start'] - cut), 'end': m['end'] - cut} for m in made.get('marks', []) if m['end'] > cut and m['style'] == 'italic']}
                 if not made['marks']: del made['marks']
-            notes.append({'number': note['number'], **made})
+            notes.append({'number': note['number'], **dress(made)})
         marked = [m['number'] for b in blocks for m in b.get('notes', [])]
         if sorted(marked) != sorted(n['number'] for n in notes): problems.append('%s: numbers in the text %s, notes %s' % (name, marked, [n['number'] for n in notes]))
         if 'personae' in letters(section['raw']): front['cast'] = [b for b in blocks if 'text' in b]; continue
-        essay = {'title': name, 'page': section['page'], 'blocks': blocks}
+        about = re.match(r'(about)?thisedition', letters(name))
+        for block in blocks[:]:
+            if 'text' not in block: continue
+            if '©' in block['text']: front['imprint'].append(block); blocks.remove(block)
+            elif about:
+                blocks.remove(block)
+                if PRINT_ONLY.search(block['text']): left_out.append({'page': section['page'], 'why': 'describes the printed page', 'text': block['text']})
+                else: front['text'].append(block)
+        if about and not blocks: continue
+        for block in blocks:
+            if block.get('heading'): block['heading'] = curl(block['heading'])
+        essay = {'title': curl(name), 'page': section['page'], 'blocks': blocks}
         if notes: essay['notes'] = notes
         front['essays'].append(essay)
     # Every word on the pages read must be somewhere.
-    have = collections.Counter(letters(''.join([e['title'] + ''.join(b.get('text') or b.get('heading') for b in e['blocks']) + ''.join(n['text'] for n in e.get('notes', [])) for e in front['essays']] + [b['text'] for b in front['cast']])))
+    have = collections.Counter(letters(''.join([b['text'] for k in ('text', 'imprint') for b in front[k]] + [e['title'] + ''.join(b.get('text') or b.get('heading') for b in e['blocks']) + ''.join(n['text'] for n in e.get('notes', [])) for e in front['essays']] + [b['text'] for b in front['cast']])))
     want = collections.Counter()
     for number, rows in pages[start:]:
         for row in rows: want.update(c for c in letters(''.join(c['text'] for c in row['chars'])) if not c.isdigit())
+    for gone in changed: want.subtract('foot')
+    if any(re.match(r'(about)?thisedition', letters(s['raw'])) for s in sections) and not any(re.match(r'(about)?thisedition', letters(e['title'])) for e in front['essays']): want.subtract(letters(next(s['raw'] for s in sections if re.match(r'(about)?thisedition', letters(s['raw'])))))
     for item in left_out: want.subtract(c for c in letters(item['text']) if not c.isdigit())
     if front['cast']: want.subtract('dramatispersonae')
     differ = {c: want[c] - have[c] for c in set(want) | set(have) if not c.isdigit() and want[c] != have[c]}
     if differ: problems.append('letters lost (+) or gained (-): %s' % differ)
-    return front, {'pdf': os.path.basename(pdf_path), 'pagesRead': [pages[start][0], pages[-1][0]], 'bodySize': body, 'leftOut': left_out, 'problems': problems}
+    return front, {'pdf': os.path.basename(pdf_path), 'pagesRead': [pages[start][0], pages[-1][0]], 'bodySize': body, 'leftOut': left_out, 'footnoteMadeNote': changed, 'problems': problems}
 
 
 def main(args):

@@ -49,12 +49,22 @@ export function groupSections(sections) {
 
 const same = (a, b) => a.toLowerCase().replace(/[^a-z0-9]+/g, '') === b.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
-function marked(unit) {
-  const marks = (unit.marks || []).slice().sort((a, b) => a.start - b.start); let out = '', at = 0;
-  for (const mark of marks) { const tag = mark.style === 'bold' ? 'strong' : 'em'; out += esc(unit.text.slice(at, mark.start)) + `<${tag}>${esc(unit.text.slice(mark.start, mark.end))}</${tag}>`; at = mark.end; }
-  return out + esc(unit.text.slice(at));
+function marked(unit, id = '') {
+  const marks = unit.marks || [], notes = unit.notes || [], cuts = new Set([0, unit.text.length]);
+  for (const mark of marks) { cuts.add(mark.start); cuts.add(mark.end); }
+  for (const note of notes) cuts.add(note.at);
+  const places = [...cuts].sort((a, b) => a - b); let out = '';
+  places.forEach((at, index) => {
+    for (const note of notes.filter(item => item.at === at)) out += `<sup><a epub:type="noteref" id="r-${id}-${note.number}" href="#${id}-${note.number}">${note.number}</a></sup>`;
+    const end = places[index + 1]; if (end === undefined) return;
+    const on = style => marks.some(mark => mark.style === style && mark.start <= at && mark.end >= end);
+    let piece = esc(unit.text.slice(at, end)); if (on('italic')) piece = `<em>${piece}</em>`; if (on('bold')) piece = `<strong>${piece}</strong>`;
+    out += piece;
+  });
+  return out;
 }
-const essayBody = blocks => blocks.map((block, index) => block.heading ? `<h3>${esc(block.heading)}</h3>` : `<p${index === 0 ? ' class="first"' : ''}>${marked(block)}</p>`).join('\n');
+const essayBody = (essay, id) => essay.blocks.map((block, index) => block.heading ? `<h3>${esc(block.heading)}</h3>` : `<p${index === 0 ? ' class="first"' : ''}>${marked(block, id)}</p>`).join('\n')
+  + (essay.notes?.length ? `\n<h3>Notes</h3>\n${essay.notes.map(note => `<aside epub:type="footnote" id="${id}-${note.number}"><p class="note"><a epub:type="noteref" href="#r-${id}-${note.number}">${note.number}.</a> ${marked(note)}</p></aside>`).join('\n')}` : '');
 
 export function buildEdition({ edition, key, front = null, cover = null, modified }) {
   const interval = edition.source.lineNumberInterval, files = [], contents = [], spine = [];
@@ -114,7 +124,7 @@ export function buildEdition({ edition, key, front = null, cover = null, modifie
     const children = [];
     front.essays.forEach((essay, index) => {
       const name = `essay-${index + 1}.xhtml`;
-      add(name, page(essay.title, `<h1>${esc(essay.title)}</h1>\n${essayBody(essay.blocks)}`, { className: 'essay' }));
+      add(name, page(essay.title, `<h1>${esc(essay.title)}</h1>\n${essayBody(essay, `essay-${index + 1}`)}`, { className: 'essay' }));
       children.push({ href: name, label: essay.title });
     });
     contents.push({ href: children[0].href, label: poetry ? 'About the Poem' : 'About the Play', children });
