@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
 import { createProWorld } from './helpers/pro-world.mjs';
+import { salesState } from '../worker/pro/handler.mjs';
 
 const BOOK = '{"id":"macbeth","sections":[]}';
 const EMAIL = 'reader@example.test';
@@ -140,6 +141,29 @@ test('the shop stays shut unless everything is in place', async t => {
     assert.equal(w.calls.stripe.length, 0, `${name}: Stripe is not called`);
     await w.close();
   }
+});
+
+test('the legal name and address appear once, at the end of the terms, and only when payments are real', async t => {
+  const asked = async overrides => {
+    const w = await world(t, overrides), page = await w.browser().call('/pro/terms/');
+    await w.close();
+    return page;
+  };
+  const name = 'A. &lt;Seller>, 1 Test Street, London N1 1AA';
+  for (const overrides of [{}, { PRO_SALES: 'closed' }]) assert.ok(!(await asked(overrides)).body.includes('Test Street'), JSON.stringify(overrides));
+  const { body: text, headers } = await asked({ PRO_SALES: 'live', STRIPE_SECRET_KEY: 'sk_live_abc' });
+  assert.equal(text.split('Test Street').length, 2);
+  assert.ok(text.includes(`Astor Library is the business name of ${name}.`) && text.indexOf(name) > text.lastIndexOf('<h2>'));
+  assert.ok(!text.includes('will be printed here'));
+  assert.match(text, /<meta name="robots" content="noindex, follow, noarchive">/);
+  assert.equal(headers.get('X-Robots-Tag'), 'noindex, noarchive');
+  assert.equal(headers.get('Cache-Control'), 'no-store');
+});
+
+test('real payments wait for a name with a postal address', () => {
+  const env = { PRO_SALES: 'live', STRIPE_SECRET_KEY: 'rk_live_abc', STRIPE_WEBHOOK_SECRET: 'x', STRIPE_PRODUCT: 'x', PRO_BILLING_SECRET: 'x', PRO_PASS_SECRET: 'p'.repeat(48), RESEND_API_KEY: 'x', MAIL_FROM: 'x' };
+  for (const PRO_SELLER of ['', 'Astor Library', 'A Seller, London']) assert.equal(salesState({ ...env, PRO_SELLER }).open, false, PRO_SELLER);
+  assert.equal(salesState({ ...env, PRO_SELLER: 'A Seller, 1 Test Street, London N1 1AA' }).open, true);
 });
 
 test('the order states the price, the renewal and what is given up before the reader pays', async t => {

@@ -61,7 +61,8 @@ test('nothing on the site points to Pro until it is made public', () => {
   const { ASTOR_PRO } = require('../scripts/book-page.js');
   const { proPublic, useProLaunch, hideProPage } = require('../scripts/build-pro.js');
   const config = JSON.parse(read('scripts/pro-config.json'));
-  if (config.public) { assert.ok(config.seller); assert.equal(ASTOR_PRO.href, '/pro/'); return; }
+  assert.ok(!('seller' in config), 'the legal name and address are a setting on the Worker, never in this public repository');
+  if (config.public) { assert.equal(ASTOR_PRO.href, '/pro/'); return; }
   if (process.env.ASTOR_PRO_PREVIEW === '1') return;
   assert.equal(proPublic, false);
   assert.equal(ASTOR_PRO.href, '');

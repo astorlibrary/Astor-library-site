@@ -17,7 +17,10 @@ const IMAGE = /^(?:[a-z0-9-]+\/){0,3}[a-z0-9-]+\.(?:png|jpg|webp)$/;
 const IMAGE_TYPES = { png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp' };
 const DAY = 86_400_000;
 
-const SELLER = env => env.PRO_SELLER || 'Astor Library';
+// PRO_SELLER is the legal name and postal address behind Astor Library. It is
+// printed in one place, the end of /pro/terms/, and only while sales are live.
+// It must end in a UK postcode before real payments can be taken.
+const ADDRESSED = /\S.*,.*\b[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}\b/i;
 
 /**
  * Whether membership can be bought here, and if not, why not. PRO_SALES is the
@@ -32,6 +35,7 @@ export function salesState(env) {
   const kind = /^(?:sk|rk)_(test|live)_/.exec(env.STRIPE_SECRET_KEY || '')?.[1];
   if (kind && kind !== mode) missing.push(`a Stripe key for ${mode} mode`);
   if (!isValidPassSecret(env.PRO_PASS_SECRET) && !missing.includes('PRO_PASS_SECRET')) missing.push('PRO_PASS_SECRET of 32 characters or more');
+  if (mode === 'live' && env.PRO_SELLER && !ADDRESSED.test(env.PRO_SELLER)) missing.push('PRO_SELLER with a name and a postal address');
   return { open: missing.length === 0, mode, missing };
 }
 
@@ -411,7 +415,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
   async function writeTo(env, customer, key, letter) {
     if (!mailConfigured(env)) return;
     const contact = await bill(env, 'billing_contact', { p_customer: customer });
-    if (contact?.email) await sendMail(env, { to: contact.email, key, ...letter({ origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin, seller: SELLER(env) }) });
+    if (contact?.email) await sendMail(env, { to: contact.email, key, ...letter({ origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin }) });
   }
 
   // Nobody reads on for a month they have had back. Whoever returns the money,
@@ -554,7 +558,7 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     if (mailConfigured(env)) {
       for (const due of await bill(env, 'billing_claim_reminders', { p_limit: 15 })) {
         try {
-          const letter = reminderLetter({ plan: due.plan, prices: due.prices, periodEnd: due.periodEnd, origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin, seller: SELLER(env) });
+          const letter = reminderLetter({ plan: due.plan, prices: due.prices, periodEnd: due.periodEnd, origin: new URL(env.SITE_URL || 'https://astorlibrary.com').origin });
           await sendMail(env, { to: due.email, key: `reminder-${due.id}-${due.periodEnd.slice(0, 10)}`, ...letter });
           report.reminders += 1;
         } catch (error) {
@@ -581,5 +585,19 @@ export function createProHandler({ json, PublicError, assertSameOrigin, createRe
     return report;
   }
 
-  return { handle, endBeforeDeletion, nightly };
+  /** The terms page, with the business details added once payments are real. */
+  async function terms(request, env) {
+    if (salesState(env).mode !== 'live' || !env.PRO_SELLER || !['GET', 'HEAD'].includes(request.method)) return env.ASSETS.fetch(request);
+    const page = await env.ASSETS.fetch(new Request(request.url));
+    if (!page.ok) return page;
+    const seller = env.PRO_SELLER.trim().replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    const html = (await page.text()).replace(/(<span data-pro-seller>)[^<]*/, (_, open) => `${open}Astor Library is the business name of ${seller}.`);
+    const headers = new Headers(page.headers);
+    for (const name of ['Content-Encoding', 'Content-Length', 'ETag']) headers.delete(name);
+    headers.set('Cache-Control', 'no-store');
+    headers.set('X-Robots-Tag', 'noindex, noarchive');
+    return new Response(request.method === 'HEAD' ? null : html, { status: 200, headers });
+  }
+
+  return { handle, endBeforeDeletion, nightly, terms };
 }

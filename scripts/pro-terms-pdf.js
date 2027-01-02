@@ -10,7 +10,8 @@ const plain = html => html.replace(/<[^>]+>/g, '').replace(/&(nbsp|lt|gt|quot|am
 
 /** The headings and paragraphs of the terms page, in order. */
 function termsParts(html) {
-  const main = /<main[^>]*>([\s\S]*?)<\/main>/.exec(html)[1].replace(/<!--[\s\S]*?-->/g, '');
+  const main = /<main[^>]*>([\s\S]*?)<\/main>/.exec(html)[1].replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/(<span data-pro-seller>)[^<]*/, '$1The legal name and postal address for Astor Library are printed at astorlibrary.com/pro/terms/.');
   return [...main.matchAll(/<(h1|h2|p)\b[^>]*>([\s\S]*?)<\/\1>/g)].map(([, tag, text]) => ({ tag, text: plain(text) }));
 }
 

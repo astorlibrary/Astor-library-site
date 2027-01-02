@@ -17,7 +17,7 @@ binding = "ASSETS"
 html_handling = "force-trailing-slash"
 not_found_handling = "404-page"
 # The retired slide-guide addresses are answered by the Worker (301 or 410).
-run_worker_first = ["/go/*", "/api/*", "/resources", "/resources/*", "/presentations", "/presentations/*", "/assets/presentations/*", "/assets/presentation-backdrops/*"]
+run_worker_first = ["/go/*", "/api/*", "/pro/terms/", "/resources", "/resources/*", "/presentations", "/presentations/*", "/assets/presentations/*", "/assets/presentation-backdrops/*"]
 
 # ---- Astor Pro ---------------------------------------------------------------
 # The members' books are kept in a private store, never in this repository,

@@ -64,20 +64,13 @@ function copyProApp(outDir) {
 // told to leave them out. ASTOR_PRO_PREVIEW=1 builds the site as it will be.
 const config = JSON.parse(fs.readFileSync(path.join(__dirname, 'pro-config.json'), 'utf8'));
 const proPublic = config.public === true || process.env.ASTOR_PRO_PREVIEW === '1';
-if (config.public === true && !config.seller) {
-  throw new Error('scripts/pro-config.json: Astor Pro cannot be public until "seller" gives the legal name and postal address of whoever sells it.');
-}
-const escape = value => value.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 /** Words about Pro on other pages are kept between comments until it is public. */
 function useProLaunch(html) {
-  html = proPublic ? html.replace(/<!--\/?pro-->/g, '') : html.replace(/<!--pro-->[\s\S]*?<!--\/pro-->/g, '');
-  return html.replace('<!--pro-seller-->', config.seller
-    ? 'Astor Pro is published by ' + escape(config.seller) + '.'
-    : 'The name and postal address of the publisher will be printed here before membership opens.');
+  return proPublic ? html.replace(/<!--\/?pro-->/g, '') : html.replace(/<!--pro-->[\s\S]*?<!--\/pro-->/g, '');
 }
 
-/** The pages at /pro/ and /pro/terms/ are for search engines only once public. */
+/** The page at /pro/ is for search engines only once public; /pro/terms/ never is. */
 function hideProPage(html, href) {
   return proPublic || !/^\/pro\//.test(href) || /name="robots"/.test(html) ? html : html.replace('</head>', '<meta name="robots" content="noindex, follow"></head>');
 }
