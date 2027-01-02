@@ -81,7 +81,17 @@ if (send.length > DAILY) console.log(`That is more than the free plan’s ${DAIL
 
 if (has('upload') && (send.length || drop.length)) {
   const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'astor-pro-'));
-  const wrangler = (...parts) => execFileSync('npx', ['wrangler', 'kv', ...parts, '--binding', 'PRO_CONTENT', '--remote'], { cwd: root, stdio: 'inherit' });
+  // Small batches, each tried again if the connection drops.
+  const wrangler = (...parts) => {
+    for (let attempt = 1; ; attempt += 1) {
+      try { return execFileSync('npx', ['wrangler', 'kv', ...parts, '--binding', 'PRO_CONTENT', '--remote'], { cwd: root, stdio: 'inherit' }); }
+      catch (error) {
+        if (attempt === 6) throw error;
+        console.log(`That did not go through. Trying again in ${attempt * 5} seconds.`);
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, attempt * 5000);
+      }
+    }
+  };
   const save = () => fs.writeFileSync(noteFile, JSON.stringify(published, null, 1) + '\n');
   try {
     let batch = [], bytes = 0, number = 0;
@@ -94,7 +104,7 @@ if (has('upload') && (send.length || drop.length)) {
       save(); batch = []; bytes = 0;
     };
     for (const entry of send.slice(0, DAILY)) {
-      if (bytes + entry[1].body.length > 40e6 || entry[0] === 'search/manifest.json') flush();
+      if (bytes + entry[1].body.length > 6e6 || entry[0] === 'search/manifest.json') flush();
       batch.push(entry); bytes += entry[1].body.length;
     }
     flush();
