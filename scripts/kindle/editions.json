@@ -1,0 +1,32 @@
+{
+  "note": "Shakespeare titles with a Kindle edition already on Amazon, from worker/book-links.json. Confirm against the KDP Bookshelf before uploading. `key` is the Astor Pro edition; `link` is the key in worker/book-links.json.",
+  "editions": [
+    { "key": "alls-well-that-ends-well", "link": "alls-well-that-ends-well-kindle", "asin": "B0FGVT1792" },
+    { "key": "comedy-of-errors", "link": "comedy-of-errors-kindle", "asin": "B0FGVVHLDP" },
+    { "key": "hamlet", "link": "hamlet-kindle", "asin": "B0HRVX3WFC" },
+    { "key": "henry-iv-part-2", "link": "henry-iv-part-2-kindle", "asin": "B0FFDLHQX8" },
+    { "key": "henry-vi-part-2", "link": "henry-vi-part-2-kindle", "asin": "B0FXT1N45S" },
+    { "key": "king-john", "link": "king-john-kindle", "asin": "B0FGYH95J8" },
+    { "key": "king-lear", "link": "king-lear-kindle", "asin": "B0FG888TS4" },
+    { "key": "loves-labours-lost", "link": "loves-labours-lost-kindle", "asin": "B0F849BJPY" },
+    { "key": "macbeth-revised", "link": "macbeth-kindle", "asin": "B0HFH2GK8N" },
+    { "key": "midsummer-nights-dream", "link": "a-midsummer-nights-dream-kindle", "asin": "B0HFBJXMH2" },
+    { "key": "much-ado-about-nothing", "link": "much-ado-about-nothing-kindle", "asin": "B0HXT32ZJS" },
+    { "key": "othello", "link": "othello-kindle", "asin": "B0F4M4QDYN" },
+    { "key": "pericles", "link": "pericles-prince-of-tyre-kindle", "asin": "B0FH78Z79Q" },
+    { "key": "rape-of-lucrece", "link": "the-rape-of-lucrece-kindle", "asin": "B0HFGW2DNP" },
+    { "key": "richard-iii", "link": "richard-iii-kindle", "asin": "B0HXWG1L8H" },
+    { "key": "romeo-and-juliet", "link": "romeo-and-juliet-kindle", "asin": "B0FFZDQV3B" },
+    { "key": "shakespeare-sonnets", "link": "shakespeares-sonnets-kindle", "asin": "B0HFGX3SCM" },
+    { "key": "timon-of-athens", "link": "timon-of-athens-kindle", "asin": "B0FV98ZX3Y" },
+    { "key": "troilus-and-cressida", "link": "troilus-and-cressida-kindle", "asin": "B0FH5GD7X9" },
+    { "key": "two-gentlemen-of-verona", "link": "the-two-gentlemen-of-verona-kindle", "asin": "B0FGZ5R9J7" },
+    { "key": "two-noble-kinsmen", "link": "the-two-noble-kinsmen-kindle", "asin": "B0FHBHVJK5" },
+    { "key": "venus-and-adonis", "link": "venus-and-adonis-kindle", "asin": "B0HFG1KMX5" },
+    { "key": "winters-tale", "link": "the-winters-tale-kindle", "asin": "B0FH7R46MR" }
+  ],
+  "withoutSource": [
+    { "title": "Othello: A Scholarly Edition", "link": "othello-expanded-scholarly-edition-kindle", "asin": "B0FFYMGLR8" },
+    { "title": "A Midsummer Night’s Dream: A Scholarly Edition", "link": "a-midsummer-nights-dream-expanded-scholarly-edition-kindle", "asin": "B0FZXLQBKM" }
+  ]
+}

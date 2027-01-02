@@ -1,0 +1,71 @@
+/* Astor Library for Kindle.
+   The reader chooses the typeface, size, spacing and theme, so nothing here sets a body font, a body size,
+   a line height, a text colour or a background. All measures are in em or per cent. */
+
+h1, h2, h3 { text-align: center; font-weight: normal; text-indent: 0; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.5em; margin: 1.6em 0 .8em; }
+h2 { font-size: 1.2em; margin: 2.2em 0 .3em; }
+h1 + h2 { margin-top: .8em; }
+h3 { font-size: 1em; margin: 1.4em 0 .4em; font-style: italic; }
+p { margin: 0; text-indent: 0; }
+
+/* Title page */
+.title-page { text-align: center; }
+.title-page p, .title-page h1 { text-align: center; }
+.title-page h1 { font-size: 1.9em; margin: 2.5em 0 .4em; }
+.by { font-size: 1.1em; margin-bottom: 2em; }
+.kind { font-style: italic; margin-bottom: 2.5em; }
+.house { font-variant: small-caps; letter-spacing: .08em; }
+
+/* Contents */
+nav ol { list-style-type: none; margin: 0; padding: 0; }
+nav li { margin: .55em 0 0; }
+nav li li { margin: .25em 0 0 1.4em; }
+nav a { text-decoration: none; }
+
+/* The head of a scene */
+.place { text-align: center; font-style: italic; margin: 0 0 1em; }
+.summary { margin: .6em 0 1.4em; padding: .6em 0; border-top-width: 1px; border-top-style: solid; border-top-color: #808080; border-bottom-width: 1px; border-bottom-style: solid; border-bottom-color: #808080; }
+.summary p { font-size: .9em; text-align: left; }
+.summary b { font-weight: bold; }
+
+/* Speeches. A verse line that is too long for the screen turns over to an indent. */
+.sp { margin: .7em 0 0; text-align: left; font-size: .85em; letter-spacing: .05em; page-break-after: avoid; break-after: avoid; }
+.sp em { letter-spacing: 0; }
+.v { margin: 0 0 0 1.5em; text-indent: -1.5em; text-align: left; }
+.pr { margin: 0; }
+.in { font-style: italic; }
+.in em { font-style: normal; }
+
+/* One verse line shared between speakers: each part begins further in. */
+.s2 { margin-left: 20%; }
+.s3 { margin-left: 35%; }
+.s4 { margin-left: 45%; }
+.s2, .s3, .s4 { text-indent: 0; text-align: left; }
+
+.st { margin: .9em 0 0; }
+
+/* Stage directions */
+.sd { margin: .6em 0; text-align: center; font-style: italic; }
+.sd-right { text-align: right; }
+.sd-left { text-align: left; }
+.sd em { font-style: normal; }
+
+/* Line numbers, every fifth verse line */
+.ln { float: right; font-size: .75em; font-style: normal; text-indent: 0; }
+
+/* Note markers */
+sup { font-size: .7em; vertical-align: super; font-style: normal; }
+sup a { text-decoration: none; }
+
+/* Notes */
+.note { margin: 0 0 .7em; text-align: left; }
+.at { font-size: .85em; }
+.ref { font-size: .85em; margin: -.3em 0 .8em; text-align: left; }
+
+/* Introduction and lists */
+.essay p { margin: 0; text-indent: 1.4em; }
+.essay h1 + p, .essay h2 + p, .essay h3 + p, .essay p.first { text-indent: 0; }
+.cast p { margin: .3em 0 0 1.5em; text-indent: -1.5em; text-align: left; }
+.cast p.scene { margin: 1em 0 0; text-indent: 0; }
+.plain p { margin: 0 0 .8em; text-indent: 0; text-align: left; }
