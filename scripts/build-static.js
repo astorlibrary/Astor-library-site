@@ -594,14 +594,6 @@ function addPassageRelated(html, source) {
   return html.replace('<nav class="passage-end-nav"', section + '<nav class="passage-end-nav"');
 }
 
-const ASTOR_FOUNDER = {
-  '@type': 'Person',
-  name: 'Haydn Wood',
-  jobTitle: 'Founder and editor',
-  url: SITE_URL + '/about/#editor',
-  image: SITE_URL + '/assets/about/haydn-wood-portrait-480.jpg'
-};
-
 // Search descriptions are cut to whole sentences, and a one-sentence description
 // borrows the next sentence of the page's deck, so results pages show a complete thought.
 function tightenSearchDescription(html) {
@@ -674,7 +666,6 @@ function addGlobalMetadata(html, source) {
           description: 'Astor Library is an independent publisher of annotated classic literature editions, study editions and study guides.',
           sameAs: ['https://ko-fi.com/astorlibrary'],
           publishingPrinciples: absoluteUrl('/about/'),
-          founder: ASTOR_FOUNDER,
           knowsAbout: ['Classic literature', 'English literature', 'Shakespeare', 'Literature study guides']
         },
         {
@@ -717,8 +708,7 @@ function addGlobalMetadata(html, source) {
         url: SITE_URL + '/',
         logo: absoluteUrl('/icon-512.png'),
         sameAs: ['https://ko-fi.com/astorlibrary'],
-        publishingPrinciples: absoluteUrl('/about/'),
-        founder: ASTOR_FOUNDER
+        publishingPrinciples: absoluteUrl('/about/')
       }
     };
     metadata += '<script type="application/ld+json" data-astor-identity-schema>' + JSON.stringify(identitySchema).replace(/</g, '\\u003c') + '</script>';
@@ -774,7 +764,7 @@ function addEditorialCredit(html, source) {
     ? 'Dates, publication details and historical claims are checked against the sources listed on this page.'
     : 'For reading, teaching and independent study.';
   const sourcesLink = book && /\bid="sources"/.test(html) ? '<a href="#sources">The sources <span aria-hidden="true">&darr;</span></a>' : '';
-  const credit = '<aside class="astor-page-credit" aria-label="About this page"><span><b>Edited by Haydn Wood</b>' + copy + '</span>' + sourcesLink + '<a href="/about/#editor">About the editor <span aria-hidden="true">&rarr;</span></a></aside>';
+  const credit = '<aside class="astor-page-credit" aria-label="About this page"><span>' + copy + '</span>' + sourcesLink + '</aside>';
   const withIntro = html.replace(/(<section class="[^"]*\bpage-intro\b[^"]*"[\s\S]*?<\/section>)/i, '$1' + credit);
   return withIntro === html ? html.replace(/(<main\b[^>]*>)/i, '$1' + credit) : withIntro;
 }

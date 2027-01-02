@@ -81,11 +81,11 @@ html body #main-content.al-app :is(label, legend, [class*="-label"]) {
 html body #main-content.al-app-prose :is(
   .about-text, .about-lede, .privacy-notice, .account-intro, .credits-rights, .season-introduction,
   .season-deck, .page-intro .deck, .credits-list
-) :is(p, li, dd):not(.kicker, .about-role),
+) :is(p, li, dd):not(.kicker),
 html body #main-content.al-app-prose :is(
   .about-text, .about-lede, .privacy-notice, .account-intro, .credits-rights, .season-introduction,
   .season-deck, .page-intro .deck, .credits-list
-) :is(p, li, dd):not(.kicker, .about-role) *,
+) :is(p, li, dd):not(.kicker) *,
 html body #main-content.al-app-prose :is(.about-lede, .season-deck, .deck, .account-intro > p:not(.kicker)),
 html body #main-content.al-app-prose :is(.about-lede, .season-deck, .deck, .account-intro > p:not(.kicker)) * {
   font-family: var(--al-serif) !important;
@@ -109,7 +109,7 @@ html body #main-content.al-app-prose .about-text > h2 {
   line-height: 1.12 !important;
 }
 
-html body #main-content.al-app :is(.kicker, .about-role) {
+html body #main-content.al-app .kicker {
   font-family: var(--al-sans) !important;
   color: var(--al-ink-3) !important;
   font-size: 17px !important;

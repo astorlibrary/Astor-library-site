@@ -485,7 +485,7 @@ function restructureBookPage(html, ctx) {
   const coverSrc = book.image || heroImage;
   // The opening note beside the cover often says what the edition contains:
   // "Astor Library edition. The complete play with…". Labels such as
-  // "Paperback · Edited by Haydn Wood" say nothing and are left out.
+  // "Paperback" say nothing and are left out.
   let asideNote = '';
   for (const paragraph of aside.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
     const text = paragraph[1].replace(/<strong>[\s\S]*?<\/strong>\s*(?:<br>)?/, '').trim();
@@ -683,9 +683,7 @@ function restructureBookPage(html, ctx) {
   if ((seasons || []).length) {
     extras.push('<p><span>In the seasonal library</span> ' + seasons.map(season => '<a href="' + escapeHtml(season.href) + '">' + escapeHtml(season.title) + '</a>').join(', ') + '</p>');
   }
-  const checked = ctx.creditNote ? ' ' + escapeHtml(ctx.creditNote) : '';
-  const foot = (extras.length ? '<aside class="book-also" aria-label="Elsewhere on Astor Library">' + extras.join('') + '</aside>' : '') +
-    '<p class="book-credit">Edited by Haydn Wood.' + checked + '</p>';
+  const foot = extras.length ? '<aside class="book-also" aria-label="Elsewhere on Astor Library">' + extras.join('') + '</aside>' : '';
   const endNav = '<nav class="book-end-nav" aria-label="End of page">' +
     '<a href="#main-content">Back to the top</a>' +
     (book.authorHref ? '<a href="' + escapeHtml(book.authorHref) + '">More by ' + escapeHtml(book.author) + '</a>' : '') +

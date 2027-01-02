@@ -6,7 +6,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { createRequire } from 'node:module';
 import { validateEdition } from '../pro/app/reader/model.js';
-import { curlQuotes, privateFiles, readLibrary, sampleOf, tidyReference } from '../scripts/pro/library.mjs';
+import { curlQuotes, houseStyle, privateFiles, readLibrary, sampleOf, tidyReference } from '../scripts/pro/library.mjs';
 import { GRACE_DAYS, NOT_AVAILABLE_IN, PLANS, PRICES } from '../worker/pro/plans.mjs';
 
 const require = createRequire(import.meta.url);
@@ -70,6 +70,12 @@ test('nothing on the site points to Pro until it is made public', () => {
   assert.match(hideProPage('<head></head>', '/pro/'), /noindex/);
   assert.equal(hideProPage('<head></head>', '/books/'), '<head></head>');
   assert.ok(!useProLaunch(read('privacy/index.html')).includes('Stripe'));
+});
+
+test('no edition names its editor, or the place its file was kept', () => {
+  const styled = houseStyle({ author: 'Various authors · Notes by A. Person', edition: 'Astor Library Edition · Revised October 2026', source: { filename: 'Emma.pdf', originalPath: '/Users/someone/Emma.pdf' } });
+  assert.deepEqual(styled, { author: 'Various authors', edition: 'Astor Library Edition · Revised October 2026', source: { filename: 'Emma.pdf' } });
+  for (const file of ['pro/app/platform/catalogue.json', ...samples.map(key => `pro/samples/${key}.json`)]) assert.doesNotMatch(read(file), / · (?:Notes|Edited) by |"originalPath"|\/Users\//, file);
 });
 
 test('the reader asks for whole books only from the guarded address', () => {
