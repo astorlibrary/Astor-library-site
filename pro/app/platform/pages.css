@@ -56,7 +56,7 @@
 main.al-hub-catalogue .pro-head { margin-bottom: 0; }
 main[data-design="library"] .pro-head h1 { max-width: none; font-size: clamp(46px, 4.9vw, 70px); overflow-wrap: anywhere; }
 .pro-head:not(:has(.catalog-search-row)) .al-hub-head-inner { grid-column: 1 / -1; padding-bottom: 12px; }
-.pro-head:not(:has(.catalog-tools)) .al-hub-head-inner { padding-bottom: 32px; }
+.pro-head:not(:has(.catalog-tools:not([hidden]))) .al-hub-head-inner { padding-bottom: 32px; }
 .pro-head .al-hub-deck { font-size: 18px; }
 
 .pro-head .catalogue-search { flex: 1; min-width: 0; display: block; }
@@ -76,7 +76,7 @@ main[data-design="library"] .pro-head h1 { max-width: none; font-size: clamp(46p
 .pro-head .result-count { max-width: 11em; color: var(--al-ink-2); font: italic 20px/1.25 var(--al-display); overflow-wrap: anywhere; }
 
 /* The kinds of book and the two ways of showing them take the catalogue's own places. */
-.pro-band-row { display: contents; }
+.pro-band-row, .pro-head .notebook-controls { display: contents; }
 .pro-head .catalogue-refinements { grid-column: 1 / -1; margin-top: -28px; padding: 4px 0 18px; }
 .pro-head .catalogue-refinements > summary { display: none; }
 .pro-head .catalogue-refinement-fields { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
@@ -129,7 +129,9 @@ main[data-design="library"] .pro-head .pro-band-link:hover { text-decoration: un
   .pro-choice select { width: 100%; max-width: 100%; }
   main[data-design="library"] .pro-head .pro-band-link { margin: 0; }
   .pro-head .catalogue-active-filters { margin-top: -15px; }
+  .pro-head .notebook-heading-actions { padding-bottom: 4px; }
 }
+@media (max-width: 430px) { .pro-head .catalogue-search input::placeholder { font-size: 15px; } }
 @media (max-width: 370px) {
   .pro-head .result-count { grid-column: 1; grid-row: 2; max-width: none; }
   .pro-head .catalogue-search { grid-column: 1 / -1; }
