@@ -1351,9 +1351,6 @@ if (fs.existsSync(distDir)) {
       if (!html.includes('class="book-end-nav"')) {
         failures.push('dist/' + fileName + ' is missing its end-of-page choices');
       }
-      if (!html.includes('class="book-credit"')) {
-        failures.push('dist/' + fileName + ' is missing its editorial credit');
-      }
       const bookHref = '/' + fileName.replace(/index\.html$/, '');
       const relatedPassages = (discoveryIndex?.passages || []).filter(passage => passage.relatedBooks?.includes(bookHref));
       if (relatedPassages.length && !/class="(?:[^"]* )?book-also[ "]/.test(html)) {

@@ -84,6 +84,15 @@ export function tidyQuotes(edition) {
   return edition;
 }
 
+// Readers deal with Astor Library, so nobody is credited by name on an edition.
+const withoutCredit = value => typeof value === 'string' ? value.replace(/ · (?:Notes|Edited) by [^·]+$/, '') : value;
+/** The same edition or catalogue entry without a named editor, or the place its source file was kept. */
+export function houseStyle(item) {
+  for (const field of ['author', 'edition']) if (field in item) item[field] = withoutCredit(item[field]);
+  if (item.source) delete item.source.originalPath;
+  return item;
+}
+
 /** Reads and checks a source folder: platform/catalogue.json, content/, assets/. */
 export function readLibrary(folder) {
   const catalogue = JSON.parse(fs.readFileSync(path.join(folder, 'platform', 'catalogue.json'), 'utf8'));
@@ -95,6 +104,7 @@ export function readLibrary(folder) {
   catalogue.editions = catalogue.editions.filter(book => !book.held);
   for (const book of catalogue.editions) {
     const say = message => problems.push(`${book.key}: ${message}`);
+    houseStyle(book);
     if (!/^[a-z][a-z0-9-]*$/.test(book.key) || keys.has(book.key)) { say('the key is missing, repeated or not in lower case'); continue; }
     keys.add(book.key);
     if (ids.has(book.id)) say('its id belongs to another edition as well');
@@ -103,7 +113,7 @@ export function readLibrary(folder) {
     if (!fs.existsSync(file)) { say('the edition is missing from content/'); continue; }
     try {
       const raw = fs.readFileSync(file, 'utf8');
-      const edition = tidyQuotes(tidyReferences(validateEdition(JSON.parse(raw))));
+      const edition = houseStyle(tidyQuotes(tidyReferences(validateEdition(JSON.parse(raw)))));
       if (edition.id !== book.id) say(`the edition calls itself ${edition.id}, the catalogue ${book.id}`);
       if (edition.title !== book.title) say(`the edition is titled “${edition.title}”, the catalogue “${book.title}”`);
       for (const source of illustrations(edition)) if (!fs.existsSync(path.join(folder, source))) say(`the picture ${source} is missing`);

@@ -274,7 +274,7 @@ function workPage(parts) {
   const also = (seasons || []).length
     ? '<p class="al-work-also">In the Seasonal Library: ' + seasons.map(season => '<a href="' + esc(season.href) + '">' + esc(season.title) + '</a>').join(', ') + '</p>'
     : '';
-  out.push('<footer class="al-wrap al-work-foot">' + also + '<p class="book-credit">Edited by Haydn Wood.</p>' +
+  out.push('<footer class="al-wrap al-work-foot">' + also +
     '<nav class="book-end-nav" aria-label="End of page"><a href="#main-content">Back to the top</a>' +
     (book.authorHref ? '<a href="' + esc(book.authorHref) + '">More by ' + esc(book.author) + '</a>' : '') +
     ((collectionHref || '/library/') === book.authorHref ? '' : '<a href="' + esc(collectionHref || '/library/') + '">More from ' + esc(book.collection) + '</a>') + '</nav></footer>');

@@ -1847,34 +1847,9 @@ html body :is(h2, h3):not(.al-masthead *, .al-colophon *, .home *, .season-page 
   font: 400 32px/1.15 var(--serif);
 }
 
-.about-role {
-  margin: 4px 0 20px !important;
-  color: var(--text-muted, var(--ed-muted)) !important;
-  font-style: italic !important;
-}
-
 .about-text a,
 .editorial-text a {
   color: var(--wine-text, var(--ed-wine));
-}
-
-/* The editor's section: the portrait on the left on a desk, above the text on a phone. */
-.about-editor {
-  align-items: start;
-}
-
-.about-portrait {
-  margin: 0;
-}
-
-.about-portrait img {
-  display: block;
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  aspect-ratio: 480 / 601;
-  object-fit: cover;
-  background: var(--surface-sand, #e8dfd2);
 }
 
 .editorial-text ul {
@@ -1888,10 +1863,6 @@ html body :is(h2, h3):not(.al-masthead *, .al-colophon *, .home *, .season-page 
     grid-template-columns: 1fr;
     gap: 14px;
     padding: 28px 0;
-  }
-
-  .about-portrait img {
-    width: min(70vw, 280px);
   }
 
   .about-text p,
@@ -2807,8 +2778,7 @@ main.book-page .book-also span {
   font: 400 15px/1.4 var(--sans);
 }
 
-main.book-page .book-also a,
-main.book-page .book-credit a {
+main.book-page .book-also a {
   color: var(--wine-text, var(--ed-wine));
   text-underline-offset: 3px;
 }
@@ -2836,13 +2806,6 @@ main.book-page .book-details dd {
   color: var(--text, var(--ed-ink));
   font: 400 17px/1.5 var(--serif);
   font-variant-numeric: lining-nums tabular-nums;
-}
-
-main.book-page .book-credit {
-  max-width: 46rem;
-  margin: 28px 0 0;
-  color: var(--text-muted, var(--ed-muted));
-  font: 400 15px/1.55 var(--serif);
 }
 
 main .book-end-nav {
@@ -3365,10 +3328,6 @@ main.book-page .book-body :is(p:not(.year), li) {
   font-size: 18.5px;
 }
 
-main.book-page .book-credit {
-  margin-left: calc(var(--chron-date) + var(--chron-gap));
-}
-
 main.book-page .book-also {
   margin-left: calc(var(--chron-date) + var(--chron-gap));
 }
@@ -3478,7 +3437,7 @@ main.book-page .book-also {
 
   main.book-page .book-body > :not(.section-title, .timeline, .book-contents),
   main.book-page .book-sources > :not(.section-title),
-  main.book-page :is(.book-credit, .book-also) {
+  main.book-page .book-also {
     margin-left: 0;
   }
 
